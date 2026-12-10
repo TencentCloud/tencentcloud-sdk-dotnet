@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirusManualScanEstimateTimeoutRequest : AbstractModel
+    public class DescribeVirusManualScanEstimateTimeoutRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扫描范围0容器1主机节点
         /// </summary>
-        [JsonProperty("ScanRangeType")]
+        [Newtonsoft.Json.JsonProperty("ScanRangeType")]
         public ulong? ScanRangeType{ get; set; }
 
         /// <summary>
         /// true 全选，false 自选
         /// </summary>
-        [JsonProperty("ScanRangeAll")]
+        [Newtonsoft.Json.JsonProperty("ScanRangeAll")]
         public bool? ScanRangeAll{ get; set; }
 
         /// <summary>
         /// 自选扫描范围的容器id或者主机id 根据ScanRangeType决定
         /// </summary>
-        [JsonProperty("ScanIds")]
+        [Newtonsoft.Json.JsonProperty("ScanIds")]
         public string[] ScanIds{ get; set; }
 
 

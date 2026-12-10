@@ -17,61 +17,57 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFileTamperRuleRequest : AbstractModel
+    public class ModifyFileTamperRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 规则名称
+        /// <p>规则名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 规则内容
+        /// <p>规则内容</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public FileTamperRule[] Rules{ get; set; }
 
         /// <summary>
-        /// 是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空
+        /// <p>是否全局规则(默认否) 0：否 ，1：是，全局是Uuids 可为空</p>
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
-        /// 启用状态 0: 启用 1: 已关闭
+        /// <p>启用状态 0: 启用 1: 已关闭</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// 规则id  不填或者0表示新增
+        /// <p>规则id  不填或者0表示新增</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
-        /// 影响的主机uuid集合
+        /// <p>影响的主机uuid集合</p>
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
         /// <summary>
-        /// 风险等级 0：无， 1: 高危， 2:中危， 3: 低危
+        /// <p>风险等级 0：无， 1: 高危， 2:中危， 3: 低危</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
-        /// 加白处理类型
-        /// <li>cur 仅对当前加白</li>
-        /// <li>all 所有符合条件加白</li>
+        /// <p>加白处理类型</p><li>cur 仅对当前加白</li><li>all 所有符合条件加白</li>
         /// </summary>
-        [JsonProperty("AddWhiteType")]
+        [Newtonsoft.Json.JsonProperty("AddWhiteType")]
         public string AddWhiteType{ get; set; }
 
 

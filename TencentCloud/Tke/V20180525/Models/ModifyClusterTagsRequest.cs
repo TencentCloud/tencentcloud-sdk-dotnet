@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterTagsRequest : AbstractModel
+    public class ModifyClusterTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群标签:<br>[{&quot;TagKey&quot;:&quot;env&quot;,&quot;TagValue&quot;:&quot;dev&quot;}]}]</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否同步集群内子资源标签</p>
         /// </summary>
-        [JsonProperty("SyncSubresource")]
+        [Newtonsoft.Json.JsonProperty("SyncSubresource")]
         public bool? SyncSubresource{ get; set; }
 
         /// <summary>
         /// <p>是否同步节点池标签</p>
         /// </summary>
-        [JsonProperty("SyncNodePoolTags")]
+        [Newtonsoft.Json.JsonProperty("SyncNodePoolTags")]
         public bool? SyncNodePoolTags{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBCustomZonesRequest : AbstractModel
+    public class DescribeDBCustomZonesRequest : TencentCloud.Common.AbstractModel
     {
         
 

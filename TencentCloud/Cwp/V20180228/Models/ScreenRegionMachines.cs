@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenRegionMachines : AbstractModel
+    public class ScreenRegionMachines : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所有区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 区域中文描述
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 主机列表
         /// </summary>
-        [JsonProperty("Machines")]
+        [Newtonsoft.Json.JsonProperty("Machines")]
         public ScreenMachine[] Machines{ get; set; }
 
         /// <summary>
         /// 此区域的主机总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 风险主机数量
         /// </summary>
-        [JsonProperty("RiskCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCnt")]
         public ulong? RiskCnt{ get; set; }
 
         /// <summary>
         /// 潜在风险主机数
         /// </summary>
-        [JsonProperty("AttackCnt")]
+        [Newtonsoft.Json.JsonProperty("AttackCnt")]
         public ulong? AttackCnt{ get; set; }
 
         /// <summary>
         /// 无风险主机数
         /// </summary>
-        [JsonProperty("SafetyCnt")]
+        [Newtonsoft.Json.JsonProperty("SafetyCnt")]
         public ulong? SafetyCnt{ get; set; }
 
         /// <summary>
         /// 离线/未安装主机数
         /// </summary>
-        [JsonProperty("UnAgentOfflineCnt")]
+        [Newtonsoft.Json.JsonProperty("UnAgentOfflineCnt")]
         public ulong? UnAgentOfflineCnt{ get; set; }
 
         /// <summary>
         /// 省略展示多少主机，等于0时没有省略展示
         /// </summary>
-        [JsonProperty("IgnoreCnt")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCnt")]
         public ulong? IgnoreCnt{ get; set; }
 
 

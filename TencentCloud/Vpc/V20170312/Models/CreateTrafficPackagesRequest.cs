@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTrafficPackagesRequest : AbstractModel
+    public class CreateTrafficPackagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,13 +38,13 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>61440: 60TB流量，有效期半年</li>
         /// <li>307200: 300TB流量，有效期半年</li>
         /// </summary>
-        [JsonProperty("TrafficAmount")]
+        [Newtonsoft.Json.JsonProperty("TrafficAmount")]
         public ulong? TrafficAmount{ get; set; }
 
         /// <summary>
         /// 流量包数量，可选范围 1~20。
         /// </summary>
-        [JsonProperty("TrafficPackageCount")]
+        [Newtonsoft.Json.JsonProperty("TrafficPackageCount")]
         public ulong? TrafficPackageCount{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>FULL_TIME: 全时流量包</li>
         /// <li>IDLE_TIME: 闲时流量包</li>
         /// </summary>
-        [JsonProperty("DeductType")]
+        [Newtonsoft.Json.JsonProperty("DeductType")]
         public string DeductType{ get; set; }
 
 

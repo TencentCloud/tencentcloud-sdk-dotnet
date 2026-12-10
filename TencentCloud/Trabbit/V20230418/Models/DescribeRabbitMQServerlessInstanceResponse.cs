@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQServerlessInstanceResponse : AbstractModel
+    public class DescribeRabbitMQServerlessInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群信息
         /// </summary>
-        [JsonProperty("ClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterInfo")]
         public RabbitMQClusterInfo ClusterInfo{ get; set; }
 
         /// <summary>
         /// 集群规格信息
         /// </summary>
-        [JsonProperty("ClusterSpecInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterSpecInfo")]
         public RabbitMQClusterSpecInfo ClusterSpecInfo{ get; set; }
 
         /// <summary>
         /// vhost配额信息
         /// </summary>
-        [JsonProperty("VirtualHostQuota")]
+        [Newtonsoft.Json.JsonProperty("VirtualHostQuota")]
         public VirtualHostQuota VirtualHostQuota{ get; set; }
 
         /// <summary>
         /// exchange配额信息
         /// </summary>
-        [JsonProperty("ExchangeQuota")]
+        [Newtonsoft.Json.JsonProperty("ExchangeQuota")]
         public ExchangeQuota ExchangeQuota{ get; set; }
 
         /// <summary>
         /// queue配额信息
         /// </summary>
-        [JsonProperty("QueueQuota")]
+        [Newtonsoft.Json.JsonProperty("QueueQuota")]
         public QueueQuota QueueQuota{ get; set; }
 
         /// <summary>
         /// 网络信息
         /// </summary>
-        [JsonProperty("ClusterNetInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterNetInfo")]
         public RabbitMQServerlessAccessInfo ClusterNetInfo{ get; set; }
 
         /// <summary>
         /// 公网白名单信息
         /// </summary>
-        [JsonProperty("ClusterWhiteListInfo")]
+        [Newtonsoft.Json.JsonProperty("ClusterWhiteListInfo")]
         public RabbitMQServerlessWhiteListInfo ClusterWhiteListInfo{ get; set; }
 
         /// <summary>
         /// user配额信息
         /// </summary>
-        [JsonProperty("UserQuota")]
+        [Newtonsoft.Json.JsonProperty("UserQuota")]
         public UserQuota UserQuota{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

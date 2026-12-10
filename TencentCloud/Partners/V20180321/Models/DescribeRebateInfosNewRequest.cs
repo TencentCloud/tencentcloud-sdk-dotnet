@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Partners.V20180321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRebateInfosNewRequest : AbstractModel
+    public class DescribeRebateInfosNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>返佣月份，如2018-02</p>
         /// </summary>
-        [JsonProperty("RebateMonth")]
+        [Newtonsoft.Json.JsonProperty("RebateMonth")]
         public string RebateMonth{ get; set; }
 
         /// <summary>
         /// <p>偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>限制数目</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

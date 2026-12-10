@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterServiceListItem : AbstractModel
+    public class ClusterServiceListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>appid</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>资产id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         [System.Obsolete]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>selector标签</p>
         /// </summary>
-        [JsonProperty("SelectorLabel")]
+        [Newtonsoft.Json.JsonProperty("SelectorLabel")]
         public AssetTag[] SelectorLabel{ get; set; }
 
         /// <summary>
         /// <p>命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>service 唯一 ID</p>
         /// </summary>
-        [JsonProperty("ServiceUniqueID")]
+        [Newtonsoft.Json.JsonProperty("ServiceUniqueID")]
         public string ServiceUniqueID{ get; set; }
 
         /// <summary>
         /// <p>service 类型</p>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>集群IP</p>
         /// </summary>
-        [JsonProperty("ClusterIP")]
+        [Newtonsoft.Json.JsonProperty("ClusterIP")]
         public string ClusterIP{ get; set; }
 
         /// <summary>
         /// <p>外网IP</p>
         /// </summary>
-        [JsonProperty("ExternalIP")]
+        [Newtonsoft.Json.JsonProperty("ExternalIP")]
         public string[] ExternalIP{ get; set; }
 
         /// <summary>
         /// <p>端口</p>
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public string[] Ports{ get; set; }
 
 

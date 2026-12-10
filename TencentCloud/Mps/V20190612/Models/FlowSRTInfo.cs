@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowSRTInfo : AbstractModel
+    public class FlowSRTInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间戳，单位是秒。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 发送丢包率。
         /// </summary>
-        [JsonProperty("SendPacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("SendPacketLossRate")]
         public long? SendPacketLossRate{ get; set; }
 
         /// <summary>
         /// 发送重传率。
         /// </summary>
-        [JsonProperty("SendRetransmissionRate")]
+        [Newtonsoft.Json.JsonProperty("SendRetransmissionRate")]
         public long? SendRetransmissionRate{ get; set; }
 
         /// <summary>
         /// 接收丢包率。
         /// </summary>
-        [JsonProperty("RecvPacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("RecvPacketLossRate")]
         public long? RecvPacketLossRate{ get; set; }
 
         /// <summary>
         /// 接收重传率。
         /// </summary>
-        [JsonProperty("RecvRetransmissionRate")]
+        [Newtonsoft.Json.JsonProperty("RecvRetransmissionRate")]
         public long? RecvRetransmissionRate{ get; set; }
 
         /// <summary>
         /// 与对端的RTT时延。
         /// </summary>
-        [JsonProperty("RTT")]
+        [Newtonsoft.Json.JsonProperty("RTT")]
         public long? RTT{ get; set; }
 
         /// <summary>
         /// 标志同一次推流。
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 发送弃包数。
         /// </summary>
-        [JsonProperty("SendPacketDropNumber")]
+        [Newtonsoft.Json.JsonProperty("SendPacketDropNumber")]
         public long? SendPacketDropNumber{ get; set; }
 
         /// <summary>
         /// 接收弃包数。
         /// </summary>
-        [JsonProperty("RecvPacketDropNumber")]
+        [Newtonsoft.Json.JsonProperty("RecvPacketDropNumber")]
         public long? RecvPacketDropNumber{ get; set; }
 
 

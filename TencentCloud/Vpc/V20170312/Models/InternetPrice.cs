@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetPrice : AbstractModel
+    public class InternetPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网IP网络费询价详细参数。
         /// </summary>
-        [JsonProperty("AddressPrice")]
+        [Newtonsoft.Json.JsonProperty("AddressPrice")]
         public InternetPriceDetail AddressPrice{ get; set; }
 
         /// <summary>
         /// 公网IP资源费询价详细参数。仅原生IP价格查询返回。
         /// </summary>
-        [JsonProperty("IPPrice")]
+        [Newtonsoft.Json.JsonProperty("IPPrice")]
         public InternetPriceDetail IPPrice{ get; set; }
 
         /// <summary>
         /// 总原价，单位：元，仅预付费价格查询返回。
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// 折扣后的总价格，单位：元。仅预付费价格查询返回。
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
 

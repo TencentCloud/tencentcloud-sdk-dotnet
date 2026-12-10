@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Habo.V20181203.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStatusRequest : AbstractModel
+    public class DescribeStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 购买服务后获得的授权帐号，用于保证请求有效性
         /// </summary>
-        [JsonProperty("Pk")]
+        [Newtonsoft.Json.JsonProperty("Pk")]
         public string Pk{ get; set; }
 
         /// <summary>
         /// 需要获取分析结果的样本md5
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Inviter : AbstractModel
+    public class Inviter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>邀请人ID</p>
         /// </summary>
-        [JsonProperty("InviterUserId")]
+        [Newtonsoft.Json.JsonProperty("InviterUserId")]
         public string InviterUserId{ get; set; }
 
         /// <summary>
         /// <p>邀请人电话号码</p><p>参数格式：符合E.164标准的带“+”、地区编码和号码的格式</p>
         /// </summary>
-        [JsonProperty("InviterPhone")]
+        [Newtonsoft.Json.JsonProperty("InviterPhone")]
         public string InviterPhone{ get; set; }
 
         /// <summary>
         /// <p>邀请码</p>
         /// </summary>
-        [JsonProperty("InviteCode")]
+        [Newtonsoft.Json.JsonProperty("InviteCode")]
         public string InviteCode{ get; set; }
 
         /// <summary>
         /// <p>邀请渠道</p>
         /// </summary>
-        [JsonProperty("InviteChannel")]
+        [Newtonsoft.Json.JsonProperty("InviteChannel")]
         public string InviteChannel{ get; set; }
 
 

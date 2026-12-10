@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLoRaFrequencyRequest : AbstractModel
+    public class DescribeLoRaFrequencyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 频点唯一ID
         /// </summary>
-        [JsonProperty("FreqId")]
+        [Newtonsoft.Json.JsonProperty("FreqId")]
         public string FreqId{ get; set; }
 
 

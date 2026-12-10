@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskReturnable : AbstractModel
+    public class DiskReturnable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘ID。
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// 云硬盘是否可退还。
         /// </summary>
-        [JsonProperty("IsReturnable")]
+        [Newtonsoft.Json.JsonProperty("IsReturnable")]
         public bool? IsReturnable{ get; set; }
 
         /// <summary>
         /// 云硬盘退还失败错误码。
         /// </summary>
-        [JsonProperty("ReturnFailCode")]
+        [Newtonsoft.Json.JsonProperty("ReturnFailCode")]
         public long? ReturnFailCode{ get; set; }
 
         /// <summary>
         /// 云硬盘退还失败错误信息。
         /// </summary>
-        [JsonProperty("ReturnFailMessage")]
+        [Newtonsoft.Json.JsonProperty("ReturnFailMessage")]
         public string ReturnFailMessage{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiSecCustomEventRule : AbstractModel
+    public class ApiSecCustomEventRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 开关，1：开，0:关
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// api匹配列表
         /// </summary>
-        [JsonProperty("ApiNameOp")]
+        [Newtonsoft.Json.JsonProperty("ApiNameOp")]
         public ApiNameOp[] ApiNameOp{ get; set; }
 
         /// <summary>
         /// 事件详情
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 时间戳，出参有该值，入参不需要传没有
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// 匹配规则列表
         /// </summary>
-        [JsonProperty("MatchRuleList")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleList")]
         public ApiSecSceneRuleEntry[] MatchRuleList{ get; set; }
 
         /// <summary>
         /// 统计规则列表
         /// </summary>
-        [JsonProperty("StatRuleList")]
+        [Newtonsoft.Json.JsonProperty("StatRuleList")]
         public ApiSecSceneRuleEntry[] StatRuleList{ get; set; }
 
         /// <summary>
         /// 访问频次，第一个字段表示次数，第二个字段表示分钟
         /// </summary>
-        [JsonProperty("ReqFrequency")]
+        [Newtonsoft.Json.JsonProperty("ReqFrequency")]
         public long?[] ReqFrequency{ get; set; }
 
         /// <summary>
         /// 风险等级，取值为100,200,300，分别表示低位、中危、高危
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 规则来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trocket.V20230308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMigratingTopicStatsResponse : AbstractModel
+    public class DescribeMigratingTopicStatsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源集群的消费者数量
         /// </summary>
-        [JsonProperty("SourceClusterConsumerCount")]
+        [Newtonsoft.Json.JsonProperty("SourceClusterConsumerCount")]
         public long? SourceClusterConsumerCount{ get; set; }
 
         /// <summary>
         /// 目标集群的消费者数量
         /// </summary>
-        [JsonProperty("TargetClusterConsumerCount")]
+        [Newtonsoft.Json.JsonProperty("TargetClusterConsumerCount")]
         public long? TargetClusterConsumerCount{ get; set; }
 
         /// <summary>
         /// 源集群消费组列表
         /// </summary>
-        [JsonProperty("SourceClusterConsumerGroups")]
+        [Newtonsoft.Json.JsonProperty("SourceClusterConsumerGroups")]
         public string[] SourceClusterConsumerGroups{ get; set; }
 
         /// <summary>
         /// 目标集群消费组列表
         /// </summary>
-        [JsonProperty("TargetClusterConsumerGroups")]
+        [Newtonsoft.Json.JsonProperty("TargetClusterConsumerGroups")]
         public string[] TargetClusterConsumerGroups{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

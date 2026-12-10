@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSchemaRsp : AbstractModel
+    public class CreateSchemaRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// schema信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public Schema Schema{ get; set; }
 
 

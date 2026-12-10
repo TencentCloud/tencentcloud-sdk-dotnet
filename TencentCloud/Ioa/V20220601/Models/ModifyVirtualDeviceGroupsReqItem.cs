@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVirtualDeviceGroupsReqItem : AbstractModel
+    public class ModifyVirtualDeviceGroupsReqItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备mid
         /// </summary>
-        [JsonProperty("DeviceMid")]
+        [Newtonsoft.Json.JsonProperty("DeviceMid")]
         public string DeviceMid{ get; set; }
 
         /// <summary>
         /// 操作标识  0:删除设备 1:添加设备
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public long? Operation{ get; set; }
 
 

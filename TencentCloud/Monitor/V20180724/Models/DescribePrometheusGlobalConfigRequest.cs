@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusGlobalConfigRequest : AbstractModel
+    public class DescribePrometheusGlobalConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例级别抓取配置
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 是否禁用统计
         /// </summary>
-        [JsonProperty("DisableStatistics")]
+        [Newtonsoft.Json.JsonProperty("DisableStatistics")]
         public bool? DisableStatistics{ get; set; }
 
 

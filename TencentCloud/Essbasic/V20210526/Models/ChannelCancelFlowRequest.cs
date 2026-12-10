@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCancelFlowRequest : AbstractModel
+    public class ChannelCancelFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要撤销的合同流程ID
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// </ul>
         /// 第三方平台子客企业和员工必须已经经过实名认证
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 撤回原因，长度不能超过200，只能由中文、字母、数字和下划线组成。
         /// </summary>
-        [JsonProperty("CancelMessage")]
+        [Newtonsoft.Json.JsonProperty("CancelMessage")]
         public string CancelMessage{ get; set; }
 
         /// <summary>
@@ -62,13 +60,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// ![image](https://dyn.ess.tencent.cn/guide/capi/channel_ChannelCancelFlow.png)
         /// </summary>
-        [JsonProperty("CancelMessageFormat")]
+        [Newtonsoft.Json.JsonProperty("CancelMessageFormat")]
         public long? CancelMessageFormat{ get; set; }
 
         /// <summary>
         /// 暂未开放
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 

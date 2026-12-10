@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosOptionOverview : AbstractModel
+    public class CosOptionOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件系统本地挂载路径。</p>
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
         /// <summary>
         /// <p>COS桶地址。</p>
         /// </summary>
-        [JsonProperty("RemotePath")]
+        [Newtonsoft.Json.JsonProperty("RemotePath")]
         public string RemotePath{ get; set; }
 
         /// <summary>
         /// <p>COS挂载参数</p>
         /// </summary>
-        [JsonProperty("MountOption")]
+        [Newtonsoft.Json.JsonProperty("MountOption")]
         public string MountOption{ get; set; }
 
 

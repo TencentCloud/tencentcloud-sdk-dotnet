@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricDataCurve : AbstractModel
+    public class MetricDataCurve : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名称
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 指标计算方式
         /// </summary>
-        [JsonProperty("MetricFunction")]
+        [Newtonsoft.Json.JsonProperty("MetricFunction")]
         public string MetricFunction{ get; set; }
 
         /// <summary>
         /// 指标数据点集合
         /// </summary>
-        [JsonProperty("MetricDataPoints")]
+        [Newtonsoft.Json.JsonProperty("MetricDataPoints")]
         public MetricDataPoint[] MetricDataPoints{ get; set; }
 
 

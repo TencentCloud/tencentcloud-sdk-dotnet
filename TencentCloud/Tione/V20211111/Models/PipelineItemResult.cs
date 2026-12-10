@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PipelineItemResult : AbstractModel
+    public class PipelineItemResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,31 +28,31 @@ namespace TencentCloud.Tione.V20211111.Models
         /// - JUDGE_MODEL：裁判模型打分
         /// - POSTPROCESS：后处理
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 前处理详情
         /// </summary>
-        [JsonProperty("PreProcessDetail")]
+        [Newtonsoft.Json.JsonProperty("PreProcessDetail")]
         public PreProcessDetail PreProcessDetail{ get; set; }
 
         /// <summary>
         /// 裁判模型打分详情
         /// </summary>
-        [JsonProperty("JudgeModelDetail")]
+        [Newtonsoft.Json.JsonProperty("JudgeModelDetail")]
         public JudgeModelDetail JudgeModelDetail{ get; set; }
 
         /// <summary>
         /// 后处理详情
         /// </summary>
-        [JsonProperty("PostProcessDetail")]
+        [Newtonsoft.Json.JsonProperty("PostProcessDetail")]
         public PostProcessDetail PostProcessDetail{ get; set; }
 
         /// <summary>
         /// 该结果是否是平台默认添加的步骤而产生的
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
 

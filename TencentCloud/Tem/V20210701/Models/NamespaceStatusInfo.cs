@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceStatusInfo : AbstractModel
+    public class NamespaceStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间id
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// TCB envId | EKS clusterId
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 环境状态
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// 环境启动状态（不在启动中为null）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnvironmentStartingStatus")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentStartingStatus")]
         public TemEnvironmentStartingStatus EnvironmentStartingStatus{ get; set; }
 
         /// <summary>
         /// 环境停止状态（不在停止中为null）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnvironmentStoppingStatus")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentStoppingStatus")]
         public TemEnvironmentStoppingStatus EnvironmentStoppingStatus{ get; set; }
 
 

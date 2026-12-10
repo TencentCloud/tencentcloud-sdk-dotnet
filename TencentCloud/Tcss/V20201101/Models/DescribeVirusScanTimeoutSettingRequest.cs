@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVirusScanTimeoutSettingRequest : AbstractModel
+    public class DescribeVirusScanTimeoutSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设置类型0一键检测，1定时检测
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public ulong? ScanType{ get; set; }
 
 

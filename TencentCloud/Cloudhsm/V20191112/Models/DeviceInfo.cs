@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceInfo : AbstractModel
+    public class DeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 厂商名称
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 此厂商旗下的设备信息列表
         /// </summary>
-        [JsonProperty("HsmTypes")]
+        [Newtonsoft.Json.JsonProperty("HsmTypes")]
         public HsmInfo[] HsmTypes{ get; set; }
 
 

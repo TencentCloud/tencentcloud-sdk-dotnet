@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackUpJobRequest : AbstractModel
+    public class DescribeBackUpJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>任务类型：<br>0-不限制，或使用TypeFilters过滤；<br>1-备份恢复（包括周期备份和一次性备份）；<br>2-数据迁移（包括跨集群迁移和cos迁移）</p>
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public long? ApplicationType{ get; set; }
 
         /// <summary>
         /// <p>任务类型过滤器</p>
         /// </summary>
-        [JsonProperty("TypeFilters")]
+        [Newtonsoft.Json.JsonProperty("TypeFilters")]
         public long?[] TypeFilters{ get; set; }
 
         /// <summary>
         /// <p>实例状态过滤器</p>
         /// </summary>
-        [JsonProperty("StatusFilters")]
+        [Newtonsoft.Json.JsonProperty("StatusFilters")]
         public long?[] StatusFilters{ get; set; }
 
         /// <summary>
         /// <p>任务名称过滤器</p>
         /// </summary>
-        [JsonProperty("ScheduleNameFilters")]
+        [Newtonsoft.Json.JsonProperty("ScheduleNameFilters")]
         public string ScheduleNameFilters{ get; set; }
 
         /// <summary>
         /// <p>按照快照生成时间排序，默认DESC：<br>ASC-升序<br>DESC-降序</p>
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
         /// <summary>
         /// <p>分页大小</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>页号</p>
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>jobid的string类型</p>
         /// </summary>
-        [JsonProperty("JobIdFiltersStr")]
+        [Newtonsoft.Json.JsonProperty("JobIdFiltersStr")]
         public string JobIdFiltersStr{ get; set; }
 
         /// <summary>
         /// <p>0-未加密；1-已加密</p>
         /// </summary>
-        [JsonProperty("EncryptionFilters")]
+        [Newtonsoft.Json.JsonProperty("EncryptionFilters")]
         public long?[] EncryptionFilters{ get; set; }
 
 

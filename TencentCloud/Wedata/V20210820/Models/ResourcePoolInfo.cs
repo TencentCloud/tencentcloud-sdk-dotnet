@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourcePoolInfo : AbstractModel
+    public class ResourcePoolInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源池id
         /// </summary>
-        [JsonProperty("ResourcePools")]
+        [Newtonsoft.Json.JsonProperty("ResourcePools")]
         public string[] ResourcePools{ get; set; }
 
         /// <summary>
         /// 存储空间大小，单位 MB
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// 存储文件数大小
         /// </summary>
-        [JsonProperty("StorageFileNum")]
+        [Newtonsoft.Json.JsonProperty("StorageFileNum")]
         public long? StorageFileNum{ get; set; }
 
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 存储类型，0 代表HDFS，1 代表OZONE
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
 

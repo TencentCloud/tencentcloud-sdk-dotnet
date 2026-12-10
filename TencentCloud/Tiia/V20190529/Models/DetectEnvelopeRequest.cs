@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectEnvelopeRequest : AbstractModel
+    public class DetectEnvelopeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 非腾讯云存储的Url速度和稳定性可能受一定影响。
         /// 图片大小的限制为4M，图片像素的限制为4k。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 图片大小的限制为4M，图片像素的限制为4k。
         /// **注意：图片需要base64编码，并且要去掉编码头部。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
 

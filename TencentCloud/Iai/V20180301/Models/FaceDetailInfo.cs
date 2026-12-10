@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceDetailInfo : AbstractModel
+    public class FaceDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测出的人脸框位置。
         /// </summary>
-        [JsonProperty("FaceRect")]
+        [Newtonsoft.Json.JsonProperty("FaceRect")]
         public FaceRect FaceRect{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// 鼻子（Nose）、脸型（Shape）、肤色（Skin）、微笑（Smile）等人脸属性信息。  
         /// 若 FaceAttributesType 没有输入相关类型，则FaceDetaiAttributesInfo返回的细项不具备参考意义。
         /// </summary>
-        [JsonProperty("FaceDetailAttributesInfo")]
+        [Newtonsoft.Json.JsonProperty("FaceDetailAttributesInfo")]
         public FaceDetailAttributesInfo FaceDetailAttributesInfo{ get; set; }
 
 

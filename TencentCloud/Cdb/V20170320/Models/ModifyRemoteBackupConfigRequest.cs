@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRemoteBackupConfigRequest : AbstractModel
+    public class ModifyRemoteBackupConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID，格式如：cdb-c1nl9rpv。与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 异地数据备份开关，off - 关闭异地备份，on-开启异地备份
         /// </summary>
-        [JsonProperty("RemoteBackupSave")]
+        [Newtonsoft.Json.JsonProperty("RemoteBackupSave")]
         public string RemoteBackupSave{ get; set; }
 
         /// <summary>
         /// 异地日志备份开关，off - 关闭异地备份，on-开启异地备份，只有在参数RemoteBackupSave为on时，RemoteBinlogSave参数才可设置为on
         /// </summary>
-        [JsonProperty("RemoteBinlogSave")]
+        [Newtonsoft.Json.JsonProperty("RemoteBinlogSave")]
         public string RemoteBinlogSave{ get; set; }
 
         /// <summary>
         /// 用户设置异地备份地域列表
         /// </summary>
-        [JsonProperty("RemoteRegion")]
+        [Newtonsoft.Json.JsonProperty("RemoteRegion")]
         public string[] RemoteRegion{ get; set; }
 
         /// <summary>
         /// 异地备份保留时间，单位为天
         /// </summary>
-        [JsonProperty("ExpireDays")]
+        [Newtonsoft.Json.JsonProperty("ExpireDays")]
         public long? ExpireDays{ get; set; }
 
 

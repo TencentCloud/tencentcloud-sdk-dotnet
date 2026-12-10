@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CopyJobsRequest : AbstractModel
+    public class CopyJobsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 复制明细列表
         /// </summary>
-        [JsonProperty("JobItems")]
+        [Newtonsoft.Json.JsonProperty("JobItems")]
         public CopyJobItem[] JobItems{ get; set; }
 
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// 目标工作空间 SerialId
         /// </summary>
-        [JsonProperty("TargetWorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("TargetWorkspaceId")]
         public string TargetWorkspaceId{ get; set; }
 
 

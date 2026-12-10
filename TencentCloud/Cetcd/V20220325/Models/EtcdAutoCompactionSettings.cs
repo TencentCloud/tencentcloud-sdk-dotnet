@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EtcdAutoCompactionSettings : AbstractModel
+    public class EtcdAutoCompactionSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动压缩模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoCompactionMode")]
+        [Newtonsoft.Json.JsonProperty("AutoCompactionMode")]
         public string AutoCompactionMode{ get; set; }
 
         /// <summary>
         /// 自动压缩保留时间/revison数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoCompactionRetention")]
+        [Newtonsoft.Json.JsonProperty("AutoCompactionRetention")]
         public string AutoCompactionRetention{ get; set; }
 
 

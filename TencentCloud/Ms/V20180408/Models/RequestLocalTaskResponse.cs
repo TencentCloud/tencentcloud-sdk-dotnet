@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestLocalTaskResponse : AbstractModel
+    public class RequestLocalTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回的任务id
         /// </summary>
-        [JsonProperty("Sid")]
+        [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }
 
         /// <summary>
         /// 任务文件的mk5
         /// </summary>
-        [JsonProperty("SrcFileMd5")]
+        [Newtonsoft.Json.JsonProperty("SrcFileMd5")]
         public string SrcFileMd5{ get; set; }
 
         /// <summary>
         /// 文件大小，可不传
         /// </summary>
-        [JsonProperty("SrcFileSize")]
+        [Newtonsoft.Json.JsonProperty("SrcFileSize")]
         public long? SrcFileSize{ get; set; }
 
         /// <summary>
         /// 任务文件的下载地址，必须无鉴权可下载
         /// </summary>
-        [JsonProperty("SrcFileUrl")]
+        [Newtonsoft.Json.JsonProperty("SrcFileUrl")]
         public string SrcFileUrl{ get; set; }
 
         /// <summary>
         /// release: 需要INFO-PLIST文件，会生成工具部署安装包，并带有license文件，绑定机器；nobind不需要INFO-PLIST文件，不绑定机器
         /// </summary>
-        [JsonProperty("SrcFileType")]
+        [Newtonsoft.Json.JsonProperty("SrcFileType")]
         public string SrcFileType{ get; set; }
 
         /// <summary>
         /// enterprise
         /// trial
         /// </summary>
-        [JsonProperty("SrcFileVersion")]
+        [Newtonsoft.Json.JsonProperty("SrcFileVersion")]
         public string SrcFileVersion{ get; set; }
 
         /// <summary>
         /// 补充字段
         /// </summary>
-        [JsonProperty("EncryptParam")]
+        [Newtonsoft.Json.JsonProperty("EncryptParam")]
         public string EncryptParam{ get; set; }
 
         /// <summary>
         /// 任务状态
         /// </summary>
-        [JsonProperty("EncryptState")]
+        [Newtonsoft.Json.JsonProperty("EncryptState")]
         public long? EncryptState{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

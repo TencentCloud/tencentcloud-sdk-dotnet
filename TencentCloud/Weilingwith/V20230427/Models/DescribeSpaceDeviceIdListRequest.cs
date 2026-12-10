@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpaceDeviceIdListRequest : AbstractModel
+    public class DescribeSpaceDeviceIdListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 构件id列表
         /// </summary>
-        [JsonProperty("ElementIds")]
+        [Newtonsoft.Json.JsonProperty("ElementIds")]
         public string[] ElementIds{ get; set; }
 
         /// <summary>
         /// 是否级联
         /// </summary>
-        [JsonProperty("IsCascade")]
+        [Newtonsoft.Json.JsonProperty("IsCascade")]
         public bool? IsCascade{ get; set; }
 
         /// <summary>
         /// 项目空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 页容量
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
 

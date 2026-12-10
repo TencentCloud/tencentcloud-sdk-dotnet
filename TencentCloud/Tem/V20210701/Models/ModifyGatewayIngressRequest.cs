@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyGatewayIngressRequest : AbstractModel
+    public class ModifyGatewayIngressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境 ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 网关名称
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
         /// 网关类型，如 clb
         /// </summary>
-        [JsonProperty("GatewayType")]
+        [Newtonsoft.Json.JsonProperty("GatewayType")]
         public string GatewayType{ get; set; }
 
         /// <summary>
         /// 转发配置名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// rules 配置
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public IngressRule[] Rules{ get; set; }
 
         /// <summary>
         /// 是否混合 https，默认 false，可选值 true 代表有 https 协议监听
         /// </summary>
-        [JsonProperty("Mixed")]
+        [Newtonsoft.Json.JsonProperty("Mixed")]
         public bool? Mixed{ get; set; }
 
         /// <summary>
         /// tls 配置
         /// </summary>
-        [JsonProperty("Tls")]
+        [Newtonsoft.Json.JsonProperty("Tls")]
         public IngressTls[] Tls{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Tem.V20210701.Models
         /// - AUTO（自动重定向http到https）
         /// - NONE（不使用重定向）
         /// </summary>
-        [JsonProperty("RewriteType")]
+        [Newtonsoft.Json.JsonProperty("RewriteType")]
         public string RewriteType{ get; set; }
 
 

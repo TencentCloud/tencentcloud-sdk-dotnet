@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Api.V20201106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -71,67 +69,67 @@ namespace TencentCloud.Api.V20201106.Models
         /// <li> ap-nanjing-1 </li>
         /// <li> ap-nanjing-2 </li>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 可用区描述，例如，广州三区
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 可用区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 可用区状态，包含AVAILABLE和UNAVAILABLE。AVAILABLE代表可用，UNAVAILABLE代表不可用。
         /// </summary>
-        [JsonProperty("ZoneState")]
+        [Newtonsoft.Json.JsonProperty("ZoneState")]
         public string ZoneState{ get; set; }
 
         /// <summary>
         /// 父级zone
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentZone")]
+        [Newtonsoft.Json.JsonProperty("ParentZone")]
         public string ParentZone{ get; set; }
 
         /// <summary>
         /// 父级可用区ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentZoneId")]
+        [Newtonsoft.Json.JsonProperty("ParentZoneId")]
         public string ParentZoneId{ get; set; }
 
         /// <summary>
         /// 父级可用区描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentZoneName")]
+        [Newtonsoft.Json.JsonProperty("ParentZoneName")]
         public string ParentZoneName{ get; set; }
 
         /// <summary>
         /// zone类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneType")]
+        [Newtonsoft.Json.JsonProperty("ZoneType")]
         public string ZoneType{ get; set; }
 
         /// <summary>
         /// 控制台类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MachineRoomTypeMC")]
+        [Newtonsoft.Json.JsonProperty("MachineRoomTypeMC")]
         public string MachineRoomTypeMC{ get; set; }
 
         /// <summary>
         /// 和ZoneId一样，适用于控制台调用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneIdMC")]
+        [Newtonsoft.Json.JsonProperty("ZoneIdMC")]
         public string ZoneIdMC{ get; set; }
 
 

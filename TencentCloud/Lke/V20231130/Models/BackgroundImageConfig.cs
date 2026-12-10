@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackgroundImageConfig : AbstractModel
+    public class BackgroundImageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 横图(pc)
         /// </summary>
-        [JsonProperty("LandscapeImageUrl")]
+        [Newtonsoft.Json.JsonProperty("LandscapeImageUrl")]
         public string LandscapeImageUrl{ get; set; }
 
         /// <summary>
         /// 原始图
         /// </summary>
-        [JsonProperty("OriginalImageUrl")]
+        [Newtonsoft.Json.JsonProperty("OriginalImageUrl")]
         public string OriginalImageUrl{ get; set; }
 
         /// <summary>
         /// 长图(手机)
         /// </summary>
-        [JsonProperty("PortraitImageUrl")]
+        [Newtonsoft.Json.JsonProperty("PortraitImageUrl")]
         public string PortraitImageUrl{ get; set; }
 
         /// <summary>
         /// 主题色
         /// </summary>
-        [JsonProperty("ThemeColor")]
+        [Newtonsoft.Json.JsonProperty("ThemeColor")]
         public string ThemeColor{ get; set; }
 
         /// <summary>
         /// 亮度值
         /// </summary>
-        [JsonProperty("Brightness")]
+        [Newtonsoft.Json.JsonProperty("Brightness")]
         public long? Brightness{ get; set; }
 
 

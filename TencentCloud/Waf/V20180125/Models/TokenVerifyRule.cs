@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenVerifyRule : AbstractModel
+    public class TokenVerifyRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// JWS、JWE专用校验规则
         /// </summary>
-        [JsonProperty("JWTRule")]
+        [Newtonsoft.Json.JsonProperty("JWTRule")]
         public JWTConfig JWTRule{ get; set; }
 
         /// <summary>
         /// 其他会话有效性校验方式(contains、length、regex)的校验规则
         /// </summary>
-        [JsonProperty("GeneralRule")]
+        [Newtonsoft.Json.JsonProperty("GeneralRule")]
         public TokenRuleEntry GeneralRule{ get; set; }
 
 

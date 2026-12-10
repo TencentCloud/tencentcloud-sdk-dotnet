@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Resource : AbstractModel
+    public class Resource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID，调用[DescribeResources](https://console.cloud.tencent.com/tsf/privilege-program-create?rid=1)接口，查看接口返回的ResourceId
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源编码，枚举值描述【cluster（集群）、namespace（命名空间）、config（应用配置）】
         /// </summary>
-        [JsonProperty("ResourceCode")]
+        [Newtonsoft.Json.JsonProperty("ResourceCode")]
         public string ResourceCode{ get; set; }
 
         /// <summary>
         /// 资源名称
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源所属产品编码，枚举值描述【tsf】
         /// </summary>
-        [JsonProperty("ServiceCode")]
+        [Newtonsoft.Json.JsonProperty("ServiceCode")]
         public string ServiceCode{ get; set; }
 
         /// <summary>
         /// 选取资源使用的Action，枚举值描述【DescribeSimpleCluster（查询简单集群列表）、DescribeTaskRecords（查询任务列表）】
         /// </summary>
-        [JsonProperty("ResourceAction")]
+        [Newtonsoft.Json.JsonProperty("ResourceAction")]
         public string ResourceAction{ get; set; }
 
         /// <summary>
         /// 资源数据查询的ID字段名，调用[DescribeResources](https://console.cloud.tencent.com/tsf/privilege-program-create?rid=1)接口，查看接口返回的IdField
         /// </summary>
-        [JsonProperty("IdField")]
+        [Newtonsoft.Json.JsonProperty("IdField")]
         public string IdField{ get; set; }
 
         /// <summary>
         /// 资源数据查询的名称字段名
         /// </summary>
-        [JsonProperty("NameField")]
+        [Newtonsoft.Json.JsonProperty("NameField")]
         public string NameField{ get; set; }
 
         /// <summary>
         /// 资源数据查询的ID过滤字段名
         /// </summary>
-        [JsonProperty("SelectIdsField")]
+        [Newtonsoft.Json.JsonProperty("SelectIdsField")]
         public string SelectIdsField{ get; set; }
 
         /// <summary>
         /// 创建时间，时间戳格式【Long】
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public long? CreationTime{ get; set; }
 
         /// <summary>
         /// 最后更新时间，时间戳格式【Long】
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public long? LastUpdateTime{ get; set; }
 
         /// <summary>
         /// 删除标识
         /// </summary>
-        [JsonProperty("DeleteFlag")]
+        [Newtonsoft.Json.JsonProperty("DeleteFlag")]
         public bool? DeleteFlag{ get; set; }
 
         /// <summary>
         /// 资源描述
         /// </summary>
-        [JsonProperty("ResourceDesc")]
+        [Newtonsoft.Json.JsonProperty("ResourceDesc")]
         public string ResourceDesc{ get; set; }
 
         /// <summary>
         /// 是否可以选择全部
         /// </summary>
-        [JsonProperty("CanSelectAll")]
+        [Newtonsoft.Json.JsonProperty("CanSelectAll")]
         public bool? CanSelectAll{ get; set; }
 
         /// <summary>
         /// 资源数据查询的模糊查询字段名
         /// </summary>
-        [JsonProperty("SearchWordField")]
+        [Newtonsoft.Json.JsonProperty("SearchWordField")]
         public string SearchWordField{ get; set; }
 
         /// <summary>
         /// 排序，枚举值描述【10、20、77】
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

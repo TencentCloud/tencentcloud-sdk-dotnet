@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceRelationRes : AbstractModel
+    public class SpaceRelationRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间层级关系
         /// </summary>
-        [JsonProperty("SpaceRelation")]
+        [Newtonsoft.Json.JsonProperty("SpaceRelation")]
         public SpaceRelation SpaceRelation{ get; set; }
 
 

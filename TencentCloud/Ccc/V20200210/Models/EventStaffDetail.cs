@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventStaffDetail : AbstractModel
+    public class EventStaffDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 座席数据
         /// </summary>
-        [JsonProperty("Staffs")]
+        [Newtonsoft.Json.JsonProperty("Staffs")]
         public EventStaffElement[] Staffs{ get; set; }
 
 

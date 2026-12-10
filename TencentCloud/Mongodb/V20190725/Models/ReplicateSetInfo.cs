@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplicateSetInfo : AbstractModel
+    public class ReplicateSetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节点属性</p>
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public NodeProperty[] Nodes{ get; set; }
 
 

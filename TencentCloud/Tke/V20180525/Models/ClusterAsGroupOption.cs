@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterAsGroupOption : AbstractModel
+    public class ClusterAsGroupOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启缩容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsScaleDownEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsScaleDownEnabled")]
         public bool? IsScaleDownEnabled{ get; set; }
 
         /// <summary>
         /// 多伸缩组情况下扩容选择算法(random 随机选择，most-pods 最多类型的Pod least-waste 最少的资源浪费，默认为random)
         /// </summary>
-        [JsonProperty("Expander")]
+        [Newtonsoft.Json.JsonProperty("Expander")]
         public string Expander{ get; set; }
 
         /// <summary>
         /// 最大并发缩容数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxEmptyBulkDelete")]
+        [Newtonsoft.Json.JsonProperty("MaxEmptyBulkDelete")]
         public long? MaxEmptyBulkDelete{ get; set; }
 
         /// <summary>
         /// 集群扩容后多少分钟开始判断缩容（默认为10分钟）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScaleDownDelay")]
+        [Newtonsoft.Json.JsonProperty("ScaleDownDelay")]
         public long? ScaleDownDelay{ get; set; }
 
         /// <summary>
         /// 节点连续空闲多少分钟后被缩容（默认为 10分钟）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScaleDownUnneededTime")]
+        [Newtonsoft.Json.JsonProperty("ScaleDownUnneededTime")]
         public long? ScaleDownUnneededTime{ get; set; }
 
         /// <summary>
         /// 节点资源使用量低于多少(百分比)时认为空闲(默认: 50(百分比))
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScaleDownUtilizationThreshold")]
+        [Newtonsoft.Json.JsonProperty("ScaleDownUtilizationThreshold")]
         public long? ScaleDownUtilizationThreshold{ get; set; }
 
         /// <summary>
         /// 含有本地存储Pod的节点是否不缩容(默认： true)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SkipNodesWithLocalStorage")]
+        [Newtonsoft.Json.JsonProperty("SkipNodesWithLocalStorage")]
         public bool? SkipNodesWithLocalStorage{ get; set; }
 
         /// <summary>
         /// 含有kube-system namespace下非DaemonSet管理的Pod的节点是否不缩容 (默认： true)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SkipNodesWithSystemPods")]
+        [Newtonsoft.Json.JsonProperty("SkipNodesWithSystemPods")]
         public bool? SkipNodesWithSystemPods{ get; set; }
 
         /// <summary>
         /// 计算资源使用量时是否默认忽略DaemonSet的实例(默认值: False，不忽略)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IgnoreDaemonSetsUtilization")]
+        [Newtonsoft.Json.JsonProperty("IgnoreDaemonSetsUtilization")]
         public bool? IgnoreDaemonSetsUtilization{ get; set; }
 
         /// <summary>
         /// CA做健康性判断的个数，默认3，即超过OkTotalUnreadyCount个数后，CA会进行健康性判断。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OkTotalUnreadyCount")]
+        [Newtonsoft.Json.JsonProperty("OkTotalUnreadyCount")]
         public long? OkTotalUnreadyCount{ get; set; }
 
         /// <summary>
         /// 未就绪节点的最大百分比，此后CA会停止操作
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxTotalUnreadyPercentage")]
+        [Newtonsoft.Json.JsonProperty("MaxTotalUnreadyPercentage")]
         public long? MaxTotalUnreadyPercentage{ get; set; }
 
         /// <summary>
         /// 表示未准备就绪的节点在有资格进行缩减之前应该停留多少分钟
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScaleDownUnreadyTime")]
+        [Newtonsoft.Json.JsonProperty("ScaleDownUnreadyTime")]
         public long? ScaleDownUnreadyTime{ get; set; }
 
         /// <summary>
         /// CA删除未在Kubernetes中注册的节点之前等待的分钟数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnregisteredNodeRemovalTime")]
+        [Newtonsoft.Json.JsonProperty("UnregisteredNodeRemovalTime")]
         public long? UnregisteredNodeRemovalTime{ get; set; }
 
 

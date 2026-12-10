@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubnetCreateInputInfo : AbstractModel
+    public class SubnetCreateInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网名称，可任意命名，但不得超过60个字符
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 子网网段，子网网段必须在VPC网段内，相同VPC内子网网段不能重叠
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 是否开启子网分布式网关，默认传1，传0为关闭子网分布式网关。关闭分布式网关子网用于云服务器化子网，此子网中只能有一台物理机，同时此物理机及其上子机只能在此子网中
         /// </summary>
-        [JsonProperty("DistributedFlag")]
+        [Newtonsoft.Json.JsonProperty("DistributedFlag")]
         public ulong? DistributedFlag{ get; set; }
 
         /// <summary>
         /// 是否开启dhcp relay ，关闭为0，开启为1。默认为0
         /// </summary>
-        [JsonProperty("DhcpEnable")]
+        [Newtonsoft.Json.JsonProperty("DhcpEnable")]
         public ulong? DhcpEnable{ get; set; }
 
         /// <summary>
         /// DHCP SERVER 的IP地址数组。IP地址为相同VPC的子网内分配的IP
         /// </summary>
-        [JsonProperty("DhcpServerIp")]
+        [Newtonsoft.Json.JsonProperty("DhcpServerIp")]
         public string[] DhcpServerIp{ get; set; }
 
         /// <summary>
         /// 预留的IP个数。从该子网的最大可分配IP倒序分配N个IP 用于DHCP 动态分配使用的地址段
         /// </summary>
-        [JsonProperty("IpReserve")]
+        [Newtonsoft.Json.JsonProperty("IpReserve")]
         public ulong? IpReserve{ get; set; }
 
         /// <summary>
         /// 子网绑定的vlanId。VlanId取值范围为2000-2999。创建物理机子网，VlanId默认为5; 创建docker子网或者虚拟子网，VlanId默认会分配2000--2999未使用的数值。
         /// </summary>
-        [JsonProperty("VlanId")]
+        [Newtonsoft.Json.JsonProperty("VlanId")]
         public ulong? VlanId{ get; set; }
 
         /// <summary>
         /// 黑石子网的可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 是否25G子网，1为是，0为否。
         /// </summary>
-        [JsonProperty("IsSmartNic")]
+        [Newtonsoft.Json.JsonProperty("IsSmartNic")]
         public ulong? IsSmartNic{ get; set; }
 
 

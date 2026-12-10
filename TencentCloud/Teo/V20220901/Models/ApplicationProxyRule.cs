@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationProxyRule : AbstractModel
+    public class ApplicationProxyRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>TCP：TCP协议；</li>
         /// <li>UDP：UDP协议。</li>
         /// </summary>
-        [JsonProperty("Proto")]
+        [Newtonsoft.Json.JsonProperty("Proto")]
         public string Proto{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>端口段，如：81-82。表示81，82两个端口。</li>
         /// 注意：一条规则最多可填写20个端口。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string[] Port{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>loadbalancer：负载均衡；</li>
         /// <li>origins：源站组。</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>当 OriginType 为 loadbalancer 时，表示一个负载均衡，如`["lb-3pbiw4d9iqz0"]`；</li>
         /// <li>当 OriginType 为 origins 时，要求有且仅有一个元素，表示源站组ID，如`["origin-537f5b41-162a-11ed-abaa-525400c5da15"]`。</li>
         /// </summary>
-        [JsonProperty("OriginValue")]
+        [Newtonsoft.Json.JsonProperty("OriginValue")]
         public string[] OriginValue{ get; set; }
 
         /// <summary>
         /// 规则ID。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>stopping：停用中；</li>
         /// <li>fail：部署失败/停用失败。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>PPV2：Proxy Protocol传递，协议版本V2；</li>
         /// <li>OFF：不传递。</li>默认值：OFF。
         /// </summary>
-        [JsonProperty("ForwardClientIp")]
+        [Newtonsoft.Json.JsonProperty("ForwardClientIp")]
         public string ForwardClientIp{ get; set; }
 
         /// <summary>
@@ -91,13 +89,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true：开启；</li>
         /// <li>false：关闭。</li>默认值：false。
         /// </summary>
-        [JsonProperty("SessionPersist")]
+        [Newtonsoft.Json.JsonProperty("SessionPersist")]
         public bool? SessionPersist{ get; set; }
 
         /// <summary>
         /// 会话保持的时间，单位为秒，只有当SessionPersist为true时，该值才会生效。
         /// </summary>
-        [JsonProperty("SessionPersistTime")]
+        [Newtonsoft.Json.JsonProperty("SessionPersistTime")]
         public ulong? SessionPersistTime{ get; set; }
 
         /// <summary>
@@ -105,13 +103,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>单端口，如：80。</li>
         /// <li>端口段：81-82，表示81，82两个端口。</li>
         /// </summary>
-        [JsonProperty("OriginPort")]
+        [Newtonsoft.Json.JsonProperty("OriginPort")]
         public string OriginPort{ get; set; }
 
         /// <summary>
         /// 规则标签。
         /// </summary>
-        [JsonProperty("RuleTag")]
+        [Newtonsoft.Json.JsonProperty("RuleTag")]
         public string RuleTag{ get; set; }
 
 

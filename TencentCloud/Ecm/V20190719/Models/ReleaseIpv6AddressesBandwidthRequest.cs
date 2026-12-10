@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseIpv6AddressesBandwidthRequest : AbstractModel
+    public class ReleaseIpv6AddressesBandwidthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM 地域。
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// IPV6地址。Ipv6Addresses和Ipv6AddressIds必须且只能传一个。
         /// </summary>
-        [JsonProperty("Ipv6Addresses")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Addresses")]
         public string[] Ipv6Addresses{ get; set; }
 
         /// <summary>
         /// IPV6地址对应的唯一ID，形如eip-xxxxxxxx。Ipv6Addresses和Ipv6AddressIds必须且只能传一个。
         /// </summary>
-        [JsonProperty("Ipv6AddressIds")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressIds")]
         public string[] Ipv6AddressIds{ get; set; }
 
 

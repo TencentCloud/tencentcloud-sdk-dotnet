@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationRequest : AbstractModel
+    public class DescribeOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>国际站：en，国内站：zh</p>
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
         /// <summary>
         /// <p>可信服务产品简称。查询是否该可信服务管理员时必须指定</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

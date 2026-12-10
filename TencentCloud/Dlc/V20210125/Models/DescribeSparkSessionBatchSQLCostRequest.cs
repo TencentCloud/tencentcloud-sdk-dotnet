@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSparkSessionBatchSQLCostRequest : AbstractModel
+    public class DescribeSparkSessionBatchSQLCostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SparkSQL唯一标识
         /// </summary>
-        [JsonProperty("BatchIds")]
+        [Newtonsoft.Json.JsonProperty("BatchIds")]
         public string[] BatchIds{ get; set; }
 
 

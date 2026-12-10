@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySubscribeConsumeTimeRequest : AbstractModel
+    public class ModifySubscribeConsumeTimeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据订阅实例的ID
         /// </summary>
-        [JsonProperty("SubscribeId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeId")]
         public string SubscribeId{ get; set; }
 
         /// <summary>
         /// 消费时间起点，也即是指定订阅数据的时间起点，时间格式如：Y-m-d h:m:s，取值范围为过去24小时之内
         /// </summary>
-        [JsonProperty("ConsumeStartTime")]
+        [Newtonsoft.Json.JsonProperty("ConsumeStartTime")]
         public string ConsumeStartTime{ get; set; }
 
 

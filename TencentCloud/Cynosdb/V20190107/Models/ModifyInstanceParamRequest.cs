@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceParamRequest : AbstractModel
+    public class ModifyInstanceParamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>集群参数列表，例如 [{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;auto_increment_increment&quot;}]</p>
         /// </summary>
-        [JsonProperty("ClusterParamList")]
+        [Newtonsoft.Json.JsonProperty("ClusterParamList")]
         public ModifyParamItem[] ClusterParamList{ get; set; }
 
         /// <summary>
         /// <p>实例参数列表，例如[{           &quot;CurrentValue&quot;:&quot;2&quot;,        &quot;ParamName&quot;:&quot;innodb_stats_transient_sample_pages&quot;}]</p>
         /// </summary>
-        [JsonProperty("InstanceParamList")]
+        [Newtonsoft.Json.JsonProperty("InstanceParamList")]
         public ModifyParamItem[] InstanceParamList{ get; set; }
 
         /// <summary>
         /// <p>yes：在运维时间窗内修改，no：立即执行（默认值）</p>
         /// </summary>
-        [JsonProperty("IsInMaintainPeriod")]
+        [Newtonsoft.Json.JsonProperty("IsInMaintainPeriod")]
         public string IsInMaintainPeriod{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetInstanceBlueprint : AbstractModel
+    public class ResetInstanceBlueprint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像详细信息
         /// </summary>
-        [JsonProperty("BlueprintInfo")]
+        [Newtonsoft.Json.JsonProperty("BlueprintInfo")]
         public Blueprint BlueprintInfo{ get; set; }
 
         /// <summary>
@@ -36,13 +34,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// true（允许）
         /// false（不允许）
         /// </summary>
-        [JsonProperty("IsResettable")]
+        [Newtonsoft.Json.JsonProperty("IsResettable")]
         public bool? IsResettable{ get; set; }
 
         /// <summary>
         /// 不可重置信息.当镜像可重置时为""
         /// </summary>
-        [JsonProperty("NonResettableMessage")]
+        [Newtonsoft.Json.JsonProperty("NonResettableMessage")]
         public string NonResettableMessage{ get; set; }
 
 

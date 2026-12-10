@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupEncryptionStatusRequest : AbstractModel
+    public class ModifyBackupEncryptionStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，格式如：cdb-XXXX。与云数据库控制台页面中显示的实例 ID 相同。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 设置实例新增的自动物理备份文件默认加密状态。可选值为 on或者off。
         /// </summary>
-        [JsonProperty("EncryptionStatus")]
+        [Newtonsoft.Json.JsonProperty("EncryptionStatus")]
         public string EncryptionStatus{ get; set; }
 
         /// <summary>
         /// 设置实例新增的自动日志备份文件默认加密状态。可选值为 on或者off。
         /// </summary>
-        [JsonProperty("BinlogEncryptionStatus")]
+        [Newtonsoft.Json.JsonProperty("BinlogEncryptionStatus")]
         public string BinlogEncryptionStatus{ get; set; }
 
 

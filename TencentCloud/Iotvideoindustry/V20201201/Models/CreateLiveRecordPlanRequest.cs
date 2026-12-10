@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveRecordPlanRequest : AbstractModel
+    public class CreateLiveRecordPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制计划名
         /// </summary>
-        [JsonProperty("PlanName")]
+        [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
         /// 计划类型 1：固定直播 2：移动直播
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public long? PlanType{ get; set; }
 
         /// <summary>
         /// 时间模板ID,固定直播时为必填
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 录制文件存储时长，单位天，默认30天
         /// </summary>
-        [JsonProperty("RecordStorageTime")]
+        [Newtonsoft.Json.JsonProperty("RecordStorageTime")]
         public long? RecordStorageTime{ get; set; }
 
         /// <summary>
         /// 绑定的直播频道ID列表
         /// </summary>
-        [JsonProperty("LiveChannelIds")]
+        [Newtonsoft.Json.JsonProperty("LiveChannelIds")]
         public string[] LiveChannelIds{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVTagGroupInfo : AbstractModel
+    public class KTVTagGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组 Id。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 分组名。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 标签列表。
         /// </summary>
-        [JsonProperty("TagInfoSet")]
+        [Newtonsoft.Json.JsonProperty("TagInfoSet")]
         public KTVTagInfo[] TagInfoSet{ get; set; }
 
 

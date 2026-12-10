@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogicBackupConfigInfo : AbstractModel
+    public class LogicBackupConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启自动逻辑备份</p>
         /// </summary>
-        [JsonProperty("LogicBackupEnable")]
+        [Newtonsoft.Json.JsonProperty("LogicBackupEnable")]
         public string LogicBackupEnable{ get; set; }
 
         /// <summary>
         /// <p>自动逻辑备份开始时间</p>
         /// </summary>
-        [JsonProperty("LogicBackupTimeBeg")]
+        [Newtonsoft.Json.JsonProperty("LogicBackupTimeBeg")]
         public ulong? LogicBackupTimeBeg{ get; set; }
 
         /// <summary>
         /// <p>自动逻辑备份结束时间</p>
         /// </summary>
-        [JsonProperty("LogicBackupTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("LogicBackupTimeEnd")]
         public ulong? LogicBackupTimeEnd{ get; set; }
 
         /// <summary>
         /// <p>自动逻辑备份保留时间<br>单位：秒</p>
         /// </summary>
-        [JsonProperty("LogicReserveDuration")]
+        [Newtonsoft.Json.JsonProperty("LogicReserveDuration")]
         public ulong? LogicReserveDuration{ get; set; }
 
         /// <summary>
         /// <p>是否开启跨地域逻辑备份<br>可选值：ON/OFF</p>
         /// </summary>
-        [JsonProperty("LogicCrossRegionsEnable")]
+        [Newtonsoft.Json.JsonProperty("LogicCrossRegionsEnable")]
         public string LogicCrossRegionsEnable{ get; set; }
 
         /// <summary>
         /// <p>逻辑备份所跨地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogicCrossRegions")]
+        [Newtonsoft.Json.JsonProperty("LogicCrossRegions")]
         public string[] LogicCrossRegions{ get; set; }
 
         /// <summary>
         /// <p>备份投递关系</p>
         /// </summary>
-        [JsonProperty("AutoCopyVaults")]
+        [Newtonsoft.Json.JsonProperty("AutoCopyVaults")]
         public CreateBackupVaultItem[] AutoCopyVaults{ get; set; }
 
         /// <summary>
         /// <p>天</p><p>单位：跨地域逻辑备份保留时间</p>
         /// </summary>
-        [JsonProperty("LogicCrossRegionSaveDays")]
+        [Newtonsoft.Json.JsonProperty("LogicCrossRegionSaveDays")]
         public long? LogicCrossRegionSaveDays{ get; set; }
 
 

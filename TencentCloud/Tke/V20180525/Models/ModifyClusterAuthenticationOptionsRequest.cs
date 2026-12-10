@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterAuthenticationOptionsRequest : AbstractModel
+    public class ModifyClusterAuthenticationOptionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// ServiceAccount认证配置
         /// </summary>
-        [JsonProperty("ServiceAccounts")]
+        [Newtonsoft.Json.JsonProperty("ServiceAccounts")]
         public ServiceAccountAuthenticationOptions ServiceAccounts{ get; set; }
 
         /// <summary>
         /// OIDC认证配置
         /// </summary>
-        [JsonProperty("OIDCConfig")]
+        [Newtonsoft.Json.JsonProperty("OIDCConfig")]
         public OIDCConfigAuthenticationOptions OIDCConfig{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListenerCcThresholdConfig : AbstractModel
+    public class ListenerCcThresholdConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 协议（可取值https）
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 开关状态（0：关闭，1：开启）
         /// </summary>
-        [JsonProperty("CCEnable")]
+        [Newtonsoft.Json.JsonProperty("CCEnable")]
         public long? CCEnable{ get; set; }
 
         /// <summary>
         /// cc防护阈值
         /// </summary>
-        [JsonProperty("CCThreshold")]
+        [Newtonsoft.Json.JsonProperty("CCThreshold")]
         public long? CCThreshold{ get; set; }
 
 

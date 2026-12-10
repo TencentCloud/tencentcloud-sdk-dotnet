@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckFaceIdentifyRequest : AbstractModel
+    public class CheckFaceIdentifyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息; 必选
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 人脸核身渠道; 必选; WEIXINAPP:腾讯电子签小程序,FACEID:腾讯电子签慧眼,None:白名单中的客户直接通过
         /// </summary>
-        [JsonProperty("VerifyChannel")]
+        [Newtonsoft.Json.JsonProperty("VerifyChannel")]
         public string VerifyChannel{ get; set; }
 
         /// <summary>
         /// 核身订单号; 必选; 对于WEIXINAPP,直接取响应的{VerifyResult};对于FACEID,使用{WbAppId}:{OrderNo}拼接
         /// </summary>
-        [JsonProperty("VerifyResult")]
+        [Newtonsoft.Json.JsonProperty("VerifyResult")]
         public string VerifyResult{ get; set; }
 
         /// <summary>
         /// 要对比的姓名; 可选; 未填写时对比caller.OperatorId的实名信息
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 要对比的身份证号码; 可选; 未填写时对比caller.OperatorId的实名信息
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
         /// 是否取认证时的照片
         /// </summary>
-        [JsonProperty("GetPhoto")]
+        [Newtonsoft.Json.JsonProperty("GetPhoto")]
         public bool? GetPhoto{ get; set; }
 
 

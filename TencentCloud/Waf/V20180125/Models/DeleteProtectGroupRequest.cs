@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteProtectGroupRequest : AbstractModel
+    public class DeleteProtectGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防护对象组ID列表，支持批量删除
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public ulong?[] GroupIds{ get; set; }
 
 

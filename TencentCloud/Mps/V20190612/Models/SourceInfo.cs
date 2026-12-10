@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceInfo : AbstractModel
+    public class SourceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// source类型，区分直播Live和点播Vod。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 源配置。
         /// </summary>
-        [JsonProperty("PackageConf")]
+        [Newtonsoft.Json.JsonProperty("PackageConf")]
         public SourcePackageConf[] PackageConf{ get; set; }
 
         /// <summary>
         /// ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 创建时间戳。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间戳。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// Region。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 源标签
         /// </summary>
-        [JsonProperty("SourceTags")]
+        [Newtonsoft.Json.JsonProperty("SourceTags")]
         public SourceTag[] SourceTags{ get; set; }
 
 

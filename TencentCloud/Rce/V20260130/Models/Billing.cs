@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Billing : AbstractModel
+    public class Billing : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>账单地址</p>
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public Address Address{ get; set; }
 
         /// <summary>
         /// <p>账单联系电话</p><p>参数格式：符合E.164标准的带“+”、地区编码和号码的格式</p>
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// <p>账单邮箱</p>
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// <p>账单接收人姓名</p>
         /// </summary>
-        [JsonProperty("Recipient")]
+        [Newtonsoft.Json.JsonProperty("Recipient")]
         public string Recipient{ get; set; }
 
 

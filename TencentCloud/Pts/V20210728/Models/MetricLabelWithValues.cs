@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricLabelWithValues : AbstractModel
+    public class MetricLabelWithValues : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// metric 名字
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// label及values 数组
         /// </summary>
-        [JsonProperty("LabelValuesSet")]
+        [Newtonsoft.Json.JsonProperty("LabelValuesSet")]
         public LabelWithValues[] LabelValuesSet{ get; set; }
 
 

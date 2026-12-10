@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPCookieInfo : AbstractModel
+    public class HTTPCookieInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Cookie的键，长度1~64个字符，支持字母、数字、下划线。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// Cookie的值，长度1~128个字符，支持可打印字符。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

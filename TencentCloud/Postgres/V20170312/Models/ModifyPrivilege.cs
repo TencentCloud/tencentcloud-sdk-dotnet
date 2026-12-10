@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPrivilege : AbstractModel
+    public class ModifyPrivilege : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>要修改的数据库对象及权限列表</p>
         /// </summary>
-        [JsonProperty("DatabasePrivilege")]
+        [Newtonsoft.Json.JsonProperty("DatabasePrivilege")]
         public DatabasePrivilege DatabasePrivilege{ get; set; }
 
         /// <summary>
         /// <p>修改的方式，当前仅支持grantObject、revokeObject、alterRole、grantRole、revoke，当前仅支持grantObject、revokeObject、alterRole、grantRole、revokeRole。gRole。grantObject代表授权、revokeObject代表收回权、alterRole代表修改账号类型、grantRole代表加入对应角色、revokeRole 代表移出对应角色。</p>
         /// </summary>
-        [JsonProperty("ModifyType")]
+        [Newtonsoft.Json.JsonProperty("ModifyType")]
         public string ModifyType{ get; set; }
 
         /// <summary>
         /// <p>当ModifyType为revokeObject才需要此参数，参数为true时，撤销权限会级联撤销。默认为false。</p>
         /// </summary>
-        [JsonProperty("IsCascade")]
+        [Newtonsoft.Json.JsonProperty("IsCascade")]
         public bool? IsCascade{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElementTranslate : AbstractModel
+    public class ElementTranslate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// X方向偏移量
         /// </summary>
-        [JsonProperty("X")]
+        [Newtonsoft.Json.JsonProperty("X")]
         public float? X{ get; set; }
 
         /// <summary>
         /// Y方向偏移量
         /// </summary>
-        [JsonProperty("Y")]
+        [Newtonsoft.Json.JsonProperty("Y")]
         public float? Y{ get; set; }
 
         /// <summary>
         /// Z方向偏移量
         /// </summary>
-        [JsonProperty("Z")]
+        [Newtonsoft.Json.JsonProperty("Z")]
         public float? Z{ get; set; }
 
 

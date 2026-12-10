@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceParamTplRequest : AbstractModel
+    public class ModifyDBInstanceParamTplRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待修改的参数模板 ID。请通过接口 [DescribeDBInstanceParamTpl](https://cloud.tencent.com/document/product/240/109155) 获取模板 ID。
         /// </summary>
-        [JsonProperty("TplId")]
+        [Newtonsoft.Json.JsonProperty("TplId")]
         public string TplId{ get; set; }
 
         /// <summary>
         /// 待修改参数模板名称，为空时，保持原有名称。
         /// </summary>
-        [JsonProperty("TplName")]
+        [Newtonsoft.Json.JsonProperty("TplName")]
         public string TplName{ get; set; }
 
         /// <summary>
         /// 待修改参数模板描述，为空时，保持原有描述。
         /// </summary>
-        [JsonProperty("TplDesc")]
+        [Newtonsoft.Json.JsonProperty("TplDesc")]
         public string TplDesc{ get; set; }
 
         /// <summary>
         /// 待修改参数名及参数值，为空时，各参数保持原有值，支持单条或批量修改。
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public ParamType[] Params{ get; set; }
 
 

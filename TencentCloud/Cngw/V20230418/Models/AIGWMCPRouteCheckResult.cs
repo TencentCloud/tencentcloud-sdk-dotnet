@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPRouteCheckResult : AbstractModel
+    public class AIGWMCPRouteCheckResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>冲突路由ID</p>
         /// </summary>
-        [JsonProperty("ConflictRouteId")]
+        [Newtonsoft.Json.JsonProperty("ConflictRouteId")]
         public string ConflictRouteId{ get; set; }
 
         /// <summary>
         /// <p>是否冲突</p><p>枚举值：</p><ul><li>true： 冲突</li><li>false： 未冲突</li></ul>
         /// </summary>
-        [JsonProperty("IsConflict")]
+        [Newtonsoft.Json.JsonProperty("IsConflict")]
         public bool? IsConflict{ get; set; }
 
         /// <summary>
         /// <p>冲突原因</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

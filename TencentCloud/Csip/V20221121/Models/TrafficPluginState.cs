@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficPluginState : AbstractModel
+    public class TrafficPluginState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// INSTALLED：已安装
         /// INSTALL_FAIL：安装失败
         /// </summary>
-        [JsonProperty("InstallStatus")]
+        [Newtonsoft.Json.JsonProperty("InstallStatus")]
         public string InstallStatus{ get; set; }
 
         /// <summary>
@@ -46,20 +44,20 @@ namespace TencentCloud.Csip.V20221121.Models
         /// IPTABLE_FAILED：iptables 失败
         /// REDIRECT_FAILED：流量重定向失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 状态文案（由 Status 根据请求语言派生的国际化描述）
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 插件最近活跃时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("ActivityTime")]
+        [Newtonsoft.Json.JsonProperty("ActivityTime")]
         public string ActivityTime{ get; set; }
 
 

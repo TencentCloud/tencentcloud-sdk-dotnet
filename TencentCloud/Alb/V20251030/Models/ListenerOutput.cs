@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListenerOutput : AbstractModel
+    public class ListenerOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启双向认证。</p>
         /// </summary>
-        [JsonProperty("CaEnable")]
+        [Newtonsoft.Json.JsonProperty("CaEnable")]
         public bool? CaEnable{ get; set; }
 
         /// <summary>
         /// <p>监听器实例的创建时间。格式：ISO 8601（例如 2025-01-01T08:30:00+08:00）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>是否启用 Gzip 压缩。</p>
         /// </summary>
-        [JsonProperty("GzipEnabled")]
+        [Newtonsoft.Json.JsonProperty("GzipEnabled")]
         public bool? GzipEnabled{ get; set; }
 
         /// <summary>
         /// <p>是否启用http2。</p>
         /// </summary>
-        [JsonProperty("Http2Enable")]
+        [Newtonsoft.Json.JsonProperty("Http2Enable")]
         public bool? Http2Enable{ get; set; }
 
         /// <summary>
         /// <p>空闲超时时间。</p>
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public ulong? IdleTimeout{ get; set; }
 
         /// <summary>
         /// <p>监听器 ID，格式为 lst- 后接 8 位字母数字。</p>
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// <p>监听器名称。</p>
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// <p>监听器端口。</p>
         /// </summary>
-        [JsonProperty("ListenerPort")]
+        [Newtonsoft.Json.JsonProperty("ListenerPort")]
         public ulong? ListenerPort{ get; set; }
 
         /// <summary>
         /// <p>监听器协议。</p>
         /// </summary>
-        [JsonProperty("ListenerProtocol")]
+        [Newtonsoft.Json.JsonProperty("ListenerProtocol")]
         public string ListenerProtocol{ get; set; }
 
         /// <summary>
         /// <p>监听器状态。取值:=</p><ul><li><strong>Active</strong>: 运行中。</li><li><strong>Provisioning</strong>：创建中。</li><li><strong>Configuring</strong>：变配中。</li><li><strong>ProvisionFailed</strong>：创建失败</li></ul>
         /// </summary>
-        [JsonProperty("ListenerStatus")]
+        [Newtonsoft.Json.JsonProperty("ListenerStatus")]
         public string ListenerStatus{ get; set; }
 
         /// <summary>
         /// <p>监听器实例的最后变更时间。格式：ISO 8601（例如 2025-01-01T08:30:00+08:00）</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>连接请求超时时间。</p>
         /// </summary>
-        [JsonProperty("RequestTimeout")]
+        [Newtonsoft.Json.JsonProperty("RequestTimeout")]
         public ulong? RequestTimeout{ get; set; }
 
         /// <summary>
         /// <p>标签。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// <p>安全策略 ID。</p>
         /// </summary>
-        [JsonProperty("TlsSecurityPolicyId")]
+        [Newtonsoft.Json.JsonProperty("TlsSecurityPolicyId")]
         public string TlsSecurityPolicyId{ get; set; }
 
         /// <summary>
         /// <p>XForwardedFor配置。</p>
         /// </summary>
-        [JsonProperty("XForwardedForConfig")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForConfig")]
         public XForwardedForConfig XForwardedForConfig{ get; set; }
 
 

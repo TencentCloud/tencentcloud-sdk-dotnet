@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecEntryValue : AbstractModel
+    public class SecEntryValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名称。
         /// </summary>
-        [JsonProperty("Metric")]
+        [Newtonsoft.Json.JsonProperty("Metric")]
         public string Metric{ get; set; }
 
         /// <summary>
         /// 时序数据详情。
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public TimingDataItem[] Detail{ get; set; }
 
         /// <summary>
         /// 最大值。
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public long? Max{ get; set; }
 
         /// <summary>
         /// 平均值。
         /// </summary>
-        [JsonProperty("Avg")]
+        [Newtonsoft.Json.JsonProperty("Avg")]
         public float? Avg{ get; set; }
 
         /// <summary>
         /// 数据总和。
         /// </summary>
-        [JsonProperty("Sum")]
+        [Newtonsoft.Json.JsonProperty("Sum")]
         public float? Sum{ get; set; }
 
 

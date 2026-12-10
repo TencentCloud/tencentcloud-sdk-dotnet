@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instances : AbstractModel
+    public class Instances : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户APPID。APPID是与账号ID有唯一对应关系的应用 ID，部分腾讯云产品会使用此 APPID。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 地域ID。<ul><li>1：广州。</li><li>4：上海。</li><li> 5：香港。</li>  <li> 7：上海金融。</li> <li> 8：北京。</li> <li> 9：新加坡。</li> <li> 11：深圳金融。</li> <li> 15：美西（硅谷）。</li> </ul>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
         /// <summary>
         /// 区域 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// 副本数量。
         /// </summary>
-        [JsonProperty("RedisReplicasNum")]
+        [Newtonsoft.Json.JsonProperty("RedisReplicasNum")]
         public ulong? RedisReplicasNum{ get; set; }
 
         /// <summary>
         /// 分片数量。
         /// </summary>
-        [JsonProperty("RedisShardNum")]
+        [Newtonsoft.Json.JsonProperty("RedisShardNum")]
         public long? RedisShardNum{ get; set; }
 
         /// <summary>
         /// 分片内存大小。
         /// </summary>
-        [JsonProperty("RedisShardSize")]
+        [Newtonsoft.Json.JsonProperty("RedisShardSize")]
         public long? RedisShardSize{ get; set; }
 
         /// <summary>
         /// 实例的磁盘大小。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 引擎：社区版Redis、腾讯云CKV。
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// 实例读写权限。<ul><li>rw：可读写。</li><li>r：只读。</li></ul>
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 实例 VIP 地址。
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 该参数存在命名不规范问题，建议用参数IPv6取代。内部参数，用户可忽略。
         /// </summary>
-        [JsonProperty("Vip6")]
+        [Newtonsoft.Json.JsonProperty("Vip6")]
         public string Vip6{ get; set; }
 
         /// <summary>
         /// 内部参数，用户可忽略。
         /// </summary>
-        [JsonProperty("IPv6")]
+        [Newtonsoft.Json.JsonProperty("IPv6")]
         public string IPv6{ get; set; }
 
         /// <summary>
         /// VPC 网络ID，如：75101。
         /// </summary>
-        [JsonProperty("VpcID")]
+        [Newtonsoft.Json.JsonProperty("VpcID")]
         public long? VpcID{ get; set; }
 
         /// <summary>
         /// 实例端口。
         /// </summary>
-        [JsonProperty("VPort")]
+        [Newtonsoft.Json.JsonProperty("VPort")]
         public long? VPort{ get; set; }
 
         /// <summary>
         /// 实例状态。<ul><li>0：待初始化。</li><li>1：流程中。</li><li>2：运行中。</li><li>-2：已隔离。</li><li>-3：待删除。</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 仓库ID。
         /// </summary>
-        [JsonProperty("GrocerySysId")]
+        [Newtonsoft.Json.JsonProperty("GrocerySysId")]
         public long? GrocerySysId{ get; set; }
 
         /// <summary>
@@ -145,19 +143,19 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 15：Redis 6.2内存版（标准架构）。
         /// - 16：Redis 6.2内存版（集群架构）。
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public long? ProductType{ get; set; }
 
         /// <summary>
         /// 实例加入复制组的时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 复制组中实例更新的时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

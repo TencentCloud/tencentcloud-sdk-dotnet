@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModificationProtectionInfo : AbstractModel
+    public class ModificationProtectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启修改保护。开启后，可防止实例被意外修改或删除。</p><ul><li>true：开启修改保护</li><li>false：关闭修改保护</li></ul>
         /// </summary>
-        [JsonProperty("ModificationProtectionEnabled")]
+        [Newtonsoft.Json.JsonProperty("ModificationProtectionEnabled")]
         public bool? ModificationProtectionEnabled{ get; set; }
 
         /// <summary>
         /// <p>1238716123</p>
         /// </summary>
-        [JsonProperty("OperatorUin")]
+        [Newtonsoft.Json.JsonProperty("OperatorUin")]
         public string OperatorUin{ get; set; }
 
         /// <summary>
         /// <p>开启修改保护的原因说明。<br>长度为 1~255 个字符，必须是中文和无害字符串中的字符， 可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。</p>
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

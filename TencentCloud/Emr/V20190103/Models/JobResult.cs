@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobResult : AbstractModel
+    public class JobResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务步骤名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// “TERMINATE_CLUSTER”，终止当前及后续步骤，并销毁集群。
         /// “CANCEL_AND_WAIT”，取消当前步骤并阻塞等待处理。
         /// </summary>
-        [JsonProperty("ActionOnFailure")]
+        [Newtonsoft.Json.JsonProperty("ActionOnFailure")]
         public string ActionOnFailure{ get; set; }
 
         /// <summary>
@@ -46,13 +44,13 @@ namespace TencentCloud.Emr.V20190103.Models
         /// “JobFlowStepStatusFailed”，任务步骤执行失败。
         /// “JobFlowStepStatusSucceed”，任务步骤执行成功。
         /// </summary>
-        [JsonProperty("JobState")]
+        [Newtonsoft.Json.JsonProperty("JobState")]
         public string JobState{ get; set; }
 
         /// <summary>
         /// YARN任务ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
 

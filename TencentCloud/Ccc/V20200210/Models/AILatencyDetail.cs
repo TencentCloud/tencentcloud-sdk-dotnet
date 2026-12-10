@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AILatencyDetail : AbstractModel
+    public class AILatencyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对话ID
         /// </summary>
-        [JsonProperty("RoundId")]
+        [Newtonsoft.Json.JsonProperty("RoundId")]
         public string RoundId{ get; set; }
 
         /// <summary>
         /// asr时延（毫秒）
         /// </summary>
-        [JsonProperty("ASRLatency")]
+        [Newtonsoft.Json.JsonProperty("ASRLatency")]
         public long? ASRLatency{ get; set; }
 
         /// <summary>
         /// tts时延（毫秒）
         /// </summary>
-        [JsonProperty("TTSLatency")]
+        [Newtonsoft.Json.JsonProperty("TTSLatency")]
         public long? TTSLatency{ get; set; }
 
         /// <summary>
         /// llm时延（毫秒）
         /// </summary>
-        [JsonProperty("LLMLatency")]
+        [Newtonsoft.Json.JsonProperty("LLMLatency")]
         public long? LLMLatency{ get; set; }
 
         /// <summary>
         /// llm首token时延(毫秒)
         /// </summary>
-        [JsonProperty("LLMFirstTokenLatency")]
+        [Newtonsoft.Json.JsonProperty("LLMFirstTokenLatency")]
         public long? LLMFirstTokenLatency{ get; set; }
 
         /// <summary>
         /// 端到端时延（毫秒）
         /// </summary>
-        [JsonProperty("ETELatency")]
+        [Newtonsoft.Json.JsonProperty("ETELatency")]
         public long? ETELatency{ get; set; }
 
 

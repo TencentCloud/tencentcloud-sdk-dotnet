@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployGroupInfo : AbstractModel
+    public class DeployGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 置放群组 ID。
         /// </summary>
-        [JsonProperty("DeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupId")]
         public string DeployGroupId{ get; set; }
 
         /// <summary>
         /// 置放群组名称。
         /// </summary>
-        [JsonProperty("DeployGroupName")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupName")]
         public string DeployGroupName{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 置放群组实例配额，表示一个置放群组中可容纳的最大实例数目。
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public long? Quota{ get; set; }
 
         /// <summary>
         /// 置放群组亲和性策略，目前仅支持策略1，即在物理机纬度打散实例的分布。
         /// </summary>
-        [JsonProperty("Affinity")]
+        [Newtonsoft.Json.JsonProperty("Affinity")]
         public string Affinity{ get; set; }
 
         /// <summary>
         /// 置放群组亲和性策略1中，同台物理机上同个置放群组实例的限制个数。
         /// </summary>
-        [JsonProperty("LimitNum")]
+        [Newtonsoft.Json.JsonProperty("LimitNum")]
         public long? LimitNum{ get; set; }
 
         /// <summary>
         /// 置放群组详细信息。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 置放群组物理机型属性。
         /// </summary>
-        [JsonProperty("DevClass")]
+        [Newtonsoft.Json.JsonProperty("DevClass")]
         public string DevClass{ get; set; }
 
 

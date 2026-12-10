@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteModelRoutersRequest : AbstractModel
+    public class DeleteModelRoutersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID列表</p>
         /// </summary>
-        [JsonProperty("ModelRouterIds")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterIds")]
         public string[] ModelRouterIds{ get; set; }
 
 

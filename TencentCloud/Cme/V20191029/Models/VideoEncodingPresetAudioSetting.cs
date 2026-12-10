@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEncodingPresetAudioSetting : AbstractModel
+    public class VideoEncodingPresetAudioSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,14 +28,14 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 默认值：AAC。
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// 音频码率，单位：bps。
         /// 默认值：64K。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public ulong? Bitrate{ get; set; }
 
         /// <summary>
@@ -46,14 +44,14 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>2：双声道。</li> 
         /// 默认值：2。
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public ulong? Channels{ get; set; }
 
         /// <summary>
         /// 音频流的采样率，仅支持 16000； 32000； 44100； 48000。单位：Hz。 
         /// 默认值：16000。
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public ulong? SampleRate{ get; set; }
 
 

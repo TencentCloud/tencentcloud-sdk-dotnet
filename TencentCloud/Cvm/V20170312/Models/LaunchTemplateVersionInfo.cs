@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaunchTemplateVersionInfo : AbstractModel
+    public class LaunchTemplateVersionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例启动模板版本号。
         /// </summary>
-        [JsonProperty("LaunchTemplateVersion")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersion")]
         public ulong? LaunchTemplateVersion{ get; set; }
 
         /// <summary>
         /// 实例启动模板版本数据详情。
         /// </summary>
-        [JsonProperty("LaunchTemplateVersionData")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersionData")]
         public LaunchTemplateVersionData LaunchTemplateVersionData{ get; set; }
 
         /// <summary>
         /// 实例启动模板版本创建时间。
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 实例启动模板ID。
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// 是否为默认启动模板版本。
         /// </summary>
-        [JsonProperty("IsDefaultVersion")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultVersion")]
         public bool? IsDefaultVersion{ get; set; }
 
         /// <summary>
         /// 实例启动模板版本描述信息。
         /// </summary>
-        [JsonProperty("LaunchTemplateVersionDescription")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersionDescription")]
         public string LaunchTemplateVersionDescription{ get; set; }
 
         /// <summary>
         /// 创建者的AppId。
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
 

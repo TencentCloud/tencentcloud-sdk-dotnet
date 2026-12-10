@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunInstancesForNode : AbstractModel
+    public class RunInstancesForNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点角色，取值:MASTER_ETCD, WORKER。MASTER_ETCD只有在创建 INDEPENDENT_CLUSTER 独立集群时需要指定。MASTER_ETCD节点数量为3～7，建议为奇数。MASTER_ETCD节点最小配置为4C8G。
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// CVM创建透传参数，json化字符串格式，详见[CVM创建实例](https://cloud.tencent.com/document/product/213/15730)接口，传入公共参数外的其他参数即可，其中ImageId会替换为TKE集群OS对应的镜像。
         /// </summary>
-        [JsonProperty("RunInstancesPara")]
+        [Newtonsoft.Json.JsonProperty("RunInstancesPara")]
         public string[] RunInstancesPara{ get; set; }
 
         /// <summary>
         /// 节点高级设置，该参数会覆盖集群级别设置的InstanceAdvancedSettings，和上边的RunInstancesPara按照顺序一一对应（当前只对节点自定义参数ExtraArgs生效）。
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettingsOverrides")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettingsOverrides")]
         public InstanceAdvancedSettings[] InstanceAdvancedSettingsOverrides{ get; set; }
 
 

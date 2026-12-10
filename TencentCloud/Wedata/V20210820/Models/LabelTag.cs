@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelTag : AbstractModel
+    public class LabelTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public long? TagId{ get; set; }
 
         /// <summary>
         /// 标签名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 标签描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagDesc")]
+        [Newtonsoft.Json.JsonProperty("TagDesc")]
         public string TagDesc{ get; set; }
 
         /// <summary>
         /// 标签值Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagValueId")]
+        [Newtonsoft.Json.JsonProperty("TagValueId")]
         public long? TagValueId{ get; set; }
 
         /// <summary>
         /// 标签值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
         /// <summary>
         /// 标签是否已删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagIsDeleted")]
+        [Newtonsoft.Json.JsonProperty("TagIsDeleted")]
         public bool? TagIsDeleted{ get; set; }
 
         /// <summary>
         /// 标签值是否已删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagValueIsDeleted")]
+        [Newtonsoft.Json.JsonProperty("TagValueIsDeleted")]
         public bool? TagValueIsDeleted{ get; set; }
 
 

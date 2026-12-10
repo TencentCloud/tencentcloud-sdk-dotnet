@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Span : AbstractModel
+    public class Span : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Trace ID
         /// </summary>
-        [JsonProperty("TraceID")]
+        [Newtonsoft.Json.JsonProperty("TraceID")]
         public string TraceID{ get; set; }
 
         /// <summary>
         /// 日志
         /// </summary>
-        [JsonProperty("Logs")]
+        [Newtonsoft.Json.JsonProperty("Logs")]
         public SpanLog[] Logs{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public SpanTag[] Tags{ get; set; }
 
         /// <summary>
         /// 上报应用服务信息
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public SpanProcess Process{ get; set; }
 
         /// <summary>
         /// 产生时间戳(毫秒)
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// Span 名称
         /// </summary>
-        [JsonProperty("OperationName")]
+        [Newtonsoft.Json.JsonProperty("OperationName")]
         public string OperationName{ get; set; }
 
         /// <summary>
         /// 关联关系
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public SpanReference[] References{ get; set; }
 
         /// <summary>
         /// 产生时间戳(微秒)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 持续耗时(微妙)
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// Span ID
         /// </summary>
-        [JsonProperty("SpanID")]
+        [Newtonsoft.Json.JsonProperty("SpanID")]
         public string SpanID{ get; set; }
 
         /// <summary>
         /// 产生时间戳(毫秒)
         /// </summary>
-        [JsonProperty("StartTimeMillis")]
+        [Newtonsoft.Json.JsonProperty("StartTimeMillis")]
         public long? StartTimeMillis{ get; set; }
 
         /// <summary>
         /// Parent Span ID
         /// </summary>
-        [JsonProperty("ParentSpanID")]
+        [Newtonsoft.Json.JsonProperty("ParentSpanID")]
         public string ParentSpanID{ get; set; }
 
 

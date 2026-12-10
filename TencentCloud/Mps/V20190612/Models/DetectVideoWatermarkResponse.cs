@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectVideoWatermarkResponse : AbstractModel
+    public class DetectVideoWatermarkResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否存在水印的置信度</p><p>取值范围：[0, 100]</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// <p>视频中是否存在水印</p>
         /// </summary>
-        [JsonProperty("HasWatermark")]
+        [Newtonsoft.Json.JsonProperty("HasWatermark")]
         public bool? HasWatermark{ get; set; }
 
         /// <summary>
         /// <p>关于水印的一些描述性说明</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

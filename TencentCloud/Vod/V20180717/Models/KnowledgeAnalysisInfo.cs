@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeAnalysisInfo : AbstractModel
+    public class KnowledgeAnalysisInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>大模型解析模板号</p>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// <p>大模型解析结果</p>
         /// </summary>
-        [JsonProperty("AnalysisResults")]
+        [Newtonsoft.Json.JsonProperty("AnalysisResults")]
         public KnowledgeAnalysisResult[] AnalysisResults{ get; set; }
 
 

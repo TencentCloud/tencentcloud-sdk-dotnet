@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifySitesResponse : AbstractModel
+    public class VerifySitesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 验证成功的根域名数量。
         /// </summary>
-        [JsonProperty("SuccessNumber")]
+        [Newtonsoft.Json.JsonProperty("SuccessNumber")]
         public ulong? SuccessNumber{ get; set; }
 
         /// <summary>
         /// 验证失败的根域名数量。
         /// </summary>
-        [JsonProperty("FailNumber")]
+        [Newtonsoft.Json.JsonProperty("FailNumber")]
         public ulong? FailNumber{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

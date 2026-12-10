@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetInputTemplateFileRequest : AbstractModel
+    public class GetInputTemplateFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>运行参数模板ID</p>
         /// </summary>
-        [JsonProperty("InputTemplateId")]
+        [Newtonsoft.Json.JsonProperty("InputTemplateId")]
         public string InputTemplateId{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>运行应用版本ID</p>
         /// </summary>
-        [JsonProperty("ApplicationVersionId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationVersionId")]
         public string ApplicationVersionId{ get; set; }
 
         /// <summary>
         /// <p>运行应用ID</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
 

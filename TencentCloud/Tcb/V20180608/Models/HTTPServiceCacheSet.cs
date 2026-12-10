@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPServiceCacheSet : AbstractModel
+    public class HTTPServiceCacheSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>HTTPService 缓存配置列表。Rules 按数组顺序为优先级顺序，Rules[n-1] 优先级最高</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public HTTPServiceCacheRule[] Rules{ get; set; }
 
 

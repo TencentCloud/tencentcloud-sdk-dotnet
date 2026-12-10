@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCompliancePolicyItemAffectedAssetListResponse : AbstractModel
+    public class DescribeCompliancePolicyItemAffectedAssetListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回各检测项所影响的资产的列表。
         /// </summary>
-        [JsonProperty("AffectedAssetList")]
+        [Newtonsoft.Json.JsonProperty("AffectedAssetList")]
         public ComplianceAffectedAsset[] AffectedAssetList{ get; set; }
 
         /// <summary>
         /// 检测项影响的资产的总数。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

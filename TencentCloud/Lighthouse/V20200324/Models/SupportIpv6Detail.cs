@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SupportIpv6Detail : AbstractModel
+    public class SupportIpv6Detail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否支持开启IPv6。
         /// </summary>
-        [JsonProperty("IsSupport")]
+        [Newtonsoft.Json.JsonProperty("IsSupport")]
         public bool? IsSupport{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 
         /// BUNDLE_BANDWIDTH_NOT_SUPPORT: 套餐带宽不支持
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 提示信息。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
 

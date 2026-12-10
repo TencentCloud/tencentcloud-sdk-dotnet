@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateChannelRequest : AbstractModel
+    public class CreateChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用业务ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>渠道规格（场景/类型/名称/备注/配置，必填）</p>
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public ChannelSpec Spec{ get; set; }
 
 

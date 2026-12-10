@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteIntentRouterRequest : AbstractModel
+    public class DeleteIntentRouterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>意图路由ID（ir-xxx格式）。</p>
         /// </summary>
-        [JsonProperty("IntentRouterId")]
+        [Newtonsoft.Json.JsonProperty("IntentRouterId")]
         public string IntentRouterId{ get; set; }
 
 

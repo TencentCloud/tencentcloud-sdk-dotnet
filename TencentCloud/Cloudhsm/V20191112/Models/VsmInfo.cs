@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VsmInfo : AbstractModel
+    public class VsmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VSM类型名称
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// VSM类型值
         /// </summary>
-        [JsonProperty("TypeID")]
+        [Newtonsoft.Json.JsonProperty("TypeID")]
         public long? TypeID{ get; set; }
 
 

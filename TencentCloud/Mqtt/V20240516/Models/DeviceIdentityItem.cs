@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceIdentityItem : AbstractModel
+    public class DeviceIdentityItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 设备id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 1:ENABLED-可用2:DISABLE-不可用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 主要签名key，不传则由系统自动生成
         /// </summary>
-        [JsonProperty("PrimaryKey")]
+        [Newtonsoft.Json.JsonProperty("PrimaryKey")]
         public string PrimaryKey{ get; set; }
 
         /// <summary>
         /// 次要签名key，不传则由系统自动生成
         /// </summary>
-        [JsonProperty("SecondaryKey")]
+        [Newtonsoft.Json.JsonProperty("SecondaryKey")]
         public string SecondaryKey{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public long? CreatedTime{ get; set; }
 
         /// <summary>
         /// 传播属性列表
         /// </summary>
-        [JsonProperty("PropagatingProperties")]
+        [Newtonsoft.Json.JsonProperty("PropagatingProperties")]
         public PropagatingProperty[] PropagatingProperties{ get; set; }
 
 

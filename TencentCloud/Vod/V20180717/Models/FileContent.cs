@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileContent : AbstractModel
+    public class FileContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对象键。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 对象最后修改时间，为 ISO8601格式，例如2019-05-24T10:56:40Z。
         /// </summary>
-        [JsonProperty("LastModified")]
+        [Newtonsoft.Json.JsonProperty("LastModified")]
         public string LastModified{ get; set; }
 
         /// <summary>
         /// 对象的实体标签（Entity Tag），是对象被创建时标识对象内容的信息标签，可用于检查对象的内容是否发生变化。
         /// </summary>
-        [JsonProperty("ETag")]
+        [Newtonsoft.Json.JsonProperty("ETag")]
         public string ETag{ get; set; }
 
         /// <summary>
         /// 对象大小，单位为Byte。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 枚举值请参见[存储类型](https://cloud.tencent.com/document/product/436/33417)文档，例如 STANDARD_IA，ARCHIVE。
         /// </summary>
-        [JsonProperty("StorageClass")]
+        [Newtonsoft.Json.JsonProperty("StorageClass")]
         public string StorageClass{ get; set; }
 
         /// <summary>
         /// 此文件对应的媒体文件的唯一标识。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 文件分类： <li>Video: 视频文件</li> <li>Audio: 音频文件</li> <li>Image: 图片文件</li> <li>Other: 其他文件</li>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
@@ -76,20 +74,20 @@ namespace TencentCloud.Vod.V20180717.Models
         /// - ImageSpriteFiles：雪碧图截图文件
         /// - SnapshotByTimeOffsetFiles：时间点截图文件
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 视频模板号，模板定义参见转码模板。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 字幕ID。
         /// 仅当FileType=SubtitleFiles时有值。
         /// </summary>
-        [JsonProperty("SubtitleID")]
+        [Newtonsoft.Json.JsonProperty("SubtitleID")]
         public string SubtitleID{ get; set; }
 
 

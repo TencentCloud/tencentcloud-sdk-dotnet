@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReservedPreDomainsResponse : AbstractModel
+    public class ReservedPreDomainsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预定成功域名列表
         /// </summary>
-        [JsonProperty("SucDomainList")]
+        [Newtonsoft.Json.JsonProperty("SucDomainList")]
         public string[] SucDomainList{ get; set; }
 
         /// <summary>
         /// 预定失败域名列表
         /// </summary>
-        [JsonProperty("FailDomainList")]
+        [Newtonsoft.Json.JsonProperty("FailDomainList")]
         public FailReservedDomainInfo[] FailDomainList{ get; set; }
 
         /// <summary>
         /// 域名预定成功详情
         /// </summary>
-        [JsonProperty("SucDomains")]
+        [Newtonsoft.Json.JsonProperty("SucDomains")]
         public SucDomainInfo[] SucDomains{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

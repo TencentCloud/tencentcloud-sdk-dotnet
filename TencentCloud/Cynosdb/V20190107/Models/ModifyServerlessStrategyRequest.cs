@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyServerlessStrategyRequest : AbstractModel
+    public class ModifyServerlessStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>serverless集群id</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群是否自动暂停，可选范围</p><li>yes</li><li>no</li>
         /// </summary>
-        [JsonProperty("AutoPause")]
+        [Newtonsoft.Json.JsonProperty("AutoPause")]
         public string AutoPause{ get; set; }
 
         /// <summary>
         /// <p>集群自动暂停的延迟，单位秒，可选范围[600,691200]，默认600</p>
         /// </summary>
-        [JsonProperty("AutoPauseDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoPauseDelay")]
         public long? AutoPauseDelay{ get; set; }
 
         /// <summary>
         /// <p>该参数暂时无效</p>
         /// </summary>
-        [JsonProperty("AutoScaleUpDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleUpDelay")]
         public long? AutoScaleUpDelay{ get; set; }
 
         /// <summary>
         /// <p>该参数暂时无效</p>
         /// </summary>
-        [JsonProperty("AutoScaleDownDelay")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleDownDelay")]
         public long? AutoScaleDownDelay{ get; set; }
 
         /// <summary>
         /// <p>cpu最小值，可选范围参考DescribeServerlessInstanceSpecs接口返回</p>
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public float? MinCpu{ get; set; }
 
         /// <summary>
         /// <p>cpu最大值，可选范围参考DescribeServerlessInstanceSpecs接口返回</p>
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public float? MaxCpu{ get; set; }
 
         /// <summary>
         /// <p>只读实例cpu最小值，可选范围参考DescribeServerlessInstanceSpecs接口返回</p>
         /// </summary>
-        [JsonProperty("MinRoCpu")]
+        [Newtonsoft.Json.JsonProperty("MinRoCpu")]
         public float? MinRoCpu{ get; set; }
 
         /// <summary>
         /// <p>只读cpu最大值，可选范围参考DescribeServerlessInstanceSpecs接口返回</p>
         /// </summary>
-        [JsonProperty("MaxRoCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxRoCpu")]
         public float? MaxRoCpu{ get; set; }
 
         /// <summary>
         /// <p>只读节点最小个数</p>
         /// </summary>
-        [JsonProperty("MinRoCount")]
+        [Newtonsoft.Json.JsonProperty("MinRoCount")]
         public long? MinRoCount{ get; set; }
 
         /// <summary>
         /// <p>只读节点最大个数</p>
         /// </summary>
-        [JsonProperty("MaxRoCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRoCount")]
         public long? MaxRoCount{ get; set; }
 
         /// <summary>
         /// <p>是否开启归档，可选范围<li>yes</li><li>no</li>默认值:yes</p>
         /// </summary>
-        [JsonProperty("AutoArchive")]
+        [Newtonsoft.Json.JsonProperty("AutoArchive")]
         public string AutoArchive{ get; set; }
 
         /// <summary>
         /// <p>升级类型。 默认值：upgradeImmediate。 可选值： upgradeImmediate：立即完成修改 upgradeInMaintain：在维护时间窗口内完成修改</p>
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
         /// <p>新增的只读实例需要绑定的安全组列表。仅仅针对于在这次调整策略过程中新产生的只读实例绑定安全组，存量的实例不绑定。</p>
         /// </summary>
-        [JsonProperty("SecurityGroupIdsForNewRo")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIdsForNewRo")]
         public string[] SecurityGroupIdsForNewRo{ get; set; }
 
 

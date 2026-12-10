@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeDetail : AbstractModel
+    public class KnowledgeDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 已用字符数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedCharSize")]
+        [Newtonsoft.Json.JsonProperty("UsedCharSize")]
         public string UsedCharSize{ get; set; }
 
         /// <summary>
         /// 使用占比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Proportion")]
+        [Newtonsoft.Json.JsonProperty("Proportion")]
         public float? Proportion{ get; set; }
 
         /// <summary>
         /// 超量字符数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExceedCharSize")]
+        [Newtonsoft.Json.JsonProperty("ExceedCharSize")]
         public string ExceedCharSize{ get; set; }
 
         /// <summary>
         /// 废弃
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsSharedKnowledge")]
+        [Newtonsoft.Json.JsonProperty("IsSharedKnowledge")]
         public bool? IsSharedKnowledge{ get; set; }
 
         /// <summary>
         /// 知识库类型:0默认1共享
         /// </summary>
-        [JsonProperty("KnowledgeType")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeType")]
         public long? KnowledgeType{ get; set; }
 
 

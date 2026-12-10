@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOrganizationAuthorizationInfo : AbstractModel
+    public class DeleteOrganizationAuthorizationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 认证流 Id 是指在企业认证过程中，当前操作人的认证流程的唯一标识。每个企业在认证过程中只能有一条认证流认证成功。这意味着在同一认证过程内，一个企业只能有一个认证流程处于成功状态，以确保认证的唯一性和有效性。
         /// </summary>
-        [JsonProperty("AuthorizationId")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationId")]
         public string AuthorizationId{ get; set; }
 
         /// <summary>
         /// 认证的企业名称
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// 清除认证流产生的错误信息
         /// </summary>
-        [JsonProperty("Errormessage")]
+        [Newtonsoft.Json.JsonProperty("Errormessage")]
         public string Errormessage{ get; set; }
 
 

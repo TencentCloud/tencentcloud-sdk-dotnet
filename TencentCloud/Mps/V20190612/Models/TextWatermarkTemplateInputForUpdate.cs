@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextWatermarkTemplateInputForUpdate : AbstractModel
+    public class TextWatermarkTemplateInputForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>simkai.ttf：可以支持中文和英文；</li>
         /// <li>arial.ttf：仅支持英文。</li>
         /// </summary>
-        [JsonProperty("FontType")]
+        [Newtonsoft.Json.JsonProperty("FontType")]
         public string FontType{ get; set; }
 
         /// <summary>
         /// 字体大小，格式：Npx，N 为数值。N的取值范围：[0,1] 和 [8, 4096]
         /// </summary>
-        [JsonProperty("FontSize")]
+        [Newtonsoft.Json.JsonProperty("FontSize")]
         public string FontSize{ get; set; }
 
         /// <summary>
         /// 字体颜色，格式：0xRRGGBB，默认值：0xFFFFFF（白色）。
         /// </summary>
-        [JsonProperty("FontColor")]
+        [Newtonsoft.Json.JsonProperty("FontColor")]
         public string FontColor{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>0：完全透明</li>
         /// <li>1：完全不透明</li>
         /// </summary>
-        [JsonProperty("FontAlpha")]
+        [Newtonsoft.Json.JsonProperty("FontAlpha")]
         public float? FontAlpha{ get; set; }
 
         /// <summary>
         /// 文字内容，长度不超过100个字符。
         /// </summary>
-        [JsonProperty("TextContent")]
+        [Newtonsoft.Json.JsonProperty("TextContent")]
         public string TextContent{ get; set; }
 
 

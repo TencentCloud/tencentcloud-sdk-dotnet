@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class STSCredentialOutput : AbstractModel
+    public class STSCredentialOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 凭据提供商标识（原文），如tencentCam、aws、aliyun等
         /// </summary>
-        [JsonProperty("System")]
+        [Newtonsoft.Json.JsonProperty("System")]
         public string System{ get; set; }
 
         /// <summary>
         /// SecretID（打码后）
         /// 补充说明：保留前3后4位，中间用***替代；长度不足7位时全部替换为***
         /// </summary>
-        [JsonProperty("SecretID")]
+        [Newtonsoft.Json.JsonProperty("SecretID")]
         public string SecretID{ get; set; }
 
         /// <summary>
         /// SecretKey（打码后）
         /// 补充说明：保留前3后4位，中间用***替代；长度不足7位时全部替换为***
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
 

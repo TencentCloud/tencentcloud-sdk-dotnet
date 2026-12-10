@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RechargeVipRequest : AbstractModel
+    public class RechargeVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 用户标识。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 房间Id。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 充值会员天数。(取值有：31、93、186、372)
         /// </summary>
-        [JsonProperty("VipDays")]
+        [Newtonsoft.Json.JsonProperty("VipDays")]
         public long? VipDays{ get; set; }
 
         /// <summary>
         /// 主播id。
         /// </summary>
-        [JsonProperty("AnchorId")]
+        [Newtonsoft.Json.JsonProperty("AnchorId")]
         public string AnchorId{ get; set; }
 
 

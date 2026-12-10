@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Transition : AbstractModel
+    public class Transition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 触发时间（单位天）
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public ulong? Days{ get; set; }
 
         /// <summary>
         /// 转换类型（1：归档；2：删除；3：低频；4：深度归档；5：智能分层）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

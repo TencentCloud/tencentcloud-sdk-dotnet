@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LakeFsInfo : AbstractModel
+    public class LakeFsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>托管存储名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>托管存储类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>存储用量</p>
         /// </summary>
-        [JsonProperty("SpaceUsedSize")]
+        [Newtonsoft.Json.JsonProperty("SpaceUsedSize")]
         public float? SpaceUsedSize{ get; set; }
 
         /// <summary>
         /// <p>创建时候的时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStamp")]
         public long? CreateTimeStamp{ get; set; }
 
         /// <summary>
         /// <p>是否是用户默认桶，0：默认桶，1：非默认桶</p>
         /// </summary>
-        [JsonProperty("DefaultBucket")]
+        [Newtonsoft.Json.JsonProperty("DefaultBucket")]
         public long? DefaultBucket{ get; set; }
 
         /// <summary>
         /// <p>托管存储short name</p>
         /// </summary>
-        [JsonProperty("ShortName")]
+        [Newtonsoft.Json.JsonProperty("ShortName")]
         public string ShortName{ get; set; }
 
         /// <summary>
         /// <p>桶描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>托管桶状态，当前取值为：creating、bind、readOnly、isolate</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>托管存储桶标签列表</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public TagInfo[] TagList{ get; set; }
 
         /// <summary>
         /// <p>是否是多AZ存储桶</p>
         /// </summary>
-        [JsonProperty("MultiAZ")]
+        [Newtonsoft.Json.JsonProperty("MultiAZ")]
         public bool? MultiAZ{ get; set; }
 
         /// <summary>
         /// <p>存储桶配置信息</p>
         /// </summary>
-        [JsonProperty("Configuration")]
+        [Newtonsoft.Json.JsonProperty("Configuration")]
         public KVPair[] Configuration{ get; set; }
 
 

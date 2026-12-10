@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailCheckItem : AbstractModel
+    public class DetailCheckItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项的名称，如：源实例权限检查
         /// </summary>
-        [JsonProperty("CheckItemName")]
+        [Newtonsoft.Json.JsonProperty("CheckItemName")]
         public string CheckItemName{ get; set; }
 
         /// <summary>
         /// 检查项详细内容
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// pass(通过)，failed(失败), warning(校验有警告，但仍通过)
         /// </summary>
-        [JsonProperty("CheckResult")]
+        [Newtonsoft.Json.JsonProperty("CheckResult")]
         public string CheckResult{ get; set; }
 
         /// <summary>
         /// 检查项失败原因
         /// </summary>
-        [JsonProperty("FailureReason")]
+        [Newtonsoft.Json.JsonProperty("FailureReason")]
         public string FailureReason{ get; set; }
 
         /// <summary>
         /// 解决方案
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// 运行报错日志
         /// </summary>
-        [JsonProperty("ErrorLog")]
+        [Newtonsoft.Json.JsonProperty("ErrorLog")]
         public string[] ErrorLog{ get; set; }
 
         /// <summary>
         /// 详细帮助的文档链接
         /// </summary>
-        [JsonProperty("HelpDoc")]
+        [Newtonsoft.Json.JsonProperty("HelpDoc")]
         public string[] HelpDoc{ get; set; }
 
         /// <summary>
         /// 跳过风险文案
         /// </summary>
-        [JsonProperty("SkipInfo")]
+        [Newtonsoft.Json.JsonProperty("SkipInfo")]
         public string SkipInfo{ get; set; }
 
 

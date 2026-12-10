@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteImagesRequest : AbstractModel
+    public class DeleteImagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图库名称。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 物品ID。
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// 图片名称，如果不指定本参数，则删除EntityId下所有的图片；否则删除指定的图。
         /// </summary>
-        [JsonProperty("PicName")]
+        [Newtonsoft.Json.JsonProperty("PicName")]
         public string PicName{ get; set; }
 
 

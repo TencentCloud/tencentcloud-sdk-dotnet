@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersistentVolume : AbstractModel
+    public class PersistentVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>cbs 存储卷</p>
         /// </summary>
-        [JsonProperty("CBSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CBSVolumes")]
         public CBSVolume[] CBSVolumes{ get; set; }
 
         /// <summary>
         /// <p>cfs存储卷</p>
         /// </summary>
-        [JsonProperty("CFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSVolumes")]
         public CFSVolume[] CFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>cos 存储卷</p>
         /// </summary>
-        [JsonProperty("COSVolumes")]
+        [Newtonsoft.Json.JsonProperty("COSVolumes")]
         public COSVolume[] COSVolumes{ get; set; }
 
         /// <summary>
         /// <p>存储卷名称（yaml 提交的没有存储卷的类型）</p>
         /// </summary>
-        [JsonProperty("StorageVolumeName")]
+        [Newtonsoft.Json.JsonProperty("StorageVolumeName")]
         public string[] StorageVolumeName{ get; set; }
 
         /// <summary>
         /// <p>存储卷列表</p>
         /// </summary>
-        [JsonProperty("VolumeMounts")]
+        [Newtonsoft.Json.JsonProperty("VolumeMounts")]
         public VolumeMount[] VolumeMounts{ get; set; }
 
         /// <summary>
         /// <p>存储卷详情</p>
         /// </summary>
-        [JsonProperty("StorageVolumeDetail")]
+        [Newtonsoft.Json.JsonProperty("StorageVolumeDetail")]
         public StorageVolumeDetail[] StorageVolumeDetail{ get; set; }
 
         /// <summary>
         /// <p>cfs trubo存储卷</p>
         /// </summary>
-        [JsonProperty("CFSTurboVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSTurboVolumes")]
         public CFSTurboVolume[] CFSTurboVolumes{ get; set; }
 
         /// <summary>
         /// <p>goosefs volume挂载信息</p>
         /// </summary>
-        [JsonProperty("GooseFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("GooseFSVolumes")]
         public GooseFSVolume[] GooseFSVolumes{ get; set; }
 
 

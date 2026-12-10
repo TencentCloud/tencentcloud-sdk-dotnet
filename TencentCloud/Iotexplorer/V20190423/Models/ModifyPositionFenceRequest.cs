@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyPositionFenceRequest : AbstractModel
+    public class ModifyPositionFenceRequest : TencentCloud.Common.AbstractModel
     {
         
 

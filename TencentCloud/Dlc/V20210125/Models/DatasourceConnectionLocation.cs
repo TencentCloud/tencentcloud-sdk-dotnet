@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DatasourceConnectionLocation : AbstractModel
+    public class DatasourceConnectionLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据连接所在Vpc实例Id，如“vpc-azd4dt1c”。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// Vpc的IPv4 CIDR
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 数据连接所在子网的实例Id，如“subnet-bthucmmy”
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// Subnet的IPv4 CIDR
         /// </summary>
-        [JsonProperty("SubnetCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("SubnetCidrBlock")]
         public string SubnetCidrBlock{ get; set; }
 
 

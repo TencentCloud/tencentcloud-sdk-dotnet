@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternetAccessible : AbstractModel
+    public class InternetAccessible : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络计费类型。取值范围：BANDWIDTH_PREPAID（预付费按带宽结算）、TRAFFIC_POSTPAID_BY_HOUR（流量按小时后付费）、BANDWIDTH_POSTPAID_BY_HOUR（带宽按小时后付费）、BANDWIDTH_PACKAGE（带宽包用户）。默认取值：非带宽包用户默认与子机付费类型保持一致。
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
         /// 公网出带宽上限，单位：Mbps。默认值：0Mbps。不同机型带宽上限范围不一致，具体限制详见购买网络带宽。
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public long? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 是否分配公网IP。取值范围：true（表示分配公网IP）/false（表示不分配公网IP）。当公网带宽大于0Mbps时，可自由选择开通与否，默认开通公网IP；当公网带宽为0，则不允许分配公网IP。该参数仅在 RunInstances 接口中作为入参使用。
         /// </summary>
-        [JsonProperty("PublicIpAssigned")]
+        [Newtonsoft.Json.JsonProperty("PublicIpAssigned")]
         public bool? PublicIpAssigned{ get; set; }
 
         /// <summary>
         /// 网络模式：移动:"CMCC"、电信:"CTCC"、联通:"CUCC"。
         /// </summary>
-        [JsonProperty("InternetServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("InternetServiceProvider")]
         public string InternetServiceProvider{ get; set; }
 
 

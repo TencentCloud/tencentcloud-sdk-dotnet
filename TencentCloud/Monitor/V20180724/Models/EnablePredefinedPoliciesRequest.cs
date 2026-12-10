@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnablePredefinedPoliciesRequest : AbstractModel
+    public class EnablePredefinedPoliciesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预设配置id
         /// </summary>
-        [JsonProperty("PredefinedConfigID")]
+        [Newtonsoft.Json.JsonProperty("PredefinedConfigID")]
         public string PredefinedConfigID{ get; set; }
 
         /// <summary>
         /// 云产品id
         /// </summary>
-        [JsonProperty("PredefinedGroupID")]
+        [Newtonsoft.Json.JsonProperty("PredefinedGroupID")]
         public string PredefinedGroupID{ get; set; }
 
         /// <summary>
         /// 通知模板id
         /// </summary>
-        [JsonProperty("NoticeIDs")]
+        [Newtonsoft.Json.JsonProperty("NoticeIDs")]
         public string[] NoticeIDs{ get; set; }
 
 

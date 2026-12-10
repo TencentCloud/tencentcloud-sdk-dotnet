@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTWeSeePersonsRequest : AbstractModel
+    public class ListTWeSeePersonsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 分页拉取数量，取值范围为 1 到 100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 分页拉取偏移，默认值为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 通道 ID，默认值为 0
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
         /// 每个人员返回的代表人脸数量，取值范围为 1 到 5，默认值为 1
         /// </summary>
-        [JsonProperty("FaceLimit")]
+        [Newtonsoft.Json.JsonProperty("FaceLimit")]
         public ulong? FaceLimit{ get; set; }
 
         /// <summary>
         /// 人员记忆状态。true：仅查询持久记忆人员；false：仅查询非持久记忆人员；不传时查询全部人员
         /// </summary>
-        [JsonProperty("IsRemembered")]
+        [Newtonsoft.Json.JsonProperty("IsRemembered")]
         public bool? IsRemembered{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtendedMetadata : AbstractModel
+    public class ExtendedMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>枚举类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>agent参数</p>
         /// </summary>
-        [JsonProperty("AgentSkill")]
+        [Newtonsoft.Json.JsonProperty("AgentSkill")]
         public AgentSkill AgentSkill{ get; set; }
 
 

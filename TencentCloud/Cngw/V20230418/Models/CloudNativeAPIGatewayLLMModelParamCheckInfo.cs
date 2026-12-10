@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayLLMModelParamCheckInfo : AbstractModel
+    public class CloudNativeAPIGatewayLLMModelParamCheckInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 允许的模型列表。
         /// </summary>
-        [JsonProperty("AllowModelList")]
+        [Newtonsoft.Json.JsonProperty("AllowModelList")]
         public string[] AllowModelList{ get; set; }
 
         /// <summary>
         /// 模型参数校验失败时的处理策略，选项：Return404（返回404）、FallBackToDefaultModel（使用默认模型降级）。
         /// </summary>
-        [JsonProperty("ModelValidationFailureStrategy")]
+        [Newtonsoft.Json.JsonProperty("ModelValidationFailureStrategy")]
         public string ModelValidationFailureStrategy{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTrialApplicationAndLicenseRequest : AbstractModel
+    public class CreateTrialApplicationAndLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用名</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>包名</p>
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// <p>鸿蒙包包名</p>
         /// </summary>
-        [JsonProperty("BundleName")]
+        [Newtonsoft.Json.JsonProperty("BundleName")]
         public string BundleName{ get; set; }
 
         /// <summary>
         /// <p>功能 id 数组</p>
         /// </summary>
-        [JsonProperty("FeatureIds")]
+        [Newtonsoft.Json.JsonProperty("FeatureIds")]
         public long?[] FeatureIds{ get; set; }
 
         /// <summary>
         /// <p>是否要开通优图功能</p>
         /// </summary>
-        [JsonProperty("XMagic")]
+        [Newtonsoft.Json.JsonProperty("XMagic")]
         public bool? XMagic{ get; set; }
 
         /// <summary>
         /// <p>营业执照</p>
         /// </summary>
-        [JsonProperty("CompanyPermit")]
+        [Newtonsoft.Json.JsonProperty("CompanyPermit")]
         public string CompanyPermit{ get; set; }
 
         /// <summary>
         /// <p>公司类型</p>
         /// </summary>
-        [JsonProperty("CompanyType")]
+        [Newtonsoft.Json.JsonProperty("CompanyType")]
         public string CompanyType{ get; set; }
 
         /// <summary>
         /// <p>公司名称</p>
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
         /// <summary>
         /// <p>要开通的测试功能名称，基础套餐只能有一个</p>
         /// </summary>
-        [JsonProperty("PlanList")]
+        [Newtonsoft.Json.JsonProperty("PlanList")]
         public string[] PlanList{ get; set; }
 
         /// <summary>
         /// <p>Mac 进程名</p>
         /// </summary>
-        [JsonProperty("MacBundleId")]
+        [Newtonsoft.Json.JsonProperty("MacBundleId")]
         public string MacBundleId{ get; set; }
 
         /// <summary>
         /// <p>Windows 进程名</p>
         /// </summary>
-        [JsonProperty("WinProcessName")]
+        [Newtonsoft.Json.JsonProperty("WinProcessName")]
         public string WinProcessName{ get; set; }
 
         /// <summary>
         /// <p>要创建到哪个平台，web、mobile、pc，默认mobile</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>授权域名列表</p>
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEKSContainerInstanceRegionsRequest : AbstractModel
+    public class DescribeEKSContainerInstanceRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
 

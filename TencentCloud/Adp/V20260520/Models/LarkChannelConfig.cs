@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LarkChannelConfig : AbstractModel
+    public class LarkChannelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>飞书机器人AppId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>飞书机器人AppSecret</p>
         /// </summary>
-        [JsonProperty("AppSecret")]
+        [Newtonsoft.Json.JsonProperty("AppSecret")]
         public string AppSecret{ get; set; }
 
 

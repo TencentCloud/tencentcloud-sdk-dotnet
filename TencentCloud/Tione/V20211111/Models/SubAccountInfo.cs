@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubAccountInfo : AbstractModel
+    public class SubAccountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云主账号UIN
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 腾讯云子账号UIN
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// 子账号名称
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
         /// <summary>
         /// 子账号在Linux下的UID
         /// </summary>
-        [JsonProperty("LinuxUid")]
+        [Newtonsoft.Json.JsonProperty("LinuxUid")]
         public long? LinuxUid{ get; set; }
 
         /// <summary>
         /// 子账号在Linux下的GID
         /// </summary>
-        [JsonProperty("LinuxGid")]
+        [Newtonsoft.Json.JsonProperty("LinuxGid")]
         public long? LinuxGid{ get; set; }
 
         /// <summary>
         /// 子账号在Linux下的用户名
         /// </summary>
-        [JsonProperty("LinuxUserName")]
+        [Newtonsoft.Json.JsonProperty("LinuxUserName")]
         public string LinuxUserName{ get; set; }
 
         /// <summary>
         /// 是否开启 root 登录
         /// </summary>
-        [JsonProperty("EnableRootLogin")]
+        [Newtonsoft.Json.JsonProperty("EnableRootLogin")]
         public bool? EnableRootLogin{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

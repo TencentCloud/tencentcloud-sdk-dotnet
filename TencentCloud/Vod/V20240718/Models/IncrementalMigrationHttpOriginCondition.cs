@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationHttpOriginCondition : AbstractModel
+    public class IncrementalMigrationHttpOriginCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 触发回源条件的 HTTP Code。若不填充，默认取值 `404`。
         /// </summary>
-        [JsonProperty("HttpStatusCode")]
+        [Newtonsoft.Json.JsonProperty("HttpStatusCode")]
         public ulong? HttpStatusCode{ get; set; }
 
         /// <summary>
         /// 触发回源条件的对象键前缀。
         /// </summary>
-        [JsonProperty("Prefix")]
+        [Newtonsoft.Json.JsonProperty("Prefix")]
         public string Prefix{ get; set; }
 
 

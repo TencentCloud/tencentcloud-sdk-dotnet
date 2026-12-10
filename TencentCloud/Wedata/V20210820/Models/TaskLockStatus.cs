@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskLockStatus : AbstractModel
+    public class TaskLockStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 持锁者
         /// </summary>
-        [JsonProperty("Locker")]
+        [Newtonsoft.Json.JsonProperty("Locker")]
         public string Locker{ get; set; }
 
         /// <summary>
         /// 当前操作用户是否为持锁者，1表示为持锁者，0表示为不为持锁者
         /// </summary>
-        [JsonProperty("IsLocker")]
+        [Newtonsoft.Json.JsonProperty("IsLocker")]
         public long? IsLocker{ get; set; }
 
         /// <summary>
         /// 是否可以抢锁，1表示可以抢锁，0表示不可以抢锁
         /// </summary>
-        [JsonProperty("IsRob")]
+        [Newtonsoft.Json.JsonProperty("IsRob")]
         public long? IsRob{ get; set; }
 
 

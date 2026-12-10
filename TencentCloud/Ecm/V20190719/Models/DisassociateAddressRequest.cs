@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateAddressRequest : AbstractModel
+    public class DisassociateAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM 地域
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// 标识 EIP 的唯一 ID。EIP 唯一 ID 形如：eip-11112222。
         /// </summary>
-        [JsonProperty("AddressId")]
+        [Newtonsoft.Json.JsonProperty("AddressId")]
         public string AddressId{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 只有在解绑主网卡的主内网 IP 上的 EIP 时才能指定该参数。
         /// 解绑 EIP 后重新分配普通公网 IP 操作一个账号每天最多操作 10 次；详情可通过 DescribeAddressQuota 接口获取。
         /// </summary>
-        [JsonProperty("ReallocateNormalPublicIp")]
+        [Newtonsoft.Json.JsonProperty("ReallocateNormalPublicIp")]
         public bool? ReallocateNormalPublicIp{ get; set; }
 
 

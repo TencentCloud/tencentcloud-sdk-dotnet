@@ -17,52 +17,50 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsoleSharingInfo : AbstractModel
+    public class ConsoleSharingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分享ID
         /// </summary>
-        [JsonProperty("SharingId")]
+        [Newtonsoft.Json.JsonProperty("SharingId")]
         public string SharingId{ get; set; }
 
         /// <summary>
         /// 分享链接
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SharingUrl")]
+        [Newtonsoft.Json.JsonProperty("SharingUrl")]
         public string SharingUrl{ get; set; }
 
         /// <summary>
         /// 匿名分享配置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SharingConfig")]
+        [Newtonsoft.Json.JsonProperty("SharingConfig")]
         public ConsoleSharingConfig SharingConfig{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public ulong? ExpiredTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// -1: 因内容安全审查异常导致被封禁(存在于使用公网域名分享时)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 24005-社会
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContentSafetyCode")]
+        [Newtonsoft.Json.JsonProperty("ContentSafetyCode")]
         public ulong? ContentSafetyCode{ get; set; }
 
 

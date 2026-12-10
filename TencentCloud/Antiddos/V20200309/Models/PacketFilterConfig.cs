@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PacketFilterConfig : AbstractModel
+    public class PacketFilterConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议，取值[tcp udp icmp all]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 起始源端口，取值0~65535
         /// </summary>
-        [JsonProperty("SportStart")]
+        [Newtonsoft.Json.JsonProperty("SportStart")]
         public long? SportStart{ get; set; }
 
         /// <summary>
         /// 结束源端口，取值1~65535，必须大于等于起始源端口
         /// </summary>
-        [JsonProperty("SportEnd")]
+        [Newtonsoft.Json.JsonProperty("SportEnd")]
         public long? SportEnd{ get; set; }
 
         /// <summary>
         /// 起始目的端口，取值0~65535
         /// </summary>
-        [JsonProperty("DportStart")]
+        [Newtonsoft.Json.JsonProperty("DportStart")]
         public long? DportStart{ get; set; }
 
         /// <summary>
         /// 结束目的端口，取值1~65535，必须大于等于起始目的端口
         /// </summary>
-        [JsonProperty("DportEnd")]
+        [Newtonsoft.Json.JsonProperty("DportEnd")]
         public long? DportEnd{ get; set; }
 
         /// <summary>
         /// 最小报文长度，取值1-1500
         /// </summary>
-        [JsonProperty("PktlenMin")]
+        [Newtonsoft.Json.JsonProperty("PktlenMin")]
         public long? PktlenMin{ get; set; }
 
         /// <summary>
         /// 最大报文长度，取值1-1500，必须大于等于最小报文长度
         /// </summary>
-        [JsonProperty("PktlenMax")]
+        [Newtonsoft.Json.JsonProperty("PktlenMax")]
         public long? PktlenMax{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// forward(继续防护)
         /// ]
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// no_match(不匹配)
         /// ]
         /// </summary>
-        [JsonProperty("MatchBegin")]
+        [Newtonsoft.Json.JsonProperty("MatchBegin")]
         public string MatchBegin{ get; set; }
 
         /// <summary>
@@ -96,25 +94,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// pcre(正则表达式) （已废弃，仅支持sunday）
         /// ]
         /// </summary>
-        [JsonProperty("MatchType")]
+        [Newtonsoft.Json.JsonProperty("MatchType")]
         public string MatchType{ get; set; }
 
         /// <summary>
         /// 检测值，关键字符串或正则表达式,取值[ 当检测类型为sunday时，请填写字符串或者16进制字节码，例如\x313233对应的是字符串"123"的16进制字节码; 最多支持63位; ]
         /// </summary>
-        [JsonProperty("Str")]
+        [Newtonsoft.Json.JsonProperty("Str")]
         public string Str{ get; set; }
 
         /// <summary>
         /// 从检测位置开始的检测深度，取值[0,1500]
         /// </summary>
-        [JsonProperty("Depth")]
+        [Newtonsoft.Json.JsonProperty("Depth")]
         public long? Depth{ get; set; }
 
         /// <summary>
         /// 从检测位置开始的偏移量，取值范围[0,Depth]
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
@@ -123,7 +121,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 1(不包含) （已废弃，仅支持0）
         /// ]
         /// </summary>
-        [JsonProperty("IsNot")]
+        [Newtonsoft.Json.JsonProperty("IsNot")]
         public long? IsNot{ get; set; }
 
         /// <summary>
@@ -133,55 +131,55 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// none(当没有第二个检测条件时填写此值)
         /// ]
         /// </summary>
-        [JsonProperty("MatchLogic")]
+        [Newtonsoft.Json.JsonProperty("MatchLogic")]
         public string MatchLogic{ get; set; }
 
         /// <summary>
         /// （已废弃）
         /// </summary>
-        [JsonProperty("MatchBegin2")]
+        [Newtonsoft.Json.JsonProperty("MatchBegin2")]
         public string MatchBegin2{ get; set; }
 
         /// <summary>
         /// （已废弃）
         /// </summary>
-        [JsonProperty("MatchType2")]
+        [Newtonsoft.Json.JsonProperty("MatchType2")]
         public string MatchType2{ get; set; }
 
         /// <summary>
         /// （已废弃）
         /// </summary>
-        [JsonProperty("Str2")]
+        [Newtonsoft.Json.JsonProperty("Str2")]
         public string Str2{ get; set; }
 
         /// <summary>
         /// （已废弃）
         /// </summary>
-        [JsonProperty("Depth2")]
+        [Newtonsoft.Json.JsonProperty("Depth2")]
         public long? Depth2{ get; set; }
 
         /// <summary>
         /// （已废弃）
         /// </summary>
-        [JsonProperty("Offset2")]
+        [Newtonsoft.Json.JsonProperty("Offset2")]
         public long? Offset2{ get; set; }
 
         /// <summary>
         /// （已废弃）
         /// </summary>
-        [JsonProperty("IsNot2")]
+        [Newtonsoft.Json.JsonProperty("IsNot2")]
         public long? IsNot2{ get; set; }
 
         /// <summary>
         /// 特征过滤配置添加成功后自动生成的规则ID，当添加新特征过滤配置时，此字段不用填写；当修改/删除新特征过滤配置时，此字段必填；
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 大于报文长度，取值1+
         /// </summary>
-        [JsonProperty("PktLenGT")]
+        [Newtonsoft.Json.JsonProperty("PktLenGT")]
         public long? PktLenGT{ get; set; }
 
 

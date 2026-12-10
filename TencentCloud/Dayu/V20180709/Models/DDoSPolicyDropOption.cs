@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSPolicyDropOption : AbstractModel
+    public class DDoSPolicyDropOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 禁用TCP协议，取值范围[0,1]
         /// </summary>
-        [JsonProperty("DropTcp")]
+        [Newtonsoft.Json.JsonProperty("DropTcp")]
         public ulong? DropTcp{ get; set; }
 
         /// <summary>
         /// 禁用UDP协议，取值范围[0,1]
         /// </summary>
-        [JsonProperty("DropUdp")]
+        [Newtonsoft.Json.JsonProperty("DropUdp")]
         public ulong? DropUdp{ get; set; }
 
         /// <summary>
         /// 禁用ICMP协议，取值范围[0,1]
         /// </summary>
-        [JsonProperty("DropIcmp")]
+        [Newtonsoft.Json.JsonProperty("DropIcmp")]
         public ulong? DropIcmp{ get; set; }
 
         /// <summary>
         /// 禁用其他协议，取值范围[0,1]
         /// </summary>
-        [JsonProperty("DropOther")]
+        [Newtonsoft.Json.JsonProperty("DropOther")]
         public ulong? DropOther{ get; set; }
 
         /// <summary>
         /// 拒绝海外流量，取值范围[0,1]
         /// </summary>
-        [JsonProperty("DropAbroad")]
+        [Newtonsoft.Json.JsonProperty("DropAbroad")]
         public ulong? DropAbroad{ get; set; }
 
         /// <summary>
         /// 空连接防护，取值范围[0,1]
         /// </summary>
-        [JsonProperty("CheckSyncConn")]
+        [Newtonsoft.Json.JsonProperty("CheckSyncConn")]
         public ulong? CheckSyncConn{ get; set; }
 
         /// <summary>
         /// 基于来源IP及目的IP的新建连接抑制，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("SdNewLimit")]
+        [Newtonsoft.Json.JsonProperty("SdNewLimit")]
         public ulong? SdNewLimit{ get; set; }
 
         /// <summary>
         /// 基于目的IP的新建连接抑制，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("DstNewLimit")]
+        [Newtonsoft.Json.JsonProperty("DstNewLimit")]
         public ulong? DstNewLimit{ get; set; }
 
         /// <summary>
         /// 基于来源IP及目的IP的并发连接抑制，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("SdConnLimit")]
+        [Newtonsoft.Json.JsonProperty("SdConnLimit")]
         public ulong? SdConnLimit{ get; set; }
 
         /// <summary>
         /// 基于目的IP的并发连接抑制，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("DstConnLimit")]
+        [Newtonsoft.Json.JsonProperty("DstConnLimit")]
         public ulong? DstConnLimit{ get; set; }
 
         /// <summary>
         /// 基于连接抑制触发阈值，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("BadConnThreshold")]
+        [Newtonsoft.Json.JsonProperty("BadConnThreshold")]
         public ulong? BadConnThreshold{ get; set; }
 
         /// <summary>
         /// 异常连接检测条件，空连接防护开关，，取值范围[0,1]
         /// </summary>
-        [JsonProperty("NullConnEnable")]
+        [Newtonsoft.Json.JsonProperty("NullConnEnable")]
         public ulong? NullConnEnable{ get; set; }
 
         /// <summary>
         /// 异常连接检测条件，连接超时，，取值范围[0,65535]
         /// </summary>
-        [JsonProperty("ConnTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnTimeout")]
         public ulong? ConnTimeout{ get; set; }
 
         /// <summary>
         /// 异常连接检测条件，syn占比ack百分比，，取值范围[0,100]
         /// </summary>
-        [JsonProperty("SynRate")]
+        [Newtonsoft.Json.JsonProperty("SynRate")]
         public ulong? SynRate{ get; set; }
 
         /// <summary>
         /// 异常连接检测条件，syn阈值，取值范围[0,100]
         /// </summary>
-        [JsonProperty("SynLimit")]
+        [Newtonsoft.Json.JsonProperty("SynLimit")]
         public ulong? SynLimit{ get; set; }
 
         /// <summary>
         /// tcp限速，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("DTcpMbpsLimit")]
+        [Newtonsoft.Json.JsonProperty("DTcpMbpsLimit")]
         public ulong? DTcpMbpsLimit{ get; set; }
 
         /// <summary>
         /// udp限速，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("DUdpMbpsLimit")]
+        [Newtonsoft.Json.JsonProperty("DUdpMbpsLimit")]
         public ulong? DUdpMbpsLimit{ get; set; }
 
         /// <summary>
         /// icmp限速，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("DIcmpMbpsLimit")]
+        [Newtonsoft.Json.JsonProperty("DIcmpMbpsLimit")]
         public ulong? DIcmpMbpsLimit{ get; set; }
 
         /// <summary>
         /// other协议限速，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("DOtherMbpsLimit")]
+        [Newtonsoft.Json.JsonProperty("DOtherMbpsLimit")]
         public ulong? DOtherMbpsLimit{ get; set; }
 
 

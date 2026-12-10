@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Canvas : AbstractModel
+    public class Canvas : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 混流画布宽高配置
         /// </summary>
-        [JsonProperty("LayoutParams")]
+        [Newtonsoft.Json.JsonProperty("LayoutParams")]
         public LayoutParams LayoutParams{ get; set; }
 
         /// <summary>
         /// 背景颜色，默认为黑色，格式为RGB格式，如红色为"#FF0000"
         /// </summary>
-        [JsonProperty("BackgroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackgroundColor")]
         public string BackgroundColor{ get; set; }
 
 

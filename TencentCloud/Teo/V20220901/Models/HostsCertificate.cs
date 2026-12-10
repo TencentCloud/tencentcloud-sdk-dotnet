@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostsCertificate : AbstractModel
+    public class HostsCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>eofreecert：配置 EdgeOne 免费证书；</li> 
         /// <li>sslcert：配置 SSL 证书；</li> 
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 服务端证书配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HostCertInfo")]
+        [Newtonsoft.Json.JsonProperty("HostCertInfo")]
         public HostCertInfo[] HostCertInfo{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>none：不托管EdgeOne。</li>不填，默认取值为none。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         [System.Obsolete]
         public string ApplyType{ get; set; }
 

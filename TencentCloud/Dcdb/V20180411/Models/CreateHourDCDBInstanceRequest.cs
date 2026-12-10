@@ -17,153 +17,151 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHourDCDBInstanceRequest : AbstractModel
+    public class CreateHourDCDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分片内存大小，单位：GB，可以通过 DescribeShardSpec
         ///  查询实例规格获得。
         /// </summary>
-        [JsonProperty("ShardMemory")]
+        [Newtonsoft.Json.JsonProperty("ShardMemory")]
         public long? ShardMemory{ get; set; }
 
         /// <summary>
         /// 分片存储空间大小，单位：GB，可以通过 DescribeShardSpec
         ///  查询实例规格获得。
         /// </summary>
-        [JsonProperty("ShardStorage")]
+        [Newtonsoft.Json.JsonProperty("ShardStorage")]
         public long? ShardStorage{ get; set; }
 
         /// <summary>
         /// 单个分片节点个数，可以通过 DescribeShardSpec
         ///  查询实例规格获得。
         /// </summary>
-        [JsonProperty("ShardNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ShardNodeCount")]
         public long? ShardNodeCount{ get; set; }
 
         /// <summary>
         /// 实例分片个数，可选范围2-8，可以通过升级实例进行新增分片到最多64个分片。
         /// </summary>
-        [JsonProperty("ShardCount")]
+        [Newtonsoft.Json.JsonProperty("ShardCount")]
         public long? ShardCount{ get; set; }
 
         /// <summary>
         /// 欲购买实例的数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 项目 ID，可以通过查看项目列表获取，不传则关联到默认项目
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 虚拟私有网络 ID，不传或传空表示创建为基础网络
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 虚拟私有网络子网 ID，VpcId不为空时必填
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 分片cpu大小，单位：核，可以通过 DescribeShardSpec
         ///  查询实例规格获得。
         /// </summary>
-        [JsonProperty("ShardCpu")]
+        [Newtonsoft.Json.JsonProperty("ShardCpu")]
         public long? ShardCpu{ get; set; }
 
         /// <summary>
         /// 数据库引擎版本，当前可选：8.0，5.7，10.1，10.0。
         /// </summary>
-        [JsonProperty("DbVersionId")]
+        [Newtonsoft.Json.JsonProperty("DbVersionId")]
         public string DbVersionId{ get; set; }
 
         /// <summary>
         /// 分片节点可用区分布，可填写多个可用区。
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 安全组id
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// 实例名称， 可以通过该字段自主的设置实例的名字
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 是否支持IPv6，0:不支持，1:支持
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public long? Ipv6Flag{ get; set; }
 
         /// <summary>
         /// 标签键值对数组
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// DCN源地域
         /// </summary>
-        [JsonProperty("DcnRegion")]
+        [Newtonsoft.Json.JsonProperty("DcnRegion")]
         public string DcnRegion{ get; set; }
 
         /// <summary>
         /// DCN源实例ID
         /// </summary>
-        [JsonProperty("DcnInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DcnInstanceId")]
         public string DcnInstanceId{ get; set; }
 
         /// <summary>
         /// 参数列表。本接口的可选值为：character_set_server（字符集，必传），lower_case_table_names（表名大小写敏感，必传，0 - 敏感；1-不敏感），innodb_page_size（innodb数据页，默认16K），sync_mode（同步模式：0 - 异步； 1 - 强同步；2 - 强同步可退化。默认为强同步可退化）。
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public DBParamValue[] InitParams{ get; set; }
 
         /// <summary>
         /// 需要回档的源实例ID
         /// </summary>
-        [JsonProperty("RollbackInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RollbackInstanceId")]
         public string RollbackInstanceId{ get; set; }
 
         /// <summary>
         /// 回档时间，例如“2021-11-22 00:00:00”
         /// </summary>
-        [JsonProperty("RollbackTime")]
+        [Newtonsoft.Json.JsonProperty("RollbackTime")]
         public string RollbackTime{ get; set; }
 
         /// <summary>
         /// 安全组ids，安全组可以传数组形式，兼容之前SecurityGroupId参数
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// DCN同步模式，0：异步， 1：强同步
         /// </summary>
-        [JsonProperty("DcnSyncMode")]
+        [Newtonsoft.Json.JsonProperty("DcnSyncMode")]
         public long? DcnSyncMode{ get; set; }
 
         /// <summary>
         /// Cpu类型，如：英特尔：Intel/AMD，海光：Hygon，默认Intel/AMD
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
 

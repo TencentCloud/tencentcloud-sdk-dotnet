@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Node : AbstractModel
+    public class Node : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// zone信息。
         /// </summary>
-        [JsonProperty("ZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("ZoneInfo")]
         public ZoneInfo ZoneInfo{ get; set; }
 
         /// <summary>
         /// 国家信息。
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public Country Country{ get; set; }
 
         /// <summary>
         /// 区域信息。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public Area Area{ get; set; }
 
         /// <summary>
         /// 省份信息。
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public Province Province{ get; set; }
 
         /// <summary>
         /// 城市信息。
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public City City{ get; set; }
 
         /// <summary>
         /// Region信息。
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// 运营商列表。
         /// </summary>
-        [JsonProperty("ISPSet")]
+        [Newtonsoft.Json.JsonProperty("ISPSet")]
         public ISP[] ISPSet{ get; set; }
 
         /// <summary>
         /// 运营商数量。
         /// </summary>
-        [JsonProperty("ISPNum")]
+        [Newtonsoft.Json.JsonProperty("ISPNum")]
         public long? ISPNum{ get; set; }
 
         /// <summary>
         /// 节点是否支持LB
         /// </summary>
-        [JsonProperty("LBSupported")]
+        [Newtonsoft.Json.JsonProperty("LBSupported")]
         public bool? LBSupported{ get; set; }
 
 

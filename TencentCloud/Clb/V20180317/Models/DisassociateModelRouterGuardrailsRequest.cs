@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateModelRouterGuardrailsRequest : AbstractModel
+    public class DisassociateModelRouterGuardrailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待解除关联的 Guardrail 防护配置列表。</p><p>每个元素只需要填写 GuardrailId。</p>
         /// </summary>
-        [JsonProperty("Guardrails")]
+        [Newtonsoft.Json.JsonProperty("Guardrails")]
         public DisassociateGuardrailConfig[] Guardrails{ get; set; }
 
         /// <summary>
         /// <p>模型路由实例 ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
 

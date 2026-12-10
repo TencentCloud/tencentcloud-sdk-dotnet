@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeShieldInstancesResponse : AbstractModel
+    public class DescribeShieldInstancesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合要求的app数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 一个关于app详细信息的结构体，主要包括app的基本信息和加固信息。
         /// </summary>
-        [JsonProperty("AppSet")]
+        [Newtonsoft.Json.JsonProperty("AppSet")]
         public AppSetInfo[] AppSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

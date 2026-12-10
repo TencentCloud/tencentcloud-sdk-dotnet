@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventDetail : AbstractModel
+    public class EventDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 事件名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 事件触发类型
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// 事件触发条件，返回为x-json后的字段
         /// </summary>
-        [JsonProperty("TriggerCondition")]
+        [Newtonsoft.Json.JsonProperty("TriggerCondition")]
         public string TriggerCondition{ get; set; }
 
         /// <summary>
         /// 有效期
         /// </summary>
-        [JsonProperty("ValidPeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidPeriod")]
         public string ValidPeriod{ get; set; }
 
         /// <summary>
         /// 关联规则列表
         /// </summary>
-        [JsonProperty("LinkRuleSet")]
+        [Newtonsoft.Json.JsonProperty("LinkRuleSet")]
         public LinkRule[] LinkRuleSet{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 设备类型，当触发类型为deviceType时返回
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 设备的wid，当触发类型是device返回
         /// </summary>
-        [JsonProperty("WID")]
+        [Newtonsoft.Json.JsonProperty("WID")]
         public string WID{ get; set; }
 
 

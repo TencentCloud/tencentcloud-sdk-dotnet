@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoleAccessRulesRequest : AbstractModel
+    public class ModifyRoleAccessRulesRequest : TencentCloud.Common.AbstractModel
     {
         
 

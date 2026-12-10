@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeviceRequest : AbstractModel
+    public class ModifyDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要修改设备归属项目的项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 要修改设备的设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 修改后的设备名称，不填则不修改
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 修改后的设备认证口令，不填则不修改
         /// </summary>
-        [JsonProperty("DeviceToken")]
+        [Newtonsoft.Json.JsonProperty("DeviceToken")]
         public string DeviceToken{ get; set; }
 
 

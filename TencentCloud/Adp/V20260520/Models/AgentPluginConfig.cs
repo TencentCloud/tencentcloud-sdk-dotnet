@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentPluginConfig : AbstractModel
+    public class AgentPluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>插件id</p>
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// <p>插件 Header 参数</p>
         /// </summary>
-        [JsonProperty("HeaderParameterList")]
+        [Newtonsoft.Json.JsonProperty("HeaderParameterList")]
         public AgentPluginParameter[] HeaderParameterList{ get; set; }
 
         /// <summary>
         /// <p>插件 Query 参数</p>
         /// </summary>
-        [JsonProperty("QueryParameterList")]
+        [Newtonsoft.Json.JsonProperty("QueryParameterList")]
         public AgentPluginParameter[] QueryParameterList{ get; set; }
 
         /// <summary>
         /// <p>是否使用CAM一键授权，仅 auth_type=2时生效</p>
         /// </summary>
-        [JsonProperty("EnableCamRoleAuth")]
+        [Newtonsoft.Json.JsonProperty("EnableCamRoleAuth")]
         public bool? EnableCamRoleAuth{ get; set; }
 
         /// <summary>
         /// <p>授权类型</p><p>枚举值：</p><ul><li>0： 无鉴权</li><li>1： API Key</li><li>2： CAM授权</li><li>3： OAuth2.0授权</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
         /// <summary>
         /// <p>OAuth 授权同意模式；0-开发者授权；1-使用者授权（仅在auth_type=3时生效）</p>
         /// </summary>
-        [JsonProperty("OAuthConsent")]
+        [Newtonsoft.Json.JsonProperty("OAuthConsent")]
         public long? OAuthConsent{ get; set; }
 
         /// <summary>
         /// <p>凭证配置</p>
         /// </summary>
-        [JsonProperty("CredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("CredentialConfig")]
         public AgentPluginCredentialConfig CredentialConfig{ get; set; }
 
         /// <summary>
         /// <p>连接器知识范围，目前仅支持腾讯乐享配置</p>
         /// </summary>
-        [JsonProperty("KnowledgeScope")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeScope")]
         public ConnectorKnowledgeScope KnowledgeScope{ get; set; }
 
 

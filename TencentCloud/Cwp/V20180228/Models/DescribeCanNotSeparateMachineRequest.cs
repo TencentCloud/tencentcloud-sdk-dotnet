@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCanNotSeparateMachineRequest : AbstractModel
+    public class DescribeCanNotSeparateMachineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改的事件id 数组，支持批量
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// 是否更新全部，即是否对所有的事件进行操作，当ids 不为空时，此参数无效
         /// </summary>
-        [JsonProperty("UpdateAll")]
+        [Newtonsoft.Json.JsonProperty("UpdateAll")]
         public bool? UpdateAll{ get; set; }
 
         /// <summary>
         /// 排除的事件id,当操作全部事件时，需要排除这次id
         /// </summary>
-        [JsonProperty("ExcludeId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeId")]
         public ulong?[] ExcludeId{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>CreateEndTime - String - 是否必填：否 - 创建时间筛选-结束时间</li>
         /// <li>Status - String - 是否必填：否 - 状态筛选 4待处理,5信任,6已隔离,10隔离中,11恢复隔离中</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

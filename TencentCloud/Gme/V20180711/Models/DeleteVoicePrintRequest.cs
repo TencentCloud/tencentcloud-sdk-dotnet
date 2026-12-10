@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVoicePrintRequest : AbstractModel
+    public class DeleteVoicePrintRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 声纹信息ID
         /// </summary>
-        [JsonProperty("VoicePrintId")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintId")]
         public string VoicePrintId{ get; set; }
 
 

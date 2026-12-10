@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIpGeolocationInfosRequest : AbstractModel
+    public class DescribeIpGeolocationInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需查询的IP地址列表，目前仅支持IPv4地址。查询的IP地址数量上限为100个。
         /// </summary>
-        [JsonProperty("AddressIps")]
+        [Newtonsoft.Json.JsonProperty("AddressIps")]
         public string[] AddressIps{ get; set; }
 
         /// <summary>
         /// 需查询的IP地址的字段信息。
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public IpField Fields{ get; set; }
 
 

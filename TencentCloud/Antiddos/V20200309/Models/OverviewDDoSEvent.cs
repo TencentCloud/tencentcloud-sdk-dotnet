@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewDDoSEvent : AbstractModel
+    public class OverviewDDoSEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// ip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 攻击类型
         /// </summary>
-        [JsonProperty("AttackType")]
+        [Newtonsoft.Json.JsonProperty("AttackType")]
         public string AttackType{ get; set; }
 
         /// <summary>
         /// 攻击状态，0：攻击中；1：攻击结束
         /// </summary>
-        [JsonProperty("AttackStatus")]
+        [Newtonsoft.Json.JsonProperty("AttackStatus")]
         public ulong? AttackStatus{ get; set; }
 
         /// <summary>
         /// 攻击流量，单位Mbps
         /// </summary>
-        [JsonProperty("Mbps")]
+        [Newtonsoft.Json.JsonProperty("Mbps")]
         public ulong? Mbps{ get; set; }
 
         /// <summary>
         /// 攻击包量，单位pps
         /// </summary>
-        [JsonProperty("Pps")]
+        [Newtonsoft.Json.JsonProperty("Pps")]
         public ulong? Pps{ get; set; }
 
         /// <summary>
         /// 业务类型，bgp-multip：高防包；bgpip：高防ip；basic：基础防护
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 高防实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 高防实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUserResourceInfoResponse : AbstractModel
+    public class GetUserResourceInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已使用的资源字节数
         /// </summary>
-        [JsonProperty("UsedSize")]
+        [Newtonsoft.Json.JsonProperty("UsedSize")]
         public ulong? UsedSize{ get; set; }
 
         /// <summary>
         /// 可以使用资源的总大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

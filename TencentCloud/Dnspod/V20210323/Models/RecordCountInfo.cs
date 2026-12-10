@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordCountInfo : AbstractModel
+    public class RecordCountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子域名数量
         /// </summary>
-        [JsonProperty("SubdomainCount")]
+        [Newtonsoft.Json.JsonProperty("SubdomainCount")]
         public ulong? SubdomainCount{ get; set; }
 
         /// <summary>
         /// 列表返回的记录数
         /// </summary>
-        [JsonProperty("ListCount")]
+        [Newtonsoft.Json.JsonProperty("ListCount")]
         public ulong? ListCount{ get; set; }
 
         /// <summary>
         /// 总的记录数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

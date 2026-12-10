@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectedResource : AbstractModel
+    public class ProtectedResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型（与请求 SitePairType 一致，如 DISK/CFS/INSTANCE）
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 该类型下被保护的源端资源ID列表（DISK:disk-xxx / CFS:cfs-xxx / INSTANCE:ins-xxx）
         /// </summary>
-        [JsonProperty("ResourceIdSet")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdSet")]
         public string[] ResourceIdSet{ get; set; }
 
 

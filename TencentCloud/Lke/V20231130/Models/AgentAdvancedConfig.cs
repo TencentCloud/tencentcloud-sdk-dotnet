@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentAdvancedConfig : AbstractModel
+    public class AgentAdvancedConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启澄清询问
         /// </summary>
-        [JsonProperty("EnableClarification")]
+        [Newtonsoft.Json.JsonProperty("EnableClarification")]
         public bool? EnableClarification{ get; set; }
 
         /// <summary>
         /// 思考模式，0为效果优先，1为速度优先
         /// </summary>
-        [JsonProperty("ThinkingMode")]
+        [Newtonsoft.Json.JsonProperty("ThinkingMode")]
         public long? ThinkingMode{ get; set; }
 
         /// <summary>
         /// 最大推理轮数
         /// </summary>
-        [JsonProperty("MaxReasoningRound")]
+        [Newtonsoft.Json.JsonProperty("MaxReasoningRound")]
         public ulong? MaxReasoningRound{ get; set; }
 
         /// <summary>
         /// 上下文轮数
         /// </summary>
-        [JsonProperty("HistoryLimit")]
+        [Newtonsoft.Json.JsonProperty("HistoryLimit")]
         public ulong? HistoryLimit{ get; set; }
 
         /// <summary>
         /// 是否开启结构化输出
         /// </summary>
-        [JsonProperty("EnableStructuredOutput")]
+        [Newtonsoft.Json.JsonProperty("EnableStructuredOutput")]
         public bool? EnableStructuredOutput{ get; set; }
 
         /// <summary>
         /// 结构化输出配置
         /// </summary>
-        [JsonProperty("StructuredOutputConfig")]
+        [Newtonsoft.Json.JsonProperty("StructuredOutputConfig")]
         public StructuredOutputConfig StructuredOutputConfig{ get; set; }
 
         /// <summary>
         /// Agent输出配置
         /// </summary>
-        [JsonProperty("AgentOutputConfig")]
+        [Newtonsoft.Json.JsonProperty("AgentOutputConfig")]
         public AgentOutputConfig AgentOutputConfig{ get; set; }
 
         /// <summary>
         /// 澄清询问配置
         /// </summary>
-        [JsonProperty("ClarificationConfig")]
+        [Newtonsoft.Json.JsonProperty("ClarificationConfig")]
         public ClarificationConfig ClarificationConfig{ get; set; }
 
 

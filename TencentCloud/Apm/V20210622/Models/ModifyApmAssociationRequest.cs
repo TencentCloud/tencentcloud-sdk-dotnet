@@ -17,47 +17,51 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApmAssociationRequest : AbstractModel
+    public class ModifyApmAssociationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关联的产品名，当前只支持Prometheus、CKafka</p>
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>关联关系的状态：// 关联关系状态：1（启用）、2（不启用）</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>业务系统ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>关联的产品实例ID</p>
         /// </summary>
-        [JsonProperty("PeerId")]
+        [Newtonsoft.Json.JsonProperty("PeerId")]
         public string PeerId{ get; set; }
+
+        /// <summary>
+        /// <p>关联产品所在地域，如 TDEM 业务系统所在地域（例如 ap-shanghai）。该值写入关联记录，并决定 APM 回查该关联产品时请求的地域；为空时取公共参数 Region。ProductName 为 TDEM 时必填</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PeerRegion")]
+        public string PeerRegion{ get; set; }
 
         /// <summary>
         /// <p>CKafka消息主题</p>
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// <p>Ckafka消息主题</p>
         /// </summary>
-        [JsonProperty("MetricTopic")]
+        [Newtonsoft.Json.JsonProperty("MetricTopic")]
         public string MetricTopic{ get; set; }
 
 
@@ -70,6 +74,7 @@ namespace TencentCloud.Apm.V20210622.Models
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
             this.SetParamSimple(map, prefix + "PeerId", this.PeerId);
+            this.SetParamSimple(map, prefix + "PeerRegion", this.PeerRegion);
             this.SetParamSimple(map, prefix + "Topic", this.Topic);
             this.SetParamSimple(map, prefix + "MetricTopic", this.MetricTopic);
         }

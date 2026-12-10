@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordUsage : AbstractModel
+    public class RecordUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本组数据对应的时间点，格式如:2020-09-07或2020-09-07 00:05:05。
         /// </summary>
-        [JsonProperty("TimeKey")]
+        [Newtonsoft.Json.JsonProperty("TimeKey")]
         public string TimeKey{ get; set; }
 
         /// <summary>
         /// 视频时长-标清SD，单位：秒。
         /// </summary>
-        [JsonProperty("Class1VideoTime")]
+        [Newtonsoft.Json.JsonProperty("Class1VideoTime")]
         public ulong? Class1VideoTime{ get; set; }
 
         /// <summary>
         /// 视频时长-高清HD，单位：秒。
         /// </summary>
-        [JsonProperty("Class2VideoTime")]
+        [Newtonsoft.Json.JsonProperty("Class2VideoTime")]
         public ulong? Class2VideoTime{ get; set; }
 
         /// <summary>
         /// 视频时长-超清HD，单位：秒。
         /// </summary>
-        [JsonProperty("Class3VideoTime")]
+        [Newtonsoft.Json.JsonProperty("Class3VideoTime")]
         public ulong? Class3VideoTime{ get; set; }
 
         /// <summary>
         /// 语音时长，单位：秒。
         /// </summary>
-        [JsonProperty("AudioTime")]
+        [Newtonsoft.Json.JsonProperty("AudioTime")]
         public ulong? AudioTime{ get; set; }
 
 

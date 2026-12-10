@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClarificationWidgetConfig : AbstractModel
+    public class ClarificationWidgetConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// widget id
         /// </summary>
-        [JsonProperty("WidgetId")]
+        [Newtonsoft.Json.JsonProperty("WidgetId")]
         public string WidgetId{ get; set; }
 
         /// <summary>
         /// 澄清widget类型
         /// </summary>
-        [JsonProperty("ClarificationWidgetType")]
+        [Newtonsoft.Json.JsonProperty("ClarificationWidgetType")]
         public long? ClarificationWidgetType{ get; set; }
 
         /// <summary>
         /// Widget名称
         /// </summary>
-        [JsonProperty("WidgetName")]
+        [Newtonsoft.Json.JsonProperty("WidgetName")]
         public string WidgetName{ get; set; }
 
         /// <summary>
         /// Widget预览
         /// </summary>
-        [JsonProperty("WidgetPreview")]
+        [Newtonsoft.Json.JsonProperty("WidgetPreview")]
         public string WidgetPreview{ get; set; }
 
         /// <summary>
         /// 是否启用该Widget作为澄清样式
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

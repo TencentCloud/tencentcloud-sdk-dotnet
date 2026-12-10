@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupDetail : AbstractModel
+    public class SecurityGroupDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 创建安全组的时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 安全组 ID。
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// 安全组名称。
         /// </summary>
-        [JsonProperty("SecurityGroupName")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupName")]
         public string SecurityGroupName{ get; set; }
 
         /// <summary>
         /// 安全组标记。
         /// </summary>
-        [JsonProperty("SecurityGroupRemark")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupRemark")]
         public string SecurityGroupRemark{ get; set; }
 
         /// <summary>
         /// 安全组入站规则，即控制访问数据库的来源。
         /// </summary>
-        [JsonProperty("InboundRule")]
+        [Newtonsoft.Json.JsonProperty("InboundRule")]
         public SecurityGroupsInboundAndOutbound[] InboundRule{ get; set; }
 
         /// <summary>
         /// 安全组出站规则。
         /// </summary>
-        [JsonProperty("OutboundRule")]
+        [Newtonsoft.Json.JsonProperty("OutboundRule")]
         public SecurityGroupsInboundAndOutbound[] OutboundRule{ get; set; }
 
 

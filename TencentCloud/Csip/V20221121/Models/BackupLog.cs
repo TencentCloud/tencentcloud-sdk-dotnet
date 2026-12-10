@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupLog : AbstractModel
+    public class BackupLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>索引</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>索引开始时间</p>
         /// </summary>
-        [JsonProperty("IndexStartTime")]
+        [Newtonsoft.Json.JsonProperty("IndexStartTime")]
         public long? IndexStartTime{ get; set; }
 
         /// <summary>
         /// <p>索引结束时间</p>
         /// </summary>
-        [JsonProperty("IndexEndTime")]
+        [Newtonsoft.Json.JsonProperty("IndexEndTime")]
         public long? IndexEndTime{ get; set; }
 
         /// <summary>
         /// <p>备份后压缩的大小，单位M</p>
         /// </summary>
-        [JsonProperty("BackupSize")]
+        [Newtonsoft.Json.JsonProperty("BackupSize")]
         public long? BackupSize{ get; set; }
 
         /// <summary>
         /// <p>日志状态 0备份未完成， 1备份文件，2恢复中，3已恢复，4.已删除</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>恢复剩余的分钟数，分钟，需要前端转换</p>
         /// </summary>
-        [JsonProperty("RestoreProcessRemindTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreProcessRemindTime")]
         public long? RestoreProcessRemindTime{ get; set; }
 
         /// <summary>
         /// <p>恢复日志保留的时间</p>
         /// </summary>
-        [JsonProperty("RestoreRemindTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreRemindTime")]
         public long? RestoreRemindTime{ get; set; }
 
         /// <summary>
         /// <p>恢复索引大小</p>
         /// </summary>
-        [JsonProperty("RestoreIndexSize")]
+        [Newtonsoft.Json.JsonProperty("RestoreIndexSize")]
         public long? RestoreIndexSize{ get; set; }
 
         /// <summary>
         /// <p>恢复日志执行结束时间</p>
         /// </summary>
-        [JsonProperty("RestoreEndTime")]
+        [Newtonsoft.Json.JsonProperty("RestoreEndTime")]
         public long? RestoreEndTime{ get; set; }
 
         /// <summary>
         /// <p>备份所属的appId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>备份所属的资产ID</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public ulong? AssetId{ get; set; }
 
         /// <summary>
         /// <p>账号昵称</p>
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// <p>资产所属账号uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>实例类型</p><p>枚举值：</p><ul><li>cdb：  cdb</li><li>mariadb： mariadb</li></ul>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
 

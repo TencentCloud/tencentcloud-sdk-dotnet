@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusRegionItem : AbstractModel
+    public class PrometheusRegionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 区域 ID
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 区域状态( 0: 不可用；1: 可用)
         /// </summary>
-        [JsonProperty("RegionState")]
+        [Newtonsoft.Json.JsonProperty("RegionState")]
         public long? RegionState{ get; set; }
 
         /// <summary>
         /// 区域名(中文)
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 区域名(英文缩写)
         /// </summary>
-        [JsonProperty("RegionShortName")]
+        [Newtonsoft.Json.JsonProperty("RegionShortName")]
         public string RegionShortName{ get; set; }
 
         /// <summary>
         /// 区域所在大区名
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 1-仅支持预付费，2-仅支持后付费，3-支持两种计费模式实例
         /// </summary>
-        [JsonProperty("RegionPayMode")]
+        [Newtonsoft.Json.JsonProperty("RegionPayMode")]
         public long? RegionPayMode{ get; set; }
 
 

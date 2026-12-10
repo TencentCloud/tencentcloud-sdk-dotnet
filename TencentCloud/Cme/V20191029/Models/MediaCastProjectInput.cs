@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastProjectInput : AbstractModel
+    public class MediaCastProjectInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入源列表。输入源列表最大个数为100.
         /// </summary>
-        [JsonProperty("SourceInfos")]
+        [Newtonsoft.Json.JsonProperty("SourceInfos")]
         public MediaCastSourceInfo[] SourceInfos{ get; set; }
 
         /// <summary>
         /// 输出源列表。输出源列表最大个数为10.
         /// </summary>
-        [JsonProperty("DestinationInfos")]
+        [Newtonsoft.Json.JsonProperty("DestinationInfos")]
         public MediaCastDestinationInfo[] DestinationInfos{ get; set; }
 
         /// <summary>
         /// 输出媒体配置。
         /// </summary>
-        [JsonProperty("OutputMediaSetting")]
+        [Newtonsoft.Json.JsonProperty("OutputMediaSetting")]
         public MediaCastOutputMediaSetting OutputMediaSetting{ get; set; }
 
         /// <summary>
         /// 播放控制参数。
         /// </summary>
-        [JsonProperty("PlaySetting")]
+        [Newtonsoft.Json.JsonProperty("PlaySetting")]
         public MediaCastPlaySetting PlaySetting{ get; set; }
 
 

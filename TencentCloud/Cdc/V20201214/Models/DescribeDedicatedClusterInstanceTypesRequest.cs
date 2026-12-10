@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDedicatedClusterInstanceTypesRequest : AbstractModel
+    public class DescribeDedicatedClusterInstanceTypesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询的专用集群id
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
 

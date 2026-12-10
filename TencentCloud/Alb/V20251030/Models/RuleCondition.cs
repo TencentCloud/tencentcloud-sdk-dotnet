@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCondition : AbstractModel
+    public class RuleCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,19 +32,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// Cookie：Cookie。
         /// SourceIp：源 IP。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Cookie配置。
         /// </summary>
-        [JsonProperty("CookieConfig")]
+        [Newtonsoft.Json.JsonProperty("CookieConfig")]
         public HTTPCookieInfo[] CookieConfig{ get; set; }
 
         /// <summary>
         /// HTTP Header配置。
         /// </summary>
-        [JsonProperty("HeaderConfig")]
+        [Newtonsoft.Json.JsonProperty("HeaderConfig")]
         public HTTPHeaderInfo HeaderConfig{ get; set; }
 
         /// <summary>
@@ -56,13 +54,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 正则匹配，波浪线（~）开头为正则匹配，支持的字符集为：a-z 0-9 . - ? = ~ _ - + \ ^ * ! $ & | ( ) [ ] 。
         /// 通配匹配，星号（*）多字符通配，半角问号（?）单字符通配，支持的字符集为：a-z 0-9 . - _ * ?。
         /// </summary>
-        [JsonProperty("HostConfig")]
+        [Newtonsoft.Json.JsonProperty("HostConfig")]
         public string[] HostConfig{ get; set; }
 
         /// <summary>
         /// 请求方法。取值：HEAD、GET、POST、OPTIONS、PUT、PATCH、DELETE。
         /// </summary>
-        [JsonProperty("MethodConfig")]
+        [Newtonsoft.Json.JsonProperty("MethodConfig")]
         public string[] MethodConfig{ get; set; }
 
         /// <summary>
@@ -71,19 +69,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 正则匹配，需以 ~ 开头，~ 开头表示区分大小写， ~* 开头表示不区分大小写，支持的字符集为： a-z A-Z 0-9 . - _ / = ?  ~ ^ * $ : ( ) [ ] + |。
         /// 通配匹配，* 表示多字符通配，? 表示单字符通配，支持的字符集为：a-z A-Z 0-9 . - _ / =  :。
         /// </summary>
-        [JsonProperty("PathConfig")]
+        [Newtonsoft.Json.JsonProperty("PathConfig")]
         public string[] PathConfig{ get; set; }
 
         /// <summary>
         /// 查询字符串配置。
         /// </summary>
-        [JsonProperty("QueryStringConfig")]
+        [Newtonsoft.Json.JsonProperty("QueryStringConfig")]
         public HTTPQueryStringInfo[] QueryStringConfig{ get; set; }
 
         /// <summary>
         /// 源IP匹配配置。CIDR格式，IP地址x.x.x.x/32，IP网段x.x.x.x/24。
         /// </summary>
-        [JsonProperty("SourceIpConfig")]
+        [Newtonsoft.Json.JsonProperty("SourceIpConfig")]
         public string[] SourceIpConfig{ get; set; }
 
 

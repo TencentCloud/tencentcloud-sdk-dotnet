@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityControlData : AbstractModel
+    public class QualityControlData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>为true时表示视频无音频轨。</p>
         /// </summary>
-        [JsonProperty("NoAudio")]
+        [Newtonsoft.Json.JsonProperty("NoAudio")]
         public bool? NoAudio{ get; set; }
 
         /// <summary>
         /// <p>为true时表示视频无视频轨。</p>
         /// </summary>
-        [JsonProperty("NoVideo")]
+        [Newtonsoft.Json.JsonProperty("NoVideo")]
         public bool? NoVideo{ get; set; }
 
         /// <summary>
         /// <p>视频无参考质量评分，百分制。</p>
         /// </summary>
-        [JsonProperty("QualityEvaluationScore")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluationScore")]
         public long? QualityEvaluationScore{ get; set; }
 
         /// <summary>
         /// <p>视频无参考质量评分，MOS分数。</p>
         /// </summary>
-        [JsonProperty("QualityEvaluationMeanOpinionScore")]
+        [Newtonsoft.Json.JsonProperty("QualityEvaluationMeanOpinionScore")]
         public float? QualityEvaluationMeanOpinionScore{ get; set; }
 
         /// <summary>
         /// <p>视频美学评分，范围：[0,100]。</p>
         /// </summary>
-        [JsonProperty("AestheticEvaluationScore")]
+        [Newtonsoft.Json.JsonProperty("AestheticEvaluationScore")]
         public long? AestheticEvaluationScore{ get; set; }
 
         /// <summary>
         /// <p>内容质检检出异常项。</p>
         /// </summary>
-        [JsonProperty("QualityControlResultSet")]
+        [Newtonsoft.Json.JsonProperty("QualityControlResultSet")]
         public QualityControlResult[] QualityControlResultSet{ get; set; }
 
         /// <summary>
         /// <p>格式诊断检出异常项。</p>
         /// </summary>
-        [JsonProperty("ContainerDiagnoseResultSet")]
+        [Newtonsoft.Json.JsonProperty("ContainerDiagnoseResultSet")]
         public ContainerDiagnoseResultItem[] ContainerDiagnoseResultSet{ get; set; }
 
         /// <summary>
         /// <p>LLM大模型AIGC质量检测结果。</p>
         /// </summary>
-        [JsonProperty("LLMDetectionReport")]
+        [Newtonsoft.Json.JsonProperty("LLMDetectionReport")]
         public LLMDetectionReport LLMDetectionReport{ get; set; }
 
 

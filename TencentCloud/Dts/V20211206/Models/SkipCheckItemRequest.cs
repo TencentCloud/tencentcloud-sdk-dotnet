@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkipCheckItemRequest : AbstractModel
+    public class SkipCheckItemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据迁移任务ID，可通过[DescribeMigrationJobs](https://cloud.tencent.com/document/product/571/82084)接口获取。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 需要跳过校验项的步骤id，需要通过[DescribeMigrationCheckJob](https://cloud.tencent.com/document/product/571/82086)接口返回StepInfo[i].StepId字段获取，例如：["OptimizeCheck"]
         /// </summary>
-        [JsonProperty("StepIds")]
+        [Newtonsoft.Json.JsonProperty("StepIds")]
         public string[] StepIds{ get; set; }
 
         /// <summary>
         /// 当出现外键依赖检查导致校验不通过时、可以通过该字段选择是否迁移外键依赖，当StepIds包含ConstraintCheck且该字段值为shield时表示不迁移外键依赖、当StepIds包含ConstraintCheck且值为migrate时表示迁移外键依赖
         /// </summary>
-        [JsonProperty("ForeignKeyFlag")]
+        [Newtonsoft.Json.JsonProperty("ForeignKeyFlag")]
         public string ForeignKeyFlag{ get; set; }
 
 

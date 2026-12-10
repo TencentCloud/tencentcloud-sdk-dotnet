@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Condition : AbstractModel
+    public class Condition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Filters 条件过滤
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// FilterGroups 条件过滤组
         /// </summary>
-        [JsonProperty("FilterGroups")]
+        [Newtonsoft.Json.JsonProperty("FilterGroups")]
         public FilterGroup[] FilterGroups{ get; set; }
 
         /// <summary>
         /// Sort 排序字段
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public Sort Sort{ get; set; }
 
         /// <summary>
         /// PageSize 每页获取数(只支持32位)
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// PageNum 获取第几页(只支持32位)
         /// </summary>
-        [JsonProperty("PageNum")]
+        [Newtonsoft.Json.JsonProperty("PageNum")]
         public long? PageNum{ get; set; }
 
         /// <summary>
         /// 复杂查询规则条件查询项（支持任意层级AND/OR组合）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RulePayload")]
+        [Newtonsoft.Json.JsonProperty("RulePayload")]
         public RulePayload RulePayload{ get; set; }
 
         /// <summary>
         /// 规则模式：0-使用旧的FilterGroups，1-使用新的RulePayload
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RulePayloadMode")]
+        [Newtonsoft.Json.JsonProperty("RulePayloadMode")]
         public long? RulePayloadMode{ get; set; }
 
 

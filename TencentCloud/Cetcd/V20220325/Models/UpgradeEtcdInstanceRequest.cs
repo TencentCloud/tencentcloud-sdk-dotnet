@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeEtcdInstanceRequest : AbstractModel
+    public class UpgradeEtcdInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// etcd版本
         /// </summary>
-        [JsonProperty("EtcdVersion")]
+        [Newtonsoft.Json.JsonProperty("EtcdVersion")]
         public string EtcdVersion{ get; set; }
 
 

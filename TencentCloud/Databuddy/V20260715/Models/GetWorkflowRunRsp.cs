@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetWorkflowRunRsp : AbstractModel
+    public class GetWorkflowRunRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作流运行信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkflowRun")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRun")]
         public WorkflowRun WorkflowRun{ get; set; }
 
 

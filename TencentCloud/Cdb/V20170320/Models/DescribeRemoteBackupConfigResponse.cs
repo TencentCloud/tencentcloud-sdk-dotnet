@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRemoteBackupConfigResponse : AbstractModel
+    public class DescribeRemoteBackupConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异地备份保留时间，单位为天
         /// </summary>
-        [JsonProperty("ExpireDays")]
+        [Newtonsoft.Json.JsonProperty("ExpireDays")]
         public long? ExpireDays{ get; set; }
 
         /// <summary>
         /// 异地数据备份开关，off - 关闭异地备份，on-开启异地备份
         /// </summary>
-        [JsonProperty("RemoteBackupSave")]
+        [Newtonsoft.Json.JsonProperty("RemoteBackupSave")]
         public string RemoteBackupSave{ get; set; }
 
         /// <summary>
         /// 异地日志备份开关，off - 关闭异地备份，on-开启异地备份，只有在参数RemoteBackupSave为on时，RemoteBinlogSave参数才可设置为on
         /// </summary>
-        [JsonProperty("RemoteBinlogSave")]
+        [Newtonsoft.Json.JsonProperty("RemoteBinlogSave")]
         public string RemoteBinlogSave{ get; set; }
 
         /// <summary>
         /// 用户已设置异地备份地域列表
         /// </summary>
-        [JsonProperty("RemoteRegion")]
+        [Newtonsoft.Json.JsonProperty("RemoteRegion")]
         public string[] RemoteRegion{ get; set; }
 
         /// <summary>
         /// 用户可设置异地备份地域列表
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public string[] RegionList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartPublishLiveStreamRequest : AbstractModel
+    public class StartPublishLiveStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否转码，0表示无需转码，1表示需要转码。是否收取转码费是由WithTranscoding参数决定的，WithTranscoding为0，表示旁路转推，不会收取转码费用，WithTranscoding为1，表示混流转推，会收取转码费用。 示例值：1
         /// </summary>
-        [JsonProperty("WithTranscoding")]
+        [Newtonsoft.Json.JsonProperty("WithTranscoding")]
         public long? WithTranscoding{ get; set; }
 
         /// <summary>
         /// 所有参与混流转推的主播持续离开TRTC房间或切换成观众超过MaxIdleTime的时长，自动停止转推，单位：秒。默认值为 30 秒，该值需大于等于 5秒，且小于等于 86400秒(24小时)。
         /// </summary>
-        [JsonProperty("MaxIdleTime")]
+        [Newtonsoft.Json.JsonProperty("MaxIdleTime")]
         public long? MaxIdleTime{ get; set; }
 
         /// <summary>
         /// 转推视频参数
         /// </summary>
-        [JsonProperty("VideoParams")]
+        [Newtonsoft.Json.JsonProperty("VideoParams")]
         public VideoParams VideoParams{ get; set; }
 
         /// <summary>
         /// 转推的URL参数，一个任务最多支持10个推流URL
         /// </summary>
-        [JsonProperty("PublishParams")]
+        [Newtonsoft.Json.JsonProperty("PublishParams")]
         public PublishParams[] PublishParams{ get; set; }
 
 

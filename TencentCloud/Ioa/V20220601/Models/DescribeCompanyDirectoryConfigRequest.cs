@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCompanyDirectoryConfigRequest : AbstractModel
+    public class DescribeCompanyDirectoryConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>企业目录 ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

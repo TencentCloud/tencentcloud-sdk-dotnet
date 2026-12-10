@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowBatchUrlInfo : AbstractModel
+    public class FlowBatchUrlInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量签署合同和签署方的信息，用于补充动态签署人。
         /// </summary>
-        [JsonProperty("FlowBatchApproverInfos")]
+        [Newtonsoft.Json.JsonProperty("FlowBatchApproverInfos")]
         public FlowBatchApproverInfo[] FlowBatchApproverInfos{ get; set; }
 
 

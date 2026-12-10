@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudTranscriptionRequest : AbstractModel
+    public class CreateCloudTranscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TRTC的<a href="https://cloud.tencent.com/document/product/647/46351#sdkappid">SdkAppId</a>，和转录的房间所对应的SdkAppId相同。</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>TRTC的<a href="https://cloud.tencent.com/document/product/647/46351#roomid">RoomId</a>，转录的TRTC房间所对应的RoomId。注：房间号类型默认为整型，若房间号类型为字符串，请通过RoomIdType指定。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// <p>房间信息RoomType，必须和转录的房间所对应的RoomId类型相同，0为整型房间号，1为字符串房间号。</p>
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
         /// <summary>
         /// <p>转录服务加入TRTC房间的参数。</p>
         /// </summary>
-        [JsonProperty("TranscriptionParam")]
+        [Newtonsoft.Json.JsonProperty("TranscriptionParam")]
         public TranscriptionParam TranscriptionParam{ get; set; }
 
         /// <summary>
         /// <p>转录服务ASR使用的参数。</p>
         /// </summary>
-        [JsonProperty("AsrParam")]
+        [Newtonsoft.Json.JsonProperty("AsrParam")]
         public AsrParam AsrParam{ get; set; }
 
         /// <summary>
         /// <p>转录服务翻译使用的参数。</p>
         /// </summary>
-        [JsonProperty("TranslationParam")]
+        [Newtonsoft.Json.JsonProperty("TranslationParam")]
         public TranslationParam TranslationParam{ get; set; }
 
         /// <summary>
         /// <p>转录服务TTS使用的参数。</p>
         /// </summary>
-        [JsonProperty("TTSParam")]
+        [Newtonsoft.Json.JsonProperty("TTSParam")]
         public TTSParam[] TTSParam{ get; set; }
 
 

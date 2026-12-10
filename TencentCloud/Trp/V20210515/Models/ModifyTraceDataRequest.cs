@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTraceDataRequest : AbstractModel
+    public class ModifyTraceDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 溯源ID
         /// </summary>
-        [JsonProperty("TraceId")]
+        [Newtonsoft.Json.JsonProperty("TraceId")]
         public string TraceId{ get; set; }
 
         /// <summary>
         /// 批次ID
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 生产溯源任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 溯源信息
         /// </summary>
-        [JsonProperty("TraceItems")]
+        [Newtonsoft.Json.JsonProperty("TraceItems")]
         public TraceItem[] TraceItems{ get; set; }
 
         /// <summary>
         /// 溯源阶段名称
         /// </summary>
-        [JsonProperty("PhaseName")]
+        [Newtonsoft.Json.JsonProperty("PhaseName")]
         public string PhaseName{ get; set; }
 
         /// <summary>
         /// 环节数据
         /// </summary>
-        [JsonProperty("PhaseData")]
+        [Newtonsoft.Json.JsonProperty("PhaseData")]
         public PhaseData PhaseData{ get; set; }
 
         /// <summary>
         /// 溯源状态 0: 无效, 1: 有效
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 排序
         /// </summary>
-        [JsonProperty("Rank")]
+        [Newtonsoft.Json.JsonProperty("Rank")]
         public ulong? Rank{ get; set; }
 
         /// <summary>
         /// [无效] 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// [无效] 溯源码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// [无效] 溯源阶段 0:商品 1:通用 2:生产溯源 3:销售溯源
         /// </summary>
-        [JsonProperty("Phase")]
+        [Newtonsoft.Json.JsonProperty("Phase")]
         public ulong? Phase{ get; set; }
 
         /// <summary>
         /// [无效] 溯源时间
         /// </summary>
-        [JsonProperty("TraceTime")]
+        [Newtonsoft.Json.JsonProperty("TraceTime")]
         public string TraceTime{ get; set; }
 
         /// <summary>
         /// [无效] 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// [无效] 上链状态
         /// </summary>
-        [JsonProperty("ChainStatus")]
+        [Newtonsoft.Json.JsonProperty("ChainStatus")]
         public ulong? ChainStatus{ get; set; }
 
         /// <summary>
         /// [无效] 上链时间
         /// </summary>
-        [JsonProperty("ChainTime")]
+        [Newtonsoft.Json.JsonProperty("ChainTime")]
         public string ChainTime{ get; set; }
 
         /// <summary>
         /// [无效] 上链数据
         /// </summary>
-        [JsonProperty("ChainData")]
+        [Newtonsoft.Json.JsonProperty("ChainData")]
         public ChainData ChainData{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlDeviceSnapshotRequest : AbstractModel
+    public class ControlDeviceSnapshotRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道ID
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 连拍张数，可选值范围1～10
         /// </summary>
-        [JsonProperty("SnapNum")]
+        [Newtonsoft.Json.JsonProperty("SnapNum")]
         public long? SnapNum{ get; set; }
 
         /// <summary>
         /// 抓拍间隔时间，可选值范围1～1800
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// 图片存储时间，默认 7 天，仅支持（7, 15, 30, 60, 90, 180, 365）天
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public long? Expire{ get; set; }
 
 

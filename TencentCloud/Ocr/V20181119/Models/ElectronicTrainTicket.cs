@@ -17,213 +17,211 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElectronicTrainTicket : AbstractModel
+    public class ElectronicTrainTicket : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>购方名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BuyerName")]
+        [Newtonsoft.Json.JsonProperty("BuyerName")]
         public string BuyerName{ get; set; }
 
         /// <summary>
         /// <p>购方识别号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BuyerTaxCode")]
+        [Newtonsoft.Json.JsonProperty("BuyerTaxCode")]
         public string BuyerTaxCode{ get; set; }
 
         /// <summary>
         /// <p>发票号码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// <p>开票日期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>价税合计（中文大写）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCN")]
+        [Newtonsoft.Json.JsonProperty("TotalCN")]
         public string TotalCN{ get; set; }
 
         /// <summary>
         /// <p>税额</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
         /// <summary>
         /// <p>业务类型，0：退票，1:售票</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>出发时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeGetOn")]
+        [Newtonsoft.Json.JsonProperty("TimeGetOn")]
         public string TimeGetOn{ get; set; }
 
         /// <summary>
         /// <p>车次</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainNumber")]
+        [Newtonsoft.Json.JsonProperty("TrainNumber")]
         public string TrainNumber{ get; set; }
 
         /// <summary>
         /// <p>发票代码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// <p>席别</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SeatType")]
+        [Newtonsoft.Json.JsonProperty("SeatType")]
         public string SeatType{ get; set; }
 
         /// <summary>
         /// <p>乘车日期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DateGetOn")]
+        [Newtonsoft.Json.JsonProperty("DateGetOn")]
         public string DateGetOn{ get; set; }
 
         /// <summary>
         /// <p>车厢</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainCabin")]
+        [Newtonsoft.Json.JsonProperty("TrainCabin")]
         public string TrainCabin{ get; set; }
 
         /// <summary>
         /// <p>出发站</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StationGetOn")]
+        [Newtonsoft.Json.JsonProperty("StationGetOn")]
         public string StationGetOn{ get; set; }
 
         /// <summary>
         /// <p>电子客票号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ElectronicNumber")]
+        [Newtonsoft.Json.JsonProperty("ElectronicNumber")]
         public string ElectronicNumber{ get; set; }
 
         /// <summary>
         /// <p>姓名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PassengerName")]
+        [Newtonsoft.Json.JsonProperty("PassengerName")]
         public string PassengerName{ get; set; }
 
         /// <summary>
         /// <p>证件号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PassengerNo")]
+        [Newtonsoft.Json.JsonProperty("PassengerNo")]
         public string PassengerNo{ get; set; }
 
         /// <summary>
         /// <p>金额</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public string Amount{ get; set; }
 
         /// <summary>
         /// <p>到达站</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StationGetOff")]
+        [Newtonsoft.Json.JsonProperty("StationGetOff")]
         public string StationGetOff{ get; set; }
 
         /// <summary>
         /// <p>税率</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaxRate")]
+        [Newtonsoft.Json.JsonProperty("TaxRate")]
         public string TaxRate{ get; set; }
 
         /// <summary>
         /// <p>席位</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Seat")]
+        [Newtonsoft.Json.JsonProperty("Seat")]
         public string Seat{ get; set; }
 
         /// <summary>
         /// <p>价税合计</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// <p>校验码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckCode")]
+        [Newtonsoft.Json.JsonProperty("CheckCode")]
         public string CheckCode{ get; set; }
 
         /// <summary>
         /// <p>发票状态代码，0正常 1 未更新  2作废 3已红冲</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StateCode")]
+        [Newtonsoft.Json.JsonProperty("StateCode")]
         public string StateCode{ get; set; }
 
         /// <summary>
         /// <p>发票类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>空调特征</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AirConditionerFeature")]
+        [Newtonsoft.Json.JsonProperty("AirConditionerFeature")]
         public string AirConditionerFeature{ get; set; }
 
         /// <summary>
         /// <p>票种，不替代 VatInvoice.Type。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TicketType")]
+        [Newtonsoft.Json.JsonProperty("TicketType")]
         public string TicketType{ get; set; }
 
         /// <summary>
         /// <p>原始税率</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OriginalTaxRate")]
+        [Newtonsoft.Json.JsonProperty("OriginalTaxRate")]
         public string OriginalTaxRate{ get; set; }
 
         /// <summary>
         /// <p>全电发票号码，映射源字段 qdfphm。</p>
         /// </summary>
-        [JsonProperty("FullElectronicNumber")]
+        [Newtonsoft.Json.JsonProperty("FullElectronicNumber")]
         public string FullElectronicNumber{ get; set; }
 
 

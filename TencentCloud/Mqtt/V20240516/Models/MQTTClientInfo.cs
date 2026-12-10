@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MQTTClientInfo : AbstractModel
+    public class MQTTClientInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端ID
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// 客户端网络地址
         /// </summary>
-        [JsonProperty("ClientAddress")]
+        [Newtonsoft.Json.JsonProperty("ClientAddress")]
         public string ClientAddress{ get; set; }
 
         /// <summary>
@@ -42,55 +40,55 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// 4：表示 MQTT 3.1.1
         /// 5：表示MQTT 5.0协议
         /// </summary>
-        [JsonProperty("ProtocolVersion")]
+        [Newtonsoft.Json.JsonProperty("ProtocolVersion")]
         public long? ProtocolVersion{ get; set; }
 
         /// <summary>
         /// 保持连接时间，单位：秒
         /// </summary>
-        [JsonProperty("Keepalive")]
+        [Newtonsoft.Json.JsonProperty("Keepalive")]
         public long? Keepalive{ get; set; }
 
         /// <summary>
         /// 连接状态，CONNECTED 已连接，DISCONNECTED 未连接
         /// </summary>
-        [JsonProperty("ConnectionStatus")]
+        [Newtonsoft.Json.JsonProperty("ConnectionStatus")]
         public string ConnectionStatus{ get; set; }
 
         /// <summary>
         /// 客户端创建时间，毫秒级时间戳 。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 上次建立连接时间，毫秒级时间戳 。
         /// </summary>
-        [JsonProperty("ConnectTime")]
+        [Newtonsoft.Json.JsonProperty("ConnectTime")]
         public long? ConnectTime{ get; set; }
 
         /// <summary>
         /// 上次断开连接时间，仅对持久会话（cleanSession=false）并且客户端当前未连接时有意义，毫秒级时间戳 。
         /// </summary>
-        [JsonProperty("DisconnectTime")]
+        [Newtonsoft.Json.JsonProperty("DisconnectTime")]
         public long? DisconnectTime{ get; set; }
 
         /// <summary>
         /// 客户端的订阅列表
         /// </summary>
-        [JsonProperty("MQTTClientSubscriptions")]
+        [Newtonsoft.Json.JsonProperty("MQTTClientSubscriptions")]
         public MQTTClientSubscription[] MQTTClientSubscriptions{ get; set; }
 
         /// <summary>
         /// clean-session标志，在客户端使用mqtt5协议时，该字段即clean-start
         /// </summary>
-        [JsonProperty("CleanSession")]
+        [Newtonsoft.Json.JsonProperty("CleanSession")]
         public bool? CleanSession{ get; set; }
 
         /// <summary>
         /// MQTT5协议：expireIntervalInSeconds
         /// </summary>
-        [JsonProperty("ExpireIntervalInSeconds")]
+        [Newtonsoft.Json.JsonProperty("ExpireIntervalInSeconds")]
         public long? ExpireIntervalInSeconds{ get; set; }
 
 

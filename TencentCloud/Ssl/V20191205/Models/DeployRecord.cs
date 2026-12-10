@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployRecord : AbstractModel
+    public class DeployRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 成功总数
         /// </summary>
-        [JsonProperty("SuccessTotalCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessTotalCount")]
         public long? SuccessTotalCount{ get; set; }
 
         /// <summary>
         /// 失败总数
         /// </summary>
-        [JsonProperty("FailedTotalCount")]
+        [Newtonsoft.Json.JsonProperty("FailedTotalCount")]
         public long? FailedTotalCount{ get; set; }
 
         /// <summary>
         /// 部署中总数
         /// </summary>
-        [JsonProperty("RunningTotalCount")]
+        [Newtonsoft.Json.JsonProperty("RunningTotalCount")]
         public long? RunningTotalCount{ get; set; }
 
         /// <summary>
         /// 部署记录类型 0 为部署， 1 为回滚
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 部署记录详情列表
         /// </summary>
-        [JsonProperty("RecordDetailList")]
+        [Newtonsoft.Json.JsonProperty("RecordDetailList")]
         public DeployRecordList[] RecordDetailList{ get; set; }
 
         /// <summary>
         /// 托管资源部署状态：0 等待部署， 1 部署成功， 2 部署失败 3 部署中， 4 回滚成功， 5 回滚失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 托管资源创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 待部署总数
         /// </summary>
-        [JsonProperty("PendingTotalCount")]
+        [Newtonsoft.Json.JsonProperty("PendingTotalCount")]
         public long? PendingTotalCount{ get; set; }
 
 

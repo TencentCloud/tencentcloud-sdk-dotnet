@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocumentParseUsageDetail : AbstractModel
+    public class DocumentParseUsageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>消耗资源数（PU）</p>
         /// </summary>
-        [JsonProperty("ConsumptionPu")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionPu")]
         public float? ConsumptionPu{ get; set; }
 
         /// <summary>
         /// <p>文档 ID</p>
         /// </summary>
-        [JsonProperty("DocId")]
+        [Newtonsoft.Json.JsonProperty("DocId")]
         public string DocId{ get; set; }
 
         /// <summary>
         /// <p>文档解析方式：离线文档解析、实时文档解析。上报值 OfflineUpload 对应离线文档解析；RealtimeUpload、RealTimeDocParse 对应实时文档解析</p>
         /// </summary>
-        [JsonProperty("DocUsageMethod")]
+        [Newtonsoft.Json.JsonProperty("DocUsageMethod")]
         public string DocUsageMethod{ get; set; }
 
         /// <summary>
         /// <p>知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>解析页数</p>
         /// </summary>
-        [JsonProperty("ParsedPageCount")]
+        [Newtonsoft.Json.JsonProperty("ParsedPageCount")]
         public string ParsedPageCount{ get; set; }
 
 

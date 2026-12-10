@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficMirror : AbstractModel
+    public class TrafficMirror : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 流量镜像实例。
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 流量镜像名字。
         /// </summary>
-        [JsonProperty("TrafficMirrorName")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorName")]
         public string TrafficMirrorName{ get; set; }
 
         /// <summary>
         /// 流量镜像描述。
         /// </summary>
-        [JsonProperty("TrafficMirrorDescribe")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorDescribe")]
         public string TrafficMirrorDescribe{ get; set; }
 
         /// <summary>
         /// 流量镜像状态。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 流量镜像采集方向。
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// 流量镜像采集对象。
         /// </summary>
-        [JsonProperty("CollectorSrcs")]
+        [Newtonsoft.Json.JsonProperty("CollectorSrcs")]
         public string[] CollectorSrcs{ get; set; }
 
         /// <summary>
         /// 流量镜像过滤的nat网关实例ID。
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// 流量镜像过滤的五元组规则。
         /// </summary>
-        [JsonProperty("CollectorNormalFilters")]
+        [Newtonsoft.Json.JsonProperty("CollectorNormalFilters")]
         public TrafficMirrorFilter[] CollectorNormalFilters{ get; set; }
 
         /// <summary>
         /// 流量镜接收目标。
         /// </summary>
-        [JsonProperty("CollectorTarget")]
+        [Newtonsoft.Json.JsonProperty("CollectorTarget")]
         public TrafficMirrorTarget CollectorTarget{ get; set; }
 
         /// <summary>
         /// 流量镜像创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 流量镜像的类型。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 流量镜像所属的子网ID。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 流量镜接收目标资源信息，当接收目标为ENI和CLB时返回。
         /// </summary>
-        [JsonProperty("TargetInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetInfo")]
         public TrafficMirrorTargetResourceInfo[] TargetInfo{ get; set; }
 
         /// <summary>
         /// 流量镜像入站过滤规则。
         /// </summary>
-        [JsonProperty("IngressFilterRules")]
+        [Newtonsoft.Json.JsonProperty("IngressFilterRules")]
         public TrafficMirrorFilter[] IngressFilterRules{ get; set; }
 
         /// <summary>
         /// 流量镜像出站过滤规则。
         /// </summary>
-        [JsonProperty("EgressFilterRules")]
+        [Newtonsoft.Json.JsonProperty("EgressFilterRules")]
         public TrafficMirrorFilter[] EgressFilterRules{ get; set; }
 
 

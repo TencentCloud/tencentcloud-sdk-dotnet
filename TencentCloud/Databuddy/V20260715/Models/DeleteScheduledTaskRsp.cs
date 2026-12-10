@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteScheduledTaskRsp : AbstractModel
+    public class DeleteScheduledTaskRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除是否成功
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

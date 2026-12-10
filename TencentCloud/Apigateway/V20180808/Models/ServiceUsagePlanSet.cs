@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceUsagePlanSet : AbstractModel
+    public class ServiceUsagePlanSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务上绑定的使用计划总数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 服务上绑定的使用计划列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceUsagePlanList")]
+        [Newtonsoft.Json.JsonProperty("ServiceUsagePlanList")]
         public ApiUsagePlan[] ServiceUsagePlanList{ get; set; }
 
 

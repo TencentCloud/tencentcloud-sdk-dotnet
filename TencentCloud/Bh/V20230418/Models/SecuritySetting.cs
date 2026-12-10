@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecuritySetting : AbstractModel
+    public class SecuritySetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 认证方式设置
         /// </summary>
-        [JsonProperty("AuthMode")]
+        [Newtonsoft.Json.JsonProperty("AuthMode")]
         public AuthModeSetting AuthMode{ get; set; }
 
         /// <summary>
         /// 密码安全设置
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public PasswordSetting Password{ get; set; }
 
         /// <summary>
         /// 登录安全设置
         /// </summary>
-        [JsonProperty("Login")]
+        [Newtonsoft.Json.JsonProperty("Login")]
         public LoginSetting Login{ get; set; }
 
         /// <summary>
         /// LDAP配置信息
         /// </summary>
-        [JsonProperty("LDAP")]
+        [Newtonsoft.Json.JsonProperty("LDAP")]
         public LDAPSetting LDAP{ get; set; }
 
         /// <summary>
         /// OAuth配置信息
         /// </summary>
-        [JsonProperty("OAuth")]
+        [Newtonsoft.Json.JsonProperty("OAuth")]
         public OAuthSetting OAuth{ get; set; }
 
         /// <summary>
         /// 国密认证方式设置
         /// </summary>
-        [JsonProperty("AuthModeGM")]
+        [Newtonsoft.Json.JsonProperty("AuthModeGM")]
         public AuthModeSetting AuthModeGM{ get; set; }
 
         /// <summary>
         /// 资产重连次数
         /// </summary>
-        [JsonProperty("Reconnection")]
+        [Newtonsoft.Json.JsonProperty("Reconnection")]
         public ReconnectionSetting Reconnection{ get; set; }
 
         /// <summary>
         /// 大区环境网络设置
         /// </summary>
-        [JsonProperty("EnvInternetAccess")]
+        [Newtonsoft.Json.JsonProperty("EnvInternetAccess")]
         public EnvInternetAccessSetting EnvInternetAccess{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEipQuotaRequest : AbstractModel
+    public class DescribeEipQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
 

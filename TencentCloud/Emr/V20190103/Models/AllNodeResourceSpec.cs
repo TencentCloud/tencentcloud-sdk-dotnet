@@ -17,63 +17,61 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AllNodeResourceSpec : AbstractModel
+    public class AllNodeResourceSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 描述Master节点资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MasterResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("MasterResourceSpec")]
         public NodeResourceSpec MasterResourceSpec{ get; set; }
 
         /// <summary>
         /// 描述Core节点资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CoreResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("CoreResourceSpec")]
         public NodeResourceSpec CoreResourceSpec{ get; set; }
 
         /// <summary>
         /// 描述Taskr节点资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("TaskResourceSpec")]
         public NodeResourceSpec TaskResourceSpec{ get; set; }
 
         /// <summary>
         /// 描述Common节点资源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CommonResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("CommonResourceSpec")]
         public NodeResourceSpec CommonResourceSpec{ get; set; }
 
         /// <summary>
         /// Master节点数量
         /// </summary>
-        [JsonProperty("MasterCount")]
+        [Newtonsoft.Json.JsonProperty("MasterCount")]
         public long? MasterCount{ get; set; }
 
         /// <summary>
         /// Corer节点数量
         /// </summary>
-        [JsonProperty("CoreCount")]
+        [Newtonsoft.Json.JsonProperty("CoreCount")]
         public long? CoreCount{ get; set; }
 
         /// <summary>
         /// Task节点数量
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public long? TaskCount{ get; set; }
 
         /// <summary>
         /// Common节点数量
         /// </summary>
-        [JsonProperty("CommonCount")]
+        [Newtonsoft.Json.JsonProperty("CommonCount")]
         public long? CommonCount{ get; set; }
 
 

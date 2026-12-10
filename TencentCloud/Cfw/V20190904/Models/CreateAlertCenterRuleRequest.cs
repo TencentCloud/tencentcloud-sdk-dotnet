@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAlertCenterRuleRequest : AbstractModel
+    public class CreateAlertCenterRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 7   7天
         /// -2 永久
         /// </summary>
-        [JsonProperty("HandleTime")]
+        [Newtonsoft.Json.JsonProperty("HandleTime")]
         public long? HandleTime{ get; set; }
 
         /// <summary>
@@ -38,50 +36,50 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// 当HandleIdList 不为空时：1封禁 2放通  
         /// 当HandleIpList 不为空时：3放通 4封禁
         /// </summary>
-        [JsonProperty("HandleType")]
+        [Newtonsoft.Json.JsonProperty("HandleType")]
         public long? HandleType{ get; set; }
 
         /// <summary>
         /// 当前日志方向： 0 出向 1 入向
         /// </summary>
-        [JsonProperty("AlertDirection")]
+        [Newtonsoft.Json.JsonProperty("AlertDirection")]
         public long? AlertDirection{ get; set; }
 
         /// <summary>
         /// 处置方向： 0出向 1入向 0,1出入向 3内网
         /// </summary>
-        [JsonProperty("HandleDirection")]
+        [Newtonsoft.Json.JsonProperty("HandleDirection")]
         public string HandleDirection{ get; set; }
 
         /// <summary>
         /// 处置对象,ID列表，  IdLists和IpList二选一
         /// </summary>
-        [JsonProperty("HandleIdList")]
+        [Newtonsoft.Json.JsonProperty("HandleIdList")]
         public string[] HandleIdList{ get; set; }
 
         /// <summary>
         /// 处置对象,IP列表，  IdLists和IpList二选一
         /// </summary>
-        [JsonProperty("HandleIpList")]
+        [Newtonsoft.Json.JsonProperty("HandleIpList")]
         public string[] HandleIpList{ get; set; }
 
         /// <summary>
         /// 处置描述
         /// </summary>
-        [JsonProperty("HandleComment")]
+        [Newtonsoft.Json.JsonProperty("HandleComment")]
         public string HandleComment{ get; set; }
 
         /// <summary>
         /// 放通原因:
         /// 0默认 1重复 2误报 3紧急放通
         /// </summary>
-        [JsonProperty("IgnoreReason")]
+        [Newtonsoft.Json.JsonProperty("IgnoreReason")]
         public long? IgnoreReason{ get; set; }
 
         /// <summary>
         /// 封禁域名-保留字段
         /// </summary>
-        [JsonProperty("BlockDomain")]
+        [Newtonsoft.Json.JsonProperty("BlockDomain")]
         public string BlockDomain{ get; set; }
 
 

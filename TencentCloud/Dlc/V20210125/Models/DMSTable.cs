@@ -17,130 +17,128 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DMSTable : AbstractModel
+    public class DMSTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视图文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ViewOriginalText")]
+        [Newtonsoft.Json.JsonProperty("ViewOriginalText")]
         public string ViewOriginalText{ get; set; }
 
         /// <summary>
         /// 视图文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ViewExpandedText")]
+        [Newtonsoft.Json.JsonProperty("ViewExpandedText")]
         public string ViewExpandedText{ get; set; }
 
         /// <summary>
         /// hive维护版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Retention")]
+        [Newtonsoft.Json.JsonProperty("Retention")]
         public long? Retention{ get; set; }
 
         /// <summary>
         /// 存储对象
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sds")]
+        [Newtonsoft.Json.JsonProperty("Sds")]
         public DMSSds Sds{ get; set; }
 
         /// <summary>
         /// 分区列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PartitionKeys")]
+        [Newtonsoft.Json.JsonProperty("PartitionKeys")]
         public DMSColumn[] PartitionKeys{ get; set; }
 
         /// <summary>
         /// 分区
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public DMSPartition[] Partitions{ get; set; }
 
         /// <summary>
         /// 表类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// Schema名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 存储大小
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// 记录数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public long? RecordCount{ get; set; }
 
         /// <summary>
         /// 生命周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifeTime")]
+        [Newtonsoft.Json.JsonProperty("LifeTime")]
         public long? LifeTime{ get; set; }
 
         /// <summary>
         /// 最后访问时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
         /// <summary>
         /// 数据更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("DataUpdateTime")]
         public string DataUpdateTime{ get; set; }
 
         /// <summary>
         /// 结构更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StructUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("StructUpdateTime")]
         public string StructUpdateTime{ get; set; }
 
         /// <summary>
         /// 列
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public DMSColumn[] Columns{ get; set; }
 
         /// <summary>
         /// 表名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

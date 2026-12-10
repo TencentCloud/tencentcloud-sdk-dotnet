@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMigrationRequest : AbstractModel
+    public class CreateMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 迁移任务的名称
         /// </summary>
-        [JsonProperty("MigrateName")]
+        [Newtonsoft.Json.JsonProperty("MigrateName")]
         public string MigrateName{ get; set; }
 
         /// <summary>
         /// 迁移类型（1:结构迁移 2:数据迁移 3:增量同步）
         /// </summary>
-        [JsonProperty("MigrateType")]
+        [Newtonsoft.Json.JsonProperty("MigrateType")]
         public ulong? MigrateType{ get; set; }
 
         /// <summary>
         /// 迁移源的类型 1:TencentDB for SQLServer 2:云服务器自建SQLServer数据库 4:SQLServer备份还原 5:SQLServer备份还原（COS方式）
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 迁移源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public MigrateSource Source{ get; set; }
 
         /// <summary>
         /// 迁移目标
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public MigrateTarget Target{ get; set; }
 
         /// <summary>
         /// 迁移DB对象 ，离线迁移不使用（SourceType=4或SourceType=5）。
         /// </summary>
-        [JsonProperty("MigrateDBSet")]
+        [Newtonsoft.Json.JsonProperty("MigrateDBSet")]
         public MigrateDB[] MigrateDBSet{ get; set; }
 
         /// <summary>
         /// 按照ReNameRestoreDatabase中的库进行恢复，并重命名，不填则按照默认方式命名恢复的库，且恢复所有的库。SourceType=5的情况下有效。
         /// </summary>
-        [JsonProperty("RenameRestore")]
+        [Newtonsoft.Json.JsonProperty("RenameRestore")]
         public RenameRestoreDatabase[] RenameRestore{ get; set; }
 
 

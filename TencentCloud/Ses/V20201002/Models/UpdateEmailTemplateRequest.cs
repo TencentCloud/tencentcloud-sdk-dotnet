@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEmailTemplateRequest : AbstractModel
+    public class UpdateEmailTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板内容
         /// </summary>
-        [JsonProperty("TemplateContent")]
+        [Newtonsoft.Json.JsonProperty("TemplateContent")]
         public TemplateContent TemplateContent{ get; set; }
 
         /// <summary>
         /// 模板ID
         /// </summary>
-        [JsonProperty("TemplateID")]
+        [Newtonsoft.Json.JsonProperty("TemplateID")]
         public ulong? TemplateID{ get; set; }
 
         /// <summary>
         /// 模板名字
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
 

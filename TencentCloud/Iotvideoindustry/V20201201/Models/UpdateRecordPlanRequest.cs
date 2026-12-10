@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRecordPlanRequest : AbstractModel
+    public class UpdateRecordPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录制计划ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 计划名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 时间模板ID
         /// </summary>
-        [JsonProperty("TimeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("TimeTemplateId")]
         public string TimeTemplateId{ get; set; }
 
         /// <summary>
         /// 触发录制的事件 1：全部
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// 录制设备列表
         /// </summary>
-        [JsonProperty("Devices")]
+        [Newtonsoft.Json.JsonProperty("Devices")]
         public DeviceItem[] Devices{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Iotvideoindustry.V20201201.Models
         /// 0 - 不更新
         /// 1 - 更新，如果Devices参数为空则清空设备列表，Devices不为空则全量更新设备列表
         /// </summary>
-        [JsonProperty("IsModifyDevices")]
+        [Newtonsoft.Json.JsonProperty("IsModifyDevices")]
         public long? IsModifyDevices{ get; set; }
 
 

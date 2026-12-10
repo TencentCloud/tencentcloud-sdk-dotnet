@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAudioStatResponse : AbstractModel
+    public class DescribeAudioStatResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别结果统计
         /// </summary>
-        [JsonProperty("Overview")]
+        [Newtonsoft.Json.JsonProperty("Overview")]
         public Overview Overview{ get; set; }
 
         /// <summary>
         /// 识别量统计
         /// </summary>
-        [JsonProperty("TrendCount")]
+        [Newtonsoft.Json.JsonProperty("TrendCount")]
         public TrendCount[] TrendCount{ get; set; }
 
         /// <summary>
         /// 违规数据分布
         /// </summary>
-        [JsonProperty("EvilCount")]
+        [Newtonsoft.Json.JsonProperty("EvilCount")]
         public EvilCount[] EvilCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

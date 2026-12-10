@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHttpAuthenticatorRequest : AbstractModel
+    public class CreateHttpAuthenticatorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// jwks服务地址
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
         /// 最大并发连接数，默认8，范围：1-10
         /// </summary>
-        [JsonProperty("Concurrency")]
+        [Newtonsoft.Json.JsonProperty("Concurrency")]
         public long? Concurrency{ get; set; }
 
         /// <summary>
         /// 网络请求方法 GET 或 POST，默认POST
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 认证器是否开启：open-启用；close-关闭，默认open-启用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 说明，最多支持128个字符。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 连接超时时间，单位：秒，范围：1-30
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public long? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// 请求超时时间，单位：秒，范围：1-30
         /// </summary>
-        [JsonProperty("ReadTimeout")]
+        [Newtonsoft.Json.JsonProperty("ReadTimeout")]
         public long? ReadTimeout{ get; set; }
 
         /// <summary>
         /// 转发请求header
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public HeaderItem[] Header{ get; set; }
 
         /// <summary>
         /// 转发请求body
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public BodyItem[] Body{ get; set; }
 
         /// <summary>
         /// 连接UserProperty作为Header转发，默认false
         /// </summary>
-        [JsonProperty("IncludingUserProperties")]
+        [Newtonsoft.Json.JsonProperty("IncludingUserProperties")]
         public bool? IncludingUserProperties{ get; set; }
 
         /// <summary>
         /// vpcsvcId
         /// HTTP认证需要通过vpc网络访问时需要配置
         /// </summary>
-        [JsonProperty("VpcSvcId")]
+        [Newtonsoft.Json.JsonProperty("VpcSvcId")]
         public string VpcSvcId{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// public：公网
         /// 通过vpc网络连接需要设置VpcSvcId参数
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
 

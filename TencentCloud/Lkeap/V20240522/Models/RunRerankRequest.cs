@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunRerankRequest : AbstractModel
+    public class RunRerankRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 说明：查询内容
         /// 备注：用于匹配的query
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// 说明：文档列表
         /// 备注：最多60个，Query字段和Docs字段的总长度上限为2000字符
         /// </summary>
-        [JsonProperty("Docs")]
+        [Newtonsoft.Json.JsonProperty("Docs")]
         public string[] Docs{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// 备注：仅一个模型可选
         /// 默认值：lke-reranker-base
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
 

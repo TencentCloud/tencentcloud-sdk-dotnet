@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPServiceCacheParams : AbstractModel
+    public class HTTPServiceCacheParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>遵循源站</p>
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public bool? FollowOrigin{ get; set; }
 
         /// <summary>
         /// <p>不缓存</p>
         /// </summary>
-        [JsonProperty("NoCache")]
+        [Newtonsoft.Json.JsonProperty("NoCache")]
         public bool? NoCache{ get; set; }
 
         /// <summary>
         /// <p>自定义缓存时间（秒）</p><p>取值范围：[0, 31536000]</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public ulong? CacheTime{ get; set; }
 
         /// <summary>
         /// <p>浏览器缓存秒数（对应 max-age）</p><p>取值范围：[0, 31536000]</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("MaxAgeTime")]
+        [Newtonsoft.Json.JsonProperty("MaxAgeTime")]
         public ulong? MaxAgeTime{ get; set; }
 
 

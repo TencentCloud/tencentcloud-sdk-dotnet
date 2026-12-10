@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OsName : AbstractModel
+    public class OsName : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>操作系统类型ID</p>
         /// </summary>
-        [JsonProperty("MachineOSType")]
+        [Newtonsoft.Json.JsonProperty("MachineOSType")]
         public long? MachineOSType{ get; set; }
 
         /// <summary>
         /// <p>操作系统名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

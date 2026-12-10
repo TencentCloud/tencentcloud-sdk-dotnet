@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecc.V20181213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentenceItem : AbstractModel
+    public class SentenceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 英语句子
         /// </summary>
-        [JsonProperty("Sentence")]
+        [Newtonsoft.Json.JsonProperty("Sentence")]
         public string Sentence{ get; set; }
 
         /// <summary>
         /// 段落id
         /// </summary>
-        [JsonProperty("ParaID")]
+        [Newtonsoft.Json.JsonProperty("ParaID")]
         public long? ParaID{ get; set; }
 
         /// <summary>
         /// 句子id
         /// </summary>
-        [JsonProperty("SentenceID")]
+        [Newtonsoft.Json.JsonProperty("SentenceID")]
         public long? SentenceID{ get; set; }
 
 

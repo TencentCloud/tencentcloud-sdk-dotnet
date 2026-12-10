@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectorKnowledgeScope : AbstractModel
+    public class ConnectorKnowledgeScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否启用知识范围</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>已选资源列表，Enabled 为 true 时至少 1 项</p>
         /// </summary>
-        [JsonProperty("ResourceList")]
+        [Newtonsoft.Json.JsonProperty("ResourceList")]
         public ConnectorResource[] ResourceList{ get; set; }
 
 

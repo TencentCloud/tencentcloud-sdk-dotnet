@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevokePrivilegesRsp : AbstractModel
+    public class RevokePrivilegesRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结果
         /// </summary>
-        [JsonProperty("OverallSuccess")]
+        [Newtonsoft.Json.JsonProperty("OverallSuccess")]
         public bool? OverallSuccess{ get; set; }
 
         /// <summary>
         /// 详情列表
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public AuthorizeResult[] Results{ get; set; }
 
 

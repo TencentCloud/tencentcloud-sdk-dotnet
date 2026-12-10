@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PacketFilterRule : AbstractModel
+    public class PacketFilterRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>匹配后执行的动作。</p><p>枚举值：</p><ul><li>drop： 丢弃。</li><li>allow： 放行。</li><li>drop_and_block： 丢弃并拉黑。</li><li>forward： 继续防护，即继续执行下一个防护子策略，而非特征过滤内的其他规则。</li></ul>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>协议类型。</p><p>枚举值：</p><ul><li>tcp： TCP 协议。</li><li>udp： UDP 协议。</li><li>all： 所有协议。</li></ul>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>报文长度范围。</p>
         /// </summary>
-        [JsonProperty("PacketSizeRange")]
+        [Newtonsoft.Json.JsonProperty("PacketSizeRange")]
         public SizeRange PacketSizeRange{ get; set; }
 
         /// <summary>
         /// <p>源端口范围。</p>
         /// </summary>
-        [JsonProperty("SourcePortRange")]
+        [Newtonsoft.Json.JsonProperty("SourcePortRange")]
         public PortRange SourcePortRange{ get; set; }
 
         /// <summary>
         /// <p>目的端口范围。</p>
         /// </summary>
-        [JsonProperty("DestinationPortRange")]
+        [Newtonsoft.Json.JsonProperty("DestinationPortRange")]
         public PortRange DestinationPortRange{ get; set; }
 
         /// <summary>
         /// <p>报文匹配条件列表。</p>
         /// </summary>
-        [JsonProperty("PacketFilterConditions")]
+        [Newtonsoft.Json.JsonProperty("PacketFilterConditions")]
         public PacketFilterCondition[] PacketFilterConditions{ get; set; }
 
 

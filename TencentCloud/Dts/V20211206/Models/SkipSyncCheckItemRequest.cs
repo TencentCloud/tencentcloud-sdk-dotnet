@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkipSyncCheckItemRequest : AbstractModel
+    public class SkipSyncCheckItemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id，如：sync-4ddgid2，可通过[DescribeSyncJobs](https://cloud.tencent.com/document/product/571/82103)接口获取。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 需要跳过校验项的步骤id，需要通过`DescribeCheckSyncJobResult`接口返回StepInfos[i].StepId字段获取，例如：["OptimizeCheck"]
         /// </summary>
-        [JsonProperty("StepIds")]
+        [Newtonsoft.Json.JsonProperty("StepIds")]
         public string[] StepIds{ get; set; }
 
 

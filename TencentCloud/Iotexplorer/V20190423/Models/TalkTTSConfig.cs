@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TalkTTSConfig : AbstractModel
+    public class TalkTTSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TTS的类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// Flow TTS 的具体配置
         /// </summary>
-        [JsonProperty("Flow")]
+        [Newtonsoft.Json.JsonProperty("Flow")]
         public TalkTTSFlow Flow{ get; set; }
 
 

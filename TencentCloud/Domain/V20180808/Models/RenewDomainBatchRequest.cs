@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewDomainBatchRequest : AbstractModel
+    public class RenewDomainBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名续费的年限。取值范围[1,9]
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 批量续费的域名。
         /// 一次提交不大于4000个
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 付费模式 0手动在线付费，1使用余额付费，2使用特惠包。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
@@ -49,31 +47,31 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 1 表示开启，将自动续费
         /// 2 表示不处理，保留域名原有状态（默认值）
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 特惠包ID
         /// </summary>
-        [JsonProperty("PackageResourceId")]
+        [Newtonsoft.Json.JsonProperty("PackageResourceId")]
         public string PackageResourceId{ get; set; }
 
         /// <summary>
         /// 渠道来源，pc/miniprogram/h5等
         /// </summary>
-        [JsonProperty("ChannelFrom")]
+        [Newtonsoft.Json.JsonProperty("ChannelFrom")]
         public string ChannelFrom{ get; set; }
 
         /// <summary>
         /// 订单来源，common正常/dianshi_active点石活动等
         /// </summary>
-        [JsonProperty("OrderFrom")]
+        [Newtonsoft.Json.JsonProperty("OrderFrom")]
         public string OrderFrom{ get; set; }
 
         /// <summary>
         /// 活动id
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
 

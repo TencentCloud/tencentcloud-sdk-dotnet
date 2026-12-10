@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PdfVerifyResult : AbstractModel
+    public class PdfVerifyResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li> **4** :pdf文件没有签名域</li>
         /// <li> **5** :文件签名格式错误</li></ul>
         /// </summary>
-        [JsonProperty("VerifyResult")]
+        [Newtonsoft.Json.JsonProperty("VerifyResult")]
         public long? VerifyResult{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 如果文件是在腾讯电子签平台签署，则为**腾讯电子签**，
         /// 如果文件不在腾讯电子签平台签署，则为**其他平台**。
         /// </summary>
-        [JsonProperty("SignPlatform")]
+        [Newtonsoft.Json.JsonProperty("SignPlatform")]
         public string SignPlatform{ get; set; }
 
         /// <summary>
@@ -52,74 +50,74 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// 如果在其他平台签署的, 主体的名字参考其他平台的说明
         /// </summary>
-        [JsonProperty("SignerName")]
+        [Newtonsoft.Json.JsonProperty("SignerName")]
         public string SignerName{ get; set; }
 
         /// <summary>
         /// 签署时间的Unix时间戳，单位毫秒
         /// </summary>
-        [JsonProperty("SignTime")]
+        [Newtonsoft.Json.JsonProperty("SignTime")]
         public long? SignTime{ get; set; }
 
         /// <summary>
         /// 证书签名算法,  如SHA1withRSA等算法
         /// </summary>
-        [JsonProperty("SignAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SignAlgorithm")]
         public string SignAlgorithm{ get; set; }
 
         /// <summary>
         /// 在数字证书申请过程中，系统会自动生成一个独一无二的序列号。
         /// </summary>
-        [JsonProperty("CertSn")]
+        [Newtonsoft.Json.JsonProperty("CertSn")]
         public string CertSn{ get; set; }
 
         /// <summary>
         /// 证书起始时间的Unix时间戳，单位毫秒
         /// </summary>
-        [JsonProperty("CertNotBefore")]
+        [Newtonsoft.Json.JsonProperty("CertNotBefore")]
         public long? CertNotBefore{ get; set; }
 
         /// <summary>
         /// 证书过期时间的时间戳，单位毫秒
         /// </summary>
-        [JsonProperty("CertNotAfter")]
+        [Newtonsoft.Json.JsonProperty("CertNotAfter")]
         public long? CertNotAfter{ get; set; }
 
         /// <summary>
         /// 签名类型, 保留字段, 现在全部为0
         /// 
         /// </summary>
-        [JsonProperty("SignType")]
+        [Newtonsoft.Json.JsonProperty("SignType")]
         public long? SignType{ get; set; }
 
         /// <summary>
         /// 签名域横坐标，单位px
         /// </summary>
-        [JsonProperty("ComponentPosX")]
+        [Newtonsoft.Json.JsonProperty("ComponentPosX")]
         public float? ComponentPosX{ get; set; }
 
         /// <summary>
         /// 签名域纵坐标，单位px
         /// </summary>
-        [JsonProperty("ComponentPosY")]
+        [Newtonsoft.Json.JsonProperty("ComponentPosY")]
         public float? ComponentPosY{ get; set; }
 
         /// <summary>
         /// 签名域宽度，单位px
         /// </summary>
-        [JsonProperty("ComponentWidth")]
+        [Newtonsoft.Json.JsonProperty("ComponentWidth")]
         public float? ComponentWidth{ get; set; }
 
         /// <summary>
         /// 签名域高度，单位px
         /// </summary>
-        [JsonProperty("ComponentHeight")]
+        [Newtonsoft.Json.JsonProperty("ComponentHeight")]
         public float? ComponentHeight{ get; set; }
 
         /// <summary>
         /// 签名域所在页码，1～N
         /// </summary>
-        [JsonProperty("ComponentPage")]
+        [Newtonsoft.Json.JsonProperty("ComponentPage")]
         public long? ComponentPage{ get; set; }
 
 

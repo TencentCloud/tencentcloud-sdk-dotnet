@@ -17,93 +17,91 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportRocketMQMessageDetailResponse : AbstractModel
+    public class ExportRocketMQMessageDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息id
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
         /// 消息生成时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BornTimestamp")]
+        [Newtonsoft.Json.JsonProperty("BornTimestamp")]
         public long? BornTimestamp{ get; set; }
 
         /// <summary>
         /// 消息存储时间戳
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoreTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StoreTimestamp")]
         public long? StoreTimestamp{ get; set; }
 
         /// <summary>
         /// 消息生产客户端地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BornHost")]
+        [Newtonsoft.Json.JsonProperty("BornHost")]
         public string BornHost{ get; set; }
 
         /// <summary>
         /// 消息Tag
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgTag")]
+        [Newtonsoft.Json.JsonProperty("MsgTag")]
         public string MsgTag{ get; set; }
 
         /// <summary>
         /// 消息Key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgKey")]
+        [Newtonsoft.Json.JsonProperty("MsgKey")]
         public string MsgKey{ get; set; }
 
         /// <summary>
         /// 消息属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public string Properties{ get; set; }
 
         /// <summary>
         /// 消息重试次数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReConsumeTimes")]
+        [Newtonsoft.Json.JsonProperty("ReConsumeTimes")]
         public ulong? ReConsumeTimes{ get; set; }
 
         /// <summary>
         /// Base64编码格式字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgBody")]
+        [Newtonsoft.Json.JsonProperty("MsgBody")]
         public string MsgBody{ get; set; }
 
         /// <summary>
         /// 消息内容的CRC32 Code
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MsgBodyCRC")]
+        [Newtonsoft.Json.JsonProperty("MsgBodyCRC")]
         public long? MsgBodyCRC{ get; set; }
 
         /// <summary>
         /// 消息体大小（单位K）
         /// 当大于2048时不返回消息
         /// </summary>
-        [JsonProperty("MsgBodySize")]
+        [Newtonsoft.Json.JsonProperty("MsgBodySize")]
         public ulong? MsgBodySize{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

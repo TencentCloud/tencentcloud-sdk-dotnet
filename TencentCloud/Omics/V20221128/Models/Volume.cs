@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Volume : AbstractModel
+    public class Volume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缓存卷ID。
         /// </summary>
-        [JsonProperty("VolumeId")]
+        [Newtonsoft.Json.JsonProperty("VolumeId")]
         public string VolumeId{ get; set; }
 
         /// <summary>
         /// 名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 环境ID。
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// 缓存卷类型，取值范围：
         /// * SHARED：多点挂载共享存储
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -63,61 +61,61 @@ namespace TencentCloud.Omics.V20221128.Models
         /// - TB：turbo标准型
         /// - TP：turbo性能型
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// 缓存卷大小（GB）。
         /// </summary>
-        [JsonProperty("Capacity")]
+        [Newtonsoft.Json.JsonProperty("Capacity")]
         public ulong? Capacity{ get; set; }
 
         /// <summary>
         /// 缓存卷使用量（Byte）。
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public ulong? Usage{ get; set; }
 
         /// <summary>
         /// 缓存卷吞吐上限（MiB/s）。
         /// </summary>
-        [JsonProperty("BandwidthLimit")]
+        [Newtonsoft.Json.JsonProperty("BandwidthLimit")]
         public float? BandwidthLimit{ get; set; }
 
         /// <summary>
         /// 默认挂载路径。
         /// </summary>
-        [JsonProperty("DefaultMountPath")]
+        [Newtonsoft.Json.JsonProperty("DefaultMountPath")]
         public string DefaultMountPath{ get; set; }
 
         /// <summary>
         /// 是否为默认缓存卷。
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
         /// <summary>
         /// 状态。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// turbo自动扩容策略
         /// </summary>
-        [JsonProperty("AutoScaleUpRule")]
+        [Newtonsoft.Json.JsonProperty("AutoScaleUpRule")]
         public VolumeAutoScaleUpRule AutoScaleUpRule{ get; set; }
 
         /// <summary>
         /// turbo元数据属性
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

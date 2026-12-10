@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogResObject : AbstractModel
+    public class LogResObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 获取更多检索结果的游标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 搜索结果是否已经全部返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ListOver")]
+        [Newtonsoft.Json.JsonProperty("ListOver")]
         public bool? ListOver{ get; set; }
 
         /// <summary>
         /// 日志内容信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public LogObject[] Results{ get; set; }
 
 

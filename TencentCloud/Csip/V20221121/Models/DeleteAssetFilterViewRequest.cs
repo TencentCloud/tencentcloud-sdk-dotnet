@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAssetFilterViewRequest : AbstractModel
+    public class DeleteAssetFilterViewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产搜索视图ID
         /// </summary>
-        [JsonProperty("ViewID")]
+        [Newtonsoft.Json.JsonProperty("ViewID")]
         public ulong? ViewID{ get; set; }
 
 

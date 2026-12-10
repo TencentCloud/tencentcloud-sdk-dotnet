@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThreadMessage : AbstractModel
+    public class ThreadMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息 ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 对象类型
         /// </summary>
-        [JsonProperty("Object")]
+        [Newtonsoft.Json.JsonProperty("Object")]
         public string Object{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public long? CreatedAt{ get; set; }
 
         /// <summary>
         /// 会话 ID
         /// </summary>
-        [JsonProperty("ThreadID")]
+        [Newtonsoft.Json.JsonProperty("ThreadID")]
         public string ThreadID{ get; set; }
 
         /// <summary>
         /// 状态，处理中 in_progress，已完成 completed，未完成 incomplete。 
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 未完成原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InCompleteDetails")]
+        [Newtonsoft.Json.JsonProperty("InCompleteDetails")]
         public ThreadMessageInCompleteDetailsObject InCompleteDetails{ get; set; }
 
         /// <summary>
         /// 完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompletedAt")]
+        [Newtonsoft.Json.JsonProperty("CompletedAt")]
         public long? CompletedAt{ get; set; }
 
         /// <summary>
         /// 未完成时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InCompleteAt")]
+        [Newtonsoft.Json.JsonProperty("InCompleteAt")]
         public long? InCompleteAt{ get; set; }
 
         /// <summary>
         /// 角色
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 助手 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssistantID")]
+        [Newtonsoft.Json.JsonProperty("AssistantID")]
         public string AssistantID{ get; set; }
 
         /// <summary>
         /// 运行 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunID")]
+        [Newtonsoft.Json.JsonProperty("RunID")]
         public string RunID{ get; set; }
 
         /// <summary>
         /// 附件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Attachments")]
+        [Newtonsoft.Json.JsonProperty("Attachments")]
         public ThreadMessageAttachmentObject[] Attachments{ get; set; }
 
 

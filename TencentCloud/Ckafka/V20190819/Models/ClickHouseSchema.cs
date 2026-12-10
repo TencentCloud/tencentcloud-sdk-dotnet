@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClickHouseSchema : AbstractModel
+    public class ClickHouseSchema : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表的列名
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// 该列对应的jsonKey名
         /// </summary>
-        [JsonProperty("JsonKey")]
+        [Newtonsoft.Json.JsonProperty("JsonKey")]
         public string JsonKey{ get; set; }
 
         /// <summary>
         /// 表列项的类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 列项是否允许为空
         /// </summary>
-        [JsonProperty("AllowNull")]
+        [Newtonsoft.Json.JsonProperty("AllowNull")]
         public bool? AllowNull{ get; set; }
 
 

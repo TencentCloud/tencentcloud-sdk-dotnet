@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAndroidInstanceAcceleratorTokenRequest : AbstractModel
+    public class CreateAndroidInstanceAcceleratorTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID 列表。每次请求的实例的上限为 500。
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
         /// <summary>
         /// 用户IP，可以根据该 IP 选择就近加速点。如果不填，将自动选择就近加速点。
         /// </summary>
-        [JsonProperty("UserIP")]
+        [Newtonsoft.Json.JsonProperty("UserIP")]
         public string UserIP{ get; set; }
 
         /// <summary>
         /// 有效期，默认为 12 小时，最长为 7 天，建议设置不要过长，否则泄漏风险越大。支持 s（秒）、m（分）、h（小时）、d（天）等单位，比如 1d、24h、86400s 都表示一天，1h2m3s 表示一小时两分三秒
         /// </summary>
-        [JsonProperty("ExpirationDuration")]
+        [Newtonsoft.Json.JsonProperty("ExpirationDuration")]
         public string ExpirationDuration{ get; set; }
 
 

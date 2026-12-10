@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LookupAttribute : AbstractModel
+    public class LookupAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AttributeKey的有效取值范围是:RequestId、EventName、ActionType、PrincipalId、ResourceId、ResourceName、AccessKeyId、SensitiveAction、ApiErrorCode、CamErrorCode、SourceIPAddress、Tags
         /// </summary>
-        [JsonProperty("AttributeKey")]
+        [Newtonsoft.Json.JsonProperty("AttributeKey")]
         public string AttributeKey{ get; set; }
 
         /// <summary>
         /// AttributeValue的值
         /// </summary>
-        [JsonProperty("AttributeValue")]
+        [Newtonsoft.Json.JsonProperty("AttributeValue")]
         public string AttributeValue{ get; set; }
 
 

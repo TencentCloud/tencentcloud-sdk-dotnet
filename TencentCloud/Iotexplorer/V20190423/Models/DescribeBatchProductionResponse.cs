@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBatchProductionResponse : AbstractModel
+    public class DescribeBatchProductionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 量产数量。
         /// </summary>
-        [JsonProperty("BatchCnt")]
+        [Newtonsoft.Json.JsonProperty("BatchCnt")]
         public long? BatchCnt{ get; set; }
 
         /// <summary>
         /// 烧录方式。
         /// </summary>
-        [JsonProperty("BurnMethod")]
+        [Newtonsoft.Json.JsonProperty("BurnMethod")]
         public long? BurnMethod{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 下载URL。
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
         /// 生成方式。
         /// </summary>
-        [JsonProperty("GenerationMethod")]
+        [Newtonsoft.Json.JsonProperty("GenerationMethod")]
         public long? GenerationMethod{ get; set; }
 
         /// <summary>
         /// 上传URL。
         /// </summary>
-        [JsonProperty("UploadUrl")]
+        [Newtonsoft.Json.JsonProperty("UploadUrl")]
         public string UploadUrl{ get; set; }
 
         /// <summary>
         /// 成功数
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 量产最后失败原因
         /// </summary>
-        [JsonProperty("LastFailedReason")]
+        [Newtonsoft.Json.JsonProperty("LastFailedReason")]
         public string LastFailedReason{ get; set; }
 
         /// <summary>
         /// 量产状态  0：任务创建，未量产；1：处理中；2：量产结束上传结果中；3：任务完成
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

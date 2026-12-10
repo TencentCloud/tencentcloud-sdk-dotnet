@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassifyDetectOCRResponse : AbstractModel
+    public class ClassifyDetectOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能卡证分类结果。当图片类型不支持分类识别或者识别出的类型不在请求参数DiscernType指定的范围内时，返回结果中的Type字段将为空字符串，Name字段将返回&quot;其它&quot;</p>
         /// </summary>
-        [JsonProperty("ClassifyDetectInfos")]
+        [Newtonsoft.Json.JsonProperty("ClassifyDetectInfos")]
         public ClassifyDetectInfo[] ClassifyDetectInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

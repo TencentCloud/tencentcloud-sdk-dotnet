@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCdcClusterRequest : AbstractModel
+    public class CreateCdcClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cdc的id
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// vpcId,一个地域只有唯一一个vpcid用于CDC
         /// </summary>
-        [JsonProperty("CdcVpcId")]
+        [Newtonsoft.Json.JsonProperty("CdcVpcId")]
         public string CdcVpcId{ get; set; }
 
         /// <summary>
         /// 每个CDC集群有唯一一个子网ID
         /// </summary>
-        [JsonProperty("CdcSubnetId")]
+        [Newtonsoft.Json.JsonProperty("CdcSubnetId")]
         public string CdcSubnetId{ get; set; }
 
         /// <summary>
         /// 所在可用区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// 实例带宽,单位MB/s; 最小值:20MB/s, 高级版最大值:360MB/s,专业版最大值:100000MB/s  标准版固定带宽规格: 40MB/s, 100MB/s, 150MB/s
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// cdc集群的总磁盘
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// ckafka集群实例磁盘类型
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 系统盘类型
         /// </summary>
-        [JsonProperty("SystemDiskType")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskType")]
         public string SystemDiskType{ get; set; }
 
 

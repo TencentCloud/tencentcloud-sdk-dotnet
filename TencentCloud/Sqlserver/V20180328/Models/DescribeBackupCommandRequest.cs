@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupCommandRequest : AbstractModel
+    public class DescribeBackupCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份文件类型，FULL-全量备份，FULL_LOG-全量备份需要日志增量，FULL_DIFF-全量备份需要差异增量，LOG-日志备份，DIFF-差异备份
         /// </summary>
-        [JsonProperty("BackupFileType")]
+        [Newtonsoft.Json.JsonProperty("BackupFileType")]
         public string BackupFileType{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DataBaseName")]
+        [Newtonsoft.Json.JsonProperty("DataBaseName")]
         public string DataBaseName{ get; set; }
 
         /// <summary>
         /// 是否需要恢复，NO-不需要，YES-需要
         /// </summary>
-        [JsonProperty("IsRecovery")]
+        [Newtonsoft.Json.JsonProperty("IsRecovery")]
         public string IsRecovery{ get; set; }
 
         /// <summary>
         /// 备份文件保存的路径；如果不填则默认在D:\\
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
 

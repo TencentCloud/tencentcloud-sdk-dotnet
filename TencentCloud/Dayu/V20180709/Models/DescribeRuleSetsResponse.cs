@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRuleSetsResponse : AbstractModel
+    public class DescribeRuleSetsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// Key值为"RuleNameList"时，Value值表示资源的规则名，多个规则名用","分割
         /// Key值为"RuleNum"时，Value值表示资源的规则数
         /// </summary>
-        [JsonProperty("L4RuleSets")]
+        [Newtonsoft.Json.JsonProperty("L4RuleSets")]
         public KeyValueRecord[] L4RuleSets{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// Key值为"RuleNameList"时，Value值表示资源的规则名，多个规则名用","分割
         /// Key值为"RuleNum"时，Value值表示资源的规则数
         /// </summary>
-        [JsonProperty("L7RuleSets")]
+        [Newtonsoft.Json.JsonProperty("L7RuleSets")]
         public KeyValueRecord[] L7RuleSets{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

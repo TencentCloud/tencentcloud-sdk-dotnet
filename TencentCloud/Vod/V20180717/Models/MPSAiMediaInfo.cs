@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MPSAiMediaInfo : AbstractModel
+    public class MPSAiMediaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MPS处理后的智能媒体信息列表
         /// </summary>
-        [JsonProperty("AiMediaList")]
+        [Newtonsoft.Json.JsonProperty("AiMediaList")]
         public MPSAiMediaItem[] AiMediaList{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CkafkaDeliveryParams : AbstractModel
+    public class CkafkaDeliveryParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka topic name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// ckafka资源qcs六段式
         /// </summary>
-        [JsonProperty("ResourceDescription")]
+        [Newtonsoft.Json.JsonProperty("ResourceDescription")]
         public string ResourceDescription{ get; set; }
 
 

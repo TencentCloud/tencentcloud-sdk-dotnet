@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelRouterLog : AbstractModel
+    public class ModelRouterLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>API Key的ID</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// <p>模型</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>所属厂商</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>请求状态</p><p>枚举值：</p><ul><li>failure： 失败</li><li>success： 成功</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>最大重试次数</p>
         /// </summary>
-        [JsonProperty("MaxRetries")]
+        [Newtonsoft.Json.JsonProperty("MaxRetries")]
         public ulong? MaxRetries{ get; set; }
 
         /// <summary>
         /// <p>单次请求消耗的总Token数量</p>
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public ulong? TotalTokens{ get; set; }
 
         /// <summary>
         /// <p>单次请求输入消耗的Token数量</p>
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public ulong? InputTokens{ get; set; }
 
         /// <summary>
         /// <p>单次请求输出消耗的Token数量</p>
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public ulong? OutputTokens{ get; set; }
 
         /// <summary>
         /// <p>请求耗时</p><p>单位：ms</p>
         /// </summary>
-        [JsonProperty("RequestDuration")]
+        [Newtonsoft.Json.JsonProperty("RequestDuration")]
         public ulong? RequestDuration{ get; set; }
 
         /// <summary>
         /// <p>请求IP</p>
         /// </summary>
-        [JsonProperty("RequesterIp")]
+        [Newtonsoft.Json.JsonProperty("RequesterIp")]
         public string RequesterIp{ get; set; }
 
         /// <summary>
         /// <p>日志查询起始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>日志查询结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

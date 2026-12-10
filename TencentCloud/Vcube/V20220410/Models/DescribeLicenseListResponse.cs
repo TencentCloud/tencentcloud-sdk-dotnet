@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLicenseListResponse : AbstractModel
+    public class DescribeLicenseListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>临期license数量</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// <p>正式license总览统计数据</p>
         /// </summary>
-        [JsonProperty("Overview")]
+        [Newtonsoft.Json.JsonProperty("Overview")]
         public Overview Overview{ get; set; }
 
         /// <summary>
         /// <p>临期license列表</p>
         /// </summary>
-        [JsonProperty("LicenseList")]
+        [Newtonsoft.Json.JsonProperty("LicenseList")]
         public OverviewLicense[] LicenseList{ get; set; }
 
         /// <summary>
         /// <p>测试license总览统计数据</p>
         /// </summary>
-        [JsonProperty("TrialOverview")]
+        [Newtonsoft.Json.JsonProperty("TrialOverview")]
         public Overview TrialOverview{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfigAdvanced : AbstractModel
+    public class ConfigAdvanced : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模版的单个属性配置
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
 

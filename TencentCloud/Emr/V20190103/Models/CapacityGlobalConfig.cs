@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CapacityGlobalConfig : AbstractModel
+    public class CapacityGlobalConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启了标签调度
         /// </summary>
-        [JsonProperty("EnableLabel")]
+        [Newtonsoft.Json.JsonProperty("EnableLabel")]
         public bool? EnableLabel{ get; set; }
 
         /// <summary>
         /// 如果开启了标签调度，标签信息存放的路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelDir")]
+        [Newtonsoft.Json.JsonProperty("LabelDir")]
         public string LabelDir{ get; set; }
 
         /// <summary>
         /// 是否覆盖用户指定队列，为true表示覆盖。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueMappingOverride")]
+        [Newtonsoft.Json.JsonProperty("QueueMappingOverride")]
         public bool? QueueMappingOverride{ get; set; }
 
         /// <summary>
         /// 高级设置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultSettings")]
+        [Newtonsoft.Json.JsonProperty("DefaultSettings")]
         public DefaultSetting[] DefaultSettings{ get; set; }
 
 

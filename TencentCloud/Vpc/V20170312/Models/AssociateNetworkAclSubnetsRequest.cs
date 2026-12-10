@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateNetworkAclSubnetsRequest : AbstractModel
+    public class AssociateNetworkAclSubnetsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络ACL实例ID。例如：acl-12345678。
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
         /// <summary>
         /// 子网实例ID数组。例如：[subnet-12345678]。
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
 

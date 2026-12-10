@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStrategySequenceRequest : AbstractModel
+    public class ModifyStrategySequenceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 优先级列表
         /// </summary>
-        [JsonProperty("Sequences")]
+        [Newtonsoft.Json.JsonProperty("Sequences")]
         public SequenceIndex[] Sequences{ get; set; }
 
         /// <summary>
         /// 执行区域
         /// </summary>
-        [JsonProperty("ExecArea")]
+        [Newtonsoft.Json.JsonProperty("ExecArea")]
         public string ExecArea{ get; set; }
 
         /// <summary>
         /// 产品类型
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

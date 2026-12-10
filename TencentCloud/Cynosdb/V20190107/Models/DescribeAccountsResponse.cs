@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountsResponse : AbstractModel
+    public class DescribeAccountsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库账号列表
         /// </summary>
-        [JsonProperty("AccountSet")]
+        [Newtonsoft.Json.JsonProperty("AccountSet")]
         public Account[] AccountSet{ get; set; }
 
         /// <summary>
         /// 账号总数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

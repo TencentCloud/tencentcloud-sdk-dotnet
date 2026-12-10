@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindDSPAResourceDatabasesRequest : AbstractModel
+    public class BindDSPAResourceDatabasesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 数据库实例ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 数据库实例类型。
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// 绑定DB列表。
         /// </summary>
-        [JsonProperty("BindDbItems")]
+        [Newtonsoft.Json.JsonProperty("BindDbItems")]
         public DbResourceItem[] BindDbItems{ get; set; }
 
         /// <summary>
         /// 解绑DB列表。
         /// </summary>
-        [JsonProperty("UnbindDbItems")]
+        [Newtonsoft.Json.JsonProperty("UnbindDbItems")]
         public DbResourceItem[] UnbindDbItems{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainInfo : AbstractModel
+    public class DomainInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名，不支持泛域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 协议，取值范围：HTTP, HTTPS, HTTP&HTTPS
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 路由配置信息
         /// </summary>
-        [JsonProperty("EndpointsConfig")]
+        [Newtonsoft.Json.JsonProperty("EndpointsConfig")]
         public EndpointsConf[] EndpointsConfig{ get; set; }
 
         /// <summary>
         /// 证书配置信息，HTTPS协议必传路由配置
         /// </summary>
-        [JsonProperty("CertConfig")]
+        [Newtonsoft.Json.JsonProperty("CertConfig")]
         public CertConf CertConfig{ get; set; }
 
         /// <summary>
         /// web 应用防火墙配置
         /// </summary>
-        [JsonProperty("WafConfig")]
+        [Newtonsoft.Json.JsonProperty("WafConfig")]
         public WafConf WafConfig{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

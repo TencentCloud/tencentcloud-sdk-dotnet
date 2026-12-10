@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetSendEmailStatusRequest : AbstractModel
+    public class GetSendEmailStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发送的日期，必填。仅支持查询某个日期，不支持范围查询。
         /// </summary>
-        [JsonProperty("RequestDate")]
+        [Newtonsoft.Json.JsonProperty("RequestDate")]
         public string RequestDate{ get; set; }
 
         /// <summary>
         /// 偏移量。默认为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 拉取最大条数，最多 100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// SendMail接口返回的MessageId字段。
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public string MessageId{ get; set; }
 
         /// <summary>
         /// 收件人邮箱。
         /// </summary>
-        [JsonProperty("ToEmailAddress")]
+        [Newtonsoft.Json.JsonProperty("ToEmailAddress")]
         public string ToEmailAddress{ get; set; }
 
 

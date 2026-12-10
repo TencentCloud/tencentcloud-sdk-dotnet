@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserRoleProjectListRequest : AbstractModel
+    public class DescribeUserRoleProjectListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// 页数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 是否只获取绑定企微应用的
         /// </summary>
-        [JsonProperty("IsOnlyBindAppUser")]
+        [Newtonsoft.Json.JsonProperty("IsOnlyBindAppUser")]
         public bool? IsOnlyBindAppUser{ get; set; }
 
         /// <summary>
         /// 是否获取全部数据
         /// </summary>
-        [JsonProperty("AllPage")]
+        [Newtonsoft.Json.JsonProperty("AllPage")]
         public bool? AllPage{ get; set; }
 
         /// <summary>
         /// 角色编码
         /// </summary>
-        [JsonProperty("RoleCode")]
+        [Newtonsoft.Json.JsonProperty("RoleCode")]
         public string RoleCode{ get; set; }
 
         /// <summary>
         /// 用户id列表
         /// </summary>
-        [JsonProperty("UserIdList")]
+        [Newtonsoft.Json.JsonProperty("UserIdList")]
         public string[] UserIdList{ get; set; }
 
         /// <summary>
         /// 搜索关键词
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiRecognitionTaskSegmentSegmentItem : AbstractModel
+    public class AiRecognitionTaskSegmentSegmentItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件 ID。仅当处理的是点播文件并且拆条生成的子片段为点播文件时有效。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 视频拆条片段 Url。
         /// </summary>
-        [JsonProperty("SegmentUrl")]
+        [Newtonsoft.Json.JsonProperty("SegmentUrl")]
         public string SegmentUrl{ get; set; }
 
         /// <summary>
         /// 拆条片段置信度。取值：0~100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 拆条片段起始的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
         /// 拆条片段终止的偏移时间，单位：秒。
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
         /// <summary>
         /// 拆条封面图片 Url。
         /// </summary>
-        [JsonProperty("CovImgUrl")]
+        [Newtonsoft.Json.JsonProperty("CovImgUrl")]
         public string CovImgUrl{ get; set; }
 
         /// <summary>
         /// 特殊字段，请忽略。
         /// </summary>
-        [JsonProperty("SpecialInfo")]
+        [Newtonsoft.Json.JsonProperty("SpecialInfo")]
         public string SpecialInfo{ get; set; }
 
 

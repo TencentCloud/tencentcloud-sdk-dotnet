@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetailPrice : AbstractModel
+    public class DetailPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>描述计费项目名称，目前取值</p><li>"DiskSpace"代表云硬盘空间收费项。</li><li>"DiskBackupQuota"代表数据盘备份点配额收费项。</li><li>"Instance"代表实例收费项。</li><li>"SystemDiskBackupQuota"代表系统盘备份点配额收费项。</li>
         /// </summary>
-        [JsonProperty("PriceName")]
+        [Newtonsoft.Json.JsonProperty("PriceName")]
         public string PriceName{ get; set; }
 
         /// <summary>
         /// <p>计费项维度单价。</p><p>单位：元</p>
         /// </summary>
-        [JsonProperty("OriginUnitPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginUnitPrice")]
         public float? OriginUnitPrice{ get; set; }
 
         /// <summary>
         /// <p>计费项维度总价。</p><p>单位：元</p>
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// <p>计费项维度折扣。</p>
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// <p>计费项维度折后总价。</p><p>单位：元</p>
         /// </summary>
-        [JsonProperty("DiscountPrice")]
+        [Newtonsoft.Json.JsonProperty("DiscountPrice")]
         public float? DiscountPrice{ get; set; }
 
 

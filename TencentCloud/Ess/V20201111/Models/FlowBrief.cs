@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowBrief : AbstractModel
+    public class FlowBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同流程ID，为32位字符串。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 合同流程的名称。
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 合同流程描述信息。
         /// </summary>
-        [JsonProperty("FlowDescription")]
+        [Newtonsoft.Json.JsonProperty("FlowDescription")]
         public string FlowDescription{ get; set; }
 
         /// <summary>
         /// 合同流程的类别分类（如销售合同/入职合同等）。
         /// 该字段将被废弃，不建议使用。	请使用 UserFlowType。
         /// </summary>
-        [JsonProperty("FlowType")]
+        [Newtonsoft.Json.JsonProperty("FlowType")]
         public string FlowType{ get; set; }
 
         /// <summary>
@@ -65,31 +63,31 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li> **16** : 已失效（签署期间有签署人改名等原因导致）</li>
         /// <li> **21** : 已解除</li></ul>
         /// </summary>
-        [JsonProperty("FlowStatus")]
+        [Newtonsoft.Json.JsonProperty("FlowStatus")]
         public long? FlowStatus{ get; set; }
 
         /// <summary>
         /// 合同流程创建时间，格式为Unix标准时间戳（秒）。
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public long? CreatedOn{ get; set; }
 
         /// <summary>
         /// 当合同流程状态为已拒签（即 FlowStatus=3）或已撤销（即 FlowStatus=6）时，此字段 FlowMessage 为拒签或撤销原因。
         /// </summary>
-        [JsonProperty("FlowMessage")]
+        [Newtonsoft.Json.JsonProperty("FlowMessage")]
         public string FlowMessage{ get; set; }
 
         /// <summary>
         ///  合同流程发起方的员工编号, 即员工在腾讯电子签平台的唯一身份标识。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 合同流程的签署截止时间，格式为Unix标准时间戳（秒）。
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public long? Deadline{ get; set; }
 
         /// <summary>
@@ -98,13 +96,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 自定义合同类型的位置，在下图所示地方:
         /// ![image](https://qcloudimg.tencent-cloud.cn/raw/00d72934c31bd49115a566e4e1a4530d.png)
         /// </summary>
-        [JsonProperty("UserFlowType")]
+        [Newtonsoft.Json.JsonProperty("UserFlowType")]
         public UserFlowType UserFlowType{ get; set; }
 
         /// <summary>
         /// 发起模板时,使用的模板Id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

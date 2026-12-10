@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LockCcnBandwidthsRequest : AbstractModel
+    public class LockCcnBandwidthsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带宽实例的唯一ID数组。
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public CcnFlowLock[] Instances{ get; set; }
 
 

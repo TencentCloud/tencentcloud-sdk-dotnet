@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetworkFirewallPolicyYamlDetailResponse : AbstractModel
+    public class DescribeNetworkFirewallPolicyYamlDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 策略名
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// base64编码的yaml字符串
         /// </summary>
-        [JsonProperty("Yaml")]
+        [Newtonsoft.Json.JsonProperty("Yaml")]
         public string Yaml{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 策略创建时间
         /// </summary>
-        [JsonProperty("PolicyCreateTime")]
+        [Newtonsoft.Json.JsonProperty("PolicyCreateTime")]
         public string PolicyCreateTime{ get; set; }
 
         /// <summary>
         /// 策略源类型，分为System和Manual，分别代表手动和系统添加
         /// </summary>
-        [JsonProperty("PolicySourceType")]
+        [Newtonsoft.Json.JsonProperty("PolicySourceType")]
         public string PolicySourceType{ get; set; }
 
         /// <summary>
         /// 网络策略对应的网络插件
         /// </summary>
-        [JsonProperty("NetworkPolicyPlugin")]
+        [Newtonsoft.Json.JsonProperty("NetworkPolicyPlugin")]
         public string NetworkPolicyPlugin{ get; set; }
 
         /// <summary>
         /// 网络策略状态
         /// </summary>
-        [JsonProperty("PublishStatus")]
+        [Newtonsoft.Json.JsonProperty("PublishStatus")]
         public string PublishStatus{ get; set; }
 
         /// <summary>
         /// 网络发布结果
         /// </summary>
-        [JsonProperty("PublishResult")]
+        [Newtonsoft.Json.JsonProperty("PublishResult")]
         public string PublishResult{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

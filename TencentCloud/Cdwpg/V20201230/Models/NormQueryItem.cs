@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NormQueryItem : AbstractModel
+    public class NormQueryItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用次数
         /// </summary>
-        [JsonProperty("CallTimes")]
+        [Newtonsoft.Json.JsonProperty("CallTimes")]
         public long? CallTimes{ get; set; }
 
         /// <summary>
         /// 读共享内存块数
         /// </summary>
-        [JsonProperty("SharedReadBlocks")]
+        [Newtonsoft.Json.JsonProperty("SharedReadBlocks")]
         public long? SharedReadBlocks{ get; set; }
 
         /// <summary>
         /// 写共享内存块数
         /// </summary>
-        [JsonProperty("SharedWriteBlocks")]
+        [Newtonsoft.Json.JsonProperty("SharedWriteBlocks")]
         public long? SharedWriteBlocks{ get; set; }
 
         /// <summary>
         /// 数据库
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 脱敏后语句
         /// </summary>
-        [JsonProperty("NormalQuery")]
+        [Newtonsoft.Json.JsonProperty("NormalQuery")]
         public string NormalQuery{ get; set; }
 
         /// <summary>
         /// 执行时间最长的语句
         /// </summary>
-        [JsonProperty("MaxElapsedQuery")]
+        [Newtonsoft.Json.JsonProperty("MaxElapsedQuery")]
         public string MaxElapsedQuery{ get; set; }
 
         /// <summary>
         /// 花费总时间
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public float? CostTime{ get; set; }
 
         /// <summary>
         /// 客户端ip
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 总次数占比
         /// </summary>
-        [JsonProperty("TotalCallTimesPercent")]
+        [Newtonsoft.Json.JsonProperty("TotalCallTimesPercent")]
         public float? TotalCallTimesPercent{ get; set; }
 
         /// <summary>
         /// 总耗时占比
         /// </summary>
-        [JsonProperty("TotalCostTimePercent")]
+        [Newtonsoft.Json.JsonProperty("TotalCostTimePercent")]
         public float? TotalCostTimePercent{ get; set; }
 
         /// <summary>
         /// 花费最小时间
         /// </summary>
-        [JsonProperty("MinCostTime")]
+        [Newtonsoft.Json.JsonProperty("MinCostTime")]
         public float? MinCostTime{ get; set; }
 
         /// <summary>
         /// 花费最大时间
         /// </summary>
-        [JsonProperty("MaxCostTime")]
+        [Newtonsoft.Json.JsonProperty("MaxCostTime")]
         public float? MaxCostTime{ get; set; }
 
         /// <summary>
         /// 最早一条时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 最晚一条时间
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// 读io总耗时
         /// </summary>
-        [JsonProperty("ReadCostTime")]
+        [Newtonsoft.Json.JsonProperty("ReadCostTime")]
         public float? ReadCostTime{ get; set; }
 
         /// <summary>
         /// 写io总耗时
         /// </summary>
-        [JsonProperty("WriteCostTime")]
+        [Newtonsoft.Json.JsonProperty("WriteCostTime")]
         public float? WriteCostTime{ get; set; }
 
 

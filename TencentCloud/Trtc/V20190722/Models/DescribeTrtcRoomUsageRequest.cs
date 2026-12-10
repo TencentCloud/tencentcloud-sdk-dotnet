@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrtcRoomUsageRequest : AbstractModel
+    public class DescribeTrtcRoomUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC的SdkAppId，和房间所对应的SdkAppId相同。
         /// </summary>
-        [JsonProperty("SdkAppid")]
+        [Newtonsoft.Json.JsonProperty("SdkAppid")]
         public ulong? SdkAppid{ get; set; }
 
         /// <summary>
         /// 查询开始时间，格式为YYYY-MM-DD HH:MM，精确到分钟级。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询结束时间，格式为YYYY-MM-DD HH:MM，单次查询不超过24h。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationRecordTokenUsage : AbstractModel
+    public class ConversationRecordTokenUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入 token 总数</p>
         /// </summary>
-        [JsonProperty("InputTokens")]
+        [Newtonsoft.Json.JsonProperty("InputTokens")]
         public string InputTokens{ get; set; }
 
         /// <summary>
         /// <p>输出 token 总数</p>
         /// </summary>
-        [JsonProperty("OutputTokens")]
+        [Newtonsoft.Json.JsonProperty("OutputTokens")]
         public string OutputTokens{ get; set; }
 
         /// <summary>
         /// <p>消耗 token 总数</p>
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public string TotalTokens{ get; set; }
 
         /// <summary>
         /// <p>缓存命中 token 总数</p>
         /// </summary>
-        [JsonProperty("CachedTokens")]
+        [Newtonsoft.Json.JsonProperty("CachedTokens")]
         public string CachedTokens{ get; set; }
 
         /// <summary>
         /// <p>推理 token 总数</p>
         /// </summary>
-        [JsonProperty("ReasoningTokens")]
+        [Newtonsoft.Json.JsonProperty("ReasoningTokens")]
         public string ReasoningTokens{ get; set; }
 
 

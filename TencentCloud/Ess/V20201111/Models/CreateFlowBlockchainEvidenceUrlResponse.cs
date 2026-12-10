@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFlowBlockchainEvidenceUrlResponse : AbstractModel
+    public class CreateFlowBlockchainEvidenceUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 二维码图片下载链接，下载链接有效时间5分钟，请尽快下载保存。
         /// </summary>
-        [JsonProperty("QrCode")]
+        [Newtonsoft.Json.JsonProperty("QrCode")]
         public string QrCode{ get; set; }
 
         /// <summary>
         /// 查看短链，可直接点击短链查看证书。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 二维码和短链的过期时间戳，过期时间默认为生成链接后7天。
         /// </summary>
-        [JsonProperty("ExpiredOn")]
+        [Newtonsoft.Json.JsonProperty("ExpiredOn")]
         public ulong? ExpiredOn{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaImageSpriteInfo : AbstractModel
+    public class MediaImageSpriteInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>雪碧图小图的高度。</p>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// <p>雪碧图小图的宽度。</p>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>雪碧图小图的总数量。</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>截取雪碧图输出的地址。</p>
         /// </summary>
-        [JsonProperty("ImageUrlSet")]
+        [Newtonsoft.Json.JsonProperty("ImageUrlSet")]
         public string[] ImageUrlSet{ get; set; }
 
         /// <summary>
         /// <p>雪碧图子图位置与时间关系的 WebVtt 文件地址。WebVtt 文件表明了各个雪碧图小图对应的时间点，以及在雪碧大图里的坐标位置，一般被播放器用于实现预览。</p>
         /// </summary>
-        [JsonProperty("WebVttUrl")]
+        [Newtonsoft.Json.JsonProperty("WebVttUrl")]
         public string WebVttUrl{ get; set; }
 
 

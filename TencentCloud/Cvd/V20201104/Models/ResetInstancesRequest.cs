@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetInstancesRequest : AbstractModel
+    public class ResetInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要重置的实例id列表
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 重置的目标镜像id
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// 重置实例的区域
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// 是否解绑机器原有绑定关系
         /// </summary>
-        [JsonProperty("IsUnbind")]
+        [Newtonsoft.Json.JsonProperty("IsUnbind")]
         public bool? IsUnbind{ get; set; }
 
 

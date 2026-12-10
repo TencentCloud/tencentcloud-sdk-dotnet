@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobSavepointRequest : AbstractModel
+    public class DescribeJobSavepointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业 SerialId
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 分页参数，单页总数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页参数，偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
         /// 1 是触发savepoint
         /// 3 停止触发的savepoint
         /// </summary>
-        [JsonProperty("RecordTypes")]
+        [Newtonsoft.Json.JsonProperty("RecordTypes")]
         public long?[] RecordTypes{ get; set; }
 
 

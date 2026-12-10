@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneChooseInfo : AbstractModel
+    public class ZoneChooseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主可用区
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public ZonesInfo MasterZone{ get; set; }
 
         /// <summary>
         /// 可选的从可用区
         /// </summary>
-        [JsonProperty("SlaveZones")]
+        [Newtonsoft.Json.JsonProperty("SlaveZones")]
         public ZonesInfo[] SlaveZones{ get; set; }
 
 

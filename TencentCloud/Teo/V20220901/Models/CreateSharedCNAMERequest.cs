@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSharedCNAMERequest : AbstractModel
+    public class CreateSharedCNAMERequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享 CNAME 所属站点的 ID。	
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// 例如前缀传入 example.com，EO 会为您创建共享 CNAME：example.com.sai2ig51kaa5.share.dnse2.com。
         /// </summary>
-        [JsonProperty("SharedCNAMEPrefix")]
+        [Newtonsoft.Json.JsonProperty("SharedCNAMEPrefix")]
         public string SharedCNAMEPrefix{ get; set; }
 
         /// <summary>
         /// 描述。可输入 1-50 个任意字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

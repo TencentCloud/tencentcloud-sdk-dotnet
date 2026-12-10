@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInvocationDetailRequest : AbstractModel
+    public class DescribeInvocationDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云桌面实例ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>任务ID。</p>
         /// </summary>
-        [JsonProperty("InvokeId")]
+        [Newtonsoft.Json.JsonProperty("InvokeId")]
         public string InvokeId{ get; set; }
 
         /// <summary>
         /// <p>需要返回的任务输出行号起始索引。</p>
         /// </summary>
-        [JsonProperty("OutputLinesOffset")]
+        [Newtonsoft.Json.JsonProperty("OutputLinesOffset")]
         public ulong? OutputLinesOffset{ get; set; }
 
         /// <summary>
         /// <p>需要返回的任务输出行数。</p>
         /// </summary>
-        [JsonProperty("OutputLinesLimit")]
+        [Newtonsoft.Json.JsonProperty("OutputLinesLimit")]
         public ulong? OutputLinesLimit{ get; set; }
 
         /// <summary>
         /// <p>任务的输出内容是否合并成一个字符串。默认为true。</p>
         /// </summary>
-        [JsonProperty("MergeOutputLines")]
+        [Newtonsoft.Json.JsonProperty("MergeOutputLines")]
         public bool? MergeOutputLines{ get; set; }
 
 

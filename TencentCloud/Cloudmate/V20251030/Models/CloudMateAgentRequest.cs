@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cloudmate.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudMateAgentRequest : AbstractModel
+    public class CloudMateAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间 ID
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// 用户提问内容
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 场景 ID
         /// </summary>
-        [JsonProperty("ScenarioId")]
+        [Newtonsoft.Json.JsonProperty("ScenarioId")]
         public string ScenarioId{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Cloudmate.V20251030.Models
         /// - 填写上一次接口调用返回的会话 ID（SessionId），可在原有会话基础上继续对话
         /// - 未填写会话 ID 时，创建新会话
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 是否使用流式响应，默认为 false，不启用流式响应
         /// </summary>
-        [JsonProperty("Streaming")]
+        [Newtonsoft.Json.JsonProperty("Streaming")]
         public bool? Streaming{ get; set; }
 
 

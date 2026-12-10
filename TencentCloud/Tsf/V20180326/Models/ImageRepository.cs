@@ -17,132 +17,132 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageRepository : AbstractModel
+    public class ImageRepository : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名,含命名空间,如tsf/nginx
         /// </summary>
-        [JsonProperty("Reponame")]
+        [Newtonsoft.Json.JsonProperty("Reponame")]
+        [System.Obsolete]
         public string Reponame{ get; set; }
 
         /// <summary>
         /// 仓库类型
         /// </summary>
-        [JsonProperty("Repotype")]
+        [Newtonsoft.Json.JsonProperty("Repotype")]
+        [System.Obsolete]
         public string Repotype{ get; set; }
 
         /// <summary>
         /// 镜像版本数
         /// </summary>
-        [JsonProperty("TagCount")]
+        [Newtonsoft.Json.JsonProperty("TagCount")]
         public long? TagCount{ get; set; }
 
         /// <summary>
         /// 是否公共,1:公有,0:私有
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public long? IsPublic{ get; set; }
 
         /// <summary>
         /// 是否被用户收藏。true：是，false：否
         /// </summary>
-        [JsonProperty("IsUserFavor")]
+        [Newtonsoft.Json.JsonProperty("IsUserFavor")]
         public bool? IsUserFavor{ get; set; }
 
         /// <summary>
         /// 是否是腾讯云官方仓库。 是否是腾讯云官方仓库。true：是，false：否
         /// </summary>
-        [JsonProperty("IsQcloudOfficial")]
+        [Newtonsoft.Json.JsonProperty("IsQcloudOfficial")]
         public bool? IsQcloudOfficial{ get; set; }
 
         /// <summary>
         /// 被所有用户收藏次数
         /// </summary>
-        [JsonProperty("FavorCount")]
+        [Newtonsoft.Json.JsonProperty("FavorCount")]
         public long? FavorCount{ get; set; }
 
         /// <summary>
         /// 拉取次数
         /// </summary>
-        [JsonProperty("PullCount")]
+        [Newtonsoft.Json.JsonProperty("PullCount")]
         public long? PullCount{ get; set; }
 
         /// <summary>
         /// 描述内容
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// TcrRepoInfo值
         /// </summary>
-        [JsonProperty("TcrRepoInfo")]
+        [Newtonsoft.Json.JsonProperty("TcrRepoInfo")]
         public TcrRepoInfo TcrRepoInfo{ get; set; }
 
         /// <summary>
         /// TcrBindingId值
         /// </summary>
-        [JsonProperty("TcrBindingId")]
+        [Newtonsoft.Json.JsonProperty("TcrBindingId")]
         public long? TcrBindingId{ get; set; }
 
         /// <summary>
         /// applicationid值
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// ApplicationName值（废弃）
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         [System.Obsolete]
         public ScalableRule ApplicationName{ get; set; }
 
         /// <summary>
         /// ApplicationName值
         /// </summary>
-        [JsonProperty("ApplicationNameReal")]
+        [Newtonsoft.Json.JsonProperty("ApplicationNameReal")]
         public string ApplicationNameReal{ get; set; }
 
         /// <summary>
         /// 是否公共,1:公有,0:私有
         /// </summary>
-        [JsonProperty("Public")]
+        [Newtonsoft.Json.JsonProperty("Public")]
         public long? Public{ get; set; }
 
         /// <summary>
         /// 创建方式：manual | automatic
         /// </summary>
-        [JsonProperty("CreateMode")]
+        [Newtonsoft.Json.JsonProperty("CreateMode")]
         public string CreateMode{ get; set; }
 
         /// <summary>
         /// 仓库名，等同reponame字段
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 仓库类型
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
 

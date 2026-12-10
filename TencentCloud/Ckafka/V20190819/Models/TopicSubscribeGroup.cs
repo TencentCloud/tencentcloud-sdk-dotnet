@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicSubscribeGroup : AbstractModel
+    public class TopicSubscribeGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 消费分组状态数量信息
         /// </summary>
-        [JsonProperty("StatusCountInfo")]
+        [Newtonsoft.Json.JsonProperty("StatusCountInfo")]
         public string StatusCountInfo{ get; set; }
 
         /// <summary>
         /// 消费分组信息
         /// </summary>
-        [JsonProperty("GroupsInfo")]
+        [Newtonsoft.Json.JsonProperty("GroupsInfo")]
         public GroupInfoResponse[] GroupsInfo{ get; set; }
 
         /// <summary>
         /// 此次请求是否异步的状态。实例里分组较少的会直接返回结果,Status为1。当分组较多时,会异步更新缓存，Status为0时不会返回分组信息，直至Status为1更新完毕返回结果。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

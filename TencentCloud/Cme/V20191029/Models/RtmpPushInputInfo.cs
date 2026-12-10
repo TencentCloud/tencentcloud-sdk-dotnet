@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RtmpPushInputInfo : AbstractModel
+    public class RtmpPushInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播推流地址有效期，单位：秒 。
         /// </summary>
-        [JsonProperty("ExpiredSecond")]
+        [Newtonsoft.Json.JsonProperty("ExpiredSecond")]
         public ulong? ExpiredSecond{ get; set; }
 
         /// <summary>
         /// 直播推流地址，入参不填默认由多媒体创作引擎生成。
         /// </summary>
-        [JsonProperty("PushUrl")]
+        [Newtonsoft.Json.JsonProperty("PushUrl")]
         public string PushUrl{ get; set; }
 
 

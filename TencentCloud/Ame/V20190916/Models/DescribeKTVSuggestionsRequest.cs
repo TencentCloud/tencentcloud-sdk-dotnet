@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVSuggestionsRequest : AbstractModel
+    public class DescribeKTVSuggestionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 联想关键词
         /// </summary>
-        [JsonProperty("KeyWord")]
+        [Newtonsoft.Json.JsonProperty("KeyWord")]
         public string KeyWord{ get; set; }
 
 

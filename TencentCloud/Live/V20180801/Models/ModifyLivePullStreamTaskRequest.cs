@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLivePullStreamTaskRequest : AbstractModel
+    public class ModifyLivePullStreamTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务Id。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 操作人姓名。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// SourceType为直播（PullLivePushLive）只可以填1个，
         /// SourceType为点播（PullVodPushLive）可以填多个，上限30个。
         /// </summary>
-        [JsonProperty("SourceUrls")]
+        [Newtonsoft.Json.JsonProperty("SourceUrls")]
         public string[] SourceUrls{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/267/38543#I)。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/267/38543#I)。
         /// 4. 只修改EndTime进行续期， 不会影响正在进行中的任务。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// >0：具体循环次数。次数和时间以先结束的为准。
         /// 注意：拉流源为点播，该配置生效。
         /// </summary>
-        [JsonProperty("VodLoopTimes")]
+        [Newtonsoft.Json.JsonProperty("VodLoopTimes")]
         public long? VodLoopTimes{ get; set; }
 
         /// <summary>
@@ -82,7 +80,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// ContinueBreakPoint：从上次断流url源的断点处继续，结束后再使用新的拉流源。
         /// 注意：拉流源为点播，该配置生效。
         /// </summary>
-        [JsonProperty("VodRefreshType")]
+        [Newtonsoft.Json.JsonProperty("VodRefreshType")]
         public string VodRefreshType{ get; set; }
 
         /// <summary>
@@ -90,7 +88,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// enable - 启用，
         /// pause - 暂停。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -101,21 +99,21 @@ namespace TencentCloud.Live.V20180801.Models
         /// VodSourceFileFinish：从点播源文件拉流结束回调，
         /// ResetTaskConfig：任务更新回调。
         /// </summary>
-        [JsonProperty("CallbackEvents")]
+        [Newtonsoft.Json.JsonProperty("CallbackEvents")]
         public string[] CallbackEvents{ get; set; }
 
         /// <summary>
         /// 自定义回调地址。
         /// 相关事件会回调到该地址。
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// 指定播放文件索引。
         /// 注意： 从1开始，不大于SourceUrls中文件个数。
         /// </summary>
-        [JsonProperty("FileIndex")]
+        [Newtonsoft.Json.JsonProperty("FileIndex")]
         public long? FileIndex{ get; set; }
 
         /// <summary>
@@ -123,7 +121,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注意：
         /// 1. 单位：秒，配合FileIndex使用。
         /// </summary>
-        [JsonProperty("OffsetTime")]
+        [Newtonsoft.Json.JsonProperty("OffsetTime")]
         public long? OffsetTime{ get; set; }
 
         /// <summary>
@@ -131,20 +129,20 @@ namespace TencentCloud.Live.V20180801.Models
         /// 
         /// 注意：该自定义任务 ID 只有在创建任务时指定了，才可在此处修改时使用。否则请使用系统返回的任务 ID。
         /// </summary>
-        [JsonProperty("SpecifyTaskId")]
+        [Newtonsoft.Json.JsonProperty("SpecifyTaskId")]
         public string SpecifyTaskId{ get; set; }
 
         /// <summary>
         /// 目标 Url。
         /// 换目标地址，会断流重推到新地址。
         /// </summary>
-        [JsonProperty("ToUrl")]
+        [Newtonsoft.Json.JsonProperty("ToUrl")]
         public string ToUrl{ get; set; }
 
         /// <summary>
         /// 任务备注。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -157,14 +155,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 3. 主直播源拉流中断时，自动使用备源进行拉流。
         /// 4. 如果备源为点播文件时，则每次轮播完点播文件就检查主源是否恢复，如果主源恢复则自动切回到主源，否则继续拉备源。
         /// </summary>
-        [JsonProperty("BackupSourceType")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceType")]
         public string BackupSourceType{ get; set; }
 
         /// <summary>
         /// 备源 URL。
         /// 只允许填一个备源 URL
         /// </summary>
-        [JsonProperty("BackupSourceUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceUrl")]
         public string BackupSourceUrl{ get; set; }
 
         /// <summary>
@@ -178,7 +176,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 6. 清除水印时，需携带该水印列表参数，内容为空数组。
         /// 7. 暂不支持动图水印。
         /// </summary>
-        [JsonProperty("WatermarkList")]
+        [Newtonsoft.Json.JsonProperty("WatermarkList")]
         public PullPushWatermarkInfo[] WatermarkList{ get; set; }
 
         /// <summary>
@@ -187,20 +185,20 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1 - 启用。
         /// 注意：启用本地模式后，会将源列表中的 MP4 文件进行本地下载，优先使用本地已下载文件进行推流，提高点播源推流稳定性。使用本地下载文件推流时，会产生增值费用。
         /// </summary>
-        [JsonProperty("VodLocalMode")]
+        [Newtonsoft.Json.JsonProperty("VodLocalMode")]
         public long? VodLocalMode{ get; set; }
 
         /// <summary>
         /// 新的目标地址。传空值，则取消该地址的推流。
         /// 传入新值，则替换原有地址。
         /// </summary>
-        [JsonProperty("BackupToUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupToUrl")]
         public string BackupToUrl{ get; set; }
 
         /// <summary>
         /// 点播垫片文件地址。注意：用于在主源拉不到时自动兜底到垫片文件，切到垫片文件后，每次播完垫片会尝试拉主源，如果主源恢复则自动切回主源。可根据需要的轮询检查时长来传入对应时长的垫片文件。
         /// </summary>
-        [JsonProperty("BackupVodUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupVodUrl")]
         public string BackupVodUrl{ get; set; }
 
 

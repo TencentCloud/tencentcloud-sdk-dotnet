@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecItem : AbstractModel
+    public class SpecItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 规格类型：**HIO10G**，指通用高HIO万兆型；**HCD**：指云盘版类型。
         /// - 内存规格：支持4、8、16、32、64、128、240、512。单位g：表示GB。128g 则表示128GB。
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
@@ -38,49 +36,49 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 0：停止售卖。
         /// - 1：开放售卖。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 计算资源规格，CPU核数。
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// 内存规格，单位为：MB。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 默认磁盘规格，单位为：MB。
         /// </summary>
-        [JsonProperty("DefaultStorage")]
+        [Newtonsoft.Json.JsonProperty("DefaultStorage")]
         public ulong? DefaultStorage{ get; set; }
 
         /// <summary>
         /// 最大磁盘规格，单位为：MB。
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public ulong? MaxStorage{ get; set; }
 
         /// <summary>
         /// 最小磁盘规格，单位为：MB。
         /// </summary>
-        [JsonProperty("MinStorage")]
+        [Newtonsoft.Json.JsonProperty("MinStorage")]
         public ulong? MinStorage{ get; set; }
 
         /// <summary>
         /// 指每秒最大请求次数，单位为：次/秒。
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public ulong? Qps{ get; set; }
 
         /// <summary>
         /// 规格所支持的最大连接数限制。
         /// </summary>
-        [JsonProperty("Conns")]
+        [Newtonsoft.Json.JsonProperty("Conns")]
         public ulong? Conns{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT：MongoDB 7.0 WiredTiger存储引擎版本。
         /// - MONGO_80_WT：MongoDB 8.0 WiredTiger存储引擎版本。
         /// </summary>
-        [JsonProperty("MongoVersionCode")]
+        [Newtonsoft.Json.JsonProperty("MongoVersionCode")]
         public string MongoVersionCode{ get; set; }
 
         /// <summary>
@@ -108,19 +106,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MongoDB 7.0 版本：13。
         /// - MongoDB 8.0 版本：14。
         /// </summary>
-        [JsonProperty("MongoVersionValue")]
+        [Newtonsoft.Json.JsonProperty("MongoVersionValue")]
         public ulong? MongoVersionValue{ get; set; }
 
         /// <summary>
         /// 实例版本信息。支持：4.2、4.4、5.0、6.0、7.0、8.0。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 存储引擎，仅支持 WiredTiger。
         /// </summary>
-        [JsonProperty("EngineName")]
+        [Newtonsoft.Json.JsonProperty("EngineName")]
         public string EngineName{ get; set; }
 
         /// <summary>
@@ -128,43 +126,43 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - 1：分片集群。
         /// - 0：副本集集群。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public ulong? ClusterType{ get; set; }
 
         /// <summary>
         /// 每个副本集最小节点数。
         /// </summary>
-        [JsonProperty("MinNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MinNodeNum")]
         public ulong? MinNodeNum{ get; set; }
 
         /// <summary>
         /// 每个副本集最大节点数。
         /// </summary>
-        [JsonProperty("MaxNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodeNum")]
         public ulong? MaxNodeNum{ get; set; }
 
         /// <summary>
         /// 最小分片数。
         /// </summary>
-        [JsonProperty("MinReplicateSetNum")]
+        [Newtonsoft.Json.JsonProperty("MinReplicateSetNum")]
         public ulong? MinReplicateSetNum{ get; set; }
 
         /// <summary>
         /// 最大分片数。
         /// </summary>
-        [JsonProperty("MaxReplicateSetNum")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicateSetNum")]
         public ulong? MaxReplicateSetNum{ get; set; }
 
         /// <summary>
         /// 每个分片最小节点数。
         /// </summary>
-        [JsonProperty("MinReplicateSetNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MinReplicateSetNodeNum")]
         public ulong? MinReplicateSetNodeNum{ get; set; }
 
         /// <summary>
         /// 每个分片最大节点数。
         /// </summary>
-        [JsonProperty("MaxReplicateSetNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MaxReplicateSetNodeNum")]
         public ulong? MaxReplicateSetNodeNum{ get; set; }
 
         /// <summary>
@@ -172,7 +170,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - HIO10G：通用高HIO万兆型。
         /// - HCD：云盘版类型。
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
 

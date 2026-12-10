@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeKafkaConfig : AbstractModel
+    public class SubscribeKafkaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// kafka分区数量，枚举值为1，4，8
         /// </summary>
-        [JsonProperty("NumberOfPartitions")]
+        [Newtonsoft.Json.JsonProperty("NumberOfPartitions")]
         public ulong? NumberOfPartitions{ get; set; }
 
         /// <summary>
         /// 分区规则。当NumberOfPartitions > 1时，该项必填。
         /// </summary>
-        [JsonProperty("DistributeRules")]
+        [Newtonsoft.Json.JsonProperty("DistributeRules")]
         public DistributeRule[] DistributeRules{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Dts.V20211206.Models
         /// 非mongo产品的枚举值为: table-按表名分区，pk-按表名+主键分区。mongo的枚举值为：collection-按集合名分区。
         /// 该字段与DistributeRules搭配使用，如果配置了该字段，视为配置了一条DistributeRules。
         /// </summary>
-        [JsonProperty("DefaultRuleType")]
+        [Newtonsoft.Json.JsonProperty("DefaultRuleType")]
         public string DefaultRuleType{ get; set; }
 
 

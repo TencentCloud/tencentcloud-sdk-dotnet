@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DingTalkChannelConfig : AbstractModel
+    public class DingTalkChannelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>钉钉机器人ClientId（AppKey）</p>
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// <p>钉钉机器人ClientSecret（AppSecret）</p>
         /// </summary>
-        [JsonProperty("AppSecret")]
+        [Newtonsoft.Json.JsonProperty("AppSecret")]
         public string AppSecret{ get; set; }
 
 

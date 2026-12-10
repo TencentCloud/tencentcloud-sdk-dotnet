@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApiRspSet : AbstractModel
+    public class CreateApiRspSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 个数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 返回的数组
         /// </summary>
-        [JsonProperty("ApiSet")]
+        [Newtonsoft.Json.JsonProperty("ApiSet")]
         public CreateApiRsp[] ApiSet{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrganizationMemberAuthIdentityRequest : AbstractModel
+    public class CreateOrganizationMemberAuthIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员Uin列表。最多10个
         /// </summary>
-        [JsonProperty("MemberUins")]
+        [Newtonsoft.Json.JsonProperty("MemberUins")]
         public ulong?[] MemberUins{ get; set; }
 
         /// <summary>
         /// 身份Id列表。最多5个，可以通过[ListOrganizationIdentity](https://cloud.tencent.com/document/product/850/82934)获取
         /// </summary>
-        [JsonProperty("IdentityIds")]
+        [Newtonsoft.Json.JsonProperty("IdentityIds")]
         public ulong?[] IdentityIds{ get; set; }
 
 

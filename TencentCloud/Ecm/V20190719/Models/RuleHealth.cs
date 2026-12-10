@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleHealth : AbstractModel
+    public class RuleHealth : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本规则上绑定的后端的健康检查状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public TargetHealth[] Targets{ get; set; }
 
 

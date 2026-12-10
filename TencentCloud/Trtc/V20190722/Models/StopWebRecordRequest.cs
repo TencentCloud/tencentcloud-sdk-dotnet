@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopWebRecordRequest : AbstractModel
+    public class StopWebRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>需要停止的任务Id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

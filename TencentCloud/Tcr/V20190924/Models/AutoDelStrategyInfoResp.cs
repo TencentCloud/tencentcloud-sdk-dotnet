@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoDelStrategyInfoResp : AbstractModel
+    public class AutoDelStrategyInfoResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数目
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 自动删除策略列表
         /// </summary>
-        [JsonProperty("StrategyInfo")]
+        [Newtonsoft.Json.JsonProperty("StrategyInfo")]
         public AutoDelStrategyInfo[] StrategyInfo{ get; set; }
 
 

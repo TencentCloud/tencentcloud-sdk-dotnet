@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindIPStrategyRequest : AbstractModel
+    public class BindIPStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待绑定的IP策略所属的服务唯一ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// 待绑定的IP策略唯一ID。
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
         /// <summary>
         /// IP策略待绑定的环境。
         /// </summary>
-        [JsonProperty("EnvironmentName")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentName")]
         public string EnvironmentName{ get; set; }
 
         /// <summary>
         /// IP策略待绑定的API列表。
         /// </summary>
-        [JsonProperty("BindApiIds")]
+        [Newtonsoft.Json.JsonProperty("BindApiIds")]
         public string[] BindApiIds{ get; set; }
 
 

@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DbNormalDetail : AbstractModel
+    public class DbNormalDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否已订阅 0：否 1：是
         /// </summary>
-        [JsonProperty("IsSubscribed")]
+        [Newtonsoft.Json.JsonProperty("IsSubscribed")]
         public string IsSubscribed{ get; set; }
 
         /// <summary>
         /// 数据库排序规则
         /// </summary>
-        [JsonProperty("CollationName")]
+        [Newtonsoft.Json.JsonProperty("CollationName")]
         public string CollationName{ get; set; }
 
         /// <summary>
         /// 开启CT之后是否自动清理 0：否 1：是
         /// </summary>
-        [JsonProperty("IsAutoCleanupOn")]
+        [Newtonsoft.Json.JsonProperty("IsAutoCleanupOn")]
         public string IsAutoCleanupOn{ get; set; }
 
         /// <summary>
         /// 是否已启用代理  0：否 1：是
         /// </summary>
-        [JsonProperty("IsBrokerEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsBrokerEnabled")]
         public string IsBrokerEnabled{ get; set; }
 
         /// <summary>
         /// 是否已开启/关闭CDC 0：关闭 1：开启
         /// </summary>
-        [JsonProperty("IsCdcEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsCdcEnabled")]
         public string IsCdcEnabled{ get; set; }
 
         /// <summary>
         /// 是否已启用/ 禁用CT 0：禁用 1：启用
         /// </summary>
-        [JsonProperty("IsDbChainingOn")]
+        [Newtonsoft.Json.JsonProperty("IsDbChainingOn")]
         public string IsDbChainingOn{ get; set; }
 
         /// <summary>
         /// 是否加密 0：否 1：是
         /// </summary>
-        [JsonProperty("IsEncrypted")]
+        [Newtonsoft.Json.JsonProperty("IsEncrypted")]
         public string IsEncrypted{ get; set; }
 
         /// <summary>
         /// 是否全文启用 0：否 1：是
         /// </summary>
-        [JsonProperty("IsFulltextEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsFulltextEnabled")]
         [System.Obsolete]
         public string IsFulltextEnabled{ get; set; }
 
         /// <summary>
         /// 是否是镜像 0：否 1：是
         /// </summary>
-        [JsonProperty("IsMirroring")]
+        [Newtonsoft.Json.JsonProperty("IsMirroring")]
         public string IsMirroring{ get; set; }
 
         /// <summary>
         /// 是否已发布 0：否 1：是
         /// </summary>
-        [JsonProperty("IsPublished")]
+        [Newtonsoft.Json.JsonProperty("IsPublished")]
         public string IsPublished{ get; set; }
 
         /// <summary>
         /// 是否开启快照 0：否 1：是
         /// </summary>
-        [JsonProperty("IsReadCommittedSnapshotOn")]
+        [Newtonsoft.Json.JsonProperty("IsReadCommittedSnapshotOn")]
         public string IsReadCommittedSnapshotOn{ get; set; }
 
         /// <summary>
         /// 是否可信任 0：否 1：是
         /// </summary>
-        [JsonProperty("IsTrustworthyOn")]
+        [Newtonsoft.Json.JsonProperty("IsTrustworthyOn")]
         public string IsTrustworthyOn{ get; set; }
 
         /// <summary>
         /// 镜像状态
         /// </summary>
-        [JsonProperty("MirroringState")]
+        [Newtonsoft.Json.JsonProperty("MirroringState")]
         public string MirroringState{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 恢复模式
         /// </summary>
-        [JsonProperty("RecoveryModelDesc")]
+        [Newtonsoft.Json.JsonProperty("RecoveryModelDesc")]
         public string RecoveryModelDesc{ get; set; }
 
         /// <summary>
         /// 保留天数
         /// </summary>
-        [JsonProperty("RetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("RetentionPeriod")]
         public string RetentionPeriod{ get; set; }
 
         /// <summary>
         /// 数据库状态
         /// </summary>
-        [JsonProperty("StateDesc")]
+        [Newtonsoft.Json.JsonProperty("StateDesc")]
         public string StateDesc{ get; set; }
 
         /// <summary>
         /// 用户类型
         /// </summary>
-        [JsonProperty("UserAccessDesc")]
+        [Newtonsoft.Json.JsonProperty("UserAccessDesc")]
         public string UserAccessDesc{ get; set; }
 
         /// <summary>
         /// 数据库创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 是否全文启用 0：否 1：是
         /// </summary>
-        [JsonProperty("IsFullTextEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsFullTextEnabled")]
         public string IsFullTextEnabled{ get; set; }
 
         /// <summary>
         /// 是否是可用性组 0：否 1：是
         /// </summary>
-        [JsonProperty("IsAvailabilityGroups")]
+        [Newtonsoft.Json.JsonProperty("IsAvailabilityGroups")]
         public string IsAvailabilityGroups{ get; set; }
 
         /// <summary>
         /// AG组数据库同步状态
         /// </summary>
-        [JsonProperty("AGSyncState")]
+        [Newtonsoft.Json.JsonProperty("AGSyncState")]
         public string AGSyncState{ get; set; }
 
 

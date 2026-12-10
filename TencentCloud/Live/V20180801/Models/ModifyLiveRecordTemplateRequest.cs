@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLiveRecordTemplateRequest : AbstractModel
+    public class ModifyLiveRecordTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DescribeRecordTemplates接口获取到的模板 ID。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 模板名称。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 描述信息。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// FLV 录制参数，开启 FLV 录制时设置。
         /// </summary>
-        [JsonProperty("FlvParam")]
+        [Newtonsoft.Json.JsonProperty("FlvParam")]
         public RecordParam FlvParam{ get; set; }
 
         /// <summary>
         /// HLS 录制参数，开启 HLS 录制时设置。
         /// </summary>
-        [JsonProperty("HlsParam")]
+        [Newtonsoft.Json.JsonProperty("HlsParam")]
         public RecordParam HlsParam{ get; set; }
 
         /// <summary>
         /// MP4 录制参数，开启 MP4 录制时设置。
         /// </summary>
-        [JsonProperty("Mp4Param")]
+        [Newtonsoft.Json.JsonProperty("Mp4Param")]
         public RecordParam Mp4Param{ get; set; }
 
         /// <summary>
         /// AAC 录制参数，开启 AAC 录制时设置。
         /// </summary>
-        [JsonProperty("AacParam")]
+        [Newtonsoft.Json.JsonProperty("AacParam")]
         public RecordParam AacParam{ get; set; }
 
         /// <summary>
         /// HLS 录制定制参数。
         /// </summary>
-        [JsonProperty("HlsSpecialParam")]
+        [Newtonsoft.Json.JsonProperty("HlsSpecialParam")]
         public HlsSpecialParam HlsSpecialParam{ get; set; }
 
         /// <summary>
         /// MP3 录制参数，开启 MP3 录制时设置。
         /// </summary>
-        [JsonProperty("Mp3Param")]
+        [Newtonsoft.Json.JsonProperty("Mp3Param")]
         public RecordParam Mp3Param{ get; set; }
 
         /// <summary>
         /// 是否去除水印，类型为慢直播时此参数无效。
         /// </summary>
-        [JsonProperty("RemoveWatermark")]
+        [Newtonsoft.Json.JsonProperty("RemoveWatermark")]
         public bool? RemoveWatermark{ get; set; }
 
         /// <summary>
         /// FLV 录制定制参数。
         /// </summary>
-        [JsonProperty("FlvSpecialParam")]
+        [Newtonsoft.Json.JsonProperty("FlvSpecialParam")]
         public FlvSpecialParam FlvSpecialParam{ get; set; }
 
 

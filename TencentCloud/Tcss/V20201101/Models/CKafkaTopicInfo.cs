@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CKafkaTopicInfo : AbstractModel
+    public class CKafkaTopicInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主题ID
         /// </summary>
-        [JsonProperty("TopicID")]
+        [Newtonsoft.Json.JsonProperty("TopicID")]
         public string TopicID{ get; set; }
 
         /// <summary>
         /// 主题名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
 

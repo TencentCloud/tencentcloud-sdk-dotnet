@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUrlDetectionResultResponse : AbstractModel
+    public class DescribeUrlDetectionResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// [查询结果]查询结果；枚举值：0 查询成功，否则查询失败
         /// </summary>
-        [JsonProperty("ResultCode")]
+        [Newtonsoft.Json.JsonProperty("ResultCode")]
         public long? ResultCode{ get; set; }
 
         /// <summary>
         /// [固定信息]响应协议版本号
         /// </summary>
-        [JsonProperty("RespVer")]
+        [Newtonsoft.Json.JsonProperty("RespVer")]
         public long? RespVer{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Ms.V20180408.Models
         /// 
         /// 注意：查询结果EvilClass字段在Urltype=2时，才有意义。
         /// </summary>
-        [JsonProperty("UrlType")]
+        [Newtonsoft.Json.JsonProperty("UrlType")]
         public long? UrlType{ get; set; }
 
         /// <summary>
@@ -60,67 +58,67 @@ namespace TencentCloud.Ms.V20180408.Models
         ///     "8": "违法网站（根据法律法规不能传播的内容，以及侵犯知识产权的类型）"
         ///   }
         /// </summary>
-        [JsonProperty("EvilClass")]
+        [Newtonsoft.Json.JsonProperty("EvilClass")]
         public long? EvilClass{ get; set; }
 
         /// <summary>
         /// 该字段暂为空
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public long? EvilType{ get; set; }
 
         /// <summary>
         /// 该字段暂为空
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// [查询详情]url检出时间；时间戳
         /// </summary>
-        [JsonProperty("DetectTime")]
+        [Newtonsoft.Json.JsonProperty("DetectTime")]
         public long? DetectTime{ get; set; }
 
         /// <summary>
         /// 该字段暂为空
         /// </summary>
-        [JsonProperty("Wording")]
+        [Newtonsoft.Json.JsonProperty("Wording")]
         public string Wording{ get; set; }
 
         /// <summary>
         /// 该字段暂为空
         /// </summary>
-        [JsonProperty("WordingTitle")]
+        [Newtonsoft.Json.JsonProperty("WordingTitle")]
         public string WordingTitle{ get; set; }
 
         /// <summary>
         /// [查询结果]url恶意状态说明；为UrlType字段值对应的说明
         /// </summary>
-        [JsonProperty("UrlTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("UrlTypeDesc")]
         public string UrlTypeDesc{ get; set; }
 
         /// <summary>
         /// [查询结果]url恶意大类说明；为EvilClass字段值对应的说明
         /// </summary>
-        [JsonProperty("EvilClassDesc")]
+        [Newtonsoft.Json.JsonProperty("EvilClassDesc")]
         public string EvilClassDesc{ get; set; }
 
         /// <summary>
         /// 该字段暂为空
         /// </summary>
-        [JsonProperty("EvilTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("EvilTypeDesc")]
         public string EvilTypeDesc{ get; set; }
 
         /// <summary>
         /// 该字段暂为空
         /// </summary>
-        [JsonProperty("LevelDesc")]
+        [Newtonsoft.Json.JsonProperty("LevelDesc")]
         public string LevelDesc{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

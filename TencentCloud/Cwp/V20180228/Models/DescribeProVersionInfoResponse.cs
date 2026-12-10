@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProVersionInfoResponse : AbstractModel
+    public class DescribeProVersionInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 昨日【专业版-按量付费】扣费明细,(实际已账单为准)
         /// </summary>
-        [JsonProperty("PostPayCost")]
+        [Newtonsoft.Json.JsonProperty("PostPayCost")]
         public ulong? PostPayCost{ get; set; }
 
         /// <summary>
         /// 新增主机是否自动开通专业版
         /// </summary>
-        [JsonProperty("IsAutoOpenProVersion")]
+        [Newtonsoft.Json.JsonProperty("IsAutoOpenProVersion")]
         public bool? IsAutoOpenProVersion{ get; set; }
 
         /// <summary>
         /// 专业版主机数
         /// </summary>
-        [JsonProperty("ProVersionNum")]
+        [Newtonsoft.Json.JsonProperty("ProVersionNum")]
         public ulong? ProVersionNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

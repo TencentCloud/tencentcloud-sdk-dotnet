@@ -17,96 +17,100 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomRiskRuleItem : AbstractModel
+    public class CustomRiskRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险规则ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// <p>腾讯云</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>风险标题</p>
         /// </summary>
-        [JsonProperty("RiskTitle")]
+        [Newtonsoft.Json.JsonProperty("RiskTitle")]
         public string RiskTitle{ get; set; }
 
         /// <summary>
         /// <p>风险分类</p>
         /// </summary>
-        [JsonProperty("Classify")]
+        [Newtonsoft.Json.JsonProperty("Classify")]
         public string Classify{ get; set; }
 
         /// <summary>
         /// <p>风险等级</p>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// <p>风险规则开启状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>关联的账号数量</p>
         /// </summary>
-        [JsonProperty("RelatedUinCount")]
+        [Newtonsoft.Json.JsonProperty("RelatedUinCount")]
         public ulong? RelatedUinCount{ get; set; }
 
         /// <summary>
         /// <p>策略启用的账号数量</p>
         /// </summary>
-        [JsonProperty("PolicyEnableCount")]
+        [Newtonsoft.Json.JsonProperty("PolicyEnableCount")]
         public ulong? PolicyEnableCount{ get; set; }
 
         /// <summary>
         /// <p>资产类型</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>规则是否免费</p>
         /// </summary>
-        [JsonProperty("IsFree")]
+        [Newtonsoft.Json.JsonProperty("IsFree")]
         public ulong? IsFree{ get; set; }
 
         /// <summary>
         /// <p>检查类型</p>
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
         /// <p>安全条款规范</p>
         /// </summary>
-        [JsonProperty("StandardTerms")]
+        [Newtonsoft.Json.JsonProperty("StandardTerms")]
         public StandardTerm[] StandardTerms{ get; set; }
 
         /// <summary>
         /// <p>资产类型图标</p>
         /// </summary>
-        [JsonProperty("AssetTypeIconURL")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
         /// <summary>
         /// <p>规则默认开启状态</p>
         /// </summary>
-        [JsonProperty("EnableDefault")]
+        [Newtonsoft.Json.JsonProperty("EnableDefault")]
         public ulong? EnableDefault{ get; set; }
+
+        /// <summary>
+        /// <p>规则是否支持自定义</p><p>枚举值：</p><ul><li>0： 不支持</li><li>1： 支持</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SupportParams")]
+        public ulong? SupportParams{ get; set; }
 
 
         /// <summary>
@@ -128,6 +132,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamArrayObj(map, prefix + "StandardTerms.", this.StandardTerms);
             this.SetParamSimple(map, prefix + "AssetTypeIconURL", this.AssetTypeIconURL);
             this.SetParamSimple(map, prefix + "EnableDefault", this.EnableDefault);
+            this.SetParamSimple(map, prefix + "SupportParams", this.SupportParams);
         }
     }
 }

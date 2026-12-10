@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackUpSchedulesResponse : AbstractModel
+    public class DescribeBackUpSchedulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份是否开启</p>
         /// </summary>
-        [JsonProperty("BackUpOpened")]
+        [Newtonsoft.Json.JsonProperty("BackUpOpened")]
         public bool? BackUpOpened{ get; set; }
 
         /// <summary>
         /// <p>备份桶</p>
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// <p>备份的状态</p>
         /// </summary>
-        [JsonProperty("BackUpStatus")]
+        [Newtonsoft.Json.JsonProperty("BackUpStatus")]
         public long? BackUpStatus{ get; set; }
 
         /// <summary>
         /// <p>备份、迁移任务信息</p>
         /// </summary>
-        [JsonProperty("BackupScheduleInfos")]
+        [Newtonsoft.Json.JsonProperty("BackupScheduleInfos")]
         public BackupScheduleInfo[] BackupScheduleInfos{ get; set; }
 
         /// <summary>
         /// <p>当前系统时间</p>
         /// </summary>
-        [JsonProperty("CurrentTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentTime")]
         public string CurrentTime{ get; set; }
 
         /// <summary>
         /// <p>桶加密状态信息</p>
         /// </summary>
-        [JsonProperty("BucketEncryption")]
+        [Newtonsoft.Json.JsonProperty("BucketEncryption")]
         public BucketEncryptionInfo BucketEncryption{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

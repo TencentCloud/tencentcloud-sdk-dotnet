@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskInfo : AbstractModel
+    public class RiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品ID
         /// </summary>
-        [JsonProperty("DrugId")]
+        [Newtonsoft.Json.JsonProperty("DrugId")]
         public string DrugId{ get; set; }
 
         /// <summary>
         /// 药品名称
         /// </summary>
-        [JsonProperty("DrugName")]
+        [Newtonsoft.Json.JsonProperty("DrugName")]
         public string DrugName{ get; set; }
 
         /// <summary>
         /// 风险等级：低级风险、中级风险、高级风险
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// 风险提示
         /// </summary>
-        [JsonProperty("RiskTips")]
+        [Newtonsoft.Json.JsonProperty("RiskTips")]
         public string RiskTips{ get; set; }
 
         /// <summary>
         /// FDA分级
         /// </summary>
-        [JsonProperty("FdaLevel")]
+        [Newtonsoft.Json.JsonProperty("FdaLevel")]
         public string FdaLevel{ get; set; }
 
         /// <summary>
         /// 关联药品名称
         /// </summary>
-        [JsonProperty("RelatedDrugName")]
+        [Newtonsoft.Json.JsonProperty("RelatedDrugName")]
         public string RelatedDrugName{ get; set; }
 
         /// <summary>
         /// 关联处方ID
         /// </summary>
-        [JsonProperty("RelatedPrescriptionId")]
+        [Newtonsoft.Json.JsonProperty("RelatedPrescriptionId")]
         public string RelatedPrescriptionId{ get; set; }
 
 

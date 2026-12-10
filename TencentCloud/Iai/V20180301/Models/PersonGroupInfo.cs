@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersonGroupInfo : AbstractModel
+    public class PersonGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 包含此人员的人员库ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 人员描述字段内容
         /// </summary>
-        [JsonProperty("PersonExDescriptions")]
+        [Newtonsoft.Json.JsonProperty("PersonExDescriptions")]
         public string[] PersonExDescriptions{ get; set; }
 
 

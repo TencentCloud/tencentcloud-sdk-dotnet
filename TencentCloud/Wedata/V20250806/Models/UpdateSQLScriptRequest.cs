@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateSQLScriptRequest : AbstractModel
+    public class UpdateSQLScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 探索脚本Id
         /// </summary>
-        [JsonProperty("ScriptId")]
+        [Newtonsoft.Json.JsonProperty("ScriptId")]
         public string ScriptId{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 数据探索脚本配置
         /// </summary>
-        [JsonProperty("ScriptConfig")]
+        [Newtonsoft.Json.JsonProperty("ScriptConfig")]
         public SQLScriptConfig ScriptConfig{ get; set; }
 
         /// <summary>
         /// 脚本内容, 需要用Base64编码
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
 

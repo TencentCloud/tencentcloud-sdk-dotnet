@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckFunctionRequest : AbstractModel
+    public class CheckFunctionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,20 +30,20 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - [创建加工任务](https://cloud.tencent.com/document/product/614/63940) 
         /// -  [函数总览](https://cloud.tencent.com/document/product/614/70395)
         /// </summary>
-        [JsonProperty("EtlContent")]
+        [Newtonsoft.Json.JsonProperty("EtlContent")]
         public string EtlContent{ get; set; }
 
         /// <summary>
         /// 加工任务目标topic_id以及别名，当 FuncType 为 1 时，必填。
         /// 目标日志主题ID通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// </summary>
-        [JsonProperty("DstResources")]
+        [Newtonsoft.Json.JsonProperty("DstResources")]
         public DataTransformResouceInfo[] DstResources{ get; set; }
 
         /// <summary>
         /// 数据加工目标主题的类型. 1 固定主题 2动态创建
         /// </summary>
-        [JsonProperty("FuncType")]
+        [Newtonsoft.Json.JsonProperty("FuncType")]
         public long? FuncType{ get; set; }
 
 

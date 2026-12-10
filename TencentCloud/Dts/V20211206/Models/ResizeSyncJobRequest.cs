@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResizeSyncJobRequest : AbstractModel
+    public class ResizeSyncJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 同步任务id，可通过[DescribeSyncJobs](https://cloud.tencent.com/document/product/571/82103)接口获取。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 任务规格，可选值包括micro,small,medium,large
         /// </summary>
-        [JsonProperty("NewInstanceClass")]
+        [Newtonsoft.Json.JsonProperty("NewInstanceClass")]
         public string NewInstanceClass{ get; set; }
 
 

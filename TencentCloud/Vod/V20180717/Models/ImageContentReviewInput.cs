@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageContentReviewInput : AbstractModel
+    public class ImageContentReviewInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片智能内容审核模板 ID。当前只支持：
         /// <li>10：所有审核类型均打开。</li>
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
 

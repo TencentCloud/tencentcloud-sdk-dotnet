@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiSecSensitiveRuleListResponse : AbstractModel
+    public class DescribeApiSecSensitiveRuleListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>api敏感规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public ApiSecSensitiveRule[] Data{ get; set; }
 
         /// <summary>
         /// <p>规则数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// <p>自定义敏感检测规则总开关</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>非内置规则的rulename列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleNameList")]
+        [Newtonsoft.Json.JsonProperty("RuleNameList")]
         public string[] RuleNameList{ get; set; }
 
         /// <summary>
         /// <p>api提取规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiExtractRule")]
+        [Newtonsoft.Json.JsonProperty("ApiExtractRule")]
         public ApiSecExtractRule[] ApiExtractRule{ get; set; }
 
         /// <summary>
         /// <p>api鉴权规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiSecPrivilegeRule")]
+        [Newtonsoft.Json.JsonProperty("ApiSecPrivilegeRule")]
         public ApiSecPrivilegeRule[] ApiSecPrivilegeRule{ get; set; }
 
         /// <summary>
         /// <p>api场景规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiSecSceneRule")]
+        [Newtonsoft.Json.JsonProperty("ApiSecSceneRule")]
         public ApiSecSceneRule[] ApiSecSceneRule{ get; set; }
 
         /// <summary>
         /// <p>自定义事件规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiSecCustomEventRule")]
+        [Newtonsoft.Json.JsonProperty("ApiSecCustomEventRule")]
         public ApiSecCustomEventRule[] ApiSecCustomEventRule{ get; set; }
 
         /// <summary>
         /// <p>无效api排除规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiExcludeRule")]
+        [Newtonsoft.Json.JsonProperty("ApiExcludeRule")]
         public ApiSecExcludeRule[] ApiExcludeRule{ get; set; }
 
         /// <summary>
         /// <p>敏感数据加白规则列表</p>
         /// </summary>
-        [JsonProperty("ApiSecSensitiveWhiteRule")]
+        [Newtonsoft.Json.JsonProperty("ApiSecSensitiveWhiteRule")]
         public ApiSecSensitiveWhiteRule[] ApiSecSensitiveWhiteRule{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cloudstudio.V20230508.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWorkspaceTokenRequest : AbstractModel
+    public class CreateWorkspaceTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间 SpaceKey</p>
         /// </summary>
-        [JsonProperty("SpaceKey")]
+        [Newtonsoft.Json.JsonProperty("SpaceKey")]
         public string SpaceKey{ get; set; }
 
         /// <summary>
         /// <p>token过期时间，单位是秒，默认 3600</p>
         /// </summary>
-        [JsonProperty("TokenExpiredLimitSec")]
+        [Newtonsoft.Json.JsonProperty("TokenExpiredLimitSec")]
         public ulong? TokenExpiredLimitSec{ get; set; }
 
         /// <summary>
         /// <p>token 授权策略，可选值为 workspace-run-only, all。默认为 workspace-run-only</p>
         /// </summary>
-        [JsonProperty("Policies")]
+        [Newtonsoft.Json.JsonProperty("Policies")]
         public string[] Policies{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckRiskRequest : AbstractModel
+    public class CheckRiskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 风险ID
+        /// <p>风险ID</p>
         /// </summary>
-        [JsonProperty("RiskDetailId")]
+        [Newtonsoft.Json.JsonProperty("RiskDetailId")]
         public ulong? RiskDetailId{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

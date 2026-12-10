@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Af.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskDetail : AbstractModel
+    public class RiskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险码 参数详细定义请加微信：TYXGJ-01
         /// </summary>
-        [JsonProperty("RiskCode")]
+        [Newtonsoft.Json.JsonProperty("RiskCode")]
         public ulong? RiskCode{ get; set; }
 
 

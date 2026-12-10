@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevokeDLCCatalogAccessRequest : AbstractModel
+    public class RevokeDLCCatalogAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VpcID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

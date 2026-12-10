@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GeneralExaminationVitalSignBloodPressure : AbstractModel
+    public class GeneralExaminationVitalSignBloodPressure : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 血压
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public BloodPressureItem Text{ get; set; }
 
         /// <summary>
         /// 收缩压/舒张压
         /// </summary>
-        [JsonProperty("SystolicDiastolicPressure")]
+        [Newtonsoft.Json.JsonProperty("SystolicDiastolicPressure")]
         public BloodPressureItem[] SystolicDiastolicPressure{ get; set; }
 
         /// <summary>
         /// 收缩压
         /// </summary>
-        [JsonProperty("SystolicPressure")]
+        [Newtonsoft.Json.JsonProperty("SystolicPressure")]
         public BloodPressureItem[] SystolicPressure{ get; set; }
 
         /// <summary>
         /// 舒张压
         /// </summary>
-        [JsonProperty("DiastolicPressure")]
+        [Newtonsoft.Json.JsonProperty("DiastolicPressure")]
         public BloodPressureItem[] DiastolicPressure{ get; set; }
 
 

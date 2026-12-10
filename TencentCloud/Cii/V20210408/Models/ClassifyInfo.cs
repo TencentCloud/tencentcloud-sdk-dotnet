@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassifyInfo : AbstractModel
+    public class ClassifyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一级分类
         /// </summary>
-        [JsonProperty("FirstClass")]
+        [Newtonsoft.Json.JsonProperty("FirstClass")]
         public string FirstClass{ get; set; }
 
         /// <summary>
         /// 二级分类
         /// </summary>
-        [JsonProperty("SecondClass")]
+        [Newtonsoft.Json.JsonProperty("SecondClass")]
         public string SecondClass{ get; set; }
 
         /// <summary>
         /// 三级分类
         /// </summary>
-        [JsonProperty("ThirdClass")]
+        [Newtonsoft.Json.JsonProperty("ThirdClass")]
         public string ThirdClass{ get; set; }
 
         /// <summary>
         /// 一级分类序号
         /// </summary>
-        [JsonProperty("FirstClassId")]
+        [Newtonsoft.Json.JsonProperty("FirstClassId")]
         public ulong? FirstClassId{ get; set; }
 
         /// <summary>
         /// 二级分类序号
         /// </summary>
-        [JsonProperty("SecondClassId")]
+        [Newtonsoft.Json.JsonProperty("SecondClassId")]
         public ulong? SecondClassId{ get; set; }
 
         /// <summary>
         /// 三级分类序号
         /// </summary>
-        [JsonProperty("ThirdClassId")]
+        [Newtonsoft.Json.JsonProperty("ThirdClassId")]
         public ulong? ThirdClassId{ get; set; }
 
 

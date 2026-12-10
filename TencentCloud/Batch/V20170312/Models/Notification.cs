@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Notification : AbstractModel
+    public class Notification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CMQ主题名字，要求主题名有效且关联订阅
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 事件配置
         /// </summary>
-        [JsonProperty("EventConfigs")]
+        [Newtonsoft.Json.JsonProperty("EventConfigs")]
         public EventConfig[] EventConfigs{ get; set; }
 
 

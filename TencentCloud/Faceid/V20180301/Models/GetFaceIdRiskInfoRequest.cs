@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetFaceIdRiskInfoRequest : AbstractModel
+    public class GetFaceIdRiskInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SDK人脸核身流程的标识，调用[GetFaceidRiskInfoToken](https://cloud.tencent.com/document/product/1007/104581)接口时生成。
         /// </summary>
-        [JsonProperty("FaceIdToken")]
+        [Newtonsoft.Json.JsonProperty("FaceIdToken")]
         public string FaceIdToken{ get; set; }
 
 

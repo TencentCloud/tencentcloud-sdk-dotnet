@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateResourceRequest : AbstractModel
+    public class CreateResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署region
         /// </summary>
-        [JsonProperty("DeployRegion")]
+        [Newtonsoft.Json.JsonProperty("DeployRegion")]
         public string DeployRegion{ get; set; }
 
         /// <summary>
         /// 部署堡垒机的VpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 部署堡垒机的SubnetId
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 资源类型。取值:standard/pro
         /// </summary>
-        [JsonProperty("ResourceEdition")]
+        [Newtonsoft.Json.JsonProperty("ResourceEdition")]
         public string ResourceEdition{ get; set; }
 
         /// <summary>
         /// 资源节点数
         /// </summary>
-        [JsonProperty("ResourceNode")]
+        [Newtonsoft.Json.JsonProperty("ResourceNode")]
         public long? ResourceNode{ get; set; }
 
         /// <summary>
         /// 计费周期
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// 计费时长
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// 计费模式 1预付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 部署zone
         /// </summary>
-        [JsonProperty("DeployZone")]
+        [Newtonsoft.Json.JsonProperty("DeployZone")]
         public string DeployZone{ get; set; }
 
         /// <summary>
         /// 0非试用版，1试用版
         /// </summary>
-        [JsonProperty("Trial")]
+        [Newtonsoft.Json.JsonProperty("Trial")]
         public ulong? Trial{ get; set; }
 
 

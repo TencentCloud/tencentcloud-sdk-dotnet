@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountGroup : AbstractModel
+    public class AccountGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号组id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 账号组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 账号组id路径
         /// </summary>
-        [JsonProperty("IdPath")]
+        [Newtonsoft.Json.JsonProperty("IdPath")]
         public string IdPath{ get; set; }
 
         /// <summary>
         /// 账号组名称路径
         /// </summary>
-        [JsonProperty("NamePath")]
+        [Newtonsoft.Json.JsonProperty("NamePath")]
         public string NamePath{ get; set; }
 
         /// <summary>
         /// 父账号组id
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public long? ParentId{ get; set; }
 
         /// <summary>
         /// 账号组来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// 账号组下用户总数
         /// </summary>
-        [JsonProperty("UserTotal")]
+        [Newtonsoft.Json.JsonProperty("UserTotal")]
         public long? UserTotal{ get; set; }
 
         /// <summary>
         /// 是否叶子节点
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
         /// <summary>
         /// 账号组导入类型
         /// </summary>
-        [JsonProperty("ImportType")]
+        [Newtonsoft.Json.JsonProperty("ImportType")]
         public string ImportType{ get; set; }
 
         /// <summary>
         /// 账号组描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 父源账号组织ID。使用第三方导入用户源时，记录该分组在源组织架构下的分组ID
         /// </summary>
-        [JsonProperty("ParentOrgId")]
+        [Newtonsoft.Json.JsonProperty("ParentOrgId")]
         public string ParentOrgId{ get; set; }
 
         /// <summary>
         /// 源账号组织ID。使用第三方导入用户源时，记录该分组在源组织架构下的分组ID
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public string OrgId{ get; set; }
 
         /// <summary>
         /// 账号组是否已经接入，0表示未接入，1表示接入
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

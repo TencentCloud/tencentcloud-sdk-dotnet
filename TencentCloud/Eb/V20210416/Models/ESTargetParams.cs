@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ESTargetParams : AbstractModel
+    public class ESTargetParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网络连接类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetMode")]
+        [Newtonsoft.Json.JsonProperty("NetMode")]
         public string NetMode{ get; set; }
 
         /// <summary>
         /// <p>索引前缀</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexPrefix")]
+        [Newtonsoft.Json.JsonProperty("IndexPrefix")]
         public string IndexPrefix{ get; set; }
 
         /// <summary>
         /// <p>es日志轮换粒度</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RotationInterval")]
+        [Newtonsoft.Json.JsonProperty("RotationInterval")]
         public string RotationInterval{ get; set; }
 
         /// <summary>
         /// <p>DTS事件配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputMode")]
+        [Newtonsoft.Json.JsonProperty("OutputMode")]
         public string OutputMode{ get; set; }
 
         /// <summary>
         /// <p>DTS索引配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexSuffixMode")]
+        [Newtonsoft.Json.JsonProperty("IndexSuffixMode")]
         public string IndexSuffixMode{ get; set; }
 
         /// <summary>
         /// <p>es模版类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexTemplateType")]
+        [Newtonsoft.Json.JsonProperty("IndexTemplateType")]
         public string IndexTemplateType{ get; set; }
 
 

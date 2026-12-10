@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DNSConfig : AbstractModel
+    public class DNSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DNS 服务器IP地址列表
         /// </summary>
-        [JsonProperty("Nameservers")]
+        [Newtonsoft.Json.JsonProperty("Nameservers")]
         public string[] Nameservers{ get; set; }
 
         /// <summary>
         /// 对象选项列表，每个对象由name和value（可选）构成
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public DNSConfigOption[] Options{ get; set; }
 
         /// <summary>
         /// DNS搜索域列表
         /// </summary>
-        [JsonProperty("Searches")]
+        [Newtonsoft.Json.JsonProperty("Searches")]
         public string[] Searches{ get; set; }
 
 

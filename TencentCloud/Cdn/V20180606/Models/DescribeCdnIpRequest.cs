@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCdnIpRequest : AbstractModel
+    public class DescribeCdnIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询的 IP 列表，单次可支持1-20个IP查询。
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public string[] Ips{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelVersionListRequest : AbstractModel
+    public class DescribeModelVersionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 型号类型，只支持传入 netDevice 和 server
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// model-name  型号名称  类型：String  必选：否
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 是否已评估
         /// </summary>
-        [JsonProperty("Checked")]
+        [Newtonsoft.Json.JsonProperty("Checked")]
         public bool? Checked{ get; set; }
 
         /// <summary>
         /// 园区ID，当 Checked 参数传 True 时，该参数必须传值
         /// </summary>
-        [JsonProperty("CampusId")]
+        [Newtonsoft.Json.JsonProperty("CampusId")]
         public ulong? CampusId{ get; set; }
 
         /// <summary>
         /// 型号关键字，可以实现模糊匹配搜索功能
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
 

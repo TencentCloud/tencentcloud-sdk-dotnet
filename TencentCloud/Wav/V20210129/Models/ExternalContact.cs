@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalContact : AbstractModel
+    public class ExternalContact : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 外部联系人的userId
         /// </summary>
-        [JsonProperty("ExternalUserId")]
+        [Newtonsoft.Json.JsonProperty("ExternalUserId")]
         public string ExternalUserId{ get; set; }
 
         /// <summary>
         /// 外部联系人性别 0-未知 1-男性 2-女性
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public long? Gender{ get; set; }
 
         /// <summary>
         /// 外部联系人的名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 外部联系人的类型，1表示该外部联系人是微信用户，2表示该外部联系人是企业微信用户
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 外部联系人在微信开放平台的唯一身份标识（微信unionid），通过此字段企业可将外部联系人与公众号/小程序用户关联起来。仅当联系人类型是微信用户，且企业或第三方服务商绑定了微信开发者ID有此字段。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnionId")]
+        [Newtonsoft.Json.JsonProperty("UnionId")]
         public string UnionId{ get; set; }
 
         /// <summary>
         /// 外部联系人联系电话
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
 

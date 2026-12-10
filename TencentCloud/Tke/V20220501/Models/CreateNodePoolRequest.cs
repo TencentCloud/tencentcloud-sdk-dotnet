@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNodePoolRequest : AbstractModel
+    public class CreateNodePoolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>节点池名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>节点池类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>节点  Labels</p>
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public Label[] Labels{ get; set; }
 
         /// <summary>
         /// <p>节点污点</p>
         /// </summary>
-        [JsonProperty("Taints")]
+        [Newtonsoft.Json.JsonProperty("Taints")]
         public Taint[] Taints{ get; set; }
 
         /// <summary>
         /// <p>节点标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagSpecification[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否开启删除保护</p>
         /// </summary>
-        [JsonProperty("DeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtection")]
         public bool? DeletionProtection{ get; set; }
 
         /// <summary>
         /// <p>节点是否默认不可调度</p>
         /// </summary>
-        [JsonProperty("Unschedulable")]
+        [Newtonsoft.Json.JsonProperty("Unschedulable")]
         public bool? Unschedulable{ get; set; }
 
         /// <summary>
         /// <p>原生节点池创建参数（Type字段设置为Native时需填写）</p>
         /// </summary>
-        [JsonProperty("Native")]
+        [Newtonsoft.Json.JsonProperty("Native")]
         public CreateNativeNodePoolParam Native{ get; set; }
 
         /// <summary>
         /// <p>节点 Annotation 列表</p>
         /// </summary>
-        [JsonProperty("Annotations")]
+        [Newtonsoft.Json.JsonProperty("Annotations")]
         public Annotation[] Annotations{ get; set; }
 
         /// <summary>
         /// <p>跳过校验选项，支持 &quot;VpcDnsCheck&quot;</p>
         /// </summary>
-        [JsonProperty("SkipValidateOptions")]
+        [Newtonsoft.Json.JsonProperty("SkipValidateOptions")]
         public string[] SkipValidateOptions{ get; set; }
 
 

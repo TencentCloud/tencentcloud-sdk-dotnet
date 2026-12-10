@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScreenInstanceInfo : AbstractModel
+    public class ScreenInstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计标示 0：全部、1：当前天、2：昨天
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CountTag")]
+        [Newtonsoft.Json.JsonProperty("CountTag")]
         public ulong? CountTag{ get; set; }
 
         /// <summary>
         /// 总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public ulong? TotalNum{ get; set; }
 
         /// <summary>
         /// 运行中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningNum")]
+        [Newtonsoft.Json.JsonProperty("RunningNum")]
         public ulong? RunningNum{ get; set; }
 
         /// <summary>
         /// 等待运行
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WaitRunningNum")]
+        [Newtonsoft.Json.JsonProperty("WaitRunningNum")]
         public ulong? WaitRunningNum{ get; set; }
 
         /// <summary>
         /// 等待上游
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DependencyNum")]
+        [Newtonsoft.Json.JsonProperty("DependencyNum")]
         public ulong? DependencyNum{ get; set; }
 
         /// <summary>
         /// 等待事件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WaitEventNum")]
+        [Newtonsoft.Json.JsonProperty("WaitEventNum")]
         public string WaitEventNum{ get; set; }
 
         /// <summary>
         /// 正在终止
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoppingNum")]
+        [Newtonsoft.Json.JsonProperty("StoppingNum")]
         public ulong? StoppingNum{ get; set; }
 
         /// <summary>
         /// 成功
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SucceedNum")]
+        [Newtonsoft.Json.JsonProperty("SucceedNum")]
         public ulong? SucceedNum{ get; set; }
 
         /// <summary>
         /// 失败
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailedNum")]
+        [Newtonsoft.Json.JsonProperty("FailedNum")]
         public ulong? FailedNum{ get; set; }
 
         /// <summary>
         /// 跳过运行总数
         /// </summary>
-        [JsonProperty("SkipRunningNum")]
+        [Newtonsoft.Json.JsonProperty("SkipRunningNum")]
         public long? SkipRunningNum{ get; set; }
 
 

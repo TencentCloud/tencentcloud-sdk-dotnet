@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncKTVRobotCommandRequest : AbstractModel
+    public class SyncKTVRobotCommandRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器人Id。
         /// </summary>
-        [JsonProperty("RobotId")]
+        [Newtonsoft.Json.JsonProperty("RobotId")]
         public string RobotId{ get; set; }
 
         /// <summary>
@@ -45,62 +43,62 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li><del>SetVolume：设置音量</del>（已废弃，请采用 SetRealVolume）</li>
         /// <li>SetRealVolume：设置真实音量</li>
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 播放参数。
         /// </summary>
-        [JsonProperty("PlayCommandInput")]
+        [Newtonsoft.Json.JsonProperty("PlayCommandInput")]
         public PlayCommandInput PlayCommandInput{ get; set; }
 
         /// <summary>
         /// 播放列表变更信息，当Command取SetPlaylist时，必填。
         /// </summary>
-        [JsonProperty("SetPlaylistCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetPlaylistCommandInput")]
         public SetPlaylistCommandInput SetPlaylistCommandInput{ get; set; }
 
         /// <summary>
         /// 播放进度，当Command取Seek时，必填。
         /// </summary>
-        [JsonProperty("SeekCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SeekCommandInput")]
         public SeekCommandInput SeekCommandInput{ get; set; }
 
         /// <summary>
         /// 音频参数，当Command取SetAudioParam时，必填。
         /// </summary>
-        [JsonProperty("SetAudioParamCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetAudioParamCommandInput")]
         public SetAudioParamCommandInput SetAudioParamCommandInput{ get; set; }
 
         /// <summary>
         /// 自定义消息，当Command取SendMessage时，必填。
         /// </summary>
-        [JsonProperty("SendMessageCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SendMessageCommandInput")]
         public SendMessageCommandInput SendMessageCommandInput{ get; set; }
 
         /// <summary>
         /// 播放模式，当Command取SetPlayMode时，必填。
         /// </summary>
-        [JsonProperty("SetPlayModeCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetPlayModeCommandInput")]
         public SetPlayModeCommandInput SetPlayModeCommandInput{ get; set; }
 
         /// <summary>
         /// 销毁模式，当Command取SetDestroyMode时，必填。
         /// </summary>
-        [JsonProperty("SetDestroyModeCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetDestroyModeCommandInput")]
         public SetDestroyModeCommandInput SetDestroyModeCommandInput{ get; set; }
 
         /// <summary>
         /// <del>音量，当Command取SetVolume时，必填。</del>
         /// （已废弃，请采用 SetRealVolumeCommandInput ）
         /// </summary>
-        [JsonProperty("SetVolumeCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetVolumeCommandInput")]
         public SetVolumeCommandInput SetVolumeCommandInput{ get; set; }
 
         /// <summary>
         /// 真实音量，当Command取SetRealVolume时，必填。
         /// </summary>
-        [JsonProperty("SetRealVolumeCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetRealVolumeCommandInput")]
         public SetRealVolumeCommandInput SetRealVolumeCommandInput{ get; set; }
 
 

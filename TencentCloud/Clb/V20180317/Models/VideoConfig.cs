@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoConfig : AbstractModel
+    public class VideoConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型内路由策略</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoutingStrategy")]
+        [Newtonsoft.Json.JsonProperty("RoutingStrategy")]
         public string RoutingStrategy{ get; set; }
 
         /// <summary>
         /// <p>路由参数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoutingStrategyArgs")]
+        [Newtonsoft.Json.JsonProperty("RoutingStrategyArgs")]
         public RoutingStrategyArgs RoutingStrategyArgs{ get; set; }
 
         /// <summary>
         /// <p>同一模型请求重试次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NumRetries")]
+        [Newtonsoft.Json.JsonProperty("NumRetries")]
         public ulong? NumRetries{ get; set; }
 
 

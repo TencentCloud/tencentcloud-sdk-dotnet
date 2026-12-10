@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmMessage : AbstractModel
+    public class AlarmMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警消息Id</p>
         /// </summary>
-        [JsonProperty("AlarmMessageId")]
+        [Newtonsoft.Json.JsonProperty("AlarmMessageId")]
         public ulong? AlarmMessageId{ get; set; }
 
         /// <summary>
         /// <p>告警时间，同一条告警可能发送多次，只显示最新的告警时间</p>
         /// </summary>
-        [JsonProperty("AlarmTime")]
+        [Newtonsoft.Json.JsonProperty("AlarmTime")]
         public string AlarmTime{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>任务Id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务的实例数据时间</p>
         /// </summary>
-        [JsonProperty("CurRunDate")]
+        [Newtonsoft.Json.JsonProperty("CurRunDate")]
         public string CurRunDate{ get; set; }
 
         /// <summary>
         /// <p>告警原因</p>
         /// </summary>
-        [JsonProperty("AlarmReason")]
+        [Newtonsoft.Json.JsonProperty("AlarmReason")]
         public string AlarmReason{ get; set; }
 
         /// <summary>
         /// <p>告警级别，1.普通， 2.重要，3.紧急</p>
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// <p>告警规则Id</p>
         /// </summary>
-        [JsonProperty("AlarmRuleId")]
+        [Newtonsoft.Json.JsonProperty("AlarmRuleId")]
         public string AlarmRuleId{ get; set; }
 
         /// <summary>
         /// <p>告警渠道 1.邮件，2.短信，3.微信，4.语音，5.企业微信，6.Http，7.企业微信群， 8.飞书群，9.钉钉群，10.Slack群,11.Teams群（默认1.邮件），7.企业微信群，8.飞书群，9.钉钉群，10.Slack群，11.Teams群</p>
         /// </summary>
-        [JsonProperty("AlarmWays")]
+        [Newtonsoft.Json.JsonProperty("AlarmWays")]
         public string[] AlarmWays{ get; set; }
 
         /// <summary>
         /// <p>告警接收人</p>
         /// </summary>
-        [JsonProperty("AlarmRecipients")]
+        [Newtonsoft.Json.JsonProperty("AlarmRecipients")]
         public string[] AlarmRecipients{ get; set; }
 
         /// <summary>
         /// <p>自定义邮箱列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomEmails")]
+        [Newtonsoft.Json.JsonProperty("CustomEmails")]
         public string[] CustomEmails{ get; set; }
 
 

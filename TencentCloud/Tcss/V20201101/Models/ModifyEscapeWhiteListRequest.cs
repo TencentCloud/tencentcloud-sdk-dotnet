@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEscapeWhiteListRequest : AbstractModel
+    public class ModifyEscapeWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,13 +32,13 @@ namespace TencentCloud.Tcss.V20201101.Models
         ///    PRIVILEGE_CONTAINER_START：特权容器
         ///    PRIVILEGE：程序提权逃逸
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string[] EventType{ get; set; }
 
         /// <summary>
         /// 白名单记录ID
         /// </summary>
-        [JsonProperty("IDSet")]
+        [Newtonsoft.Json.JsonProperty("IDSet")]
         public long?[] IDSet{ get; set; }
 
 

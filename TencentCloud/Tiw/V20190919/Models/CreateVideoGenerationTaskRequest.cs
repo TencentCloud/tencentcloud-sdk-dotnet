@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVideoGenerationTaskRequest : AbstractModel
+    public class CreateVideoGenerationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实时录制任务的TaskId
         /// </summary>
-        [JsonProperty("OnlineRecordTaskId")]
+        [Newtonsoft.Json.JsonProperty("OnlineRecordTaskId")]
         public string OnlineRecordTaskId{ get; set; }
 
         /// <summary>
         /// 客户的SdkAppId
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 此参数与开始录制接口提供的Whiteboard参数互斥，在本接口与开始录制接口都提供了Whiteboard参数时，优先使用本接口指定的Whiteboard参数进行视频生成，否则使用开始录制接口提供的Whiteboard参数进行视频生成。
         /// </summary>
-        [JsonProperty("Whiteboard")]
+        [Newtonsoft.Json.JsonProperty("Whiteboard")]
         public Whiteboard Whiteboard{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 此参数与开始录制接口提供的Concat参数互斥，在本接口与开始录制接口都提供了Concat参数时，优先使用本接口指定的Concat参数进行视频拼接，否则使用开始录制接口提供的Concat参数进行视频拼接。
         /// </summary>
-        [JsonProperty("Concat")]
+        [Newtonsoft.Json.JsonProperty("Concat")]
         public Concat Concat{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 此参数与开始录制接口提供的MixStream参数互斥，在本接口与开始录制接口都提供了MixStream参数时，优先使用本接口指定的MixStream参数进行视频混流，否则使用开始录制接口提供的MixStream参数进行视频拼混流。
         /// </summary>
-        [JsonProperty("MixStream")]
+        [Newtonsoft.Json.JsonProperty("MixStream")]
         public MixStream MixStream{ get; set; }
 
         /// <summary>
@@ -65,13 +63,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 此参数与开始录制接口提供的RecordControl参数互斥，在本接口与开始录制接口都提供了RecordControl参数时，优先使用本接口指定的RecordControl参数进行视频生成控制，否则使用开始录制接口提供的RecordControl参数进行视频拼生成控制。
         /// </summary>
-        [JsonProperty("RecordControl")]
+        [Newtonsoft.Json.JsonProperty("RecordControl")]
         public RecordControl RecordControl{ get; set; }
 
         /// <summary>
         /// 内部参数
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
 

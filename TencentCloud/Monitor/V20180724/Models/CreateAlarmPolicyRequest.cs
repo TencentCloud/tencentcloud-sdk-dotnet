@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAlarmPolicyRequest : AbstractModel
+    public class CreateAlarmPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>固定值，为&quot;monitor&quot;</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>策略名称，不超过60字符</p>
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// <p>监控类型 MT_QCE=云产品监控</p>
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public string MonitorType{ get; set; }
 
         /// <summary>
         /// <p>告警策略类型，由 <a href="https://cloud.tencent.com/document/product/248/48683">DescribeAllNamespaces</a> 获得。对于云产品监控，取接口出参的 QceNamespacesNew.N.Id，例如 cvm_device</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>备注，不超过100字符，仅支持中英文、数字、下划线、-</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>是否启用 0=停用 1=启用，可不传 默认为1</p>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// <p>项目 Id，对于区分项目的产品必须传入非 -1 的值。 -1=无项目 0=默认项目，如不传 默认为 -1。支持的项目 Id 可以在控制台 <a href="https://console.cloud.tencent.com/project">账号中心-项目管理</a> 中查看。</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>触发条件模板 Id，该参数与 Condition 参数二选一。如果策略绑定触发条件模板，则传该参数；否则不传该参数，而是传 Condition 参数。触发条件模板 Id 可以从 <a href="https://cloud.tencent.com/document/api/248/70250">DescribeConditionsTemplateList</a> 接口获取。</p>
         /// </summary>
-        [JsonProperty("ConditionTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ConditionTemplateId")]
         public long? ConditionTemplateId{ get; set; }
 
         /// <summary>
         /// <p>指标触发条件，支持的指标可以从 <a href="https://cloud.tencent.com/document/product/248/51283">DescribeAlarmMetrics</a> 查询。</p>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public AlarmPolicyCondition Condition{ get; set; }
 
         /// <summary>
         /// <p>事件触发条件，支持的事件可以从 <a href="https://cloud.tencent.com/document/product/248/51284">DescribeAlarmEvents</a> 查询。</p>
         /// </summary>
-        [JsonProperty("EventCondition")]
+        [Newtonsoft.Json.JsonProperty("EventCondition")]
         public AlarmPolicyEventCondition EventCondition{ get; set; }
 
         /// <summary>
         /// <p>通知规则 Id 列表，由 <a href="https://cloud.tencent.com/document/product/248/51280">DescribeAlarmNotices</a> 获得</p>
         /// </summary>
-        [JsonProperty("NoticeIds")]
+        [Newtonsoft.Json.JsonProperty("NoticeIds")]
         public string[] NoticeIds{ get; set; }
 
         /// <summary>
         /// <p>触发任务列表</p>
         /// </summary>
-        [JsonProperty("TriggerTasks")]
+        [Newtonsoft.Json.JsonProperty("TriggerTasks")]
         public AlarmPolicyTriggerTask[] TriggerTasks{ get; set; }
 
         /// <summary>
         /// <p>全局过滤条件</p>
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public AlarmPolicyFilter Filter{ get; set; }
 
         /// <summary>
         /// <p>聚合维度列表，指定按哪些维度 key 来做 group by</p>
         /// </summary>
-        [JsonProperty("GroupBy")]
+        [Newtonsoft.Json.JsonProperty("GroupBy")]
         public string[] GroupBy{ get; set; }
 
         /// <summary>
         /// <p>是否绑定全部对象。如果是的话，不需要再传filter或者调用BindPolicyObject，0=否，1=是，默认为否</p><p>取值范围：[0, 1]</p><p>默认值：0</p><p>不是所有策略类型都支持绑定全部对象</p>
         /// </summary>
-        [JsonProperty("IsBindAll")]
+        [Newtonsoft.Json.JsonProperty("IsBindAll")]
         public long? IsBindAll{ get; set; }
 
         /// <summary>
         /// <p>模板绑定的标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>日志告警信息</p>
         /// </summary>
-        [JsonProperty("LogAlarmReqInfo")]
+        [Newtonsoft.Json.JsonProperty("LogAlarmReqInfo")]
         public LogAlarmReq LogAlarmReqInfo{ get; set; }
 
         /// <summary>
         /// <p>告警分级通知规则配置</p>
         /// </summary>
-        [JsonProperty("HierarchicalNotices")]
+        [Newtonsoft.Json.JsonProperty("HierarchicalNotices")]
         public AlarmHierarchicalNotice[] HierarchicalNotices{ get; set; }
 
         /// <summary>
         /// <p>迁移策略专用字段，0-走鉴权逻辑，1-跳过鉴权逻辑</p>
         /// </summary>
-        [JsonProperty("MigrateFlag")]
+        [Newtonsoft.Json.JsonProperty("MigrateFlag")]
         public long? MigrateFlag{ get; set; }
 
         /// <summary>
         /// <p>事件配置的告警</p>
         /// </summary>
-        [JsonProperty("EbSubject")]
+        [Newtonsoft.Json.JsonProperty("EbSubject")]
         public string EbSubject{ get; set; }
 
         /// <summary>
         /// <p>附加告警内容</p>
         /// </summary>
-        [JsonProperty("AdditionalAlarmContent")]
+        [Newtonsoft.Json.JsonProperty("AdditionalAlarmContent")]
         public string AdditionalAlarmContent{ get; set; }
 
         /// <summary>
         /// <p>通知模板绑定信息</p>
         /// </summary>
-        [JsonProperty("NoticeContentTmplBindInfos")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentTmplBindInfos")]
         public NoticeContentTmplBindInfo[] NoticeContentTmplBindInfos{ get; set; }
 
 

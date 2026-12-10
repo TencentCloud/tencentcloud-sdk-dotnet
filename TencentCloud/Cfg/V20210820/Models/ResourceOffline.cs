@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceOffline : AbstractModel
+    public class ResourceOffline : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public long? ResourceId{ get; set; }
 
         /// <summary>
         /// 资源下线时间
         /// </summary>
-        [JsonProperty("ResourceDeleteTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceDeleteTime")]
         public string ResourceDeleteTime{ get; set; }
 
         /// <summary>
         /// 资源下线提示
         /// </summary>
-        [JsonProperty("ResourceDeleteMessage")]
+        [Newtonsoft.Json.JsonProperty("ResourceDeleteMessage")]
         public string ResourceDeleteMessage{ get; set; }
 
 

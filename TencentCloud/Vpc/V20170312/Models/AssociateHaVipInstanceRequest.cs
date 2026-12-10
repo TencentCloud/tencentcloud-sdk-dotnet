@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateHaVipInstanceRequest : AbstractModel
+    public class AssociateHaVipInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HaVip绑定的子机或网卡。最多支持10个实例。
         /// </summary>
-        [JsonProperty("HaVipAssociationSet")]
+        [Newtonsoft.Json.JsonProperty("HaVipAssociationSet")]
         public HaVipAssociation[] HaVipAssociationSet{ get; set; }
 
 

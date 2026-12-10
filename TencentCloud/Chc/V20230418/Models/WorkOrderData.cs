@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkOrderData : AbstractModel
+    public class WorkOrderData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工单号</p>
         /// </summary>
-        [JsonProperty("WorkOrderId")]
+        [Newtonsoft.Json.JsonProperty("WorkOrderId")]
         public string WorkOrderId{ get; set; }
 
         /// <summary>
         /// <p>服务类型，一个服务可能会产生多个工单</p>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>工单类型</p>
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public string OrderType{ get; set; }
 
         /// <summary>
         /// <p>工单状态</p>
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public string OrderStatus{ get; set; }
 
         /// <summary>
         /// <p>工单创建人</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>工单创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>工单完成时间</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>工单关联的dcops单号</p>
         /// </summary>
-        [JsonProperty("TicketId")]
+        [Newtonsoft.Json.JsonProperty("TicketId")]
         public string TicketId{ get; set; }
 
         /// <summary>
         /// <p>SLA</p>
         /// </summary>
-        [JsonProperty("SLAInfo")]
+        [Newtonsoft.Json.JsonProperty("SLAInfo")]
         public SLAInfo SLAInfo{ get; set; }
 
 

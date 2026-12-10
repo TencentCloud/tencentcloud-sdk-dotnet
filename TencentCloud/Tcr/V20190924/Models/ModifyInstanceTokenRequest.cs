@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceTokenRequest : AbstractModel
+    public class ModifyInstanceTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例长期访问凭证 ID
         /// </summary>
-        [JsonProperty("TokenId")]
+        [Newtonsoft.Json.JsonProperty("TokenId")]
         public string TokenId{ get; set; }
 
         /// <summary>
         /// 实例 ID
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 启用或禁用实例长期访问凭证
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// 访问凭证描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 1为修改描述 2为操作启动禁用，默认值为2
         /// </summary>
-        [JsonProperty("ModifyFlag")]
+        [Newtonsoft.Json.JsonProperty("ModifyFlag")]
         public long? ModifyFlag{ get; set; }
 
 

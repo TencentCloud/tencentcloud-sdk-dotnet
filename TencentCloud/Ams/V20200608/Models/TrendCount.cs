@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrendCount : AbstractModel
+    public class TrendCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总调用量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 总调用时长
         /// </summary>
-        [JsonProperty("TotalHour")]
+        [Newtonsoft.Json.JsonProperty("TotalHour")]
         public long? TotalHour{ get; set; }
 
         /// <summary>
         /// 通过量
         /// </summary>
-        [JsonProperty("PassCount")]
+        [Newtonsoft.Json.JsonProperty("PassCount")]
         public long? PassCount{ get; set; }
 
         /// <summary>
         /// 通过时长
         /// </summary>
-        [JsonProperty("PassHour")]
+        [Newtonsoft.Json.JsonProperty("PassHour")]
         public long? PassHour{ get; set; }
 
         /// <summary>
         /// 违规量
         /// </summary>
-        [JsonProperty("EvilCount")]
+        [Newtonsoft.Json.JsonProperty("EvilCount")]
         public long? EvilCount{ get; set; }
 
         /// <summary>
         /// 违规时长
         /// </summary>
-        [JsonProperty("EvilHour")]
+        [Newtonsoft.Json.JsonProperty("EvilHour")]
         public long? EvilHour{ get; set; }
 
         /// <summary>
         /// 疑似违规量
         /// </summary>
-        [JsonProperty("SuspectCount")]
+        [Newtonsoft.Json.JsonProperty("SuspectCount")]
         public long? SuspectCount{ get; set; }
 
         /// <summary>
         /// 疑似违规时长
         /// </summary>
-        [JsonProperty("SuspectHour")]
+        [Newtonsoft.Json.JsonProperty("SuspectHour")]
         public long? SuspectHour{ get; set; }
 
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
 

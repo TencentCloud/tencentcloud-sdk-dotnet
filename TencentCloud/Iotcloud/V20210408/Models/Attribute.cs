@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Attribute : AbstractModel
+    public class Attribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 属性列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public DeviceTag[] Tags{ get; set; }
 
 

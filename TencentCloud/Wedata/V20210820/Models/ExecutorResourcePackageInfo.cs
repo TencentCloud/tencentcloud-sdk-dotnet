@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutorResourcePackageInfo : AbstractModel
+    public class ExecutorResourcePackageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源包规格相关：资源包个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourcePackageNum")]
+        [Newtonsoft.Json.JsonProperty("ResourcePackageNum")]
         public long? ResourcePackageNum{ get; set; }
 
         /// <summary>
         /// 资源包规格相关：cpu个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public long? CpuNum{ get; set; }
 
         /// <summary>
         /// 资源包id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutorResourcePackageId")]
+        [Newtonsoft.Json.JsonProperty("ExecutorResourcePackageId")]
         public string ExecutorResourcePackageId{ get; set; }
 
         /// <summary>
         /// 资源包规格相关：内存大小，单位:G
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
@@ -95,104 +93,104 @@ namespace TencentCloud.Wedata.V20210820.Models
         ///     EXPIRED(9);
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 资源包状态描述：保存创建失败，运行异常和更新失败的原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusDescription")]
+        [Newtonsoft.Json.JsonProperty("StatusDescription")]
         public string StatusDescription{ get; set; }
 
         /// <summary>
         /// 资源包到期时间，时间戳毫秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 资源包额外属性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public ExecutorResourcePackageExtInfo ExtInfo{ get; set; }
 
         /// <summary>
         /// 绑定的项目id，可为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 资源组绑定的时间，时间戳毫秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectBindTime")]
+        [Newtonsoft.Json.JsonProperty("ProjectBindTime")]
         public long? ProjectBindTime{ get; set; }
 
         /// <summary>
         /// 资源包使用状态: cpu使用，内存使用及趋势
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourcePackageUsage")]
+        [Newtonsoft.Json.JsonProperty("ResourcePackageUsage")]
         public ExecutorResourcePackageUsageInfo ResourcePackageUsage{ get; set; }
 
         /// <summary>
         /// 计费相关：产品资源id列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProductResourceIdList")]
+        [Newtonsoft.Json.JsonProperty("ProductResourceIdList")]
         public long?[] ProductResourceIdList{ get; set; }
 
         /// <summary>
         /// 生命周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifeTime")]
+        [Newtonsoft.Json.JsonProperty("LifeTime")]
         public long? LifeTime{ get; set; }
 
         /// <summary>
         /// 私有网络Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 子网Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 执行资源相关：资源规格描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceStandard")]
+        [Newtonsoft.Json.JsonProperty("ResourceStandard")]
         public string ResourceStandard{ get; set; }
 
         /// <summary>
         /// 内存总数
         /// </summary>
-        [JsonProperty("TotalMemory")]
+        [Newtonsoft.Json.JsonProperty("TotalMemory")]
         public ulong? TotalMemory{ get; set; }
 
 

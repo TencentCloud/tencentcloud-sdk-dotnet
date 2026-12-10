@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProxyRwSplitRequest : AbstractModel
+    public class ModifyProxyRwSplitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID，例如cynosdbmysql-asd123</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>数据库代理组ID，例如cynosdbmysql-proxy-qwe123</p>
         /// </summary>
-        [JsonProperty("ProxyGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProxyGroupId")]
         public string ProxyGroupId{ get; set; }
 
         /// <summary>
         /// <p>一致性类型；“eventual&quot;-最终一致性, &quot;session&quot;-会话一致性, &quot;global&quot;-全局一致性</p>
         /// </summary>
-        [JsonProperty("ConsistencyType")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyType")]
         public string ConsistencyType{ get; set; }
 
         /// <summary>
         /// <p>一致性超时时间。取值范围：0~1000000（毫秒）,设置0则表示若只读实例出现延迟, 导致一致性策略不满足, 请求将一直等待。</p>
         /// </summary>
-        [JsonProperty("ConsistencyTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyTimeOut")]
         public string ConsistencyTimeOut{ get; set; }
 
         /// <summary>
         /// <p>读写权重分配模式；系统自动分配：&quot;system&quot;， 自定义：&quot;custom&quot;</p>
         /// </summary>
-        [JsonProperty("WeightMode")]
+        [Newtonsoft.Json.JsonProperty("WeightMode")]
         public string WeightMode{ get; set; }
 
         /// <summary>
         /// <p>实例只读权重。</p>
         /// </summary>
-        [JsonProperty("InstanceWeights")]
+        [Newtonsoft.Json.JsonProperty("InstanceWeights")]
         public ProxyInstanceWeight[] InstanceWeights{ get; set; }
 
         /// <summary>
         /// <p>是否开启故障转移，代理出现故障后，连接地址将路由到主实例，取值：&quot;yes&quot; , &quot;no&quot;</p>
         /// </summary>
-        [JsonProperty("FailOver")]
+        [Newtonsoft.Json.JsonProperty("FailOver")]
         public string FailOver{ get; set; }
 
         /// <summary>
         /// <p>是否自动添加只读实例，取值：&quot;yes&quot; , &quot;no&quot;</p>
         /// </summary>
-        [JsonProperty("AutoAddRo")]
+        [Newtonsoft.Json.JsonProperty("AutoAddRo")]
         public string AutoAddRo{ get; set; }
 
         /// <summary>
         /// <p>是否打开读写分离。<br>该参数已废弃，请通过RwType设置读写属性。</p>
         /// </summary>
-        [JsonProperty("OpenRw")]
+        [Newtonsoft.Json.JsonProperty("OpenRw")]
         public string OpenRw{ get; set; }
 
         /// <summary>
         /// <p>读写类型：<br>READWRITE,READONLY</p>
         /// </summary>
-        [JsonProperty("RwType")]
+        [Newtonsoft.Json.JsonProperty("RwType")]
         public string RwType{ get; set; }
 
         /// <summary>
         /// <p>事务拆分。<br>在一个事务中拆分读和写到不同的实例上去执行。</p>
         /// </summary>
-        [JsonProperty("TransSplit")]
+        [Newtonsoft.Json.JsonProperty("TransSplit")]
         public bool? TransSplit{ get; set; }
 
         /// <summary>
         /// <p>连接模式：<br>nearby,balance</p>
         /// </summary>
-        [JsonProperty("AccessMode")]
+        [Newtonsoft.Json.JsonProperty("AccessMode")]
         public string AccessMode{ get; set; }
 
         /// <summary>
         /// <p>是否打开连接池：<br>yes,no</p>
         /// </summary>
-        [JsonProperty("OpenConnectionPool")]
+        [Newtonsoft.Json.JsonProperty("OpenConnectionPool")]
         public string OpenConnectionPool{ get; set; }
 
         /// <summary>
         /// <p>连接池类型：<br>SessionConnectionPool</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolType")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolType")]
         public string ConnectionPoolType{ get; set; }
 
         /// <summary>
         /// <p>连接池时间。<br>可选范围:0~300（秒）</p>
         /// </summary>
-        [JsonProperty("ConnectionPoolTimeOut")]
+        [Newtonsoft.Json.JsonProperty("ConnectionPoolTimeOut")]
         public long? ConnectionPoolTimeOut{ get; set; }
 
         /// <summary>
         /// <p>是否将libra节点当作普通RO节点</p>
         /// </summary>
-        [JsonProperty("ApNodeAsRoNode")]
+        [Newtonsoft.Json.JsonProperty("ApNodeAsRoNode")]
         public bool? ApNodeAsRoNode{ get; set; }
 
         /// <summary>
         /// <p>libra节点故障，是否转发给其他节点</p>
         /// </summary>
-        [JsonProperty("ApQueryToOtherNode")]
+        [Newtonsoft.Json.JsonProperty("ApQueryToOtherNode")]
         public bool? ApQueryToOtherNode{ get; set; }
 
         /// <summary>
         /// <p>负载均衡模式</p><p>枚举值：</p><ul><li>static： 静态负载</li><li>dynamic： 动态负载</li></ul>
         /// </summary>
-        [JsonProperty("LoadBalanceMode")]
+        [Newtonsoft.Json.JsonProperty("LoadBalanceMode")]
         public string LoadBalanceMode{ get; set; }
 
         /// <summary>
         /// <p>是否开启事务全拆分。在一个事务中将事务写前和写后的读拆分到不同的实例上去执行。</p>
         /// </summary>
-        [JsonProperty("TransAllSplit")]
+        [Newtonsoft.Json.JsonProperty("TransAllSplit")]
         public bool? TransAllSplit{ get; set; }
 
 

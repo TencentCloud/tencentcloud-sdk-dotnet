@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExternalDevice : AbstractModel
+    public class ExternalDevice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作系统名称，只能是主机（Linux、Windows）、数据库（MySQL、SQL Server、MariaDB、PostgreSQL、MongoDBReplicaSet、MongoDBSharded、Redis）、容器（TKE、EKS）
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 管理端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 主机名，可为空
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 资产所属的部门ID
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 资产多节点：字段ip和端口
         /// </summary>
-        [JsonProperty("IpPortSet")]
+        [Newtonsoft.Json.JsonProperty("IpPortSet")]
         public string[] IpPortSet{ get; set; }
 
         /// <summary>
         /// 是否启用SSL,1:启用 0：禁用，仅支持Redis资产
         /// </summary>
-        [JsonProperty("EnableSSL")]
+        [Newtonsoft.Json.JsonProperty("EnableSSL")]
         public long? EnableSSL{ get; set; }
 
         /// <summary>
         /// SSL证书，EnableSSL时必填
         /// </summary>
-        [JsonProperty("SSLCert")]
+        [Newtonsoft.Json.JsonProperty("SSLCert")]
         public string SSLCert{ get; set; }
 
         /// <summary>
         /// SSL证书名称，EnableSSL时必填
         /// </summary>
-        [JsonProperty("SSLCertName")]
+        [Newtonsoft.Json.JsonProperty("SSLCertName")]
         public string SSLCertName{ get; set; }
 
         /// <summary>
         /// 资产实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资产所属地域
         /// </summary>
-        [JsonProperty("ApCode")]
+        [Newtonsoft.Json.JsonProperty("ApCode")]
         public string ApCode{ get; set; }
 
         /// <summary>
         /// 地域名称
         /// </summary>
-        [JsonProperty("ApName")]
+        [Newtonsoft.Json.JsonProperty("ApName")]
         public string ApName{ get; set; }
 
         /// <summary>
         /// 资产所属VPC
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 资产所属子网
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Users : AbstractModel
+    public class Users : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户信息集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserSet")]
+        [Newtonsoft.Json.JsonProperty("UserSet")]
         public UserMessage[] UserSet{ get; set; }
 
         /// <summary>
         /// 用户总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

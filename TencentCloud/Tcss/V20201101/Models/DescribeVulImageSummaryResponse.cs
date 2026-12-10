@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulImageSummaryResponse : AbstractModel
+    public class DescribeVulImageSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 受严重或高危漏洞影响的镜像数
         /// </summary>
-        [JsonProperty("SeriousVulImageCount")]
+        [Newtonsoft.Json.JsonProperty("SeriousVulImageCount")]
         public long? SeriousVulImageCount{ get; set; }
 
         /// <summary>
         /// 已扫描的镜像数
         /// </summary>
-        [JsonProperty("ScannedImageCount")]
+        [Newtonsoft.Json.JsonProperty("ScannedImageCount")]
         public long? ScannedImageCount{ get; set; }
 
         /// <summary>
         /// 漏洞总数量
         /// </summary>
-        [JsonProperty("VulTotalCount")]
+        [Newtonsoft.Json.JsonProperty("VulTotalCount")]
         public long? VulTotalCount{ get; set; }
 
         /// <summary>
         /// 系统漏洞数
         /// </summary>
-        [JsonProperty("SysTemVulCount")]
+        [Newtonsoft.Json.JsonProperty("SysTemVulCount")]
         public long? SysTemVulCount{ get; set; }
 
         /// <summary>
         /// web应用漏洞数
         /// </summary>
-        [JsonProperty("WebVulCount")]
+        [Newtonsoft.Json.JsonProperty("WebVulCount")]
         public long? WebVulCount{ get; set; }
 
         /// <summary>
         /// 已授权镜像数
         /// </summary>
-        [JsonProperty("AllAuthorizedImageCount")]
+        [Newtonsoft.Json.JsonProperty("AllAuthorizedImageCount")]
         public long? AllAuthorizedImageCount{ get; set; }
 
         /// <summary>
         /// 应急漏洞数
         /// </summary>
-        [JsonProperty("EmergencyVulCount")]
+        [Newtonsoft.Json.JsonProperty("EmergencyVulCount")]
         public long? EmergencyVulCount{ get; set; }
 
         /// <summary>
         /// 支持扫描的漏洞总数量
         /// </summary>
-        [JsonProperty("SupportVulTotalCount")]
+        [Newtonsoft.Json.JsonProperty("SupportVulTotalCount")]
         public long? SupportVulTotalCount{ get; set; }
 
         /// <summary>
         /// 漏洞库更新时间
         /// </summary>
-        [JsonProperty("VulLibraryUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("VulLibraryUpdateTime")]
         public string VulLibraryUpdateTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

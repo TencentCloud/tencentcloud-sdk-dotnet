@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateResourcePoolPacksRequest : AbstractModel
+    public class TerminateResourcePoolPacksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例资源池ID列表，支持批量销毁。形如：rpp-6rk3550n。每次请求的实例的上限为100。
         /// </summary>
-        [JsonProperty("DedicatedResourcePackIds")]
+        [Newtonsoft.Json.JsonProperty("DedicatedResourcePackIds")]
         public string[] DedicatedResourcePackIds{ get; set; }
 
 

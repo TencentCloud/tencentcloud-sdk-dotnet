@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductShowcaseConfig : AbstractModel
+    public class ProductShowcaseConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜头运动方式。支持的值：AutoMatch（自动匹配）、ZoomIn（推进）、ZoomOut（拉远）、GlideRight（右移）、GlideLeft（左移）、CraneDown（下降）
         /// </summary>
-        [JsonProperty("CameraMovement")]
+        [Newtonsoft.Json.JsonProperty("CameraMovement")]
         public string CameraMovement{ get; set; }
 
 

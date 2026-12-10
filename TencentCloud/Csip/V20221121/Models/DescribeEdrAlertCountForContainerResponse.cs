@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEdrAlertCountForContainerResponse : AbstractModel
+    public class DescribeEdrAlertCountForContainerResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全局模式返回（两个 ID 数组都为空时）；分组模式为 null</p>
         /// </summary>
-        [JsonProperty("GlobalCount")]
+        [Newtonsoft.Json.JsonProperty("GlobalCount")]
         public EdrContainerGlobalCount GlobalCount{ get; set; }
 
         /// <summary>
         /// <p>分组模式返回（ContainerIds 或 ClusterIds 非空时）；空返回 []</p>
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public EdrContainerAlertCountItem[] Items{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

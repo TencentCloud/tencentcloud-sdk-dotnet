@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClawDeployInfo : AbstractModel
+    public class ClawDeployInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("UserVpcId")]
+        [Newtonsoft.Json.JsonProperty("UserVpcId")]
         public string UserVpcId{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("UserSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UserSubnetId")]
         public string UserSubnetId{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("UserVpcRegion")]
+        [Newtonsoft.Json.JsonProperty("UserVpcRegion")]
         public string UserVpcRegion{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchInvokeTWeSeeRecognitionTaskRequest : AbstractModel
+    public class BatchInvokeTWeSeeRecognitionTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待执行的 TWeSee 语义理解任务列表
         /// </summary>
-        [JsonProperty("Inputs")]
+        [Newtonsoft.Json.JsonProperty("Inputs")]
         public CreateVisionRecognitionTaskInput[] Inputs{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceNodeDistribution : AbstractModel
+    public class InstanceNodeDistribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 可用区id
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 节点数
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// 有调度任务且没有切回的可用区，此标识为true
         /// </summary>
-        [JsonProperty("NodePermWipeFlag")]
+        [Newtonsoft.Json.JsonProperty("NodePermWipeFlag")]
         public bool? NodePermWipeFlag{ get; set; }
 
         /// <summary>
         /// 可用区状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZoneStatus")]
+        [Newtonsoft.Json.JsonProperty("ZoneStatus")]
         public string ZoneStatus{ get; set; }
 
 

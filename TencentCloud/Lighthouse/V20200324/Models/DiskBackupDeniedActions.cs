@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskBackupDeniedActions : AbstractModel
+    public class DiskBackupDeniedActions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘备份点ID。
         /// </summary>
-        [JsonProperty("DiskBackupId")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupId")]
         public string DiskBackupId{ get; set; }
 
         /// <summary>
         /// 操作限制列表。
         /// </summary>
-        [JsonProperty("DeniedActions")]
+        [Newtonsoft.Json.JsonProperty("DeniedActions")]
         public DeniedAction[] DeniedActions{ get; set; }
 
 

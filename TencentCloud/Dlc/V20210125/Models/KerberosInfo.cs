@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KerberosInfo : AbstractModel
+    public class KerberosInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Krb5Conf文件值
         /// </summary>
-        [JsonProperty("Krb5Conf")]
+        [Newtonsoft.Json.JsonProperty("Krb5Conf")]
         public string Krb5Conf{ get; set; }
 
         /// <summary>
         /// KeyTab文件值
         /// </summary>
-        [JsonProperty("KeyTab")]
+        [Newtonsoft.Json.JsonProperty("KeyTab")]
         public string KeyTab{ get; set; }
 
         /// <summary>
         /// 服务主体
         /// </summary>
-        [JsonProperty("ServicePrincipal")]
+        [Newtonsoft.Json.JsonProperty("ServicePrincipal")]
         public string ServicePrincipal{ get; set; }
 
 

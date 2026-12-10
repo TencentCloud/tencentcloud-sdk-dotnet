@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpansionPriority : AbstractModel
+    public class ExpansionPriority : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>候选规格排序方式。可选值：LARGE_FIRST（大规格优先）、SMALL_FIRST（小规格优先）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceSpecPriority")]
+        [Newtonsoft.Json.JsonProperty("InstanceSpecPriority")]
         public string InstanceSpecPriority{ get; set; }
 
 

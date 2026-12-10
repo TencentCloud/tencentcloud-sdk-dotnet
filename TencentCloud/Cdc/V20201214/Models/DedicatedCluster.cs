@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DedicatedCluster : AbstractModel
+    public class DedicatedCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用集群id。如"cluster-xxxxx"。
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// 专用集群所属可用区名称。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 专用集群的描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 专用集群的名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 专用集群的生命周期。如"PENDING"。
         /// </summary>
-        [JsonProperty("LifecycleStatus")]
+        [Newtonsoft.Json.JsonProperty("LifecycleStatus")]
         public string LifecycleStatus{ get; set; }
 
         /// <summary>
         /// 专用集群的创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 专用集群所属的站点id。
         /// </summary>
-        [JsonProperty("SiteId")]
+        [Newtonsoft.Json.JsonProperty("SiteId")]
         public string SiteId{ get; set; }
 
         /// <summary>
         /// 专用集群的运营状态
         /// </summary>
-        [JsonProperty("RunningStatus")]
+        [Newtonsoft.Json.JsonProperty("RunningStatus")]
         public string RunningStatus{ get; set; }
 
 

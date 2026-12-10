@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceQueryOption : AbstractModel
+    public class DataSourceQueryOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源标识模糊匹配
         /// </summary>
-        [JsonProperty("LikeName")]
+        [Newtonsoft.Json.JsonProperty("LikeName")]
         public string LikeName{ get; set; }
 
         /// <summary>
         /// 数据源名称模糊匹配
         /// </summary>
-        [JsonProperty("LikeTitle")]
+        [Newtonsoft.Json.JsonProperty("LikeTitle")]
         public string LikeTitle{ get; set; }
 
 

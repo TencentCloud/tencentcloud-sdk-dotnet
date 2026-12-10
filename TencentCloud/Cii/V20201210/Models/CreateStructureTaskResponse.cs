@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cii.V20201210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStructureTaskResponse : AbstractModel
+    public class CreateStructureTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本次结构化任务的ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Department : AbstractModel
+    public class Department : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>部门ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>部门名称，1 - 256个字符</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>部门管理员账号ID</p>
         /// </summary>
-        [JsonProperty("Managers")]
+        [Newtonsoft.Json.JsonProperty("Managers")]
         public string[] Managers{ get; set; }
 
         /// <summary>
         /// <p>管理员用户</p>
         /// </summary>
-        [JsonProperty("ManagerUsers")]
+        [Newtonsoft.Json.JsonProperty("ManagerUsers")]
         public DepartmentManagerUser[] ManagerUsers{ get; set; }
 
 

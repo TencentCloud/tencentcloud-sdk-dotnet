@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIssueStatusRequest : AbstractModel
+    public class ModifyIssueStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>Issue ID</p>
         /// </summary>
-        [JsonProperty("IssueId")]
+        [Newtonsoft.Json.JsonProperty("IssueId")]
         public string IssueId{ get; set; }
 
         /// <summary>
         /// <p>状态动作，可选值：resolve、ignore、reopen</p>
         /// </summary>
-        [JsonProperty("IssueAction")]
+        [Newtonsoft.Json.JsonProperty("IssueAction")]
         public string IssueAction{ get; set; }
 
         /// <summary>
         /// <p>解决版本；当 IssueAction=resolve 时可传，不传则默认使用 latest_release</p>
         /// </summary>
-        [JsonProperty("ResolvedRelease")]
+        [Newtonsoft.Json.JsonProperty("ResolvedRelease")]
         public string ResolvedRelease{ get; set; }
 
 

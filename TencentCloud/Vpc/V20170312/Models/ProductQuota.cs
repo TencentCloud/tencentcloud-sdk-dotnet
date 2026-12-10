@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductQuota : AbstractModel
+    public class ProductQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品配额ID
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public string QuotaId{ get; set; }
 
         /// <summary>
         /// 产品配额名称
         /// </summary>
-        [JsonProperty("QuotaName")]
+        [Newtonsoft.Json.JsonProperty("QuotaName")]
         public string QuotaName{ get; set; }
 
         /// <summary>
         /// 产品当前配额
         /// </summary>
-        [JsonProperty("QuotaCurrent")]
+        [Newtonsoft.Json.JsonProperty("QuotaCurrent")]
         public long? QuotaCurrent{ get; set; }
 
         /// <summary>
         /// 产品配额上限
         /// </summary>
-        [JsonProperty("QuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaLimit")]
         public long? QuotaLimit{ get; set; }
 
         /// <summary>
         /// 产品配额是否有地域属性
         /// </summary>
-        [JsonProperty("QuotaRegion")]
+        [Newtonsoft.Json.JsonProperty("QuotaRegion")]
         public bool? QuotaRegion{ get; set; }
 
 

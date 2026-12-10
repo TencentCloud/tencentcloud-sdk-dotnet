@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVoucherInfoRequest : AbstractModel
+    public class DescribeVoucherInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>一页多少条数据，默认是20条，最大不超过1000</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>第多少页，默认是1</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>券状态：待使用：unUsed，已使用：xa0used，已发货：delivered，已作废：xa0cancel，已过期：overdue</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>代金券id</p>
         /// </summary>
-        [JsonProperty("VoucherId")]
+        [Newtonsoft.Json.JsonProperty("VoucherId")]
         public string VoucherId{ get; set; }
 
         /// <summary>
         /// <p>代金券订单id</p>
         /// </summary>
-        [JsonProperty("CodeId")]
+        [Newtonsoft.Json.JsonProperty("CodeId")]
         public string CodeId{ get; set; }
 
         /// <summary>
         /// <p>商品码</p>
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// <p>活动id</p>
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
         /// <summary>
         /// <p>代金券名称</p>
         /// </summary>
-        [JsonProperty("VoucherName")]
+        [Newtonsoft.Json.JsonProperty("VoucherName")]
         public string VoucherName{ get; set; }
 
         /// <summary>
         /// <p>发放开始时间,例：2021-01-01</p>
         /// </summary>
-        [JsonProperty("TimeFrom")]
+        [Newtonsoft.Json.JsonProperty("TimeFrom")]
         public string TimeFrom{ get; set; }
 
         /// <summary>
         /// <p>发放结束时间，例：2021-01-01</p>
         /// </summary>
-        [JsonProperty("TimeTo")]
+        [Newtonsoft.Json.JsonProperty("TimeTo")]
         public string TimeTo{ get; set; }
 
         /// <summary>
         /// <p>指定排序字段：BeginTime开始时间、EndTime到期时间、CreateTime创建时间</p>
         /// </summary>
-        [JsonProperty("SortField")]
+        [Newtonsoft.Json.JsonProperty("SortField")]
         public string SortField{ get; set; }
 
         /// <summary>
         /// <p>指定升序降序：desc、asc</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }
 
         /// <summary>
         /// <p>付费模式，postPay后付费/prePay预付费/riPay预留实例/&quot;&quot;或者&quot;*&quot;表示全部模式，如果payMode为&quot;&quot;或&quot;*&quot;，那么productCode与subProductCode必须传空</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>付费场景PayMode=postPay时：spotpay-竞价实例,&quot;settle account&quot;-普通后付费PayMode=prePay时：purchase-包年包月新购，renew-包年包月续费（自动续费），modify-包年包月配置变更(变配）PayMode=riPay时：oneOffFee-预留实例预付，hourlyFee-预留实例每小时扣费，*-支持全部付费场景</p>
         /// </summary>
-        [JsonProperty("PayScene")]
+        [Newtonsoft.Json.JsonProperty("PayScene")]
         public string PayScene{ get; set; }
 
         /// <summary>
         /// <p>操作人，默认就是用户uin</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>代金券主类型 has_price 为有价现金券 no_price 为无价代金券</p>
         /// </summary>
-        [JsonProperty("VoucherMainType")]
+        [Newtonsoft.Json.JsonProperty("VoucherMainType")]
         public string VoucherMainType{ get; set; }
 
         /// <summary>
         /// <p>代金券副类型 discount 为折扣券 deduct 为抵扣券</p>
         /// </summary>
-        [JsonProperty("VoucherSubType")]
+        [Newtonsoft.Json.JsonProperty("VoucherSubType")]
         public string VoucherSubType{ get; set; }
 
         /// <summary>
         /// <p>券有效时间开始时间</p>
         /// </summary>
-        [JsonProperty("StartTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("StartTimeFrom")]
         public string StartTimeFrom{ get; set; }
 
         /// <summary>
         /// <p>券有效时间结束时间</p>
         /// </summary>
-        [JsonProperty("StartTimeTo")]
+        [Newtonsoft.Json.JsonProperty("StartTimeTo")]
         public string StartTimeTo{ get; set; }
 
         /// <summary>
         /// <p>券失效时间开始时间</p>
         /// </summary>
-        [JsonProperty("EndTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("EndTimeFrom")]
         public string EndTimeFrom{ get; set; }
 
         /// <summary>
         /// <p>券失效时间结束时间</p>
         /// </summary>
-        [JsonProperty("EndTimeTo")]
+        [Newtonsoft.Json.JsonProperty("EndTimeTo")]
         public string EndTimeTo{ get; set; }
 
         /// <summary>
         /// <p>发券时间开始时间</p>
         /// </summary>
-        [JsonProperty("CreateTimeFrom")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeFrom")]
         public string CreateTimeFrom{ get; set; }
 
         /// <summary>
         /// <p>发券时间结束时间</p>
         /// </summary>
-        [JsonProperty("CreateTimeTo")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeTo")]
         public string CreateTimeTo{ get; set; }
 
         /// <summary>
         /// <p>语言参数</p><p>默认值：zh</p><p>期望返回产品名称中文或其他语言，目前仅支持中文、英文；填&quot;zh&quot;或不填时返回中文，其他情况返回英文</p>
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
 

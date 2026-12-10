@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateLocationRsp : AbstractModel
+    public class UpdateLocationRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修改后的存储位置详情
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public LocationInfo Location{ get; set; }
 
         /// <summary>
         /// COS 文件事件订阅明细（未订阅时为空）
         /// </summary>
-        [JsonProperty("FileEventSubscription")]
+        [Newtonsoft.Json.JsonProperty("FileEventSubscription")]
         public CosEventSubscription FileEventSubscription{ get; set; }
 
 

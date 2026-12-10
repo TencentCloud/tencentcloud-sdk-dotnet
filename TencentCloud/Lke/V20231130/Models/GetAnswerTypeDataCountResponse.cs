@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAnswerTypeDataCountResponse : AbstractModel
+    public class GetAnswerTypeDataCountResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总消息数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 大模型直接回复总数
         /// </summary>
-        [JsonProperty("ModelReplyCount")]
+        [Newtonsoft.Json.JsonProperty("ModelReplyCount")]
         public ulong? ModelReplyCount{ get; set; }
 
         /// <summary>
         /// 知识型回复总数
         /// </summary>
-        [JsonProperty("KnowledgeCount")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeCount")]
         public ulong? KnowledgeCount{ get; set; }
 
         /// <summary>
         /// 任务流回复总数
         /// </summary>
-        [JsonProperty("TaskFlowCount")]
+        [Newtonsoft.Json.JsonProperty("TaskFlowCount")]
         public ulong? TaskFlowCount{ get; set; }
 
         /// <summary>
         /// 搜索引擎回复总数
         /// </summary>
-        [JsonProperty("SearchEngineCount")]
+        [Newtonsoft.Json.JsonProperty("SearchEngineCount")]
         public ulong? SearchEngineCount{ get; set; }
 
         /// <summary>
         /// 图片理解回复总数
         /// </summary>
-        [JsonProperty("ImageUnderstandingCount")]
+        [Newtonsoft.Json.JsonProperty("ImageUnderstandingCount")]
         public ulong? ImageUnderstandingCount{ get; set; }
 
         /// <summary>
         /// 拒答回复总数
         /// </summary>
-        [JsonProperty("RejectCount")]
+        [Newtonsoft.Json.JsonProperty("RejectCount")]
         public ulong? RejectCount{ get; set; }
 
         /// <summary>
         /// 敏感回复总数
         /// </summary>
-        [JsonProperty("SensitiveCount")]
+        [Newtonsoft.Json.JsonProperty("SensitiveCount")]
         public ulong? SensitiveCount{ get; set; }
 
         /// <summary>
         /// 并发超限回复总数
         /// </summary>
-        [JsonProperty("ConcurrentLimitCount")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentLimitCount")]
         public ulong? ConcurrentLimitCount{ get; set; }
 
         /// <summary>
         /// 未知问题回复总数
         /// </summary>
-        [JsonProperty("UnknownIssuesCount")]
+        [Newtonsoft.Json.JsonProperty("UnknownIssuesCount")]
         public ulong? UnknownIssuesCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

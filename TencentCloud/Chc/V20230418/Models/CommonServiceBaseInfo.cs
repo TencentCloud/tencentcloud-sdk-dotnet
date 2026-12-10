@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonServiceBaseInfo : AbstractModel
+    public class CommonServiceBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房名称
         /// </summary>
-        [JsonProperty("IdcName")]
+        [Newtonsoft.Json.JsonProperty("IdcName")]
         public string IdcName{ get; set; }
 
         /// <summary>
         /// 业务联系人
         /// </summary>
-        [JsonProperty("ContactName")]
+        [Newtonsoft.Json.JsonProperty("ContactName")]
         public string ContactName{ get; set; }
 
         /// <summary>
         /// 联系人电话
         /// </summary>
-        [JsonProperty("ContactPhone")]
+        [Newtonsoft.Json.JsonProperty("ContactPhone")]
         public string ContactPhone{ get; set; }
 
         /// <summary>
         /// 操作说明
         /// </summary>
-        [JsonProperty("Instructions")]
+        [Newtonsoft.Json.JsonProperty("Instructions")]
         public string Instructions{ get; set; }
 
         /// <summary>
         /// 1 、2 、3 分别代表 L1、L2、L3
         /// </summary>
-        [JsonProperty("ServiceLevel")]
+        [Newtonsoft.Json.JsonProperty("ServiceLevel")]
         public ulong? ServiceLevel{ get; set; }
 
         /// <summary>
         /// 操作预授权
         /// </summary>
-        [JsonProperty("PreAuthorization")]
+        [Newtonsoft.Json.JsonProperty("PreAuthorization")]
         public bool? PreAuthorization{ get; set; }
 
 

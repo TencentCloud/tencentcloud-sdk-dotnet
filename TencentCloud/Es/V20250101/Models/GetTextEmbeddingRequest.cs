@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTextEmbeddingRequest : AbstractModel
+    public class GetTextEmbeddingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称，可选模型列表：bge-base-zh-v1.5,bge-large-zh-v1.5,Conan-embedding-v1,bge-m3,KaLM-embedding-multilingual-mini-v1,Qwen3-Embedding-0.6B。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 需进行向量化的文本集。
         /// </summary>
-        [JsonProperty("Texts")]
+        [Newtonsoft.Json.JsonProperty("Texts")]
         public string[] Texts{ get; set; }
 
 

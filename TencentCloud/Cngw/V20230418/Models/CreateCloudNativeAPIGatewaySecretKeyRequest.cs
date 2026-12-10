@@ -17,126 +17,130 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCloudNativeAPIGatewaySecretKeyRequest : AbstractModel
+    public class CreateCloudNativeAPIGatewaySecretKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>密钥生成方式。</p><p>枚举值：</p><ul><li>System：系统自动生成</li><li>Custom：用户自定义（需传 SecretValue）</li><li>KMS：使用 KMS 密钥（需传 KmsKeyName 与 KmsKeyVersion）</li></ul>
         /// </summary>
-        [JsonProperty("GenerateType")]
+        [Newtonsoft.Json.JsonProperty("GenerateType")]
         public string GenerateType{ get; set; }
 
         /// <summary>
         /// <p>密钥名称，2-60 字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>密钥归属资源类型。</p><p>枚举值：</p><ul><li>Consumer：消费者</li><li>ModelService：模型服务</li></ul>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>密钥协议类型。</p><p>枚举值：</p><ul><li>ApiKey</li><li>Basic</li><li>Hmac</li><li>OAuth2</li><li>JWT</li></ul>
         /// </summary>
-        [JsonProperty("SecretType")]
+        [Newtonsoft.Json.JsonProperty("SecretType")]
         public string SecretType{ get; set; }
 
         /// <summary>
         /// <p>密钥描述。最长 200 字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>JWT凭证配置</p>
         /// </summary>
-        [JsonProperty("JWTCredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("JWTCredentialConfig")]
         public AIGWJWTCredentialConfig JWTCredentialConfig{ get; set; }
 
         /// <summary>
         /// <p>KMS 密钥名称。GenerateType=KMS 时必填。</p>
         /// </summary>
-        [JsonProperty("KmsKeyName")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyName")]
         public string KmsKeyName{ get; set; }
 
         /// <summary>
         /// <p>KMS 密钥版本。GenerateType=KMS 时必填。</p>
         /// </summary>
-        [JsonProperty("KmsKeyVersion")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyVersion")]
         public string KmsKeyVersion{ get; set; }
 
         /// <summary>
         /// <p>OAuth2.0凭证配置</p>
         /// </summary>
-        [JsonProperty("OAuthCredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("OAuthCredentialConfig")]
         public AIGWOAuthCredentialConfig OAuthCredentialConfig{ get; set; }
 
         /// <summary>
         /// <p>OIDC凭证配置</p>
         /// </summary>
-        [JsonProperty("OIDCCredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("OIDCCredentialConfig")]
         public AIGWOIDCCredentialConfig OIDCCredentialConfig{ get; set; }
 
         /// <summary>
         /// <p>第三方平台类型</p><p>枚举值：</p><ul><li>Dify： Dify平台</li></ul>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>密钥值，长度 8-256。GenerateType=Custom 时必填。</p>
         /// </summary>
-        [JsonProperty("SecretValue")]
+        [Newtonsoft.Json.JsonProperty("SecretValue")]
         public string SecretValue{ get; set; }
 
         /// <summary>
         /// <p>AK/SK凭证配置</p>
         /// </summary>
-        [JsonProperty("AKSKCredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("AKSKCredentialConfig")]
         public AIGWAKSKCredentialConfig AKSKCredentialConfig{ get; set; }
 
         /// <summary>
         /// <p>CAM凭证配置</p>
         /// </summary>
-        [JsonProperty("CAMCredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("CAMCredentialConfig")]
         public AIGWCAMCredentialConfig CAMCredentialConfig{ get; set; }
 
         /// <summary>
         /// <p>Bearer Token凭证配置</p>
         /// </summary>
-        [JsonProperty("BearerTokenCredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("BearerTokenCredentialConfig")]
         public AIGWBearerTokenCredentialConfig BearerTokenCredentialConfig{ get; set; }
 
         /// <summary>
         /// <p>自定义Header凭证配置</p>
         /// </summary>
-        [JsonProperty("CustomHeaderCredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("CustomHeaderCredentialConfig")]
         public AIGWCustomHeaderCredentialConfig CustomHeaderCredentialConfig{ get; set; }
 
         /// <summary>
         /// <p>自定义Query参数凭证配置</p>
         /// </summary>
-        [JsonProperty("QueryParamCredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("QueryParamCredentialConfig")]
         public AIGWQueryParamCredentialConfig QueryParamCredentialConfig{ get; set; }
 
         /// <summary>
         /// <p>Basic Auth凭证配置</p>
         /// </summary>
-        [JsonProperty("BasicCredentialConfig")]
+        [Newtonsoft.Json.JsonProperty("BasicCredentialConfig")]
         public AIGWBasicCredentialConfig BasicCredentialConfig{ get; set; }
+
+        /// <summary>
+        /// <p>消费者私有 API Key 有效期配置，仅网关版本 &gt;= 3.9.9 支持。省略时默认 90 天、Asia/Shanghai（可受服务端策略限制）；旧版本省略仍为永久，显式传入则拒绝。不可为 null；不接受客户端过期时间戳。 仅 ResourceType=Consumer 且 SecretType=ApiKey 可配置；KMS 有限期受服务端同步能力限制。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Validity")]
+        public APIKeyValidity Validity{ get; set; }
 
 
         /// <summary>
@@ -163,6 +167,7 @@ namespace TencentCloud.Cngw.V20230418.Models
             this.SetParamObj(map, prefix + "CustomHeaderCredentialConfig.", this.CustomHeaderCredentialConfig);
             this.SetParamObj(map, prefix + "QueryParamCredentialConfig.", this.QueryParamCredentialConfig);
             this.SetParamObj(map, prefix + "BasicCredentialConfig.", this.BasicCredentialConfig);
+            this.SetParamObj(map, prefix + "Validity.", this.Validity);
         }
     }
 }

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteTagRequest : AbstractModel
+    public class DeleteTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签ID
         /// </summary>
-        [JsonProperty("TagID")]
+        [Newtonsoft.Json.JsonProperty("TagID")]
         public long? TagID{ get; set; }
 
 

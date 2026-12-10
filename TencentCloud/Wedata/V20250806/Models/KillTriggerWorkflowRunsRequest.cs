@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KillTriggerWorkflowRunsRequest : AbstractModel
+    public class KillTriggerWorkflowRunsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID	
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 工作流ID
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public string WorkflowId{ get; set; }
 
         /// <summary>
         /// 指定要停止的工作流执行ID
         /// </summary>
-        [JsonProperty("WorkflowExecutionIdList")]
+        [Newtonsoft.Json.JsonProperty("WorkflowExecutionIdList")]
         public string[] WorkflowExecutionIdList{ get; set; }
 
         /// <summary>
         /// 当指定的工作流运行为空时，是否全部终止正在运行的工作流执行	
         /// </summary>
-        [JsonProperty("All")]
+        [Newtonsoft.Json.JsonProperty("All")]
         public bool? All{ get; set; }
 
         /// <summary>
         /// 当指定的工作流运行为空时，是否仅停止等待中的工作流运行
         /// </summary>
-        [JsonProperty("Pending")]
+        [Newtonsoft.Json.JsonProperty("Pending")]
         public bool? Pending{ get; set; }
 
 

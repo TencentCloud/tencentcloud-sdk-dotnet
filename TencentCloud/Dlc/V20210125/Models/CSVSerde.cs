@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CSVSerde : AbstractModel
+    public class CSVSerde : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CSV序列化转义符，默认为"\\"，最长8个字符，如 Escape: "/\"
         /// </summary>
-        [JsonProperty("Escape")]
+        [Newtonsoft.Json.JsonProperty("Escape")]
         public string Escape{ get; set; }
 
         /// <summary>
         /// CSV序列化字段域符，默认为"'"，最长8个字符, 如 Quote: "\""
         /// </summary>
-        [JsonProperty("Quote")]
+        [Newtonsoft.Json.JsonProperty("Quote")]
         public string Quote{ get; set; }
 
         /// <summary>
         /// CSV序列化分隔符，默认为"\t"，最长8个字符, 如 Separator: "\t"
         /// </summary>
-        [JsonProperty("Separator")]
+        [Newtonsoft.Json.JsonProperty("Separator")]
         public string Separator{ get; set; }
 
 

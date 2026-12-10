@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAnalysisSpaceRsp : AbstractModel
+    public class CreateAnalysisSpaceRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新建分析空间唯一标识。请保存该值，用于后续 GetAnalysisSpace、UpdateAnalysisSpace、DeleteAnalysisSpace 及资源绑定相关接口。
         /// </summary>
-        [JsonProperty("AnalysisSpaceId")]
+        [Newtonsoft.Json.JsonProperty("AnalysisSpaceId")]
         public string AnalysisSpaceId{ get; set; }
 
         /// <summary>
         /// <p>数据资产准备状态：同步执行时为 READY，后台准备时为 PREPARING</p>
         /// </summary>
-        [JsonProperty("PrepareStatus")]
+        [Newtonsoft.Json.JsonProperty("PrepareStatus")]
         public string PrepareStatus{ get; set; }
 
 

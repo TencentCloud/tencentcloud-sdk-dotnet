@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditLogListRequest : AbstractModel
+    public class DescribeAuditLogListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>空间id</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>每页数量</p><p>取值范围：[1, 100]</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>es查询起始位置</p><p>对应接口返回SearchAfter</p>
         /// </summary>
-        [JsonProperty("SearchAfter")]
+        [Newtonsoft.Json.JsonProperty("SearchAfter")]
         public string[] SearchAfter{ get; set; }
 
         /// <summary>
         /// <p>参数过滤</p><p>支持 Action,BizObject,Content<br>支持SpaceId,AccountUin,AppId(最多100个)<br>支持startTime,endTime(秒时间戳)</p>
         /// </summary>
-        [JsonProperty("FilterList")]
+        [Newtonsoft.Json.JsonProperty("FilterList")]
         public Filter[] FilterList{ get; set; }
 
 

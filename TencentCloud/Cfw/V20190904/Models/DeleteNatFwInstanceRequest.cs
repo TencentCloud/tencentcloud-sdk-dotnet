@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNatFwInstanceRequest : AbstractModel
+    public class DeleteNatFwInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防火墙实例id</p>
         /// </summary>
-        [JsonProperty("CfwInstance")]
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
         public string CfwInstance{ get; set; }
 
 

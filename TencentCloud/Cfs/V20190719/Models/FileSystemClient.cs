@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileSystemClient : AbstractModel
+    public class FileSystemClient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统IP地址
         /// </summary>
-        [JsonProperty("CfsVip")]
+        [Newtonsoft.Json.JsonProperty("CfsVip")]
         public string CfsVip{ get; set; }
 
         /// <summary>
         /// 客户端IP地址
         /// </summary>
-        [JsonProperty("ClientIp")]
+        [Newtonsoft.Json.JsonProperty("ClientIp")]
         public string ClientIp{ get; set; }
 
         /// <summary>
         /// 文件系统所属VPCID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 可用区名称，例如ap-beijing-1，参考[简介](https://cloud.tencent.com/document/api/582/38144)文档中的地域与可用区列表
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 可用区中文名称
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 该文件系统被挂载到客户端上的路径信息
         /// </summary>
-        [JsonProperty("MountDirectory")]
+        [Newtonsoft.Json.JsonProperty("MountDirectory")]
         public string MountDirectory{ get; set; }
 
 

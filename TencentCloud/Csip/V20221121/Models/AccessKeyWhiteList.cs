@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyWhiteList : AbstractModel
+    public class AccessKeyWhiteList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白名单ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 白名单策略名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// ak加白列表
         /// </summary>
-        [JsonProperty("AKList")]
+        [Newtonsoft.Json.JsonProperty("AKList")]
         public string[] AKList{ get; set; }
 
         /// <summary>
         /// ip加白列表
         /// </summary>
-        [JsonProperty("IPList")]
+        [Newtonsoft.Json.JsonProperty("IPList")]
         public string[] IPList{ get; set; }
 
         /// <summary>
         /// ip类型列表 IP类型 0:账号内（未备注） 1:账号外（未备注） 2:账号内 (已备注) 3:账号外 (已备注) 4:局域网（未备注）5:局域网（已备注）
         /// </summary>
-        [JsonProperty("IPTypeList")]
+        [Newtonsoft.Json.JsonProperty("IPTypeList")]
         public long?[] IPTypeList{ get; set; }
 
         /// <summary>
         /// 接口加白列表
         /// </summary>
-        [JsonProperty("ActionList")]
+        [Newtonsoft.Json.JsonProperty("ActionList")]
         public string[] ActionList{ get; set; }
 
         /// <summary>
@@ -67,32 +65,32 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 2 API
         /// -1 不存在
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public long? CallType{ get; set; }
 
         /// <summary>
         /// 错误码白名单（其他错误码待补充）
         /// 0 成功
         /// </summary>
-        [JsonProperty("ErrorCodeList")]
+        [Newtonsoft.Json.JsonProperty("ErrorCodeList")]
         public long?[] ErrorCodeList{ get; set; }
 
         /// <summary>
         /// 策略内容/描述
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -104,31 +102,31 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4:全部密钥
         /// -1:无
         /// </summary>
-        [JsonProperty("AkImportType")]
+        [Newtonsoft.Json.JsonProperty("AkImportType")]
         public long? AkImportType{ get; set; }
 
         /// <summary>
         /// 主账号AppID
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// 所属主账号uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 所属主账号 昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 是否处理过去的告警
         /// </summary>
-        [JsonProperty("NeedDealPastAlarm")]
+        [Newtonsoft.Json.JsonProperty("NeedDealPastAlarm")]
         public bool? NeedDealPastAlarm{ get; set; }
 
         /// <summary>
@@ -136,7 +134,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0 处理完成
         /// 1 正在处理
         /// </summary>
-        [JsonProperty("DealStatus")]
+        [Newtonsoft.Json.JsonProperty("DealStatus")]
         public long? DealStatus{ get; set; }
 
         /// <summary>
@@ -145,13 +143,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 1:产品+接口形式交互选择
         /// 2:全部接口
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public long? ActionType{ get; set; }
 
         /// <summary>
         /// 绑定策略id列表，为空代表全局生效
         /// </summary>
-        [JsonProperty("AlarmPolicyID")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicyID")]
         public long?[] AlarmPolicyID{ get; set; }
 
 

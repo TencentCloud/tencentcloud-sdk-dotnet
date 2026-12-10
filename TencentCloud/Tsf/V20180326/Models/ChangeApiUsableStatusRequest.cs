@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangeApiUsableStatusRequest : AbstractModel
+    public class ChangeApiUsableStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API ID
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// 切换状态，enabled/disabled
         /// </summary>
-        [JsonProperty("UsableStatus")]
+        [Newtonsoft.Json.JsonProperty("UsableStatus")]
         public string UsableStatus{ get; set; }
 
 

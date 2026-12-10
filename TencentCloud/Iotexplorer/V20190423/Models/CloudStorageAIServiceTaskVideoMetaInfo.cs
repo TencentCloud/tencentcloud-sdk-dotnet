@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudStorageAIServiceTaskVideoMetaInfo : AbstractModel
+    public class CloudStorageAIServiceTaskVideoMetaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频对应的缩略图的文件名称（含扩展名）
         /// </summary>
-        [JsonProperty("ThumbnailFileName")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailFileName")]
         public string ThumbnailFileName{ get; set; }
 
         /// <summary>
         /// 视频时长（单位：毫秒）
         /// </summary>
-        [JsonProperty("DurationMilliSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationMilliSeconds")]
         public long? DurationMilliSeconds{ get; set; }
 
 

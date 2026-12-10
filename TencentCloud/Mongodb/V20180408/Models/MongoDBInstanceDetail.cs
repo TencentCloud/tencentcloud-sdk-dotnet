@@ -17,239 +17,237 @@
 
 namespace TencentCloud.Mongodb.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MongoDBInstanceDetail : AbstractModel
+    public class MongoDBInstanceDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 付费类型，可能的返回值：1-包年包月；0-按量计费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 集群类型，可能的返回值：0-副本集实例，1-分片实例，
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public ulong? ClusterType{ get; set; }
 
         /// <summary>
         /// 地域信息
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 可用区信息
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 网络类型，可能的返回值：0-基础网络，1-私有网络
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public ulong? NetType{ get; set; }
 
         /// <summary>
         /// 私有网络的ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络的子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 实例状态，可能的返回值：0-待初始化，1-流程处理中，2-运行中，-2-实例已过期
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 实例IP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 端口号
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public ulong? Vport{ get; set; }
 
         /// <summary>
         /// 实例创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 实例到期时间
         /// </summary>
-        [JsonProperty("DeadLine")]
+        [Newtonsoft.Json.JsonProperty("DeadLine")]
         public string DeadLine{ get; set; }
 
         /// <summary>
         /// 实例版本信息
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string MongoVersion{ get; set; }
 
         /// <summary>
         /// 实例内存规格，单位为MB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 实例磁盘规格，单位为MB
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
         /// <summary>
         /// 实例CPU核心数
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public ulong? CpuNum{ get; set; }
 
         /// <summary>
         /// 实例机器类型
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 实例从节点数
         /// </summary>
-        [JsonProperty("SecondaryNum")]
+        [Newtonsoft.Json.JsonProperty("SecondaryNum")]
         public ulong? SecondaryNum{ get; set; }
 
         /// <summary>
         /// 实例分片数
         /// </summary>
-        [JsonProperty("ReplicationSetNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicationSetNum")]
         public ulong? ReplicationSetNum{ get; set; }
 
         /// <summary>
         /// 实例自动续费标志，可能的返回值：0-手动续费，1-自动续费，2-确认不续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 已用容量，单位MB
         /// </summary>
-        [JsonProperty("UsedVolume")]
+        [Newtonsoft.Json.JsonProperty("UsedVolume")]
         public ulong? UsedVolume{ get; set; }
 
         /// <summary>
         /// 维护窗口起始时间
         /// </summary>
-        [JsonProperty("MaintenanceStart")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceStart")]
         public string MaintenanceStart{ get; set; }
 
         /// <summary>
         /// 维护窗口结束时间
         /// </summary>
-        [JsonProperty("MaintenanceEnd")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceEnd")]
         public string MaintenanceEnd{ get; set; }
 
         /// <summary>
         /// 分片信息
         /// </summary>
-        [JsonProperty("ReplicaSets")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSets")]
         public MongodbShardInfo[] ReplicaSets{ get; set; }
 
         /// <summary>
         /// 只读实例信息
         /// </summary>
-        [JsonProperty("ReadonlyInstances")]
+        [Newtonsoft.Json.JsonProperty("ReadonlyInstances")]
         public MongoDBInstance[] ReadonlyInstances{ get; set; }
 
         /// <summary>
         /// 灾备实例信息
         /// </summary>
-        [JsonProperty("StandbyInstances")]
+        [Newtonsoft.Json.JsonProperty("StandbyInstances")]
         public MongoDBInstance[] StandbyInstances{ get; set; }
 
         /// <summary>
         /// 临时实例信息
         /// </summary>
-        [JsonProperty("CloneInstances")]
+        [Newtonsoft.Json.JsonProperty("CloneInstances")]
         public MongoDBInstance[] CloneInstances{ get; set; }
 
         /// <summary>
         /// 关联实例信息，对于正式实例，该字段表示它的临时实例信息；对于临时实例，则表示它的正式实例信息;如果为只读/灾备实例,则表示他的主实例信息
         /// </summary>
-        [JsonProperty("RelatedInstance")]
+        [Newtonsoft.Json.JsonProperty("RelatedInstance")]
         public MongoDBInstance RelatedInstance{ get; set; }
 
         /// <summary>
         /// 实例标签信息集合
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 实例标记
         /// </summary>
-        [JsonProperty("InstanceVer")]
+        [Newtonsoft.Json.JsonProperty("InstanceVer")]
         public ulong? InstanceVer{ get; set; }
 
         /// <summary>
         /// 实例标记
         /// </summary>
-        [JsonProperty("ClusterVer")]
+        [Newtonsoft.Json.JsonProperty("ClusterVer")]
         public ulong? ClusterVer{ get; set; }
 
         /// <summary>
         /// 协议信息，可能的返回值：1-mongodb，2-dynamodb
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public ulong? Protocol{ get; set; }
 
         /// <summary>
         /// 实例类型，可能的返回值，1-正式实例，2-临时实例，3-只读实例，4-灾备实例
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public ulong? InstanceType{ get; set; }
 
         /// <summary>
         /// 实例状态描述
         /// </summary>
-        [JsonProperty("InstanceStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatusDesc")]
         public string InstanceStatusDesc{ get; set; }
 
         /// <summary>
         /// 实例对应的物理实例ID，回档并替换过的实例有不同的InstanceId和RealInstanceId，从barad获取监控数据等场景下需要用物理id获取
         /// </summary>
-        [JsonProperty("RealInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RealInstanceId")]
         public string RealInstanceId{ get; set; }
 
 

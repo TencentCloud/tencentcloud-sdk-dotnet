@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HeaderExtractModel : AbstractModel
+    public class HeaderExtractModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实时文档解析模型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ModelDetailInfo Model{ get; set; }
 
 

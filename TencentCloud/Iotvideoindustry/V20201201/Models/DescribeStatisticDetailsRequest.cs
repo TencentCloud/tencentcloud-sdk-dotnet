@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStatisticDetailsRequest : AbstractModel
+    public class DescribeStatisticDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始日期，格式【YYYY-MM-DD】
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// 结束日期，格式【YYYY-MM-DD】
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
@@ -46,7 +44,7 @@ namespace TencentCloud.Iotvideoindustry.V20201201.Models
         /// 6. X-P2P峰值带宽: P2PPeakValue
         /// 7. RTMP推流路数(直播推流): LivePushTotal
         /// </summary>
-        [JsonProperty("StatisticField")]
+        [Newtonsoft.Json.JsonProperty("StatisticField")]
         public string StatisticField{ get; set; }
 
 

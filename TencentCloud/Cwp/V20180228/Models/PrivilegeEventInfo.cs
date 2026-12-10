@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivilegeEventInfo : AbstractModel
+    public class PrivilegeEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机安全uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 主机uuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 主机内网IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 进程名
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 进程路径
         /// </summary>
-        [JsonProperty("FullPath")]
+        [Newtonsoft.Json.JsonProperty("FullPath")]
         public string FullPath{ get; set; }
 
         /// <summary>
         /// 执行命令
         /// </summary>
-        [JsonProperty("CmdLine")]
+        [Newtonsoft.Json.JsonProperty("CmdLine")]
         public string CmdLine{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 用户组
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
         /// 进程文件权限
         /// </summary>
-        [JsonProperty("ProcFilePrivilege")]
+        [Newtonsoft.Json.JsonProperty("ProcFilePrivilege")]
         public string ProcFilePrivilege{ get; set; }
 
         /// <summary>
         /// 父进程名
         /// </summary>
-        [JsonProperty("ParentProcName")]
+        [Newtonsoft.Json.JsonProperty("ParentProcName")]
         public string ParentProcName{ get; set; }
 
         /// <summary>
         /// 父进程用户名
         /// </summary>
-        [JsonProperty("ParentProcUser")]
+        [Newtonsoft.Json.JsonProperty("ParentProcUser")]
         public string ParentProcUser{ get; set; }
 
         /// <summary>
         /// 父进程用户组
         /// </summary>
-        [JsonProperty("ParentProcGroup")]
+        [Newtonsoft.Json.JsonProperty("ParentProcGroup")]
         public string ParentProcGroup{ get; set; }
 
         /// <summary>
         /// 父进程路径
         /// </summary>
-        [JsonProperty("ParentProcPath")]
+        [Newtonsoft.Json.JsonProperty("ParentProcPath")]
         public string ParentProcPath{ get; set; }
 
         /// <summary>
         /// 进程树 json  pid:进程id，exe:文件路径 ，account:进程所属用组和用户 ,cmdline:执行命令，ssh_service: SSH服务ip, ssh_soure:登录源
         /// </summary>
-        [JsonProperty("PsTree")]
+        [Newtonsoft.Json.JsonProperty("PsTree")]
         public string PsTree{ get; set; }
 
         /// <summary>
         /// 处理状态：0-待处理 2-白名单 3-已处理 4-已忽略
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 发生时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 机器名
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 建议方案
         /// </summary>
-        [JsonProperty("SuggestScheme")]
+        [Newtonsoft.Json.JsonProperty("SuggestScheme")]
         public string SuggestScheme{ get; set; }
 
         /// <summary>
         /// 危害描述信息
         /// </summary>
-        [JsonProperty("HarmDescribe")]
+        [Newtonsoft.Json.JsonProperty("HarmDescribe")]
         public string HarmDescribe{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 参考链接
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public string[] References{ get; set; }
 
         /// <summary>
         /// 主机外网ip
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// 权限列表|隔开
         /// </summary>
-        [JsonProperty("NewCaps")]
+        [Newtonsoft.Json.JsonProperty("NewCaps")]
         public string NewCaps{ get; set; }
 
         /// <summary>
         /// 主机在线状态 OFFLINE  ONLINE
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// 处理时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 告警数量
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

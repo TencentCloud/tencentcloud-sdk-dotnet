@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSaleResourceInfoResponse : AbstractModel
+    public class DescribeSaleResourceInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可售卖资源规格列表，包含规格、步长、单账户上限、以及库存情况
         /// </summary>
-        [JsonProperty("SaleResourceInfoList")]
+        [Newtonsoft.Json.JsonProperty("SaleResourceInfoList")]
         public ResourceSaleInfo[] SaleResourceInfoList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

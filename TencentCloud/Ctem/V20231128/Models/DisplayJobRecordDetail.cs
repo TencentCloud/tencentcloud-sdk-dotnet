@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayJobRecordDetail : AbstractModel
+    public class DisplayJobRecordDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发现时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeAt")]
+        [Newtonsoft.Json.JsonProperty("TimeAt")]
         public string TimeAt{ get; set; }
 
         /// <summary>
         /// 模块
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// 模块名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModuleName")]
+        [Newtonsoft.Json.JsonProperty("ModuleName")]
         public string ModuleName{ get; set; }
 
         /// <summary>
         /// 任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobRecordId")]
+        [Newtonsoft.Json.JsonProperty("JobRecordId")]
         public long? JobRecordId{ get; set; }
 
         /// <summary>
         /// 目标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public IdndValue[] Data{ get; set; }
 
 

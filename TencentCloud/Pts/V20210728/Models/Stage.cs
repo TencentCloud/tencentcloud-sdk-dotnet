@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Stage : AbstractModel
+    public class Stage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 施压时间
         /// </summary>
-        [JsonProperty("DurationSeconds")]
+        [Newtonsoft.Json.JsonProperty("DurationSeconds")]
         public long? DurationSeconds{ get; set; }
 
         /// <summary>
         /// 虚拟用户数
         /// </summary>
-        [JsonProperty("TargetVirtualUsers")]
+        [Newtonsoft.Json.JsonProperty("TargetVirtualUsers")]
         public long? TargetVirtualUsers{ get; set; }
 
 

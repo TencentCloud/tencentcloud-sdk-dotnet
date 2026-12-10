@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecUnit : AbstractModel
+    public class SpecUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费项名称
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// 计费项数量,建议不超过100万
         /// </summary>
-        [JsonProperty("SpecCount")]
+        [Newtonsoft.Json.JsonProperty("SpecCount")]
         public ulong? SpecCount{ get; set; }
 
 

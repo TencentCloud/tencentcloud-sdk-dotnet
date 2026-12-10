@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fmu.V20191213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateModelRequest : AbstractModel
+    public class CreateModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片base64数据，用于试唇色，要求必须是LUT 格式的cube文件转换成512*512的PNG图片。查看 [LUT文件的使用说明](https://cloud.tencent.com/document/product/1172/41701)。了解 [cube文件转png图片小工具](http://yyb.gtimg.com/aiplat/static/qcloud-cube-to-png.html)。
         /// </summary>
-        [JsonProperty("LUTFile")]
+        [Newtonsoft.Json.JsonProperty("LUTFile")]
         public string LUTFile{ get; set; }
 
         /// <summary>
         /// 文件描述信息，可用于备注。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

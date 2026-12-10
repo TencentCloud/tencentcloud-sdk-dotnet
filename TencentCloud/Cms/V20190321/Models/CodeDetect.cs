@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodeDetect : AbstractModel
+    public class CodeDetect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测是否成功，0：成功，-1：出错
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModerationCode")]
+        [Newtonsoft.Json.JsonProperty("ModerationCode")]
         public long? ModerationCode{ get; set; }
 
         /// <summary>
         /// 从图片中检测到的二维码，可能为多个
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModerationDetail")]
+        [Newtonsoft.Json.JsonProperty("ModerationDetail")]
         public CodeDetail[] ModerationDetail{ get; set; }
 
 

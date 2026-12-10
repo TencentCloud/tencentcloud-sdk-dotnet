@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLiveRelayConfigRequest : AbstractModel
+    public class ModifyLiveRelayConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>低代码互动课堂的SdkAppId</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>房间ID</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>转推类型</p><p>枚举值：</p><ul><li>0： 单流</li><li>1： 混流</li></ul>
         /// </summary>
-        [JsonProperty("RelayType")]
+        [Newtonsoft.Json.JsonProperty("RelayType")]
         public ulong? RelayType{ get; set; }
 
         /// <summary>
         /// <p>转推URL</p>
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
         /// <summary>
         /// <p>是否是腾讯云CDN（默认为0）</p><p>枚举值：</p><ul><li>0： 转推非腾讯CDN</li><li>1： 转推腾讯CDN</li></ul>
         /// </summary>
-        [JsonProperty("IsTencentCdn")]
+        [Newtonsoft.Json.JsonProperty("IsTencentCdn")]
         public ulong? IsTencentCdn{ get; set; }
 
 

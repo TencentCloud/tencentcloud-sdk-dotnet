@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexesToDrop : AbstractModel
+    public class IndexesToDrop : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引字符串。
         /// </summary>
-        [JsonProperty("IndexStr")]
+        [Newtonsoft.Json.JsonProperty("IndexStr")]
         public string IndexStr{ get; set; }
 
         /// <summary>
         /// 索引得分。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 无效原因。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 删除索引命令。
         /// </summary>
-        [JsonProperty("IndexCommand")]
+        [Newtonsoft.Json.JsonProperty("IndexCommand")]
         public string IndexCommand{ get; set; }
 
         /// <summary>
         /// 索引名。
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
 

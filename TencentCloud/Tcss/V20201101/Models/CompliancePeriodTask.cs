@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompliancePeriodTask : AbstractModel
+    public class CompliancePeriodTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 周期任务的ID
         /// </summary>
-        [JsonProperty("PeriodTaskId")]
+        [Newtonsoft.Json.JsonProperty("PeriodTaskId")]
         public ulong? PeriodTaskId{ get; set; }
 
         /// <summary>
@@ -37,31 +35,31 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// ASSET_HOST, 主机
         /// ASSET_K8S, K8S资产
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 最近一次触发的时间
         /// </summary>
-        [JsonProperty("LastTriggerTime")]
+        [Newtonsoft.Json.JsonProperty("LastTriggerTime")]
         public string LastTriggerTime{ get; set; }
 
         /// <summary>
         /// 总的检查项数目
         /// </summary>
-        [JsonProperty("TotalPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("TotalPolicyItemCount")]
         public ulong? TotalPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 周期设置
         /// </summary>
-        [JsonProperty("PeriodRule")]
+        [Newtonsoft.Json.JsonProperty("PeriodRule")]
         public CompliancePeriodTaskRule PeriodRule{ get; set; }
 
         /// <summary>
         /// 合规标准列表
         /// </summary>
-        [JsonProperty("BenchmarkStandardSet")]
+        [Newtonsoft.Json.JsonProperty("BenchmarkStandardSet")]
         public ComplianceBenchmarkStandard[] BenchmarkStandardSet{ get; set; }
 
 

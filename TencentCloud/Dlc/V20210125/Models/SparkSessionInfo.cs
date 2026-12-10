@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparkSessionInfo : AbstractModel
+    public class SparkSessionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>spark session id</p>
         /// </summary>
-        [JsonProperty("SparkSessionId")]
+        [Newtonsoft.Json.JsonProperty("SparkSessionId")]
         public string SparkSessionId{ get; set; }
 
         /// <summary>
         /// <p>spark session名称</p>
         /// </summary>
-        [JsonProperty("SparkSessionName")]
+        [Newtonsoft.Json.JsonProperty("SparkSessionName")]
         public string SparkSessionName{ get; set; }
 
         /// <summary>
         /// <p>资源组id</p>
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>engine session id</p>
         /// </summary>
-        [JsonProperty("EngineSessionId")]
+        [Newtonsoft.Json.JsonProperty("EngineSessionId")]
         public string EngineSessionId{ get; set; }
 
         /// <summary>
         /// <p>engine session<br>name</p>
         /// </summary>
-        [JsonProperty("EngineSessionName")]
+        [Newtonsoft.Json.JsonProperty("EngineSessionName")]
         public string EngineSessionName{ get; set; }
 
         /// <summary>
         /// <p>自动销毁时间</p>
         /// </summary>
-        [JsonProperty("IdleTimeoutMin")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeoutMin")]
         public long? IdleTimeoutMin{ get; set; }
 
         /// <summary>
         /// <p>driver规格</p>
         /// </summary>
-        [JsonProperty("DriverSpec")]
+        [Newtonsoft.Json.JsonProperty("DriverSpec")]
         public string DriverSpec{ get; set; }
 
         /// <summary>
         /// <p>executor规格</p>
         /// </summary>
-        [JsonProperty("ExecutorSpec")]
+        [Newtonsoft.Json.JsonProperty("ExecutorSpec")]
         public string ExecutorSpec{ get; set; }
 
         /// <summary>
         /// <p>executor最小数量</p>
         /// </summary>
-        [JsonProperty("ExecutorNumMin")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNumMin")]
         public long? ExecutorNumMin{ get; set; }
 
         /// <summary>
         /// <p>executor最大数量</p>
         /// </summary>
-        [JsonProperty("ExecutorNumMax")]
+        [Newtonsoft.Json.JsonProperty("ExecutorNumMax")]
         public long? ExecutorNumMax{ get; set; }
 
         /// <summary>
         /// <p>总规格最小</p>
         /// </summary>
-        [JsonProperty("TotalSpecMin")]
+        [Newtonsoft.Json.JsonProperty("TotalSpecMin")]
         public long? TotalSpecMin{ get; set; }
 
         /// <summary>
         /// <p>总规格最大</p>
         /// </summary>
-        [JsonProperty("TotalSpecMax")]
+        [Newtonsoft.Json.JsonProperty("TotalSpecMax")]
         public long? TotalSpecMax{ get; set; }
 
         /// <summary>
         /// <p>状态，STARTING、RUNNING、TERMINATED</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>应用 ID</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>应用启动时间</p>
         /// </summary>
-        [JsonProperty("ApplicationStartTime")]
+        [Newtonsoft.Json.JsonProperty("ApplicationStartTime")]
         public long? ApplicationStartTime{ get; set; }
 
 

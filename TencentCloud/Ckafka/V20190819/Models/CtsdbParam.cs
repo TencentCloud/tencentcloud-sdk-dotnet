@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CtsdbParam : AbstractModel
+    public class CtsdbParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接管理实例资源
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// Ctsdb的metric
         /// </summary>
-        [JsonProperty("CtsdbMetric")]
+        [Newtonsoft.Json.JsonProperty("CtsdbMetric")]
         public string CtsdbMetric{ get; set; }
 
 

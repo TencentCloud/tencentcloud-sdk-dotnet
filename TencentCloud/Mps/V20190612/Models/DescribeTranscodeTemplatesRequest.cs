@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTranscodeTemplatesRequest : AbstractModel
+    public class DescribeTranscodeTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转码模板唯一标识过滤条件，数组长度限制：100。
         /// </summary>
-        [JsonProperty("Definitions")]
+        [Newtonsoft.Json.JsonProperty("Definitions")]
         public long?[] Definitions{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Preset：系统预置模板；</li>
         /// <li>Custom：用户自定义模板。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Video：视频格式，可以同时包含视频流和音频流的封装格式板；</li>
         /// <li>PureAudio：纯音频格式，只能包含音频流的封装格式。</li>
         /// </summary>
-        [JsonProperty("ContainerType")]
+        [Newtonsoft.Json.JsonProperty("ContainerType")]
         public string ContainerType{ get; set; }
 
         /// <summary>
@@ -51,19 +49,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Common：普通转码模板；</li>
         /// <li>TEHD：极速高清模板。</li>
         /// </summary>
-        [JsonProperty("TEHDType")]
+        [Newtonsoft.Json.JsonProperty("TEHDType")]
         public string TEHDType{ get; set; }
 
         /// <summary>
         /// 分页偏移量，默认值：0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回记录条数，默认值：10，最大值：100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
@@ -75,13 +73,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>Enhance：音视频增强模板。</li>
         /// 默认空，不限制类型。
         /// </summary>
-        [JsonProperty("TranscodeType")]
+        [Newtonsoft.Json.JsonProperty("TranscodeType")]
         public string TranscodeType{ get; set; }
 
         /// <summary>
         /// 转码模板标识过滤条件，长度限制：64 个字符。	
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// educational_video：教育类：压缩时会强调文字和图像的清晰度和可读性，以便学生更好地理解内容，确保讲解内容清晰传达。 
         /// no_config：未配置。
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
@@ -105,7 +103,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// low_compress：画质优先：优先保证画质，压缩出来的文件体积可能相对较大。该策略仅收取音视频极速高清转码费用。 
         /// no_config：未配置。
         /// </summary>
-        [JsonProperty("CompressType")]
+        [Newtonsoft.Json.JsonProperty("CompressType")]
         public string CompressType{ get; set; }
 
         /// <summary>
@@ -119,7 +117,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>LQ_material（低清素材/老片修复），整体分辨率提升，针对老旧视频由于拍摄年代较久存在的分辨率不足、模糊失真、划痕损伤和色温等问题进行专门优化。</li>
         /// <li>lecture（秀场/电商/大会/讲座），美化提升面部效果，针对秀场/电商/大会/讲座等存在人物进行讲解的场景，进行人脸区域、噪声消除、毛刺处理的专门优化。</li>
         /// </summary>
-        [JsonProperty("EnhanceSceneType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceSceneType")]
         public string EnhanceSceneType{ get; set; }
 
         /// <summary>
@@ -128,7 +126,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>TEHD-100（极速高清视频转码）</li>
         /// <li>TEHD-200（极速高清音频转码）</li>
         /// </summary>
-        [JsonProperty("EnhanceTranscodeType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceTranscodeType")]
         public string EnhanceTranscodeType{ get; set; }
 
         /// <summary>
@@ -137,7 +135,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>AudioEnhance（仅音频增强）</li>
         /// <li>VideoAudioEnhance（视频音频增强都含）</li>
         /// </summary>
-        [JsonProperty("EnhanceType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceType")]
         public string EnhanceType{ get; set; }
 
 

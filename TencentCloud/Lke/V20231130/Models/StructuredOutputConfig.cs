@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StructuredOutputConfig : AbstractModel
+    public class StructuredOutputConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数列表
         /// </summary>
-        [JsonProperty("StructuredOutputParams")]
+        [Newtonsoft.Json.JsonProperty("StructuredOutputParams")]
         public ParameterConfig[] StructuredOutputParams{ get; set; }
 
 

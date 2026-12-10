@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskLogsRequest : AbstractModel
+    public class DescribeTaskLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业ID。JobId详见[作业列表](https://cloud.tencent.com/document/product/599/15909)。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 任务实例集合；与Offset不能同时指定。
         /// </summary>
-        [JsonProperty("TaskInstanceIndexes")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceIndexes")]
         public ulong?[] TaskInstanceIndexes{ get; set; }
 
         /// <summary>
         /// 起始任务实例。与TaskInstanceIndexes参数不能同时指定。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 最大任务实例数；默认值为5， 最大值为10。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

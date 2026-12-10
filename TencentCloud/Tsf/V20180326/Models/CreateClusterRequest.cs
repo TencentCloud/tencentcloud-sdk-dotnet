@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterRequest : AbstractModel
+    public class CreateClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
@@ -36,97 +34,97 @@ namespace TencentCloud.Tsf.V20180326.Models
         /// - `C`：容器集群
         /// - `S`：Serverless 集群
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 私有网络ID，可通过调用[DescribeVpcEx](https://cloud.tencent.com/document/api/215/1372)查询已创建的私有网络列表或登录控制台进行查看；也可以调用[CreateVpc](https://cloud.tencent.com/document/api/215/1309)创建新的私有网络。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 分配给集群容器和服务IP的CIDR
         /// </summary>
-        [JsonProperty("ClusterCIDR")]
+        [Newtonsoft.Json.JsonProperty("ClusterCIDR")]
         public string ClusterCIDR{ get; set; }
 
         /// <summary>
         /// 集群备注
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// 集群所属TSF地域
         /// </summary>
-        [JsonProperty("TsfRegionId")]
+        [Newtonsoft.Json.JsonProperty("TsfRegionId")]
         public string TsfRegionId{ get; set; }
 
         /// <summary>
         /// 集群所属TSF可用区
         /// </summary>
-        [JsonProperty("TsfZoneId")]
+        [Newtonsoft.Json.JsonProperty("TsfZoneId")]
         public string TsfZoneId{ get; set; }
 
         /// <summary>
         /// 私有网络子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 集群版本
         /// </summary>
-        [JsonProperty("ClusterVersion")]
+        [Newtonsoft.Json.JsonProperty("ClusterVersion")]
         public string ClusterVersion{ get; set; }
 
         /// <summary>
         /// 集群中每个Node上最大的Pod数量。取值范围4～256。不为2的幂值时会向上取最接近的2的幂值。
         /// </summary>
-        [JsonProperty("MaxNodePodNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodePodNum")]
         public ulong? MaxNodePodNum{ get; set; }
 
         /// <summary>
         /// 集群最大的service数量。取值范围32～32768，不为2的幂值时会向上取最接近的2的幂值。
         /// </summary>
-        [JsonProperty("MaxClusterServiceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxClusterServiceNum")]
         public ulong? MaxClusterServiceNum{ get; set; }
 
         /// <summary>
         /// 需要绑定的数据集ID
         /// </summary>
-        [JsonProperty("ProgramId")]
+        [Newtonsoft.Json.JsonProperty("ProgramId")]
         public string ProgramId{ get; set; }
 
         /// <summary>
         /// api地址
         /// </summary>
-        [JsonProperty("KuberneteApiServer")]
+        [Newtonsoft.Json.JsonProperty("KuberneteApiServer")]
         public string KuberneteApiServer{ get; set; }
 
         /// <summary>
         /// K : kubeconfig, S : service account (公有云不支持通过kubeconfig和service account的方式创建集群)
         /// </summary>
-        [JsonProperty("KuberneteNativeType")]
+        [Newtonsoft.Json.JsonProperty("KuberneteNativeType")]
         public string KuberneteNativeType{ get; set; }
 
         /// <summary>
         /// Kubernetes 原生 Secret 资源对象
         /// </summary>
-        [JsonProperty("KuberneteNativeSecret")]
+        [Newtonsoft.Json.JsonProperty("KuberneteNativeSecret")]
         public string KuberneteNativeSecret{ get; set; }
 
         /// <summary>
         /// 需要绑定的数据集ID。该参数可以通过调用 [DescribePrograms](https://cloud.tencent.com/document/product/649/73477) 的返回值中的 ProgramId 字段来获取或通过登录[控制台](https://console.cloud.tencent.com/tsf/privilege?tab=program&roleId=role-yrle4doy)查看；也可以调用[CreateProgram](https://cloud.tencent.com/document/product/649/108544)创建新的数据集。
         /// </summary>
-        [JsonProperty("ProgramIdList")]
+        [Newtonsoft.Json.JsonProperty("ProgramIdList")]
         public string[] ProgramIdList{ get; set; }
 
         /// <summary>
         /// 是否开启cls日志功能
         /// </summary>
-        [JsonProperty("EnableLogCollection")]
+        [Newtonsoft.Json.JsonProperty("EnableLogCollection")]
         public bool? EnableLogCollection{ get; set; }
 
 

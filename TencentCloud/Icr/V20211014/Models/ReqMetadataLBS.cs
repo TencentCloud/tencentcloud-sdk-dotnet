@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Icr.V20211014.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReqMetadataLBS : AbstractModel
+    public class ReqMetadataLBS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 纬度
         /// </summary>
-        [JsonProperty("Latitude")]
+        [Newtonsoft.Json.JsonProperty("Latitude")]
         public float? Latitude{ get; set; }
 
         /// <summary>
         /// 经度
         /// </summary>
-        [JsonProperty("Longitude")]
+        [Newtonsoft.Json.JsonProperty("Longitude")]
         public float? Longitude{ get; set; }
 
 

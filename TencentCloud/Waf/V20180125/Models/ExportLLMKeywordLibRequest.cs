@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportLLMKeywordLibRequest : AbstractModel
+    public class ExportLLMKeywordLibRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要导出的词库id列表
         /// </summary>
-        [JsonProperty("RuleIds")]
+        [Newtonsoft.Json.JsonProperty("RuleIds")]
         public string[] RuleIds{ get; set; }
 
 

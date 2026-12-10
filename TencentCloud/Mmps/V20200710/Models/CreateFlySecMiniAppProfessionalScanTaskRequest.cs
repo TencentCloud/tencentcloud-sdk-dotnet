@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFlySecMiniAppProfessionalScanTaskRequest : AbstractModel
+    public class CreateFlySecMiniAppProfessionalScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 小程序AppID
         /// </summary>
-        [JsonProperty("MiniAppID")]
+        [Newtonsoft.Json.JsonProperty("MiniAppID")]
         public string MiniAppID{ get; set; }
 
         /// <summary>
         /// 小程序名称
         /// </summary>
-        [JsonProperty("MiniAppName")]
+        [Newtonsoft.Json.JsonProperty("MiniAppName")]
         public string MiniAppName{ get; set; }
 
         /// <summary>
         /// 诊断模式 2:深度诊断
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 公司名称
         /// </summary>
-        [JsonProperty("CorpName")]
+        [Newtonsoft.Json.JsonProperty("CorpName")]
         public string CorpName{ get; set; }
 
         /// <summary>
         /// 手机号码
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 电子邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

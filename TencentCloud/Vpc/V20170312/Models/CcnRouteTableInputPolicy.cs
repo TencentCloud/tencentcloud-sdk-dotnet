@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRouteTableInputPolicy : AbstractModel
+    public class CcnRouteTableInputPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由条件。
         /// </summary>
-        [JsonProperty("RouteConditions")]
+        [Newtonsoft.Json.JsonProperty("RouteConditions")]
         public CcnRouteBroadcastPolicyRouteCondition[] RouteConditions{ get; set; }
 
         /// <summary>
         /// 路由行为，`accept` 允许，`drop` 拒绝。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 策略描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// as-path操作
         /// </summary>
-        [JsonProperty("OperateAsPath")]
+        [Newtonsoft.Json.JsonProperty("OperateAsPath")]
         public string OperateAsPath{ get; set; }
 
         /// <summary>
         /// as-path操作模式
         /// </summary>
-        [JsonProperty("AsPathOperateMode")]
+        [Newtonsoft.Json.JsonProperty("AsPathOperateMode")]
         public string AsPathOperateMode{ get; set; }
 
 

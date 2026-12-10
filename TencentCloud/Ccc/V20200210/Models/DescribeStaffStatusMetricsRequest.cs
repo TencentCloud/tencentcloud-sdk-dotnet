@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStaffStatusMetricsRequest : AbstractModel
+    public class DescribeStaffStatusMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 筛选坐席列表，默认不传返回全部坐席信息
         /// </summary>
-        [JsonProperty("StaffList")]
+        [Newtonsoft.Json.JsonProperty("StaffList")]
         public string[] StaffList{ get; set; }
 
         /// <summary>
         /// 筛选技能组ID列表
         /// </summary>
-        [JsonProperty("GroupIdList")]
+        [Newtonsoft.Json.JsonProperty("GroupIdList")]
         public long?[] GroupIdList{ get; set; }
 
         /// <summary>
         /// 筛选坐席状态列表 座席状态 free 示闲 | busy 忙碌 | rest 小休 | notReady 示忙 | afterCallWork 话后调整 | offline 离线 
         /// </summary>
-        [JsonProperty("StatusList")]
+        [Newtonsoft.Json.JsonProperty("StatusList")]
         public string[] StatusList{ get; set; }
 
 

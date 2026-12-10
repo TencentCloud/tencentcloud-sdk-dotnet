@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaTrackItem : AbstractModel
+    public class MediaTrackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,32 +29,32 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>Empty：空白片段；</li>
         /// <li>Transition：转场。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 视频片段，当 Type = Video 时有效。
         /// </summary>
-        [JsonProperty("VideoItem")]
+        [Newtonsoft.Json.JsonProperty("VideoItem")]
         public VideoTrackItem VideoItem{ get; set; }
 
         /// <summary>
         /// 音频片段，当 Type = Audio 时有效。
         /// </summary>
-        [JsonProperty("AudioItem")]
+        [Newtonsoft.Json.JsonProperty("AudioItem")]
         public AudioTrackItem AudioItem{ get; set; }
 
         /// <summary>
         /// 空白片段，当 Type = Empty 时有效。空片段用于时间轴的占位。<li>如需要两个音频片段之间有一段时间的静音，可以用 EmptyTrackItem 来进行占位。</li>
         /// <li>使用 EmptyTrackItem 进行占位，来定位某个Item。</li>
         /// </summary>
-        [JsonProperty("EmptyItem")]
+        [Newtonsoft.Json.JsonProperty("EmptyItem")]
         public EmptyTrackItem EmptyItem{ get; set; }
 
         /// <summary>
         /// 转场，当 Type = Transition 时有效。
         /// </summary>
-        [JsonProperty("TransitionItem")]
+        [Newtonsoft.Json.JsonProperty("TransitionItem")]
         public MediaTransitionItem TransitionItem{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddTargetsToTargetGroupRequest : AbstractModel
+    public class AddTargetsToTargetGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标组 ID，格式为 lbtg- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// 需要添加至目标组的后端服务列表。单次请求最多支持添加 **50** 个后端服务。
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public TargetToAdd[] Targets{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **false**（默认）：发送普通请求，直接添加后端服务至目标组。 
         /// - **true**：发送预览请求，检查添加后端服务的参数、格式、业务限制等是否符合要求。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
 

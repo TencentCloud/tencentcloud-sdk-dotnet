@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackInfo : AbstractModel
+    public class PackInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// insurance：保险套餐包
         /// ]
         /// </summary>
-        [JsonProperty("PackType")]
+        [Newtonsoft.Json.JsonProperty("PackType")]
         public string PackType{ get; set; }
 
         /// <summary>
         /// 套餐包的ID
         /// </summary>
-        [JsonProperty("PackId")]
+        [Newtonsoft.Json.JsonProperty("PackId")]
         public string PackId{ get; set; }
 
 

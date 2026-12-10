@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOrganizationRequest : AbstractModel
+    public class DeleteOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
 

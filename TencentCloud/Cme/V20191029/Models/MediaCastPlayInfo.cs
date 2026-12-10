@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastPlayInfo : AbstractModel
+    public class MediaCastPlayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,37 +27,37 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li> Working : 运行中；</li>
         /// <li> Idle: 空闲状态。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 当前播放的输入源 Id。
         /// </summary>
-        [JsonProperty("CurrentSourceId")]
+        [Newtonsoft.Json.JsonProperty("CurrentSourceId")]
         public string CurrentSourceId{ get; set; }
 
         /// <summary>
         /// 当前播放的输入源的播放位置，单位：秒。
         /// </summary>
-        [JsonProperty("CurrentSourcePosition")]
+        [Newtonsoft.Json.JsonProperty("CurrentSourcePosition")]
         public float? CurrentSourcePosition{ get; set; }
 
         /// <summary>
         /// 当前播放的输入源时长，单位：秒。
         /// </summary>
-        [JsonProperty("CurrentSourceDuration")]
+        [Newtonsoft.Json.JsonProperty("CurrentSourceDuration")]
         public float? CurrentSourceDuration{ get; set; }
 
         /// <summary>
         /// 输出源状态信息。
         /// </summary>
-        [JsonProperty("DestinationStatusSet")]
+        [Newtonsoft.Json.JsonProperty("DestinationStatusSet")]
         public MediaCastDestinationStatus[] DestinationStatusSet{ get; set; }
 
         /// <summary>
         /// 已经循环播放的次数。
         /// </summary>
-        [JsonProperty("LoopCount")]
+        [Newtonsoft.Json.JsonProperty("LoopCount")]
         public long? LoopCount{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSubtitleItem : AbstractModel
+    public class MediaSubtitleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字幕的唯一标识。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 字幕名字。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -53,20 +51,20 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>fr：法语。</li>
         /// 其他取值参考 [RFC5646](https://tools.ietf.org/html/rfc5646)
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// 字幕格式。取值范围如下：
         /// <li>vtt</li>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// 字幕 URL。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>UserUploaded：用户上传；</li>
         /// <li>AIRecognition：AI 识别，通过语音识别或语音翻译生成。</li>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

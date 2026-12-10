@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineChannelConfig : AbstractModel
+    public class LineChannelConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>LINE Channel Access Token</p>
         /// </summary>
-        [JsonProperty("AccessToken")]
+        [Newtonsoft.Json.JsonProperty("AccessToken")]
         public string AccessToken{ get; set; }
 
         /// <summary>
         /// <p>LINE回调地址</p>
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
         /// <p>LINE Channel Secret</p>
         /// </summary>
-        [JsonProperty("ChannelSecret")]
+        [Newtonsoft.Json.JsonProperty("ChannelSecret")]
         public string ChannelSecret{ get; set; }
 
 

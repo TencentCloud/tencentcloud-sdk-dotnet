@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SnapshotCOS : AbstractModel
+    public class SnapshotCOS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// cos所在腾讯云账号uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
         /// cos所在地区
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// cos存储桶名称
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 板书文件存储根目录
         /// </summary>
-        [JsonProperty("TargetDir")]
+        [Newtonsoft.Json.JsonProperty("TargetDir")]
         public string TargetDir{ get; set; }
 
         /// <summary>
         /// CDN加速域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

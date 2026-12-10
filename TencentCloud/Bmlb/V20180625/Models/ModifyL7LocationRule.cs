@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyL7LocationRule : AbstractModel
+    public class ModifyL7LocationRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发域名实例ID，可通过接口DescribeL7Rules查询。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 转发路径实例ID，可通过接口DescribeL7Rules查询。
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// 转发路径。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 会话保持时间，单位：秒。可选值：30~3600。默认值0，表示不开启会话保持。
         /// </summary>
-        [JsonProperty("SessionExpire")]
+        [Newtonsoft.Json.JsonProperty("SessionExpire")]
         public long? SessionExpire{ get; set; }
 
         /// <summary>
         /// 健康检查开关：1（开启）、0（关闭）。默认值0，表示关闭。
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public long? HealthSwitch{ get; set; }
 
         /// <summary>
         /// 健康检查检查间隔时间，默认值：5，可选值：5-300，单位：秒。
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// 健康检查健康阈值，默认值：3，表示当连续探测三次健康则表示该转发正常，可选值：2-10，单位：次。
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// 健康检查不健康阈值，默认值：5，表示当连续探测五次不健康则表示该转发不正常，可选值：2-10，单位：次。
         /// </summary>
-        [JsonProperty("UnhealthNum")]
+        [Newtonsoft.Json.JsonProperty("UnhealthNum")]
         public long? UnhealthNum{ get; set; }
 
         /// <summary>
         /// 健康检查中认为健康的HTTP返回码的组合。可选值为1~5的集合，1表示HTTP返回码为1xx认为健康。2表示HTTP返回码为2xx认为健康。3表示HTTP返回码为3xx认为健康。4表示HTTP返回码为4xx认为健康。5表示HTTP返回码为5xx认为健康。
         /// </summary>
-        [JsonProperty("HttpCodes")]
+        [Newtonsoft.Json.JsonProperty("HttpCodes")]
         public ulong?[] HttpCodes{ get; set; }
 
         /// <summary>
         /// 健康检查检查路径。
         /// </summary>
-        [JsonProperty("HttpCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckPath")]
         public string HttpCheckPath{ get; set; }
 
         /// <summary>
         /// 健康检查检查域名。如果规则的域名使用通配符或正则表达式，则健康检查检查域名可自定义，否则必须跟健康检查检查域名一样。不填表示不修改。
         /// </summary>
-        [JsonProperty("HttpCheckDomain")]
+        [Newtonsoft.Json.JsonProperty("HttpCheckDomain")]
         public string HttpCheckDomain{ get; set; }
 
         /// <summary>
         /// 均衡方式：ip_hash、wrr。默认值wrr。
         /// </summary>
-        [JsonProperty("BalanceMode")]
+        [Newtonsoft.Json.JsonProperty("BalanceMode")]
         public string BalanceMode{ get; set; }
 
         /// <summary>
         /// 转发域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

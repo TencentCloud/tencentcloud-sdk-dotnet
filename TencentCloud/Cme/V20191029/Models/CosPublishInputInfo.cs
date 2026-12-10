@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosPublishInputInfo : AbstractModel
+    public class CosPublishInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发布生成的对象存储文件所在的 COS Bucket 名，如 TopRankVideo-125xxx88。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 发布生成的对象存储文件所在的 COS Bucket 所属园区，如 ap-chongqing。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 发布生成的视频在 COS 存储的对象键。对象键（ObjectKey）是对象（Object）在存储桶（Bucket）中的唯一标识。
         /// </summary>
-        [JsonProperty("VideoKey")]
+        [Newtonsoft.Json.JsonProperty("VideoKey")]
         public string VideoKey{ get; set; }
 
         /// <summary>
         /// 发布生成的封面在 COS 存储的对象键。
         /// </summary>
-        [JsonProperty("CoverKey")]
+        [Newtonsoft.Json.JsonProperty("CoverKey")]
         public string CoverKey{ get; set; }
 
 

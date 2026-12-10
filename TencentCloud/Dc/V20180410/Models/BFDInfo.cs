@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BFDInfo : AbstractModel
+    public class BFDInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 使能BFD多跳，0:未开启，2-255:BFD跳数
         /// </summary>
-        [JsonProperty("EnableBfdMultiHop")]
+        [Newtonsoft.Json.JsonProperty("EnableBfdMultiHop")]
         public long? EnableBfdMultiHop{ get; set; }
 
         /// <summary>
         /// 健康检查次数
         /// </summary>
-        [JsonProperty("ProbeFailedTimes")]
+        [Newtonsoft.Json.JsonProperty("ProbeFailedTimes")]
         public long? ProbeFailedTimes{ get; set; }
 
         /// <summary>
         /// 健康检查间隔
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
 

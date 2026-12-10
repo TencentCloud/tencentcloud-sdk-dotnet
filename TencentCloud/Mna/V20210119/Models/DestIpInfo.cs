@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DestIpInfo : AbstractModel
+    public class DestIpInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间：s</p>
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// <p>网关IP</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayIp")]
+        [Newtonsoft.Json.JsonProperty("GatewayIp")]
         public string GatewayIp{ get; set; }
 
         /// <summary>
         /// <p>网关地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewaySite")]
+        [Newtonsoft.Json.JsonProperty("GatewaySite")]
         public string GatewaySite{ get; set; }
 
         /// <summary>
         /// <p>目标IP数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpCount")]
+        [Newtonsoft.Json.JsonProperty("IpCount")]
         public long? IpCount{ get; set; }
 
         /// <summary>
         /// <p>目标IP列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
 

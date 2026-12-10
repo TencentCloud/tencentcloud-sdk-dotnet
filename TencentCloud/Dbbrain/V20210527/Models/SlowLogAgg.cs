@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogAgg : AbstractModel
+    public class SlowLogAgg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命令模板。
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// 命令详情。
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 执行次数。
         /// </summary>
-        [JsonProperty("ExecTimes")]
+        [Newtonsoft.Json.JsonProperty("ExecTimes")]
         public long? ExecTimes{ get; set; }
 
         /// <summary>
         /// 总耗时。单位：s
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public float? QueryTime{ get; set; }
 
         /// <summary>
         /// 平均执行时间。单位：s
         /// </summary>
-        [JsonProperty("QueryTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeAvg")]
         public float? QueryTimeAvg{ get; set; }
 
         /// <summary>
         /// 最大执行时间。单位：s
         /// </summary>
-        [JsonProperty("QueryTimeMax")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMax")]
         public float? QueryTimeMax{ get; set; }
 
         /// <summary>
         /// 最小执行时间。单位：s
         /// </summary>
-        [JsonProperty("QueryTimeMin")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeMin")]
         public float? QueryTimeMin{ get; set; }
 
         /// <summary>
         /// 总耗时占比。单位：%
         /// </summary>
-        [JsonProperty("QueryTimeRatio")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeRatio")]
         public float? QueryTimeRatio{ get; set; }
 
 

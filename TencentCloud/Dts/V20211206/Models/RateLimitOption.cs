@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitOption : AbstractModel
+    public class RateLimitOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前生效的全量导出线程数，配置任务时可调整该字段值，注意：如果不设置或设置为0则表示保持当前值，最大值为16</p>
         /// </summary>
-        [JsonProperty("CurrentDumpThread")]
+        [Newtonsoft.Json.JsonProperty("CurrentDumpThread")]
         public long? CurrentDumpThread{ get; set; }
 
         /// <summary>
         /// <p>默认的全量导出线程数，该字段仅在出参有意义</p>
         /// </summary>
-        [JsonProperty("DefaultDumpThread")]
+        [Newtonsoft.Json.JsonProperty("DefaultDumpThread")]
         public long? DefaultDumpThread{ get; set; }
 
         /// <summary>
         /// <p>当前生效的全量导出Rps，配置任务时可调整该字段值，注意：如果不设置或设置为0则表示保持当前值，最大值为50000000</p>
         /// </summary>
-        [JsonProperty("CurrentDumpRps")]
+        [Newtonsoft.Json.JsonProperty("CurrentDumpRps")]
         public long? CurrentDumpRps{ get; set; }
 
         /// <summary>
         /// <p>默认的全量导出Rps，该字段仅在出参有意义</p>
         /// </summary>
-        [JsonProperty("DefaultDumpRps")]
+        [Newtonsoft.Json.JsonProperty("DefaultDumpRps")]
         public long? DefaultDumpRps{ get; set; }
 
         /// <summary>
         /// <p>当前生效的全量导入线程数，配置任务时可调整该字段值，注意：如果不设置或设置为0则表示保持当前值，最大值为16</p>
         /// </summary>
-        [JsonProperty("CurrentLoadThread")]
+        [Newtonsoft.Json.JsonProperty("CurrentLoadThread")]
         public long? CurrentLoadThread{ get; set; }
 
         /// <summary>
         /// <p>默认的全量导入线程数，该字段仅在出参有意义</p>
         /// </summary>
-        [JsonProperty("DefaultLoadThread")]
+        [Newtonsoft.Json.JsonProperty("DefaultLoadThread")]
         public long? DefaultLoadThread{ get; set; }
 
         /// <summary>
         /// <p>当前生效的全量导入Rps，配置任务时可调整该字段值，注意：如果不设置或设置为0则表示保持当前值，最大值为50000000</p>
         /// </summary>
-        [JsonProperty("CurrentLoadRps")]
+        [Newtonsoft.Json.JsonProperty("CurrentLoadRps")]
         public long? CurrentLoadRps{ get; set; }
 
         /// <summary>
         /// <p>默认的全量导入Rps，该字段仅在出参有意义</p>
         /// </summary>
-        [JsonProperty("DefaultLoadRps")]
+        [Newtonsoft.Json.JsonProperty("DefaultLoadRps")]
         public long? DefaultLoadRps{ get; set; }
 
         /// <summary>
         /// <p>当前生效的增量导入线程数，配置任务时可调整该字段值，注意：如果不设置或设置为0则表示保持当前值，最大值为128</p>
         /// </summary>
-        [JsonProperty("CurrentSinkerThread")]
+        [Newtonsoft.Json.JsonProperty("CurrentSinkerThread")]
         public long? CurrentSinkerThread{ get; set; }
 
         /// <summary>
         /// <p>默认的增量导入线程数，该字段仅在出参有意义</p>
         /// </summary>
-        [JsonProperty("DefaultSinkerThread")]
+        [Newtonsoft.Json.JsonProperty("DefaultSinkerThread")]
         public long? DefaultSinkerThread{ get; set; }
 
         /// <summary>
         /// <p>enum:&quot;no&quot;/&quot;yes&quot;、no表示用户未设置过限速、yes表示设置过限速，该字段仅在出参有意义</p>
         /// </summary>
-        [JsonProperty("HasUserSetRateLimit")]
+        [Newtonsoft.Json.JsonProperty("HasUserSetRateLimit")]
         public string HasUserSetRateLimit{ get; set; }
 
         /// <summary>
         /// <p>默认的全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
         /// </summary>
-        [JsonProperty("DefaultDumpBps")]
+        [Newtonsoft.Json.JsonProperty("DefaultDumpBps")]
         public long? DefaultDumpBps{ get; set; }
 
         /// <summary>
         /// <p>增量导入RPS，目前仅支持mongodb链路</p>
         /// </summary>
-        [JsonProperty("CurrentSinkerRps")]
+        [Newtonsoft.Json.JsonProperty("CurrentSinkerRps")]
         public long? CurrentSinkerRps{ get; set; }
 
         /// <summary>
         /// <p>默认的增量导入RPS，目前仅支持mongodb链路</p>
         /// </summary>
-        [JsonProperty("DefaultSinkerRps")]
+        [Newtonsoft.Json.JsonProperty("DefaultSinkerRps")]
         public long? DefaultSinkerRps{ get; set; }
 
         /// <summary>
         /// <p>当前导入BPS，暂时只有redis在用，单位MB/s</p>
         /// </summary>
-        [JsonProperty("CurrentLoadBps")]
+        [Newtonsoft.Json.JsonProperty("CurrentLoadBps")]
         public long? CurrentLoadBps{ get; set; }
 
         /// <summary>
         /// <p>目标库分片数，暂时只有redis在用</p>
         /// </summary>
-        [JsonProperty("CurrentDstShardCount")]
+        [Newtonsoft.Json.JsonProperty("CurrentDstShardCount")]
         public long? CurrentDstShardCount{ get; set; }
 
         /// <summary>
         /// <p>全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
         /// </summary>
-        [JsonProperty("CurrentDumpBps")]
+        [Newtonsoft.Json.JsonProperty("CurrentDumpBps")]
         public long? CurrentDumpBps{ get; set; }
 
         /// <summary>
         /// <p>增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
         /// </summary>
-        [JsonProperty("CurrentSinkerBps")]
+        [Newtonsoft.Json.JsonProperty("CurrentSinkerBps")]
         public long? CurrentSinkerBps{ get; set; }
 
         /// <summary>
         /// <p>默认的增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
         /// </summary>
-        [JsonProperty("DefaultSinkerBps")]
+        [Newtonsoft.Json.JsonProperty("DefaultSinkerBps")]
         public long? DefaultSinkerBps{ get; set; }
 
 

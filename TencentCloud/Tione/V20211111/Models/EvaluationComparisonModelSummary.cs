@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationComparisonModelSummary : AbstractModel
+    public class EvaluationComparisonModelSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型身份
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ComparisonModelIdentity Model{ get; set; }
 
         /// <summary>
         /// 该模型身份出现过的评测类别，去重
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Categories")]
+        [Newtonsoft.Json.JsonProperty("Categories")]
         public string[] Categories{ get; set; }
 
         /// <summary>
         /// 按 MainTaskId 去重后的逻辑任务数
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public long? TaskCount{ get; set; }
 
         /// <summary>
         /// latest execution 状态为 COMPLETED 的逻辑任务数
         /// </summary>
-        [JsonProperty("CompletedTaskCount")]
+        [Newtonsoft.Json.JsonProperty("CompletedTaskCount")]
         public long? CompletedTaskCount{ get; set; }
 
         /// <summary>
         /// 该模型身份下已完成执行记录的最近结束时间
         /// </summary>
-        [JsonProperty("LatestEvaluationTime")]
+        [Newtonsoft.Json.JsonProperty("LatestEvaluationTime")]
         public string LatestEvaluationTime{ get; set; }
 
         /// <summary>
         /// 该模型身份关联过的评测模板，按评测类别加模板ID去重，名称取最近一次快照
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Templates")]
+        [Newtonsoft.Json.JsonProperty("Templates")]
         public ComparisonTemplateBrief[] Templates{ get; set; }
 
 

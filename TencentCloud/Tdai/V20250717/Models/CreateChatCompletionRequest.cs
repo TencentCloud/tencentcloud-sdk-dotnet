@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateChatCompletionRequest : AbstractModel
+    public class CreateChatCompletionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入内容</p>
         /// </summary>
-        [JsonProperty("InputContent")]
+        [Newtonsoft.Json.JsonProperty("InputContent")]
         public string InputContent{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>对话窗口ID，空值表示新的会话</p>
         /// </summary>
-        [JsonProperty("ChatId")]
+        [Newtonsoft.Json.JsonProperty("ChatId")]
         public string ChatId{ get; set; }
 
         /// <summary>
         /// <p>是否隐藏</p>
         /// </summary>
-        [JsonProperty("IsHidden")]
+        [Newtonsoft.Json.JsonProperty("IsHidden")]
         public bool? IsHidden{ get; set; }
 
         /// <summary>
         /// <p>是否隐藏会话</p>
         /// </summary>
-        [JsonProperty("IsChatHidden")]
+        [Newtonsoft.Json.JsonProperty("IsChatHidden")]
         public bool? IsChatHidden{ get; set; }
 
         /// <summary>
         /// <p>传递图片附件</p>
         /// </summary>
-        [JsonProperty("Attachments")]
+        [Newtonsoft.Json.JsonProperty("Attachments")]
         public Attachments[] Attachments{ get; set; }
 
 

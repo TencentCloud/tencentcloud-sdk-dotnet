@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNetworkAccessStrategyRequest : AbstractModel
+    public class ModifyNetworkAccessStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云原生API网关实例ID。</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>分组id</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>网络类型： </p><ul><li>Open 公网</li><li>Internal 内网    （暂不支持）</li></ul>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// <p>ip地址</p>
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// <p>访问控制策略</p>
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public NetworkAccessControl AccessControl{ get; set; }
 
         /// <summary>
         /// <p>GlobalConfig / Custom；不传默认 Custom</p>
         /// </summary>
-        [JsonProperty("AccessControlSource")]
+        [Newtonsoft.Json.JsonProperty("AccessControlSource")]
         public string AccessControlSource{ get; set; }
 
         /// <summary>
         /// <p>全局配置ID</p>
         /// </summary>
-        [JsonProperty("GlobalConfigId")]
+        [Newtonsoft.Json.JsonProperty("GlobalConfigId")]
         public string GlobalConfigId{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineRiskCntResponse : AbstractModel
+    public class DescribeMachineRiskCntResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异地登录
         /// </summary>
-        [JsonProperty("HostLogin")]
+        [Newtonsoft.Json.JsonProperty("HostLogin")]
         public ulong? HostLogin{ get; set; }
 
         /// <summary>
         /// 密码破解
         /// </summary>
-        [JsonProperty("BruteAttack")]
+        [Newtonsoft.Json.JsonProperty("BruteAttack")]
         public ulong? BruteAttack{ get; set; }
 
         /// <summary>
         /// 恶意请求
         /// </summary>
-        [JsonProperty("MaliciousRequest")]
+        [Newtonsoft.Json.JsonProperty("MaliciousRequest")]
         public ulong? MaliciousRequest{ get; set; }
 
         /// <summary>
         /// 反弹shell
         /// </summary>
-        [JsonProperty("ReverseShell")]
+        [Newtonsoft.Json.JsonProperty("ReverseShell")]
         public ulong? ReverseShell{ get; set; }
 
         /// <summary>
         /// 高危命令
         /// </summary>
-        [JsonProperty("Bash")]
+        [Newtonsoft.Json.JsonProperty("Bash")]
         public ulong? Bash{ get; set; }
 
         /// <summary>
         /// 本地提权
         /// </summary>
-        [JsonProperty("PrivilegeEscalation")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeEscalation")]
         public ulong? PrivilegeEscalation{ get; set; }
 
         /// <summary>
         /// 木马
         /// </summary>
-        [JsonProperty("Malware")]
+        [Newtonsoft.Json.JsonProperty("Malware")]
         public ulong? Malware{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

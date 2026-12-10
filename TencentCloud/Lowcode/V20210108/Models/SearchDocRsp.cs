@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchDocRsp : AbstractModel
+    public class SearchDocRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档基本信息
         /// </summary>
-        [JsonProperty("DocInfos")]
+        [Newtonsoft.Json.JsonProperty("DocInfos")]
         public SearchDocInfo[] DocInfos{ get; set; }
 
         /// <summary>
         /// 文档总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
 

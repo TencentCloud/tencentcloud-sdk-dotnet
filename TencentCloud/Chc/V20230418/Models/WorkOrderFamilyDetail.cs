@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkOrderFamilyDetail : AbstractModel
+    public class WorkOrderFamilyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工单类型大类的名称
         /// </summary>
-        [JsonProperty("WorkOrderFamily")]
+        [Newtonsoft.Json.JsonProperty("WorkOrderFamily")]
         public string WorkOrderFamily{ get; set; }
 
         /// <summary>
         /// 工单类型详情列表
         /// </summary>
-        [JsonProperty("WorkOrderTypeSet")]
+        [Newtonsoft.Json.JsonProperty("WorkOrderTypeSet")]
         public WorkOrderTypeDetail[] WorkOrderTypeSet{ get; set; }
 
 

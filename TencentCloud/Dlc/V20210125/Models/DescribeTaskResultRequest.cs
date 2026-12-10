@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTaskResultRequest : AbstractModel
+    public class DescribeTaskResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务唯一ID，仅支持30天内的任务
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 上一次请求响应返回的分页信息。第一次可以不带，从头开始返回数据，每次返回MaxResults字段设置的数据量。
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// 返回结果的最大行数，范围0~1000，默认为1000.
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
         /// 是否转化数据类型
         /// </summary>
-        [JsonProperty("IsTransformDataType")]
+        [Newtonsoft.Json.JsonProperty("IsTransformDataType")]
         public bool? IsTransformDataType{ get; set; }
 
         /// <summary>
         /// 返回结果集中字段长度截取，如果字段值长度超过该长度则截取到该长度
         /// </summary>
-        [JsonProperty("DataFieldCutLen")]
+        [Newtonsoft.Json.JsonProperty("DataFieldCutLen")]
         public long? DataFieldCutLen{ get; set; }
 
 

@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroupInstance : AbstractModel
+    public class TaskGroupInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceId")]
         public long? TaskGroupInstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceObjectId")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceObjectId")]
         public string TaskGroupInstanceObjectId{ get; set; }
 
         /// <summary>
         /// <p>实例动作执行状态</p><p>枚举值：</p><ul><li>3001： 未开始</li><li>3002： 执行中</li><li>3003： 执行结束</li><li>3004： 准备中</li></ul>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceStatus")]
         public long? TaskGroupInstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>实例创建时间</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceCreateTime")]
         public string TaskGroupInstanceCreateTime{ get; set; }
 
         /// <summary>
         /// <p>实例更新时间</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceUpdateTime")]
         public string TaskGroupInstanceUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>状态类型: 0 -- 无状态，1 -- 成功，2-- 失败，3--终止，4--跳过</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceStatusType")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceStatusType")]
         public long? TaskGroupInstanceStatusType{ get; set; }
 
         /// <summary>
         /// <p>执行开始时间</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceStartTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceStartTime")]
         public string TaskGroupInstanceStartTime{ get; set; }
 
         /// <summary>
         /// <p>执行结束时间</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceEndTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceEndTime")]
         public string TaskGroupInstanceEndTime{ get; set; }
 
         /// <summary>
         /// <p>实例动作执行日志</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskGroupInstanceExecuteLog")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceExecuteLog")]
         [System.Obsolete]
         public string TaskGroupInstanceExecuteLog{ get; set; }
 
         /// <summary>
         /// <p>实例是否可重试</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceIsRedo")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceIsRedo")]
         public bool? TaskGroupInstanceIsRedo{ get; set; }
 
         /// <summary>
         /// <p>动作实例执行时间</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstanceExecuteTime")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstanceExecuteTime")]
         public long? TaskGroupInstanceExecuteTime{ get; set; }
 
 

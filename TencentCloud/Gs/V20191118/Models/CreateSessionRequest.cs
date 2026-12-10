@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSessionRequest : AbstractModel
+    public class CreateSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一用户身份标识，由业务方自定义，平台不予理解。（可根据业务需要决定使用用户的唯一身份标识或是使用时间戳随机生成；在用户重连时应保持UserId不变）
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 【已废弃】只在TrylockWorker时生效
         /// </summary>
-        [JsonProperty("GameId")]
+        [Newtonsoft.Json.JsonProperty("GameId")]
         public string GameId{ get; set; }
 
         /// <summary>
         /// 【已废弃】只在TrylockWorker时生效
         /// </summary>
-        [JsonProperty("GameRegion")]
+        [Newtonsoft.Json.JsonProperty("GameRegion")]
         public string GameRegion{ get; set; }
 
         /// <summary>
         /// 游戏参数
         /// </summary>
-        [JsonProperty("GameParas")]
+        [Newtonsoft.Json.JsonProperty("GameParas")]
         public string GameParas{ get; set; }
 
         /// <summary>
         /// 客户端session信息，从JSSDK请求中获得。特殊的，当 RunMode 参数为 RunWithoutClient 时，该字段可以为空
         /// </summary>
-        [JsonProperty("ClientSession")]
+        [Newtonsoft.Json.JsonProperty("ClientSession")]
         public string ClientSession{ get; set; }
 
         /// <summary>
         /// 分辨率,，可设置为1080p或720p或1920x1080格式
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// 背景图url，格式为png或jpeg，宽高1920*1080
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 【已废弃】
         /// </summary>
-        [JsonProperty("SetNo")]
+        [Newtonsoft.Json.JsonProperty("SetNo")]
         public ulong? SetNo{ get; set; }
 
         /// <summary>
         /// 【已废弃】
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public ulong? Bitrate{ get; set; }
 
         /// <summary>
         /// 单位Mbps，动态调整最大码率建议值，会按实际情况调整
         /// </summary>
-        [JsonProperty("MaxBitrate")]
+        [Newtonsoft.Json.JsonProperty("MaxBitrate")]
         public ulong? MaxBitrate{ get; set; }
 
         /// <summary>
         /// 单位Mbps，动态调整最小码率建议值，会按实际情况调整
         /// </summary>
-        [JsonProperty("MinBitrate")]
+        [Newtonsoft.Json.JsonProperty("MinBitrate")]
         public ulong? MinBitrate{ get; set; }
 
         /// <summary>
         /// 帧率，可设置为30、45、60、90、120、144
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public ulong? Fps{ get; set; }
 
         /// <summary>
         /// 【推荐填写】用户IP，用户客户端的公网IP，用于就近调度，不填将严重影响用户体验
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// 【已废弃】优化项，便于客户灰度开启新的优化项，默认为0
         /// </summary>
-        [JsonProperty("Optimization")]
+        [Newtonsoft.Json.JsonProperty("Optimization")]
         public ulong? Optimization{ get; set; }
 
         /// <summary>
         /// 【互动云游】游戏主机用户ID
         /// </summary>
-        [JsonProperty("HostUserId")]
+        [Newtonsoft.Json.JsonProperty("HostUserId")]
         public string HostUserId{ get; set; }
 
         /// <summary>
         /// 【互动云游】角色；Player表示玩家；Viewer表示观察者
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 游戏相关参数
         /// </summary>
-        [JsonProperty("GameContext")]
+        [Newtonsoft.Json.JsonProperty("GameContext")]
         public string GameContext{ get; set; }
 
         /// <summary>
@@ -131,7 +129,7 @@ namespace TencentCloud.Gs.V20191118.Models
         /// RunWithoutClient：允许无客户端连接的情况下仍保持云端 App 运行
         /// 默认值（空）：要求必须有客户端连接才会保持云端 App 运行。
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
 

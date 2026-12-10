@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateChangePwdTaskRequest : AbstractModel
+    public class CreateChangePwdTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务名
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 资产id数组
         /// </summary>
-        [JsonProperty("DeviceIdSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceIdSet")]
         public ulong?[] DeviceIdSet{ get; set; }
 
         /// <summary>
         /// 修改的账户数组
         /// </summary>
-        [JsonProperty("AccountSet")]
+        [Newtonsoft.Json.JsonProperty("AccountSet")]
         public string[] AccountSet{ get; set; }
 
         /// <summary>
         /// 改密方式。1：使用执行账号修改密码；2：修改自身密码
         /// </summary>
-        [JsonProperty("ChangeMethod")]
+        [Newtonsoft.Json.JsonProperty("ChangeMethod")]
         public long? ChangeMethod{ get; set; }
 
         /// <summary>
         /// 认证生成方式。 1:自动生成相同密码 2:自动生成不同密码 3:手动指定相同密码
         /// </summary>
-        [JsonProperty("AuthGenerationStrategy")]
+        [Newtonsoft.Json.JsonProperty("AuthGenerationStrategy")]
         public long? AuthGenerationStrategy{ get; set; }
 
         /// <summary>
         /// 执行账号
         /// </summary>
-        [JsonProperty("RunAccount")]
+        [Newtonsoft.Json.JsonProperty("RunAccount")]
         public string RunAccount{ get; set; }
 
         /// <summary>
         /// 手动指定密码时必传
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 密码限制长度，长度大于 12 位
         /// </summary>
-        [JsonProperty("PasswordLength")]
+        [Newtonsoft.Json.JsonProperty("PasswordLength")]
         public long? PasswordLength{ get; set; }
 
         /// <summary>
         /// 密码包含小写字母。0：否，1：是
         /// </summary>
-        [JsonProperty("SmallLetter")]
+        [Newtonsoft.Json.JsonProperty("SmallLetter")]
         public long? SmallLetter{ get; set; }
 
         /// <summary>
         /// 密码包含大写字母。0：否，1：是
         /// </summary>
-        [JsonProperty("BigLetter")]
+        [Newtonsoft.Json.JsonProperty("BigLetter")]
         public long? BigLetter{ get; set; }
 
         /// <summary>
         /// 密码包含数字。0：否，1：是
         /// </summary>
-        [JsonProperty("Digit")]
+        [Newtonsoft.Json.JsonProperty("Digit")]
         public long? Digit{ get; set; }
 
         /// <summary>
         /// 密码包含的特殊字符（base64编码），包含：^[-_#();%~!+=]*$
         /// </summary>
-        [JsonProperty("Symbol")]
+        [Newtonsoft.Json.JsonProperty("Symbol")]
         public string Symbol{ get; set; }
 
         /// <summary>
         /// 改密完成通知。0：不通知 
         ///   1：通知
         /// </summary>
-        [JsonProperty("CompleteNotify")]
+        [Newtonsoft.Json.JsonProperty("CompleteNotify")]
         public long? CompleteNotify{ get; set; }
 
         /// <summary>
         /// 通知邮箱
         /// </summary>
-        [JsonProperty("NotifyEmails")]
+        [Newtonsoft.Json.JsonProperty("NotifyEmails")]
         public string[] NotifyEmails{ get; set; }
 
         /// <summary>
         /// 加密压缩文件密码
         /// </summary>
-        [JsonProperty("FilePassword")]
+        [Newtonsoft.Json.JsonProperty("FilePassword")]
         public string FilePassword{ get; set; }
 
         /// <summary>
         /// 所属部门id。“1.2.3”
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 任务类型  4-手工执行  5-周期自动执行
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 执行周期，单位天（大于等于 1，小于等于 365）
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 周期任务首次执行时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
 

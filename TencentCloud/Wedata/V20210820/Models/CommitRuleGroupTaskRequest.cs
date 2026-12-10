@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommitRuleGroupTaskRequest : AbstractModel
+    public class CommitRuleGroupTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则组ID
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// 触发类型：1-手动触发，2-调度事件触发，3-周期调度触发
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public ulong? TriggerType{ get; set; }
 
         /// <summary>
         /// 规则配置列表
         /// </summary>
-        [JsonProperty("ExecRuleConfig")]
+        [Newtonsoft.Json.JsonProperty("ExecRuleConfig")]
         public RuleConfig[] ExecRuleConfig{ get; set; }
 
         /// <summary>
         /// 执行配置
         /// </summary>
-        [JsonProperty("ExecConfig")]
+        [Newtonsoft.Json.JsonProperty("ExecConfig")]
         public RuleExecConfig ExecConfig{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 执行引擎类型，可选值：MYSQL, HIVE, SPARK, LIVY, DLC, GBASE, CDW_PG, TCHouse-P, DORIS, TCHouse-D
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
 

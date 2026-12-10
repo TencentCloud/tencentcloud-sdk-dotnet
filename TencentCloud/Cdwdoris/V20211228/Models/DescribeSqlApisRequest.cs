@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSqlApisRequest : AbstractModel
+    public class DescribeSqlApisRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -38,49 +36,49 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// DeleteUser：删除用户；
         /// GetCatalog：获取Catalog列表；
         /// </summary>
-        [JsonProperty("ApiType")]
+        [Newtonsoft.Json.JsonProperty("ApiType")]
         public string ApiType{ get; set; }
 
         /// <summary>
         /// 用户名称
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 用户链接来自的 IP
         /// </summary>
-        [JsonProperty("WhiteHost")]
+        [Newtonsoft.Json.JsonProperty("WhiteHost")]
         public string WhiteHost{ get; set; }
 
         /// <summary>
         /// catalog名称
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// catalog集合
         /// </summary>
-        [JsonProperty("Catalogs")]
+        [Newtonsoft.Json.JsonProperty("Catalogs")]
         public string[] Catalogs{ get; set; }
 
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 表名
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 用户名列表
         /// </summary>
-        [JsonProperty("UserNames")]
+        [Newtonsoft.Json.JsonProperty("UserNames")]
         public string[] UserNames{ get; set; }
 
 

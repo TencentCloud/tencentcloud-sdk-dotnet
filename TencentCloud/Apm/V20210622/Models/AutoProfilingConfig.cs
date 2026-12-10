@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoProfilingConfig : AbstractModel
+    public class AutoProfilingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动CPU剖析任务开关
         /// </summary>
-        [JsonProperty("CpuProfilingEnable")]
+        [Newtonsoft.Json.JsonProperty("CpuProfilingEnable")]
         public bool? CpuProfilingEnable{ get; set; }
 
         /// <summary>
         /// 自动内存剖析任务开关
         /// </summary>
-        [JsonProperty("MemoryProfilingEnable")]
+        [Newtonsoft.Json.JsonProperty("MemoryProfilingEnable")]
         public bool? MemoryProfilingEnable{ get; set; }
 
         /// <summary>
         /// 自动CPU剖析任务阈值
         /// </summary>
-        [JsonProperty("CpuProfilingThreshold")]
+        [Newtonsoft.Json.JsonProperty("CpuProfilingThreshold")]
         public long? CpuProfilingThreshold{ get; set; }
 
         /// <summary>
         /// 自动内存剖析任务阈值
         /// </summary>
-        [JsonProperty("MemoryProfilingThreshold")]
+        [Newtonsoft.Json.JsonProperty("MemoryProfilingThreshold")]
         public long? MemoryProfilingThreshold{ get; set; }
 
         /// <summary>
         /// CPU自动剖析任务时长
         /// </summary>
-        [JsonProperty("CpuProfilingDuration")]
+        [Newtonsoft.Json.JsonProperty("CpuProfilingDuration")]
         public long? CpuProfilingDuration{ get; set; }
 
         /// <summary>
         /// 内存自动剖析任务时长
         /// </summary>
-        [JsonProperty("MemoryProfilingDuration")]
+        [Newtonsoft.Json.JsonProperty("MemoryProfilingDuration")]
         public long? MemoryProfilingDuration{ get; set; }
 
 

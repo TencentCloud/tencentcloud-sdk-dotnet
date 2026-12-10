@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherDevReceivingInfo : AbstractModel
+    public class OtherDevReceivingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备sn
         /// </summary>
-        [JsonProperty("DeviceSn")]
+        [Newtonsoft.Json.JsonProperty("DeviceSn")]
         public string DeviceSn{ get; set; }
 
         /// <summary>
         /// 'USB', '移动硬盘', '网络设备板卡', '网络设备模块', '服务器硬盘', '服务器内存', '其他'
         /// </summary>
-        [JsonProperty("TypeName")]
+        [Newtonsoft.Json.JsonProperty("TypeName")]
         public string TypeName{ get; set; }
 
         /// <summary>
         /// 厂商
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 硬件备注
         /// </summary>
-        [JsonProperty("HardwareMemo")]
+        [Newtonsoft.Json.JsonProperty("HardwareMemo")]
         public string HardwareMemo{ get; set; }
 
 

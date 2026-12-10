@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Image : AbstractModel
+    public class Image : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片base64
         /// </summary>
-        [JsonProperty("Base64")]
+        [Newtonsoft.Json.JsonProperty("Base64")]
         public string Base64{ get; set; }
 
         /// <summary>
         /// 图片url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedAuthenticationTypeE : AbstractModel
+    public class AdvancedAuthenticationTypeE : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于计算签名的密钥，只允许字母和数字，长度6-32字节。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// uri串中签名的字段名，字母，数字或下划线构成，同时必须以字母开头。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SignParam")]
+        [Newtonsoft.Json.JsonProperty("SignParam")]
         public string SignParam{ get; set; }
 
         /// <summary>
         /// uri串中Acl签名的字段名，字母，数字或下划线构成，同时必须以字母开头。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AclSignParam")]
+        [Newtonsoft.Json.JsonProperty("AclSignParam")]
         public string AclSignParam{ get; set; }
 
         /// <summary>
         /// uri串中开始时间字段名，字母，数字或下划线构成，同时必须以字母开头。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTimeParam")]
+        [Newtonsoft.Json.JsonProperty("StartTimeParam")]
         public string StartTimeParam{ get; set; }
 
         /// <summary>
         /// uri串中过期时间字段名，字母，数字或下划线构成，同时必须以字母开头。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTimeParam")]
+        [Newtonsoft.Json.JsonProperty("ExpireTimeParam")]
         public string ExpireTimeParam{ get; set; }
 
         /// <summary>
         /// 时间格式，dec
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TimeFormat")]
+        [Newtonsoft.Json.JsonProperty("TimeFormat")]
         public string TimeFormat{ get; set; }
 
 

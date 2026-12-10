@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PriceInfo : AbstractModel
+    public class PriceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名后缀，例如.com
         /// </summary>
-        [JsonProperty("Tld")]
+        [Newtonsoft.Json.JsonProperty("Tld")]
         public string Tld{ get; set; }
 
         /// <summary>
         /// 购买年限，范围[1-10]
         /// </summary>
-        [JsonProperty("Year")]
+        [Newtonsoft.Json.JsonProperty("Year")]
         public ulong? Year{ get; set; }
 
         /// <summary>
         /// 域名原价
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public ulong? Price{ get; set; }
 
         /// <summary>
         /// 域名现价
         /// </summary>
-        [JsonProperty("RealPrice")]
+        [Newtonsoft.Json.JsonProperty("RealPrice")]
         public ulong? RealPrice{ get; set; }
 
         /// <summary>
         /// 商品的购买类型，新购，续费，赎回，转入，续费并转入
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
 

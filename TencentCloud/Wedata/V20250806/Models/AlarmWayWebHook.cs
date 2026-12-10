@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmWayWebHook : AbstractModel
+    public class AlarmWayWebHook : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警渠道值
         /// 7.企业微信群,8 飞书群 9 钉钉群 10 Slack群 11 Teams群
         /// </summary>
-        [JsonProperty("AlarmWay")]
+        [Newtonsoft.Json.JsonProperty("AlarmWay")]
         public string AlarmWay{ get; set; }
 
         /// <summary>
         /// 告警群的webhook地址列表
         /// </summary>
-        [JsonProperty("WebHooks")]
+        [Newtonsoft.Json.JsonProperty("WebHooks")]
         public string[] WebHooks{ get; set; }
 
 

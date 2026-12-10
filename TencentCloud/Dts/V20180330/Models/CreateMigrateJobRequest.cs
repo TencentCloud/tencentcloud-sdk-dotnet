@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMigrateJobRequest : AbstractModel
+    public class CreateMigrateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据迁移任务名称
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 迁移任务配置选项
         /// </summary>
-        [JsonProperty("MigrateOption")]
+        [Newtonsoft.Json.JsonProperty("MigrateOption")]
         public MigrateOption MigrateOption{ get; set; }
 
         /// <summary>
         /// 源实例数据库类型，目前支持：mysql，redis，mongodb，postgresql，mariadb，percona，sqlserver 不同地域数据库类型的具体支持情况，请参考控制台创建迁移页面。
         /// </summary>
-        [JsonProperty("SrcDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("SrcDatabaseType")]
         public string SrcDatabaseType{ get; set; }
 
         /// <summary>
         /// 源实例接入类型，值包括：extranet(外网),cvm(CVM自建实例),dcg(专线接入的实例),vpncloud(云VPN接入的实例),cdb(腾讯云数据库实例),ccn(云联网实例)
         /// </summary>
-        [JsonProperty("SrcAccessType")]
+        [Newtonsoft.Json.JsonProperty("SrcAccessType")]
         public string SrcAccessType{ get; set; }
 
         /// <summary>
         /// 源实例信息，具体内容跟迁移任务类型相关
         /// </summary>
-        [JsonProperty("SrcInfo")]
+        [Newtonsoft.Json.JsonProperty("SrcInfo")]
         public SrcInfo SrcInfo{ get; set; }
 
         /// <summary>
         /// 目标实例数据库类型，目前支持：mysql，redis，mongodb，postgresql，mariadb，percona，sqlserver，cynosdbmysql。不同地域数据库类型的具体支持情况，请参考控制台创建迁移页面。
         /// </summary>
-        [JsonProperty("DstDatabaseType")]
+        [Newtonsoft.Json.JsonProperty("DstDatabaseType")]
         public string DstDatabaseType{ get; set; }
 
         /// <summary>
         /// 目标实例接入类型，目前支持：cdb（腾讯云数据库实例）
         /// </summary>
-        [JsonProperty("DstAccessType")]
+        [Newtonsoft.Json.JsonProperty("DstAccessType")]
         public string DstAccessType{ get; set; }
 
         /// <summary>
         /// 目标实例信息
         /// </summary>
-        [JsonProperty("DstInfo")]
+        [Newtonsoft.Json.JsonProperty("DstInfo")]
         public DstInfo DstInfo{ get; set; }
 
         /// <summary>
@@ -79,25 +77,25 @@ namespace TencentCloud.Dts.V20180330.Models
         /// 对于database-schema-table三级结构：
         /// [{"Database":"db1","Schema":"s1","Table":["table1","table2"]},{"Database":"db1","Schema":"s2","Table":["table1","table2"]},{"Database":"db2","Schema":"s1","Table":["table1","table2"]},{"Database":"db3"},{"Database":"db4","Schema":"s1"}]
         /// </summary>
-        [JsonProperty("DatabaseInfo")]
+        [Newtonsoft.Json.JsonProperty("DatabaseInfo")]
         public string DatabaseInfo{ get; set; }
 
         /// <summary>
         /// 迁移实例的tag
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// 源实例类型: ""或者"simple":主从节点，"cluster": 集群节点
         /// </summary>
-        [JsonProperty("SrcNodeType")]
+        [Newtonsoft.Json.JsonProperty("SrcNodeType")]
         public string SrcNodeType{ get; set; }
 
         /// <summary>
         /// 源实例信息，具体内容跟迁移任务类型相关
         /// </summary>
-        [JsonProperty("SrcInfoMulti")]
+        [Newtonsoft.Json.JsonProperty("SrcInfoMulti")]
         public SrcInfo[] SrcInfoMulti{ get; set; }
 
 

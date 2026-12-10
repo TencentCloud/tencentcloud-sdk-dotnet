@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WordResult : AbstractModel
+    public class WordResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字词文本。
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// 字词起始时间戳，单位秒。
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public float? Start{ get; set; }
 
         /// <summary>
         /// 字词结束时间戳，单位秒。
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public float? End{ get; set; }
 
         /// <summary>
         /// 翻译文本
         /// </summary>
-        [JsonProperty("Trans")]
+        [Newtonsoft.Json.JsonProperty("Trans")]
         public string Trans{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStrategyRequest : AbstractModel
+    public class DescribeStrategyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略Id</p>
         /// </summary>
-        [JsonProperty("StrategyId")]
+        [Newtonsoft.Json.JsonProperty("StrategyId")]
         public string StrategyId{ get; set; }
 
 

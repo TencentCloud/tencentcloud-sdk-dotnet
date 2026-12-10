@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePublicKeyRequest : AbstractModel
+    public class DescribePublicKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID，是应用的全局唯一标识。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
 

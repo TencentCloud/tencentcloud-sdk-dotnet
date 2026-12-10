@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortACLRules : AbstractModel
+    public class PortACLRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>端口过滤规则列表。</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public PortACLRule[] Rules{ get; set; }
 
 

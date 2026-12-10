@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionEipConfig : AbstractModel
+    public class FunctionEipConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Eip开启状态，取值['ENABLE','DISABLE']
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EipStatus")]
+        [Newtonsoft.Json.JsonProperty("EipStatus")]
         public string EipStatus{ get; set; }
 
 

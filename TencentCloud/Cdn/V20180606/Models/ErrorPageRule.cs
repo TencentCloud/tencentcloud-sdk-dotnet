@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorPageRule : AbstractModel
+    public class ErrorPageRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态码
         /// 支持 400、403、404、500
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// 重定向状态码设置
         /// 支持 301 或 302
         /// </summary>
-        [JsonProperty("RedirectCode")]
+        [Newtonsoft.Json.JsonProperty("RedirectCode")]
         public long? RedirectCode{ get; set; }
 
         /// <summary>
         /// 重定向 URL
         /// 需要为完整跳转路径，如 https://www.test.com/error.html
         /// </summary>
-        [JsonProperty("RedirectUrl")]
+        [Newtonsoft.Json.JsonProperty("RedirectUrl")]
         public string RedirectUrl{ get; set; }
 
 

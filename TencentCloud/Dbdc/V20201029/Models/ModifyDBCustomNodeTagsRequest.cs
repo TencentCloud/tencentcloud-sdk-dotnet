@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBCustomNodeTagsRequest : AbstractModel
+    public class ModifyDBCustomNodeTagsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DB Custom 节点ID</p><p>参数格式：dbcn-0zan5xxk</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// <p>为节点绑定的标签信息</p><p>入参限制：参考标签侧的限制</p><p>如果节点未关联输入的标签键，则增加关联；若已关联，则将该节点关联的键对应的标签值修改为输入值。本接口中 AddTags 和 DeleteTagKeys 二者必须存在其一，且二者不能包含相同的标签键。</p>
         /// </summary>
-        [JsonProperty("AddTags")]
+        [Newtonsoft.Json.JsonProperty("AddTags")]
         public Tag[] AddTags{ get; set; }
 
         /// <summary>
         /// <p>需要解关联的标签Key</p><p>本接口中 AddTags 和 DeleteTagKeys 二者必须存在其一，且二者不能包含相同的标签键。</p>
         /// </summary>
-        [JsonProperty("DeleteTagKeys")]
+        [Newtonsoft.Json.JsonProperty("DeleteTagKeys")]
         public string[] DeleteTagKeys{ get; set; }
 
 

@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StageInfoDetail : AbstractModel
+    public class StageInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 步骤
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
         /// <summary>
         /// 步骤名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否展示
         /// </summary>
-        [JsonProperty("IsShow")]
+        [Newtonsoft.Json.JsonProperty("IsShow")]
         public bool? IsShow{ get; set; }
 
         /// <summary>
         /// 是否子流程
         /// </summary>
-        [JsonProperty("IsSubFlow")]
+        [Newtonsoft.Json.JsonProperty("IsSubFlow")]
         public bool? IsSubFlow{ get; set; }
 
         /// <summary>
         /// 子流程标签
         /// </summary>
-        [JsonProperty("SubFlowFlag")]
+        [Newtonsoft.Json.JsonProperty("SubFlowFlag")]
         public string SubFlowFlag{ get; set; }
 
         /// <summary>
         /// 步骤运行状态：0:未开始 1:进行中 2:已完成 3:部分完成  -1:失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 步骤运行状态描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 运行进度
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Starttime")]
+        [Newtonsoft.Json.JsonProperty("Starttime")]
         public string Starttime{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Endtime")]
+        [Newtonsoft.Json.JsonProperty("Endtime")]
         public string Endtime{ get; set; }
 
         /// <summary>
         /// 是否有详情信息
         /// </summary>
-        [JsonProperty("HadWoodDetail")]
+        [Newtonsoft.Json.JsonProperty("HadWoodDetail")]
         public bool? HadWoodDetail{ get; set; }
 
         /// <summary>
         /// Wood子流程Id
         /// </summary>
-        [JsonProperty("WoodJobId")]
+        [Newtonsoft.Json.JsonProperty("WoodJobId")]
         public ulong? WoodJobId{ get; set; }
 
         /// <summary>
         /// 多语言版本Key
         /// </summary>
-        [JsonProperty("LanguageKey")]
+        [Newtonsoft.Json.JsonProperty("LanguageKey")]
         public string LanguageKey{ get; set; }
 
         /// <summary>
         /// 如果stage失败，失败原因
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// 步骤耗时
         /// </summary>
-        [JsonProperty("TimeConsuming")]
+        [Newtonsoft.Json.JsonProperty("TimeConsuming")]
         public string TimeConsuming{ get; set; }
 
         /// <summary>
         /// id，前端用
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

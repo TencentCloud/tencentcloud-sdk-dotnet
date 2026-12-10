@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RoomUser : AbstractModel
+    public class RoomUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 房间id
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// 房间里用户uin列表
         /// </summary>
-        [JsonProperty("Uins")]
+        [Newtonsoft.Json.JsonProperty("Uins")]
         public ulong?[] Uins{ get; set; }
 
         /// <summary>
         /// 字符串房间id
         /// </summary>
-        [JsonProperty("StrRoomId")]
+        [Newtonsoft.Json.JsonProperty("StrRoomId")]
         public string StrRoomId{ get; set; }
 
         /// <summary>
         /// 房间里用户字符串uin列表
         /// </summary>
-        [JsonProperty("StrUins")]
+        [Newtonsoft.Json.JsonProperty("StrUins")]
         public string[] StrUins{ get; set; }
 
 

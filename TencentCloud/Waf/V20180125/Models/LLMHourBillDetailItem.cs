@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMHourBillDetailItem : AbstractModel
+    public class LLMHourBillDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 小时区间，如00:00-01:00
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public string TimeRange{ get; set; }
 
         /// <summary>
         /// 提示词攻击防护计量值（token）
         /// </summary>
-        [JsonProperty("PromptAttackUsage")]
+        [Newtonsoft.Json.JsonProperty("PromptAttackUsage")]
         public long? PromptAttackUsage{ get; set; }
 
         /// <summary>
         /// 内容合规检测（文本）计量值（token）
         /// </summary>
-        [JsonProperty("ContentTextUsage")]
+        [Newtonsoft.Json.JsonProperty("ContentTextUsage")]
         public long? ContentTextUsage{ get; set; }
 
         /// <summary>
         /// 内容合规检测（图片）计量值（张）
         /// </summary>
-        [JsonProperty("ContentImageUsage")]
+        [Newtonsoft.Json.JsonProperty("ContentImageUsage")]
         public long? ContentImageUsage{ get; set; }
 
         /// <summary>
         /// 敏感数据检测计量值（token）
         /// </summary>
-        [JsonProperty("SensitiveDataUsage")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataUsage")]
         public long? SensitiveDataUsage{ get; set; }
 
         /// <summary>
         /// 该小时提示词攻击防护费用（元）
         /// </summary>
-        [JsonProperty("PromptAttackFee")]
+        [Newtonsoft.Json.JsonProperty("PromptAttackFee")]
         public string PromptAttackFee{ get; set; }
 
         /// <summary>
         /// 该小时内容合规检测（文本）费用（元）
         /// </summary>
-        [JsonProperty("ContentTextFee")]
+        [Newtonsoft.Json.JsonProperty("ContentTextFee")]
         public string ContentTextFee{ get; set; }
 
         /// <summary>
         /// 该小时内容合规检测（图片）费用（元）
         /// </summary>
-        [JsonProperty("ContentImageFee")]
+        [Newtonsoft.Json.JsonProperty("ContentImageFee")]
         public string ContentImageFee{ get; set; }
 
         /// <summary>
         /// 该小时敏感数据检测费用（元）
         /// </summary>
-        [JsonProperty("SensitiveDataFee")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataFee")]
         public string SensitiveDataFee{ get; set; }
 
         /// <summary>
         /// 该小时账单总额（元，净费用）
         /// </summary>
-        [JsonProperty("TotalFee")]
+        [Newtonsoft.Json.JsonProperty("TotalFee")]
         public string TotalFee{ get; set; }
 
 

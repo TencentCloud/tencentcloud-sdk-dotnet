@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindBusinessResourceConnectorGroupRequest : AbstractModel
+    public class BindBusinessResourceConnectorGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public long? ServiceId{ get; set; }
 
         /// <summary>
         /// 业务资源要绑定的连接器id
         /// </summary>
-        [JsonProperty("ConnectorGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConnectorGroupId")]
         public string ConnectorGroupId{ get; set; }
 
 

@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEvaluationModelInfoListResponse : AbstractModel
+    public class DescribeEvaluationModelInfoListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// BY_SUPPLIER 模式按供应商计数，BY_MODEL 模式按模型记录计数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 供应商视图；仅在 BY_SUPPLIER 模式返回；AuthorizationHTTPHeader.Value 永不返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupplierList")]
+        [Newtonsoft.Json.JsonProperty("SupplierList")]
         public Supplier[] SupplierList{ get; set; }
 
         /// <summary>
         /// 模型视图；仅在 BY_MODEL 模式返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelList")]
+        [Newtonsoft.Json.JsonProperty("ModelList")]
         public EvaluationModelView[] ModelList{ get; set; }
 
         /// <summary>
         /// 当前项目历史录入过的卡型候选，不是固定枚举
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GPUTypeHistoryList")]
+        [Newtonsoft.Json.JsonProperty("GPUTypeHistoryList")]
         public string[] GPUTypeHistoryList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

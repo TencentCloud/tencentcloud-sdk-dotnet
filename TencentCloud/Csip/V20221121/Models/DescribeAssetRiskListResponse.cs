@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetRiskListResponse : AbstractModel
+    public class DescribeAssetRiskListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 资产视角下风险数量
+        /// <p>资产视角下风险数量</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// 资产视角下风险列表
+        /// <p>资产视角下风险列表</p>
         /// </summary>
-        [JsonProperty("AssetRiskList")]
+        [Newtonsoft.Json.JsonProperty("AssetRiskList")]
         public AssetRiskItem[] AssetRiskList{ get; set; }
 
         /// <summary>
-        /// 等保规范名称集合
+        /// <p>等保规范名称集合</p>
         /// </summary>
-        [JsonProperty("StandardNameList")]
+        [Newtonsoft.Json.JsonProperty("StandardNameList")]
         public StandardItem[] StandardNameList{ get; set; }
 
         /// <summary>
-        /// 资产类型集合
+        /// <p>资产类型集合</p>
         /// </summary>
-        [JsonProperty("AssetTypeList")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeList")]
         public AttributeOptionSet[] AssetTypeList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

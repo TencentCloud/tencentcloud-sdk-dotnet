@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterMaintenanceWindowAndExclusionsRequest : AbstractModel
+    public class CreateClusterMaintenanceWindowAndExclusionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，可以从容器服务集群控制台获取（https://console.cloud.tencent.com/tke2/cluster）。
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// 维护开始时间
         /// </summary>
-        [JsonProperty("MaintenanceTime")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceTime")]
         public string MaintenanceTime{ get; set; }
 
         /// <summary>
         /// 维护时长（小时）
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
@@ -53,13 +51,13 @@ namespace TencentCloud.Tke.V20180525.Models
         /// - SA：周六
         /// - SU：周日
         /// </summary>
-        [JsonProperty("DayOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DayOfWeek")]
         public string[] DayOfWeek{ get; set; }
 
         /// <summary>
         /// 维护排除项
         /// </summary>
-        [JsonProperty("Exclusions")]
+        [Newtonsoft.Json.JsonProperty("Exclusions")]
         public MaintenanceExclusion[] Exclusions{ get; set; }
 
 

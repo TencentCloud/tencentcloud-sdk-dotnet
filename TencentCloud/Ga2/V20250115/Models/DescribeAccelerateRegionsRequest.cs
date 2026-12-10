@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccelerateRegionsRequest : AbstractModel
+    public class DescribeAccelerateRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
 

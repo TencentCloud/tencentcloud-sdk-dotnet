@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QaReference : AbstractModel
+    public class QaReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 问答业务ID
         /// </summary>
-        [JsonProperty("QaBizId")]
+        [Newtonsoft.Json.JsonProperty("QaBizId")]
         public ulong? QaBizId{ get; set; }
 
         /// <summary>
         /// 文档片段参考ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReferBizId")]
+        [Newtonsoft.Json.JsonProperty("ReferBizId")]
         public ulong? ReferBizId{ get; set; }
 
         /// <summary>
         /// 问答所在知识库业务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeBizId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBizId")]
         public ulong? KnowledgeBizId{ get; set; }
 
         /// <summary>
         /// 问答所在知识库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeName")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeName")]
         public string KnowledgeName{ get; set; }
 
 

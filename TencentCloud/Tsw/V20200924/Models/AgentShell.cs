@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Tsw.V20200924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentShell : AbstractModel
+    public class AgentShell : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 鉴权token
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 数据接收Ip
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EtlIp")]
+        [Newtonsoft.Json.JsonProperty("EtlIp")]
         public string EtlIp{ get; set; }
 
         /// <summary>
         /// 数据接收port
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EtlPort")]
+        [Newtonsoft.Json.JsonProperty("EtlPort")]
         public string EtlPort{ get; set; }
 
         /// <summary>
         /// 手动接入脚本串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ByHandAccess")]
+        [Newtonsoft.Json.JsonProperty("ByHandAccess")]
         public string ByHandAccess{ get; set; }
 
         /// <summary>
         /// 自动接入脚本串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ByShellAccess")]
+        [Newtonsoft.Json.JsonProperty("ByShellAccess")]
         public string ByShellAccess{ get; set; }
 
         /// <summary>
         /// SkyWalking数据接收port
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SkyWalkingPort")]
+        [Newtonsoft.Json.JsonProperty("SkyWalkingPort")]
         public string SkyWalkingPort{ get; set; }
 
         /// <summary>
         /// Zipkin数据接收port
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZipkinPort")]
+        [Newtonsoft.Json.JsonProperty("ZipkinPort")]
         public string ZipkinPort{ get; set; }
 
         /// <summary>
         /// Jaeger数据接收port
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JaegerPort")]
+        [Newtonsoft.Json.JsonProperty("JaegerPort")]
         public string JaegerPort{ get; set; }
 
 

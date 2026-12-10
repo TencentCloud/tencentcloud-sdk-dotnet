@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiAnalyzeStatusResponse : AbstractModel
+    public class ModifyApiAnalyzeStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已经开启的数量,如果返回值为3（大于支持的域名开启数量），则表示开启失败
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 不支持开启的域名列表
         /// </summary>
-        [JsonProperty("UnSupportedList")]
+        [Newtonsoft.Json.JsonProperty("UnSupportedList")]
         public string[] UnSupportedList{ get; set; }
 
         /// <summary>
         /// 开启/关闭失败的域名列表
         /// </summary>
-        [JsonProperty("FailDomainList")]
+        [Newtonsoft.Json.JsonProperty("FailDomainList")]
         public string[] FailDomainList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

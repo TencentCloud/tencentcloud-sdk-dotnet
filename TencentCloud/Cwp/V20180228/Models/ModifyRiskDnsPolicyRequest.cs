@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRiskDnsPolicyRequest : AbstractModel
+    public class ModifyRiskDnsPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public RiskDnsPolicy Data{ get; set; }
 
 

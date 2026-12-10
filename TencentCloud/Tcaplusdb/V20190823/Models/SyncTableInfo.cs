@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncTableInfo : AbstractModel
+    public class SyncTableInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标缓写表的分表数目
         /// </summary>
-        [JsonProperty("TargetTableSplitNum")]
+        [Newtonsoft.Json.JsonProperty("TargetTableSplitNum")]
         public ulong? TargetTableSplitNum{ get; set; }
 
         /// <summary>
         /// 目标缓写表名前缀
         /// </summary>
-        [JsonProperty("TargetTableNamePrefix")]
+        [Newtonsoft.Json.JsonProperty("TargetTableNamePrefix")]
         public string[] TargetTableNamePrefix{ get; set; }
 
         /// <summary>
         /// 缓写数据库实例ID
         /// </summary>
-        [JsonProperty("TargetSyncDBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetSyncDBInstanceId")]
         public string TargetSyncDBInstanceId{ get; set; }
 
         /// <summary>
         /// 缓写表所在数据库名称
         /// </summary>
-        [JsonProperty("TargetDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseName")]
         public string TargetDatabaseName{ get; set; }
 
         /// <summary>
         /// 缓写状态，0：创建中，1：进行中，2：关闭，-1：被删除
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 表格所在集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 表格所在表格组ID
         /// </summary>
-        [JsonProperty("TableGroupId")]
+        [Newtonsoft.Json.JsonProperty("TableGroupId")]
         public ulong? TableGroupId{ get; set; }
 
         /// <summary>
         /// 表格名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表格ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// TcaplusDB表主键字段到目标缓写表字段的映射
         /// </summary>
-        [JsonProperty("KeyFieldMapping")]
+        [Newtonsoft.Json.JsonProperty("KeyFieldMapping")]
         public SyncTableField[] KeyFieldMapping{ get; set; }
 
         /// <summary>
         /// TcaplusDB表字段到目标缓写表字段的映射
         /// </summary>
-        [JsonProperty("ValueFieldMapping")]
+        [Newtonsoft.Json.JsonProperty("ValueFieldMapping")]
         public SyncTableField[] ValueFieldMapping{ get; set; }
 
 

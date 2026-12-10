@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTicketsRequest : AbstractModel
+    public class DescribeTicketsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态：0待提交(草稿)，1待审批，2批准，3已执行，4驳回
         /// </summary>
-        [JsonProperty("StatusSet")]
+        [Newtonsoft.Json.JsonProperty("StatusSet")]
         public ulong?[] StatusSet{ get; set; }
 
         /// <summary>
         /// 工单类型：0-运维工单，1-权限工单
         /// </summary>
-        [JsonProperty("TicketType")]
+        [Newtonsoft.Json.JsonProperty("TicketType")]
         public string TicketType{ get; set; }
 
         /// <summary>
         /// 过滤数组
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 资产过滤数组
         /// </summary>
-        [JsonProperty("DeviceFilters")]
+        [Newtonsoft.Json.JsonProperty("DeviceFilters")]
         public Filter[] DeviceFilters{ get; set; }
 
         /// <summary>
         /// 部门id
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 分页偏移位置，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页条目数量，默认20，最大500
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

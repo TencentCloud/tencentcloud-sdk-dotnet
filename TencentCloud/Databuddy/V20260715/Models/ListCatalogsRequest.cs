@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListCatalogsRequest : AbstractModel
+    public class ListCatalogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间唯一id</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>最大结果条数</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
         /// <p>分页token</p>
         /// </summary>
-        [JsonProperty("PageToken")]
+        [Newtonsoft.Json.JsonProperty("PageToken")]
         public string PageToken{ get; set; }
 
         /// <summary>
         /// <p>catalog类型，可填：TABLE、MODEL、VOLUME</p>
         /// </summary>
-        [JsonProperty("Types")]
+        [Newtonsoft.Json.JsonProperty("Types")]
         public string[] Types{ get; set; }
 
         /// <summary>
         /// <p>是否只返回当前工作空间有权限的，false时会额外返回当前用户有权限管理的catalog</p>
         /// </summary>
-        [JsonProperty("CurrentWorkspaceOnly")]
+        [Newtonsoft.Json.JsonProperty("CurrentWorkspaceOnly")]
         public bool? CurrentWorkspaceOnly{ get; set; }
 
         /// <summary>
         /// <p>数据获取选项，可选，控制是否返回权限信息及按权限过滤</p>
         /// </summary>
-        [JsonProperty("FetchOption")]
+        [Newtonsoft.Json.JsonProperty("FetchOption")]
         public FetchOption FetchOption{ get; set; }
 
         /// <summary>
         /// 数据目录来源筛选（融合版新增字段），取值参考 CatalogSourceEnum。空数组或不传→只查tclake；["METALAKE"]→只查tclake；["CONNECTION"]→只查分析版ana_catalog；["METALAKE","CONNECTION"]→合并返回
         /// </summary>
-        [JsonProperty("CatalogSources")]
+        [Newtonsoft.Json.JsonProperty("CatalogSources")]
         public string[] CatalogSources{ get; set; }
 
         /// <summary>
         /// 数据源连接ID，可选。传入后仅返回该数据源下的 catalog/database；不传则不做过滤，返回全部数据。
         /// </summary>
-        [JsonProperty("ConnectionId")]
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
 

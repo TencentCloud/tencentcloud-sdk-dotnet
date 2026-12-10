@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQVirtualHostStatistics : AbstractModel
+    public class RabbitMQVirtualHostStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前vhost的queue数量
         /// </summary>
-        [JsonProperty("CurrentQueues")]
+        [Newtonsoft.Json.JsonProperty("CurrentQueues")]
         public long? CurrentQueues{ get; set; }
 
         /// <summary>
         /// 当前vhost的exchange数量
         /// </summary>
-        [JsonProperty("CurrentExchanges")]
+        [Newtonsoft.Json.JsonProperty("CurrentExchanges")]
         public long? CurrentExchanges{ get; set; }
 
         /// <summary>
         /// 当前vhost的连接数量
         /// </summary>
-        [JsonProperty("CurrentConnections")]
+        [Newtonsoft.Json.JsonProperty("CurrentConnections")]
         public long? CurrentConnections{ get; set; }
 
         /// <summary>
         /// 当前vhost的channel数量
         /// </summary>
-        [JsonProperty("CurrentChannels")]
+        [Newtonsoft.Json.JsonProperty("CurrentChannels")]
         public long? CurrentChannels{ get; set; }
 
         /// <summary>
         /// 当前vhost的用户数量
         /// </summary>
-        [JsonProperty("CurrentUsers")]
+        [Newtonsoft.Json.JsonProperty("CurrentUsers")]
         public long? CurrentUsers{ get; set; }
 
 

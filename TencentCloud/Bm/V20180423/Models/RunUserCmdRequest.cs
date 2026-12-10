@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunUserCmdRequest : AbstractModel
+    public class RunUserCmdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义脚本ID
         /// </summary>
-        [JsonProperty("CmdId")]
+        [Newtonsoft.Json.JsonProperty("CmdId")]
         public string CmdId{ get; set; }
 
         /// <summary>
         /// 执行脚本机器的用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 执行脚本机器的用户名的密码
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 执行脚本的服务器实例
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 执行脚本的参数，必须经过base64编码
         /// </summary>
-        [JsonProperty("CmdParam")]
+        [Newtonsoft.Json.JsonProperty("CmdParam")]
         public string CmdParam{ get; set; }
 
 

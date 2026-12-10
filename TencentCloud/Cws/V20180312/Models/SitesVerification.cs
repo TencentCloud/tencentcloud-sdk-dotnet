@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SitesVerification : AbstractModel
+    public class SitesVerification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 根域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// txt解析域名验证的name。
         /// </summary>
-        [JsonProperty("TxtName")]
+        [Newtonsoft.Json.JsonProperty("TxtName")]
         public string TxtName{ get; set; }
 
         /// <summary>
         /// txt解析域名验证的text。
         /// </summary>
-        [JsonProperty("TxtText")]
+        [Newtonsoft.Json.JsonProperty("TxtText")]
         public string TxtText{ get; set; }
 
         /// <summary>
         /// 验证有效期，在此之前有效。
         /// </summary>
-        [JsonProperty("ValidTo")]
+        [Newtonsoft.Json.JsonProperty("ValidTo")]
         public string ValidTo{ get; set; }
 
         /// <summary>
         /// 验证状态：0-未验证；1-已验证；2-验证失效，待重新验证。
         /// </summary>
-        [JsonProperty("VerifyStatus")]
+        [Newtonsoft.Json.JsonProperty("VerifyStatus")]
         public ulong? VerifyStatus{ get; set; }
 
         /// <summary>
         /// CreatedAt。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// UpdatedAt。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 云用户appid
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// 用于验证站点的url，即访问该url获取验证数据。
         /// </summary>
-        [JsonProperty("VerifyUrl")]
+        [Newtonsoft.Json.JsonProperty("VerifyUrl")]
         public string VerifyUrl{ get; set; }
 
         /// <summary>
         /// 获取验证验证文件的url。
         /// </summary>
-        [JsonProperty("VerifyFileUrl")]
+        [Newtonsoft.Json.JsonProperty("VerifyFileUrl")]
         public string VerifyFileUrl{ get; set; }
 
 

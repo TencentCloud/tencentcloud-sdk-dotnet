@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceVO : AbstractModel
+    public class ServiceVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>里约应用ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PaasID")]
+        [Newtonsoft.Json.JsonProperty("PaasID")]
         [System.Obsolete]
         public string PaasID{ get; set; }
 
@@ -50,28 +48,28 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelIDs")]
+        [Newtonsoft.Json.JsonProperty("LabelIDs")]
         public string[] LabelIDs{ get; set; }
 
         /// <summary>
         /// <p>目录</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CategoryIDs")]
+        [Newtonsoft.Json.JsonProperty("CategoryIDs")]
         public string[] CategoryIDs{ get; set; }
 
         /// <summary>
         /// <p>鉴权方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         [System.Obsolete]
         public string AuthType{ get; set; }
 
@@ -79,7 +77,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>签名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SignType")]
+        [Newtonsoft.Json.JsonProperty("SignType")]
         [System.Obsolete]
         public string SignType{ get; set; }
 
@@ -87,7 +85,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>登录方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LoginTypes")]
+        [Newtonsoft.Json.JsonProperty("LoginTypes")]
         [System.Obsolete]
         public string[] LoginTypes{ get; set; }
 
@@ -95,98 +93,98 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>负载方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetSelect")]
+        [Newtonsoft.Json.JsonProperty("TargetSelect")]
         public string TargetSelect{ get; set; }
 
         /// <summary>
         /// <p>公开路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PubPath")]
+        [Newtonsoft.Json.JsonProperty("PubPath")]
         public string PubPath{ get; set; }
 
         /// <summary>
         /// <p>请求方法</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestMethod")]
+        [Newtonsoft.Json.JsonProperty("RequestMethod")]
         public string RequestMethod{ get; set; }
 
         /// <summary>
         /// <p>目标服务器</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetHosts")]
+        [Newtonsoft.Json.JsonProperty("TargetHosts")]
         public TargetHostDTO[] TargetHosts{ get; set; }
 
         /// <summary>
         /// <p>是否https</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HttpProtocolType")]
+        [Newtonsoft.Json.JsonProperty("HttpProtocolType")]
         public string HttpProtocolType{ get; set; }
 
         /// <summary>
         /// <p>证书检查</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckTargetCertsError")]
+        [Newtonsoft.Json.JsonProperty("CheckTargetCertsError")]
         public bool? CheckTargetCertsError{ get; set; }
 
         /// <summary>
         /// <p>http协议类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HttpProtocolVersion")]
+        [Newtonsoft.Json.JsonProperty("HttpProtocolVersion")]
         public string HttpProtocolVersion{ get; set; }
 
         /// <summary>
         /// <p>版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Versions")]
+        [Newtonsoft.Json.JsonProperty("Versions")]
         public VersionDTO[] Versions{ get; set; }
 
         /// <summary>
         /// <p>目标路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetPath")]
+        [Newtonsoft.Json.JsonProperty("TargetPath")]
         public string TargetPath{ get; set; }
 
         /// <summary>
         /// <p>入参</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestParamsValidatorStatus")]
+        [Newtonsoft.Json.JsonProperty("RequestParamsValidatorStatus")]
         public bool? RequestParamsValidatorStatus{ get; set; }
 
         /// <summary>
         /// <p>入参</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestParamsValidatorJsonInfoT")]
+        [Newtonsoft.Json.JsonProperty("RequestParamsValidatorJsonInfoT")]
         public string RequestParamsValidatorJsonInfoT{ get; set; }
 
         /// <summary>
         /// <p>出参</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseParamsValidatorStatus")]
+        [Newtonsoft.Json.JsonProperty("ResponseParamsValidatorStatus")]
         public bool? ResponseParamsValidatorStatus{ get; set; }
 
         /// <summary>
         /// <p>出参</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResponseParamsValidatorJsonInfoT")]
+        [Newtonsoft.Json.JsonProperty("ResponseParamsValidatorJsonInfoT")]
         public string ResponseParamsValidatorJsonInfoT{ get; set; }
 
         /// <summary>
         /// <p>流量控制</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvokeLimitConfigStatus")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfigStatus")]
         [System.Obsolete]
         public bool? InvokeLimitConfigStatus{ get; set; }
 
@@ -194,7 +192,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>流量控制</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvokeLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfig")]
         [System.Obsolete]
         public InvokeLimitConfigDTO InvokeLimitConfig{ get; set; }
 
@@ -202,35 +200,35 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>健康检查</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckStatus")]
         public bool? HealthCheckStatus{ get; set; }
 
         /// <summary>
         /// <p>健康检查</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public HealthCheckConfigDTO HealthCheckConfig{ get; set; }
 
         /// <summary>
         /// <p>格式转换</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceTypeStatus")]
+        [Newtonsoft.Json.JsonProperty("SourceTypeStatus")]
         public bool? SourceTypeStatus{ get; set; }
 
         /// <summary>
         /// <p>格式转换</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceTypeConfig")]
+        [Newtonsoft.Json.JsonProperty("SourceTypeConfig")]
         public SourceTypeConfigDTO SourceTypeConfig{ get; set; }
 
         /// <summary>
         /// <p>是否开启Token限流</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenLimitStatus")]
+        [Newtonsoft.Json.JsonProperty("TokenLimitStatus")]
         [System.Obsolete]
         public bool? TokenLimitStatus{ get; set; }
 
@@ -238,7 +236,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>Token限流配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("TokenLimitConfig")]
         [System.Obsolete]
         public TokenLimitConfigDTO TokenLimitConfig{ get; set; }
 
@@ -246,7 +244,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>是否开启内容安全</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TmsStatus")]
+        [Newtonsoft.Json.JsonProperty("TmsStatus")]
         [System.Obsolete]
         public bool? TmsStatus{ get; set; }
 
@@ -254,7 +252,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>内容安全配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TmsConfig")]
+        [Newtonsoft.Json.JsonProperty("TmsConfig")]
         [System.Obsolete]
         public TmsConfigDTO TmsConfig{ get; set; }
 
@@ -262,140 +260,140 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>IP白名单</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpWhiteStatus")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteStatus")]
         public bool? IpWhiteStatus{ get; set; }
 
         /// <summary>
         /// <p>IP白名单</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpWhiteList")]
+        [Newtonsoft.Json.JsonProperty("IpWhiteList")]
         public string[] IpWhiteList{ get; set; }
 
         /// <summary>
         /// <p>IP黑名单</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpBlackStatus")]
+        [Newtonsoft.Json.JsonProperty("IpBlackStatus")]
         public bool? IpBlackStatus{ get; set; }
 
         /// <summary>
         /// <p>IP黑名单</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpBlackList")]
+        [Newtonsoft.Json.JsonProperty("IpBlackList")]
         public string[] IpBlackList{ get; set; }
 
         /// <summary>
         /// <p>插件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PluginConfigs")]
+        [Newtonsoft.Json.JsonProperty("PluginConfigs")]
         public PluginConfigDTO[] PluginConfigs{ get; set; }
 
         /// <summary>
         /// <p>服务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>预览地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>app</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("App")]
+        [Newtonsoft.Json.JsonProperty("App")]
         public IDNameVO App{ get; set; }
 
         /// <summary>
         /// <p>目录</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Catalogs")]
+        [Newtonsoft.Json.JsonProperty("Catalogs")]
         public IDNameVO[] Catalogs{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public IDNameVO[] Labels{ get; set; }
 
         /// <summary>
         /// <p>认证方式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Logins")]
+        [Newtonsoft.Json.JsonProperty("Logins")]
         public IDNameVO[] Logins{ get; set; }
 
         /// <summary>
         /// <p>授权数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuthAppNum")]
+        [Newtonsoft.Json.JsonProperty("AuthAppNum")]
         public long? AuthAppNum{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最后修改时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
         /// <summary>
         /// <p>应用ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>用户ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>域名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>是否开启报文记录</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OpenMessageLogStatus")]
+        [Newtonsoft.Json.JsonProperty("OpenMessageLogStatus")]
         public bool? OpenMessageLogStatus{ get; set; }
 
         /// <summary>
         /// <p>订阅页面的当前用户是否订阅了该API</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurrPaasIDSubscriptionID")]
+        [Newtonsoft.Json.JsonProperty("CurrPaasIDSubscriptionID")]
         [System.Obsolete]
         public string CurrPaasIDSubscriptionID{ get; set; }
 
@@ -403,136 +401,136 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>目标服务类型 Restful Database Mock</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetServiceType")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceType")]
         public string TargetServiceType{ get; set; }
 
         /// <summary>
         /// <p>SQL模板</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public SqlTemplate SqlTemplate{ get; set; }
 
         /// <summary>
         /// <p>目标Host类型 0 默认 1 vpc</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetHostType")]
+        [Newtonsoft.Json.JsonProperty("TargetHostType")]
         public long? TargetHostType{ get; set; }
 
         /// <summary>
         /// <p>后端服务类型 0 自定义 原始数据:ip/域名或vpc 1 后端服务 服务组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetServiceHostType")]
+        [Newtonsoft.Json.JsonProperty("TargetServiceHostType")]
         public ulong? TargetServiceHostType{ get; set; }
 
         /// <summary>
         /// <p>后端服务组ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetServerGroupID")]
+        [Newtonsoft.Json.JsonProperty("TargetServerGroupID")]
         public string TargetServerGroupID{ get; set; }
 
         /// <summary>
         /// <p>后端服务组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetServerGroup")]
+        [Newtonsoft.Json.JsonProperty("TargetServerGroup")]
         public TargetServerGroupDTO TargetServerGroup{ get; set; }
 
         /// <summary>
         /// <p>自定义host</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomHttpHost")]
+        [Newtonsoft.Json.JsonProperty("CustomHttpHost")]
         public string CustomHttpHost{ get; set; }
 
         /// <summary>
         /// <p>Http 请求host类型 useRequestHost 保持源请求host targetHost 修正为源站host  customHost 自定义host</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HttpHostType")]
+        [Newtonsoft.Json.JsonProperty("HttpHostType")]
         public string HttpHostType{ get; set; }
 
         /// <summary>
         /// <p>mock响应状态码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MockStatusCode")]
+        [Newtonsoft.Json.JsonProperty("MockStatusCode")]
         public long? MockStatusCode{ get; set; }
 
         /// <summary>
         /// <p>mock响应body</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MockBody")]
+        [Newtonsoft.Json.JsonProperty("MockBody")]
         public string MockBody{ get; set; }
 
         /// <summary>
         /// <p>mock响应头</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MockHeaders")]
+        [Newtonsoft.Json.JsonProperty("MockHeaders")]
         public FieldValueDTO[] MockHeaders{ get; set; }
 
         /// <summary>
         /// <p>路径匹配类型: prefix 前缀匹配(不送默认); absolute 绝对匹配; regex正则匹配;</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PathMatchType")]
+        [Newtonsoft.Json.JsonProperty("PathMatchType")]
         public string PathMatchType{ get; set; }
 
         /// <summary>
         /// <p>自定义匹配条件</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomMatch")]
+        [Newtonsoft.Json.JsonProperty("CustomMatch")]
         public CustomMatch CustomMatch{ get; set; }
 
         /// <summary>
-        /// <p>请求的超时时间</p>
+        /// <p>请求的超时时间，单位：秒</p><p>单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// <p>绑定的mcp server数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("McpServerNum")]
+        [Newtonsoft.Json.JsonProperty("McpServerNum")]
         public long? McpServerNum{ get; set; }
 
         /// <summary>
         /// <p>凭据ID</p>
         /// </summary>
-        [JsonProperty("CredentialID")]
+        [Newtonsoft.Json.JsonProperty("CredentialID")]
         public string CredentialID{ get; set; }
 
         /// <summary>
         /// <p>凭据名称</p>
         /// </summary>
-        [JsonProperty("CredentialName")]
+        [Newtonsoft.Json.JsonProperty("CredentialName")]
         public string CredentialName{ get; set; }
 
         /// <summary>
         /// <p>访问协议</p><p>枚举值：</p><ul><li>http： http</li><li>https： https</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequestProtocolType")]
+        [Newtonsoft.Json.JsonProperty("RequestProtocolType")]
         public string RequestProtocolType{ get; set; }
 
         /// <summary>
         /// <p>安全规则</p>
         /// </summary>
-        [JsonProperty("ServiceSecurityRules")]
+        [Newtonsoft.Json.JsonProperty("ServiceSecurityRules")]
         public BindMcpSecurityRuleDTO[] ServiceSecurityRules{ get; set; }
 
         /// <summary>
         /// <p>安全规则</p>
         /// </summary>
-        [JsonProperty("ServiceSecurityRulesVO")]
+        [Newtonsoft.Json.JsonProperty("ServiceSecurityRulesVO")]
         public McpSecurityRulesVO[] ServiceSecurityRulesVO{ get; set; }
 
 

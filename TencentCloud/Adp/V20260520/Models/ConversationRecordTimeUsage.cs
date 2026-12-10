@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConversationRecordTimeUsage : AbstractModel
+    public class ConversationRecordTimeUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>单次对话总耗时，单位毫秒</p>
         /// </summary>
-        [JsonProperty("Elapsed")]
+        [Newtonsoft.Json.JsonProperty("Elapsed")]
         public string Elapsed{ get; set; }
 
         /// <summary>
         /// <p>首 token 耗时，单位毫秒</p>
         /// </summary>
-        [JsonProperty("FirstTokenCost")]
+        [Newtonsoft.Json.JsonProperty("FirstTokenCost")]
         public string FirstTokenCost{ get; set; }
 
         /// <summary>
         /// <p>模型推理总耗时，单位毫秒</p>
         /// </summary>
-        [JsonProperty("TotalCost")]
+        [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
 
 

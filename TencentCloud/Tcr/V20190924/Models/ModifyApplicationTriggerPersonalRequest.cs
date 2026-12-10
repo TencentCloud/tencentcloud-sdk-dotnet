@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApplicationTriggerPersonalRequest : AbstractModel
+    public class ModifyApplicationTriggerPersonalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 触发器关联的镜像仓库，library/test格式
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 触发器名称，必填参数
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// 触发方式，"all"全部触发，"taglist"指定tag触发，"regex"正则触发
         /// </summary>
-        [JsonProperty("InvokeMethod")]
+        [Newtonsoft.Json.JsonProperty("InvokeMethod")]
         public string InvokeMethod{ get; set; }
 
         /// <summary>
         /// 触发方式对应的表达式
         /// </summary>
-        [JsonProperty("InvokeExpr")]
+        [Newtonsoft.Json.JsonProperty("InvokeExpr")]
         public string InvokeExpr{ get; set; }
 
         /// <summary>
         /// 应用所在TKE集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 应用所在TKE集群命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 应用所在TKE集群工作负载类型,支持Deployment、StatefulSet、DaemonSet、CronJob、Job。
         /// </summary>
-        [JsonProperty("WorkloadType")]
+        [Newtonsoft.Json.JsonProperty("WorkloadType")]
         public string WorkloadType{ get; set; }
 
         /// <summary>
         /// 应用所在TKE集群工作负载名称
         /// </summary>
-        [JsonProperty("WorkloadName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadName")]
         public string WorkloadName{ get; set; }
 
         /// <summary>
         /// 应用所在TKE集群工作负载下容器名称
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// 应用所在TKE集群地域数字ID，如1（广州）、16（成都）
         /// </summary>
-        [JsonProperty("ClusterRegion")]
+        [Newtonsoft.Json.JsonProperty("ClusterRegion")]
         public long? ClusterRegion{ get; set; }
 
         /// <summary>
         /// 新触发器名称
         /// </summary>
-        [JsonProperty("NewTriggerName")]
+        [Newtonsoft.Json.JsonProperty("NewTriggerName")]
         public string NewTriggerName{ get; set; }
 
 

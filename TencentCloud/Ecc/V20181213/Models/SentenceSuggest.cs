@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ecc.V20181213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentenceSuggest : AbstractModel
+    public class SentenceSuggest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 错误类型
         /// </summary>
-        [JsonProperty("ErrorType")]
+        [Newtonsoft.Json.JsonProperty("ErrorType")]
         public string ErrorType{ get; set; }
 
         /// <summary>
         /// 原始单词
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
         /// 替换成 的单词
         /// </summary>
-        [JsonProperty("Replace")]
+        [Newtonsoft.Json.JsonProperty("Replace")]
         public string Replace{ get; set; }
 
         /// <summary>
         /// 提示信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 维度单词位置，在句子的第几个到第几个单词之间
         /// </summary>
-        [JsonProperty("ErrorPosition")]
+        [Newtonsoft.Json.JsonProperty("ErrorPosition")]
         public long?[] ErrorPosition{ get; set; }
 
         /// <summary>
         /// 维度单词坐标，错误单词在图片中的坐标，只有传图片时正常返回，传文字时返回[ ]
         /// </summary>
-        [JsonProperty("ErrorCoordinates")]
+        [Newtonsoft.Json.JsonProperty("ErrorCoordinates")]
         public ErrorCoordinate[] ErrorCoordinates{ get; set; }
 
 

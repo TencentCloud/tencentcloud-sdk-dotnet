@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyDiskBackupRequest : AbstractModel
+    public class ApplyDiskBackupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘备份点ID，可以通过[DescribeDiskBackups](/document/product/362/80278)接口查询。
         /// </summary>
-        [JsonProperty("DiskBackupId")]
+        [Newtonsoft.Json.JsonProperty("DiskBackupId")]
         public string DiskBackupId{ get; set; }
 
         /// <summary>
         /// 云硬盘备份点原云硬盘ID，可以通过[DescribeDisks](/document/product/362/16315)接口查。
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// 回滚云硬盘备份点前是否自动关机，默认为FALSE，表示不自动关机
         /// </summary>
-        [JsonProperty("AutoStopInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStopInstance")]
         public bool? AutoStopInstance{ get; set; }
 
         /// <summary>
         /// 回滚云硬盘备份点完成后是否自动开机，默认为FALSE，表示不自动开机; AutoStartInstance参数需要在AutoStopInstance为true时才能为true。
         /// </summary>
-        [JsonProperty("AutoStartInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStartInstance")]
         public bool? AutoStartInstance{ get; set; }
 
 

@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyApiSecSensitiveRuleRequest : AbstractModel
+    public class ModifyApiSecSensitiveRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>1表示开，0表示关，3表示删除</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>规则名称</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>rulename列表，批量操作的时候填改值</p>
         /// </summary>
-        [JsonProperty("RuleNameList")]
+        [Newtonsoft.Json.JsonProperty("RuleNameList")]
         public string[] RuleNameList{ get; set; }
 
         /// <summary>
         /// <p>客户自定义配置</p>
         /// </summary>
-        [JsonProperty("CustomRule")]
+        [Newtonsoft.Json.JsonProperty("CustomRule")]
         public ApiSecCustomSensitiveRule CustomRule{ get; set; }
 
         /// <summary>
         /// <p>批量操作的时候的api提取规则</p>
         /// </summary>
-        [JsonProperty("ApiExtractRuleName")]
+        [Newtonsoft.Json.JsonProperty("ApiExtractRuleName")]
         public string[] ApiExtractRuleName{ get; set; }
 
         /// <summary>
         /// <p>api提取规则内容</p>
         /// </summary>
-        [JsonProperty("CustomApiExtractRule")]
+        [Newtonsoft.Json.JsonProperty("CustomApiExtractRule")]
         public ApiSecExtractRule CustomApiExtractRule{ get; set; }
 
         /// <summary>
         /// <p>匹配操作时候的api鉴权规则</p>
         /// </summary>
-        [JsonProperty("ApiSecPrivilegeRuleName")]
+        [Newtonsoft.Json.JsonProperty("ApiSecPrivilegeRuleName")]
         public string[] ApiSecPrivilegeRuleName{ get; set; }
 
         /// <summary>
         /// <p>自定义api鉴权规则</p>
         /// </summary>
-        [JsonProperty("ApiSecPrivilegeRule")]
+        [Newtonsoft.Json.JsonProperty("ApiSecPrivilegeRule")]
         public ApiSecPrivilegeRule ApiSecPrivilegeRule{ get; set; }
 
         /// <summary>
         /// <p>批量操作的时候的自定义场景列表</p>
         /// </summary>
-        [JsonProperty("ApiSecSceneRuleNameList")]
+        [Newtonsoft.Json.JsonProperty("ApiSecSceneRuleNameList")]
         public string[] ApiSecSceneRuleNameList{ get; set; }
 
         /// <summary>
         /// <p>单条自定义api场景规则</p>
         /// </summary>
-        [JsonProperty("ApiSecSceneRule")]
+        [Newtonsoft.Json.JsonProperty("ApiSecSceneRule")]
         public ApiSecSceneRule ApiSecSceneRule{ get; set; }
 
         /// <summary>
         /// <p>批量操作的时候的自定义事件规则列表</p>
         /// </summary>
-        [JsonProperty("ApiSecCustomEventRuleNameList")]
+        [Newtonsoft.Json.JsonProperty("ApiSecCustomEventRuleNameList")]
         public string[] ApiSecCustomEventRuleNameList{ get; set; }
 
         /// <summary>
         /// <p>自定义事件规则</p>
         /// </summary>
-        [JsonProperty("ApiSecCustomEventRuleRule")]
+        [Newtonsoft.Json.JsonProperty("ApiSecCustomEventRuleRule")]
         public ApiSecCustomEventRule ApiSecCustomEventRuleRule{ get; set; }
 
         /// <summary>
         /// <p>批量操作的时候的无效api排除规则</p>
         /// </summary>
-        [JsonProperty("ApiExcludeRuleName")]
+        [Newtonsoft.Json.JsonProperty("ApiExcludeRuleName")]
         public string[] ApiExcludeRuleName{ get; set; }
 
         /// <summary>
         /// <p>无效api排除规则</p>
         /// </summary>
-        [JsonProperty("CustomApiExcludeRule")]
+        [Newtonsoft.Json.JsonProperty("CustomApiExcludeRule")]
         public ApiSecExcludeRule CustomApiExcludeRule{ get; set; }
 
         /// <summary>
         /// <p>批量操作时的敏感数据加白规则名称列表</p>
         /// </summary>
-        [JsonProperty("ApiSecSensitiveWhiteRuleNameList")]
+        [Newtonsoft.Json.JsonProperty("ApiSecSensitiveWhiteRuleNameList")]
         public string[] ApiSecSensitiveWhiteRuleNameList{ get; set; }
 
         /// <summary>
         /// <p>敏感数据加白规则</p>
         /// </summary>
-        [JsonProperty("ApiSecSensitiveWhiteRuleRule")]
+        [Newtonsoft.Json.JsonProperty("ApiSecSensitiveWhiteRuleRule")]
         public ApiSecSensitiveWhiteRule ApiSecSensitiveWhiteRuleRule{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DubbingEmbedSubtitleConfig : AbstractModel
+    public class DubbingEmbedSubtitleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>压制字幕id。</p>
         /// </summary>
-        [JsonProperty("SubtitleEmbedId")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEmbedId")]
         public long? SubtitleEmbedId{ get; set; }
 
         /// <summary>
         /// <p>沿用原字幕位置。</p><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("UseOriginalPos")]
+        [Newtonsoft.Json.JsonProperty("UseOriginalPos")]
         public long? UseOriginalPos{ get; set; }
 
         /// <summary>
         /// <p>沿用原字幕字号。</p><p>默认值：1</p>
         /// </summary>
-        [JsonProperty("UseOriginalSize")]
+        [Newtonsoft.Json.JsonProperty("UseOriginalSize")]
         public long? UseOriginalSize{ get; set; }
 
 

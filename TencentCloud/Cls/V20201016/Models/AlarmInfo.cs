@@ -17,156 +17,154 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmInfo : AbstractModel
+    public class AlarmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警策略名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>监控对象列表。</p>
         /// </summary>
-        [JsonProperty("AlarmTargets")]
+        [Newtonsoft.Json.JsonProperty("AlarmTargets")]
         public AlarmTargetInfo[] AlarmTargets{ get; set; }
 
         /// <summary>
         /// <p>监控任务运行时间点。</p>
         /// </summary>
-        [JsonProperty("MonitorTime")]
+        [Newtonsoft.Json.JsonProperty("MonitorTime")]
         public MonitorTime MonitorTime{ get; set; }
 
         /// <summary>
         /// <p>是否触发告警的单触发条件。与MultiConditions参数互斥。</p>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public string Condition{ get; set; }
 
         /// <summary>
         /// <p>持续周期。持续满足触发条件TriggerCount个周期后，再进行告警；最小值为1，最大值为10。</p>
         /// </summary>
-        [JsonProperty("TriggerCount")]
+        [Newtonsoft.Json.JsonProperty("TriggerCount")]
         public long? TriggerCount{ get; set; }
 
         /// <summary>
         /// <p>告警重复的周期。单位是min。取值范围是0~1440。</p>
         /// </summary>
-        [JsonProperty("AlarmPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmPeriod")]
         public long? AlarmPeriod{ get; set; }
 
         /// <summary>
         /// <p>关联的告警通知渠道组列表。-通过<a href="https://cloud.tencent.com/document/product/614/56462">获取通知渠道组列表</a>获取关联的告警通知渠道组列表，和MonitorNotice互斥</p>
         /// </summary>
-        [JsonProperty("AlarmNoticeIds")]
+        [Newtonsoft.Json.JsonProperty("AlarmNoticeIds")]
         public string[] AlarmNoticeIds{ get; set; }
 
         /// <summary>
         /// <p>开启状态。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// <p>告警策略ID。</p>
         /// </summary>
-        [JsonProperty("AlarmId")]
+        [Newtonsoft.Json.JsonProperty("AlarmId")]
         public string AlarmId{ get; set; }
 
         /// <summary>
         /// <p>创建时间。格式： YYYY-MM-DD HH:MM:SS</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最近更新时间。格式： YYYY-MM-DD HH:MM:SS</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>自定义通知模板</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MessageTemplate")]
+        [Newtonsoft.Json.JsonProperty("MessageTemplate")]
         public string MessageTemplate{ get; set; }
 
         /// <summary>
         /// <p>自定义回调模板</p>
         /// </summary>
-        [JsonProperty("CallBack")]
+        [Newtonsoft.Json.JsonProperty("CallBack")]
         public CallBackInfo CallBack{ get; set; }
 
         /// <summary>
         /// <p>多维分析设置</p>
         /// </summary>
-        [JsonProperty("Analysis")]
+        [Newtonsoft.Json.JsonProperty("Analysis")]
         public AnalysisDimensional[] Analysis{ get; set; }
 
         /// <summary>
         /// <p>分组触发状态。true：开启，false：关闭（默认）</p>
         /// </summary>
-        [JsonProperty("GroupTriggerStatus")]
+        [Newtonsoft.Json.JsonProperty("GroupTriggerStatus")]
         public bool? GroupTriggerStatus{ get; set; }
 
         /// <summary>
         /// <p>分组触发条件。</p>
         /// </summary>
-        [JsonProperty("GroupTriggerCondition")]
+        [Newtonsoft.Json.JsonProperty("GroupTriggerCondition")]
         public string[] GroupTriggerCondition{ get; set; }
 
         /// <summary>
         /// <p>告警策略绑定的标签信息。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>监控对象类型。0:执行语句共用监控对象;1:每个执行语句单独选择监控对象。</p>
         /// </summary>
-        [JsonProperty("MonitorObjectType")]
+        [Newtonsoft.Json.JsonProperty("MonitorObjectType")]
         public ulong? MonitorObjectType{ get; set; }
 
         /// <summary>
         /// <p>告警级别。0:警告(Warn);1:提醒(Info);2:紧急 (Critical)。</p>
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// <p>告警附加分类字段。</p>
         /// </summary>
-        [JsonProperty("Classifications")]
+        [Newtonsoft.Json.JsonProperty("Classifications")]
         public AlarmClassification[] Classifications{ get; set; }
 
         /// <summary>
         /// <p>多触发条件。与<br>Condition互斥。</p>
         /// </summary>
-        [JsonProperty("MultiConditions")]
+        [Newtonsoft.Json.JsonProperty("MultiConditions")]
         public MultiCondition[] MultiConditions{ get; set; }
 
         /// <summary>
         /// <p>腾讯云可观测平台通知渠道相关信息，和AlarmNoticeIds互斥</p>
         /// </summary>
-        [JsonProperty("MonitorNotice")]
+        [Newtonsoft.Json.JsonProperty("MonitorNotice")]
         public MonitorNotice MonitorNotice{ get; set; }
 
         /// <summary>
         /// <p>AI分析内容</p>
         /// </summary>
-        [JsonProperty("AIAnalysis")]
+        [Newtonsoft.Json.JsonProperty("AIAnalysis")]
         public AIAnalysis AIAnalysis{ get; set; }
 
         /// <summary>
         /// <p>最后修改人的uin信息</p>
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public ulong? SubUin{ get; set; }
 
 

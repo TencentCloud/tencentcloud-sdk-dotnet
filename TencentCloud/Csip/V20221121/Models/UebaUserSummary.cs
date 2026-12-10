@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UebaUserSummary : AbstractModel
+    public class UebaUserSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全部用户数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllUserCount")]
+        [Newtonsoft.Json.JsonProperty("AllUserCount")]
         public ulong? AllUserCount{ get; set; }
 
         /// <summary>
         /// 异常用户数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AbnormalUserCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalUserCount")]
         public ulong? AbnormalUserCount{ get; set; }
 
         /// <summary>
         /// 云账号用户数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserCount")]
+        [Newtonsoft.Json.JsonProperty("UserCount")]
         public ulong? UserCount{ get; set; }
 
         /// <summary>
         /// 子用户数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubUserCount")]
+        [Newtonsoft.Json.JsonProperty("SubUserCount")]
         public ulong? SubUserCount{ get; set; }
 
         /// <summary>
         /// 自定义用户数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomUserCount")]
+        [Newtonsoft.Json.JsonProperty("CustomUserCount")]
         public ulong? CustomUserCount{ get; set; }
 
         /// <summary>
         /// 自定义用户求和组成元素
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Element")]
+        [Newtonsoft.Json.JsonProperty("Element")]
         public UebaUserSummaryElement[] Element{ get; set; }
 
 

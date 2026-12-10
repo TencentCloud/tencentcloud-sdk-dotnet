@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIndex : AbstractModel
+    public class CreateIndex : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引名称
         /// </summary>
-        [JsonProperty("IndexName")]
+        [Newtonsoft.Json.JsonProperty("IndexName")]
         public string IndexName{ get; set; }
 
         /// <summary>
         /// 索引结构
         /// </summary>
-        [JsonProperty("MgoKeySchema")]
+        [Newtonsoft.Json.JsonProperty("MgoKeySchema")]
         public MgoKeySchema MgoKeySchema{ get; set; }
 
 

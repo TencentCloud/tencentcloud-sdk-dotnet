@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BotIdStat : AbstractModel
+    public class BotIdStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模式：观察/拦截/自定义
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// 规则总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 配置观察的规则数
         /// </summary>
-        [JsonProperty("MonitorCount")]
+        [Newtonsoft.Json.JsonProperty("MonitorCount")]
         public long? MonitorCount{ get; set; }
 
         /// <summary>
         /// 配置拦截的规则数
         /// </summary>
-        [JsonProperty("InterceptCount")]
+        [Newtonsoft.Json.JsonProperty("InterceptCount")]
         public long? InterceptCount{ get; set; }
 
         /// <summary>
         /// 配置重定向的规则数
         /// </summary>
-        [JsonProperty("RedirectCount")]
+        [Newtonsoft.Json.JsonProperty("RedirectCount")]
         public long? RedirectCount{ get; set; }
 
         /// <summary>
         /// 配置人机识别的规则数
         /// </summary>
-        [JsonProperty("CaptchaCount")]
+        [Newtonsoft.Json.JsonProperty("CaptchaCount")]
         public long? CaptchaCount{ get; set; }
 
         /// <summary>
         /// 全局防护等级
         /// </summary>
-        [JsonProperty("ProtectLevel")]
+        [Newtonsoft.Json.JsonProperty("ProtectLevel")]
         public string ProtectLevel{ get; set; }
 
         /// <summary>
         /// 全局重定向路径
         /// </summary>
-        [JsonProperty("GlobalRedirect")]
+        [Newtonsoft.Json.JsonProperty("GlobalRedirect")]
         public string GlobalRedirect{ get; set; }
 
         /// <summary>
         /// JS挑战的数目
         /// </summary>
-        [JsonProperty("JsChallengeCount")]
+        [Newtonsoft.Json.JsonProperty("JsChallengeCount")]
         public long? JsChallengeCount{ get; set; }
 
 

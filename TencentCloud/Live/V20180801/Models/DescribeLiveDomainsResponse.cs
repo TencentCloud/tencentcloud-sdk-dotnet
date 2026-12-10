@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainsResponse : AbstractModel
+    public class DescribeLiveDomainsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总记录数。
         /// </summary>
-        [JsonProperty("AllCount")]
+        [Newtonsoft.Json.JsonProperty("AllCount")]
         public ulong? AllCount{ get; set; }
 
         /// <summary>
         /// 域名详细信息列表。
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public DomainInfo[] DomainList{ get; set; }
 
         /// <summary>
         /// 可继续添加域名数量。
         /// </summary>
-        [JsonProperty("CreateLimitCount")]
+        [Newtonsoft.Json.JsonProperty("CreateLimitCount")]
         public long? CreateLimitCount{ get; set; }
 
         /// <summary>
         /// 启用的播放域名加速区域统计，数组元素分别为：中国大陆（境内），全球地区，国际/港澳台（境外）域名数量。
         /// </summary>
-        [JsonProperty("PlayTypeCount")]
+        [Newtonsoft.Json.JsonProperty("PlayTypeCount")]
         public long?[] PlayTypeCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

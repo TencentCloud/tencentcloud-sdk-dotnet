@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DropCls : AbstractModel
+    public class DropCls : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否投递到cls
         /// </summary>
-        [JsonProperty("DropInvalidMessageToCls")]
+        [Newtonsoft.Json.JsonProperty("DropInvalidMessageToCls")]
         public bool? DropInvalidMessageToCls{ get; set; }
 
         /// <summary>
         /// 投递cls的地域
         /// </summary>
-        [JsonProperty("DropClsRegion")]
+        [Newtonsoft.Json.JsonProperty("DropClsRegion")]
         public string DropClsRegion{ get; set; }
 
         /// <summary>
         /// 投递cls的账号
         /// </summary>
-        [JsonProperty("DropClsOwneruin")]
+        [Newtonsoft.Json.JsonProperty("DropClsOwneruin")]
         public string DropClsOwneruin{ get; set; }
 
         /// <summary>
         /// 投递cls的主题
         /// </summary>
-        [JsonProperty("DropClsTopicId")]
+        [Newtonsoft.Json.JsonProperty("DropClsTopicId")]
         public string DropClsTopicId{ get; set; }
 
         /// <summary>
         /// 投递cls的日志集id
         /// </summary>
-        [JsonProperty("DropClsLogSet")]
+        [Newtonsoft.Json.JsonProperty("DropClsLogSet")]
         public string DropClsLogSet{ get; set; }
 
 

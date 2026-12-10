@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RewriteTarget : AbstractModel
+    public class RewriteTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重定向目标的监听器ID，该字段仅配置了重定向时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetListenerId")]
+        [Newtonsoft.Json.JsonProperty("TargetListenerId")]
         public string TargetListenerId{ get; set; }
 
         /// <summary>
         /// 重定向目标的转发规则ID，该字段仅配置了重定向时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetLocationId")]
+        [Newtonsoft.Json.JsonProperty("TargetLocationId")]
         public string TargetLocationId{ get; set; }
 
         /// <summary>
         /// 重定向状态码
         /// </summary>
-        [JsonProperty("RewriteCode")]
+        [Newtonsoft.Json.JsonProperty("RewriteCode")]
         public long? RewriteCode{ get; set; }
 
         /// <summary>
         /// 重定向是否携带匹配的url
         /// </summary>
-        [JsonProperty("TakeUrl")]
+        [Newtonsoft.Json.JsonProperty("TakeUrl")]
         public bool? TakeUrl{ get; set; }
 
         /// <summary>
         /// 重定向类型，Manual: 手动重定向，Auto:  自动重定向
         /// </summary>
-        [JsonProperty("RewriteType")]
+        [Newtonsoft.Json.JsonProperty("RewriteType")]
         public string RewriteType{ get; set; }
 
 

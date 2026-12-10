@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordFileData : AbstractModel
+    public class DescribeRecordFileData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 提示类型，0:时间段内无归档录像，1:时间段内有归档录像
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public long? Tips{ get; set; }
 
         /// <summary>
         /// 存在为数组格式，不存在字段内容为空
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public RecordTimeLine[] List{ get; set; }
 
 

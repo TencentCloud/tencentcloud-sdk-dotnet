@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeployGroupListRequest : AbstractModel
+    public class DescribeDeployGroupListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 置放群组 ID。
         /// </summary>
-        [JsonProperty("DeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupId")]
         public string DeployGroupId{ get; set; }
 
         /// <summary>
         /// 置放群组名称。
         /// </summary>
-        [JsonProperty("DeployGroupName")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupName")]
         public string DeployGroupName{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

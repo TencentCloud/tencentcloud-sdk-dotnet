@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainSets : AbstractModel
+    public class DomainSets : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务下的自定义域名数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 自定义服务域名列表。
         /// </summary>
-        [JsonProperty("DomainSet")]
+        [Newtonsoft.Json.JsonProperty("DomainSet")]
         public DomainSetList[] DomainSet{ get; set; }
 
 

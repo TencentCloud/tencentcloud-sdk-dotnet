@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignIpv6SubnetCidrBlockRequest : AbstractModel
+    public class AssignIpv6SubnetCidrBlockRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网所在私有网络`ID`。形如：`vpc-f49l6u0z`。	
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 分配 `IPv6` 子网段列表。
         /// </summary>
-        [JsonProperty("Ipv6SubnetCidrBlocks")]
+        [Newtonsoft.Json.JsonProperty("Ipv6SubnetCidrBlocks")]
         public Ipv6SubnetCidrBlock[] Ipv6SubnetCidrBlocks{ get; set; }
 
         /// <summary>
         /// ECM地域。
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCloudNativeAPIGatewayServiceRateLimitRequest : AbstractModel
+    public class ModifyCloudNativeAPIGatewayServiceRateLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 服务名称，或服务ID
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 限流配置
         /// </summary>
-        [JsonProperty("LimitDetail")]
+        [Newtonsoft.Json.JsonProperty("LimitDetail")]
         public CloudNativeAPIGatewayRateLimitDetail LimitDetail{ get; set; }
 
 

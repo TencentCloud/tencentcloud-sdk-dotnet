@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mongodb.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MongodbShardInfo : AbstractModel
+    public class MongodbShardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分片已使用容量
         /// </summary>
-        [JsonProperty("UsedVolume")]
+        [Newtonsoft.Json.JsonProperty("UsedVolume")]
         public float? UsedVolume{ get; set; }
 
         /// <summary>
         /// 分片ID
         /// </summary>
-        [JsonProperty("ReplicaSetId")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetId")]
         public string ReplicaSetId{ get; set; }
 
         /// <summary>
         /// 分片名
         /// </summary>
-        [JsonProperty("ReplicaSetName")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetName")]
         public string ReplicaSetName{ get; set; }
 
         /// <summary>
         /// 分片内存规格，单位为MB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public ulong? Memory{ get; set; }
 
         /// <summary>
         /// 分片磁盘规格，单位为MB
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
         /// <summary>
         /// 分片Oplog大小，单位为MB
         /// </summary>
-        [JsonProperty("OplogSize")]
+        [Newtonsoft.Json.JsonProperty("OplogSize")]
         public ulong? OplogSize{ get; set; }
 
         /// <summary>
         /// 分片从节点数
         /// </summary>
-        [JsonProperty("SecondaryNum")]
+        [Newtonsoft.Json.JsonProperty("SecondaryNum")]
         public ulong? SecondaryNum{ get; set; }
 
         /// <summary>
         /// 分片物理ID
         /// </summary>
-        [JsonProperty("RealReplicaSetId")]
+        [Newtonsoft.Json.JsonProperty("RealReplicaSetId")]
         public string RealReplicaSetId{ get; set; }
 
 

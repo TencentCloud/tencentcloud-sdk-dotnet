@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRiskSyscallEventsRequest : AbstractModel
+    public class DeleteRiskSyscallEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件ids
         /// </summary>
-        [JsonProperty("EventIdSet")]
+        [Newtonsoft.Json.JsonProperty("EventIdSet")]
         public string[] EventIdSet{ get; set; }
 
 

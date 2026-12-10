@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskImportInfo : AbstractModel
+    public class TaskImportInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否导入编排空间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsImport")]
+        [Newtonsoft.Json.JsonProperty("IsImport")]
         public bool? IsImport{ get; set; }
 
         /// <summary>
         /// 是否新建工作流
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsNewWorkFlow")]
+        [Newtonsoft.Json.JsonProperty("IsNewWorkFlow")]
         public bool? IsNewWorkFlow{ get; set; }
 
         /// <summary>
         /// 工作流所属目录id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkFlowFolderId")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowFolderId")]
         public string WorkFlowFolderId{ get; set; }
 
         /// <summary>
         /// 工作流所属目录名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkFlowFolderName")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowFolderName")]
         public string WorkFlowFolderName{ get; set; }
 
         /// <summary>
         /// 工作流id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkFlowId")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowId")]
         public string WorkFlowId{ get; set; }
 
         /// <summary>
         /// 工作流名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkFlowName")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowName")]
         public string WorkFlowName{ get; set; }
 
         /// <summary>
         /// 重名任务处理策略, 0:跳过,不导入; 1: 重命名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskNameExistMode")]
+        [Newtonsoft.Json.JsonProperty("TaskNameExistMode")]
         public ulong? TaskNameExistMode{ get; set; }
 
         /// <summary>
         /// 工作流所属目录路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkFlowFolderPath")]
+        [Newtonsoft.Json.JsonProperty("WorkFlowFolderPath")]
         public string WorkFlowFolderPath{ get; set; }
 
 

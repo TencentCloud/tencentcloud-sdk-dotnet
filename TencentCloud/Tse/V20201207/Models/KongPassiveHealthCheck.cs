@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongPassiveHealthCheck : AbstractModel
+    public class KongPassiveHealthCheck : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后端target协议类型，被动健康检查支持http和tcp，主动健康检查支持http
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

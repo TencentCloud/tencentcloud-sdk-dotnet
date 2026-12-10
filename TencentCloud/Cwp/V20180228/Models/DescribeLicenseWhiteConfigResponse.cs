@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLicenseWhiteConfigResponse : AbstractModel
+    public class DescribeLicenseWhiteConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>旗舰版 配置信息</p>
         /// </summary>
-        [JsonProperty("FlagShip")]
+        [Newtonsoft.Json.JsonProperty("FlagShip")]
         public VersionWhiteConfig FlagShip{ get; set; }
 
         /// <summary>
         /// <p>专业版 配置信息</p>
         /// </summary>
-        [JsonProperty("Professional")]
+        [Newtonsoft.Json.JsonProperty("Professional")]
         public VersionWhiteConfig Professional{ get; set; }
 
         /// <summary>
         /// <p>轻量版 配置信息</p>
         /// </summary>
-        [JsonProperty("PrattWhitney")]
+        [Newtonsoft.Json.JsonProperty("PrattWhitney")]
         public VersionWhiteConfig PrattWhitney{ get; set; }
 
         /// <summary>
         /// <p>重保授权包 配置信息</p>
         /// </summary>
-        [JsonProperty("RASP")]
+        [Newtonsoft.Json.JsonProperty("RASP")]
         public VersionWhiteConfig RASP{ get; set; }
 
         /// <summary>
         /// <p>日志分析配置信息</p>
         /// </summary>
-        [JsonProperty("LOG")]
+        [Newtonsoft.Json.JsonProperty("LOG")]
         public VersionWhiteConfig LOG{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRecordInfoRequest : AbstractModel
+    public class ModifyRecordInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>进行中的任务taskid（StartRecord接口返回）。</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// <p>录制类型：1代表单流 2代表混流 3代表单流和混流。</p>
         /// </summary>
-        [JsonProperty("RecordMode")]
+        [Newtonsoft.Json.JsonProperty("RecordMode")]
         public ulong? RecordMode{ get; set; }
 
         /// <summary>
         /// <p>应用ID。</p>
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// <p>指定订阅流白名单或者黑名单。</p>
         /// </summary>
-        [JsonProperty("SubscribeRecordUserIds")]
+        [Newtonsoft.Json.JsonProperty("SubscribeRecordUserIds")]
         public SubscribeRecordUserIds SubscribeRecordUserIds{ get; set; }
 
 

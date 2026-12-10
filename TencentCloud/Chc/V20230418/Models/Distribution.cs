@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Distribution : AbstractModel
+    public class Distribution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机架编号
         /// </summary>
-        [JsonProperty("RackNumber")]
+        [Newtonsoft.Json.JsonProperty("RackNumber")]
         public string RackNumber{ get; set; }
 
         /// <summary>
         /// 机架的用量分布
         /// </summary>
-        [JsonProperty("RackUsageSet")]
+        [Newtonsoft.Json.JsonProperty("RackUsageSet")]
         public RackUsage[] RackUsageSet{ get; set; }
 
 

@@ -17,172 +17,170 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableColumn : AbstractModel
+    public class TableColumn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 列的别名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
         /// <summary>
         /// 列的类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// 段类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldType")]
+        [Newtonsoft.Json.JsonProperty("FieldType")]
         public string FieldType{ get; set; }
 
         /// <summary>
         /// 备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public string Mark{ get; set; }
 
         /// <summary>
         /// excel名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExcelName")]
+        [Newtonsoft.Json.JsonProperty("ExcelName")]
         public string ExcelName{ get; set; }
 
         /// <summary>
         /// 关联的字典表Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DictId")]
+        [Newtonsoft.Json.JsonProperty("DictId")]
         public long? DictId{ get; set; }
 
         /// <summary>
         /// 关联的字典表表名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DictName")]
+        [Newtonsoft.Json.JsonProperty("DictName")]
         public string DictName{ get; set; }
 
         /// <summary>
         /// 多表关联新增字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableNodeId")]
+        [Newtonsoft.Json.JsonProperty("TableNodeId")]
         public string TableNodeId{ get; set; }
 
         /// <summary>
         /// 字段所属的表名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 用户设置的带格式的目标复杂格式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldComplexType")]
+        [Newtonsoft.Json.JsonProperty("FieldComplexType")]
         public string FieldComplexType{ get; set; }
 
         /// <summary>
         /// 格式规则
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FormatRule")]
+        [Newtonsoft.Json.JsonProperty("FormatRule")]
         public string FormatRule{ get; set; }
 
         /// <summary>
         /// 数据字段是否过滤空值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsFilter")]
+        [Newtonsoft.Json.JsonProperty("IsFilter")]
         public bool? IsFilter{ get; set; }
 
         /// <summary>
         /// 计算字段类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalcType")]
+        [Newtonsoft.Json.JsonProperty("CalcType")]
         public string CalcType{ get; set; }
 
         /// <summary>
         /// 计算字段的公式内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalcFormula")]
+        [Newtonsoft.Json.JsonProperty("CalcFormula")]
         public string CalcFormula{ get; set; }
 
         /// <summary>
         /// 计算字段的中文公式内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CalcDesc")]
+        [Newtonsoft.Json.JsonProperty("CalcDesc")]
         public string CalcDesc{ get; set; }
 
         /// <summary>
         /// Api数据源json路径名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JsonPathName")]
+        [Newtonsoft.Json.JsonProperty("JsonPathName")]
         public string JsonPathName{ get; set; }
 
         /// <summary>
         /// 地理类型标识
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public string Granularity{ get; set; }
 
         /// <summary>
         /// 自定义地图Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GeoJsonId")]
+        [Newtonsoft.Json.JsonProperty("GeoJsonId")]
         public ulong? GeoJsonId{ get; set; }
 
         /// <summary>
         /// 空值展示样式配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EmptyValueConfig")]
+        [Newtonsoft.Json.JsonProperty("EmptyValueConfig")]
         public EmptyValueConfig EmptyValueConfig{ get; set; }
 
         /// <summary>
         /// 原列名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DbFieldName")]
+        [Newtonsoft.Json.JsonProperty("DbFieldName")]
         public string DbFieldName{ get; set; }
 
         /// <summary>
         /// 是否是复制字段操作
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsCopyOperation")]
+        [Newtonsoft.Json.JsonProperty("IsCopyOperation")]
         public bool? IsCopyOperation{ get; set; }
 
         /// <summary>
         /// 是否从普通字段复制
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsCopyFromNormal")]
+        [Newtonsoft.Json.JsonProperty("IsCopyFromNormal")]
         public bool? IsCopyFromNormal{ get; set; }
 
 

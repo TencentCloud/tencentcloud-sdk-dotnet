@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRaspRulesRequest : AbstractModel
+    public class DeleteRaspRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的规则ID数组 (最大100条)
         /// </summary>
-        [JsonProperty("IDs")]
+        [Newtonsoft.Json.JsonProperty("IDs")]
         public ulong?[] IDs{ get; set; }
 
 

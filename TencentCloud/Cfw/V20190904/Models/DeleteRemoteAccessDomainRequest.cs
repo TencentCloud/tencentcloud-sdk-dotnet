@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRemoteAccessDomainRequest : AbstractModel
+    public class DeleteRemoteAccessDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名列表
         /// </summary>
-        [JsonProperty("AccessDomainList")]
+        [Newtonsoft.Json.JsonProperty("AccessDomainList")]
         public string[] AccessDomainList{ get; set; }
 
 

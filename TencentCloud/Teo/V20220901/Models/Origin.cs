@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Origin : AbstractModel
+    public class Origin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主源站列表。
         /// </summary>
-        [JsonProperty("Origins")]
+        [Newtonsoft.Json.JsonProperty("Origins")]
         public string[] Origins{ get; set; }
 
         /// <summary>
         /// 备源站列表。
         /// </summary>
-        [JsonProperty("BackupOrigins")]
+        [Newtonsoft.Json.JsonProperty("BackupOrigins")]
         public string[] BackupOrigins{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>follow：协议跟随回源；</li>
         /// <li>https：强制 https 回源。</li>
         /// </summary>
-        [JsonProperty("OriginPullProtocol")]
+        [Newtonsoft.Json.JsonProperty("OriginPullProtocol")]
         public string OriginPullProtocol{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：私有访问；</li>
         /// <li>off：公共访问。</li>
         /// </summary>
-        [JsonProperty("CosPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("CosPrivateAccess")]
         public string CosPrivateAccess{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Dependence : AbstractModel
+    public class Dependence : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 依赖关系的起点任务名称
         /// </summary>
-        [JsonProperty("StartTask")]
+        [Newtonsoft.Json.JsonProperty("StartTask")]
         public string StartTask{ get; set; }
 
         /// <summary>
         /// 依赖关系的终点任务名称
         /// </summary>
-        [JsonProperty("EndTask")]
+        [Newtonsoft.Json.JsonProperty("EndTask")]
         public string EndTask{ get; set; }
 
 

@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobEventInfo : AbstractModel
+    public class JobEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 异常事件总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorEventTotal")]
+        [Newtonsoft.Json.JsonProperty("ErrorEventTotal")]
         public long? ErrorEventTotal{ get; set; }
 
 

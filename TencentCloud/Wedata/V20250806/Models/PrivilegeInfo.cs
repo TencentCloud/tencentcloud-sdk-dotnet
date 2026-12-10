@@ -17,108 +17,106 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrivilegeInfo : AbstractModel
+    public class PrivilegeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 权限展示名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 权限描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 是否为读取权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsRead")]
+        [Newtonsoft.Json.JsonProperty("IsRead")]
         public bool? IsRead{ get; set; }
 
         /// <summary>
         /// 是否为管理权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsManage")]
+        [Newtonsoft.Json.JsonProperty("IsManage")]
         public bool? IsManage{ get; set; }
 
         /// <summary>
         /// 是否拥有此权限，检查权限时使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Granted")]
+        [Newtonsoft.Json.JsonProperty("Granted")]
         public bool? Granted{ get; set; }
 
         /// <summary>
         /// 继承自哪个资源，查询权限详情时使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InheritedObject")]
+        [Newtonsoft.Json.JsonProperty("InheritedObject")]
         public PrivilegeResource InheritedObject{ get; set; }
 
         /// <summary>
         /// 否继承获得，查询权限详情时使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Inherited")]
+        [Newtonsoft.Json.JsonProperty("Inherited")]
         public bool? Inherited{ get; set; }
 
         /// <summary>
         /// 是否为编辑权限
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsEdit")]
+        [Newtonsoft.Json.JsonProperty("IsEdit")]
         public bool? IsEdit{ get; set; }
 
         /// <summary>
         /// 是否元数据权限（前端展示）
         /// </summary>
-        [JsonProperty("IsMetaDataPermission")]
+        [Newtonsoft.Json.JsonProperty("IsMetaDataPermission")]
         public bool? IsMetaDataPermission{ get; set; }
 
         /// <summary>
         /// CatalogID(废弃)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogID")]
+        [Newtonsoft.Json.JsonProperty("CatalogID")]
         public string CatalogID{ get; set; }
 
         /// <summary>
         /// catalog名称(废弃)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// 空间ID(废弃)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkSpaceID")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceID")]
         public string WorkSpaceID{ get; set; }
 
         /// <summary>
         /// 空间名称(废弃)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkSpaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceName")]
         public string WorkSpaceName{ get; set; }
 
 

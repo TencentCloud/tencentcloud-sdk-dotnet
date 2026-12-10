@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WarmupConfig : AbstractModel
+    public class WarmupConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预热时长（秒）
         /// </summary>
-        [JsonProperty("WarmupDurationInSeconds")]
+        [Newtonsoft.Json.JsonProperty("WarmupDurationInSeconds")]
         public long? WarmupDurationInSeconds{ get; set; }
 
         /// <summary>
         /// 预热并发数
         /// </summary>
-        [JsonProperty("WarmupConcurrency")]
+        [Newtonsoft.Json.JsonProperty("WarmupConcurrency")]
         public long? WarmupConcurrency{ get; set; }
 
         /// <summary>
         /// 预热数据集
         /// </summary>
-        [JsonProperty("WarmupDataset")]
+        [Newtonsoft.Json.JsonProperty("WarmupDataset")]
         public WarmupDataset WarmupDataset{ get; set; }
 
 

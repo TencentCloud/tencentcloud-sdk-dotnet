@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNamespaceBundlesOptRequest : AbstractModel
+    public class DescribeNamespaceBundlesOptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 物理集群名
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 虚拟集群（租户）ID
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 命名空间名
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 是否需要监控指标，若传false，则不需要传Limit和Offset分页参数
         /// </summary>
-        [JsonProperty("NeedMetrics")]
+        [Newtonsoft.Json.JsonProperty("NeedMetrics")]
         public bool? NeedMetrics{ get; set; }
 
         /// <summary>
         /// 查询限制条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 过滤的 bundle
         /// </summary>
-        [JsonProperty("Bundle")]
+        [Newtonsoft.Json.JsonProperty("Bundle")]
         public string Bundle{ get; set; }
 
         /// <summary>
         /// bundle 所属的 broker IP 地址，支持模糊查询
         /// </summary>
-        [JsonProperty("OwnerBroker")]
+        [Newtonsoft.Json.JsonProperty("OwnerBroker")]
         public string OwnerBroker{ get; set; }
 
         /// <summary>
         /// 租户(如果没有自定义租户名称，和 tenantId 相同；如果有配置自定义租户名称，则为自定义租户名 user_tenant)
         /// </summary>
-        [JsonProperty("Tenant")]
+        [Newtonsoft.Json.JsonProperty("Tenant")]
         public string Tenant{ get; set; }
 
 

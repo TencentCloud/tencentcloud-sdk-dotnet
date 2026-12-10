@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnderwriteConclusion : AbstractModel
+    public class UnderwriteConclusion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 结论
         /// </summary>
-        [JsonProperty("Conclusion")]
+        [Newtonsoft.Json.JsonProperty("Conclusion")]
         public string Conclusion{ get; set; }
 
         /// <summary>
         /// 解释
         /// </summary>
-        [JsonProperty("Explanation")]
+        [Newtonsoft.Json.JsonProperty("Explanation")]
         public string Explanation{ get; set; }
 
 

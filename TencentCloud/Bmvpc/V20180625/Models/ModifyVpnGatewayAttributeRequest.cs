@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpnGatewayAttributeRequest : AbstractModel
+    public class ModifyVpnGatewayAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN网关实例ID。
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// VPN网关名称，最大长度不能超过60个字节。
         /// </summary>
-        [JsonProperty("VpnGatewayName")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayName")]
         public string VpnGatewayName{ get; set; }
 
 

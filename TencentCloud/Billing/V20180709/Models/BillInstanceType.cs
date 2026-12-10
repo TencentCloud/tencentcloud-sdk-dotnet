@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BillInstanceType : AbstractModel
+    public class BillInstanceType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例类型编码
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 实例类型：购买的产品服务对应的实例类型，包括资源包、RI、SP、竞价实例。常规实例默认展示“-”
         /// </summary>
-        [JsonProperty("InstanceTypeName")]
+        [Newtonsoft.Json.JsonProperty("InstanceTypeName")]
         public string InstanceTypeName{ get; set; }
 
 

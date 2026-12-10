@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditingInfo : AbstractModel
+    public class EditingInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频标签识别任务参数，不填则不开启。
         /// </summary>
-        [JsonProperty("TagEditingInfo")]
+        [Newtonsoft.Json.JsonProperty("TagEditingInfo")]
         public TagEditingInfo TagEditingInfo{ get; set; }
 
         /// <summary>
         /// 视频分类识别任务参数，不填则不开启。
         /// </summary>
-        [JsonProperty("ClassificationEditingInfo")]
+        [Newtonsoft.Json.JsonProperty("ClassificationEditingInfo")]
         public ClassificationEditingInfo ClassificationEditingInfo{ get; set; }
 
         /// <summary>
         /// 智能拆条任务参数，不填则不开启。
         /// </summary>
-        [JsonProperty("StripEditingInfo")]
+        [Newtonsoft.Json.JsonProperty("StripEditingInfo")]
         public StripEditingInfo StripEditingInfo{ get; set; }
 
         /// <summary>
         /// 智能集锦任务参数，不填则不开启。
         /// </summary>
-        [JsonProperty("HighlightsEditingInfo")]
+        [Newtonsoft.Json.JsonProperty("HighlightsEditingInfo")]
         public HighlightsEditingInfo HighlightsEditingInfo{ get; set; }
 
         /// <summary>
         /// 智能封面任务参数，不填则不开启。
         /// </summary>
-        [JsonProperty("CoverEditingInfo")]
+        [Newtonsoft.Json.JsonProperty("CoverEditingInfo")]
         public CoverEditingInfo CoverEditingInfo{ get; set; }
 
         /// <summary>
         /// 片头片尾识别任务参数，不填则不开启。
         /// </summary>
-        [JsonProperty("OpeningEndingEditingInfo")]
+        [Newtonsoft.Json.JsonProperty("OpeningEndingEditingInfo")]
         public OpeningEndingEditingInfo OpeningEndingEditingInfo{ get; set; }
 
 

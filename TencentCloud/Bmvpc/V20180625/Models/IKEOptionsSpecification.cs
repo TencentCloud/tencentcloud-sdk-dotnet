@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IKEOptionsSpecification : AbstractModel
+    public class IKEOptionsSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加密算法，可选值：'3DES-CBC', 'AES-CBC-128', 'AES-CBC-192', 'AES-CBC-256', 'DES-CBC'，默认为3DES-CBC
         /// </summary>
-        [JsonProperty("PropoEncryAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("PropoEncryAlgorithm")]
         public string PropoEncryAlgorithm{ get; set; }
 
         /// <summary>
         /// 认证算法：可选值：'MD5', 'SHA1'，默认为MD5
         /// </summary>
-        [JsonProperty("PropoAuthenAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("PropoAuthenAlgorithm")]
         public string PropoAuthenAlgorithm{ get; set; }
 
         /// <summary>
         /// 协商模式：可选值：'AGGRESSIVE', 'MAIN'，默认为MAIN
         /// </summary>
-        [JsonProperty("ExchangeMode")]
+        [Newtonsoft.Json.JsonProperty("ExchangeMode")]
         public string ExchangeMode{ get; set; }
 
         /// <summary>
         /// 本端标识类型：可选值：'ADDRESS', 'FQDN'，默认为ADDRESS
         /// </summary>
-        [JsonProperty("LocalIdentity")]
+        [Newtonsoft.Json.JsonProperty("LocalIdentity")]
         public string LocalIdentity{ get; set; }
 
         /// <summary>
         /// 对端标识类型：可选值：'ADDRESS', 'FQDN'，默认为ADDRESS
         /// </summary>
-        [JsonProperty("RemoteIdentity")]
+        [Newtonsoft.Json.JsonProperty("RemoteIdentity")]
         public string RemoteIdentity{ get; set; }
 
         /// <summary>
         /// 本端标识，当LocalIdentity选为ADDRESS时，LocalAddress必填。localAddress默认为vpn网关公网IP
         /// </summary>
-        [JsonProperty("LocalAddress")]
+        [Newtonsoft.Json.JsonProperty("LocalAddress")]
         public string LocalAddress{ get; set; }
 
         /// <summary>
         /// 对端标识，当RemoteIdentity选为ADDRESS时，RemoteAddress必填
         /// </summary>
-        [JsonProperty("RemoteAddress")]
+        [Newtonsoft.Json.JsonProperty("RemoteAddress")]
         public string RemoteAddress{ get; set; }
 
         /// <summary>
         /// 本端标识，当LocalIdentity选为FQDN时，LocalFqdnName必填
         /// </summary>
-        [JsonProperty("LocalFqdnName")]
+        [Newtonsoft.Json.JsonProperty("LocalFqdnName")]
         public string LocalFqdnName{ get; set; }
 
         /// <summary>
         /// 对端标识，当remoteIdentity选为FQDN时，RemoteFqdnName必填
         /// </summary>
-        [JsonProperty("RemoteFqdnName")]
+        [Newtonsoft.Json.JsonProperty("RemoteFqdnName")]
         public string RemoteFqdnName{ get; set; }
 
         /// <summary>
         /// DH group，指定IKE交换密钥时使用的DH组，可选值：'GROUP1', 'GROUP2', 'GROUP5', 'GROUP14', 'GROUP24'，
         /// </summary>
-        [JsonProperty("DhGroupName")]
+        [Newtonsoft.Json.JsonProperty("DhGroupName")]
         public string DhGroupName{ get; set; }
 
         /// <summary>
         /// IKE SA Lifetime，单位：秒，设置IKE SA的生存周期，取值范围：60-604800
         /// </summary>
-        [JsonProperty("IKESaLifetimeSeconds")]
+        [Newtonsoft.Json.JsonProperty("IKESaLifetimeSeconds")]
         public ulong? IKESaLifetimeSeconds{ get; set; }
 
         /// <summary>
         /// IKE版本
         /// </summary>
-        [JsonProperty("IKEVersion")]
+        [Newtonsoft.Json.JsonProperty("IKEVersion")]
         public string IKEVersion{ get; set; }
 
 

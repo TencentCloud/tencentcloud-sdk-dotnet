@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CageInfoItem : AbstractModel
+    public class CageInfoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>金融围拢ID、独享集群ID</p>
         /// </summary>
-        [JsonProperty("CageId")]
+        [Newtonsoft.Json.JsonProperty("CageId")]
         public string CageId{ get; set; }
 
         /// <summary>
         /// <p>可用区ID</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>金融围拢名称/独享集群名称</p>
         /// </summary>
-        [JsonProperty("CageName")]
+        [Newtonsoft.Json.JsonProperty("CageName")]
         public string CageName{ get; set; }
 
         /// <summary>
         /// <p>是否对外售卖</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>后端支持围拢发货的设备类型，normal/common</p>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// <p>支持独享集群的可用区</p>
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public ulong?[] ZoneIds{ get; set; }
 
 

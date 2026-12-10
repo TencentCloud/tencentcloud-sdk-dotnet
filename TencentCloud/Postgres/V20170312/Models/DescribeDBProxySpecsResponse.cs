@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBProxySpecsResponse : AbstractModel
+    public class DescribeDBProxySpecsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规格列表</p>
         /// </summary>
-        [JsonProperty("SpecSet")]
+        [Newtonsoft.Json.JsonProperty("SpecSet")]
         public ProxySpecItem[] SpecSet{ get; set; }
 
         /// <summary>
         /// <p>该实例是否支持开通 Proxy（仅传 DBInstanceId 时返回）</p>
         /// </summary>
-        [JsonProperty("SupportProxy")]
+        [Newtonsoft.Json.JsonProperty("SupportProxy")]
         public bool? SupportProxy{ get; set; }
 
         /// <summary>
         /// <p>可部署可用区列表（仅传 DBInstanceId 时返回）</p>
         /// </summary>
-        [JsonProperty("AvailableZones")]
+        [Newtonsoft.Json.JsonProperty("AvailableZones")]
         public string[] AvailableZones{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MiniAppCodeInfo : AbstractModel
+    public class MiniAppCodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主键id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 小程序名称
         /// </summary>
-        [JsonProperty("MiniAppName")]
+        [Newtonsoft.Json.JsonProperty("MiniAppName")]
         public string MiniAppName{ get; set; }
 
         /// <summary>
         /// 小程序logo
         /// </summary>
-        [JsonProperty("MiniAppLogo")]
+        [Newtonsoft.Json.JsonProperty("MiniAppLogo")]
         public string MiniAppLogo{ get; set; }
 
         /// <summary>
         /// 小程序管理端地址
         /// </summary>
-        [JsonProperty("MiniAdminUrl")]
+        [Newtonsoft.Json.JsonProperty("MiniAdminUrl")]
         public string MiniAdminUrl{ get; set; }
 
         /// <summary>
         /// 状态：0正常，1删除
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// 创建时间戳，单位为秒
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间戳，单位为秒
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

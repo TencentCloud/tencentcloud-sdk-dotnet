@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListProjectsRequest : AbstractModel
+    public class ListProjectsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目id列表
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
         /// <summary>
         /// 项目名或项目唯一标识名，支持模糊搜索
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 项目状态，可选值：0（禁用）、1（正常）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 项目模式，可选值：SIMPLE、STANDARD
         /// </summary>
-        [JsonProperty("ProjectModel")]
+        [Newtonsoft.Json.JsonProperty("ProjectModel")]
         public string ProjectModel{ get; set; }
 
         /// <summary>
         /// 请求的数据页数，用于翻页
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页显示的条数，默认为 10 条
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
 

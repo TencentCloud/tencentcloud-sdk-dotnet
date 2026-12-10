@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPToolACLListResult : AbstractModel
+    public class AIGWMCPToolACLListResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>黑白名单鉴权类型</p><p>枚举值：</p><ul><li>None： 不鉴权</li><li>Allow： 白名单</li><li>Deny： 黑名单</li></ul>
         /// </summary>
-        [JsonProperty("ACLType")]
+        [Newtonsoft.Json.JsonProperty("ACLType")]
         public string ACLType{ get; set; }
 
         /// <summary>
         /// <p>数据列表</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public AIGWMCPToolACLItem[] DataList{ get; set; }
 
         /// <summary>
         /// <p>计数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

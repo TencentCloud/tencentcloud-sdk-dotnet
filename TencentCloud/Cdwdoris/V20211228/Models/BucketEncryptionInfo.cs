@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BucketEncryptionInfo : AbstractModel
+    public class BucketEncryptionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否已加密
         /// </summary>
-        [JsonProperty("IsEncrypted")]
+        [Newtonsoft.Json.JsonProperty("IsEncrypted")]
         public bool? IsEncrypted{ get; set; }
 
         /// <summary>
         /// 加密类型：SSE-COS/SSE-KMS/disabled
         /// </summary>
-        [JsonProperty("EncryptionType")]
+        [Newtonsoft.Json.JsonProperty("EncryptionType")]
         public string EncryptionType{ get; set; }
 
         /// <summary>
         /// 最后操作类型：enable/disable
         /// </summary>
-        [JsonProperty("LastOperation")]
+        [Newtonsoft.Json.JsonProperty("LastOperation")]
         public string LastOperation{ get; set; }
 
         /// <summary>
         /// 最后更新时间
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
 

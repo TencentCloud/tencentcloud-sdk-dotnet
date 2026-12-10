@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreviewLogStatistic : AbstractModel
+    public class PreviewLogStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志内容
         /// </summary>
-        [JsonProperty("LogContent")]
+        [Newtonsoft.Json.JsonProperty("LogContent")]
         public string LogContent{ get; set; }
 
         /// <summary>
         /// 行号。从0开始
         /// </summary>
-        [JsonProperty("LineNum")]
+        [Newtonsoft.Json.JsonProperty("LineNum")]
         public long? LineNum{ get; set; }
 
         /// <summary>
         /// 目标日志主题ID
         /// - 通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// </summary>
-        [JsonProperty("DstTopicId")]
+        [Newtonsoft.Json.JsonProperty("DstTopicId")]
         public string DstTopicId{ get; set; }
 
         /// <summary>
         /// 失败错误信息， 空字符串""表示正常
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
@@ -55,14 +53,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 入参时无效
         /// - 出参时有效，为日志中的时间格式
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 目标topic-name
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DstTopicName")]
+        [Newtonsoft.Json.JsonProperty("DstTopicName")]
         [System.Obsolete]
         public string DstTopicName{ get; set; }
 

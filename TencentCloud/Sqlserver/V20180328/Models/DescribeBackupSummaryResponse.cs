@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupSummaryResponse : AbstractModel
+    public class DescribeBackupSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实际免费总空间，单位(KB)。
         /// </summary>
-        [JsonProperty("FreeSpace")]
+        [Newtonsoft.Json.JsonProperty("FreeSpace")]
         public ulong? FreeSpace{ get; set; }
 
         /// <summary>
         /// 备份实际使用空间，单位(KB)。
         /// </summary>
-        [JsonProperty("ActualUsedSpace")]
+        [Newtonsoft.Json.JsonProperty("ActualUsedSpace")]
         public ulong? ActualUsedSpace{ get; set; }
 
         /// <summary>
         /// 备份文件总个数。
         /// </summary>
-        [JsonProperty("BackupFilesTotal")]
+        [Newtonsoft.Json.JsonProperty("BackupFilesTotal")]
         public ulong? BackupFilesTotal{ get; set; }
 
         /// <summary>
         /// 备份占用收费空间，单位(KB)。
         /// </summary>
-        [JsonProperty("BillingSpace")]
+        [Newtonsoft.Json.JsonProperty("BillingSpace")]
         public ulong? BillingSpace{ get; set; }
 
         /// <summary>
         /// 数据备份使用空间，单位(KB)。
         /// </summary>
-        [JsonProperty("DataBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("DataBackupSpace")]
         public ulong? DataBackupSpace{ get; set; }
 
         /// <summary>
         /// 数据备份文件总个数。
         /// </summary>
-        [JsonProperty("DataBackupCount")]
+        [Newtonsoft.Json.JsonProperty("DataBackupCount")]
         public ulong? DataBackupCount{ get; set; }
 
         /// <summary>
         /// 数据备份中手动备份使用空间，单位(KB)。
         /// </summary>
-        [JsonProperty("ManualBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupSpace")]
         public ulong? ManualBackupSpace{ get; set; }
 
         /// <summary>
         /// 数据备份中手动备份文件总个数。
         /// </summary>
-        [JsonProperty("ManualBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBackupCount")]
         public ulong? ManualBackupCount{ get; set; }
 
         /// <summary>
         /// 数据备份中自动备份使用空间，单位(KB)。
         /// </summary>
-        [JsonProperty("AutoBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupSpace")]
         public ulong? AutoBackupSpace{ get; set; }
 
         /// <summary>
         /// 数据备份中自动备份文件总个数。
         /// </summary>
-        [JsonProperty("AutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupCount")]
         public ulong? AutoBackupCount{ get; set; }
 
         /// <summary>
         /// 日志备份使用空间，单位(KB)。
         /// </summary>
-        [JsonProperty("LogBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSpace")]
         public ulong? LogBackupSpace{ get; set; }
 
         /// <summary>
         /// 日志备份文件总个数。
         /// </summary>
-        [JsonProperty("LogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("LogBackupCount")]
         public ulong? LogBackupCount{ get; set; }
 
         /// <summary>
         /// 预估收费金额，单位（元/小时）。
         /// </summary>
-        [JsonProperty("EstimatedAmount")]
+        [Newtonsoft.Json.JsonProperty("EstimatedAmount")]
         public float? EstimatedAmount{ get; set; }
 
         /// <summary>
         /// 本地备份文件总个数
         /// </summary>
-        [JsonProperty("LocalBackupFilesTotal")]
+        [Newtonsoft.Json.JsonProperty("LocalBackupFilesTotal")]
         public ulong? LocalBackupFilesTotal{ get; set; }
 
         /// <summary>
         /// 跨地域备份文件总个数
         /// </summary>
-        [JsonProperty("CrossBackupFilesTotal")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupFilesTotal")]
         public ulong? CrossBackupFilesTotal{ get; set; }
 
         /// <summary>
         /// 跨地域备份占用收费空间，单位（KB）
         /// </summary>
-        [JsonProperty("CrossBillingSpace")]
+        [Newtonsoft.Json.JsonProperty("CrossBillingSpace")]
         public ulong? CrossBillingSpace{ get; set; }
 
         /// <summary>
         /// 跨地域自动数据备份使用空间，单位（KB）
         /// </summary>
-        [JsonProperty("CrossAutoBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("CrossAutoBackupSpace")]
         public ulong? CrossAutoBackupSpace{ get; set; }
 
         /// <summary>
         /// 跨地域自动数据备份文件总个数
         /// </summary>
-        [JsonProperty("CrossAutoBackupCount")]
+        [Newtonsoft.Json.JsonProperty("CrossAutoBackupCount")]
         public ulong? CrossAutoBackupCount{ get; set; }
 
         /// <summary>
         /// 本地日志备份使用空间，单位（KB）
         /// </summary>
-        [JsonProperty("LocalLogBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("LocalLogBackupSpace")]
         public ulong? LocalLogBackupSpace{ get; set; }
 
         /// <summary>
         /// 本地日志备份文件总个数
         /// </summary>
-        [JsonProperty("LocalLogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("LocalLogBackupCount")]
         public ulong? LocalLogBackupCount{ get; set; }
 
         /// <summary>
         /// 跨地域日志备份使用空间，单位（KB）
         /// </summary>
-        [JsonProperty("CrossLogBackupSpace")]
+        [Newtonsoft.Json.JsonProperty("CrossLogBackupSpace")]
         public ulong? CrossLogBackupSpace{ get; set; }
 
         /// <summary>
         /// 跨地域日志备份文件总个数
         /// </summary>
-        [JsonProperty("CrossLogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("CrossLogBackupCount")]
         public ulong? CrossLogBackupCount{ get; set; }
 
         /// <summary>
         /// 跨地域备份预估收费金额，单位（元/小时）
         /// </summary>
-        [JsonProperty("CrossEstimatedAmount")]
+        [Newtonsoft.Json.JsonProperty("CrossEstimatedAmount")]
         public float? CrossEstimatedAmount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

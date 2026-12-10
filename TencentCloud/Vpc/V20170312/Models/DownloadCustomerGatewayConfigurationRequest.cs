@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadCustomerGatewayConfigurationRequest : AbstractModel
+    public class DownloadCustomerGatewayConfigurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPN网关实例ID。
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// VPN通道实例ID。形如：vpnx-f49l6u0z。
         /// </summary>
-        [JsonProperty("VpnConnectionId")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionId")]
         public string VpnConnectionId{ get; set; }
 
         /// <summary>
         /// 对端网关厂商信息对象，可通过[DescribeCustomerGatewayVendors](https://cloud.tencent.com/document/api/215/17517)获取。
         /// </summary>
-        [JsonProperty("CustomerGatewayVendor")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayVendor")]
         public CustomerGatewayVendor CustomerGatewayVendor{ get; set; }
 
         /// <summary>
         /// 通道接入设备物理接口名称。
         /// </summary>
-        [JsonProperty("InterfaceName")]
+        [Newtonsoft.Json.JsonProperty("InterfaceName")]
         public string InterfaceName{ get; set; }
 
 

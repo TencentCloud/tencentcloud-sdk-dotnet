@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishCdnParams : AbstractModel
+    public class PublishCdnParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云直播BizId。
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public ulong? BizId{ get; set; }
 
         /// <summary>
         /// 第三方CDN转推的目的地址，同时只支持转推一个第三方CDN地址。
         /// </summary>
-        [JsonProperty("PublishCdnUrls")]
+        [Newtonsoft.Json.JsonProperty("PublishCdnUrls")]
         public string[] PublishCdnUrls{ get; set; }
 
 

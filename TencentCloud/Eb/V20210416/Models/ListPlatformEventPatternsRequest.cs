@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListPlatformEventPatternsRequest : AbstractModel
+    public class ListPlatformEventPatternsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台产品类型
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
 

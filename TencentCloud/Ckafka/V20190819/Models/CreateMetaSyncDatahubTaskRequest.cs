@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMetaSyncDatahubTaskRequest : AbstractModel
+    public class CreateMetaSyncDatahubTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>连接器任务名称</p><p>64字符内</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>同步源连接</p><p>参数格式：resource-test</p>
         /// </summary>
-        [JsonProperty("SourceResourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceResourceId")]
         public string SourceResourceId{ get; set; }
 
         /// <summary>
         /// <p>同步目标连接</p><p>参数格式：resource-test</p>
         /// </summary>
-        [JsonProperty("TargetResourceId")]
+        [Newtonsoft.Json.JsonProperty("TargetResourceId")]
         public string TargetResourceId{ get; set; }
 
         /// <summary>
         /// <p>连接器任务描述</p><p>128字符内</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

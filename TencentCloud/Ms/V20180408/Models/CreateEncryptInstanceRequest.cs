@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEncryptInstanceRequest : AbstractModel
+    public class CreateEncryptInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台类型  1.android加固   2.ios源码混淆  3.sdk加固  4.applet小程序加固
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public long? PlatformType{ get; set; }
 
         /// <summary>
         /// 订单采购类型 1-免费试用 2-按年收费 3-按次收费
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
         /// 1-在线加固、  2-输出工具加固
         /// </summary>
-        [JsonProperty("EncryptOpType")]
+        [Newtonsoft.Json.JsonProperty("EncryptOpType")]
         public long? EncryptOpType{ get; set; }
 
         /// <summary>
         /// 本次加固使用的资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 渠道合作android加固App信息 
         /// </summary>
-        [JsonProperty("AndroidAppInfo")]
+        [Newtonsoft.Json.JsonProperty("AndroidAppInfo")]
         public AndroidAppInfo AndroidAppInfo{ get; set; }
 
         /// <summary>
         /// 渠道合作android加固策略信息
         /// </summary>
-        [JsonProperty("AndroidPlan")]
+        [Newtonsoft.Json.JsonProperty("AndroidPlan")]
         public AndroidPlan AndroidPlan{ get; set; }
 
         /// <summary>
         /// 小程序加固信息
         /// </summary>
-        [JsonProperty("AppletInfo")]
+        [Newtonsoft.Json.JsonProperty("AppletInfo")]
         public AppletInfo AppletInfo{ get; set; }
 
         /// <summary>
         /// iOS混淆信息
         /// </summary>
-        [JsonProperty("IOSInfo")]
+        [Newtonsoft.Json.JsonProperty("IOSInfo")]
         public IOSInfo IOSInfo{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndexesToBuild : AbstractModel
+    public class IndexesToBuild : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引id，唯一标识一个索引。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 创建索引命令。
         /// </summary>
-        [JsonProperty("IndexCommand")]
+        [Newtonsoft.Json.JsonProperty("IndexCommand")]
         public string IndexCommand{ get; set; }
 
         /// <summary>
         /// 索引字符串。
         /// </summary>
-        [JsonProperty("IndexStr")]
+        [Newtonsoft.Json.JsonProperty("IndexStr")]
         public string IndexStr{ get; set; }
 
         /// <summary>
         /// 优化级别，1-4，优先级从高到低。
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 索引得分。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 签名。
         /// </summary>
-        [JsonProperty("Signs")]
+        [Newtonsoft.Json.JsonProperty("Signs")]
         public string[] Signs{ get; set; }
 
         /// <summary>
         /// 0-待创建；1-创建中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
 

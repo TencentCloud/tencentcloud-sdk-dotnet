@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecConfigInfo : AbstractModel
+    public class SpecConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点个数，2 表示一主一从，3 表示一主二从
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
         /// 内存大小，单位 GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 数据盘规格最小值，单位 GB
         /// </summary>
-        [JsonProperty("MinStorage")]
+        [Newtonsoft.Json.JsonProperty("MinStorage")]
         public long? MinStorage{ get; set; }
 
         /// <summary>
         /// 数据盘规格最大值，单位 GB
         /// </summary>
-        [JsonProperty("MaxStorage")]
+        [Newtonsoft.Json.JsonProperty("MaxStorage")]
         public long? MaxStorage{ get; set; }
 
         /// <summary>
         /// 推荐的使用场景
         /// </summary>
-        [JsonProperty("SuitInfo")]
+        [Newtonsoft.Json.JsonProperty("SuitInfo")]
         public string SuitInfo{ get; set; }
 
         /// <summary>
         /// 产品类型 Id
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// 最大 Qps 值
         /// </summary>
-        [JsonProperty("Qps")]
+        [Newtonsoft.Json.JsonProperty("Qps")]
         public long? Qps{ get; set; }
 
         /// <summary>
         /// CPU核数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputDescribeUserUsageCnt : AbstractModel
+    public class OutputDescribeUserUsageCnt : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前付费模式，0 后付费 1 预付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 后付费本月使用量
         /// </summary>
-        [JsonProperty("AfterPayModeThisMonthUsedCnt")]
+        [Newtonsoft.Json.JsonProperty("AfterPayModeThisMonthUsedCnt")]
         public long? AfterPayModeThisMonthUsedCnt{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 超出时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 后付费上月使用量
         /// </summary>
-        [JsonProperty("AfterPayModeLastMonthUsedCnt")]
+        [Newtonsoft.Json.JsonProperty("AfterPayModeLastMonthUsedCnt")]
         public long? AfterPayModeLastMonthUsedCnt{ get; set; }
 
         /// <summary>
         /// 预付费总量
         /// </summary>
-        [JsonProperty("BeforePayModeTotalUsedCnt")]
+        [Newtonsoft.Json.JsonProperty("BeforePayModeTotalUsedCnt")]
         public long? BeforePayModeTotalUsedCnt{ get; set; }
 
         /// <summary>
         /// 预付费剩余用量
         /// </summary>
-        [JsonProperty("BeforePayModeRemainUsedCnt")]
+        [Newtonsoft.Json.JsonProperty("BeforePayModeRemainUsedCnt")]
         public long? BeforePayModeRemainUsedCnt{ get; set; }
 
 

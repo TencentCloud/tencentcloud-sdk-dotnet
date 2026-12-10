@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheInfo : AbstractModel
+    public class CacheInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缓存清理时间(小时)。
         /// </summary>
-        [JsonProperty("CacheClearDelay")]
+        [Newtonsoft.Json.JsonProperty("CacheClearDelay")]
         public ulong? CacheClearDelay{ get; set; }
 
         /// <summary>
         /// 缓存清理计划时间。
         /// </summary>
-        [JsonProperty("CacheClearTime")]
+        [Newtonsoft.Json.JsonProperty("CacheClearTime")]
         public string CacheClearTime{ get; set; }
 
         /// <summary>
         /// 缓存是否已被清理。
         /// </summary>
-        [JsonProperty("CacheCleared")]
+        [Newtonsoft.Json.JsonProperty("CacheCleared")]
         public bool? CacheCleared{ get; set; }
 
 

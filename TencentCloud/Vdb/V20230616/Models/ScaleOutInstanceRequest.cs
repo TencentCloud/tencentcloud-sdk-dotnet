@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleOutInstanceRequest : AbstractModel
+    public class ScaleOutInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定需扩容节点数量的实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 指定扩容后的节点数量。选项范围起始于当前实例已有的节点数，上限为30个节点。
         /// </summary>
-        [JsonProperty("ReplicaNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNum")]
         public ulong? ReplicaNum{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - false：默认值，指在下一个维护时间段内执行增加节点数的任务。实例列表中“状态”列将显示“待执行配置变更”，等到维护时间窗内启动扩容任务。维护时间的更多信息，请参维护时间窗。
         /// - true：立即执行增加节点数的任务，请确保此时没有重大业务操作。
         /// </summary>
-        [JsonProperty("RunNow")]
+        [Newtonsoft.Json.JsonProperty("RunNow")]
         public bool? RunNow{ get; set; }
 
 

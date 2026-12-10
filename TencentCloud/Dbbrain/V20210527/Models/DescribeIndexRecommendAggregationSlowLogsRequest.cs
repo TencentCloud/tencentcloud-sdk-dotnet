@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIndexRecommendAggregationSlowLogsRequest : AbstractModel
+    public class DescribeIndexRecommendAggregationSlowLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务产品类型，支持值包括："mongodb" - 云数据库 。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 实例 ID。可通过 [DescribeDiagDBInstances](https://cloud.tencent.com/document/api/1130/57798) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 数据库名称。
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// 表名。
         /// </summary>
-        [JsonProperty("Collection")]
+        [Newtonsoft.Json.JsonProperty("Collection")]
         public string Collection{ get; set; }
 
         /// <summary>
         /// 签名。这个值是 [DescribeIndexRecommendInfo](https://cloud.tencent.com/document/product/1130/98911) 接口返回
         /// </summary>
-        [JsonProperty("Signs")]
+        [Newtonsoft.Json.JsonProperty("Signs")]
         public string[] Signs{ get; set; }
 
 

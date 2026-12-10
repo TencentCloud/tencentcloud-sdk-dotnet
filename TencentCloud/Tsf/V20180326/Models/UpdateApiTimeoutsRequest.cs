@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateApiTimeoutsRequest : AbstractModel
+    public class UpdateApiTimeoutsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API ID 列表
         /// </summary>
-        [JsonProperty("ApiIds")]
+        [Newtonsoft.Json.JsonProperty("ApiIds")]
         public string[] ApiIds{ get; set; }
 
         /// <summary>
         /// 开启/禁用，enabled/disabled
         /// </summary>
-        [JsonProperty("UsableStatus")]
+        [Newtonsoft.Json.JsonProperty("UsableStatus")]
         public string UsableStatus{ get; set; }
 
         /// <summary>
         /// 超时时间，单位毫秒，开启API超时时，必填
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
 

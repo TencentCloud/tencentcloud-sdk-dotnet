@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLengthLimitConfig : AbstractModel
+    public class AIGWLengthLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启输入长度限制</p>
         /// </summary>
-        [JsonProperty("EnableInputLimit")]
+        [Newtonsoft.Json.JsonProperty("EnableInputLimit")]
         public bool? EnableInputLimit{ get; set; }
 
         /// <summary>
         /// <p>最大输入长度字符数</p>
         /// </summary>
-        [JsonProperty("MaxInputChars")]
+        [Newtonsoft.Json.JsonProperty("MaxInputChars")]
         public ulong? MaxInputChars{ get; set; }
 
 

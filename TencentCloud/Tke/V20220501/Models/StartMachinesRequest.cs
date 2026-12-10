@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartMachinesRequest : AbstractModel
+    public class StartMachinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群 ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 节点名字列表，一次请求，传入节点数量上限为100个
         /// </summary>
-        [JsonProperty("MachineNames")]
+        [Newtonsoft.Json.JsonProperty("MachineNames")]
         public string[] MachineNames{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportScanDetailRequest : AbstractModel
+    public class ReportScanDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求参数</p>
         /// </summary>
-        [JsonProperty("ScanDetails")]
+        [Newtonsoft.Json.JsonProperty("ScanDetails")]
         public ScanDetailItem[] ScanDetails{ get; set; }
 
 

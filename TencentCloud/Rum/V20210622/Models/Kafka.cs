@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Kafka : AbstractModel
+    public class Kafka : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1：开启
         /// 0：关闭
         /// </summary>
-        [JsonProperty("EnableKafka")]
+        [Newtonsoft.Json.JsonProperty("EnableKafka")]
         public ulong? EnableKafka{ get; set; }
 
         /// <summary>
         /// host地址
         /// </summary>
-        [JsonProperty("KafkaHost")]
+        [Newtonsoft.Json.JsonProperty("KafkaHost")]
         public string KafkaHost{ get; set; }
 
         /// <summary>
         /// topic
         /// </summary>
-        [JsonProperty("KafkaTopic")]
+        [Newtonsoft.Json.JsonProperty("KafkaTopic")]
         public string KafkaTopic{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
         /// <summary>
         /// username
         /// </summary>
-        [JsonProperty("SaslUserName")]
+        [Newtonsoft.Json.JsonProperty("SaslUserName")]
         public string SaslUserName{ get; set; }
 
         /// <summary>
         /// password
         /// </summary>
-        [JsonProperty("SaslPassword")]
+        [Newtonsoft.Json.JsonProperty("SaslPassword")]
         public string SaslPassword{ get; set; }
 
         /// <summary>
         /// ssl
         /// </summary>
-        [JsonProperty("SaslMechanism")]
+        [Newtonsoft.Json.JsonProperty("SaslMechanism")]
         public string SaslMechanism{ get; set; }
 
         /// <summary>
         /// 默认算子id为0新增算子
         /// 一旦算子新增成功会返回正确的算子id值
         /// </summary>
-        [JsonProperty("SinkId")]
+        [Newtonsoft.Json.JsonProperty("SinkId")]
         public ulong? SinkId{ get; set; }
 
 

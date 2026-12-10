@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FusionUltraParam : AbstractModel
+    public class FusionUltraParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 
         /// 该参数仅对SwapModelType（模型类型）取值1-5生效
         /// </summary>
-        [JsonProperty("WarpRadio")]
+        [Newtonsoft.Json.JsonProperty("WarpRadio")]
         public float? WarpRadio{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 
         /// 该参数仅对SwapModelType（模型类型）取值1-5生效
         /// </summary>
-        [JsonProperty("EnhanceRadio")]
+        [Newtonsoft.Json.JsonProperty("EnhanceRadio")]
         public float? EnhanceRadio{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 
         /// 该参数仅对SwapModelType（模型类型）取值1-5生效
         /// </summary>
-        [JsonProperty("MpRadio")]
+        [Newtonsoft.Json.JsonProperty("MpRadio")]
         public float? MpRadio{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 
         /// 该参数仅对SwapModelType（模型类型）取值1-5生效
         /// </summary>
-        [JsonProperty("BlurRadio")]
+        [Newtonsoft.Json.JsonProperty("BlurRadio")]
         public float? BlurRadio{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 1：牙齿增强打开
         /// 该参数仅对SwapModelType（模型类型）取值1-5生效
         /// </summary>
-        [JsonProperty("TeethEnhanceRadio")]
+        [Newtonsoft.Json.JsonProperty("TeethEnhanceRadio")]
         public float? TeethEnhanceRadio{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 1：妆容迁移打开
         /// 该参数仅对SwapModelType（模型类型）取值1-5生效
         /// </summary>
-        [JsonProperty("MakeupTransferRadio")]
+        [Newtonsoft.Json.JsonProperty("MakeupTransferRadio")]
         public float? MakeupTransferRadio{ get; set; }
 
 

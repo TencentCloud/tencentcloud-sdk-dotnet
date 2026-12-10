@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SAMLIdentityProviderConfiguration : AbstractModel
+    public class SAMLIdentityProviderConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IdP 标识。
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// SSO 登录的启用状态。取值：  Enabled：启用。 Disabled（默认值）：禁用。
         /// </summary>
-        [JsonProperty("SSOStatus")]
+        [Newtonsoft.Json.JsonProperty("SSOStatus")]
         public string SSOStatus{ get; set; }
 
         /// <summary>
         /// IdP 元数据文档（Base64 编码）。
         /// </summary>
-        [JsonProperty("EncodedMetadataDocument")]
+        [Newtonsoft.Json.JsonProperty("EncodedMetadataDocument")]
         public string EncodedMetadataDocument{ get; set; }
 
         /// <summary>
         /// X509证书ID。
         /// </summary>
-        [JsonProperty("CertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CertificateIds")]
         public string[] CertificateIds{ get; set; }
 
         /// <summary>
         /// IdP 的登录地址。
         /// </summary>
-        [JsonProperty("LoginUrl")]
+        [Newtonsoft.Json.JsonProperty("LoginUrl")]
         public string LoginUrl{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

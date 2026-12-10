@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPToolVersionList : AbstractModel
+    public class AIGWMCPToolVersionList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>mcp. tool 版本详情</p>
         /// </summary>
-        [JsonProperty("MCPToolVersions")]
+        [Newtonsoft.Json.JsonProperty("MCPToolVersions")]
         public AIGWMCPToolVersion[] MCPToolVersions{ get; set; }
 
         /// <summary>
         /// <p>总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
 

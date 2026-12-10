@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskTarget : AbstractModel
+    public class TaskTarget : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标标签ID</p>
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public long? TargetId{ get; set; }
 
         /// <summary>
         /// <p>目标描述</p>
         /// </summary>
-        [JsonProperty("TargetDesc")]
+        [Newtonsoft.Json.JsonProperty("TargetDesc")]
         public string TargetDesc{ get; set; }
 
         /// <summary>
         /// <p>1:演练场景<br>2:演练目标</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>1:平台 2:用户个人</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// <p>目标标签是否已被删除</p><p>枚举值：</p><ul><li>0： 未删除</li><li>1： 已删除</li></ul>
         /// </summary>
-        [JsonProperty("TargetStatus")]
+        [Newtonsoft.Json.JsonProperty("TargetStatus")]
         public long? TargetStatus{ get; set; }
 
 

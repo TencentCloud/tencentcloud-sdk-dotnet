@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomainListRequest : AbstractModel
+    public class DescribeDomainListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始，从0开始(只支持32位)
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// limit,最大值200(只支持32位)
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 资产大类，根据此字段时返回不同的子结构,AssetBasicType(只支持32位)
         /// </summary>
-        [JsonProperty("AssetBasicType")]
+        [Newtonsoft.Json.JsonProperty("AssetBasicType")]
         public ulong? AssetBasicType{ get; set; }
 
         /// <summary>
         /// 过滤条件
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public QueryFilterV3[] Filter{ get; set; }
 
         /// <summary>
         /// 排序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("By")]
+        [Newtonsoft.Json.JsonProperty("By")]
         public string By{ get; set; }
 
         /// <summary>
         /// 导出字段
         /// </summary>
-        [JsonProperty("Field")]
+        [Newtonsoft.Json.JsonProperty("Field")]
         public string[] Field{ get; set; }
 
         /// <summary>
         /// 时间范围(只支持32位)
         /// </summary>
-        [JsonProperty("TimeRange")]
+        [Newtonsoft.Json.JsonProperty("TimeRange")]
         public ulong? TimeRange{ get; set; }
 
         /// <summary>
         /// 逻辑字段(只支持32位)
         /// </summary>
-        [JsonProperty("Logic")]
+        [Newtonsoft.Json.JsonProperty("Logic")]
         public ulong? Logic{ get; set; }
 
         /// <summary>
         /// 聚合字段  
         /// </summary>
-        [JsonProperty("GroupByField")]
+        [Newtonsoft.Json.JsonProperty("GroupByField")]
         public string GroupByField{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("Task")]
+        [Newtonsoft.Json.JsonProperty("Task")]
         public string Task{ get; set; }
 
         /// <summary>
         /// 0:cfw 1:vss 2.soc 3.waf 4.cwp
         /// </summary>
-        [JsonProperty("RequestFrom")]
+        [Newtonsoft.Json.JsonProperty("RequestFrom")]
         public ulong? RequestFrom{ get; set; }
 
 

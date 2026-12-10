@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateUserRolesRequest : AbstractModel
+    public class ChannelCreateUserRolesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,31 +33,31 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// </ul>
         /// 第三方平台子客企业和员工必须已经经过实名认证
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 绑定角色的角色id列表，最多 100 个
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
         /// <summary>
         /// 电子签用户ID列表，与OpenIds参数二选一,优先UserIds参数，最多 100 个
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// 客户系统用户ID列表，与UserIds参数二选一,优先UserIds参数，最多 100 个
         /// </summary>
-        [JsonProperty("OpenIds")]
+        [Newtonsoft.Json.JsonProperty("OpenIds")]
         public string[] OpenIds{ get; set; }
 
         /// <summary>
         /// 操作者信息
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 

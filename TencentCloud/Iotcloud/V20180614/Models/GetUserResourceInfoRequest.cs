@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetUserResourceInfoRequest : AbstractModel
+    public class GetUserResourceInfoRequest : TencentCloud.Common.AbstractModel
     {
         
 

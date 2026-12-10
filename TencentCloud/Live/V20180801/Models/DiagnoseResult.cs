@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagnoseResult : AbstractModel
+    public class DiagnoseResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 断流信息
         /// </summary>
-        [JsonProperty("StreamBrokenResults")]
+        [Newtonsoft.Json.JsonProperty("StreamBrokenResults")]
         public string[] StreamBrokenResults{ get; set; }
 
         /// <summary>
         /// 低帧率信息
         /// </summary>
-        [JsonProperty("LowFrameRateResults")]
+        [Newtonsoft.Json.JsonProperty("LowFrameRateResults")]
         public string[] LowFrameRateResults{ get; set; }
 
         /// <summary>
         /// 流格式诊断信息
         /// </summary>
-        [JsonProperty("StreamFormatResults")]
+        [Newtonsoft.Json.JsonProperty("StreamFormatResults")]
         public string[] StreamFormatResults{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Thpc.V20220401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterOverview : AbstractModel
+    public class ClusterOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群状态。取值范围：<br><li>PENDING：创建中</li><br><li>INITING：初始化中</li><br><li>INIT_FAILED：初始化失败</li><br><li>RUNNING：运行中</li><br><li>TERMINATING：销毁中</li>	
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public string ClusterStatus{ get; set; }
 
         /// <summary>
         /// 集群名称。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群位置信息。
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// 集群创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 集群调度器。
         /// </summary>
-        [JsonProperty("SchedulerType")]
+        [Newtonsoft.Json.JsonProperty("SchedulerType")]
         public string SchedulerType{ get; set; }
 
         /// <summary>
         /// 计算节点数量。
         /// </summary>
-        [JsonProperty("ComputeNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeCount")]
         public long? ComputeNodeCount{ get; set; }
 
         /// <summary>
         /// 计算节点概览。
         /// </summary>
-        [JsonProperty("ComputeNodeSet")]
+        [Newtonsoft.Json.JsonProperty("ComputeNodeSet")]
         public ComputeNodeOverview[] ComputeNodeSet{ get; set; }
 
         /// <summary>
         /// 管控节点数量。
         /// </summary>
-        [JsonProperty("ManagerNodeCount")]
+        [Newtonsoft.Json.JsonProperty("ManagerNodeCount")]
         public long? ManagerNodeCount{ get; set; }
 
         /// <summary>
         /// 管控节点概览。
         /// </summary>
-        [JsonProperty("ManagerNodeSet")]
+        [Newtonsoft.Json.JsonProperty("ManagerNodeSet")]
         public ManagerNodeOverview[] ManagerNodeSet{ get; set; }
 
         /// <summary>
         /// 登录节点概览。
         /// </summary>
-        [JsonProperty("LoginNodeSet")]
+        [Newtonsoft.Json.JsonProperty("LoginNodeSet")]
         public LoginNodeOverview[] LoginNodeSet{ get; set; }
 
         /// <summary>
         /// 登录节点数量。
         /// </summary>
-        [JsonProperty("LoginNodeCount")]
+        [Newtonsoft.Json.JsonProperty("LoginNodeCount")]
         public long? LoginNodeCount{ get; set; }
 
         /// <summary>
         /// 集群所属私有网络ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

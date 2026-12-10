@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoRepair : AbstractModel
+    public class VideoRepair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 画质修复类型，可选值：weak，normal，strong;
         /// 默认值: weak
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

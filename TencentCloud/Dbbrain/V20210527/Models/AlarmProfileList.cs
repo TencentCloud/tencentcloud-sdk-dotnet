@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmProfileList : AbstractModel
+    public class AlarmProfileList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0-不是 1-是
         /// </summary>
-        [JsonProperty("IsWebHook")]
+        [Newtonsoft.Json.JsonProperty("IsWebHook")]
         public long? IsWebHook{ get; set; }
 
         /// <summary>
         /// 接收告警用户数量
         /// </summary>
-        [JsonProperty("ReceiveUinCount")]
+        [Newtonsoft.Json.JsonProperty("ReceiveUinCount")]
         public long? ReceiveUinCount{ get; set; }
 
         /// <summary>
         /// 语言
         /// </summary>
-        [JsonProperty("Lang")]
+        [Newtonsoft.Json.JsonProperty("Lang")]
         public string Lang{ get; set; }
 
         /// <summary>
         /// 模板类型
         /// </summary>
-        [JsonProperty("TemplateType")]
+        [Newtonsoft.Json.JsonProperty("TemplateType")]
         public string TemplateType{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 接收组数量
         /// </summary>
-        [JsonProperty("ReceiveGroupCount")]
+        [Newtonsoft.Json.JsonProperty("ReceiveGroupCount")]
         public long? ReceiveGroupCount{ get; set; }
 
         /// <summary>
         /// 更新用户的uin
         /// </summary>
-        [JsonProperty("UpdateUin")]
+        [Newtonsoft.Json.JsonProperty("UpdateUin")]
         public long? UpdateUin{ get; set; }
 
         /// <summary>
         /// 接收类型
         /// </summary>
-        [JsonProperty("ReceiveType")]
+        [Newtonsoft.Json.JsonProperty("ReceiveType")]
         public long?[] ReceiveType{ get; set; }
 
         /// <summary>
         /// 接收用户信息
         /// </summary>
-        [JsonProperty("ReceiveInfo")]
+        [Newtonsoft.Json.JsonProperty("ReceiveInfo")]
         public ReceiveInfo[] ReceiveInfo{ get; set; }
 
         /// <summary>
         /// 更新时间，格式: "yyyy-MM-dd HH:mm:ss"
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 模板名
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 发送渠道
         /// </summary>
-        [JsonProperty("SendChannel")]
+        [Newtonsoft.Json.JsonProperty("SendChannel")]
         public long?[] SendChannel{ get; set; }
 
         /// <summary>
         /// 模板id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// webhook数量
         /// </summary>
-        [JsonProperty("WebHookCount")]
+        [Newtonsoft.Json.JsonProperty("WebHookCount")]
         public long? WebHookCount{ get; set; }
 
 

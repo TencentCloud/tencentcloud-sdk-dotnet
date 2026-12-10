@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchConfig : AbstractModel
+    public class SwitchConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭。</li>不影响DDoS与Bot的开关。
         /// </summary>
-        [JsonProperty("WebSwitch")]
+        [Newtonsoft.Json.JsonProperty("WebSwitch")]
         public string WebSwitch{ get; set; }
 
 

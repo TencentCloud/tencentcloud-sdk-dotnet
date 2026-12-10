@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuctionInfo : AbstractModel
+    public class AuctionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 竞拍人
         /// </summary>
-        [JsonProperty("Bidder")]
+        [Newtonsoft.Json.JsonProperty("Bidder")]
         public string Bidder{ get; set; }
 
         /// <summary>
         /// 竞拍时间
         /// </summary>
-        [JsonProperty("AuctionTime")]
+        [Newtonsoft.Json.JsonProperty("AuctionTime")]
         public string AuctionTime{ get; set; }
 
         /// <summary>
         /// 竞拍价格 单位元
         /// </summary>
-        [JsonProperty("AuctionPrice")]
+        [Newtonsoft.Json.JsonProperty("AuctionPrice")]
         public float? AuctionPrice{ get; set; }
 
         /// <summary>
         /// 状态 up: 领先 down: 落后
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

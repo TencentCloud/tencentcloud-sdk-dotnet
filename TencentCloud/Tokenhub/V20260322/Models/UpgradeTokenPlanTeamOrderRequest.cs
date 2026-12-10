@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeTokenPlanTeamOrderRequest : AbstractModel
+    public class UpgradeTokenPlanTeamOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐 ID。可通过 DescribeTokenPlanList 接口获取。
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// 升配后的新规格额度。套餐类型为 enterprise 时表示积分额度，套餐类型为 enterprise-auto 时表示 Token 数。必须大于当前额度。
         /// </summary>
-        [JsonProperty("NewCreditOrToken")]
+        [Newtonsoft.Json.JsonProperty("NewCreditOrToken")]
         public long? NewCreditOrToken{ get; set; }
 
 

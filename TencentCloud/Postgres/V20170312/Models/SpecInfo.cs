@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpecInfo : AbstractModel
+    public class SpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域英文编码，对应RegionSet的Region字段
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 区域英文编码，对应ZoneSet的Zone字段
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 规格详细信息列表
         /// </summary>
-        [JsonProperty("SpecItemInfoList")]
+        [Newtonsoft.Json.JsonProperty("SpecItemInfoList")]
         public SpecItemInfo[] SpecItemInfoList{ get; set; }
 
         /// <summary>
         /// 支持KMS的地域
         /// </summary>
-        [JsonProperty("SupportKMSRegions")]
+        [Newtonsoft.Json.JsonProperty("SupportKMSRegions")]
         public string[] SupportKMSRegions{ get; set; }
 
 

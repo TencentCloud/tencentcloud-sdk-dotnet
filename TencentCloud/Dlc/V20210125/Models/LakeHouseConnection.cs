@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LakeHouseConnection : AbstractModel
+    public class LakeHouseConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>元数据服务id</p>
         /// </summary>
-        [JsonProperty("MetastoreEndpointServiceId")]
+        [Newtonsoft.Json.JsonProperty("MetastoreEndpointServiceId")]
         public string MetastoreEndpointServiceId{ get; set; }
 
         /// <summary>
         /// <p>endpoint服务id</p>
         /// </summary>
-        [JsonProperty("EndpointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndpointServiceId")]
         public string EndpointServiceId{ get; set; }
 
         /// <summary>
         /// <p>元数据url</p>
         /// </summary>
-        [JsonProperty("MetaStoreUrl")]
+        [Newtonsoft.Json.JsonProperty("MetaStoreUrl")]
         public string MetaStoreUrl{ get; set; }
 
         /// <summary>
         /// <p>ranger信息</p>
         /// </summary>
-        [JsonProperty("RangerConnection")]
+        [Newtonsoft.Json.JsonProperty("RangerConnection")]
         public RangerConnection RangerConnection{ get; set; }
 
         /// <summary>
         /// <p>hive版本</p>
         /// </summary>
-        [JsonProperty("HiveVersion")]
+        [Newtonsoft.Json.JsonProperty("HiveVersion")]
         public string HiveVersion{ get; set; }
 
         /// <summary>
         /// <p>存储位置</p>
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// <p>网络信息</p>
         /// </summary>
-        [JsonProperty("NetWork")]
+        [Newtonsoft.Json.JsonProperty("NetWork")]
         public NetWork NetWork{ get; set; }
 
 

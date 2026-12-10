@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathRewriteCreateObject : AbstractModel
+    public class PathRewriteCreateObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关部署组ID
         /// </summary>
-        [JsonProperty("GatewayGroupId")]
+        [Newtonsoft.Json.JsonProperty("GatewayGroupId")]
         public string GatewayGroupId{ get; set; }
 
         /// <summary>
         /// 正则表达式
         /// </summary>
-        [JsonProperty("Regex")]
+        [Newtonsoft.Json.JsonProperty("Regex")]
         public string Regex{ get; set; }
 
         /// <summary>
         /// 替换的内容
         /// </summary>
-        [JsonProperty("Replacement")]
+        [Newtonsoft.Json.JsonProperty("Replacement")]
         public string Replacement{ get; set; }
 
         /// <summary>
         /// 是否屏蔽映射后路径，Y: 是 N: 否
         /// </summary>
-        [JsonProperty("Blocked")]
+        [Newtonsoft.Json.JsonProperty("Blocked")]
         public string Blocked{ get; set; }
 
         /// <summary>
         /// 规则顺序，越小优先级越高
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
 

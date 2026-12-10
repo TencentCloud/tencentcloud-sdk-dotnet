@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalAcceleratorSet : AbstractModel
+    public class GlobalAcceleratorSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全球加速实例ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>全球加速实例名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>全球加速实例描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>全球加速实例创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>全球加速实例状态。</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>全球加速实例付费类型。</p>
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// <p>全球加速实例DdosId。</p>
         /// </summary>
-        [JsonProperty("DdosId")]
+        [Newtonsoft.Json.JsonProperty("DdosId")]
         public string DdosId{ get; set; }
 
         /// <summary>
         /// <p>所属加速实例监听器个数。</p>
         /// </summary>
-        [JsonProperty("ListenerCounts")]
+        [Newtonsoft.Json.JsonProperty("ListenerCounts")]
         public ulong? ListenerCounts{ get; set; }
 
         /// <summary>
         /// <p>所属加速实例加速地域个数。</p>
         /// </summary>
-        [JsonProperty("AcceleratorAreaCounts")]
+        [Newtonsoft.Json.JsonProperty("AcceleratorAreaCounts")]
         public ulong? AcceleratorAreaCounts{ get; set; }
 
         /// <summary>
         /// <p>全球加速实例状态。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>域名。</p>
         /// </summary>
-        [JsonProperty("Cname")]
+        [Newtonsoft.Json.JsonProperty("Cname")]
         public string Cname{ get; set; }
 
         /// <summary>
         /// <p>跨境类型；HighQuality（精品跨境）、Unicom（联通跨境）、NotAvailable（未开通）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CrossBorderType")]
+        [Newtonsoft.Json.JsonProperty("CrossBorderType")]
         public string CrossBorderType{ get; set; }
 
         /// <summary>
         /// <p>标签信息。</p>
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

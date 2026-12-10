@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewCertificate : AbstractModel
+    public class RenewCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 刷新证书信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TempCertificate")]
+        [Newtonsoft.Json.JsonProperty("TempCertificate")]
         public CertificateInfo TempCertificate{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LymphNode : AbstractModel
+    public class LymphNode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 索引
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long?[] Index{ get; set; }
 
         /// <summary>
         /// 部位
         /// </summary>
-        [JsonProperty("Part")]
+        [Newtonsoft.Json.JsonProperty("Part")]
         public Part Part{ get; set; }
 
         /// <summary>
         /// 原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 总数量
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 转移数量
         /// </summary>
-        [JsonProperty("TransferNum")]
+        [Newtonsoft.Json.JsonProperty("TransferNum")]
         public long? TransferNum{ get; set; }
 
         /// <summary>
         /// 淋巴结大小
         /// </summary>
-        [JsonProperty("Sizes")]
+        [Newtonsoft.Json.JsonProperty("Sizes")]
         public long?[] Sizes{ get; set; }
 
         /// <summary>
         /// 原文对应坐标
         /// </summary>
-        [JsonProperty("Coords")]
+        [Newtonsoft.Json.JsonProperty("Coords")]
         public Coord[] Coords{ get; set; }
 
 

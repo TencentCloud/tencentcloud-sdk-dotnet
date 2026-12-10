@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDispenseExternalRuleRequest : AbstractModel
+    public class DeleteDispenseExternalRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要删除的规则Id
         /// </summary>
-        [JsonProperty("RuleIdList")]
+        [Newtonsoft.Json.JsonProperty("RuleIdList")]
         public long?[] RuleIdList{ get; set; }
 
 

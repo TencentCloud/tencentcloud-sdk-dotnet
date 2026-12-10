@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditTrackRequest : AbstractModel
+    public class DescribeAuditTrackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跟踪集 ID
         /// </summary>
-        [JsonProperty("TrackId")]
+        [Newtonsoft.Json.JsonProperty("TrackId")]
         public ulong? TrackId{ get; set; }
 
 

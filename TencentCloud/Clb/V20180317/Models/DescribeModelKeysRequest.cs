@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelKeysRequest : AbstractModel
+    public class DescribeModelKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接入类型过滤：PublicBYOK/PublicCustom/PrivateCustom</p>
         /// </summary>
-        [JsonProperty("AccessType")]
+        [Newtonsoft.Json.JsonProperty("AccessType")]
         public string AccessType{ get; set; }
 
         /// <summary>
         /// <p>过滤条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>返回数量限制</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>翻页启始索引</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>服务提供商ID</p>
         /// </summary>
-        [JsonProperty("ServiceProviderIds")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderIds")]
         public string[] ServiceProviderIds{ get; set; }
 
 

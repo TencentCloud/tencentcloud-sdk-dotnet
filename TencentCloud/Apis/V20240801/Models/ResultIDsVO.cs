@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResultIDsVO : AbstractModel
+    public class ResultIDsVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结果ID数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IDs")]
+        [Newtonsoft.Json.JsonProperty("IDs")]
         public string[] IDs{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllKeysRequest : AbstractModel
+    public class DescribeAllKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 使用的DRM方案类型，接口取值WIDEVINE、FAIRPLAY、NORMALAES。
         /// </summary>
-        [JsonProperty("DrmType")]
+        [Newtonsoft.Json.JsonProperty("DrmType")]
         public string DrmType{ get; set; }
 
         /// <summary>
         /// Base64编码的Rsa公钥，用来加密出参中的SessionKey。
         /// 如果该参数为空，则出参中SessionKey为明文。
         /// </summary>
-        [JsonProperty("RsaPublicKey")]
+        [Newtonsoft.Json.JsonProperty("RsaPublicKey")]
         public string RsaPublicKey{ get; set; }
 
         /// <summary>
         /// 一个加密内容的唯一标识。
         /// </summary>
-        [JsonProperty("ContentId")]
+        [Newtonsoft.Json.JsonProperty("ContentId")]
         public string ContentId{ get; set; }
 
         /// <summary>
         /// 内容类型。接口取值VodVideo,LiveVideo。
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
 

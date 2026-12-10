@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20250903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceProtectionsResponse : AbstractModel
+    public class DescribeResourceProtectionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防护资源对应的防护实例列表。资源未绑定任何防护实例时，返回空数组。</p>
         /// </summary>
-        [JsonProperty("ResourceProtections")]
+        [Newtonsoft.Json.JsonProperty("ResourceProtections")]
         public ResourceProtection[] ResourceProtections{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

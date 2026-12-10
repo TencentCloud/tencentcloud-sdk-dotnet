@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePredictiveDialingCampaignsElement : AbstractModel
+    public class DescribePredictiveDialingCampaignsElement : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务 ID
         /// </summary>
-        [JsonProperty("CampaignId")]
+        [Newtonsoft.Json.JsonProperty("CampaignId")]
         public long? CampaignId{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 任务状态 0 待开始 1 进行中 2 已暂停 3 已终止 4 已完成
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务状态原因 0 正常 1 手动结束 2 超时结束
         /// </summary>
-        [JsonProperty("StatusReason")]
+        [Newtonsoft.Json.JsonProperty("StatusReason")]
         public long? StatusReason{ get; set; }
 
         /// <summary>
         /// 被叫号码个数
         /// </summary>
-        [JsonProperty("CalleeCount")]
+        [Newtonsoft.Json.JsonProperty("CalleeCount")]
         public long? CalleeCount{ get; set; }
 
         /// <summary>
         /// 已完成的被叫个数
         /// </summary>
-        [JsonProperty("FinishedCalleeCount")]
+        [Newtonsoft.Json.JsonProperty("FinishedCalleeCount")]
         public long? FinishedCalleeCount{ get; set; }
 
         /// <summary>
         /// 相同应用内多个任务运行优先级，从高到底 1 - 5
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// 使用的座席技能组 ID
         /// </summary>
-        [JsonProperty("SkillGroupId")]
+        [Newtonsoft.Json.JsonProperty("SkillGroupId")]
         public long? SkillGroupId{ get; set; }
 
 

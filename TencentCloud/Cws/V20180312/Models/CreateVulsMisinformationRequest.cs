@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulsMisinformationRequest : AbstractModel
+    public class CreateVulsMisinformationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞ID列表
         /// </summary>
-        [JsonProperty("VulIds")]
+        [Newtonsoft.Json.JsonProperty("VulIds")]
         public ulong?[] VulIds{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDirectConnectGatewayAttributeRequest : AbstractModel
+    public class ModifyDirectConnectGatewayAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专线网关唯一`ID`，形如：`dcg-9o233uri`。
         /// </summary>
-        [JsonProperty("DirectConnectGatewayId")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayId")]
         public string DirectConnectGatewayId{ get; set; }
 
         /// <summary>
         /// 专线网关名称，可任意命名，但不得超过60个字符。
         /// </summary>
-        [JsonProperty("DirectConnectGatewayName")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectGatewayName")]
         public string DirectConnectGatewayName{ get; set; }
 
         /// <summary>
         /// 云联网路由学习类型，可选值：`BGP`（自动学习）、`STATIC`（静态，即用户配置）。只有云联网类型专线网关且开启了BGP功能才支持修改`CcnRouteType`。
         /// </summary>
-        [JsonProperty("CcnRouteType")]
+        [Newtonsoft.Json.JsonProperty("CcnRouteType")]
         public string CcnRouteType{ get; set; }
 
         /// <summary>
         /// 云联网路由发布模式，可选值：`standard`（标准模式）、`exquisite`（精细模式）。只有云联网类型专线网关才支持修改`ModeType`。
         /// </summary>
-        [JsonProperty("ModeType")]
+        [Newtonsoft.Json.JsonProperty("ModeType")]
         public string ModeType{ get; set; }
 
 

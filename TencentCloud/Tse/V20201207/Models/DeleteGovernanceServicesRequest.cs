@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGovernanceServicesRequest : AbstractModel
+    public class DeleteGovernanceServicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// tse实例id。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 服务信息。
         /// </summary>
-        [JsonProperty("GovernanceServices")]
+        [Newtonsoft.Json.JsonProperty("GovernanceServices")]
         public GovernanceServiceInput[] GovernanceServices{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainRequest : AbstractModel
+    public class ModifyDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 7层监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 修改前的域名信息
         /// </summary>
-        [JsonProperty("OldDomain")]
+        [Newtonsoft.Json.JsonProperty("OldDomain")]
         public string OldDomain{ get; set; }
 
         /// <summary>
         /// 修改后的域名信息
         /// </summary>
-        [JsonProperty("NewDomain")]
+        [Newtonsoft.Json.JsonProperty("NewDomain")]
         public string NewDomain{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 携带该字段时并且CertificateId=default，表示使用监听器证书；
         /// 其他情况，使用该CertificateId指定的证书。
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 携带该字段时并且ClientCertificateId=default，表示使用监听器证书；
         /// 其他情况，使用该ClientCertificateId或PolyClientCertificateIds指定的证书。
         /// </summary>
-        [JsonProperty("ClientCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateId")]
         public string ClientCertificateId{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 携带该字段时并且ClientCertificateId=default，表示使用监听器证书；
         /// 其他情况，使用该ClientCertificateId或PolyClientCertificateIds指定的证书。
         /// </summary>
-        [JsonProperty("PolyClientCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("PolyClientCertificateIds")]
         public string[] PolyClientCertificateIds{ get; set; }
 
         /// <summary>
         /// 是否作为默认域名，默认为“否”
         /// </summary>
-        [JsonProperty("IsDefaultServer")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultServer")]
         public bool? IsDefaultServer{ get; set; }
 
 

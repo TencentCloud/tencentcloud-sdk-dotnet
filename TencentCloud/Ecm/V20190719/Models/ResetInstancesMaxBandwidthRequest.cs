@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetInstancesMaxBandwidthRequest : AbstractModel
+    public class ResetInstancesMaxBandwidthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待重置带宽上限的实例ID列表。在单次请求的过程中，单个region下的请求实例数上限为100。
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 修改后的最大出带宽上限。
         /// </summary>
-        [JsonProperty("MaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthOut")]
         public long? MaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 修改后的最大入带宽上限。
         /// </summary>
-        [JsonProperty("MaxBandwidthIn")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidthIn")]
         public long? MaxBandwidthIn{ get; set; }
 
 

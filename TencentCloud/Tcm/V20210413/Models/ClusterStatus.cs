@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterStatus : AbstractModel
+    public class ClusterStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,14 +30,14 @@ namespace TencentCloud.Tcm.V20210413.Models
         /// - LINK_FAILED: 关联失败
         /// - UNLINK_FAILED: 解关联失败
         /// </summary>
-        [JsonProperty("LinkState")]
+        [Newtonsoft.Json.JsonProperty("LinkState")]
         public string LinkState{ get; set; }
 
         /// <summary>
         /// 关联错误详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LinkErrorDetail")]
+        [Newtonsoft.Json.JsonProperty("LinkErrorDetail")]
         public string LinkErrorDetail{ get; set; }
 
 

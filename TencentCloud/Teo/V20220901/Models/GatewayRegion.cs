@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayRegion : AbstractModel
+    public class GatewayRegion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域 ID 。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// 中文地域名称。
         /// </summary>
-        [JsonProperty("CNName")]
+        [Newtonsoft.Json.JsonProperty("CNName")]
         public string CNName{ get; set; }
 
         /// <summary>
         /// 英文地域名称。
         /// </summary>
-        [JsonProperty("ENName")]
+        [Newtonsoft.Json.JsonProperty("ENName")]
         public string ENName{ get; set; }
 
 

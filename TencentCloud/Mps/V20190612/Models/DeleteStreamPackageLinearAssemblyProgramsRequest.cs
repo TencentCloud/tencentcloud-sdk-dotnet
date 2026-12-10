@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStreamPackageLinearAssemblyProgramsRequest : AbstractModel
+    public class DeleteStreamPackageLinearAssemblyProgramsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Program id列表。
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public string[] Ids{ get; set; }
 
 

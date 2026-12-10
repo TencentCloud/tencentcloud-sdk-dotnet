@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportVulListRequest : AbstractModel
+    public class ExportVulListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,13 +30,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Level - String - 是否必填：否 - 漏洞等级筛选 1:低 2:中 3:高 4:提示</li>
         /// <li>VulName- String - 是否必填：否 - 漏洞名称搜索</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 是否导出详情,1是 0不是
         /// </summary>
-        [JsonProperty("IfDetail")]
+        [Newtonsoft.Json.JsonProperty("IfDetail")]
         public ulong? IfDetail{ get; set; }
 
 

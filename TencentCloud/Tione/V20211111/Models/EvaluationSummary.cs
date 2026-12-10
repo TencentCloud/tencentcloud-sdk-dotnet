@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationSummary : AbstractModel
+    public class EvaluationSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 评测类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvaluationType")]
+        [Newtonsoft.Json.JsonProperty("EvaluationType")]
         public string EvaluationType{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 客观评测指标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ObjectiveMetrics")]
+        [Newtonsoft.Json.JsonProperty("ObjectiveMetrics")]
         public ObjectiveMetric[] ObjectiveMetrics{ get; set; }
 
         /// <summary>
         /// 主观评测指标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubjectiveMetrics")]
+        [Newtonsoft.Json.JsonProperty("SubjectiveMetrics")]
         public SubjectiveMetric[] SubjectiveMetrics{ get; set; }
 
         /// <summary>
         /// 评测名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
 

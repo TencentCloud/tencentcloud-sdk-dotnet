@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImportImageOsRequest : AbstractModel
+    public class DescribeImportImageOsRequest : TencentCloud.Common.AbstractModel
     {
         
 

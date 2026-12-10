@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelAlias : AbstractModel
+    public class ModelAlias : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型积分系数配置，包含 <code>InputCoefficient</code> 和 <code>OutputCoefficient</code>。</p><p>未配置时输入系数和输出系数均返回 1。</p>
         /// </summary>
-        [JsonProperty("Coefficient")]
+        [Newtonsoft.Json.JsonProperty("Coefficient")]
         public Coefficient Coefficient{ get; set; }
 
         /// <summary>
         /// <p>模型别名名称。</p><p>若用户配置了模型别名，则为该别名；未配置时为原始模型名称。</p>
         /// </summary>
-        [JsonProperty("ModelAliasName")]
+        [Newtonsoft.Json.JsonProperty("ModelAliasName")]
         public string ModelAliasName{ get; set; }
 
         /// <summary>
         /// <p>该模型别名下各 BYOK 实例（ServiceProvider）的积分系数明细，体现 ModelAlias 与 ServiceProvider 的层级关系。</p><p>默认返回该别名引用的全部实例；某实例返回 <code>Coefficient</code> 表示其单独配置了 ServiceProvider 维度系数，否则继承顶层 ModelAlias 的 <code>Coefficient</code>。</p><p>该别名当前无有效 BYOK 引用时返回空数组。</p>
         /// </summary>
-        [JsonProperty("ServiceProviderCoefficientSet")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderCoefficientSet")]
         public ServiceProviderCoefficient[] ServiceProviderCoefficientSet{ get; set; }
 
         /// <summary>
         /// <p>模型来源。</p><p>枚举值：</p><ul><li>BYOK：用户 BYOK 配置的模型。</li></ul>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// <p>状态</p><p>枚举值：</p><ul><li>Active： 正常可用</li><li>Configuring： 变配中</li><li>ConfigureFailed： 变配失败</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>模型输出模态</p><p>枚举值：</p><ul><li>chat ： 文本</li><li>embedding： 向量</li><li>rerank： 重排序</li><li>video： 视频</li></ul>
         /// </summary>
-        [JsonProperty("Capability")]
+        [Newtonsoft.Json.JsonProperty("Capability")]
         public string Capability{ get; set; }
 
         /// <summary>
         /// <p>分级积分系数配置</p>
         /// </summary>
-        [JsonProperty("CoefficientTiers")]
+        [Newtonsoft.Json.JsonProperty("CoefficientTiers")]
         public CoefficientTier[] CoefficientTiers{ get; set; }
 
         /// <summary>
         /// <p>峰谷积分系数配置</p>
         /// </summary>
-        [JsonProperty("CoefficientSchedule")]
+        [Newtonsoft.Json.JsonProperty("CoefficientSchedule")]
         public CoefficientScheduleRule[] CoefficientSchedule{ get; set; }
 
 

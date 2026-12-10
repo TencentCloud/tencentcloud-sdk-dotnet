@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GovernanceNamespace : AbstractModel
+    public class GovernanceNamespace : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命名空间名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>命名空间描述信息。</p>
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间。</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>命名空间下总服务数据量</p>
         /// </summary>
-        [JsonProperty("TotalServiceCount")]
+        [Newtonsoft.Json.JsonProperty("TotalServiceCount")]
         public long? TotalServiceCount{ get; set; }
 
         /// <summary>
         /// <p>命名空间下总健康实例数量</p>
         /// </summary>
-        [JsonProperty("TotalHealthInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("TotalHealthInstanceCount")]
         public long? TotalHealthInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>命名空间下总实例数量</p>
         /// </summary>
-        [JsonProperty("TotalInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("TotalInstanceCount")]
         public long? TotalInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>命名空间ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>是否可以编辑</p>
         /// </summary>
-        [JsonProperty("Editable")]
+        [Newtonsoft.Json.JsonProperty("Editable")]
         public bool? Editable{ get; set; }
 
         /// <summary>
         /// <p>可以操作此命名空间的用户ID列表</p>
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// <p>可以操作此命名空间的用户组ID列表</p>
         /// </summary>
-        [JsonProperty("GroupIds")]
+        [Newtonsoft.Json.JsonProperty("GroupIds")]
         public string[] GroupIds{ get; set; }
 
         /// <summary>
         /// <p>移除可以操作此命名空间的用户ID列表</p>
         /// </summary>
-        [JsonProperty("RemoveUserIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveUserIds")]
         public string[] RemoveUserIds{ get; set; }
 
         /// <summary>
         /// <p>移除可以操作此命名空间的用户组ID列表</p>
         /// </summary>
-        [JsonProperty("RemoveGroupIds")]
+        [Newtonsoft.Json.JsonProperty("RemoveGroupIds")]
         public string[] RemoveGroupIds{ get; set; }
 
         /// <summary>
         /// <p>该命名空间下的服务对哪些命名空间可见</p>
         /// </summary>
-        [JsonProperty("ServiceExportTo")]
+        [Newtonsoft.Json.JsonProperty("ServiceExportTo")]
         public string[] ServiceExportTo{ get; set; }
 
         /// <summary>
         /// <p>是否开启同步到全局注册中心</p>
         /// </summary>
-        [JsonProperty("SyncToGlobalRegistry")]
+        [Newtonsoft.Json.JsonProperty("SyncToGlobalRegistry")]
         public bool? SyncToGlobalRegistry{ get; set; }
 
         /// <summary>
         /// <p>元数据</p>
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public Metadata[] Metadatas{ get; set; }
 
 

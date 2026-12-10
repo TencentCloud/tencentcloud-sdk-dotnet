@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListenerBackend : AbstractModel
+    public class ListenerBackend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器 ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 监听器的协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 监听器的端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// 监听器下的规则信息（仅适用于HTTP/HTTPS监听器）
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public RuleTargets[] Rules{ get; set; }
 
         /// <summary>
         /// 监听器上绑定的后端服务列表（仅适用于TCP/UDP/TCP_SSL监听器）
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public Backend[] Targets{ get; set; }
 
         /// <summary>
         /// 若支持端口段，则为端口段结束端口；若不支持端口段，则为0
         /// </summary>
-        [JsonProperty("EndPort")]
+        [Newtonsoft.Json.JsonProperty("EndPort")]
         public long? EndPort{ get; set; }
 
 

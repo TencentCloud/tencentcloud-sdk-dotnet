@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWorkflowRunResponse : AbstractModel
+    public class DescribeWorkflowRunResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作流运行实例详情
         /// </summary>
-        [JsonProperty("WorkflowRun")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRun")]
         public WorkflowRunDetail WorkflowRun{ get; set; }
 
         /// <summary>
         /// 节点列表
         /// </summary>
-        [JsonProperty("NodeRuns")]
+        [Newtonsoft.Json.JsonProperty("NodeRuns")]
         public NodeRunBase[] NodeRuns{ get; set; }
 
         /// <summary>
         /// 子工作流对应的NodePath
         /// </summary>
-        [JsonProperty("SubWorkflowNodePath")]
+        [Newtonsoft.Json.JsonProperty("SubWorkflowNodePath")]
         public string SubWorkflowNodePath{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

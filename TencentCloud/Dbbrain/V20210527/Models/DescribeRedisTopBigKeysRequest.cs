@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRedisTopBigKeysRequest : AbstractModel
+    public class DescribeRedisTopBigKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDiagDBInstances](https://cloud.tencent.com/document/api/1130/57798) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值包括 "redis" - 云数据库 Redis。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 查询某个日期最新的任务，如2021-05-27，最早可为前30天的日期。该参数与AsyncRequestId参数不可同时为空。
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 排序字段，取值包括Capacity - 内存，ItemCount - 元素数量，默认为Capacity。
         /// </summary>
-        [JsonProperty("SortBy")]
+        [Newtonsoft.Json.JsonProperty("SortBy")]
         public string SortBy{ get; set; }
 
         /// <summary>
         /// key类型筛选条件，默认为不进行筛选，取值包括string, list, set, hash, sortedset, stream。
         /// </summary>
-        [JsonProperty("KeyType")]
+        [Newtonsoft.Json.JsonProperty("KeyType")]
         public string KeyType{ get; set; }
 
         /// <summary>
         /// 查询数目，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 异步任务ID。当为空时，选择最近任务的ID。
         /// </summary>
-        [JsonProperty("AsyncRequestId")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestId")]
         public long? AsyncRequestId{ get; set; }
 
         /// <summary>
         /// 分片节点序号列表。当列表为空时，选择所有分片节点。
         /// </summary>
-        [JsonProperty("ShardIds")]
+        [Newtonsoft.Json.JsonProperty("ShardIds")]
         public long?[] ShardIds{ get; set; }
 
         /// <summary>
         /// 是否仅查询未设置过期时间的大Key。
         /// 当为true时，仅查询未设置过期时间的大Key，默认为false。
         /// </summary>
-        [JsonProperty("UnExpireKey")]
+        [Newtonsoft.Json.JsonProperty("UnExpireKey")]
         public bool? UnExpireKey{ get; set; }
 
 

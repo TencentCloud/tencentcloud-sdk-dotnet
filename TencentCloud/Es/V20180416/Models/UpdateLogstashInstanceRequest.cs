@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateLogstashInstanceRequest : AbstractModel
+    public class UpdateLogstashInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例节点数量
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public ulong? NodeNum{ get; set; }
 
         /// <summary>
         /// 实例YML配置
         /// </summary>
-        [JsonProperty("YMLConfig")]
+        [Newtonsoft.Json.JsonProperty("YMLConfig")]
         public string YMLConfig{ get; set; }
 
         /// <summary>
         /// 客户自定义dns配置
         /// </summary>
-        [JsonProperty("UserDnsIp")]
+        [Newtonsoft.Json.JsonProperty("UserDnsIp")]
         public string UserDnsIp{ get; set; }
 
         /// <summary>
         /// 实例绑定的ES集群信息
         /// </summary>
-        [JsonProperty("BindedES")]
+        [Newtonsoft.Json.JsonProperty("BindedES")]
         public LogstashBindedES BindedES{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 扩展文件列表
         /// </summary>
-        [JsonProperty("ExtendedFiles")]
+        [Newtonsoft.Json.JsonProperty("ExtendedFiles")]
         public LogstashExtendedFile[] ExtendedFiles{ get; set; }
 
         /// <summary>
         /// 实例规格
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 节点磁盘容量
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// 可维护时间段
         /// </summary>
-        [JsonProperty("OperationDuration")]
+        [Newtonsoft.Json.JsonProperty("OperationDuration")]
         public OperationDurationUpdated OperationDuration{ get; set; }
 
         /// <summary>
         /// 多可用区部署
         /// </summary>
-        [JsonProperty("MultiZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("MultiZoneInfo")]
         public ZoneDetail[] MultiZoneInfo{ get; set; }
 
 

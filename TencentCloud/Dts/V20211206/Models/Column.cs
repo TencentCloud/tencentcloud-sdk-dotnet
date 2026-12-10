@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Column : AbstractModel
+    public class Column : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列名
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
         /// <summary>
         /// 新列名
         /// </summary>
-        [JsonProperty("NewColumnName")]
+        [Newtonsoft.Json.JsonProperty("NewColumnName")]
         public string NewColumnName{ get; set; }
 
 

@@ -17,180 +17,178 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoadBalancer : AbstractModel
+    public class LoadBalancer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡器ID
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 项目ID，通过v2/DescribeProject 接口获得
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 负载均衡器名称
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 负载均衡的类型 : open表示公网负载均衡类型，internal表示内网负载均衡类型
         /// </summary>
-        [JsonProperty("LoadBalancerType")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerType")]
         public string LoadBalancerType{ get; set; }
 
         /// <summary>
         /// 是否筛选独占集群，0表示非独占集群，1表示四层独占集群，2表示七层独占集群，3表示四层和七层独占集群，4表示共享容灾
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public ulong? Exclusive{ get; set; }
 
         /// <summary>
         /// 该负载均衡对应的tgw集群（fullnat,tunnel,dnat）
         /// </summary>
-        [JsonProperty("TgwSetType")]
+        [Newtonsoft.Json.JsonProperty("TgwSetType")]
         public string TgwSetType{ get; set; }
 
         /// <summary>
         /// 负载均衡域名。规则：1-60个小写英文字母、数字、点号“.”或连接线“-”。内网类型的负载均衡不能配置该字段
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 该负载均衡对应的所在的VpcId
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 该负载均衡对应的所在的SubnetId
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("LatestPayMode")]
+        [Newtonsoft.Json.JsonProperty("LatestPayMode")]
         public string LatestPayMode{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("StatusTime")]
+        [Newtonsoft.Json.JsonProperty("StatusTime")]
         public string StatusTime{ get; set; }
 
         /// <summary>
         /// 私有网络名称。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 私有网络Cidr。
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 负载均衡的IPV4的VIP。
         /// </summary>
-        [JsonProperty("LoadBalancerVips")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerVips")]
         public string[] LoadBalancerVips{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("SupportListenerTypes")]
+        [Newtonsoft.Json.JsonProperty("SupportListenerTypes")]
         public string[] SupportListenerTypes{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// 负载均衡个性化配置ID
         /// </summary>
-        [JsonProperty("ConfId")]
+        [Newtonsoft.Json.JsonProperty("ConfId")]
         public string ConfId{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("ConfName")]
+        [Newtonsoft.Json.JsonProperty("ConfName")]
         public string ConfName{ get; set; }
 
         /// <summary>
         /// 负载均衡的IPV6的VIP。
         /// </summary>
-        [JsonProperty("LoadBalancerVipv6s")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerVipv6s")]
         public string[] LoadBalancerVipv6s{ get; set; }
 
         /// <summary>
         /// 负载均衡IP协议类型。ipv4或者ipv6。
         /// </summary>
-        [JsonProperty("IpProtocolType")]
+        [Newtonsoft.Json.JsonProperty("IpProtocolType")]
         public string IpProtocolType{ get; set; }
 
         /// <summary>
         /// 保障型网关计费形式
         /// </summary>
-        [JsonProperty("BzPayMode")]
+        [Newtonsoft.Json.JsonProperty("BzPayMode")]
         public string BzPayMode{ get; set; }
 
         /// <summary>
         /// 保障型网关四层计费指标
         /// </summary>
-        [JsonProperty("BzL4Metrics")]
+        [Newtonsoft.Json.JsonProperty("BzL4Metrics")]
         public string BzL4Metrics{ get; set; }
 
         /// <summary>
         /// 保障型网关七层计费指标
         /// </summary>
-        [JsonProperty("BzL7Metrics")]
+        [Newtonsoft.Json.JsonProperty("BzL7Metrics")]
         public string BzL7Metrics{ get; set; }
 
         /// <summary>
         /// 该负载均衡对应的所在的整形类型的VpcId
         /// </summary>
-        [JsonProperty("IntVpcId")]
+        [Newtonsoft.Json.JsonProperty("IntVpcId")]
         public ulong? IntVpcId{ get; set; }
 
         /// <summary>
         /// 负载均衡的IPV6或者IPV4的VIP。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurVips")]
+        [Newtonsoft.Json.JsonProperty("CurVips")]
         public string[] CurVips{ get; set; }
 
 

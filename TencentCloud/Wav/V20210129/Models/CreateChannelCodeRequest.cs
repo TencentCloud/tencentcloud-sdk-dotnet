@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateChannelCodeRequest : AbstractModel
+    public class CreateChannelCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 欢迎语类型:0普通欢迎语,1渠道欢迎语
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 使用成员用户id集
         /// </summary>
-        [JsonProperty("UseUserId")]
+        [Newtonsoft.Json.JsonProperty("UseUserId")]
         public long?[] UseUserId{ get; set; }
 
         /// <summary>
         /// 使用成员企微账号id集
         /// </summary>
-        [JsonProperty("UseUserOpenId")]
+        [Newtonsoft.Json.JsonProperty("UseUserOpenId")]
         public string[] UseUserOpenId{ get; set; }
 
         /// <summary>
         /// 应用ID,字典表中的APP_TYPE值,多个已逗号分隔
         /// </summary>
-        [JsonProperty("AppIds")]
+        [Newtonsoft.Json.JsonProperty("AppIds")]
         public string AppIds{ get; set; }
 
         /// <summary>
         /// 渠道来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 渠道来源名称
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// 二维码名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public WeComTagDetail[] Tag{ get; set; }
 
         /// <summary>
         /// 自动通过好友：0开启 1关闭, 默认开启
         /// </summary>
-        [JsonProperty("SkipVerify")]
+        [Newtonsoft.Json.JsonProperty("SkipVerify")]
         public long? SkipVerify{ get; set; }
 
         /// <summary>
         /// 欢迎语id（通过欢迎语新增返回的id）
         /// </summary>
-        [JsonProperty("MsgId")]
+        [Newtonsoft.Json.JsonProperty("MsgId")]
         public long? MsgId{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 渠道类型 0 未知 1 公域 2私域
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public long? SourceType{ get; set; }
 
 

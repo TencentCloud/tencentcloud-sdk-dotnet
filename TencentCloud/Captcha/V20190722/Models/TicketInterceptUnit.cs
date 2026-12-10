@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TicketInterceptUnit : AbstractModel
+    public class TicketInterceptUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("DateKey")]
+        [Newtonsoft.Json.JsonProperty("DateKey")]
         public string DateKey{ get; set; }
 
         /// <summary>
         /// 票据验证拦截量
         /// </summary>
-        [JsonProperty("Intercept")]
+        [Newtonsoft.Json.JsonProperty("Intercept")]
         public long? Intercept{ get; set; }
 
 

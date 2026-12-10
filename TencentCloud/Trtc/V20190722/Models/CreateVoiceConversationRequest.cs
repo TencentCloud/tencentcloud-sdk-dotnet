@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVoiceConversationRequest : AbstractModel
+    public class CreateVoiceConversationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TRTC的<a href="https://cloud.tencent.com/document/product/647/46351#sdkappid">SdkAppId</a>，和对话的房间所对应的SdkAppId相同。</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>TRTC的<a href="https://cloud.tencent.com/document/product/647/46351#roomid">RoomId</a>，对话的TRTC房间所对应的RoomId。注：房间号类型默认为整型，若房间号类型为字符串，请通过RoomIdType指定。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// <p>房间信息RoomType，必须和对话的房间所对应的RoomId类型相同，0为整型房间号，1为字符串房间号。</p><p>枚举值：</p><ul><li>0： 数字房间号</li><li>1： 字符串房间号</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("RoomIdType")]
+        [Newtonsoft.Json.JsonProperty("RoomIdType")]
         public ulong? RoomIdType{ get; set; }
 
         /// <summary>
         /// <p>对话机器人相关配置。</p>
         /// </summary>
-        [JsonProperty("AgentConfig")]
+        [Newtonsoft.Json.JsonProperty("AgentConfig")]
         public VoiceConversationConfig AgentConfig{ get; set; }
 
         /// <summary>
         /// <p>对话链路模式：<code>Cascade</code>（默认，三段式）/ <code>S2S</code>（端到端语音大模型）。</p><p>枚举值：</p><ul><li>Cascade： 默认，三段式</li><li>S2S： 端到端语音大模型</li></ul><p>默认值：Cascade</p>
         /// </summary>
-        [JsonProperty("ConversationMode")]
+        [Newtonsoft.Json.JsonProperty("ConversationMode")]
         public string ConversationMode{ get; set; }
 
         /// <summary>
         /// <p>端到端语音大模型配置。<strong>仅 <code>S2S</code> 模式必填</strong>；<code>Cascade</code> 模式忽略。</p>
         /// </summary>
-        [JsonProperty("S2SConfig")]
+        [Newtonsoft.Json.JsonProperty("S2SConfig")]
         public VoiceConversationS2SConfig S2SConfig{ get; set; }
 
         /// <summary>
         /// <p>语音识别配置。<strong>仅 <code>Cascade</code> 模式必填</strong>；<code>S2S</code> 模式忽略。</p>
         /// </summary>
-        [JsonProperty("STTConfig")]
+        [Newtonsoft.Json.JsonProperty("STTConfig")]
         public VoiceConversationSTTConfig STTConfig{ get; set; }
 
         /// <summary>
         /// <p>大模型配置。<strong>仅 <code>Cascade</code> 模式必填</strong>；<code>S2S</code> 模式忽略。</p>
         /// </summary>
-        [JsonProperty("LLMConfig")]
+        [Newtonsoft.Json.JsonProperty("LLMConfig")]
         public VoiceConversationLLMConfig LLMConfig{ get; set; }
 
         /// <summary>
         /// <p>语音合成配置。<strong>仅 <code>Cascade</code> 模式必填</strong>；<code>S2S</code> 模式忽略。</p>
         /// </summary>
-        [JsonProperty("TTSConfig")]
+        [Newtonsoft.Json.JsonProperty("TTSConfig")]
         public VoiceConversationTTSConfig TTSConfig{ get; set; }
 
         /// <summary>
         /// <p>对话控制配置，<code>S2S</code> 模式不支持填写该参数。</p>
         /// </summary>
-        [JsonProperty("DialogConfig")]
+        [Newtonsoft.Json.JsonProperty("DialogConfig")]
         public VoiceConversationDialogConfig DialogConfig{ get; set; }
 
         /// <summary>
         /// <p>视觉理解配置，<code>S2S</code> 模式不支持填写该参数。</p>
         /// </summary>
-        [JsonProperty("VisionConfig")]
+        [Newtonsoft.Json.JsonProperty("VisionConfig")]
         public VoiceConversationVisionConfig VisionConfig{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCosAuditMonitorAccountRequest : AbstractModel
+    public class ModifyCosAuditMonitorAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 需要监测的appid信息
         /// </summary>
-        [JsonProperty("MonitorAppIdSet")]
+        [Newtonsoft.Json.JsonProperty("MonitorAppIdSet")]
         public ulong?[] MonitorAppIdSet{ get; set; }
 
         /// <summary>
         /// 选择存储桶映射关系
         /// </summary>
-        [JsonProperty("BindBucket")]
+        [Newtonsoft.Json.JsonProperty("BindBucket")]
         public CosBucketId[] BindBucket{ get; set; }
 
 

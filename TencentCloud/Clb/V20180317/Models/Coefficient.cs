@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Coefficient : AbstractModel
+    public class Coefficient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>缓存命中输入积分系数。</p><p>用于 provider prompt cache 命中的输入 token。</p><p>取值范围：[0, 5000]</p><p>默认值：3</p>
         /// </summary>
-        [JsonProperty("InputCachedCoefficient")]
+        [Newtonsoft.Json.JsonProperty("InputCachedCoefficient")]
         public float? InputCachedCoefficient{ get; set; }
 
         /// <summary>
         /// <p>缓存创建积分系数</p>
         /// </summary>
-        [JsonProperty("InputCacheCreationCoefficient")]
+        [Newtonsoft.Json.JsonProperty("InputCacheCreationCoefficient")]
         public float? InputCacheCreationCoefficient{ get; set; }
 
         /// <summary>
         /// <p>输入积分系数。</p><p>取值范围：[1, 5000]</p><p>默认值：25</p>
         /// </summary>
-        [JsonProperty("InputCoefficient")]
+        [Newtonsoft.Json.JsonProperty("InputCoefficient")]
         public float? InputCoefficient{ get; set; }
 
         /// <summary>
         /// <p>输出积分系数。</p><p>取值范围：[1, 5000]</p><p>默认值：100</p>
         /// </summary>
-        [JsonProperty("OutputCoefficient")]
+        [Newtonsoft.Json.JsonProperty("OutputCoefficient")]
         public float? OutputCoefficient{ get; set; }
 
         /// <summary>
         /// <p>输入图片系数</p>
         /// </summary>
-        [JsonProperty("InputImageCoefficient")]
+        [Newtonsoft.Json.JsonProperty("InputImageCoefficient")]
         public float? InputImageCoefficient{ get; set; }
 
         /// <summary>
         /// <p>输入视频每秒系数</p>
         /// </summary>
-        [JsonProperty("InputVideoSecondCoefficient")]
+        [Newtonsoft.Json.JsonProperty("InputVideoSecondCoefficient")]
         public float? InputVideoSecondCoefficient{ get; set; }
 
         /// <summary>
         /// <p>输出视频每秒系数</p>
         /// </summary>
-        [JsonProperty("OutputVideoSecondCoefficient")]
+        [Newtonsoft.Json.JsonProperty("OutputVideoSecondCoefficient")]
         public float? OutputVideoSecondCoefficient{ get; set; }
 
         /// <summary>
         /// <p>输出图片系数</p>
         /// </summary>
-        [JsonProperty("OutputImageCoefficient")]
+        [Newtonsoft.Json.JsonProperty("OutputImageCoefficient")]
         public float? OutputImageCoefficient{ get; set; }
 
         /// <summary>
         /// <p>Realtime 音频输入积分系数，单位为积分/百万音频 Token。</p><p>取值范围：[0, 5000]</p><p>默认值：80</p><p>仅 Capability=realtime 支持，最多 6 位小数。修改时未提供此字段则保留旧值；0 表示零价，不接受 null。</p>
         /// </summary>
-        [JsonProperty("InputAudioTokenCoefficient")]
+        [Newtonsoft.Json.JsonProperty("InputAudioTokenCoefficient")]
         public float? InputAudioTokenCoefficient{ get; set; }
 
         /// <summary>
         /// <p>Realtime 音频缓存命中输入积分系数，单位为积分/百万音频 Token。</p><p>取值范围：[0, 5000]</p><p>默认值：5</p><p>仅 Capability=realtime 支持，最多 6 位小数。修改时未提供此字段则保留旧值；0 表示零价，不接受 null。</p>
         /// </summary>
-        [JsonProperty("InputCachedAudioTokenCoefficient")]
+        [Newtonsoft.Json.JsonProperty("InputCachedAudioTokenCoefficient")]
         public float? InputCachedAudioTokenCoefficient{ get; set; }
 
         /// <summary>
         /// <p>Realtime 图像输入积分系数，单位为积分/百万图像 Token。</p><p>取值范围：[0, 5000]</p><p>默认值：12.5</p><p>仅 Capability=realtime 支持，最多 6 位小数。修改时未提供此字段则保留旧值；0 表示零价，不接受 null。</p>
         /// </summary>
-        [JsonProperty("InputImageTokenCoefficient")]
+        [Newtonsoft.Json.JsonProperty("InputImageTokenCoefficient")]
         public float? InputImageTokenCoefficient{ get; set; }
 
         /// <summary>
         /// <p>Realtime 图像缓存命中输入积分系数，单位为积分/百万图像 Token。</p><p>取值范围：[0, 5000]</p><p>默认值：5</p><p>仅 Capability=realtime 支持，最多 6 位小数。修改时未提供此字段则保留旧值；0 表示零价，不接受 null。</p>
         /// </summary>
-        [JsonProperty("InputCachedImageTokenCoefficient")]
+        [Newtonsoft.Json.JsonProperty("InputCachedImageTokenCoefficient")]
         public float? InputCachedImageTokenCoefficient{ get; set; }
 
         /// <summary>
         /// <p>Realtime 音频输出积分系数，单位为积分/百万音频 Token。</p><p>取值范围：[0, 5000]</p><p>默认值：300</p><p>仅 Capability=realtime 支持，最多 6 位小数。修改时未提供此字段则保留旧值；0 表示零价，不接受 null。</p>
         /// </summary>
-        [JsonProperty("OutputAudioTokenCoefficient")]
+        [Newtonsoft.Json.JsonProperty("OutputAudioTokenCoefficient")]
         public float? OutputAudioTokenCoefficient{ get; set; }
 
 

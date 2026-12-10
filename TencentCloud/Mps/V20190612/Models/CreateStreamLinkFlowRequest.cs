@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamLinkFlowRequest : AbstractModel
+    public class CreateStreamLinkFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 最大带宽，单位bps，可选[10000000, 20000000, 50000000]。
         /// </summary>
-        [JsonProperty("MaxBandwidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandwidth")]
         public long? MaxBandwidth{ get; set; }
 
         /// <summary>
         /// 流的输入组。
         /// </summary>
-        [JsonProperty("InputGroup")]
+        [Newtonsoft.Json.JsonProperty("InputGroup")]
         public CreateInput[] InputGroup{ get; set; }
 
         /// <summary>
         /// 该Flow关联的媒体传输事件ID，每个flow只能关联一个Event。
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public string EventId{ get; set; }
 
         /// <summary>
         /// 流的输出组。
         /// </summary>
-        [JsonProperty("OutputGroup")]
+        [Newtonsoft.Json.JsonProperty("OutputGroup")]
         public CreateOutputInfo[] OutputGroup{ get; set; }
 
 

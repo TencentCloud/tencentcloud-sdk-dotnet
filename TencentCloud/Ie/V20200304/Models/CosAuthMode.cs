@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosAuthMode : AbstractModel
+    public class CosAuthMode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 3：临时key授权。
         /// 注意：目前智能编辑还不支持临时key授权；画质重生目前只支持bucket授权
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// cos账号托管id，Type等于1时必选。
         /// </summary>
-        [JsonProperty("HostedId")]
+        [Newtonsoft.Json.JsonProperty("HostedId")]
         public string HostedId{ get; set; }
 
         /// <summary>
         /// cos身份识别id，Type等于3时必选。
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// cos身份秘钥，Type等于3时必选。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// 临时授权 token，Type等于3时必选。
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
 

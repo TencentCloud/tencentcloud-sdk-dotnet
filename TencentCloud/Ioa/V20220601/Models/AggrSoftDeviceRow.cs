@@ -17,152 +17,150 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AggrSoftDeviceRow : AbstractModel
+    public class AggrSoftDeviceRow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>终端名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// <p>最近登录账号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastLoginAccount")]
+        [Newtonsoft.Json.JsonProperty("LastLoginAccount")]
         public string LastLoginAccount{ get; set; }
 
         /// <summary>
         /// <p>终端用户名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeviceUserName")]
+        [Newtonsoft.Json.JsonProperty("DeviceUserName")]
         public string DeviceUserName{ get; set; }
 
         /// <summary>
         /// <p>软件版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>是否盗版</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PiracyRisk")]
+        [Newtonsoft.Json.JsonProperty("PiracyRisk")]
         public long? PiracyRisk{ get; set; }
 
         /// <summary>
         /// <p>盗版原因</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PiracyReason")]
+        [Newtonsoft.Json.JsonProperty("PiracyReason")]
         public string PiracyReason{ get; set; }
 
         /// <summary>
         /// <p>安装时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstallTime")]
+        [Newtonsoft.Json.JsonProperty("InstallTime")]
         public string InstallTime{ get; set; }
 
         /// <summary>
         /// <p>用户目录</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserPath")]
+        [Newtonsoft.Json.JsonProperty("UserPath")]
         public string UserPath{ get; set; }
 
         /// <summary>
         /// <p>所在分组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserGroup")]
+        [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
         /// <p>IP</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
         /// <p>MAC</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MAC")]
+        [Newtonsoft.Json.JsonProperty("MAC")]
         public string MAC{ get; set; }
 
         /// <summary>
         /// <p>使用时长</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseTime")]
+        [Newtonsoft.Json.JsonProperty("UseTime")]
         public long? UseTime{ get; set; }
 
         /// <summary>
         /// <p>设备ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public long? DeviceId{ get; set; }
 
         /// <summary>
         /// <p>软件全名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FullSoftName")]
+        [Newtonsoft.Json.JsonProperty("FullSoftName")]
         public string FullSoftName{ get; set; }
 
         /// <summary>
         /// <p>数据ID（唯一）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>该终端此款软件可升级到的目标版本号</p>
         /// </summary>
-        [JsonProperty("NewVersion")]
+        [Newtonsoft.Json.JsonProperty("NewVersion")]
         public string NewVersion{ get; set; }
 
         /// <summary>
         /// <p>该软件对应运营配置的可升级id</p>
         /// </summary>
-        [JsonProperty("UpgradeSoftId")]
+        [Newtonsoft.Json.JsonProperty("UpgradeSoftId")]
         public long? UpgradeSoftId{ get; set; }
 
         /// <summary>
         /// <p>终端备注名</p>
         /// </summary>
-        [JsonProperty("RemarkName")]
+        [Newtonsoft.Json.JsonProperty("RemarkName")]
         public string RemarkName{ get; set; }
 
         /// <summary>
         /// <p>软件id</p>
         /// </summary>
-        [JsonProperty("SoftwareId")]
+        [Newtonsoft.Json.JsonProperty("SoftwareId")]
         public long? SoftwareId{ get; set; }
 
         /// <summary>
         /// <p>0:win 2:mac</p>
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public long? OsType{ get; set; }
 
         /// <summary>
         /// <p>所有权</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
 

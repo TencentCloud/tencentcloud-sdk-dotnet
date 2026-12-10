@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogIndexRuleInfo : AbstractModel
+    public class LogIndexRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全文索引</p>
         /// </summary>
-        [JsonProperty("FullText")]
+        [Newtonsoft.Json.JsonProperty("FullText")]
         public LogFullTextInfo FullText{ get; set; }
 
         /// <summary>
         /// <p>键值索引</p>
         /// </summary>
-        [JsonProperty("KeyValue")]
+        [Newtonsoft.Json.JsonProperty("KeyValue")]
         public LogRuleKeyValueInfo KeyValue{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public LogRuleKeyValueInfo Tag{ get; set; }
 
         /// <summary>
         /// <p>动态索引</p>
         /// </summary>
-        [JsonProperty("DynamicIndex")]
+        [Newtonsoft.Json.JsonProperty("DynamicIndex")]
         public LogDynamicIndex DynamicIndex{ get; set; }
 
 

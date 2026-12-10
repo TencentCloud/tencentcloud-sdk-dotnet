@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdcpg.V20211118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cluster : AbstractModel
+    public class Cluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID，集群的唯一标识
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名字，不修改时默认和集群ID相同
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// TDSQL-C PostgreSQL 合入的社区版本号
         /// </summary>
-        [JsonProperty("DBVersion")]
+        [Newtonsoft.Json.JsonProperty("DBVersion")]
         public string DBVersion{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
@@ -70,31 +68,31 @@ namespace TencentCloud.Tdcpg.V20211118.Models
         ///  - deleting : 删除中
         ///  - deleted : 已删除
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 集群状态中文含义
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 集群创建时间。按照RFC3339标准表示，并且使用东八区时区时间，格式为：YYYY-MM-DDThh:mm:ss+08:00。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 存储当前使用量，单位GiB
         /// </summary>
-        [JsonProperty("StorageUsed")]
+        [Newtonsoft.Json.JsonProperty("StorageUsed")]
         public float? StorageUsed{ get; set; }
 
         /// <summary>
         /// 存储最大使用量，单位GiB
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public ulong? StorageLimit{ get; set; }
 
         /// <summary>
@@ -102,13 +100,13 @@ namespace TencentCloud.Tdcpg.V20211118.Models
         ///  - PREPAID : 预付费，即包年包月
         ///  - POSTPAID_BY_HOUR : 按小时结算后付费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 预付费集群到期时间。按照RFC3339标准表示，并且使用东八区时区时间，格式为：YYYY-MM-DDThh:mm:ss+08:00。
         /// </summary>
-        [JsonProperty("PayPeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PayPeriodEndTime")]
         public string PayPeriodEndTime{ get; set; }
 
         /// <summary>
@@ -116,37 +114,37 @@ namespace TencentCloud.Tdcpg.V20211118.Models
         ///  - 0 : 到期不自动续费
         ///  - 1 : 到期自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 数据库字符集
         /// </summary>
-        [JsonProperty("DBCharset")]
+        [Newtonsoft.Json.JsonProperty("DBCharset")]
         public string DBCharset{ get; set; }
 
         /// <summary>
         /// 集群内实例的数量
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
         /// 集群内访问点信息
         /// </summary>
-        [JsonProperty("EndpointSet")]
+        [Newtonsoft.Json.JsonProperty("EndpointSet")]
         public Endpoint[] EndpointSet{ get; set; }
 
         /// <summary>
         /// TDSQL-C PostgreSQL 合入的社区主要版本号
         /// </summary>
-        [JsonProperty("DBMajorVersion")]
+        [Newtonsoft.Json.JsonProperty("DBMajorVersion")]
         public string DBMajorVersion{ get; set; }
 
         /// <summary>
         /// TDSQL-C PostgreSQL 内核版本号
         /// </summary>
-        [JsonProperty("DBKernelVersion")]
+        [Newtonsoft.Json.JsonProperty("DBKernelVersion")]
         public string DBKernelVersion{ get; set; }
 
         /// <summary>
@@ -155,7 +153,7 @@ namespace TencentCloud.Tdcpg.V20211118.Models
         ///  - POSTPAID_BY_HOUR：按小时后付费
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoragePayMode")]
+        [Newtonsoft.Json.JsonProperty("StoragePayMode")]
         public string StoragePayMode{ get; set; }
 
 

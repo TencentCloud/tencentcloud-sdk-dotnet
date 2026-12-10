@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Value : AbstractModel
+    public class Value : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自动识别的字段内容
         /// </summary>
-        [JsonProperty("AutoContent")]
+        [Newtonsoft.Json.JsonProperty("AutoContent")]
         public string AutoContent{ get; set; }
 
         /// <summary>
         /// 四点坐标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Coord")]
+        [Newtonsoft.Json.JsonProperty("Coord")]
         public Polygon Coord{ get; set; }
 
         /// <summary>
         /// 页数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public string PageIndex{ get; set; }
 
 

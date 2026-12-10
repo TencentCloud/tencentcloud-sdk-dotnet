@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineStrategyDetailResponse : AbstractModel
+    public class DescribeBaselineStrategyDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略扫描通过率
         /// </summary>
-        [JsonProperty("PassRate")]
+        [Newtonsoft.Json.JsonProperty("PassRate")]
         public ulong? PassRate{ get; set; }
 
         /// <summary>
         /// 策略名
         /// </summary>
-        [JsonProperty("StrategyName")]
+        [Newtonsoft.Json.JsonProperty("StrategyName")]
         public string StrategyName{ get; set; }
 
         /// <summary>
         /// 策略扫描周期(天)
         /// </summary>
-        [JsonProperty("ScanCycle")]
+        [Newtonsoft.Json.JsonProperty("ScanCycle")]
         public string ScanCycle{ get; set; }
 
         /// <summary>
         /// 定期检测时间, 该时间下发扫描
         /// </summary>
-        [JsonProperty("ScanAt")]
+        [Newtonsoft.Json.JsonProperty("ScanAt")]
         public string ScanAt{ get; set; }
 
         /// <summary>
         /// 扫描范围是否全部服务器, 1:是  0:否, 为1则为全部专业版主机
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
@@ -62,37 +60,37 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// lh: 轻量应用服务器
         /// ohter: 混合云机器
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 主机地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 用户该策略下的所有主机id
         /// </summary>
-        [JsonProperty("Quuids")]
+        [Newtonsoft.Json.JsonProperty("Quuids")]
         public string[] Quuids{ get; set; }
 
         /// <summary>
         /// 用户该策略下所有的基线id
         /// </summary>
-        [JsonProperty("CategoryIds")]
+        [Newtonsoft.Json.JsonProperty("CategoryIds")]
         public string[] CategoryIds{ get; set; }
 
         /// <summary>
         /// 1 表示扫描过, 0没扫描过
         /// </summary>
-        [JsonProperty("IfScanned")]
+        [Newtonsoft.Json.JsonProperty("IfScanned")]
         public ulong? IfScanned{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

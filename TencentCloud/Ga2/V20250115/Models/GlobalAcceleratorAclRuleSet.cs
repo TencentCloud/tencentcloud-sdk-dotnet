@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GlobalAcceleratorAclRuleSet : AbstractModel
+    public class GlobalAcceleratorAclRuleSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 访问控制策略ID。
         /// </summary>
-        [JsonProperty("GlobalAcceleratorPolicyId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorPolicyId")]
         public string GlobalAcceleratorPolicyId{ get; set; }
 
         /// <summary>
         /// Acl规则ID。
         /// </summary>
-        [JsonProperty("GlobalAcceleratorAclRuleId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorAclRuleId")]
         public string GlobalAcceleratorAclRuleId{ get; set; }
 
         /// <summary>
         /// 协议。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 端口。
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 网段。
         /// </summary>
-        [JsonProperty("SourceCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("SourceCidrBlock")]
         public string SourceCidrBlock{ get; set; }
 
         /// <summary>
         /// 动作。
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// 描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

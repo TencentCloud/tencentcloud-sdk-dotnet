@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeExternalSourceAIServiceTaskRequest : AbstractModel
+    public class InvokeExternalSourceAIServiceTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品 ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
@@ -36,31 +34,31 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `Highlight`：视频浓缩
         /// - `VideoToText`：视频语义理解
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 分析外部传入的视频 URL 列表，支持 HLS 点播（m3u8）及常见视频格式（mp4 等）
         /// </summary>
-        [JsonProperty("VideoURLs")]
+        [Newtonsoft.Json.JsonProperty("VideoURLs")]
         public string[] VideoURLs{ get; set; }
 
         /// <summary>
         /// 自定义任务 ID
         /// </summary>
-        [JsonProperty("CustomId")]
+        [Newtonsoft.Json.JsonProperty("CustomId")]
         public string CustomId{ get; set; }
 
         /// <summary>
         /// 视频分析配置参数
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// 视频分析识别区域
         /// </summary>
-        [JsonProperty("ROI")]
+        [Newtonsoft.Json.JsonProperty("ROI")]
         public string ROI{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAuditLogFileRequest : AbstractModel
+    public class CreateAuditLogFileRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 开始时间，格式为："2017-07-12 10:29:20"。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，格式为："2017-07-12 10:29:20"。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 排序方式。支持值包括："ASC" - 升序，"DESC" - 降序。
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
@@ -54,26 +52,26 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// "affectRows" - 影响行数；
         /// "execTime" - 执行时间。
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 已废弃。
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         [System.Obsolete]
         public AuditLogFilter Filter{ get; set; }
 
         /// <summary>
         /// 审计日志过滤条件
         /// </summary>
-        [JsonProperty("LogFilter")]
+        [Newtonsoft.Json.JsonProperty("LogFilter")]
         public InstanceAuditLogFilter[] LogFilter{ get; set; }
 
         /// <summary>
         /// 审计日志列
         /// </summary>
-        [JsonProperty("ColumnFilter")]
+        [Newtonsoft.Json.JsonProperty("ColumnFilter")]
         public string[] ColumnFilter{ get; set; }
 
 

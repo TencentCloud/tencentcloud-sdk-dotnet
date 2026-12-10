@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTableUpdateRecord : AbstractModel
+    public class TriggerTableUpdateRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表全名</p><p>参数格式：格式 catalog.schema.table</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableQualifier")]
+        [Newtonsoft.Json.JsonProperty("TableQualifier")]
         public string TableQualifier{ get; set; }
 
         /// <summary>
         /// <p>表更新时间</p><p>参数格式：时间戳格式，如：1792951200000</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>表更新版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateVersion")]
+        [Newtonsoft.Json.JsonProperty("UpdateVersion")]
         public string UpdateVersion{ get; set; }
 
         /// <summary>
         /// <p>数据资产ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetGuid")]
+        [Newtonsoft.Json.JsonProperty("AssetGuid")]
         public string AssetGuid{ get; set; }
 
 

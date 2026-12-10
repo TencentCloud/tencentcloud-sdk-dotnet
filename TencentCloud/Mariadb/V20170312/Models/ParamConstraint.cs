@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamConstraint : AbstractModel
+    public class ParamConstraint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 约束类型,如枚举enum，区间section
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 约束类型为enum时的可选值列表
         /// </summary>
-        [JsonProperty("Enum")]
+        [Newtonsoft.Json.JsonProperty("Enum")]
         public string Enum{ get; set; }
 
         /// <summary>
         /// 约束类型为section时的范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Range")]
+        [Newtonsoft.Json.JsonProperty("Range")]
         public ConstraintRange Range{ get; set; }
 
         /// <summary>
         /// 约束类型为string时的可选值列表
         /// </summary>
-        [JsonProperty("String")]
+        [Newtonsoft.Json.JsonProperty("String")]
         public string String{ get; set; }
 
 

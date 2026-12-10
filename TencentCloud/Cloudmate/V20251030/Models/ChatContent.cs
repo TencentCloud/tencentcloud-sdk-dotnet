@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cloudmate.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatContent : AbstractModel
+    public class ChatContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,14 +29,14 @@ namespace TencentCloud.Cloudmate.V20251030.Models
         ///  - model_output
         ///  - knowledge
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 内容分片
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Parts")]
+        [Newtonsoft.Json.JsonProperty("Parts")]
         public ChatEventContentPart[] Parts{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PerformanceEvaluationConfig : AbstractModel
+    public class PerformanceEvaluationConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>性能评测配置名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>性能评测模式</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>多并发模式配置</p>
         /// </summary>
-        [JsonProperty("ConcurrencyTestConfig")]
+        [Newtonsoft.Json.JsonProperty("ConcurrencyTestConfig")]
         public ConcurrencyTestConfig ConcurrencyTestConfig{ get; set; }
 
         /// <summary>
         /// <p>容量探测配置</p>
         /// </summary>
-        [JsonProperty("CapacityProbeConfig")]
+        [Newtonsoft.Json.JsonProperty("CapacityProbeConfig")]
         public CapacityProbingConfig CapacityProbeConfig{ get; set; }
 
         /// <summary>
         /// <p>指标名列表</p>
         /// </summary>
-        [JsonProperty("ObservedMetrics")]
+        [Newtonsoft.Json.JsonProperty("ObservedMetrics")]
         public string[] ObservedMetrics{ get; set; }
 
         /// <summary>
         /// <p>评测集</p>
         /// </summary>
-        [JsonProperty("EvaluationSet")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSet")]
         public EvaluationSet EvaluationSet{ get; set; }
 
         /// <summary>
         /// <p>评测集来源</p>
         /// </summary>
-        [JsonProperty("DatasetSource")]
+        [Newtonsoft.Json.JsonProperty("DatasetSource")]
         public string DatasetSource{ get; set; }
 
         /// <summary>
         /// <p>Tokenizer路径</p>
         /// </summary>
-        [JsonProperty("TokenizerPath")]
+        [Newtonsoft.Json.JsonProperty("TokenizerPath")]
         public string TokenizerPath{ get; set; }
 
         /// <summary>
         /// <p>推理超参</p>
         /// </summary>
-        [JsonProperty("InferenceParams")]
+        [Newtonsoft.Json.JsonProperty("InferenceParams")]
         public string InferenceParams{ get; set; }
 
         /// <summary>
         /// CLS 日志数据回放模式配置 【后端校验】Mode = LOG_REPLAY 时必填
         /// </summary>
-        [JsonProperty("LogReplayConfig")]
+        [Newtonsoft.Json.JsonProperty("LogReplayConfig")]
         public LogReplayConfig LogReplayConfig{ get; set; }
 
 

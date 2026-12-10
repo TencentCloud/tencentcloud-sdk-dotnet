@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEdgeClusterUpgradeInfoRequest : AbstractModel
+    public class DescribeEdgeClusterUpgradeInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 要升级到的TKEEdge版本
         /// </summary>
-        [JsonProperty("EdgeVersion")]
+        [Newtonsoft.Json.JsonProperty("EdgeVersion")]
         public string EdgeVersion{ get; set; }
 
 

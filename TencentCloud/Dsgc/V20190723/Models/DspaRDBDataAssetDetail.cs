@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaRDBDataAssetDetail : AbstractModel
+    public class DspaRDBDataAssetDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源ID
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 数据库类型
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 数据库表名称
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 数据库表字段名称
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 数据分类
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// 敏感等级
         /// </summary>
-        [JsonProperty("LevelRiskName")]
+        [Newtonsoft.Json.JsonProperty("LevelRiskName")]
         public string LevelRiskName{ get; set; }
 
         /// <summary>
         /// 分级风险分数，1-10，最小值为1，最大值为10
         /// </summary>
-        [JsonProperty("LevelRiskScore")]
+        [Newtonsoft.Json.JsonProperty("LevelRiskScore")]
         public long? LevelRiskScore{ get; set; }
 
         /// <summary>
         /// 可信分
         /// </summary>
-        [JsonProperty("TrustedScore")]
+        [Newtonsoft.Json.JsonProperty("TrustedScore")]
         public string TrustedScore{ get; set; }
 
         /// <summary>
         /// 资源所在地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// 字段扫描结果ID
         /// </summary>
-        [JsonProperty("FieldResultId")]
+        [Newtonsoft.Json.JsonProperty("FieldResultId")]
         public string FieldResultId{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public long? RuleId{ get; set; }
 
         /// <summary>
         /// 分级ID
         /// </summary>
-        [JsonProperty("LevelId")]
+        [Newtonsoft.Json.JsonProperty("LevelId")]
         public long? LevelId{ get; set; }
 
         /// <summary>
         /// 分类ID
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("DataSourceName")]
+        [Newtonsoft.Json.JsonProperty("DataSourceName")]
         public string DataSourceName{ get; set; }
 
         /// <summary>
         /// 保护措施
         /// </summary>
-        [JsonProperty("SafeGuard")]
+        [Newtonsoft.Json.JsonProperty("SafeGuard")]
         public DspaSafeGuard SafeGuard{ get; set; }
 
         /// <summary>
         /// 分类路径
         /// </summary>
-        [JsonProperty("CategoryFullPath")]
+        [Newtonsoft.Json.JsonProperty("CategoryFullPath")]
         public string CategoryFullPath{ get; set; }
 
         /// <summary>
         /// 0.系统识别，1人工打标
         /// </summary>
-        [JsonProperty("IdentifyType")]
+        [Newtonsoft.Json.JsonProperty("IdentifyType")]
         public long? IdentifyType{ get; set; }
 
         /// <summary>
         /// 0未核查 1已核查
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public long? CheckStatus{ get; set; }
 
         /// <summary>
         /// 0非敏感，1敏感
         /// </summary>
-        [JsonProperty("IsSensitiveData")]
+        [Newtonsoft.Json.JsonProperty("IsSensitiveData")]
         public long? IsSensitiveData{ get; set; }
 
         /// <summary>
         /// 模式名
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
 

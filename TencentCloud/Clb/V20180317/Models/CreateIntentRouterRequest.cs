@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIntentRouterRequest : AbstractModel
+    public class CreateIntentRouterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>路由名称，用作LiteLLM的model_name。</p><p>必须以"IntentRouter/"为前缀，后缀仅支持字母、数字、连字符和下划线，后缀长度1-128个字符。</p>
         /// </summary>
-        [JsonProperty("RouteName")]
+        [Newtonsoft.Json.JsonProperty("RouteName")]
         public string RouteName{ get; set; }
 
         /// <summary>
         /// <p>Tier配置列表。</p><p>每个Tier至少包含一个模型，模型名称必须是已关联到该实例的模型。</p>
         /// </summary>
-        [JsonProperty("Tiers")]
+        [Newtonsoft.Json.JsonProperty("Tiers")]
         public TierItem[] Tiers{ get; set; }
 
         /// <summary>
         /// <p>意图路由描述。</p>
         /// </summary>
-        [JsonProperty("RouterDescribe")]
+        [Newtonsoft.Json.JsonProperty("RouterDescribe")]
         public string RouterDescribe{ get; set; }
 
         /// <summary>
         /// <p>意图路由使用决策模型配置</p>
         /// </summary>
-        [JsonProperty("DecisionModelConfig")]
+        [Newtonsoft.Json.JsonProperty("DecisionModelConfig")]
         public IntentRouterDecisionModelConfig DecisionModelConfig{ get; set; }
 
 

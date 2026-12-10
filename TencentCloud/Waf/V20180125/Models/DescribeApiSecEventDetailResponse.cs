@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiSecEventDetailResponse : AbstractModel
+    public class DescribeApiSecEventDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>事件基本信息</p>
         /// </summary>
-        [JsonProperty("EventInfo")]
+        [Newtonsoft.Json.JsonProperty("EventInfo")]
         public ApiEvent EventInfo{ get; set; }
 
         /// <summary>
         /// <p>攻击源详情</p>
         /// </summary>
-        [JsonProperty("AttackSource")]
+        [Newtonsoft.Json.JsonProperty("AttackSource")]
         public ApiSecAttackSource[] AttackSource{ get; set; }
 
         /// <summary>
         /// <p>变更历史</p>
         /// </summary>
-        [JsonProperty("ChangeHistory")]
+        [Newtonsoft.Json.JsonProperty("ChangeHistory")]
         public ApiSecEventChange[] ChangeHistory{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApiInfo : AbstractModel
+    public class ApiInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API的id
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// API名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// API所属应用的id
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// API所属的项目空间的id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// API所属目录的编码
         /// </summary>
-        [JsonProperty("PoiCode")]
+        [Newtonsoft.Json.JsonProperty("PoiCode")]
         public string PoiCode{ get; set; }
 
         /// <summary>
         ///  接口分类0. 其他服务 1. IOT服务 2. 空间服务 3.微应用服务 4.场景服务 5.AI算法服务 6.任务算法服务 7.第三方服务
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 数据授权 0:否 1:是
         /// </summary>
-        [JsonProperty("DataAudit")]
+        [Newtonsoft.Json.JsonProperty("DataAudit")]
         public ulong? DataAudit{ get; set; }
 
         /// <summary>
         /// 是否需要申请 0:否 1:是
         /// </summary>
-        [JsonProperty("ApplyAudit")]
+        [Newtonsoft.Json.JsonProperty("ApplyAudit")]
         public ulong? ApplyAudit{ get; set; }
 
         /// <summary>
         /// API详情
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// API地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 请求方法类型
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// API状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// API预览地址
         /// </summary>
-        [JsonProperty("PreviewUrl")]
+        [Newtonsoft.Json.JsonProperty("PreviewUrl")]
         public string PreviewUrl{ get; set; }
 
         /// <summary>
         /// query参数
         /// </summary>
-        [JsonProperty("QueryParams")]
+        [Newtonsoft.Json.JsonProperty("QueryParams")]
         public ApiContent[] QueryParams{ get; set; }
 
         /// <summary>
         /// 路径参数
         /// </summary>
-        [JsonProperty("PathParams")]
+        [Newtonsoft.Json.JsonProperty("PathParams")]
         public ApiContent[] PathParams{ get; set; }
 
         /// <summary>
         /// 请求头
         /// </summary>
-        [JsonProperty("RequestHeaders")]
+        [Newtonsoft.Json.JsonProperty("RequestHeaders")]
         public ApiContent[] RequestHeaders{ get; set; }
 
         /// <summary>
         /// 响应头
         /// </summary>
-        [JsonProperty("ResponseHeaders")]
+        [Newtonsoft.Json.JsonProperty("ResponseHeaders")]
         public ApiContent[] ResponseHeaders{ get; set; }
 
         /// <summary>
         /// 是否为公共空间接口
         /// </summary>
-        [JsonProperty("IsCommonSpace")]
+        [Newtonsoft.Json.JsonProperty("IsCommonSpace")]
         public bool? IsCommonSpace{ get; set; }
 
         /// <summary>
         /// 请求体（base64编码）
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// 响应体（base64编码）
         /// </summary>
-        [JsonProperty("ResponseBody")]
+        [Newtonsoft.Json.JsonProperty("ResponseBody")]
         public string ResponseBody{ get; set; }
 
         /// <summary>
         /// 接口方式 1.http 2消息通知服务
         /// </summary>
-        [JsonProperty("Style")]
+        [Newtonsoft.Json.JsonProperty("Style")]
         public ulong? Style{ get; set; }
 
 

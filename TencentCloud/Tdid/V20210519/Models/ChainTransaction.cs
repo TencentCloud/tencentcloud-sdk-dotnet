@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChainTransaction : AbstractModel
+    public class ChainTransaction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 交易哈希
         /// </summary>
-        [JsonProperty("TransactionHash")]
+        [Newtonsoft.Json.JsonProperty("TransactionHash")]
         public string TransactionHash{ get; set; }
 
 

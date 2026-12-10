@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpriteImageInfo : AbstractModel
+    public class SpriteImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表示雪碧图行数，默认：10。
         /// </summary>
-        [JsonProperty("RowCount")]
+        [Newtonsoft.Json.JsonProperty("RowCount")]
         public ulong? RowCount{ get; set; }
 
         /// <summary>
         /// 表示雪碧图列数，默认：10。
         /// </summary>
-        [JsonProperty("ColumnCount")]
+        [Newtonsoft.Json.JsonProperty("ColumnCount")]
         public ulong? ColumnCount{ get; set; }
 
         /// <summary>
         /// 第一行元素与顶部像素距离，默认：0。
         /// </summary>
-        [JsonProperty("MarginTop")]
+        [Newtonsoft.Json.JsonProperty("MarginTop")]
         public long? MarginTop{ get; set; }
 
         /// <summary>
         /// 最后一行元素与底部像素距离，默认：0。
         /// </summary>
-        [JsonProperty("MarginBottom")]
+        [Newtonsoft.Json.JsonProperty("MarginBottom")]
         public long? MarginBottom{ get; set; }
 
         /// <summary>
         /// 最左一行元素与左边像素距离，默认：0。
         /// </summary>
-        [JsonProperty("MarginLeft")]
+        [Newtonsoft.Json.JsonProperty("MarginLeft")]
         public long? MarginLeft{ get; set; }
 
         /// <summary>
         /// 最右一行元素与右边像素距离，默认：0。
         /// </summary>
-        [JsonProperty("MarginRight")]
+        [Newtonsoft.Json.JsonProperty("MarginRight")]
         public long? MarginRight{ get; set; }
 
         /// <summary>
         /// 小图与元素顶部像素距离，默认：0。
         /// </summary>
-        [JsonProperty("PaddingTop")]
+        [Newtonsoft.Json.JsonProperty("PaddingTop")]
         public long? PaddingTop{ get; set; }
 
         /// <summary>
         /// 小图与元素底部像素距离，默认：0。
         /// </summary>
-        [JsonProperty("PaddingBottom")]
+        [Newtonsoft.Json.JsonProperty("PaddingBottom")]
         public long? PaddingBottom{ get; set; }
 
         /// <summary>
         /// 小图与元素左边像素距离，默认：0。
         /// </summary>
-        [JsonProperty("PaddingLeft")]
+        [Newtonsoft.Json.JsonProperty("PaddingLeft")]
         public long? PaddingLeft{ get; set; }
 
         /// <summary>
         /// 小图与元素右边像素距离，默认：0。
         /// </summary>
-        [JsonProperty("PaddingRight")]
+        [Newtonsoft.Json.JsonProperty("PaddingRight")]
         public long? PaddingRight{ get; set; }
 
         /// <summary>
         /// 背景颜色，格式：#RRGGBB，默认：#FFFFFF。
         /// </summary>
-        [JsonProperty("BackgroundColor")]
+        [Newtonsoft.Json.JsonProperty("BackgroundColor")]
         public string BackgroundColor{ get; set; }
 
 

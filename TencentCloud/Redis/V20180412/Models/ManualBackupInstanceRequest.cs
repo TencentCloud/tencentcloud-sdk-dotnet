@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManualBackupInstanceRequest : AbstractModel
+    public class ManualBackupInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定实例 ID。例如：crs-xjhsdj****。请登录[Redis控制台](https://console.cloud.tencent.com/redis)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 手动备份任务的备注信息。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 如果不配置该参数，默认与自动备份的保留时间一致。
         /// - 如果未设置自动备份，默认为7天。
         /// </summary>
-        [JsonProperty("StorageDays")]
+        [Newtonsoft.Json.JsonProperty("StorageDays")]
         public long? StorageDays{ get; set; }
 
 

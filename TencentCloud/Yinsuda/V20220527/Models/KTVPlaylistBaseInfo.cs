@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVPlaylistBaseInfo : AbstractModel
+    public class KTVPlaylistBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌单Id。
         /// </summary>
-        [JsonProperty("PlaylistId")]
+        [Newtonsoft.Json.JsonProperty("PlaylistId")]
         public string PlaylistId{ get; set; }
 
         /// <summary>
         /// 歌单标题。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
 

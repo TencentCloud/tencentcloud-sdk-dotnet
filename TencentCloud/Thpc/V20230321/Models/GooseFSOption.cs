@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GooseFSOption : AbstractModel
+    public class GooseFSOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件系统本地挂载路径。</p>
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
         /// <summary>
         /// <p>文件系统远程挂载路径; 远端路径为GooseFS控制台看到的命名空间的url;命名空间文档参考https://cloud.tencent.com/document/product/1424/117877</p>
         /// </summary>
-        [JsonProperty("RemotePath")]
+        [Newtonsoft.Json.JsonProperty("RemotePath")]
         public string RemotePath{ get; set; }
 
         /// <summary>
         /// <p>文件系统master的ip和端口，此参数和FileSystemId互斥。</p>
         /// </summary>
-        [JsonProperty("Masters")]
+        [Newtonsoft.Json.JsonProperty("Masters")]
         public string[] Masters{ get; set; }
 
         /// <summary>
         /// <p>GooseFS的文件ID；此参数和Masters 互斥。</p>
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
 

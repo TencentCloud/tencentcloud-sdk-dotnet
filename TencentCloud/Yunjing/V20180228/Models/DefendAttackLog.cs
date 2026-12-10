@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefendAttackLog : AbstractModel
+    public class DefendAttackLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 客户端ID
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 来源IP
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// 来源端口
         /// </summary>
-        [JsonProperty("SrcPort")]
+        [Newtonsoft.Json.JsonProperty("SrcPort")]
         public ulong? SrcPort{ get; set; }
 
         /// <summary>
         /// 攻击方式
         /// </summary>
-        [JsonProperty("HttpMethod")]
+        [Newtonsoft.Json.JsonProperty("HttpMethod")]
         public string HttpMethod{ get; set; }
 
         /// <summary>
         /// 攻击描述
         /// </summary>
-        [JsonProperty("HttpCgi")]
+        [Newtonsoft.Json.JsonProperty("HttpCgi")]
         public string HttpCgi{ get; set; }
 
         /// <summary>
         /// 攻击参数
         /// </summary>
-        [JsonProperty("HttpParam")]
+        [Newtonsoft.Json.JsonProperty("HttpParam")]
         public string HttpParam{ get; set; }
 
         /// <summary>
         /// 威胁类型
         /// </summary>
-        [JsonProperty("VulType")]
+        [Newtonsoft.Json.JsonProperty("VulType")]
         public string VulType{ get; set; }
 
         /// <summary>
         /// 攻击时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 目标服务器IP
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 目标服务器名称
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// 目标IP
         /// </summary>
-        [JsonProperty("DstIp")]
+        [Newtonsoft.Json.JsonProperty("DstIp")]
         public string DstIp{ get; set; }
 
         /// <summary>
         /// 目标端口
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public ulong? DstPort{ get; set; }
 
         /// <summary>
         /// 攻击内容
         /// </summary>
-        [JsonProperty("HttpContent")]
+        [Newtonsoft.Json.JsonProperty("HttpContent")]
         public string HttpContent{ get; set; }
 
 

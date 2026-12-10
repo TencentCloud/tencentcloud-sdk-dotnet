@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmDbAccountPrivilege : AbstractModel
+    public class DspmDbAccountPrivilege : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 使用默认权限。0-未使用；1-只读权限，即SELECT权限；2-全部权限，即global级别全部权限。
         /// </summary>
-        [JsonProperty("UseDefaultPrivilege")]
+        [Newtonsoft.Json.JsonProperty("UseDefaultPrivilege")]
         public long? UseDefaultPrivilege{ get; set; }
 
         /// <summary>
         /// 全局权限数组。
         /// </summary>
-        [JsonProperty("GlobalPrivileges")]
+        [Newtonsoft.Json.JsonProperty("GlobalPrivileges")]
         public string[] GlobalPrivileges{ get; set; }
 
         /// <summary>
         /// 数据库权限数组。
         /// </summary>
-        [JsonProperty("DatabasePrivilegesList")]
+        [Newtonsoft.Json.JsonProperty("DatabasePrivilegesList")]
         public DspmDatabasePrivilege[] DatabasePrivilegesList{ get; set; }
 
         /// <summary>
         /// 数据库中的表权限数组。
         /// </summary>
-        [JsonProperty("TablePrivileges")]
+        [Newtonsoft.Json.JsonProperty("TablePrivileges")]
         public DspmTablePrivilege[] TablePrivileges{ get; set; }
 
         /// <summary>
         /// 数据库表中的列权限数组。
         /// </summary>
-        [JsonProperty("ColumnPrivileges")]
+        [Newtonsoft.Json.JsonProperty("ColumnPrivileges")]
         public DspmColumnPrivilege[] ColumnPrivileges{ get; set; }
 
 

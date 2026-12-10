@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityAuditLogExportTasksRequest : AbstractModel
+    public class DescribeSecurityAuditLogExportTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全审计组Id。
         /// </summary>
-        [JsonProperty("SecAuditGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecAuditGroupId")]
         public string SecAuditGroupId{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值："mysql" - 云数据库 MySQL。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 日志导出任务Id列表。
         /// </summary>
-        [JsonProperty("AsyncRequestIds")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestIds")]
         public ulong?[] AsyncRequestIds{ get; set; }
 
         /// <summary>
         /// 偏移量，默认0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

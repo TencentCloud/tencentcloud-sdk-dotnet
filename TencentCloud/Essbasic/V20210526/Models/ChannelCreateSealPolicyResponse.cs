@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateSealPolicyResponse : AbstractModel
+    public class ChannelCreateSealPolicyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最终授权成功的电子签系统用户ID数组。其他的跳过的是已经授权了的。
         /// 请求参数填写OpenId时，返回授权成功的 Openid。
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// 人脸验证操作人链接，用法可以参考"[跳转电子签小程序配置](https://qian.tencent.com/developers/company/openwxminiprogram/)"，默认为空。
         /// </summary>
-        [JsonProperty("SealOperatorVerifyPath")]
+        [Newtonsoft.Json.JsonProperty("SealOperatorVerifyPath")]
         public string SealOperatorVerifyPath{ get; set; }
 
         /// <summary>
         /// 人脸验证操作人二维码链接，扫码后会跳转到腾讯电子签小程序进行人脸验证，默认为空。
         /// </summary>
-        [JsonProperty("SealOperatorVerifyQrcodeUrl")]
+        [Newtonsoft.Json.JsonProperty("SealOperatorVerifyQrcodeUrl")]
         public string SealOperatorVerifyQrcodeUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

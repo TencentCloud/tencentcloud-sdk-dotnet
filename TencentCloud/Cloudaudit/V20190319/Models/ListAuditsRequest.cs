@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAuditsRequest : AbstractModel
+    public class ListAuditsRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleScopeInfo : AbstractModel
+    public class RuleScopeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT边界防火墙：ALL，全局生效；ap-guangzhou，生效的地域；cfwnat-xxx，生效基于实例维度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// 生效范围描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScopeDesc")]
+        [Newtonsoft.Json.JsonProperty("ScopeDesc")]
         public string ScopeDesc{ get; set; }
 
 

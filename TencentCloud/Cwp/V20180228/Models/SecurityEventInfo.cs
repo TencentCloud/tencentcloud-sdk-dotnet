@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityEventInfo : AbstractModel
+    public class SecurityEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全事件数
         /// </summary>
-        [JsonProperty("EventCnt")]
+        [Newtonsoft.Json.JsonProperty("EventCnt")]
         public ulong? EventCnt{ get; set; }
 
         /// <summary>
         /// 受影响机器数
         /// </summary>
-        [JsonProperty("UuidCnt")]
+        [Newtonsoft.Json.JsonProperty("UuidCnt")]
         public ulong? UuidCnt{ get; set; }
 
 

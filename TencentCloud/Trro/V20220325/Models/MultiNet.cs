@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiNet : AbstractModel
+    public class MultiNet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网卡序号
         /// </summary>
-        [JsonProperty("NetId")]
+        [Newtonsoft.Json.JsonProperty("NetId")]
         public long? NetId{ get; set; }
 
         /// <summary>
         /// 网卡IP
         /// </summary>
-        [JsonProperty("NetIp")]
+        [Newtonsoft.Json.JsonProperty("NetIp")]
         public string NetIp{ get; set; }
 
         /// <summary>
         /// 时延，单位ms
         /// </summary>
-        [JsonProperty("Rtt")]
+        [Newtonsoft.Json.JsonProperty("Rtt")]
         public long?[] Rtt{ get; set; }
 
         /// <summary>
         /// 丢包率，单位%
         /// </summary>
-        [JsonProperty("Lost")]
+        [Newtonsoft.Json.JsonProperty("Lost")]
         public long?[] Lost{ get; set; }
 
         /// <summary>
         /// 发送bps，单位kbps
         /// </summary>
-        [JsonProperty("SendBps")]
+        [Newtonsoft.Json.JsonProperty("SendBps")]
         public long?[] SendBps{ get; set; }
 
         /// <summary>
         /// 接收bps，单位kbps
         /// </summary>
-        [JsonProperty("RecvBps")]
+        [Newtonsoft.Json.JsonProperty("RecvBps")]
         public long?[] RecvBps{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScanIpInfo : AbstractModel
+    public class ScanIpInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所属业务
         /// </summary>
-        [JsonProperty("Bussiness")]
+        [Newtonsoft.Json.JsonProperty("Bussiness")]
         public string Bussiness{ get; set; }
 
         /// <summary>
         /// 扫描对象
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// ip列表
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// 扫描说明
         /// </summary>
-        [JsonProperty("Descibe")]
+        [Newtonsoft.Json.JsonProperty("Descibe")]
         public string Descibe{ get; set; }
 
         /// <summary>
         /// 官方公告
         /// </summary>
-        [JsonProperty("Referer")]
+        [Newtonsoft.Json.JsonProperty("Referer")]
         public string Referer{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

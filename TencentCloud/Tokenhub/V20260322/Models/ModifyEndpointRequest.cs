@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEndpointRequest : AbstractModel
+    public class ModifyEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自动调整配额</p>
         /// </summary>
-        [JsonProperty("AutoAdjustQuota")]
+        [Newtonsoft.Json.JsonProperty("AutoAdjustQuota")]
         public long? AutoAdjustQuota{ get; set; }
 
 

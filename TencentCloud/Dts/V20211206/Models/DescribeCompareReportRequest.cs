@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCompareReportRequest : AbstractModel
+    public class DescribeCompareReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>迁移任务 Id，可通过<a href="https://cloud.tencent.com/document/product/571/82084">DescribeMigrationJobs</a>接口获取。</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>校验任务 Id，可通过<a href="https://cloud.tencent.com/document/product/571/82084">DescribeMigrationJobs</a>接口获取。</p>
         /// </summary>
-        [JsonProperty("CompareTaskId")]
+        [Newtonsoft.Json.JsonProperty("CompareTaskId")]
         public string CompareTaskId{ get; set; }
 
         /// <summary>
         /// <p>校验不一致结果的 limit</p>
         /// </summary>
-        [JsonProperty("DifferenceLimit")]
+        [Newtonsoft.Json.JsonProperty("DifferenceLimit")]
         public ulong? DifferenceLimit{ get; set; }
 
         /// <summary>
         /// <p>不一致的 Offset</p>
         /// </summary>
-        [JsonProperty("DifferenceOffset")]
+        [Newtonsoft.Json.JsonProperty("DifferenceOffset")]
         public ulong? DifferenceOffset{ get; set; }
 
         /// <summary>
         /// <p>搜索条件，不一致的库名</p>
         /// </summary>
-        [JsonProperty("DifferenceDB")]
+        [Newtonsoft.Json.JsonProperty("DifferenceDB")]
         public string DifferenceDB{ get; set; }
 
         /// <summary>
         /// <p>搜索条件，不一致的表名</p>
         /// </summary>
-        [JsonProperty("DifferenceTable")]
+        [Newtonsoft.Json.JsonProperty("DifferenceTable")]
         public string DifferenceTable{ get; set; }
 
         /// <summary>
         /// <p>未校验的 Limit</p>
         /// </summary>
-        [JsonProperty("SkippedLimit")]
+        [Newtonsoft.Json.JsonProperty("SkippedLimit")]
         public ulong? SkippedLimit{ get; set; }
 
         /// <summary>
         /// <p>未校验的 Offset</p>
         /// </summary>
-        [JsonProperty("SkippedOffset")]
+        [Newtonsoft.Json.JsonProperty("SkippedOffset")]
         public ulong? SkippedOffset{ get; set; }
 
         /// <summary>
         /// <p>搜索条件，未校验的库名</p>
         /// </summary>
-        [JsonProperty("SkippedDB")]
+        [Newtonsoft.Json.JsonProperty("SkippedDB")]
         public string SkippedDB{ get; set; }
 
         /// <summary>
         /// <p>搜索条件，未校验的表名</p>
         /// </summary>
-        [JsonProperty("SkippedTable")]
+        [Newtonsoft.Json.JsonProperty("SkippedTable")]
         public string SkippedTable{ get; set; }
 
 

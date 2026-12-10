@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SurgeryHistory : AbstractModel
+    public class SurgeryHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 手术名称
         /// </summary>
-        [JsonProperty("SurgeryName")]
+        [Newtonsoft.Json.JsonProperty("SurgeryName")]
         public SurgeryAttr SurgeryName{ get; set; }
 
         /// <summary>
         /// 手术日期
         /// </summary>
-        [JsonProperty("SurgeryDate")]
+        [Newtonsoft.Json.JsonProperty("SurgeryDate")]
         public SurgeryAttr SurgeryDate{ get; set; }
 
         /// <summary>
         /// 术前诊断
         /// </summary>
-        [JsonProperty("PreoperativePathology")]
+        [Newtonsoft.Json.JsonProperty("PreoperativePathology")]
         public SurgeryAttr PreoperativePathology{ get; set; }
 
         /// <summary>
         /// 术中诊断
         /// </summary>
-        [JsonProperty("IntraoperativePathology")]
+        [Newtonsoft.Json.JsonProperty("IntraoperativePathology")]
         public SurgeryAttr IntraoperativePathology{ get; set; }
 
         /// <summary>
         /// 术后诊断
         /// </summary>
-        [JsonProperty("PostoperativePathology")]
+        [Newtonsoft.Json.JsonProperty("PostoperativePathology")]
         public SurgeryAttr PostoperativePathology{ get; set; }
 
         /// <summary>
         /// 出院诊断
         /// </summary>
-        [JsonProperty("DischargeDiagnosis")]
+        [Newtonsoft.Json.JsonProperty("DischargeDiagnosis")]
         public SurgeryAttr DischargeDiagnosis{ get; set; }
 
 

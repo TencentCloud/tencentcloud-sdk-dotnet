@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportPropertyMap : AbstractModel
+    public class ExportPropertyMap : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户属性code
         /// </summary>
-        [JsonProperty("UserPropertyCode")]
+        [Newtonsoft.Json.JsonProperty("UserPropertyCode")]
         public string UserPropertyCode{ get; set; }
 
         /// <summary>
         /// 用户属性映射名称
         /// </summary>
-        [JsonProperty("ColumnName")]
+        [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }
 
 

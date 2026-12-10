@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDedicatedSupportedZonesRequest : AbstractModel
+    public class DescribeDedicatedSupportedZonesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>传入region列表</p>
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public long?[] Regions{ get; set; }
 
 

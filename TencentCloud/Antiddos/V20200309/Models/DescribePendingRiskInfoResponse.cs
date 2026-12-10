@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePendingRiskInfoResponse : AbstractModel
+    public class DescribePendingRiskInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否为付费用户，true：付费用户， false：普通用户
         /// </summary>
-        [JsonProperty("IsPaidUsr")]
+        [Newtonsoft.Json.JsonProperty("IsPaidUsr")]
         public bool? IsPaidUsr{ get; set; }
 
         /// <summary>
         /// 攻击中的资源数量
         /// </summary>
-        [JsonProperty("AttackingCount")]
+        [Newtonsoft.Json.JsonProperty("AttackingCount")]
         public long? AttackingCount{ get; set; }
 
         /// <summary>
         /// 封堵中的资源数量
         /// </summary>
-        [JsonProperty("BlockingCount")]
+        [Newtonsoft.Json.JsonProperty("BlockingCount")]
         public long? BlockingCount{ get; set; }
 
         /// <summary>
         /// 已过期的资源数量
         /// </summary>
-        [JsonProperty("ExpiredCount")]
+        [Newtonsoft.Json.JsonProperty("ExpiredCount")]
         public long? ExpiredCount{ get; set; }
 
         /// <summary>
         /// 所有待处理风险事件总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

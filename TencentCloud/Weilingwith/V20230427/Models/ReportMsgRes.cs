@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReportMsgRes : AbstractModel
+    public class ReportMsgRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 上报消息对应下标的16位标识Id, 即第几个消息
         /// </summary>
-        [JsonProperty("ReportId")]
+        [Newtonsoft.Json.JsonProperty("ReportId")]
         public string ReportId{ get; set; }
 
         /// <summary>
         /// 上报消息结果，1表示成功推送，0表示推送失败
         /// </summary>
-        [JsonProperty("ReportStatus")]
+        [Newtonsoft.Json.JsonProperty("ReportStatus")]
         public long? ReportStatus{ get; set; }
 
 

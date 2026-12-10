@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisassociateRoutesSecurityGroupRequest : AbstractModel
+    public class DisassociateRoutesSecurityGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 解绑路由的列表
         /// </summary>
-        [JsonProperty("InstanceRoutes")]
+        [Newtonsoft.Json.JsonProperty("InstanceRoutes")]
         public InstanceRoute[] InstanceRoutes{ get; set; }
 
         /// <summary>
         /// 安全组id
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
 

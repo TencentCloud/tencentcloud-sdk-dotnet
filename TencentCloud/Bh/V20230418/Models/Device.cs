@@ -17,227 +17,225 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Device : AbstractModel
+    public class Device : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>实例ID，对应CVM、CDB等实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>资产名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>公网IP</p>
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// <p>内网IP</p>
         /// </summary>
-        [JsonProperty("PrivateIp")]
+        [Newtonsoft.Json.JsonProperty("PrivateIp")]
         public string PrivateIp{ get; set; }
 
         /// <summary>
         /// <p>地域编码</p>
         /// </summary>
-        [JsonProperty("ApCode")]
+        [Newtonsoft.Json.JsonProperty("ApCode")]
         public string ApCode{ get; set; }
 
         /// <summary>
         /// <p>地域名称</p>
         /// </summary>
-        [JsonProperty("ApName")]
+        [Newtonsoft.Json.JsonProperty("ApName")]
         public string ApName{ get; set; }
 
         /// <summary>
         /// <p>操作系统名称</p>
         /// </summary>
-        [JsonProperty("OsName")]
+        [Newtonsoft.Json.JsonProperty("OsName")]
         public string OsName{ get; set; }
 
         /// <summary>
         /// <p>资产类型 1 - Linux, 2 - Windows, 3 - MySQL, 4 - SQLServer</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public ulong? Kind{ get; set; }
 
         /// <summary>
         /// <p>管理端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// <p>所属资产组列表</p>
         /// </summary>
-        [JsonProperty("GroupSet")]
+        [Newtonsoft.Json.JsonProperty("GroupSet")]
         public Group[] GroupSet{ get; set; }
 
         /// <summary>
         /// <p>资产绑定的账号数</p>
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public ulong? AccountCount{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网ID</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>堡垒机服务信息，注意没有绑定服务时为null</p>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public Resource Resource{ get; set; }
 
         /// <summary>
         /// <p>资产所属部门</p>
         /// </summary>
-        [JsonProperty("Department")]
+        [Newtonsoft.Json.JsonProperty("Department")]
         public Department Department{ get; set; }
 
         /// <summary>
         /// <p>数据库资产的多节点</p>
         /// </summary>
-        [JsonProperty("IpPortSet")]
+        [Newtonsoft.Json.JsonProperty("IpPortSet")]
         public string[] IpPortSet{ get; set; }
 
         /// <summary>
         /// <p>网络域Id</p>
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// <p>网络域名称</p>
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// <p>是否启用SSL，仅支持Redis资产。0：禁用 1：启用</p>
         /// </summary>
-        [JsonProperty("EnableSSL")]
+        [Newtonsoft.Json.JsonProperty("EnableSSL")]
         public long? EnableSSL{ get; set; }
 
         /// <summary>
         /// <p>已上传的SSL证书名称</p>
         /// </summary>
-        [JsonProperty("SSLCertName")]
+        [Newtonsoft.Json.JsonProperty("SSLCertName")]
         public string SSLCertName{ get; set; }
 
         /// <summary>
         /// <p>IOA侧的资源ID</p>
         /// </summary>
-        [JsonProperty("IOAId")]
+        [Newtonsoft.Json.JsonProperty("IOAId")]
         public long? IOAId{ get; set; }
 
         /// <summary>
         /// <p>K8S集群托管维度。1-集群，2-命名空间，3-工作负载</p>
         /// </summary>
-        [JsonProperty("ManageDimension")]
+        [Newtonsoft.Json.JsonProperty("ManageDimension")]
         public ulong? ManageDimension{ get; set; }
 
         /// <summary>
         /// <p>K8S集群托管账号id</p>
         /// </summary>
-        [JsonProperty("ManageAccountId")]
+        [Newtonsoft.Json.JsonProperty("ManageAccountId")]
         public ulong? ManageAccountId{ get; set; }
 
         /// <summary>
         /// <p>K8S集群命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>K8S集群工作负载</p>
         /// </summary>
-        [JsonProperty("Workload")]
+        [Newtonsoft.Json.JsonProperty("Workload")]
         public string Workload{ get; set; }
 
         /// <summary>
         /// <p>K8S集群pod已同步数量</p>
         /// </summary>
-        [JsonProperty("SyncPodCount")]
+        [Newtonsoft.Json.JsonProperty("SyncPodCount")]
         public ulong? SyncPodCount{ get; set; }
 
         /// <summary>
         /// <p>K8S集群pod总数量</p>
         /// </summary>
-        [JsonProperty("TotalPodCount")]
+        [Newtonsoft.Json.JsonProperty("TotalPodCount")]
         public ulong? TotalPodCount{ get; set; }
 
         /// <summary>
         /// <p>云账号id</p>
         /// </summary>
-        [JsonProperty("CloudAccountId")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountId")]
         public ulong? CloudAccountId{ get; set; }
 
         /// <summary>
         /// <p>云账号名称</p>
         /// </summary>
-        [JsonProperty("CloudAccountName")]
+        [Newtonsoft.Json.JsonProperty("CloudAccountName")]
         public string CloudAccountName{ get; set; }
 
         /// <summary>
         /// <p>云厂商类型1-腾讯云，2-阿里云</p>
         /// </summary>
-        [JsonProperty("ProviderType")]
+        [Newtonsoft.Json.JsonProperty("ProviderType")]
         public ulong? ProviderType{ get; set; }
 
         /// <summary>
         /// <p>云厂商名称</p>
         /// </summary>
-        [JsonProperty("ProviderName")]
+        [Newtonsoft.Json.JsonProperty("ProviderName")]
         public string ProviderName{ get; set; }
 
         /// <summary>
         /// <p>同步的云资产状态，标记同步的资产的状态情况，0-已删除,1-正常,2-已隔离,3-已过期</p>
         /// </summary>
-        [JsonProperty("SyncCloudDeviceStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncCloudDeviceStatus")]
         public ulong? SyncCloudDeviceStatus{ get; set; }
 
         /// <summary>
         /// <p>所属账号 AppId</p>
         /// </summary>
-        [JsonProperty("OwnerAppId")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppId")]
         public ulong? OwnerAppId{ get; set; }
 
         /// <summary>
         /// <p>所属账号 UIN</p>
         /// </summary>
-        [JsonProperty("OwnerAccountUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountUin")]
         public string OwnerAccountUin{ get; set; }
 
         /// <summary>
         /// <p>所属账号展示名</p>
         /// </summary>
-        [JsonProperty("OwnerAccountName")]
+        [Newtonsoft.Json.JsonProperty("OwnerAccountName")]
         public string OwnerAccountName{ get; set; }
 
 

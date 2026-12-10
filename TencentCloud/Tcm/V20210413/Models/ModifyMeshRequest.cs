@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMeshRequest : AbstractModel
+    public class ModifyMeshRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改的网格Id
         /// </summary>
-        [JsonProperty("MeshId")]
+        [Newtonsoft.Json.JsonProperty("MeshId")]
         public string MeshId{ get; set; }
 
         /// <summary>
         /// 修改的网格名称
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 修改的网格配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public MeshConfig Config{ get; set; }
 
         /// <summary>
         /// 修改的集群配置
         /// </summary>
-        [JsonProperty("ClusterList")]
+        [Newtonsoft.Json.JsonProperty("ClusterList")]
         public Cluster[] ClusterList{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CatalogComponents : AbstractModel
+    public class CatalogComponents : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流程ID
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 签署区列表
         /// </summary>
-        [JsonProperty("SignComponents")]
+        [Newtonsoft.Json.JsonProperty("SignComponents")]
         public Component[] SignComponents{ get; set; }
 
         /// <summary>
         /// 签署任务ID
         /// </summary>
-        [JsonProperty("SignId")]
+        [Newtonsoft.Json.JsonProperty("SignId")]
         public string SignId{ get; set; }
 
 

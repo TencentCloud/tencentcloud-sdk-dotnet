@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupQARequest : AbstractModel
+    public class GroupQARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// 若要操作共享知识库，传KnowledgeBizId
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// QaBizID列表
         /// </summary>
-        [JsonProperty("QaBizIds")]
+        [Newtonsoft.Json.JsonProperty("QaBizIds")]
         public string[] QaBizIds{ get; set; }
 
         /// <summary>
         /// 分组 ID
         /// </summary>
-        [JsonProperty("CateBizId")]
+        [Newtonsoft.Json.JsonProperty("CateBizId")]
         public string CateBizId{ get; set; }
 
 

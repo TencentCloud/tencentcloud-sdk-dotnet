@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPIPInstance : AbstractModel
+    public class BGPIPInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产实例的详细信息
         /// </summary>
-        [JsonProperty("InstanceDetail")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetail")]
         public InstanceRelation InstanceDetail{ get; set; }
 
         /// <summary>
         /// 资产实例的规格信息
         /// </summary>
-        [JsonProperty("SpecificationLimit")]
+        [Newtonsoft.Json.JsonProperty("SpecificationLimit")]
         public BGPIPInstanceSpecification SpecificationLimit{ get; set; }
 
         /// <summary>
         /// 资产实例的使用统计信息
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public BGPIPInstanceUsages Usage{ get; set; }
 
         /// <summary>
         /// 资产实例所在的地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public RegionInfo Region{ get; set; }
 
         /// <summary>
@@ -57,25 +55,25 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// "deblocking"：解封中
         /// "isolate"：回收隔离中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 到期时间
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// 购买时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 资产实例的名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -83,7 +81,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 注意：当资产实例不是套餐包的实例时，此字段为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackInfo")]
+        [Newtonsoft.Json.JsonProperty("PackInfo")]
         public PackInfo PackInfo{ get; set; }
 
         /// <summary>
@@ -91,31 +89,31 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 注意：当资产实例不是三网套餐包的实例时，此字段为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StaticPackRelation")]
+        [Newtonsoft.Json.JsonProperty("StaticPackRelation")]
         public StaticPackRelation StaticPackRelation{ get; set; }
 
         /// <summary>
         /// 区分高防IP境外线路
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// 区分集群
         /// </summary>
-        [JsonProperty("Tgw")]
+        [Newtonsoft.Json.JsonProperty("Tgw")]
         public ulong? Tgw{ get; set; }
 
         /// <summary>
         /// 高防弹性公网IP状态，包含'CREATING'(创建中),'BINDING'(绑定中),'BIND'(已绑定),'UNBINDING'(解绑中),'UNBIND'(已解绑),'OFFLINING'(释放中),'BIND_ENI'(绑定悬空弹性网卡)。只对高防弹性公网IP实例有效。
         /// </summary>
-        [JsonProperty("EipAddressStatus")]
+        [Newtonsoft.Json.JsonProperty("EipAddressStatus")]
         public string EipAddressStatus{ get; set; }
 
         /// <summary>
         /// 是否高防弹性公网IP实例，是为1，否为0。
         /// </summary>
-        [JsonProperty("EipFlag")]
+        [Newtonsoft.Json.JsonProperty("EipFlag")]
         public long? EipFlag{ get; set; }
 
         /// <summary>
@@ -123,7 +121,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 注意：当资产实例不是高防弹性公网IP套餐包的实例时，此字段为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EipAddressPackRelation")]
+        [Newtonsoft.Json.JsonProperty("EipAddressPackRelation")]
         public EipAddressPackRelation EipAddressPackRelation{ get; set; }
 
         /// <summary>
@@ -131,37 +129,37 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 注意：当资产实例不是高防弹性公网IP实例时，此字段为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EipAddressInfo")]
+        [Newtonsoft.Json.JsonProperty("EipAddressInfo")]
         public EipAddressRelation EipAddressInfo{ get; set; }
 
         /// <summary>
         /// 建议客户接入的域名，客户可使用域名接入。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 是否开启安全加速，是为1，否为0。
         /// </summary>
-        [JsonProperty("DamDDoSStatus")]
+        [Newtonsoft.Json.JsonProperty("DamDDoSStatus")]
         public ulong? DamDDoSStatus{ get; set; }
 
         /// <summary>
         /// 是否Ipv6版本的IP, 是为1，否为0
         /// </summary>
-        [JsonProperty("V6Flag")]
+        [Newtonsoft.Json.JsonProperty("V6Flag")]
         public ulong? V6Flag{ get; set; }
 
         /// <summary>
         /// 是否渠道版高防IP，是为1，否为0
         /// </summary>
-        [JsonProperty("BGPIPChannelFlag")]
+        [Newtonsoft.Json.JsonProperty("BGPIPChannelFlag")]
         public ulong? BGPIPChannelFlag{ get; set; }
 
         /// <summary>
         /// 资源关联标签
         /// </summary>
-        [JsonProperty("TagInfoList")]
+        [Newtonsoft.Json.JsonProperty("TagInfoList")]
         public TagInfo[] TagInfoList{ get; set; }
 
         /// <summary>
@@ -169,31 +167,31 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 注意：当资产实例不是全力防护套餐包的实例时，此字段为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AnycastOutPackRelation")]
+        [Newtonsoft.Json.JsonProperty("AnycastOutPackRelation")]
         public AnycastOutPackRelation AnycastOutPackRelation{ get; set; }
 
         /// <summary>
         /// 资源实例版本
         /// </summary>
-        [JsonProperty("InstanceVersion")]
+        [Newtonsoft.Json.JsonProperty("InstanceVersion")]
         public ulong? InstanceVersion{ get; set; }
 
         /// <summary>
         /// 重保实例
         /// </summary>
-        [JsonProperty("ConvoyId")]
+        [Newtonsoft.Json.JsonProperty("ConvoyId")]
         public string ConvoyId{ get; set; }
 
         /// <summary>
         /// 带宽后付费
         /// </summary>
-        [JsonProperty("ElasticBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
         public ulong? ElasticBandwidth{ get; set; }
 
         /// <summary>
         /// 是否为EO代播的ip: 1是，0不是
         /// </summary>
-        [JsonProperty("EOFlag")]
+        [Newtonsoft.Json.JsonProperty("EOFlag")]
         public ulong? EOFlag{ get; set; }
 
 

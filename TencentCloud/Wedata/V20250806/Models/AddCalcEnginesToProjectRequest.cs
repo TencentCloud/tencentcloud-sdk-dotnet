@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddCalcEnginesToProjectRequest : AbstractModel
+    public class AddCalcEnginesToProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修改的项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// DLC集群信息
         /// </summary>
-        [JsonProperty("DLCInfo")]
+        [Newtonsoft.Json.JsonProperty("DLCInfo")]
         public DLCClusterInfo[] DLCInfo{ get; set; }
 
 

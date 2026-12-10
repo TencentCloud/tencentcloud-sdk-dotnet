@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchAttachAssetTagRsp : AbstractModel
+    public class BatchAttachAssetTagRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 打标成功的资产数量
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 打标失败的资产数量
         /// </summary>
-        [JsonProperty("FailureCount")]
+        [Newtonsoft.Json.JsonProperty("FailureCount")]
         public long? FailureCount{ get; set; }
 
         /// <summary>
         /// 各资产打标详细结果，与入参 Items 顺序一一对应
         /// </summary>
-        [JsonProperty("Results")]
+        [Newtonsoft.Json.JsonProperty("Results")]
         public AttachAssetTagResult[] Results{ get; set; }
 
 

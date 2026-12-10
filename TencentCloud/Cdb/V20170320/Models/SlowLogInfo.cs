@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowLogInfo : AbstractModel
+    public class SlowLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份文件名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 备份文件大小，单位：Byte
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 备份快照时间，时间格式：2016-03-17
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 内网下载地址
         /// </summary>
-        [JsonProperty("IntranetUrl")]
+        [Newtonsoft.Json.JsonProperty("IntranetUrl")]
         public string IntranetUrl{ get; set; }
 
         /// <summary>
         /// 外网下载地址
         /// </summary>
-        [JsonProperty("InternetUrl")]
+        [Newtonsoft.Json.JsonProperty("InternetUrl")]
         public string InternetUrl{ get; set; }
 
         /// <summary>
         /// 日志具体类型，可能的值：slowlog - 慢日志
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

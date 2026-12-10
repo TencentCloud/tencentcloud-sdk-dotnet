@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitHunyuanTo3DMotionJobRequest : AbstractModel
+    public class SubmitHunyuanTo3DMotionJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入文本prompt，限定最大字符为128。</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>模型名称：HY-Motion-1.0，默认HY-Motion-1.0。</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>需重定向的模型地址，只能支持混元生3D动画生成的模型（动画模板的接口）</p>
         /// </summary>
-        [JsonProperty("RetargetFile")]
+        [Newtonsoft.Json.JsonProperty("RetargetFile")]
         public InputFile3D RetargetFile{ get; set; }
 
         /// <summary>
         /// <p>生成动画的时长，默认5，范围：1-12（单位s）</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>默认true，返回的fbx是否带蒙皮mesh</p>
         /// </summary>
-        [JsonProperty("EnableMesh")]
+        [Newtonsoft.Json.JsonProperty("EnableMesh")]
         public bool? EnableMesh{ get; set; }
 
         /// <summary>
         /// <p>是否开启prompt扩写，开启后将补充完善输入的prompt。<br>默认false。</p>
         /// </summary>
-        [JsonProperty("EnableRewrite")]
+        [Newtonsoft.Json.JsonProperty("EnableRewrite")]
         public bool? EnableRewrite{ get; set; }
 
         /// <summary>
         /// <p>是否开启时长自动匹配，开启后将自动根据prompt匹配适合时长的动作数据<br>默认false。</p>
         /// </summary>
-        [JsonProperty("EnableDurationEst")]
+        [Newtonsoft.Json.JsonProperty("EnableDurationEst")]
         public bool? EnableDurationEst{ get; set; }
 
 

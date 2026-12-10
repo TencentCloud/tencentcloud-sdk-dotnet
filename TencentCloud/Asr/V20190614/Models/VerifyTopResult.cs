@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyTopResult : AbstractModel
+    public class VerifyTopResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对比打分结果，按照打分降序排列返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VerifyTops")]
+        [Newtonsoft.Json.JsonProperty("VerifyTops")]
         public VerifyTop[] VerifyTops{ get; set; }
 
 

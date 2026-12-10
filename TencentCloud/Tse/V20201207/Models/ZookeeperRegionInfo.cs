@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZookeeperRegionInfo : AbstractModel
+    public class ZookeeperRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,19 +29,19 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - MultiRegion: 普通多地域场景
         /// - MasterSlave: 两地域，主备地域场景
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public string DeployMode{ get; set; }
 
         /// <summary>
         /// 主地域的额外信息
         /// </summary>
-        [JsonProperty("MainRegion")]
+        [Newtonsoft.Json.JsonProperty("MainRegion")]
         public ZookeeperRegionMyIdInfo MainRegion{ get; set; }
 
         /// <summary>
         /// 其他地域的额外信息
         /// </summary>
-        [JsonProperty("OtherRegions")]
+        [Newtonsoft.Json.JsonProperty("OtherRegions")]
         public ZookeeperRegionMyIdInfo[] OtherRegions{ get; set; }
 
 

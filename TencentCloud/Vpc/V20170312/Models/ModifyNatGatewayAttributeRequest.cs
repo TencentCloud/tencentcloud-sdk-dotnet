@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNatGatewayAttributeRequest : AbstractModel
+    public class ModifyNatGatewayAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// NAT网关的ID，形如：`nat-df45454`。
         /// </summary>
-        [JsonProperty("NatGatewayId")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }
 
         /// <summary>
         /// NAT网关的名称，形如：`test_nat`，边界值：[1,60] 字符。
         /// </summary>
-        [JsonProperty("NatGatewayName")]
+        [Newtonsoft.Json.JsonProperty("NatGatewayName")]
         public string NatGatewayName{ get; set; }
 
         /// <summary>
         /// NAT网关最大外网出带宽(单位:Mbps)，边界值：[0,50000]。
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 是否修改NAT网关绑定的安全组。
         /// </summary>
-        [JsonProperty("ModifySecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("ModifySecurityGroup")]
         public bool? ModifySecurityGroup{ get; set; }
 
         /// <summary>
         /// NAT网关绑定的安全组列表，最终状态，空列表表示删除所有安全组，形如: `['sg-1n232323', 'sg-o4242424']`
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// NAT实例是否开启删除保护
         /// </summary>
-        [JsonProperty("DeletionProtectionEnabled")]
+        [Newtonsoft.Json.JsonProperty("DeletionProtectionEnabled")]
         public bool? DeletionProtectionEnabled{ get; set; }
 
         /// <summary>
         /// 同一个内网地址通过NAT网关访问同一个目的IP时，是否使用固定的弹性公网IP。默认为true，使用固定IP；false代表使用随机IP。当前适用于标准型NAT网关。
         /// </summary>
-        [JsonProperty("PublicAddressAffinity")]
+        [Newtonsoft.Json.JsonProperty("PublicAddressAffinity")]
         public bool? PublicAddressAffinity{ get; set; }
 
 

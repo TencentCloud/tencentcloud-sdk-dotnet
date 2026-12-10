@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputDetails : AbstractModel
+    public class InputDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段名称
         /// </summary>
-        [JsonProperty("FieldName")]
+        [Newtonsoft.Json.JsonProperty("FieldName")]
         public string FieldName{ get; set; }
 
         /// <summary>
         /// 字段值
         /// </summary>
-        [JsonProperty("FieldValue")]
+        [Newtonsoft.Json.JsonProperty("FieldValue")]
         public string FieldValue{ get; set; }
 
 

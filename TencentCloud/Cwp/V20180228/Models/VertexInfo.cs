@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VertexInfo : AbstractModel
+    public class VertexInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该结点类型，进程:1；网络:2；文件:3；ssh:4；
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 该节点包含的vid
         /// </summary>
-        [JsonProperty("Vid")]
+        [Newtonsoft.Json.JsonProperty("Vid")]
         public string Vid{ get; set; }
 
         /// <summary>
         /// 该节点的父节点vid
         /// </summary>
-        [JsonProperty("ParentVid")]
+        [Newtonsoft.Json.JsonProperty("ParentVid")]
         public string ParentVid{ get; set; }
 
         /// <summary>
         /// 是否叶子
         /// </summary>
-        [JsonProperty("IsLeaf")]
+        [Newtonsoft.Json.JsonProperty("IsLeaf")]
         public bool? IsLeaf{ get; set; }
 
         /// <summary>
         /// 进程名，当Type=1时使用
         /// </summary>
-        [JsonProperty("ProcNamePrefix")]
+        [Newtonsoft.Json.JsonProperty("ProcNamePrefix")]
         public string ProcNamePrefix{ get; set; }
 
         /// <summary>
         /// 进程名md5，当Type=1时使用
         /// </summary>
-        [JsonProperty("ProcNameMd5")]
+        [Newtonsoft.Json.JsonProperty("ProcNameMd5")]
         public string ProcNameMd5{ get; set; }
 
         /// <summary>
         /// 命令行，当Type=1时使用
         /// </summary>
-        [JsonProperty("CmdLinePrefix")]
+        [Newtonsoft.Json.JsonProperty("CmdLinePrefix")]
         public string CmdLinePrefix{ get; set; }
 
         /// <summary>
         /// 命令行md5，当Type=1时使用
         /// </summary>
-        [JsonProperty("CmdLineMd5")]
+        [Newtonsoft.Json.JsonProperty("CmdLineMd5")]
         public string CmdLineMd5{ get; set; }
 
         /// <summary>
         /// 文件路径，当Type=3时使用
         /// </summary>
-        [JsonProperty("FilePathPrefix")]
+        [Newtonsoft.Json.JsonProperty("FilePathPrefix")]
         public string FilePathPrefix{ get; set; }
 
         /// <summary>
         /// 请求目的地址，当Type=2时使用
         /// </summary>
-        [JsonProperty("AddressPrefix")]
+        [Newtonsoft.Json.JsonProperty("AddressPrefix")]
         public string AddressPrefix{ get; set; }
 
         /// <summary>
         /// 是否漏洞节点
         /// </summary>
-        [JsonProperty("IsWeDetect")]
+        [Newtonsoft.Json.JsonProperty("IsWeDetect")]
         public bool? IsWeDetect{ get; set; }
 
         /// <summary>
         /// 是否告警节点
         /// </summary>
-        [JsonProperty("IsAlarm")]
+        [Newtonsoft.Json.JsonProperty("IsAlarm")]
         public bool? IsAlarm{ get; set; }
 
         /// <summary>
         /// 文件路径md5，当Type=3时使用
         /// </summary>
-        [JsonProperty("FilePathMd5")]
+        [Newtonsoft.Json.JsonProperty("FilePathMd5")]
         public string FilePathMd5{ get; set; }
 
         /// <summary>
         /// 请求目的地址md5，当Type=2时使用
         /// </summary>
-        [JsonProperty("AddressMd5")]
+        [Newtonsoft.Json.JsonProperty("AddressMd5")]
         public string AddressMd5{ get; set; }
 
 

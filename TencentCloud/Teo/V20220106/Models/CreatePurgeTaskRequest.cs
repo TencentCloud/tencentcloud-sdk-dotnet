@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220106.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePurgeTaskRequest : AbstractModel
+    public class CreatePurgeTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Zone ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220106.Models
         /// - purge_host：Hostname
         /// - purge_all：全部缓存
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -51,14 +49,14 @@ namespace TencentCloud.Teo.V20220106.Models
         /// 4）Type = purge_all 时
         /// Targets可为空，不需要填写
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public string[] Targets{ get; set; }
 
         /// <summary>
         /// 若有编码转换，仅清除编码转换后匹配的资源
         /// 若内容含有非 ASCII 字符集的字符，请开启此开关，编码转换（编码规则遵循 RFC3986）
         /// </summary>
-        [JsonProperty("EncodeUrl")]
+        [Newtonsoft.Json.JsonProperty("EncodeUrl")]
         public bool? EncodeUrl{ get; set; }
 
 

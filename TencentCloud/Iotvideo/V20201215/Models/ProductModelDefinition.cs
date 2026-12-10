@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductModelDefinition : AbstractModel
+    public class ProductModelDefinition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 模型定义
         /// </summary>
-        [JsonProperty("ModelDefine")]
+        [Newtonsoft.Json.JsonProperty("ModelDefine")]
         public string ModelDefine{ get; set; }
 
         /// <summary>
         /// 更新时间，秒级时间戳
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建时间，秒级时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 产品所属分类的模型快照（产品创建时刻的）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CategoryModel")]
+        [Newtonsoft.Json.JsonProperty("CategoryModel")]
         public string CategoryModel{ get; set; }
 
         /// <summary>
         /// 产品的连接类型的模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetTypeModel")]
+        [Newtonsoft.Json.JsonProperty("NetTypeModel")]
         public string NetTypeModel{ get; set; }
 
 

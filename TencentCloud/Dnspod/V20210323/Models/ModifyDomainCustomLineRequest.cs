@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainCustomLineRequest : AbstractModel
+    public class ModifyDomainCustomLineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 修改后的自定义线路名称，如果不修改名称，需要和PreName保持一致
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 自定义线路IP段，用-分割
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 修改前的自定义线路名称
         /// </summary>
-        [JsonProperty("PreName")]
+        [Newtonsoft.Json.JsonProperty("PreName")]
         public string PreName{ get; set; }
 
         /// <summary>
         /// 域名ID，如果传了DomainId，系统将会忽略Domain参数，优先使用DomainId
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public ulong? DomainId{ get; set; }
 
 

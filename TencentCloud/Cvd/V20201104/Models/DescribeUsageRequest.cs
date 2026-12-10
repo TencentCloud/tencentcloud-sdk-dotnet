@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUsageRequest : AbstractModel
+    public class DescribeUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询起始时间，最小不能超过当前时间 90 天前，取 unix 时间戳
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 查询截止时间，取 unix 时间戳
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 每页查询信息条数，默认 20，最大 100
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 页号，起始页为 1，不填默认为 1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 查询key，每次查询会返回
         /// </summary>
-        [JsonProperty("QueryKey")]
+        [Newtonsoft.Json.JsonProperty("QueryKey")]
         public string QueryKey{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Cvd.V20201104.Models
         /// ChareType按照计费类型搜索
         /// InstanceType按照实例类型搜索
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Cvd.V20201104.Models
         /// 3:空闲时间，升序
         /// 4:空闲时间，降序
         /// </summary>
-        [JsonProperty("SortType")]
+        [Newtonsoft.Json.JsonProperty("SortType")]
         public long? SortType{ get; set; }
 
 

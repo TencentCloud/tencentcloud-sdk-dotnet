@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationLicenseInput : AbstractModel
+    public class ApplicationLicenseInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称，注：后面三个字段AndroidPackageName、IOSBundleId、PcIdentifier，三者选填一个
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// app的安卓包名
         /// </summary>
-        [JsonProperty("AndroidPackageName")]
+        [Newtonsoft.Json.JsonProperty("AndroidPackageName")]
         public string AndroidPackageName{ get; set; }
 
         /// <summary>
         /// app的IOS的BundleId名
         /// </summary>
-        [JsonProperty("IOSBundleId")]
+        [Newtonsoft.Json.JsonProperty("IOSBundleId")]
         public string IOSBundleId{ get; set; }
 
         /// <summary>
         /// PC标识名
         /// </summary>
-        [JsonProperty("PcIdentifier")]
+        [Newtonsoft.Json.JsonProperty("PcIdentifier")]
         public string PcIdentifier{ get; set; }
 
 

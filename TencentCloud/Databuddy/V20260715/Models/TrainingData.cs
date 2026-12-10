@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrainingData : AbstractModel
+    public class TrainingData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Catalog名称
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// Schema名称
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// Table名称
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 目标标签列
         /// </summary>
-        [JsonProperty("TargetLabel")]
+        [Newtonsoft.Json.JsonProperty("TargetLabel")]
         public Label TargetLabel{ get; set; }
 
         /// <summary>
         /// 忽略的列
         /// </summary>
-        [JsonProperty("DiscardedLabels")]
+        [Newtonsoft.Json.JsonProperty("DiscardedLabels")]
         public Label[] DiscardedLabels{ get; set; }
 
         /// <summary>
         /// 预测列
         /// </summary>
-        [JsonProperty("PredictionLabel")]
+        [Newtonsoft.Json.JsonProperty("PredictionLabel")]
         public Label PredictionLabel{ get; set; }
 
         /// <summary>
         /// 时间间隔单位
         /// </summary>
-        [JsonProperty("EvaluationInterval")]
+        [Newtonsoft.Json.JsonProperty("EvaluationInterval")]
         public string EvaluationInterval{ get; set; }
 
         /// <summary>
         /// 时序步长
         /// </summary>
-        [JsonProperty("ForecastHorizon")]
+        [Newtonsoft.Json.JsonProperty("ForecastHorizon")]
         public long? ForecastHorizon{ get; set; }
 
         /// <summary>
         /// 结果集Catalog名称
         /// </summary>
-        [JsonProperty("StorageCatalog")]
+        [Newtonsoft.Json.JsonProperty("StorageCatalog")]
         public string StorageCatalog{ get; set; }
 
         /// <summary>
         /// 结果集Schema名称
         /// </summary>
-        [JsonProperty("StorageSchema")]
+        [Newtonsoft.Json.JsonProperty("StorageSchema")]
         public string StorageSchema{ get; set; }
 
         /// <summary>
         /// 结果集Table名称
         /// </summary>
-        [JsonProperty("StorageTable")]
+        [Newtonsoft.Json.JsonProperty("StorageTable")]
         public string StorageTable{ get; set; }
 
         /// <summary>
         /// 选中的列
         /// </summary>
-        [JsonProperty("SelectedLabels")]
+        [Newtonsoft.Json.JsonProperty("SelectedLabels")]
         public Label[] SelectedLabels{ get; set; }
 
         /// <summary>
         /// 特征查找配置
         /// </summary>
-        [JsonProperty("FeatureLookup")]
+        [Newtonsoft.Json.JsonProperty("FeatureLookup")]
         public FeatureLookup[] FeatureLookup{ get; set; }
 
 

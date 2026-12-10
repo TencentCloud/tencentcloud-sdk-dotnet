@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewTestXMagicRequest : AbstractModel
+    public class RenewTestXMagicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 优图美视Id
         /// </summary>
-        [JsonProperty("XMagicId")]
+        [Newtonsoft.Json.JsonProperty("XMagicId")]
         public ulong? XMagicId{ get; set; }
 
 

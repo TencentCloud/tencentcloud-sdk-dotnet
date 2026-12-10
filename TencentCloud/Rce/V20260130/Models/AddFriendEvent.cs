@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddFriendEvent : AbstractModel
+    public class AddFriendEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所属服务器ID，允许空串</p>
         /// </summary>
-        [JsonProperty("ServerId")]
+        [Newtonsoft.Json.JsonProperty("ServerId")]
         public string ServerId{ get; set; }
 
         /// <summary>
         /// <p>发送者信息</p>
         /// </summary>
-        [JsonProperty("Sender")]
+        [Newtonsoft.Json.JsonProperty("Sender")]
         public Sender Sender{ get; set; }
 
         /// <summary>
         /// <p>接收者信息</p>
         /// </summary>
-        [JsonProperty("Receiver")]
+        [Newtonsoft.Json.JsonProperty("Receiver")]
         public Receiver Receiver{ get; set; }
 
         /// <summary>
         /// <p>与RCE-PRO约定的定制化信息。为K:V 格式的对象数组。示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

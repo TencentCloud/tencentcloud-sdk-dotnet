@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccelerateAreaInfo : AbstractModel
+    public class AccelerateAreaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Chinese Mainland：中国境内（不包含港澳台）。</li>
         /// <li>Outside Chinese Mainland：中国境外。</li>
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ForLegalReasons：因法律原因导致关闭加速；</li>
         /// <li>ForOverdueBills：因欠费停服导致关闭加速。</li>
         /// </summary>
-        [JsonProperty("TencentDisableReason")]
+        [Newtonsoft.Json.JsonProperty("TencentDisableReason")]
         public string TencentDisableReason{ get; set; }
 
         /// <summary>
         /// 加速域名对应的 CNAME 域名。
         /// </summary>
-        [JsonProperty("TencentEdgeDomain")]
+        [Newtonsoft.Json.JsonProperty("TencentEdgeDomain")]
         public string TencentEdgeDomain{ get; set; }
 
 

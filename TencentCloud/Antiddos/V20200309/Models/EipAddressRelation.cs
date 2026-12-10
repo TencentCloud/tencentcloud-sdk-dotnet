@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EipAddressRelation : AbstractModel
+    public class EipAddressRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高防弹性公网IP绑定的实例地区，例如hk代表中国香港
         /// </summary>
-        [JsonProperty("EipAddressRegion")]
+        [Newtonsoft.Json.JsonProperty("EipAddressRegion")]
         public string EipAddressRegion{ get; set; }
 
         /// <summary>
         /// 绑定的资源实例ID。可能是一个CVM。
         /// </summary>
-        [JsonProperty("EipBoundRscIns")]
+        [Newtonsoft.Json.JsonProperty("EipBoundRscIns")]
         public string EipBoundRscIns{ get; set; }
 
         /// <summary>
         /// 绑定的弹性网卡ID
         /// </summary>
-        [JsonProperty("EipBoundRscEni")]
+        [Newtonsoft.Json.JsonProperty("EipBoundRscEni")]
         public string EipBoundRscEni{ get; set; }
 
         /// <summary>
         /// 绑定的资源内网ip
         /// </summary>
-        [JsonProperty("EipBoundRscVip")]
+        [Newtonsoft.Json.JsonProperty("EipBoundRscVip")]
         public string EipBoundRscVip{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

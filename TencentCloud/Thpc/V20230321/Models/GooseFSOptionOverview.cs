@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GooseFSOptionOverview : AbstractModel
+    public class GooseFSOptionOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统本地挂载路径。
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
         /// <summary>
         /// 文件系统远程挂载路径。
         /// </summary>
-        [JsonProperty("RemotePath")]
+        [Newtonsoft.Json.JsonProperty("RemotePath")]
         public string RemotePath{ get; set; }
 
         /// <summary>
         /// 文件系统master的ip和端口。
         /// </summary>
-        [JsonProperty("Masters")]
+        [Newtonsoft.Json.JsonProperty("Masters")]
         public string[] Masters{ get; set; }
 
 

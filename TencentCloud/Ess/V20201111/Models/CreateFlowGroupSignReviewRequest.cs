@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFlowGroupSignReviewRequest : AbstractModel
+    public class CreateFlowGroupSignReviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 合同(流程)组的合同组Id，为32位字符串，通过接口[通过多文件创建合同组签署流程](https://qian.tencent.com/developers/companyApis/startFlows/CreateFlowGroupByFiles) 或[通过多模板创建合同组签署流程](https://qian.tencent.com/developers/companyApis/startFlows/CreateFlowGroupByTemplates)创建合同组签署流程时返回。
         /// </summary>
-        [JsonProperty("FlowGroupId")]
+        [Newtonsoft.Json.JsonProperty("FlowGroupId")]
         public string FlowGroupId{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li><b>REJECT</b>: 审核拒绝，合同流程不会变动</li>
         /// <li><b>SIGN_REJECT</b>:拒签，合同流程直接结束，合同状态变为**合同拒签**</li></ul>
         /// </summary>
-        [JsonProperty("ReviewType")]
+        [Newtonsoft.Json.JsonProperty("ReviewType")]
         public string ReviewType{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li>企业名+姓名+证件类型+证件号</li>
         /// <li>企业名+姓名+手机号</li></ul>
         /// </summary>
-        [JsonProperty("ApproverInfo")]
+        [Newtonsoft.Json.JsonProperty("ApproverInfo")]
         public NeedReviewApproverInfo ApproverInfo{ get; set; }
 
         /// <summary>
         /// 代理相关应用信息，如集团主企业代子企业操作的场景中ProxyOrganizationId必填
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -71,7 +69,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 注：`当审核类型（ReviewType）为审核拒绝（REJECT）或拒签（SIGN_REJECT）时，审核结果原因字段必须填写`
         /// </summary>
-        [JsonProperty("ReviewMessage")]
+        [Newtonsoft.Json.JsonProperty("ReviewMessage")]
         public string ReviewMessage{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractionTaskResult : AbstractModel
+    public class ExtractionTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于合同信息提取的资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 用于合同信息提取的资源名称。
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 根据当前合同提取出的字段信息
         /// </summary>
-        [JsonProperty("ExtractionFieldResults")]
+        [Newtonsoft.Json.JsonProperty("ExtractionFieldResults")]
         public ExtractionFieldResult[] ExtractionFieldResults{ get; set; }
 
 

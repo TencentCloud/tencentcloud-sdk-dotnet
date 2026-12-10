@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterRiskItem : AbstractModel
+    public class ClusterRiskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测项相关信息
         /// </summary>
-        [JsonProperty("CheckItem")]
+        [Newtonsoft.Json.JsonProperty("CheckItem")]
         public ClusterCheckItem CheckItem{ get; set; }
 
         /// <summary>
         /// 验证信息
         /// </summary>
-        [JsonProperty("VerifyInfo")]
+        [Newtonsoft.Json.JsonProperty("VerifyInfo")]
         public string VerifyInfo{ get; set; }
 
         /// <summary>
         /// 事件描述,检查的错误信息
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 受影响的集群数量
         /// </summary>
-        [JsonProperty("AffectedClusterCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedClusterCount")]
         public ulong? AffectedClusterCount{ get; set; }
 
         /// <summary>
         /// 受影响的节点数量
         /// </summary>
-        [JsonProperty("AffectedNodeCount")]
+        [Newtonsoft.Json.JsonProperty("AffectedNodeCount")]
         public ulong? AffectedNodeCount{ get; set; }
 
 

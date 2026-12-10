@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateMemoryPlusSpaceRequest : AbstractModel
+    public class IsolateMemoryPlusSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定需要放入回收站的 Memory 实例 ID 列表。</p>
         /// </summary>
-        [JsonProperty("SpaceIds")]
+        [Newtonsoft.Json.JsonProperty("SpaceIds")]
         public string[] SpaceIds{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserResourcesAuthorizationRequest : AbstractModel
+    public class DescribeUserResourcesAuthorizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 用户ID。UserName 和 UserId 需至少一个不为空；都不为空时优先使用 UserName。
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户名。UserName 和 UserId 需至少一个不为空；都不为空时优先使用 UserName。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 查询范围是否包括用户关联的用户组、组织机构的应用访问权限。默认为不查询 ，传false表示不查询该范围，传true查询该范围。
         /// </summary>
-        [JsonProperty("IncludeInheritedAuthorizations")]
+        [Newtonsoft.Json.JsonProperty("IncludeInheritedAuthorizations")]
         public bool? IncludeInheritedAuthorizations{ get; set; }
 
 

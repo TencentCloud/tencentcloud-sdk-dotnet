@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayInfo : AbstractModel
+    public class GatewayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>网关名称</p>
         /// </summary>
-        [JsonProperty("GatewayName")]
+        [Newtonsoft.Json.JsonProperty("GatewayName")]
         public string GatewayName{ get; set; }
 
         /// <summary>
         /// <p>创建时间，单位：秒</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>网关状态。0：正常，1：异常</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>网关实例数</p>
         /// </summary>
-        [JsonProperty("InstanceSize")]
+        [Newtonsoft.Json.JsonProperty("InstanceSize")]
         public long? InstanceSize{ get; set; }
 
         /// <summary>
         /// <p>网关内网IP。</p>
         /// </summary>
-        [JsonProperty("GatewayIp")]
+        [Newtonsoft.Json.JsonProperty("GatewayIp")]
         public string GatewayIp{ get; set; }
 
         /// <summary>
         /// <p>用户名。</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>网关接入token。</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// <p>网关注册URL。</p>
         /// </summary>
-        [JsonProperty("RegisterCenterUrl")]
+        [Newtonsoft.Json.JsonProperty("RegisterCenterUrl")]
         public string RegisterCenterUrl{ get; set; }
 
         /// <summary>
         /// <p>网关上报URL。</p>
         /// </summary>
-        [JsonProperty("TelemetryUrl")]
+        [Newtonsoft.Json.JsonProperty("TelemetryUrl")]
         public string TelemetryUrl{ get; set; }
 
 

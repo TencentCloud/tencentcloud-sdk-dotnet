@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherMaterial : AbstractModel
+    public class OtherMaterial : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 素材媒体文件的播放 URL 地址。
         /// </summary>
-        [JsonProperty("MaterialUrl")]
+        [Newtonsoft.Json.JsonProperty("MaterialUrl")]
         public string MaterialUrl{ get; set; }
 
         /// <summary>
         /// 云点播媒资 FileId。
         /// </summary>
-        [JsonProperty("VodFileId")]
+        [Newtonsoft.Json.JsonProperty("VodFileId")]
         public string VodFileId{ get; set; }
 
 

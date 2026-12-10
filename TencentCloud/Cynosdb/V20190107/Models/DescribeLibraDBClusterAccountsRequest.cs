@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLibraDBClusterAccountsRequest : AbstractModel
+    public class DescribeLibraDBClusterAccountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分析集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 账号名
         /// </summary>
-        [JsonProperty("AccountNames")]
+        [Newtonsoft.Json.JsonProperty("AccountNames")]
         public string[] AccountNames{ get; set; }
 
         /// <summary>
         /// 模糊匹配关键字
         /// </summary>
-        [JsonProperty("AccountRegular")]
+        [Newtonsoft.Json.JsonProperty("AccountRegular")]
         public string AccountRegular{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
         /// 限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

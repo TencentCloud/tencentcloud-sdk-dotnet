@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Evt.V20250217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRoleUserRequest : AbstractModel
+    public class DeleteRoleUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义角色体系的ID</p>
         /// </summary>
-        [JsonProperty("RoleSystemId")]
+        [Newtonsoft.Json.JsonProperty("RoleSystemId")]
         public ulong? RoleSystemId{ get; set; }
 
         /// <summary>
         /// <p>需要删除的自定义用户ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

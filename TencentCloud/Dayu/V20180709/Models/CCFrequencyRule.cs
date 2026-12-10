@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCFrequencyRule : AbstractModel
+    public class CCFrequencyRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CC的访问频率控制规则ID
         /// </summary>
-        [JsonProperty("CCFrequencyRuleId")]
+        [Newtonsoft.Json.JsonProperty("CCFrequencyRuleId")]
         public string CCFrequencyRuleId{ get; set; }
 
         /// <summary>
         /// URI字符串，必须以/开头，例如/abc/a.php，长度不超过31；当URI=/时，匹配模式只能选择前缀匹配；
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// User-Agent字符串，长度不超过80
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
         /// Cookie字符串，长度不超过40
         /// </summary>
-        [JsonProperty("Cookie")]
+        [Newtonsoft.Json.JsonProperty("Cookie")]
         public string Cookie{ get; set; }
 
         /// <summary>
         /// 匹配规则，取值["include"(前缀匹配)，"equal"(完全匹配)]
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 统计周期，单位秒，取值[10, 30, 60]
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 访问次数，取值[1-10000]
         /// </summary>
-        [JsonProperty("ReqNumber")]
+        [Newtonsoft.Json.JsonProperty("ReqNumber")]
         public ulong? ReqNumber{ get; set; }
 
         /// <summary>
         /// 执行动作，取值["alg"（人机识别）, "drop"（拦截）]
         /// </summary>
-        [JsonProperty("Act")]
+        [Newtonsoft.Json.JsonProperty("Act")]
         public string Act{ get; set; }
 
         /// <summary>
         /// 执行时间，单位秒，取值[1-900]
         /// </summary>
-        [JsonProperty("ExeDuration")]
+        [Newtonsoft.Json.JsonProperty("ExeDuration")]
         public ulong? ExeDuration{ get; set; }
 
 

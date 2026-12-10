@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetricData : AbstractModel
+    public class MetricData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,21 +38,21 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - MemoryUsage --- 内存使用量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 当前值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SnapshotValue")]
+        [Newtonsoft.Json.JsonProperty("SnapshotValue")]
         public ulong? SnapshotValue{ get; set; }
 
         /// <summary>
         /// 指标趋势
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrendList")]
+        [Newtonsoft.Json.JsonProperty("TrendList")]
         public TrendData[] TrendList{ get; set; }
 
 

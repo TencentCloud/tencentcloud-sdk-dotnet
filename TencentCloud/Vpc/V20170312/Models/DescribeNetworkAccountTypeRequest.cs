@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetworkAccountTypeRequest : AbstractModel
+    public class DescribeNetworkAccountTypeRequest : TencentCloud.Common.AbstractModel
     {
         
 

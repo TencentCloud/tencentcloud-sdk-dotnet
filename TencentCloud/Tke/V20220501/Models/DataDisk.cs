@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataDisk : AbstractModel
+    public class DataDisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云盘类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// <p>文件系统(ext3/ext4/xfs)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileSystem")]
+        [Newtonsoft.Json.JsonProperty("FileSystem")]
         public string FileSystem{ get; set; }
 
         /// <summary>
         /// <p>云盘大小(G）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>是否自动化格式盘并挂载</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoFormatAndMount")]
+        [Newtonsoft.Json.JsonProperty("AutoFormatAndMount")]
         public bool? AutoFormatAndMount{ get; set; }
 
         /// <summary>
         /// <p>挂载设备名或分区名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskPartition")]
+        [Newtonsoft.Json.JsonProperty("DiskPartition")]
         public string DiskPartition{ get; set; }
 
         /// <summary>
         /// <p>挂载目录</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MountTarget")]
+        [Newtonsoft.Json.JsonProperty("MountTarget")]
         public string MountTarget{ get; set; }
 
         /// <summary>
         /// <p>传入该参数用于创建加密云盘，取值固定为ENCRYPT</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public string Encrypt{ get; set; }
 
         /// <summary>
         /// <p>购买加密盘时自定义密钥，当传入该参数时, Encrypt入参不为空</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>快照ID，如果传入则根据此快照创建云硬盘，快照类型必须为数据盘快照</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// <p>云硬盘性能，单位：MB/s。使用此参数可给云硬盘购买额外的性能</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThroughputPerformance")]
+        [Newtonsoft.Json.JsonProperty("ThroughputPerformance")]
         public ulong? ThroughputPerformance{ get; set; }
 
 

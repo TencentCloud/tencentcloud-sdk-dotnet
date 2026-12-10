@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BiddingPreReleaseResponse : AbstractModel
+    public class BiddingPreReleaseResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,19 +27,19 @@ namespace TencentCloud.Domain.V20180808.Models
         /// true: 需要额外支付
         /// false: 不需要额外支付
         /// </summary>
-        [JsonProperty("IsNeedPay")]
+        [Newtonsoft.Json.JsonProperty("IsNeedPay")]
         public bool? IsNeedPay{ get; set; }
 
         /// <summary>
         /// 计费请求参数，以类Json字符串的形式进行返回。json字符串前有一个">"特定标识符号，去掉标识符的字符串可用于计费下单
         /// </summary>
-        [JsonProperty("BillingParam")]
+        [Newtonsoft.Json.JsonProperty("BillingParam")]
         public string BillingParam{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

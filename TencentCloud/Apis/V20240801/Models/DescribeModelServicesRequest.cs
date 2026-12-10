@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelServicesRequest : AbstractModel
+    public class DescribeModelServicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>分页参数</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>分页限制</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>ID列表</p>
         /// </summary>
-        [JsonProperty("IDs")]
+        [Newtonsoft.Json.JsonProperty("IDs")]
         public string[] IDs{ get; set; }
 
         /// <summary>
         /// <p>排除的ID列表</p>
         /// </summary>
-        [JsonProperty("NotIDs")]
+        [Newtonsoft.Json.JsonProperty("NotIDs")]
         public string[] NotIDs{ get; set; }
 
         /// <summary>
         /// <p>状态：normal，disabled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>关键词</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>模型ID</p>
         /// </summary>
-        [JsonProperty("ModelID")]
+        [Newtonsoft.Json.JsonProperty("ModelID")]
         public string ModelID{ get; set; }
 
         /// <summary>
         /// <p>排序</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public DescribeModelServicesSort Sort{ get; set; }
 
         /// <summary>
         /// <p>模型类型，OpenAI或Anthropic</p>
         /// </summary>
-        [JsonProperty("ModelProtocol")]
+        [Newtonsoft.Json.JsonProperty("ModelProtocol")]
         public string ModelProtocol{ get; set; }
 
 

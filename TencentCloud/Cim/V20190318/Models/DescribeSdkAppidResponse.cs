@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cim.V20190318.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSdkAppidResponse : AbstractModel
+    public class DescribeSdkAppidResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表示 appid 对应的 SdkAppid 的数据
         /// </summary>
-        [JsonProperty("SdkAppids")]
+        [Newtonsoft.Json.JsonProperty("SdkAppids")]
         public long?[] SdkAppids{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

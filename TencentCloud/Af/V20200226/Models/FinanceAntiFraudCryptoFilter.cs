@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Af.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FinanceAntiFraudCryptoFilter : AbstractModel
+    public class FinanceAntiFraudCryptoFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 值1定义：AES加密方式[加密模式ECB；填充格式pkcs7padding；秘钥16字节即128位
         /// </summary>
-        [JsonProperty("CryptoType")]
+        [Newtonsoft.Json.JsonProperty("CryptoType")]
         public string CryptoType{ get; set; }
 
         /// <summary>
         /// 业务字段BusinessSecurityData的json数据格式，采用CryptoType相应的加密方式计算后得到的bash64编码内容。比如对{"PhoneNumber":"13430420001","IdNumber":"420115199501010001","BankCardNumber":"6214000100010001"}包体做加密。
         /// </summary>
-        [JsonProperty("CryptoContent")]
+        [Newtonsoft.Json.JsonProperty("CryptoContent")]
         public string CryptoContent{ get; set; }
 
 

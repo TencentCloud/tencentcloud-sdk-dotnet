@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDedicatedClustersRequest : AbstractModel
+    public class DeleteDedicatedClustersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的专用集群id
         /// </summary>
-        [JsonProperty("DedicatedClusterIds")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterIds")]
         public string[] DedicatedClusterIds{ get; set; }
 
 

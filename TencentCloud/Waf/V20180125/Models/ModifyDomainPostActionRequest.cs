@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDomainPostActionRequest : AbstractModel
+    public class ModifyDomainPostActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 0-关闭投递，1-开启投递
         /// </summary>
-        [JsonProperty("PostCLSAction")]
+        [Newtonsoft.Json.JsonProperty("PostCLSAction")]
         public long? PostCLSAction{ get; set; }
 
         /// <summary>
         /// 0-关闭投递，1-开启投递
         /// </summary>
-        [JsonProperty("PostCKafkaAction")]
+        [Newtonsoft.Json.JsonProperty("PostCKafkaAction")]
         public long? PostCKafkaAction{ get; set; }
 
 

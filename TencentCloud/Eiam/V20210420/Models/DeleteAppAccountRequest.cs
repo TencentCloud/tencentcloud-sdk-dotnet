@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Eiam.V20210420.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAppAccountRequest : AbstractModel
+    public class DeleteAppAccountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号ID数组。
         /// </summary>
-        [JsonProperty("AccountIdList")]
+        [Newtonsoft.Json.JsonProperty("AccountIdList")]
         public string[] AccountIdList{ get; set; }
 
 

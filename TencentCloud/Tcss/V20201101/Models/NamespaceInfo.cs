@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceInfo : AbstractModel
+    public class NamespaceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 包含仓库数
         /// </summary>
-        [JsonProperty("RegistryCnt")]
+        [Newtonsoft.Json.JsonProperty("RegistryCnt")]
         public long? RegistryCnt{ get; set; }
 
         /// <summary>
         /// 包含镜像数
         /// </summary>
-        [JsonProperty("ImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public long? ImageCnt{ get; set; }
 
         /// <summary>
         /// 包含风险镜像数
         /// </summary>
-        [JsonProperty("RiskImageCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskImageCnt")]
         public long? RiskImageCnt{ get; set; }
 
 

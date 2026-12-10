@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroupActionConfig : AbstractModel
+    public class TaskGroupActionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该动作在动作组中的顺序，从1开始，不填或填错将匹配不到经验中要修改参数的动作
         /// </summary>
-        [JsonProperty("TaskGroupActionOrder")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionOrder")]
         public ulong? TaskGroupActionOrder{ get; set; }
 
         /// <summary>
         /// 动作通用参数，需要json序列化传入，可以从查询经验详情接口获取，不填默认使用经验中动作参数
         /// </summary>
-        [JsonProperty("TaskGroupActionGeneralConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionGeneralConfiguration")]
         public string TaskGroupActionGeneralConfiguration{ get; set; }
 
         /// <summary>
         /// 动作自定义参数，需要json序列化传入，可以从查询经验详情接口获取，不填默认使用经验中动作参数
         /// </summary>
-        [JsonProperty("TaskGroupActionCustomConfiguration")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupActionCustomConfiguration")]
         public string TaskGroupActionCustomConfiguration{ get; set; }
 
 

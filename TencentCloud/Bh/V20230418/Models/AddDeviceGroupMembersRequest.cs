@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddDeviceGroupMembersRequest : AbstractModel
+    public class AddDeviceGroupMembersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产组ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 需要添加到资产组的资产ID集合
         /// </summary>
-        [JsonProperty("MemberIdSet")]
+        [Newtonsoft.Json.JsonProperty("MemberIdSet")]
         public ulong?[] MemberIdSet{ get; set; }
 
 

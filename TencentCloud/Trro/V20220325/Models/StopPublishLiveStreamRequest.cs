@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopPublishLiveStreamRequest : AbstractModel
+    public class StopPublishLiveStreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一标识转推任务。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

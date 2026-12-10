@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserActivityInfo : AbstractModel
+    public class UserActivityInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// - true  是
         /// - false 否
         /// </summary>
-        [JsonProperty("IsFavorite")]
+        [Newtonsoft.Json.JsonProperty("IsFavorite")]
         public bool? IsFavorite{ get; set; }
 
         /// <summary>
         /// 上次查看时间
         /// </summary>
-        [JsonProperty("LastViewTime")]
+        [Newtonsoft.Json.JsonProperty("LastViewTime")]
         public string LastViewTime{ get; set; }
 
 

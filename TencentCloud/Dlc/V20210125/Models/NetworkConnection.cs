@@ -17,136 +17,134 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkConnection : AbstractModel
+    public class NetworkConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络配置id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 网络配置唯一标志符
         /// </summary>
-        [JsonProperty("AssociateId")]
+        [Newtonsoft.Json.JsonProperty("AssociateId")]
         public string AssociateId{ get; set; }
 
         /// <summary>
         /// 计算引擎id
         /// </summary>
-        [JsonProperty("HouseId")]
+        [Newtonsoft.Json.JsonProperty("HouseId")]
         public string HouseId{ get; set; }
 
         /// <summary>
         /// 数据源id(已废弃)
         /// </summary>
-        [JsonProperty("DatasourceConnectionId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionId")]
         public string DatasourceConnectionId{ get; set; }
 
         /// <summary>
         /// 网络配置状态（0-初始化，1-正常）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建用户Appid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public long? Appid{ get; set; }
 
         /// <summary>
         /// 计算引擎名称
         /// </summary>
-        [JsonProperty("HouseName")]
+        [Newtonsoft.Json.JsonProperty("HouseName")]
         public string HouseName{ get; set; }
 
         /// <summary>
         /// 网络配置名称
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 网络配置类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkConnectionType")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionType")]
         public long? NetworkConnectionType{ get; set; }
 
         /// <summary>
         /// 创建用户uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 创建用户SubAccountUin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// 网络配置描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NetworkConnectionDesc")]
+        [Newtonsoft.Json.JsonProperty("NetworkConnectionDesc")]
         public string NetworkConnectionDesc{ get; set; }
 
         /// <summary>
         /// 数据源vpcid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceConnectionVpcId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionVpcId")]
         public string DatasourceConnectionVpcId{ get; set; }
 
         /// <summary>
         /// 数据源SubnetId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceConnectionSubnetId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionSubnetId")]
         public string DatasourceConnectionSubnetId{ get; set; }
 
         /// <summary>
         /// 数据源SubnetId
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceConnectionCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionCidrBlock")]
         public string DatasourceConnectionCidrBlock{ get; set; }
 
         /// <summary>
         /// 数据源SubnetCidrBlock
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceConnectionSubnetCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionSubnetCidrBlock")]
         public string DatasourceConnectionSubnetCidrBlock{ get; set; }
 
         /// <summary>
         /// 支持 eg
         /// </summary>
-        [JsonProperty("EGSupport")]
+        [Newtonsoft.Json.JsonProperty("EGSupport")]
         public long? EGSupport{ get; set; }
 
 

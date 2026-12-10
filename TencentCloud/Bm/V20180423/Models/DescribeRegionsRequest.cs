@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegionsRequest : AbstractModel
+    public class DescribeRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域整型ID，目前黑石可用地域包括：8-北京，4-上海，1-广州， 19-重庆
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public ulong? RegionId{ get; set; }
 
 

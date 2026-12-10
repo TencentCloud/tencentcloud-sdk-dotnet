@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableSchemaItem : AbstractModel
+    public class TableSchemaItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列标识
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否可按该列排序
         /// </summary>
-        [JsonProperty("Sortable")]
+        [Newtonsoft.Json.JsonProperty("Sortable")]
         public bool? Sortable{ get; set; }
 
         /// <summary>
         /// 是否可筛选
         /// </summary>
-        [JsonProperty("WithFilter")]
+        [Newtonsoft.Json.JsonProperty("WithFilter")]
         public bool? WithFilter{ get; set; }
 
         /// <summary>
         /// 筛选的候选集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Candidates")]
+        [Newtonsoft.Json.JsonProperty("Candidates")]
         public string[] Candidates{ get; set; }
 
         /// <summary>
         /// 是否可点击
         /// </summary>
-        [JsonProperty("Clickable")]
+        [Newtonsoft.Json.JsonProperty("Clickable")]
         public bool? Clickable{ get; set; }
 
         /// <summary>
         /// 展示的名字
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
 

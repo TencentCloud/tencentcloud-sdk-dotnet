@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixTaskItem : AbstractModel
+    public class VulFixTaskItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修复任务主键ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 任务ID，用于交互的hash标识
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 任务JobId，对应后台任务系统的任务ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 修复的漏洞ID列表
         /// </summary>
-        [JsonProperty("VulIds")]
+        [Newtonsoft.Json.JsonProperty("VulIds")]
         public long?[] VulIds{ get; set; }
 
         /// <summary>
         /// 修复的KB补丁ID列表
         /// </summary>
-        [JsonProperty("KBIds")]
+        [Newtonsoft.Json.JsonProperty("KBIds")]
         public long?[] KBIds{ get; set; }
 
         /// <summary>
         /// 修复资产总数
         /// </summary>
-        [JsonProperty("AssetCount")]
+        [Newtonsoft.Json.JsonProperty("AssetCount")]
         public long? AssetCount{ get; set; }
 
         /// <summary>
         /// 修复成功的主机数
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 修复失败的主机数
         /// </summary>
-        [JsonProperty("FailCount")]
+        [Newtonsoft.Json.JsonProperty("FailCount")]
         public long? FailCount{ get; set; }
 
         /// <summary>
@@ -77,13 +75,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 取值范围：[0, 100]
         /// 补充说明：计算方式为(SuccessCount+FailCount)/AssetCount×100
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 修复任务用户数
         /// </summary>
-        [JsonProperty("TargetAppIdsCount")]
+        [Newtonsoft.Json.JsonProperty("TargetAppIdsCount")]
         public long? TargetAppIdsCount{ get; set; }
 
         /// <summary>
@@ -96,41 +94,41 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 4：全部修复失败
         /// 5：停止修复
         /// </summary>
-        [JsonProperty("FixStatus")]
+        [Newtonsoft.Json.JsonProperty("FixStatus")]
         public long? FixStatus{ get; set; }
 
         /// <summary>
         /// 最大修复时间
         /// 单位：秒
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// 修复启动时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 修复结束时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 记录创建时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修复的漏洞名称列表，便于列表页直接展示
         /// </summary>
-        [JsonProperty("VulNames")]
+        [Newtonsoft.Json.JsonProperty("VulNames")]
         public string[] VulNames{ get; set; }
 
         /// <summary>
@@ -142,13 +140,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// APPLICATION：应用漏洞
         /// EMERGENCY：应急漏洞
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public string[] VulCategory{ get; set; }
 
         /// <summary>
         /// 创建者AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
 

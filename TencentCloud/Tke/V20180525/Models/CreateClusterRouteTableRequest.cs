@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterRouteTableRequest : AbstractModel
+    public class CreateClusterRouteTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 路由表名称，一般为集群ID
         /// </summary>
-        [JsonProperty("RouteTableName")]
+        [Newtonsoft.Json.JsonProperty("RouteTableName")]
         public string RouteTableName{ get; set; }
 
         /// <summary>
         /// 路由表CIDR
         /// </summary>
-        [JsonProperty("RouteTableCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("RouteTableCidrBlock")]
         public string RouteTableCidrBlock{ get; set; }
 
         /// <summary>
         /// 路由表绑定的VPC
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 是否忽略CIDR与 vpc 路由表的冲突， 0 表示不忽略，1表示忽略。默认不忽略
         /// </summary>
-        [JsonProperty("IgnoreClusterCidrConflict")]
+        [Newtonsoft.Json.JsonProperty("IgnoreClusterCidrConflict")]
         public long? IgnoreClusterCidrConflict{ get; set; }
 
 

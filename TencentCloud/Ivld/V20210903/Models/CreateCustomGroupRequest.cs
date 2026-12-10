@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomGroupRequest : AbstractModel
+    public class CreateCustomGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人脸图片COS存储桶Host地址
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
 

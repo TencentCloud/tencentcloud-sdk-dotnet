@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeQaConfig : AbstractModel
+    public class KnowledgeQaConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 欢迎语，200字符以内
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Greeting")]
+        [Newtonsoft.Json.JsonProperty("Greeting")]
         public string Greeting{ get; set; }
 
         /// <summary>
@@ -47,152 +45,152 @@ namespace TencentCloud.Lke.V20231130.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoleDescription")]
+        [Newtonsoft.Json.JsonProperty("RoleDescription")]
         public string RoleDescription{ get; set; }
 
         /// <summary>
         /// 生成模型配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public AppModel Model{ get; set; }
 
         /// <summary>
         /// 知识搜索配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Search")]
+        [Newtonsoft.Json.JsonProperty("Search")]
         public KnowledgeQaSearch[] Search{ get; set; }
 
         /// <summary>
         /// 知识管理输出配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Output")]
+        [Newtonsoft.Json.JsonProperty("Output")]
         public KnowledgeQaOutput Output{ get; set; }
 
         /// <summary>
         /// 工作流程配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Workflow")]
+        [Newtonsoft.Json.JsonProperty("Workflow")]
         public KnowledgeWorkflow Workflow{ get; set; }
 
         /// <summary>
         /// 检索范围
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchRange")]
+        [Newtonsoft.Json.JsonProperty("SearchRange")]
         public SearchRange SearchRange{ get; set; }
 
         /// <summary>
         /// 应用模式，standard:标准模式, agent: agent模式，single_workflow：单工作流模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// 检索策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchStrategy")]
+        [Newtonsoft.Json.JsonProperty("SearchStrategy")]
         public SearchStrategy SearchStrategy{ get; set; }
 
         /// <summary>
         /// 单工作流ID，Pattern为single_workflow时传入
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SingleWorkflow")]
+        [Newtonsoft.Json.JsonProperty("SingleWorkflow")]
         public KnowledgeQaSingleWorkflow SingleWorkflow{ get; set; }
 
         /// <summary>
         /// 应用关联插件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Plugins")]
+        [Newtonsoft.Json.JsonProperty("Plugins")]
         public KnowledgeQaPlugin[] Plugins{ get; set; }
 
         /// <summary>
         /// 思考模型配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThoughtModel")]
+        [Newtonsoft.Json.JsonProperty("ThoughtModel")]
         public AppModel ThoughtModel{ get; set; }
 
         /// <summary>
         /// 意图达成方式优先级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntentAchievements")]
+        [Newtonsoft.Json.JsonProperty("IntentAchievements")]
         public IntentAchievement[] IntentAchievements{ get; set; }
 
         /// <summary>
         /// 是否开启图文检索
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageTextRetrieval")]
+        [Newtonsoft.Json.JsonProperty("ImageTextRetrieval")]
         public bool? ImageTextRetrieval{ get; set; }
 
         /// <summary>
         /// 配置语音通话参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AiCall")]
+        [Newtonsoft.Json.JsonProperty("AiCall")]
         public AICallConfig AiCall{ get; set; }
 
         /// <summary>
         /// 共享知识库关联配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShareKnowledgeBases")]
+        [Newtonsoft.Json.JsonProperty("ShareKnowledgeBases")]
         public ShareKnowledgeBase[] ShareKnowledgeBases{ get; set; }
 
         /// <summary>
         /// 背景图相关信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackgroundImage")]
+        [Newtonsoft.Json.JsonProperty("BackgroundImage")]
         public BackgroundImageConfig BackgroundImage{ get; set; }
 
         /// <summary>
         /// 开场问题
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OpeningQuestions")]
+        [Newtonsoft.Json.JsonProperty("OpeningQuestions")]
         public string[] OpeningQuestions{ get; set; }
 
         /// <summary>
         /// 长期记忆开关
         /// </summary>
-        [JsonProperty("LongMemoryOpen")]
+        [Newtonsoft.Json.JsonProperty("LongMemoryOpen")]
         public bool? LongMemoryOpen{ get; set; }
 
         /// <summary>
         /// 长期记忆时效
         /// </summary>
-        [JsonProperty("LongMemoryDay")]
+        [Newtonsoft.Json.JsonProperty("LongMemoryDay")]
         public ulong? LongMemoryDay{ get; set; }
 
         /// <summary>
         /// agent配置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public KnowledgeQaAgent Agent{ get; set; }
 
         /// <summary>
         /// 知识库模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeModelConfig")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeModelConfig")]
         public KnowledgeModelConfig KnowledgeModelConfig{ get; set; }
 
         /// <summary>
         /// 知识库高级设置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeAdvancedConfig")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeAdvancedConfig")]
         public KnowledgeAdvancedConfig KnowledgeAdvancedConfig{ get; set; }
 
 

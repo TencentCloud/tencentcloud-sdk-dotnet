@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLatestComparisonEvaluationsResponse : AbstractModel
+    public class DescribeLatestComparisonEvaluationsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所选的客观评测列表
         /// </summary>
-        [JsonProperty("ObjectiveEvaluations")]
+        [Newtonsoft.Json.JsonProperty("ObjectiveEvaluations")]
         public ObjectiveEvaluation[] ObjectiveEvaluations{ get; set; }
 
         /// <summary>
         /// 所选的主观评测列表
         /// </summary>
-        [JsonProperty("SubjectiveEvaluations")]
+        [Newtonsoft.Json.JsonProperty("SubjectiveEvaluations")]
         public SubjectiveEvaluation[] SubjectiveEvaluations{ get; set; }
 
         /// <summary>
         /// 保存的聚合指标页面信息
         /// </summary>
-        [JsonProperty("SavedSpec")]
+        [Newtonsoft.Json.JsonProperty("SavedSpec")]
         public string SavedSpec{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

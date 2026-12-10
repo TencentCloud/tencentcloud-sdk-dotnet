@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Hair : AbstractModel
+    public class Hair : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 头发长度信息。
         /// - AttributeItem对应的Type为 —— 0：光头，1：短发，2：中发，3：长发，4：绑发。
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public AttributeItem Length{ get; set; }
 
         /// <summary>
         /// 刘海信息。
         /// - AttributeItem对应的Type为 —— 0：无刘海，1：有刘海。
         /// </summary>
-        [JsonProperty("Bang")]
+        [Newtonsoft.Json.JsonProperty("Bang")]
         public AttributeItem Bang{ get; set; }
 
         /// <summary>
         /// 头发颜色信息。
         /// - AttributeItem对应的Type为 —— 0：黑色，1：金色，2：棕色，3：灰白色。
         /// </summary>
-        [JsonProperty("Color")]
+        [Newtonsoft.Json.JsonProperty("Color")]
         public AttributeItem Color{ get; set; }
 
 

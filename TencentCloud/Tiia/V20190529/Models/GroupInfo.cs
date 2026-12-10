@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupInfo : AbstractModel
+    public class GroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图库Id。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 图库名称。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 图库简介。
         /// </summary>
-        [JsonProperty("Brief")]
+        [Newtonsoft.Json.JsonProperty("Brief")]
         public string Brief{ get; set; }
 
         /// <summary>
         /// 图库容量。
         /// </summary>
-        [JsonProperty("MaxCapacity")]
+        [Newtonsoft.Json.JsonProperty("MaxCapacity")]
         public ulong? MaxCapacity{ get; set; }
 
         /// <summary>
         /// 该库的访问限频 。
         /// </summary>
-        [JsonProperty("MaxQps")]
+        [Newtonsoft.Json.JsonProperty("MaxQps")]
         public ulong? MaxQps{ get; set; }
 
         /// <summary>
@@ -61,25 +59,25 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 5：在自建图库中搜索相同或相似的商品图片，适用于商品分类、检索、推荐等电商场景。
         /// 6：在自建图片库中搜索与输入图片高度相似的图片，适用于相似图案、logo、纹理等图像元素的搜索。
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public ulong? GroupType{ get; set; }
 
         /// <summary>
         /// 图库图片数量。
         /// </summary>
-        [JsonProperty("PicCount")]
+        [Newtonsoft.Json.JsonProperty("PicCount")]
         public ulong? PicCount{ get; set; }
 
         /// <summary>
         /// 图库创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 图库更新时间。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

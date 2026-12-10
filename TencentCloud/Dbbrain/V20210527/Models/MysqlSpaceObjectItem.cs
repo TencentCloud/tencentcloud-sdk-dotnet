@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MysqlSpaceObjectItem : AbstractModel
+    public class MysqlSpaceObjectItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据库名。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableSchema")]
+        [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
         /// <p>表名（Level=TABLE时返回）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>存储引擎（Level=TABLE时返回）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// <p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableStatus")]
+        [Newtonsoft.Json.JsonProperty("TableStatus")]
         public long? TableStatus{ get; set; }
 
         /// <summary>
         /// <p>行数。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableRows")]
+        [Newtonsoft.Json.JsonProperty("TableRows")]
         public long? TableRows{ get; set; }
 
         /// <summary>
         /// <p>总使用空间（MB）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalLength")]
+        [Newtonsoft.Json.JsonProperty("TotalLength")]
         public float? TotalLength{ get; set; }
 
         /// <summary>
         /// <p>数据空间（MB）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataLength")]
+        [Newtonsoft.Json.JsonProperty("DataLength")]
         public float? DataLength{ get; set; }
 
         /// <summary>
         /// <p>索引空间（MB）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndexLength")]
+        [Newtonsoft.Json.JsonProperty("IndexLength")]
         public float? IndexLength{ get; set; }
 
         /// <summary>
         /// <p>碎片空间（MB）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataFree")]
+        [Newtonsoft.Json.JsonProperty("DataFree")]
         public float? DataFree{ get; set; }
 
         /// <summary>
         /// <p>碎片率（%）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FragRatio")]
+        [Newtonsoft.Json.JsonProperty("FragRatio")]
         public float? FragRatio{ get; set; }
 
         /// <summary>
         /// <p>物理文件大小（MB）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PhysicalFileSize")]
+        [Newtonsoft.Json.JsonProperty("PhysicalFileSize")]
         public float? PhysicalFileSize{ get; set; }
 
 

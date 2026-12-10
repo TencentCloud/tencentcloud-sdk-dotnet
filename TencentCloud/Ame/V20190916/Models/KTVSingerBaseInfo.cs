@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVSingerBaseInfo : AbstractModel
+    public class KTVSingerBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌手id
         /// </summary>
-        [JsonProperty("SingerId")]
+        [Newtonsoft.Json.JsonProperty("SingerId")]
         public string SingerId{ get; set; }
 
         /// <summary>
         /// 歌手名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

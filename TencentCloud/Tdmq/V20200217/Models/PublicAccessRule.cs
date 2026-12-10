@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicAccessRule : AbstractModel
+    public class PublicAccessRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip网段信息
         /// </summary>
-        [JsonProperty("IpRule")]
+        [Newtonsoft.Json.JsonProperty("IpRule")]
         public string IpRule{ get; set; }
 
         /// <summary>
         /// 允许或者拒绝
         /// </summary>
-        [JsonProperty("Allow")]
+        [Newtonsoft.Json.JsonProperty("Allow")]
         public bool? Allow{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

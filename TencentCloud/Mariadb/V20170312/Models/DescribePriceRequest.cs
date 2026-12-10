@@ -17,56 +17,54 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePriceRequest : AbstractModel
+    public class DescribePriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 欲新购实例的可用区ID。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例节点个数，可以通过 DescribeDBInstanceSpecs
         ///  查询实例规格获得。
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// 内存大小，单位：GB，可以通过 DescribeDBInstanceSpecs
         ///  查询实例规格获得。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 存储空间大小，单位：GB，可以通过 DescribeDBInstanceSpecs
         ///  查询实例规格获得不同内存大小对应的磁盘规格下限和上限。
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 欲购买的时长，单位：月。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 欲购买的数量，默认查询购买1个实例的价格。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 付费类型。postpaid：按量付费   prepaid：预付费
         /// </summary>
-        [JsonProperty("Paymode")]
+        [Newtonsoft.Json.JsonProperty("Paymode")]
         public string Paymode{ get; set; }
 
         /// <summary>
@@ -74,13 +72,13 @@ namespace TencentCloud.Mariadb.V20170312.Models
         /// * pent：分
         /// * microPent：微分
         /// </summary>
-        [JsonProperty("AmountUnit")]
+        [Newtonsoft.Json.JsonProperty("AmountUnit")]
         public string AmountUnit{ get; set; }
 
         /// <summary>
         /// Cpu类型，如：英特尔：Intel/AMD，海光：Hygon，默认Intel/AMD
         /// </summary>
-        [JsonProperty("CpuType")]
+        [Newtonsoft.Json.JsonProperty("CpuType")]
         public string CpuType{ get; set; }
 
 

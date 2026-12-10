@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddProductRequest : AbstractModel
+    public class AddProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品名称，同一区域产品名称需唯一，支持中文、英文字母、中划线和下划线，长度不超过31个字符，中文占两个字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 产品描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 数据模版
         /// </summary>
-        [JsonProperty("DataTemplate")]
+        [Newtonsoft.Json.JsonProperty("DataTemplate")]
         public DataTemplate[] DataTemplate{ get; set; }
 
         /// <summary>
         /// 产品版本（native表示基础版，template表示高级版，默认值为template）
         /// </summary>
-        [JsonProperty("DataProtocol")]
+        [Newtonsoft.Json.JsonProperty("DataProtocol")]
         public string DataProtocol{ get; set; }
 
         /// <summary>
         /// 设备认证方式（1：动态令牌，2：签名直连鉴权）
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public ulong? AuthType{ get; set; }
 
         /// <summary>
         /// 通信方式（other/wifi/cellular/nb-iot）
         /// </summary>
-        [JsonProperty("CommProtocol")]
+        [Newtonsoft.Json.JsonProperty("CommProtocol")]
         public string CommProtocol{ get; set; }
 
         /// <summary>
         /// 产品的设备类型（device: 直连设备；sub_device：子设备；gateway：网关设备）
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
 

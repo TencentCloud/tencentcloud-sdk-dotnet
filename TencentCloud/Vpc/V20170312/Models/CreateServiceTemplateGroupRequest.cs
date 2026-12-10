@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateServiceTemplateGroupRequest : AbstractModel
+    public class CreateServiceTemplateGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议端口模板集合名称。
         /// </summary>
-        [JsonProperty("ServiceTemplateGroupName")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateGroupName")]
         public string ServiceTemplateGroupName{ get; set; }
 
         /// <summary>
         /// 协议端口模板实例ID，例如：ppm-4dw6agho。
         /// </summary>
-        [JsonProperty("ServiceTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("ServiceTemplateIds")]
         public string[] ServiceTemplateIds{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QureyKnowledgeDocumentSet : AbstractModel
+    public class QureyKnowledgeDocumentSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件id
         /// </summary>
-        [JsonProperty("DocumentSetId")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetId")]
         public string DocumentSetId{ get; set; }
 
         /// <summary>
         /// 文件名
         /// </summary>
-        [JsonProperty("DocumentSetName")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetName")]
         public string DocumentSetName{ get; set; }
 
         /// <summary>
         /// 文件内容前 200个字符。
         /// </summary>
-        [JsonProperty("TextPrefix")]
+        [Newtonsoft.Json.JsonProperty("TextPrefix")]
         public string TextPrefix{ get; set; }
 
         /// <summary>
         /// 文件拆分信息
         /// </summary>
-        [JsonProperty("SplitterPreprocess")]
+        [Newtonsoft.Json.JsonProperty("SplitterPreprocess")]
         public KnowledgeSplitterPreprocess SplitterPreprocess{ get; set; }
 
         /// <summary>
         /// 文件详情
         /// </summary>
-        [JsonProperty("DocumentSetInfo")]
+        [Newtonsoft.Json.JsonProperty("DocumentSetInfo")]
         public QureyKnowledgeDocumentSetInfo DocumentSetInfo{ get; set; }
 
         /// <summary>
         /// 文件标题
         /// </summary>
-        [JsonProperty("FileTitle")]
+        [Newtonsoft.Json.JsonProperty("FileTitle")]
         public string FileTitle{ get; set; }
 
         /// <summary>
         /// 文件元信息，必须为jsonstring
         /// </summary>
-        [JsonProperty("FileMetaData")]
+        [Newtonsoft.Json.JsonProperty("FileMetaData")]
         public string FileMetaData{ get; set; }
 
         /// <summary>
         /// name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 作者
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// 文档上传状态
         /// </summary>
-        [JsonProperty("DocStatus")]
+        [Newtonsoft.Json.JsonProperty("DocStatus")]
         public string DocStatus{ get; set; }
 
         /// <summary>
         /// 上传文件失败时具体的错误消息
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
         /// <summary>
         /// Cos存储文件ID
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
 

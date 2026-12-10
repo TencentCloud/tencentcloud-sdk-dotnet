@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecoverBackUpJobRequest : AbstractModel
+    public class RecoverBackUpJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("BackUpJobId")]
+        [Newtonsoft.Json.JsonProperty("BackUpJobId")]
         public long? BackUpJobId{ get; set; }
 
         /// <summary>
         /// 恢复出来的新表副本数
         /// </summary>
-        [JsonProperty("ReplicationNum")]
+        [Newtonsoft.Json.JsonProperty("ReplicationNum")]
         public long? ReplicationNum{ get; set; }
 
         /// <summary>
         /// 恢复是否保持源表中的配置，1时表示保留源表中的配置
         /// </summary>
-        [JsonProperty("ReserveSourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ReserveSourceConfig")]
         public long? ReserveSourceConfig{ get; set; }
 
         /// <summary>
         /// 0默认 1cos恢复
         /// </summary>
-        [JsonProperty("RecoverType")]
+        [Newtonsoft.Json.JsonProperty("RecoverType")]
         [System.Obsolete]
         public long? RecoverType{ get; set; }
 
         /// <summary>
         /// CosSourceInfo对象
         /// </summary>
-        [JsonProperty("CosSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("CosSourceInfo")]
         [System.Obsolete]
         public CosSourceInfo CosSourceInfo{ get; set; }
 
         /// <summary>
         /// 0默认 1定期执行
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         [System.Obsolete]
         public long? ScheduleType{ get; set; }
 
         /// <summary>
         /// 年-月-日 时:分:秒
         /// </summary>
-        [JsonProperty("NextTime")]
+        [Newtonsoft.Json.JsonProperty("NextTime")]
         [System.Obsolete]
         public string NextTime{ get; set; }
 
         /// <summary>
         /// 调度名称
         /// </summary>
-        [JsonProperty("ScheduleName")]
+        [Newtonsoft.Json.JsonProperty("ScheduleName")]
         [System.Obsolete]
         public string ScheduleName{ get; set; }
 
         /// <summary>
         /// create update
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         [System.Obsolete]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// 恢复粒度：All全量、Database按库、Table按表
         /// </summary>
-        [JsonProperty("RecoverScope")]
+        [Newtonsoft.Json.JsonProperty("RecoverScope")]
         public string RecoverScope{ get; set; }
 
         /// <summary>
         /// 恢复库：如果是按库备份，则需要该字段，库之间用","分割
         /// </summary>
-        [JsonProperty("RecoverDatabase")]
+        [Newtonsoft.Json.JsonProperty("RecoverDatabase")]
         public string RecoverDatabase{ get; set; }
 
         /// <summary>
@@ -107,7 +105,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         /// 2:恢复后，沿用备份表的降冷策略；
         /// 0:默认值，该版本没有这个配置（2.1版本2.1.8之前；2.0版本2.0.16之前）
         /// </summary>
-        [JsonProperty("ReserveStoragePolicy")]
+        [Newtonsoft.Json.JsonProperty("ReserveStoragePolicy")]
         public long? ReserveStoragePolicy{ get; set; }
 
 

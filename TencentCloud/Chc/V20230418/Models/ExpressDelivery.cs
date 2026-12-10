@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExpressDelivery : AbstractModel
+    public class ExpressDelivery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 物流公司
         /// </summary>
-        [JsonProperty("LogisticsCompany")]
+        [Newtonsoft.Json.JsonProperty("LogisticsCompany")]
         public string LogisticsCompany{ get; set; }
 
         /// <summary>
         /// 快递单号
         /// </summary>
-        [JsonProperty("ExpressNumber")]
+        [Newtonsoft.Json.JsonProperty("ExpressNumber")]
         public string ExpressNumber{ get; set; }
 
 

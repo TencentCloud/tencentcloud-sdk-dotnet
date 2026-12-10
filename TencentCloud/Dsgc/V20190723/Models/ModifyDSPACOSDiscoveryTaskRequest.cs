@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDSPACOSDiscoveryTaskRequest : AbstractModel
+    public class ModifyDSPACOSDiscoveryTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public long? TaskId{ get; set; }
 
         /// <summary>
         /// 任务名称，1-60个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字，Name不可重复
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 任务描述，最大长度为1024个字符
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 任务开关，0 关闭，1 启用
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 通用规则集开关；0 关闭，1 启用
         /// </summary>
-        [JsonProperty("GeneralRuleSetEnable")]
+        [Newtonsoft.Json.JsonProperty("GeneralRuleSetEnable")]
         public long? GeneralRuleSetEnable{ get; set; }
 
         /// <summary>
         /// 合规组ID列表，最多支持添加5个
         /// </summary>
-        [JsonProperty("ComplianceGroupIds")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupIds")]
         public long?[] ComplianceGroupIds{ get; set; }
 
         /// <summary>
         /// 执行计划； 0立即 1定时，选择“立即”时，扫描周期只能选择单次
         /// </summary>
-        [JsonProperty("Plan")]
+        [Newtonsoft.Json.JsonProperty("Plan")]
         public long? Plan{ get; set; }
 
         /// <summary>
         /// 扫描周期；0单次 1每天 2每周 3每月
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 任务定时启动时间，格式：2006-01-02 15:04:05
         /// 当执行计划（Plan字段）为”立即“时，定时启动时间不会生效，此场景下给该字段传值不会被保存。
         /// </summary>
-        [JsonProperty("TimingStartTime")]
+        [Newtonsoft.Json.JsonProperty("TimingStartTime")]
         public string TimingStartTime{ get; set; }
 
         /// <summary>
         /// 待扫描文件类型，用逗号隔开，格式如：[".txt", ".csv", ".log", ".xml",".html", ".json"]。
         /// </summary>
-        [JsonProperty("FileTypes")]
+        [Newtonsoft.Json.JsonProperty("FileTypes")]
         public string[] FileTypes{ get; set; }
 
         /// <summary>
         /// 文件大小上限，单位为KB，如1000, 目前单个文件最大只支持100MB（102400KB）
         /// </summary>
-        [JsonProperty("FileSizeLimit")]
+        [Newtonsoft.Json.JsonProperty("FileSizeLimit")]
         public long? FileSizeLimit{ get; set; }
 
         /// <summary>
         /// 资源所在地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
 

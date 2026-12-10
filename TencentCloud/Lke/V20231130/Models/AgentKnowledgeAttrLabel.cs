@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentKnowledgeAttrLabel : AbstractModel
+    public class AgentKnowledgeAttrLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 属性ID
         /// </summary>
-        [JsonProperty("AttributeBizId")]
+        [Newtonsoft.Json.JsonProperty("AttributeBizId")]
         public string AttributeBizId{ get; set; }
 
         /// <summary>
         /// 标签值，标签值之间是或的关系，只有匹配的，才会进行知识检索，否则报检索不到
         /// </summary>
-        [JsonProperty("Inputs")]
+        [Newtonsoft.Json.JsonProperty("Inputs")]
         public AgentInput[] Inputs{ get; set; }
 
 

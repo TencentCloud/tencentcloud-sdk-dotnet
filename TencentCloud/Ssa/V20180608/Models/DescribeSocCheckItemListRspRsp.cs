@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSocCheckItemListRspRsp : AbstractModel
+    public class DescribeSocCheckItemListRspRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项详情列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public SocCheckItemV1[] List{ get; set; }
 
         /// <summary>
         /// 检查项总数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public long? Total{ get; set; }
 
 

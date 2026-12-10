@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTimeTemplatesRequest : AbstractModel
+    public class GetTimeTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
 

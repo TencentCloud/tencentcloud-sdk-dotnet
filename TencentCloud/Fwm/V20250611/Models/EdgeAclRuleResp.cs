@@ -17,217 +17,215 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EdgeAclRuleResp : AbstractModel
+    public class EdgeAclRuleResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 规则执行顺序
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public long? Sequence{ get; set; }
 
         /// <summary>
         /// 规则方向：0-出站，1-入站
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
         /// <summary>
         /// 源地址内容
         /// </summary>
-        [JsonProperty("SourceContent")]
+        [Newtonsoft.Json.JsonProperty("SourceContent")]
         public string SourceContent{ get; set; }
 
         /// <summary>
         /// 源地址类型
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 源地址名称（当类型为模板/实例/标签时返回对应名称）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceName")]
+        [Newtonsoft.Json.JsonProperty("SourceName")]
         public string SourceName{ get; set; }
 
         /// <summary>
         /// 目标地址内容
         /// </summary>
-        [JsonProperty("TargetContent")]
+        [Newtonsoft.Json.JsonProperty("TargetContent")]
         public string TargetContent{ get; set; }
 
         /// <summary>
         /// 目标地址类型
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// 目标地址名称（当类型为模板/实例/标签时返回对应名称）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetName")]
+        [Newtonsoft.Json.JsonProperty("TargetName")]
         public string TargetName{ get; set; }
 
         /// <summary>
         /// 目标端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
         /// <summary>
         /// 协议类型
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 规则动作：accept-放行，drop-阻断，log-观察
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 规则生效范围
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// 地域名称1（正则匹配时使用）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CountryName")]
+        [Newtonsoft.Json.JsonProperty("CountryName")]
         public string CountryName{ get; set; }
 
         /// <summary>
         /// 地域名称2（正则匹配时使用）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CityName")]
+        [Newtonsoft.Json.JsonProperty("CityName")]
         public string CityName{ get; set; }
 
         /// <summary>
         /// 参数模板ID（当类型为模板时返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamTemplateId")]
+        [Newtonsoft.Json.JsonProperty("ParamTemplateId")]
         public string ParamTemplateId{ get; set; }
 
         /// <summary>
         /// 参数模板名称（当类型为模板时返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParamTemplateName")]
+        [Newtonsoft.Json.JsonProperty("ParamTemplateName")]
         public string ParamTemplateName{ get; set; }
 
         /// <summary>
         /// 规则是否失效：0-有效，1-失效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Invalid")]
+        [Newtonsoft.Json.JsonProperty("Invalid")]
         public long? Invalid{ get; set; }
 
         /// <summary>
         /// 规则归属的成员账号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BelongMember")]
+        [Newtonsoft.Json.JsonProperty("BelongMember")]
         public MemberInfo BelongMember{ get; set; }
 
         /// <summary>
         /// 国家Id
         /// </summary>
-        [JsonProperty("CountryCode")]
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
         public ulong? CountryCode{ get; set; }
 
         /// <summary>
         /// 城市Id
         /// </summary>
-        [JsonProperty("CityCode")]
+        [Newtonsoft.Json.JsonProperty("CityCode")]
         public ulong? CityCode{ get; set; }
 
         /// <summary>
         /// 0为正常规则,1为地域规则
         /// </summary>
-        [JsonProperty("IsRegion")]
+        [Newtonsoft.Json.JsonProperty("IsRegion")]
         public ulong? IsRegion{ get; set; }
 
         /// <summary>
         /// 云厂商code
         /// </summary>
-        [JsonProperty("CloudCode")]
+        [Newtonsoft.Json.JsonProperty("CloudCode")]
         public string CloudCode{ get; set; }
 
         /// <summary>
         /// 0为正常规则,1为云厂商规则
         /// </summary>
-        [JsonProperty("IsCloud")]
+        [Newtonsoft.Json.JsonProperty("IsCloud")]
         public ulong? IsCloud{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 地区简称
         /// </summary>
-        [JsonProperty("CountryKey")]
+        [Newtonsoft.Json.JsonProperty("CountryKey")]
         public string CountryKey{ get; set; }
 
         /// <summary>
         /// 省份、城市简称
         /// </summary>
-        [JsonProperty("CityKey")]
+        [Newtonsoft.Json.JsonProperty("CityKey")]
         public string CityKey{ get; set; }
 
         /// <summary>
         /// 规则创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 规则最近更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 域名数
         /// </summary>
-        [JsonProperty("DnsParseCnt")]
+        [Newtonsoft.Json.JsonProperty("DnsParseCnt")]
         public long? DnsParseCnt{ get; set; }
 
         /// <summary>
         /// 命中次数。该规则在所有已下发成员账号下的累计命中次数合计，直接采用云防火墙返回值，不做时间窗口换算；从未命中时为 0
         /// </summary>
-        [JsonProperty("HitCount")]
+        [Newtonsoft.Json.JsonProperty("HitCount")]
         public long? HitCount{ get; set; }
 
         /// <summary>
         /// 最近命中时间。取该规则在所有已下发成员账号中最新的命中时间；从未命中时为 "-"
         /// </summary>
-        [JsonProperty("LastHitTime")]
+        [Newtonsoft.Json.JsonProperty("LastHitTime")]
         public string LastHitTime{ get; set; }
 
 

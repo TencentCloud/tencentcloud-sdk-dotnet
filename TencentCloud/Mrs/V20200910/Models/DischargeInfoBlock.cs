@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DischargeInfoBlock : AbstractModel
+    public class DischargeInfoBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 疾病史
         /// </summary>
-        [JsonProperty("DiseaseHistory")]
+        [Newtonsoft.Json.JsonProperty("DiseaseHistory")]
         public DiseaseHistoryBlock DiseaseHistory{ get; set; }
 
         /// <summary>
         /// 个人史
         /// </summary>
-        [JsonProperty("PersonalHistory")]
+        [Newtonsoft.Json.JsonProperty("PersonalHistory")]
         public PersonalHistoryBlock PersonalHistory{ get; set; }
 
         /// <summary>
         /// 药物史
         /// </summary>
-        [JsonProperty("DrugHistory")]
+        [Newtonsoft.Json.JsonProperty("DrugHistory")]
         public DrugHistoryBlock DrugHistory{ get; set; }
 
         /// <summary>
         /// 治疗相关
         /// </summary>
-        [JsonProperty("TreatmentRecord")]
+        [Newtonsoft.Json.JsonProperty("TreatmentRecord")]
         public TreatmentRecordBlock TreatmentRecord{ get; set; }
 
         /// <summary>
         /// 文本段落
         /// </summary>
-        [JsonProperty("ParagraphBlock")]
+        [Newtonsoft.Json.JsonProperty("ParagraphBlock")]
         public ParagraphBlock ParagraphBlock{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterModelsToServiceProviderRequest : AbstractModel
+    public class RegisterModelsToServiceProviderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>BYOK的ID</p>
         /// </summary>
-        [JsonProperty("ServiceProviderId")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviderId")]
         public string ServiceProviderId{ get; set; }
 
         /// <summary>
         /// <p>需要关联的模型信息</p>
         /// </summary>
-        [JsonProperty("Models")]
+        [Newtonsoft.Json.JsonProperty("Models")]
         public ModelItem[] Models{ get; set; }
 
 

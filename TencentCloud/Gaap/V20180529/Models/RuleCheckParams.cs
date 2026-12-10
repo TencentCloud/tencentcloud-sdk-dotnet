@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCheckParams : AbstractModel
+    public class RuleCheckParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 健康检查的时间间隔
         /// </summary>
-        [JsonProperty("DelayLoop")]
+        [Newtonsoft.Json.JsonProperty("DelayLoop")]
         public ulong? DelayLoop{ get; set; }
 
         /// <summary>
         /// 健康检查的响应超时时间
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// 健康检查的检查路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 健康检查的方法，GET/HEAD
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 确认源站正常的返回码，可选范围[100, 200, 300, 400, 500]
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public ulong?[] StatusCode{ get; set; }
 
         /// <summary>
         /// 健康检查的检查域名。
         /// 当调用ModifyRuleAttribute时，不支持修改该参数。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 源站服务失败统计频率
         /// </summary>
-        [JsonProperty("FailedCountInter")]
+        [Newtonsoft.Json.JsonProperty("FailedCountInter")]
         public ulong? FailedCountInter{ get; set; }
 
         /// <summary>
         /// 源站健康性检查阀值，超过该阀值会屏蔽服务
         /// </summary>
-        [JsonProperty("FailedThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailedThreshold")]
         public ulong? FailedThreshold{ get; set; }
 
         /// <summary>
         /// 源站健康性检测超出阀值后，屏蔽的时间
         /// </summary>
-        [JsonProperty("BlockInter")]
+        [Newtonsoft.Json.JsonProperty("BlockInter")]
         public ulong? BlockInter{ get; set; }
 
 

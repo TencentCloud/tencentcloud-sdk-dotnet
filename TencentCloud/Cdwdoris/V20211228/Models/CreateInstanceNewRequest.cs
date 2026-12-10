@@ -17,145 +17,143 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstanceNewRequest : AbstractModel
+    public class CreateInstanceNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>FE规格</p>
         /// </summary>
-        [JsonProperty("FeSpec")]
+        [Newtonsoft.Json.JsonProperty("FeSpec")]
         public CreateInstanceSpec FeSpec{ get; set; }
 
         /// <summary>
         /// <p>BE规格</p>
         /// </summary>
-        [JsonProperty("BeSpec")]
+        [Newtonsoft.Json.JsonProperty("BeSpec")]
         public CreateInstanceSpec BeSpec{ get; set; }
 
         /// <summary>
         /// <p>是否高可用</p>
         /// </summary>
-        [JsonProperty("HaFlag")]
+        [Newtonsoft.Json.JsonProperty("HaFlag")]
         public bool? HaFlag{ get; set; }
 
         /// <summary>
         /// <p>用户VPCID</p>
         /// </summary>
-        [JsonProperty("UserVPCId")]
+        [Newtonsoft.Json.JsonProperty("UserVPCId")]
         public string UserVPCId{ get; set; }
 
         /// <summary>
         /// <p>用户子网ID</p>
         /// </summary>
-        [JsonProperty("UserSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UserSubnetId")]
         public string UserSubnetId{ get; set; }
 
         /// <summary>
         /// <p>产品版本号</p>
         /// </summary>
-        [JsonProperty("ProductVersion")]
+        [Newtonsoft.Json.JsonProperty("ProductVersion")]
         public string ProductVersion{ get; set; }
 
         /// <summary>
         /// <p>付费类型</p>
         /// </summary>
-        [JsonProperty("ChargeProperties")]
+        [Newtonsoft.Json.JsonProperty("ChargeProperties")]
         public ChargeProperties ChargeProperties{ get; set; }
 
         /// <summary>
         /// <p>实例名字</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>数据库密码</p>
         /// </summary>
-        [JsonProperty("DorisUserPwd")]
+        [Newtonsoft.Json.JsonProperty("DorisUserPwd")]
         public string DorisUserPwd{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>高可用类型：<br>0：非高可用（只有1个FE，FeSpec.CreateInstanceSpec.Count=1），<br>1：读高可用（至少需部署3个FE，FeSpec.CreateInstanceSpec.Count&gt;=3，且为奇数），<br>2：读写高可用（至少需部署5个FE，FeSpec.CreateInstanceSpec.Count&gt;=5，且为奇数）。</p>
         /// </summary>
-        [JsonProperty("HaType")]
+        [Newtonsoft.Json.JsonProperty("HaType")]
         public long? HaType{ get; set; }
 
         /// <summary>
         /// <p>表名大小写是否敏感，0：敏感；1：不敏感，以小写进行比较；2：不敏感，表名改为以小写存储</p>
         /// </summary>
-        [JsonProperty("CaseSensitive")]
+        [Newtonsoft.Json.JsonProperty("CaseSensitive")]
         public long? CaseSensitive{ get; set; }
 
         /// <summary>
         /// <p>是否开启多可用区</p>
         /// </summary>
-        [JsonProperty("EnableMultiZones")]
+        [Newtonsoft.Json.JsonProperty("EnableMultiZones")]
         public bool? EnableMultiZones{ get; set; }
 
         /// <summary>
         /// <p>开启多可用区后，用户的所有可用区和子网信息</p>
         /// </summary>
-        [JsonProperty("UserMultiZoneInfos")]
+        [Newtonsoft.Json.JsonProperty("UserMultiZoneInfos")]
         [System.Obsolete]
         public NetworkInfo UserMultiZoneInfos{ get; set; }
 
         /// <summary>
         /// <p>开启多可用区后，用户的所有可用区和子网信息</p>
         /// </summary>
-        [JsonProperty("UserMultiZoneInfoArr")]
+        [Newtonsoft.Json.JsonProperty("UserMultiZoneInfoArr")]
         public NetworkInfo[] UserMultiZoneInfoArr{ get; set; }
 
         /// <summary>
         /// <p>是否存算分离</p>
         /// </summary>
-        [JsonProperty("IsSSC")]
+        [Newtonsoft.Json.JsonProperty("IsSSC")]
         public bool? IsSSC{ get; set; }
 
         /// <summary>
         /// <p>CU数</p>
         /// </summary>
-        [JsonProperty("SSCCU")]
+        [Newtonsoft.Json.JsonProperty("SSCCU")]
         public long? SSCCU{ get; set; }
 
         /// <summary>
         /// <p>缓存盘大小</p>
         /// </summary>
-        [JsonProperty("CacheDiskSize")]
+        [Newtonsoft.Json.JsonProperty("CacheDiskSize")]
         [System.Obsolete]
         public string CacheDiskSize{ get; set; }
 
         /// <summary>
         /// <p>缓存盘大小</p>
         /// </summary>
-        [JsonProperty("CacheDataDiskSize")]
+        [Newtonsoft.Json.JsonProperty("CacheDataDiskSize")]
         public long? CacheDataDiskSize{ get; set; }
 
         /// <summary>
         /// <p>缓存盘介质，仅存算分离（IsSSC=true）时有效：CLOUD_HSSD=增强型SSD，ELASTIC_REMOTE_SSD=单副本SSD</p>
         /// </summary>
-        [JsonProperty("CacheDiskType")]
+        [Newtonsoft.Json.JsonProperty("CacheDiskType")]
         public string CacheDiskType{ get; set; }
 
         /// <summary>
         /// <p>磁盘加密</p><p>默认为0不加密，1表示加密</p>
         /// </summary>
-        [JsonProperty("DiskEncrypt")]
+        [Newtonsoft.Json.JsonProperty("DiskEncrypt")]
         public long? DiskEncrypt{ get; set; }
 
 

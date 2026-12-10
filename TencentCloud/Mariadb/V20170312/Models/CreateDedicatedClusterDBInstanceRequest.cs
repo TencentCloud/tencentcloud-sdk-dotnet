@@ -17,172 +17,170 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDedicatedClusterDBInstanceRequest : AbstractModel
+    public class CreateDedicatedClusterDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分配实例个数
         /// </summary>
-        [JsonProperty("GoodsNum")]
+        [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
         /// 內存大小，单位GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 磁盘大小，单位GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 独享集群集群uuid
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         [System.Obsolete]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// Pid，可通过获取独享集群售卖配置接口得到
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         [System.Obsolete]
         public long? Pid{ get; set; }
 
         /// <summary>
         /// 机型
         /// </summary>
-        [JsonProperty("Machine")]
+        [Newtonsoft.Json.JsonProperty("Machine")]
         [System.Obsolete]
         public string Machine{ get; set; }
 
         /// <summary>
         /// 网络Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网Id
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// db类型，不传默认8.0
         /// </summary>
-        [JsonProperty("DbVersionId")]
+        [Newtonsoft.Json.JsonProperty("DbVersionId")]
         public string DbVersionId{ get; set; }
 
         /// <summary>
         /// 是否手动指定一组服务器分配, 运维使用
         /// </summary>
-        [JsonProperty("Manual")]
+        [Newtonsoft.Json.JsonProperty("Manual")]
         [System.Obsolete]
         public long? Manual{ get; set; }
 
         /// <summary>
         /// DeviceNo参数
         /// </summary>
-        [JsonProperty("DeviceNo")]
+        [Newtonsoft.Json.JsonProperty("DeviceNo")]
         [System.Obsolete]
         public string DeviceNo{ get; set; }
 
         /// <summary>
         /// 安全组ID
         /// </summary>
-        [JsonProperty("SecurityGroupIds")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
         /// DCN源实例ID
         /// </summary>
-        [JsonProperty("DcnInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DcnInstanceId")]
         public string DcnInstanceId{ get; set; }
 
         /// <summary>
         /// DCN源实例地域名
         /// </summary>
-        [JsonProperty("DcnRegion")]
+        [Newtonsoft.Json.JsonProperty("DcnRegion")]
         public string DcnRegion{ get; set; }
 
         /// <summary>
         /// 自定义实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 标签
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public ResourceTag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// 支持IPv6标志：1 支持， 0 不支持
         /// </summary>
-        [JsonProperty("Ipv6Flag")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Flag")]
         public long? Ipv6Flag{ get; set; }
 
         /// <summary>
         /// 参数列表。本接口的可选值为：character_set_server（字符集，必传），lower_case_table_names（表名大小写敏感，必传，0 - 敏感；1-不敏感），innodb_page_size（innodb数据页，默认16K），sync_mode（同步模式：0 - 异步； 1 - 强同步；2 - 强同步可退化。默认为强同步可退化）。
         /// </summary>
-        [JsonProperty("InitParams")]
+        [Newtonsoft.Json.JsonProperty("InitParams")]
         public DBParamValue[] InitParams{ get; set; }
 
         /// <summary>
         /// 实例节点数
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public long? NodeNum{ get; set; }
 
         /// <summary>
         /// 指定主节点uuid，不填随机分配
         /// </summary>
-        [JsonProperty("MasterHostId")]
+        [Newtonsoft.Json.JsonProperty("MasterHostId")]
         public string MasterHostId{ get; set; }
 
         /// <summary>
         /// 指定从节点uuid，不填随机分配
         /// </summary>
-        [JsonProperty("SlaveHostIds")]
+        [Newtonsoft.Json.JsonProperty("SlaveHostIds")]
         public string[] SlaveHostIds{ get; set; }
 
         /// <summary>
         /// 需要回档的源实例ID
         /// </summary>
-        [JsonProperty("RollbackInstanceId")]
+        [Newtonsoft.Json.JsonProperty("RollbackInstanceId")]
         public string RollbackInstanceId{ get; set; }
 
         /// <summary>
         /// 回档时间
         /// </summary>
-        [JsonProperty("RollbackTime")]
+        [Newtonsoft.Json.JsonProperty("RollbackTime")]
         public string RollbackTime{ get; set; }
 
         /// <summary>
         /// DCN同步模式，0：异步， 1：强同步
         /// </summary>
-        [JsonProperty("DcnSyncMode")]
+        [Newtonsoft.Json.JsonProperty("DcnSyncMode")]
         public long? DcnSyncMode{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainPlayInfoListRequest : AbstractModel
+    public class DescribeLiveDomainPlayInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 播放域名列表。
         /// </summary>
-        [JsonProperty("PlayDomains")]
+        [Newtonsoft.Json.JsonProperty("PlayDomains")]
         public string[] PlayDomains{ get; set; }
 
 

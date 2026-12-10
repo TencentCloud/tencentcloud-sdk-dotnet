@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackSpec : AbstractModel
+    public class PackSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 层级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 比例
         /// </summary>
-        [JsonProperty("Rate")]
+        [Newtonsoft.Json.JsonProperty("Rate")]
         public ulong? Rate{ get; set; }
 
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public ulong? Amount{ get; set; }
 
         /// <summary>
         /// 码规则ID
         /// </summary>
-        [JsonProperty("CustomId")]
+        [Newtonsoft.Json.JsonProperty("CustomId")]
         public string CustomId{ get; set; }
 
         /// <summary>
         /// 码段配置
         /// </summary>
-        [JsonProperty("CodeParts")]
+        [Newtonsoft.Json.JsonProperty("CodeParts")]
         public CodePart[] CodeParts{ get; set; }
 
         /// <summary>
         /// 包装单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 场景值
         /// </summary>
-        [JsonProperty("SceneCode")]
+        [Newtonsoft.Json.JsonProperty("SceneCode")]
         public long? SceneCode{ get; set; }
 
 

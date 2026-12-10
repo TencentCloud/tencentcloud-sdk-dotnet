@@ -17,204 +17,202 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskInfoRequest : AbstractModel
+    public class ModifyTaskInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 执行时间，单位分钟，天/周/月/年调度才有。比如天调度，每天的02:00点执行一次，delayTime就是120分钟
         /// </summary>
-        [JsonProperty("DelayTime")]
+        [Newtonsoft.Json.JsonProperty("DelayTime")]
         public long? DelayTime{ get; set; }
 
         /// <summary>
         /// 启动时间
         /// </summary>
-        [JsonProperty("StartupTime")]
+        [Newtonsoft.Json.JsonProperty("StartupTime")]
         public long? StartupTime{ get; set; }
 
         /// <summary>
         /// 自依赖类型  1:有序串行 一次一个 排队, 2: 无序串行 一次一个 不排队， 3:并行 一次多个
         /// </summary>
-        [JsonProperty("SelfDepend")]
+        [Newtonsoft.Json.JsonProperty("SelfDepend")]
         public long? SelfDepend{ get; set; }
 
         /// <summary>
         /// 生效开始时间，格式 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 生效结束时间，格式 yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 调度配置-弹性周期配置，小时/周/月/年调度才有，小时任务指定每天的0点3点4点跑，则为'0,3,4'。
         /// </summary>
-        [JsonProperty("TaskAction")]
+        [Newtonsoft.Json.JsonProperty("TaskAction")]
         public string TaskAction{ get; set; }
 
         /// <summary>
         /// "周期类型  0:crontab类型, 1:分钟，2:小时，3:天，4:周，5:月，6:一次性，7:用户驱动，10:弹性周期 周,11:弹性周期 月,12:年,13:即时触发Instant类型，与正常周期调度任务逻辑隔离
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public long? CycleType{ get; set; }
 
         /// <summary>
         /// 步长，间隔时间，最小1
         /// </summary>
-        [JsonProperty("CycleStep")]
+        [Newtonsoft.Json.JsonProperty("CycleStep")]
         public long? CycleStep{ get; set; }
 
         /// <summary>
         /// cron表达式  周期类型为crontab调度才需要
         /// </summary>
-        [JsonProperty("CrontabExpression")]
+        [Newtonsoft.Json.JsonProperty("CrontabExpression")]
         public string CrontabExpression{ get; set; }
 
         /// <summary>
         /// 执行时间左闭区间，格式：HH:mm  小时调度才有，例如小时任务, 每日固定区间生效
         /// </summary>
-        [JsonProperty("ExecutionStartTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionStartTime")]
         public string ExecutionStartTime{ get; set; }
 
         /// <summary>
         /// 执行时间右闭区间，格式：HH:mm  小时调度才有，例如小时任务, 每日固定区间生效
         /// </summary>
-        [JsonProperty("ExecutionEndTime")]
+        [Newtonsoft.Json.JsonProperty("ExecutionEndTime")]
         public string ExecutionEndTime{ get; set; }
 
         /// <summary>
         /// 新的任务名
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 失败重试间隔,单位分钟，创建任务的时候已经给了默认值
         /// </summary>
-        [JsonProperty("RetryWait")]
+        [Newtonsoft.Json.JsonProperty("RetryWait")]
         public long? RetryWait{ get; set; }
 
         /// <summary>
         /// 失败重试次数，创建任务的时候已经给了默认值
         /// </summary>
-        [JsonProperty("TryLimit")]
+        [Newtonsoft.Json.JsonProperty("TryLimit")]
         public long? TryLimit{ get; set; }
 
         /// <summary>
         /// 是否可重试，1代表可以重试
         /// </summary>
-        [JsonProperty("Retriable")]
+        [Newtonsoft.Json.JsonProperty("Retriable")]
         public long? Retriable{ get; set; }
 
         /// <summary>
         /// 运行优先级，4高 5中 6低
         /// </summary>
-        [JsonProperty("RunPriority")]
+        [Newtonsoft.Json.JsonProperty("RunPriority")]
         public long? RunPriority{ get; set; }
 
         /// <summary>
         /// 任务的扩展配置
         /// </summary>
-        [JsonProperty("TaskExt")]
+        [Newtonsoft.Json.JsonProperty("TaskExt")]
         public TaskExtInfo[] TaskExt{ get; set; }
 
         /// <summary>
         /// 执行资源组id，需要去资源管理服务上创建调度资源组，并且绑定cvm机器
         /// </summary>
-        [JsonProperty("ResourceGroup")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroup")]
         public string ResourceGroup{ get; set; }
 
         /// <summary>
         /// 资源池队列名称
         /// </summary>
-        [JsonProperty("YarnQueue")]
+        [Newtonsoft.Json.JsonProperty("YarnQueue")]
         public string YarnQueue{ get; set; }
 
         /// <summary>
         /// 资源组下具体执行机，any 表示可以跑在任意一台。
         /// </summary>
-        [JsonProperty("BrokerIp")]
+        [Newtonsoft.Json.JsonProperty("BrokerIp")]
         public string BrokerIp{ get; set; }
 
         /// <summary>
         /// 责任人
         /// </summary>
-        [JsonProperty("InCharge")]
+        [Newtonsoft.Json.JsonProperty("InCharge")]
         [System.Obsolete]
         public string InCharge{ get; set; }
 
         /// <summary>
         /// 任务备注
         /// </summary>
-        [JsonProperty("Notes")]
+        [Newtonsoft.Json.JsonProperty("Notes")]
         public string Notes{ get; set; }
 
         /// <summary>
         /// 任务参数
         /// </summary>
-        [JsonProperty("TaskParamInfos")]
+        [Newtonsoft.Json.JsonProperty("TaskParamInfos")]
         public ParamInfo[] TaskParamInfos{ get; set; }
 
         /// <summary>
         /// 源数据源
         /// </summary>
-        [JsonProperty("SourceServer")]
+        [Newtonsoft.Json.JsonProperty("SourceServer")]
         public string SourceServer{ get; set; }
 
         /// <summary>
         /// 目标数据源
         /// </summary>
-        [JsonProperty("TargetServer")]
+        [Newtonsoft.Json.JsonProperty("TargetServer")]
         public string TargetServer{ get; set; }
 
         /// <summary>
         /// 是否支持工作流依赖 yes / no 默认 no
         /// </summary>
-        [JsonProperty("DependencyWorkflow")]
+        [Newtonsoft.Json.JsonProperty("DependencyWorkflow")]
         public string DependencyWorkflow{ get; set; }
 
         /// <summary>
         /// 依赖配置
         /// </summary>
-        [JsonProperty("DependencyConfigDTOs")]
+        [Newtonsoft.Json.JsonProperty("DependencyConfigDTOs")]
         public DependencyConfig[] DependencyConfigDTOs{ get; set; }
 
         /// <summary>
         /// 执行耗时
         /// </summary>
-        [JsonProperty("ExecutionTTL")]
+        [Newtonsoft.Json.JsonProperty("ExecutionTTL")]
         public long? ExecutionTTL{ get; set; }
 
         /// <summary>
         /// 脚本是否改变
         /// </summary>
-        [JsonProperty("ScriptChange")]
+        [Newtonsoft.Json.JsonProperty("ScriptChange")]
         public bool? ScriptChange{ get; set; }
 
         /// <summary>
         /// 责任人id
         /// </summary>
-        [JsonProperty("InChargeIds")]
+        [Newtonsoft.Json.JsonProperty("InChargeIds")]
         public string[] InChargeIds{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvailableRegion : AbstractModel
+    public class AvailableRegion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区域名称，如“ap-beijing”
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 区域名称，如“bj”
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 区域可用情况，当区域内至少有一个可用区处于可售状态时，取值为AVAILABLE，否则为UNAVAILABLE
         /// </summary>
-        [JsonProperty("RegionStatus")]
+        [Newtonsoft.Json.JsonProperty("RegionStatus")]
         public string RegionStatus{ get; set; }
 
         /// <summary>
         /// 可用区数组
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public AvailableZone[] Zones{ get; set; }
 
         /// <summary>
         /// 区域中文名称，如“广州”
         /// </summary>
-        [JsonProperty("RegionCnName")]
+        [Newtonsoft.Json.JsonProperty("RegionCnName")]
         public string RegionCnName{ get; set; }
 
 

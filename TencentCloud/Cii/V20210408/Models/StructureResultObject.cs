@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StructureResultObject : AbstractModel
+    public class StructureResultObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0表示正常返回；1代表结果未生成；2代表任务执行失败
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public ulong? Code{ get; set; }
 
         /// <summary>
         /// 报告类型:HealthReport(体检报告); BUltraReport(B超报告);MedCheckReport(检查报告);LaboratoryReport(检验报告); PathologyReport(病理报告);AdmissionReport(入院记录);DischargeReport(出院记录); DischargeSummary(出院小结);DiagnosisReport(诊断证明); MedicalRecordFront(病案首页);OperationReport(手术记录);OutpatientMedicalRecord(门诊病历)
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 结构化结果
         /// </summary>
-        [JsonProperty("StructureResult")]
+        [Newtonsoft.Json.JsonProperty("StructureResult")]
         public string StructureResult{ get; set; }
 
         /// <summary>
         /// 子任务ID
         /// </summary>
-        [JsonProperty("SubTaskId")]
+        [Newtonsoft.Json.JsonProperty("SubTaskId")]
         public string SubTaskId{ get; set; }
 
         /// <summary>
         /// 任务文件列表
         /// </summary>
-        [JsonProperty("TaskFiles")]
+        [Newtonsoft.Json.JsonProperty("TaskFiles")]
         public string[] TaskFiles{ get; set; }
 
         /// <summary>
         /// 结构化字段结果数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResultFields")]
+        [Newtonsoft.Json.JsonProperty("ResultFields")]
         public OcrRecognise[] ResultFields{ get; set; }
 
 

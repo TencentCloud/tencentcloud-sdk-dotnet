@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SummaryListSwitch : AbstractModel
+    public class SummaryListSwitch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否显示元数据</p>
         /// </summary>
-        [JsonProperty("ShowMetadataEnabled")]
+        [Newtonsoft.Json.JsonProperty("ShowMetadataEnabled")]
         public bool? ShowMetadataEnabled{ get; set; }
 
 

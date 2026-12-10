@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoInfo : AbstractModel
+    public class VideoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频帧率，取值范围：[0, 60]，单位：Hz。
         /// 注意：当取值为 0，表示帧率和原始视频保持一致。
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 当 Width 非 0，Height 为 0，则 Height 按比例缩放；
         /// 当 Width、Height 均非 0，则分辨率按用户指定。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 当 Width 非 0，Height 为 0，则 Height 按比例缩放；
         /// 当 Width、Height 均非 0，则分辨率按用户指定。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 当 LongSide、ShortSide 均非 0，则分辨率按用户指定。
         /// 长短边优先级高于Weight,Height,设置长短边则忽略宽高。
         /// </summary>
-        [JsonProperty("LongSide")]
+        [Newtonsoft.Json.JsonProperty("LongSide")]
         public long? LongSide{ get; set; }
 
         /// <summary>
@@ -74,19 +72,19 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 当 LongSide、ShortSide 均非 0，则分辨率按用户指定。
         /// 长短边优先级高于Weight,Height,设置长短边则忽略宽高。
         /// </summary>
-        [JsonProperty("ShortSide")]
+        [Newtonsoft.Json.JsonProperty("ShortSide")]
         public long? ShortSide{ get; set; }
 
         /// <summary>
         /// 视频流的码率，取值范围：0 和 [128, 35000]，单位：kbps。当取值为 0，表示视频码率和原始视频保持一致。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// 固定I帧之间，视频帧数量，取值范围： [25, 2500]，如果不填，使用编码默认最优序列。
         /// </summary>
-        [JsonProperty("Gop")]
+        [Newtonsoft.Json.JsonProperty("Gop")]
         public long? Gop{ get; set; }
 
         /// <summary>
@@ -96,19 +94,19 @@ namespace TencentCloud.Ie.V20200304.Models
         /// av1。
         /// 不填默认h264。
         /// </summary>
-        [JsonProperty("VideoCodec")]
+        [Newtonsoft.Json.JsonProperty("VideoCodec")]
         public string VideoCodec{ get; set; }
 
         /// <summary>
         /// 图片水印。
         /// </summary>
-        [JsonProperty("PicMarkInfo")]
+        [Newtonsoft.Json.JsonProperty("PicMarkInfo")]
         public PicMarkInfoItem[] PicMarkInfo{ get; set; }
 
         /// <summary>
         /// 填充方式，当视频流配置宽高参数与原始视频的宽高比不一致时，对转码的处理方式，即为“填充”。
         /// </summary>
-        [JsonProperty("DarInfo")]
+        [Newtonsoft.Json.JsonProperty("DarInfo")]
         public DarInfo DarInfo{ get; set; }
 
         /// <summary>
@@ -117,25 +115,25 @@ namespace TencentCloud.Ie.V20200304.Models
         /// hlg。
         /// 此时，VideoCodec会强制设置为h265, 编码位深为10
         /// </summary>
-        [JsonProperty("Hdr")]
+        [Newtonsoft.Json.JsonProperty("Hdr")]
         public string Hdr{ get; set; }
 
         /// <summary>
         /// 画质增强参数信息。
         /// </summary>
-        [JsonProperty("VideoEnhance")]
+        [Newtonsoft.Json.JsonProperty("VideoEnhance")]
         public VideoEnhance VideoEnhance{ get; set; }
 
         /// <summary>
         /// 数字水印参数信息。
         /// </summary>
-        [JsonProperty("HiddenMarkInfo")]
+        [Newtonsoft.Json.JsonProperty("HiddenMarkInfo")]
         public HiddenMarkInfo HiddenMarkInfo{ get; set; }
 
         /// <summary>
         /// 文本水印参数信息。
         /// </summary>
-        [JsonProperty("TextMarkInfo")]
+        [Newtonsoft.Json.JsonProperty("TextMarkInfo")]
         public TextMarkInfoItem[] TextMarkInfo{ get; set; }
 
 

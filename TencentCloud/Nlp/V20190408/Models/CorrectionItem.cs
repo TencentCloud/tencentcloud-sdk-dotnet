@@ -17,68 +17,66 @@
 
 namespace TencentCloud.Nlp.V20190408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CorrectionItem : AbstractModel
+    public class CorrectionItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 纠错句子的序号。
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// 错误的起始位置，从0开始。
         /// </summary>
-        [JsonProperty("BeginOffset")]
+        [Newtonsoft.Json.JsonProperty("BeginOffset")]
         public long? BeginOffset{ get; set; }
 
         /// <summary>
         /// 错误内容长度。
         /// </summary>
-        [JsonProperty("Len")]
+        [Newtonsoft.Json.JsonProperty("Len")]
         public long? Len{ get; set; }
 
         /// <summary>
         /// 错误内容。
         /// </summary>
-        [JsonProperty("Word")]
+        [Newtonsoft.Json.JsonProperty("Word")]
         public string Word{ get; set; }
 
         /// <summary>
         /// 纠错结果，当为删除类错误时，结果为null。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CorrectWord")]
+        [Newtonsoft.Json.JsonProperty("CorrectWord")]
         public string[] CorrectWord{ get; set; }
 
         /// <summary>
         /// 纠错类型。0：替换；1：插入；2：删除。
         /// </summary>
-        [JsonProperty("CorrectionType")]
+        [Newtonsoft.Json.JsonProperty("CorrectionType")]
         public long? CorrectionType{ get; set; }
 
         /// <summary>
         /// 纠错信息置信度。0：error；1：warning；error的置信度更高。（仅供参考）
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// 纠错信息中文描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DescriptionZh")]
+        [Newtonsoft.Json.JsonProperty("DescriptionZh")]
         public string DescriptionZh{ get; set; }
 
         /// <summary>
         /// 纠错信息英文描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DescriptionEn")]
+        [Newtonsoft.Json.JsonProperty("DescriptionEn")]
         public string DescriptionEn{ get; set; }
 
 

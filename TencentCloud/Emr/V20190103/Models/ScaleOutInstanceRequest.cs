@@ -17,209 +17,207 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleOutInstanceRequest : AbstractModel
+    public class ScaleOutInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>扩容的时间单位。取值范围：</p><li>s：表示秒。PayMode取值为0时，TimeUnit只能取值为s。</li><li>m：表示月份。PayMode取值为1时，TimeUnit只能取值为m。</li>
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// <p>扩容的时长。结合TimeUnit一起使用。</p><li>TimeUnit为s时，该参数只能填写3600，表示按量计费实例。</li><li>TimeUnit为m时，该参数填写的数字表示包年包月实例的购买时长，如1表示购买一个月</li>
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public ulong? TimeSpan{ get; set; }
 
         /// <summary>
         /// <p>实例ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例计费模式。取值范围：</p><li>0：表示按量计费。</li><li>1：表示包年包月。</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public ulong? PayMode{ get; set; }
 
         /// <summary>
         /// <p>唯一随机标识，时效5分钟，需要调用者指定 防止客户端重新创建资源，例如 a9a90aa6-<strong><strong>-</strong></strong>-****-fae36063280</p>
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// <p>引导操作脚本设置。</p>
         /// </summary>
-        [JsonProperty("PreExecutedFileSettings")]
+        [Newtonsoft.Json.JsonProperty("PreExecutedFileSettings")]
         public PreExecuteFileSettings[] PreExecutedFileSettings{ get; set; }
 
         /// <summary>
         /// <p>扩容的Task节点数量。</p>
         /// </summary>
-        [JsonProperty("TaskCount")]
+        [Newtonsoft.Json.JsonProperty("TaskCount")]
         public ulong? TaskCount{ get; set; }
 
         /// <summary>
         /// <p>扩容的Core节点数量。</p>
         /// </summary>
-        [JsonProperty("CoreCount")]
+        [Newtonsoft.Json.JsonProperty("CoreCount")]
         public ulong? CoreCount{ get; set; }
 
         /// <summary>
         /// <p>扩容时不需要安装的进程。</p>
         /// </summary>
-        [JsonProperty("UnNecessaryNodeList")]
+        [Newtonsoft.Json.JsonProperty("UnNecessaryNodeList")]
         public ulong?[] UnNecessaryNodeList{ get; set; }
 
         /// <summary>
         /// <p>扩容的Router节点数量。</p>
         /// </summary>
-        [JsonProperty("RouterCount")]
+        [Newtonsoft.Json.JsonProperty("RouterCount")]
         public ulong? RouterCount{ get; set; }
 
         /// <summary>
         /// <p>部署的服务。</p><li>SoftDeployInfo和ServiceNodeInfo是同组参数，和UnNecessaryNodeList参数互斥。</li><li>建议使用SoftDeployInfo和ServiceNodeInfo组合。</li>
         /// </summary>
-        [JsonProperty("SoftDeployInfo")]
+        [Newtonsoft.Json.JsonProperty("SoftDeployInfo")]
         public ulong?[] SoftDeployInfo{ get; set; }
 
         /// <summary>
         /// <p>启动的进程。</p>
         /// </summary>
-        [JsonProperty("ServiceNodeInfo")]
+        [Newtonsoft.Json.JsonProperty("ServiceNodeInfo")]
         public ulong?[] ServiceNodeInfo{ get; set; }
 
         /// <summary>
         /// <p>分散置放群组ID列表，当前仅支持指定一个。</p>
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
         /// <summary>
         /// <p>扩容节点绑定标签列表。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>扩容所选资源类型，可选范围为&quot;HOST&quot;,&quot;POD&quot;,&quot;MNode&quot;，HOST为普通的CVM资源，POD为TKE集群或EKS集群提供的资源,MNode为全托管资源类型</p>
         /// </summary>
-        [JsonProperty("HardwareResourceType")]
+        [Newtonsoft.Json.JsonProperty("HardwareResourceType")]
         public string HardwareResourceType{ get; set; }
 
         /// <summary>
         /// <p>使用Pod资源扩容时，指定的Pod规格以及来源等信息</p>
         /// </summary>
-        [JsonProperty("PodSpec")]
+        [Newtonsoft.Json.JsonProperty("PodSpec")]
         public PodSpec PodSpec{ get; set; }
 
         /// <summary>
         /// <p>使用clickhouse集群扩容时，选择的机器分组名称</p>
         /// </summary>
-        [JsonProperty("ClickHouseClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClickHouseClusterName")]
         public string ClickHouseClusterName{ get; set; }
 
         /// <summary>
         /// <p>使用clickhouse集群扩容时，选择的机器分组类型。new为新增，old为选择旧分组</p>
         /// </summary>
-        [JsonProperty("ClickHouseClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClickHouseClusterType")]
         public string ClickHouseClusterType{ get; set; }
 
         /// <summary>
         /// <p>规则扩容指定 yarn node label</p>
         /// </summary>
-        [JsonProperty("YarnNodeLabel")]
+        [Newtonsoft.Json.JsonProperty("YarnNodeLabel")]
         public string YarnNodeLabel{ get; set; }
 
         /// <summary>
         /// <p>POD自定义权限和自定义参数</p>
         /// </summary>
-        [JsonProperty("PodParameter")]
+        [Newtonsoft.Json.JsonProperty("PodParameter")]
         public PodParameter PodParameter{ get; set; }
 
         /// <summary>
         /// <p>扩容的Master节点的数量。<br>使用clickhouse集群扩容时，该参数不生效。<br>使用kafka集群扩容时，该参数不生效。<br>当HardwareResourceType=POD时，该参数不生效。</p>
         /// </summary>
-        [JsonProperty("MasterCount")]
+        [Newtonsoft.Json.JsonProperty("MasterCount")]
         public ulong? MasterCount{ get; set; }
 
         /// <summary>
         /// <p>扩容后是否启动服务，true：启动，false：不启动</p>
         /// </summary>
-        [JsonProperty("StartServiceAfterScaleOut")]
+        [Newtonsoft.Json.JsonProperty("StartServiceAfterScaleOut")]
         public string StartServiceAfterScaleOut{ get; set; }
 
         /// <summary>
         /// <p>可用区，默认是集群的主可用区</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>子网，默认是集群创建时的子网</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>预设配置组</p>
         /// </summary>
-        [JsonProperty("ScaleOutServiceConfAssign")]
+        [Newtonsoft.Json.JsonProperty("ScaleOutServiceConfAssign")]
         public string ScaleOutServiceConfAssign{ get; set; }
 
         /// <summary>
         /// <p>0表示关闭自动续费，1表示开启自动续费</p>
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         public long? AutoRenew{ get; set; }
 
         /// <summary>
         /// <p>类型为ComputeResource和EMR以及默认，默认为EMR,类型为EMR时,InstanceId生效,类型为ComputeResource时,使用ComputeResourceId标识</p>
         /// </summary>
-        [JsonProperty("ResourceBaseType")]
+        [Newtonsoft.Json.JsonProperty("ResourceBaseType")]
         public string ResourceBaseType{ get; set; }
 
         /// <summary>
         /// <p>计算资源id</p>
         /// </summary>
-        [JsonProperty("ComputeResourceId")]
+        [Newtonsoft.Json.JsonProperty("ComputeResourceId")]
         public string ComputeResourceId{ get; set; }
 
         /// <summary>
         /// <p>计算资源高级设置</p>
         /// </summary>
-        [JsonProperty("ComputeResourceAdvanceParams")]
+        [Newtonsoft.Json.JsonProperty("ComputeResourceAdvanceParams")]
         public ComputeResourceAdvanceParams ComputeResourceAdvanceParams{ get; set; }
 
         /// <summary>
         /// <p>节点标记信息，目前只提供tf平台使用</p>
         /// </summary>
-        [JsonProperty("NodeMarks")]
+        [Newtonsoft.Json.JsonProperty("NodeMarks")]
         public NodeMark NodeMarks{ get; set; }
 
         /// <summary>
         /// <p>扩容指定计算组</p>
         /// </summary>
-        [JsonProperty("WarehouseName")]
+        [Newtonsoft.Json.JsonProperty("WarehouseName")]
         public string WarehouseName{ get; set; }
 
         /// <summary>
         /// <p>分区置放群组分区</p>
         /// </summary>
-        [JsonProperty("PartitionNumber")]
+        [Newtonsoft.Json.JsonProperty("PartitionNumber")]
         public long? PartitionNumber{ get; set; }
 
         /// <summary>
         /// <p>EMR资源节点类型</p><p>枚举值：</p><ul><li>common： 普通节点</li><li>native： 原生节点</li></ul>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
 

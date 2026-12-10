@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EyeItemsInfo : AbstractModel
+    public class EyeItemsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 眼科报告
         /// </summary>
-        [JsonProperty("EyeItems")]
+        [Newtonsoft.Json.JsonProperty("EyeItems")]
         public EyeItem EyeItems{ get; set; }
 
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

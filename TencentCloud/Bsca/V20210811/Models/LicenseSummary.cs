@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseSummary : AbstractModel
+    public class LicenseSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 许可证标识符
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 许可证的SPDX标识符，见 https://spdx.org/licenses/
         /// </summary>
-        [JsonProperty("SPDXKey")]
+        [Newtonsoft.Json.JsonProperty("SPDXKey")]
         public string SPDXKey{ get; set; }
 
         /// <summary>
         /// 许可证短名称
         /// </summary>
-        [JsonProperty("ShortName")]
+        [Newtonsoft.Json.JsonProperty("ShortName")]
         public string ShortName{ get; set; }
 
         /// <summary>
         /// 许可证完整名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Bsca.V20210811.Models
         /// <li>MediumRisk</li>
         /// <li>HighRisk</li>
         /// </summary>
-        [JsonProperty("Risk")]
+        [Newtonsoft.Json.JsonProperty("Risk")]
         public string Risk{ get; set; }
 
         /// <summary>
         /// 许可证来源URL
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
 

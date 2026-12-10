@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Edgezone.V20260401.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceAttributeRequest : AbstractModel
+    public class ModifyInstanceAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 新的实例名称，1-60字符。与 NewPublicIp 至少传入一个。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 新的公网IP（需从该实例所绑定公网实例的可用IP中选择）。与 InstanceName 至少传入一个。
         /// </summary>
-        [JsonProperty("NewPublicIp")]
+        [Newtonsoft.Json.JsonProperty("NewPublicIp")]
         [System.Obsolete]
         public string NewPublicIp{ get; set; }
 
         /// <summary>
         /// IP类型，ipv4 或 ipv6，默认 ipv4。仅在指定 NewPublicIp 时有效。
         /// </summary>
-        [JsonProperty("IpType")]
+        [Newtonsoft.Json.JsonProperty("IpType")]
         [System.Obsolete]
         public string IpType{ get; set; }
 

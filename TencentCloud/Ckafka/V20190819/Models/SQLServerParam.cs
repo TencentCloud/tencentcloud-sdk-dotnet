@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SQLServerParam : AbstractModel
+    public class SQLServerParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SQLServer的数据库名称
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// SQLServer的数据表名称，"*"为所监听的所有数据库中的非系统表，可以","间隔，监听多个数据表，但数据表需要以"数据库名.数据表名"的格式进行填写
         /// </summary>
-        [JsonProperty("Table")]
+        [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
         /// 该SQLServer在连接管理内的Id
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 复制存量信息(schema_only增量, initial全量)，默认为initial
         /// </summary>
-        [JsonProperty("SnapshotMode")]
+        [Newtonsoft.Json.JsonProperty("SnapshotMode")]
         public string SnapshotMode{ get; set; }
 
 

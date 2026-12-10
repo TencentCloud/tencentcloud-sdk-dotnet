@@ -17,254 +17,252 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudBaseRunServerVersionResponse : AbstractModel
+    public class DescribeCloudBaseRunServerVersionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本名称
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// Dockerfile的路径
         /// </summary>
-        [JsonProperty("DockerfilePath")]
+        [Newtonsoft.Json.JsonProperty("DockerfilePath")]
         public string DockerfilePath{ get; set; }
 
         /// <summary>
         /// DockerBuild的目录
         /// </summary>
-        [JsonProperty("BuildDir")]
+        [Newtonsoft.Json.JsonProperty("BuildDir")]
         public string BuildDir{ get; set; }
 
         /// <summary>
         /// 请使用CPUSize
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// 请使用MemSize
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public float? Mem{ get; set; }
 
         /// <summary>
         /// 副本最小值
         /// </summary>
-        [JsonProperty("MinNum")]
+        [Newtonsoft.Json.JsonProperty("MinNum")]
         public long? MinNum{ get; set; }
 
         /// <summary>
         /// 副本最大值
         /// </summary>
-        [JsonProperty("MaxNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNum")]
         public long? MaxNum{ get; set; }
 
         /// <summary>
         /// 策略类型
         /// </summary>
-        [JsonProperty("PolicyType")]
+        [Newtonsoft.Json.JsonProperty("PolicyType")]
         public string PolicyType{ get; set; }
 
         /// <summary>
         /// 策略阈值
         /// </summary>
-        [JsonProperty("PolicyThreshold")]
+        [Newtonsoft.Json.JsonProperty("PolicyThreshold")]
         public float? PolicyThreshold{ get; set; }
 
         /// <summary>
         /// 环境变量
         /// </summary>
-        [JsonProperty("EnvParams")]
+        [Newtonsoft.Json.JsonProperty("EnvParams")]
         public string EnvParams{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 版本的IP
         /// </summary>
-        [JsonProperty("VersionIP")]
+        [Newtonsoft.Json.JsonProperty("VersionIP")]
         public string VersionIP{ get; set; }
 
         /// <summary>
         /// 版本的端口号
         /// </summary>
-        [JsonProperty("VersionPort")]
+        [Newtonsoft.Json.JsonProperty("VersionPort")]
         public long? VersionPort{ get; set; }
 
         /// <summary>
         /// 版本状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 代码包的名字
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 代码版本的名字
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// 枚举（package/repository/image)
         /// </summary>
-        [JsonProperty("UploadType")]
+        [Newtonsoft.Json.JsonProperty("UploadType")]
         public string UploadType{ get; set; }
 
         /// <summary>
         /// Repo的类型(gitlab/github/coding)
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
         /// <summary>
         /// 地址
         /// </summary>
-        [JsonProperty("Repo")]
+        [Newtonsoft.Json.JsonProperty("Repo")]
         public string Repo{ get; set; }
 
         /// <summary>
         /// 分支
         /// </summary>
-        [JsonProperty("Branch")]
+        [Newtonsoft.Json.JsonProperty("Branch")]
         public string Branch{ get; set; }
 
         /// <summary>
         /// 服务名字
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// 是否对于外网开放
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public bool? IsPublic{ get; set; }
 
         /// <summary>
         /// vpc id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网实例id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// 日志采集路径
         /// </summary>
-        [JsonProperty("CustomLogs")]
+        [Newtonsoft.Json.JsonProperty("CustomLogs")]
         public string CustomLogs{ get; set; }
 
         /// <summary>
         /// 监听端口
         /// </summary>
-        [JsonProperty("ContainerPort")]
+        [Newtonsoft.Json.JsonProperty("ContainerPort")]
         public long? ContainerPort{ get; set; }
 
         /// <summary>
         /// 延迟多长时间开始健康检查（单位s）
         /// </summary>
-        [JsonProperty("InitialDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("InitialDelaySeconds")]
         public long? InitialDelaySeconds{ get; set; }
 
         /// <summary>
         /// 镜像地址
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// CPU 大小
         /// </summary>
-        [JsonProperty("CpuSize")]
+        [Newtonsoft.Json.JsonProperty("CpuSize")]
         public float? CpuSize{ get; set; }
 
         /// <summary>
         /// MEM 大小
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public float? MemSize{ get; set; }
 
         /// <summary>
         /// 是否有Dockerfile：0-default has, 1-has, 2-has not
         /// </summary>
-        [JsonProperty("HasDockerfile")]
+        [Newtonsoft.Json.JsonProperty("HasDockerfile")]
         public long? HasDockerfile{ get; set; }
 
         /// <summary>
         /// 基础镜像
         /// </summary>
-        [JsonProperty("BaseImage")]
+        [Newtonsoft.Json.JsonProperty("BaseImage")]
         public string BaseImage{ get; set; }
 
         /// <summary>
         /// 容器启动入口命令
         /// </summary>
-        [JsonProperty("EntryPoint")]
+        [Newtonsoft.Json.JsonProperty("EntryPoint")]
         public string EntryPoint{ get; set; }
 
         /// <summary>
         /// 仓库语言
         /// </summary>
-        [JsonProperty("RepoLanguage")]
+        [Newtonsoft.Json.JsonProperty("RepoLanguage")]
         public string RepoLanguage{ get; set; }
 
         /// <summary>
         /// 自动扩缩容策略组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyDetail")]
+        [Newtonsoft.Json.JsonProperty("PolicyDetail")]
         public HpaPolicy[] PolicyDetail{ get; set; }
 
         /// <summary>
         /// Tke集群信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TkeClusterInfo")]
+        [Newtonsoft.Json.JsonProperty("TkeClusterInfo")]
         public TkeClusterInfo TkeClusterInfo{ get; set; }
 
         /// <summary>
         /// 版本工作负载类型；deployment/deamonset
         /// </summary>
-        [JsonProperty("TkeWorkloadType")]
+        [Newtonsoft.Json.JsonProperty("TkeWorkloadType")]
         public string TkeWorkloadType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

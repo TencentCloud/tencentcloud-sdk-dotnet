@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExcludedProducts : AbstractModel
+    public class ExcludedProducts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 不适用商品名称
         /// </summary>
-        [JsonProperty("GoodsName")]
+        [Newtonsoft.Json.JsonProperty("GoodsName")]
         public string GoodsName{ get; set; }
 
         /// <summary>
         /// postPay后付费/prePay预付费/riPay预留实例/空字符串或者"*"表示全部模式。
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrafficMirrorReceiversRequest : AbstractModel
+    public class DescribeTrafficMirrorReceiversRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像实例ID。
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 接收机黑石物理机实例ID数组。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 接收机接收端口数组。
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public long?[] Ports{ get; set; }
 
         /// <summary>
         /// 接收机实例权重数组。
         /// </summary>
-        [JsonProperty("Weights")]
+        [Newtonsoft.Json.JsonProperty("Weights")]
         public long?[] Weights{ get; set; }
 
         /// <summary>
         /// 分页的偏移量，也即从第几条记录开始查询
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 单次查询返回的条目数，默认值：500。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 搜索instance或者alias
         /// </summary>
-        [JsonProperty("VagueStr")]
+        [Newtonsoft.Json.JsonProperty("VagueStr")]
         public string VagueStr{ get; set; }
 
         /// <summary>
         /// 搜索IP
         /// </summary>
-        [JsonProperty("VagueIp")]
+        [Newtonsoft.Json.JsonProperty("VagueIp")]
         public string VagueIp{ get; set; }
 
 

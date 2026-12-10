@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SDMCDrmKeyProviderInfo : AbstractModel
+    public class SDMCDrmKeyProviderInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 华曦达分配的用户 ID。最大长度为128个字符。
         /// </summary>
-        [JsonProperty("Uid")]
+        [Newtonsoft.Json.JsonProperty("Uid")]
         public string Uid{ get; set; }
 
         /// <summary>
         /// 华曦达分配的用户密钥 ID。最大长度为128个字符。
         /// </summary>
-        [JsonProperty("SecretId")]
+        [Newtonsoft.Json.JsonProperty("SecretId")]
         public string SecretId{ get; set; }
 
         /// <summary>
         /// 华曦达分配的用户密钥内容。最大长度为128个字符。
         /// </summary>
-        [JsonProperty("SecretKey")]
+        [Newtonsoft.Json.JsonProperty("SecretKey")]
         public string SecretKey{ get; set; }
 
         /// <summary>
         /// 华曦达分配的 FairPlay 证书地址。该地址需使用 HTTPS 协议，最大长度为1024个字符。
         /// </summary>
-        [JsonProperty("FairPlayCertificateUrl")]
+        [Newtonsoft.Json.JsonProperty("FairPlayCertificateUrl")]
         public string FairPlayCertificateUrl{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchImageRequest : AbstractModel
+    public class SearchImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图库名称。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 建议：
         /// • 图片存储于腾讯云的Url可保障更高下载速度和稳定性，建议图片存储于腾讯云。非腾讯云存储的Url速度和稳定性可能受一定影响。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// • 图片大小：base64 编码后大小不可超过5M。图片分辨率不超过4096\*4096。
         /// • 如果在商品图像搜索中开启主体识别，分辨率不超过2000\*2000，图片长宽比小于10。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -59,13 +57,13 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 按照相似度分数由高到低排序。
         /// **<font color=#1E90FF>服务类型为图案花纹搜索时Limit = 1，最多只能返回1个结果。</font>**
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 返回结果的起始序号，默认值为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 建议：
         /// 可以手动调整MatchThreshold值来控制输出结果的范围。如果发现无检索结果，可能是因为图片相似度较低导致检索结果被匹配阈值过滤，建议调整为较低的阈值后再次尝试检索。
         /// </summary>
-        [JsonProperty("MatchThreshold")]
+        [Newtonsoft.Json.JsonProperty("MatchThreshold")]
         public long? MatchThreshold{ get; set; }
 
         /// <summary>
@@ -87,14 +85,14 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 针对创建图片时提交的Tags信息进行条件过滤。支持>、>=、 <、 <=、=，!=，多个条件之间支持AND和OR进行连接。
         /// 最大支持64字符。
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
         /// <summary>
         /// 图像主体区域。
         /// 若设置主体区域，提取指定的区域进行检索。
         /// </summary>
-        [JsonProperty("ImageRect")]
+        [Newtonsoft.Json.JsonProperty("ImageRect")]
         public ImageRect ImageRect{ get; set; }
 
         /// <summary>
@@ -103,7 +101,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// • 为**FALSE**时，不启用主体识别，不返回主体信息。若没有指定**ImageRect**，以整张图检索图片。
         /// **<font color=#1E90FF>注意：仅服务类型为商品图像搜索时才生效。</font>**
         /// </summary>
-        [JsonProperty("EnableDetect")]
+        [Newtonsoft.Json.JsonProperty("EnableDetect")]
         public bool? EnableDetect{ get; set; }
 
         /// <summary>
@@ -118,7 +116,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 5：配饰。
         /// **<font color=#1E90FF>注意：仅服务类型为商品图像搜索时才生效。</font>**
         /// </summary>
-        [JsonProperty("CategoryId")]
+        [Newtonsoft.Json.JsonProperty("CategoryId")]
         public long? CategoryId{ get; set; }
 
 

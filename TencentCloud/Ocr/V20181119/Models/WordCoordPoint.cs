@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WordCoordPoint : AbstractModel
+    public class WordCoordPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 英文OCR识别出的每个单词在原图中的四点坐标。
         /// </summary>
-        [JsonProperty("WordCoordinate")]
+        [Newtonsoft.Json.JsonProperty("WordCoordinate")]
         public Coord[] WordCoordinate{ get; set; }
 
 

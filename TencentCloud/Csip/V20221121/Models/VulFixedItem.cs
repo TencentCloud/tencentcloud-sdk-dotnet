@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulFixedItem : AbstractModel
+    public class VulFixedItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>漏洞ID</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
         /// <p>漏洞名称</p>
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// <p>漏洞等级<br>枚举值：<br>LOW：低危<br>MEDIUM：中危<br>HIGH：高危<br>CRITICAL：严重</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>VPR 评级信息（包含评级结果、说明和分阶段评分），与 DescribeHostVulRiskList 一致</p>
         /// </summary>
-        [JsonProperty("VRPRatingInfo")]
+        [Newtonsoft.Json.JsonProperty("VRPRatingInfo")]
         public VPRRatingInfo VRPRatingInfo{ get; set; }
 
         /// <summary>
         /// <p>漏洞类型<br>枚举值：<br>LINUX：Linux软件漏洞<br>WINDOWS：Windows系统补丁漏洞<br>WEB_CMS：Web-CMS漏洞<br>APPLICATION：应用漏洞<br>EMERGENCY：应急漏洞</p>
         /// </summary>
-        [JsonProperty("VulCategory")]
+        [Newtonsoft.Json.JsonProperty("VulCategory")]
         public string VulCategory{ get; set; }
 
         /// <summary>
         /// <p>CVE编号</p>
         /// </summary>
-        [JsonProperty("CveId")]
+        [Newtonsoft.Json.JsonProperty("CveId")]
         public string CveId{ get; set; }
 
         /// <summary>
         /// <p>修复主机名称</p>
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// <p>修复主机实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>关联组件&amp;路径数量</p>
         /// </summary>
-        [JsonProperty("ComponentCount")]
+        [Newtonsoft.Json.JsonProperty("ComponentCount")]
         public long? ComponentCount{ get; set; }
 
         /// <summary>
         /// <p>关联组件&amp;路径列表</p>
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public string[] Components{ get; set; }
 
         /// <summary>
         /// <p>最近一次修复时间<br>参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）</p>
         /// </summary>
-        [JsonProperty("LatestFixTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFixTime")]
         public string LatestFixTime{ get; set; }
 
         /// <summary>
         /// <p>VPR评级依据</p>
         /// </summary>
-        [JsonProperty("VPRExplainInfo")]
+        [Newtonsoft.Json.JsonProperty("VPRExplainInfo")]
         public VPRExplainInfo VPRExplainInfo{ get; set; }
 
         /// <summary>
         /// <p>修复方式：AUTO_FIX-一键修复 MANUAL_FIX-手动修复 </p>
         /// </summary>
-        [JsonProperty("RepairMethod")]
+        [Newtonsoft.Json.JsonProperty("RepairMethod")]
         public string RepairMethod{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSensitiveCOSDataDistributionResponse : AbstractModel
+    public class DescribeSensitiveCOSDataDistributionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分级分布
         /// </summary>
-        [JsonProperty("LevelDistribution")]
+        [Newtonsoft.Json.JsonProperty("LevelDistribution")]
         public Note[] LevelDistribution{ get; set; }
 
         /// <summary>
         /// 分类分布
         /// </summary>
-        [JsonProperty("CategoryDistribution")]
+        [Newtonsoft.Json.JsonProperty("CategoryDistribution")]
         public Note[] CategoryDistribution{ get; set; }
 
         /// <summary>
         /// 规则分布详情
         /// </summary>
-        [JsonProperty("RuleDistribution")]
+        [Newtonsoft.Json.JsonProperty("RuleDistribution")]
         public RuleDistribution[] RuleDistribution{ get; set; }
 
         /// <summary>
         /// 计算占比
         /// </summary>
-        [JsonProperty("SensitiveDataNum")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataNum")]
         public long? SensitiveDataNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

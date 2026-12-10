@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainInfoList : AbstractModel
+    public class DomainInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 明细信息。
         /// </summary>
-        [JsonProperty("DetailInfoList")]
+        [Newtonsoft.Json.JsonProperty("DetailInfoList")]
         public DomainDetailInfo[] DetailInfoList{ get; set; }
 
 

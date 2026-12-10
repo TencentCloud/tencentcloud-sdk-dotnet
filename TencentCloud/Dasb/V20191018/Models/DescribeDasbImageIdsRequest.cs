@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDasbImageIdsRequest : AbstractModel
+    public class DescribeDasbImageIdsRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchStatus : AbstractModel
+    public class BatchStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量任务id
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public ulong? LogId{ get; set; }
 
         /// <summary>
         /// 批量任务状态  doing：进行中  success：成功  failed：失败  partial_success：部分成功
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// batch_transfer_in：域名转入
         /// batch_cancel_transfer_out：域名取消转出
         /// </summary>
-        [JsonProperty("BatchAction")]
+        [Newtonsoft.Json.JsonProperty("BatchAction")]
         public string BatchAction{ get; set; }
 
 

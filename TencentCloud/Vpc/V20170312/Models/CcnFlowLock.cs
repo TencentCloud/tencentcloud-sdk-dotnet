@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnFlowLock : AbstractModel
+    public class CcnFlowLock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带宽所属的云联网ID。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 实例所属用户主账号ID。
         /// </summary>
-        [JsonProperty("UserAccountID")]
+        [Newtonsoft.Json.JsonProperty("UserAccountID")]
         public string UserAccountID{ get; set; }
 
         /// <summary>
         /// 带宽实例的唯一ID。作为`UnlockCcnBandwidths`接口和`LockCcnBandwidths`接口的入参时，该字段必传。
         /// </summary>
-        [JsonProperty("RegionFlowControlId")]
+        [Newtonsoft.Json.JsonProperty("RegionFlowControlId")]
         public string RegionFlowControlId{ get; set; }
 
 

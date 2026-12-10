@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Series : AbstractModel
+    public class Series : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 耗时列表信息
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public long?[] Data{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Stack")]
+        [Newtonsoft.Json.JsonProperty("Stack")]
         public string Stack{ get; set; }
 
         /// <summary>
         /// 字段名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
 

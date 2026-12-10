@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Taf.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManagePortraitRiskInput : AbstractModel
+    public class ManagePortraitRiskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求时间戳秒
         /// </summary>
-        [JsonProperty("PostTime")]
+        [Newtonsoft.Json.JsonProperty("PostTime")]
         public long? PostTime{ get; set; }
 
         /// <summary>
         /// 用户公网ip（仅支持IPv4）
         /// </summary>
-        [JsonProperty("UserIp")]
+        [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
         /// 渠道号
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public long? Channel{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelAssociation : AbstractModel
+    public class ModelAssociation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>该模型最大可支持的输入多模态能力列表</p><p>枚举值：</p><ul><li>text： 支持文本输入</li><li>image： 支持图像输入</li><li>file： 支持文件输入（当前仅支持pdf）</li><li>video： 支持视频输入</li></ul>
         /// </summary>
-        [JsonProperty("InputModalitiesUnion")]
+        [Newtonsoft.Json.JsonProperty("InputModalitiesUnion")]
         public string[] InputModalitiesUnion{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>BYOK列表</p>
         /// </summary>
-        [JsonProperty("ServiceProviders")]
+        [Newtonsoft.Json.JsonProperty("ServiceProviders")]
         public ServiceProvider[] ServiceProviders{ get; set; }
 
         /// <summary>
         /// <p>模型类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>输出模态</p><p>枚举值：</p><ul><li>chat： 文本</li><li>embedding： 向量</li><li>video： 视频</li><li>rerank： 重排序</li></ul>
         /// </summary>
-        [JsonProperty("Capability")]
+        [Newtonsoft.Json.JsonProperty("Capability")]
         public string Capability{ get; set; }
 
 

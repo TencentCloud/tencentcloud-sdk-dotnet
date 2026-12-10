@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveChcDeployVpcRequest : AbstractModel
+    public class RemoveChcDeployVpcRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CHC物理服务器Id。
         /// </summary>
-        [JsonProperty("ChcIds")]
+        [Newtonsoft.Json.JsonProperty("ChcIds")]
         public string[] ChcIds{ get; set; }
 
 

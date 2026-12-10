@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateDDoSEipLoadBalancerRequest : AbstractModel
+    public class AssociateDDoSEipLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源实例ID，实例ID形如：bgpip-0000011x。只能填写高防IP实例。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资源实例ID对应的高防弹性公网IP。
         /// </summary>
-        [JsonProperty("Eip")]
+        [Newtonsoft.Json.JsonProperty("Eip")]
         public string Eip{ get; set; }
 
         /// <summary>
         /// 要绑定的负载均衡ID。负载均衡 ID 形如：lb-0000002i。可通过登录控制台查询，也可通过 DescribeLoadBalancers 接口返回值中的LoadBalancerId获取。
         /// </summary>
-        [JsonProperty("LoadBalancerID")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerID")]
         public string LoadBalancerID{ get; set; }
 
         /// <summary>
         /// CLB所在地域，例如：ap-hongkong。
         /// </summary>
-        [JsonProperty("LoadBalancerRegion")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerRegion")]
         public string LoadBalancerRegion{ get; set; }
 
         /// <summary>
         /// CLB内网IP
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
 

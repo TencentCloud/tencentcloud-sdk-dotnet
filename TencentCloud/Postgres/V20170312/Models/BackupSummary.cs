@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupSummary : AbstractModel
+    public class BackupSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// 实例日志备份数量。
         /// </summary>
-        [JsonProperty("LogBackupCount")]
+        [Newtonsoft.Json.JsonProperty("LogBackupCount")]
         public ulong? LogBackupCount{ get; set; }
 
         /// <summary>
         /// 实例日志备份大小。
         /// </summary>
-        [JsonProperty("LogBackupSize")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSize")]
         public ulong? LogBackupSize{ get; set; }
 
         /// <summary>
         /// 手动创建的实例数据备份数量。
         /// </summary>
-        [JsonProperty("ManualBaseBackupCount")]
+        [Newtonsoft.Json.JsonProperty("ManualBaseBackupCount")]
         public ulong? ManualBaseBackupCount{ get; set; }
 
         /// <summary>
         /// 手动创建的实例数据备份大小。
         /// </summary>
-        [JsonProperty("ManualBaseBackupSize")]
+        [Newtonsoft.Json.JsonProperty("ManualBaseBackupSize")]
         public ulong? ManualBaseBackupSize{ get; set; }
 
         /// <summary>
         /// 自动创建的实例数据备份数量。
         /// </summary>
-        [JsonProperty("AutoBaseBackupCount")]
+        [Newtonsoft.Json.JsonProperty("AutoBaseBackupCount")]
         public ulong? AutoBaseBackupCount{ get; set; }
 
         /// <summary>
         /// 自动创建的实例数据备份大小。
         /// </summary>
-        [JsonProperty("AutoBaseBackupSize")]
+        [Newtonsoft.Json.JsonProperty("AutoBaseBackupSize")]
         public ulong? AutoBaseBackupSize{ get; set; }
 
         /// <summary>
         /// 总备份数量
         /// </summary>
-        [JsonProperty("TotalBackupCount")]
+        [Newtonsoft.Json.JsonProperty("TotalBackupCount")]
         public ulong? TotalBackupCount{ get; set; }
 
         /// <summary>
         /// 总备份大小
         /// </summary>
-        [JsonProperty("TotalBackupSize")]
+        [Newtonsoft.Json.JsonProperty("TotalBackupSize")]
         public ulong? TotalBackupSize{ get; set; }
 
 

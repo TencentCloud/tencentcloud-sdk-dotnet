@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloseDBExtranetAccessRequest : AbstractModel
+    public class CloseDBExtranetAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID，可通过[DescribeDBInstances](https://cloud.tencent.com/document/api/409/16773)接口获取。形如postgres-6r233v55
         /// </summary>
-        [JsonProperty("DBInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceId")]
         public string DBInstanceId{ get; set; }
 
         /// <summary>
         /// 是否关闭Ipv6外网，1：是，0：否。默认值：0。
         /// </summary>
-        [JsonProperty("IsIpv6")]
+        [Newtonsoft.Json.JsonProperty("IsIpv6")]
         public long? IsIpv6{ get; set; }
 
 

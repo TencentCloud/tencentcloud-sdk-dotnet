@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxACLRuleInfo : AbstractModel
+    public class TrafficSandboxACLRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则 ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HIGH：高危
         /// CRITICAL：严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// ON：启用
         /// OFF：禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -63,45 +61,45 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HOST：主机
         /// CONTAINER：容器
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// 引用的系统规则内容快照
         /// </summary>
-        [JsonProperty("SystemRuleContent")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleContent")]
         public TrafficSandboxACLRuleContentItem[] SystemRuleContent{ get; set; }
 
         /// <summary>
         /// 用户自定义规则内容
         /// </summary>
-        [JsonProperty("UserRuleContent")]
+        [Newtonsoft.Json.JsonProperty("UserRuleContent")]
         public TrafficSandboxACLRuleContentItem[] UserRuleContent{ get; set; }
 
         /// <summary>
         /// 规则的生效范围
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
         /// 未生效资产列表：策略目标生效资产中流量沙箱插件未已安装（TrafficPluginState.InstallStatus 不为 INSTALLED）的 AI Agent 资产，返回机器的 InstanceId / ContainerId 及 TrafficPluginState。无未生效资产时返回空数组
         /// </summary>
-        [JsonProperty("InactiveAssets")]
+        [Newtonsoft.Json.JsonProperty("InactiveAssets")]
         public TrafficSandboxInactiveAsset[] InactiveAssets{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// BLOCK：拦截并告警
         /// MONITOR：告警记录
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
 

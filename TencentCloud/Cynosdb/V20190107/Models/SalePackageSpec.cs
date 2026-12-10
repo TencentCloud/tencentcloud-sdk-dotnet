@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SalePackageSpec : AbstractModel
+    public class SalePackageSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源包使用地域
         /// </summary>
-        [JsonProperty("PackageRegion")]
+        [Newtonsoft.Json.JsonProperty("PackageRegion")]
         public string PackageRegion{ get; set; }
 
         /// <summary>
@@ -35,32 +33,32 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// CCU-计算资源包
         /// DISK-存储资源包
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// 资源包版本
         /// base-基础版本，common-通用版本，enterprise-企业版本
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// 当前版本资源包最小资源数，计算资源单位：个；存储资源：GB
         /// </summary>
-        [JsonProperty("MinPackageSpec")]
+        [Newtonsoft.Json.JsonProperty("MinPackageSpec")]
         public float? MinPackageSpec{ get; set; }
 
         /// <summary>
         /// 当前版本资源包最大资源数，计算资源单位：个；存储资源：GB
         /// </summary>
-        [JsonProperty("MaxPackageSpec")]
+        [Newtonsoft.Json.JsonProperty("MaxPackageSpec")]
         public float? MaxPackageSpec{ get; set; }
 
         /// <summary>
         /// 资源包有效期，单位:天
         /// </summary>
-        [JsonProperty("ExpireDay")]
+        [Newtonsoft.Json.JsonProperty("ExpireDay")]
         public long? ExpireDay{ get; set; }
 
 

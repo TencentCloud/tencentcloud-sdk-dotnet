@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskReelOutput : AbstractModel
+    public class AiAnalysisTaskReelOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>解说视频路径。</p>
         /// </summary>
-        [JsonProperty("VideoPath")]
+        [Newtonsoft.Json.JsonProperty("VideoPath")]
         public string VideoPath{ get; set; }
 
         /// <summary>
         /// <p>解说视频路径列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoPath</code>返回一个文件路径，<code>VideoPaths</code>也会填充同样路径的一个元素。</li><li>当返回多个文件时，<code>VideoPath</code>返回为空字符串，<code>VideoPaths</code>返回多文件路径列表。</li></ol>
         /// </summary>
-        [JsonProperty("VideoPaths")]
+        [Newtonsoft.Json.JsonProperty("VideoPaths")]
         public string[] VideoPaths{ get; set; }
 
         /// <summary>
         /// <p>脚本文件路径</p>
         /// </summary>
-        [JsonProperty("ScriptPath")]
+        [Newtonsoft.Json.JsonProperty("ScriptPath")]
         public string ScriptPath{ get; set; }
 
         /// <summary>
         /// <p>多个脚本文件路径</p>
         /// </summary>
-        [JsonProperty("ScriptPaths")]
+        [Newtonsoft.Json.JsonProperty("ScriptPaths")]
         public string[] ScriptPaths{ get; set; }
 
         /// <summary>
         /// <p>解说视频存储位置。</p>
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
         /// <p>输出视频字幕文件</p>
         /// </summary>
-        [JsonProperty("OutputSubtitlePath")]
+        [Newtonsoft.Json.JsonProperty("OutputSubtitlePath")]
         public string OutputSubtitlePath{ get; set; }
 
         /// <summary>
         /// <p>多个输出视频字幕文件，与输出的VideoPaths对应</p>
         /// </summary>
-        [JsonProperty("OutputSubtitlePaths")]
+        [Newtonsoft.Json.JsonProperty("OutputSubtitlePaths")]
         public string[] OutputSubtitlePaths{ get; set; }
 
 

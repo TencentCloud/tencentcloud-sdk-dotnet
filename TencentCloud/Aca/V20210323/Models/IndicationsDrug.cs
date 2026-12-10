@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndicationsDrug : AbstractModel
+    public class IndicationsDrug : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品名称
         /// </summary>
-        [JsonProperty("DrugName")]
+        [Newtonsoft.Json.JsonProperty("DrugName")]
         public string DrugName{ get; set; }
 
         /// <summary>
         /// 规格
         /// </summary>
-        [JsonProperty("Specifications")]
+        [Newtonsoft.Json.JsonProperty("Specifications")]
         public string Specifications{ get; set; }
 
         /// <summary>
         /// 批准文号
         /// </summary>
-        [JsonProperty("ApprovalNumber")]
+        [Newtonsoft.Json.JsonProperty("ApprovalNumber")]
         public string ApprovalNumber{ get; set; }
 
         /// <summary>
         /// 生产厂家
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 药品ID
         /// </summary>
-        [JsonProperty("DrugId")]
+        [Newtonsoft.Json.JsonProperty("DrugId")]
         public string DrugId{ get; set; }
 
         /// <summary>
         /// 商品名
         /// </summary>
-        [JsonProperty("TradeName")]
+        [Newtonsoft.Json.JsonProperty("TradeName")]
         public string TradeName{ get; set; }
 
         /// <summary>
         /// 类型 默认0 0-西药 2-中药
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
 

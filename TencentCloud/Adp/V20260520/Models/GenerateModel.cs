@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateModel : AbstractModel
+    public class GenerateModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生成模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ModelDetailInfo Model{ get; set; }
 
 

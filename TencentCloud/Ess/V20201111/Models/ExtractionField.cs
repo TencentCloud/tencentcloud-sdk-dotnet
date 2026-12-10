@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtractionField : AbstractModel
+    public class ExtractionField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 注意: `长度不能超过30个字符`
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 3、NUMBER（数字）
         /// 4、OPTION（选项值）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -50,19 +48,19 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 注意：
         /// 1、描述字段不能超过100个字符
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 提取出合同中的字段信息。
         /// </summary>
-        [JsonProperty("Values")]
+        [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }
 
         /// <summary>
         /// 当字段类型`Type`为OPTION时为必输项，输入选项值
         /// </summary>
-        [JsonProperty("ChoiceList")]
+        [Newtonsoft.Json.JsonProperty("ChoiceList")]
         public string[] ChoiceList{ get; set; }
 
 

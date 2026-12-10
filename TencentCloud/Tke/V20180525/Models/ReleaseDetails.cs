@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReleaseDetails : AbstractModel
+    public class ReleaseDetails : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 应用所在命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 应用当前版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public ulong? Version{ get; set; }
 
         /// <summary>
@@ -55,91 +53,91 @@ namespace TencentCloud.Tke.V20180525.Models
         /// • ​​pending-upgrade​​: 等待升级/升级进行中 
         /// • ​​pending-rollback​​: 等待回滚/回滚进行中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 应用描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 应用提示
         /// </summary>
-        [JsonProperty("Notes")]
+        [Newtonsoft.Json.JsonProperty("Notes")]
         public string Notes{ get; set; }
 
         /// <summary>
         /// 用户自定义参数
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// 应用资源详情
         /// </summary>
-        [JsonProperty("Manifest")]
+        [Newtonsoft.Json.JsonProperty("Manifest")]
         public string Manifest{ get; set; }
 
         /// <summary>
         /// 应用制品版本
         /// </summary>
-        [JsonProperty("ChartVersion")]
+        [Newtonsoft.Json.JsonProperty("ChartVersion")]
         public string ChartVersion{ get; set; }
 
         /// <summary>
         /// 应用制品名称
         /// </summary>
-        [JsonProperty("ChartName")]
+        [Newtonsoft.Json.JsonProperty("ChartName")]
         public string ChartName{ get; set; }
 
         /// <summary>
         /// 应用制品描述
         /// </summary>
-        [JsonProperty("ChartDescription")]
+        [Newtonsoft.Json.JsonProperty("ChartDescription")]
         public string ChartDescription{ get; set; }
 
         /// <summary>
         /// 应用制品app版本
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// 应用首次部署时间
         /// </summary>
-        [JsonProperty("FirstDeployedTime")]
+        [Newtonsoft.Json.JsonProperty("FirstDeployedTime")]
         public string FirstDeployedTime{ get; set; }
 
         /// <summary>
         /// 应用最近部署时间
         /// </summary>
-        [JsonProperty("LastDeployedTime")]
+        [Newtonsoft.Json.JsonProperty("LastDeployedTime")]
         public string LastDeployedTime{ get; set; }
 
         /// <summary>
         /// 应用参数
         /// </summary>
-        [JsonProperty("ComputedValues")]
+        [Newtonsoft.Json.JsonProperty("ComputedValues")]
         public string ComputedValues{ get; set; }
 
         /// <summary>
         /// chart 的来源， tke-market, others
         /// </summary>
-        [JsonProperty("ChartFrom")]
+        [Newtonsoft.Json.JsonProperty("ChartFrom")]
         public string ChartFrom{ get; set; }
 
         /// <summary>
         /// 第三方chart 的安装地址
         /// </summary>
-        [JsonProperty("ChartURL")]
+        [Newtonsoft.Json.JsonProperty("ChartURL")]
         public string ChartURL{ get; set; }
 
         /// <summary>
         /// 通过chart 创建的资源
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public string Resources{ get; set; }
 
 

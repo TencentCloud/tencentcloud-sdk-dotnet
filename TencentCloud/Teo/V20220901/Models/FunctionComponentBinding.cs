@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FunctionComponentBinding : AbstractModel
+    public class FunctionComponentBinding : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 绑定的组件类型。取值有：
         /// <li>kv_namespace：KV 命名空间。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 用于绑定的变量名。限制 1-50 个字符，允许的字符为字母、数字和下划线，其中数字不能在开头。在边缘函数代码中通过该变量名访问绑定的组件。根据 Type 的取值不同，使用方式如下：
         /// <li>当 Type 为 kv_namespace 时：在代码中可通过该变量名访问 KV 命名空间，例如设置为 "MY_KV" 时，可通过 MY_KV.get("key") 进行读写操作。</li>
         /// </summary>
-        [JsonProperty("VariableName")]
+        [Newtonsoft.Json.JsonProperty("VariableName")]
         public string VariableName{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KVNamespaceParameters")]
+        [Newtonsoft.Json.JsonProperty("KVNamespaceParameters")]
         public KVNamespaceParameters KVNamespaceParameters{ get; set; }
 
 

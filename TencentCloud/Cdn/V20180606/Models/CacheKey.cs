@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheKey : AbstractModel
+    public class CacheKey : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// on：开启全路径缓存（即关闭参数忽略）
         /// off：关闭全路径缓存（即开启参数忽略）
         /// </summary>
-        [JsonProperty("FullUrlCache")]
+        [Newtonsoft.Json.JsonProperty("FullUrlCache")]
         public string FullUrlCache{ get; set; }
 
         /// <summary>
@@ -38,49 +36,49 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// off：关闭
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IgnoreCase")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCase")]
         public string IgnoreCase{ get; set; }
 
         /// <summary>
         /// CacheKey中包含请求参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public QueryStringKey QueryString{ get; set; }
 
         /// <summary>
         /// CacheKey中包含Cookie
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cookie")]
+        [Newtonsoft.Json.JsonProperty("Cookie")]
         public CookieKey Cookie{ get; set; }
 
         /// <summary>
         /// CacheKey中包含请求头部
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public HeaderKey Header{ get; set; }
 
         /// <summary>
         /// CacheKey中包含自定义字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CacheTag")]
+        [Newtonsoft.Json.JsonProperty("CacheTag")]
         public CacheTagKey CacheTag{ get; set; }
 
         /// <summary>
         /// CacheKey中包含请求协议
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public SchemeKey Scheme{ get; set; }
 
         /// <summary>
         /// 分路径缓存键配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KeyRules")]
+        [Newtonsoft.Json.JsonProperty("KeyRules")]
         public KeyRule[] KeyRules{ get; set; }
 
 

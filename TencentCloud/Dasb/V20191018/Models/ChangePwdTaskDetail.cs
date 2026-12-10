@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangePwdTaskDetail : AbstractModel
+    public class ChangePwdTaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产信息
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public Device Device{ get; set; }
 
         /// <summary>
         /// 资产账号
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 上次改密结果。0-未改密  1-改密成功 2-改密失败
         /// </summary>
-        [JsonProperty("LastChangeStatus")]
+        [Newtonsoft.Json.JsonProperty("LastChangeStatus")]
         public ulong? LastChangeStatus{ get; set; }
 
 

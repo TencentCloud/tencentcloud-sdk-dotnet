@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginWhiteItem : AbstractModel
+    public class LoginWhiteItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>白名单类型：Custom-自定义白名单 Learn-自学习白名单</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>规则所属账号 AppId，多账号场景下用于区分与后续编辑定位</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>规则ID；自学习为规则组ID（组内最小行ID）</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>登录源IP（逗号分隔）；自学习白名单恒为空</p>
         /// </summary>
-        [JsonProperty("SrcIp")]
+        [Newtonsoft.Json.JsonProperty("SrcIp")]
         public string SrcIp{ get; set; }
 
         /// <summary>
         /// <p>登录用户名（逗号分隔）；自学习白名单恒为空</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>登录时段起始 HH:MM；自学习白名单恒为空</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>登录时段结束 HH:MM；自学习白名单恒为空</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>常用登录地列表</p>
         /// </summary>
-        [JsonProperty("Places")]
+        [Newtonsoft.Json.JsonProperty("Places")]
         public LoginWhitePlace[] Places{ get; set; }
 
         /// <summary>
         /// <p>常用登录地展示文案（逗号分隔），供列表直接展示</p>
         /// </summary>
-        [JsonProperty("Locations")]
+        [Newtonsoft.Json.JsonProperty("Locations")]
         public string Locations{ get; set; }
 
         /// <summary>
         /// <p>生效资产范围：0-指定主机（主机或标签命中） 1-全部主机</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public long? Scope{ get; set; }
 
         /// <summary>
         /// <p>生效主机 QUUID 列表（与 InstanceIDs 一一对应）</p>
         /// </summary>
-        [JsonProperty("QUUIDS")]
+        [Newtonsoft.Json.JsonProperty("QUUIDS")]
         public string[] QUUIDS{ get; set; }
 
         /// <summary>
         /// <p>生效主机实例ID列表（与 QUUIDS 一一对应）</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>剔除主机 QUUID 列表</p>
         /// </summary>
-        [JsonProperty("ExcludeQUUIDS")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQUUIDS")]
         public string[] ExcludeQUUIDS{ get; set; }
 
         /// <summary>
         /// <p>剔除主机实例ID列表</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDs")]
         public string[] ExcludeInstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>生效标签详情列表</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public EDRRuleTagItem[] TagItems{ get; set; }
 
         /// <summary>
         /// <p>主机数：自定义为指定主机数（Scope=1 时为 0，前端展示全部主机）；自学习为组内去重主机数</p>
         /// </summary>
-        [JsonProperty("HostCount")]
+        [Newtonsoft.Json.JsonProperty("HostCount")]
         public long? HostCount{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>创建时间，格式 2006-01-02 15:04:05</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最近修改时间，格式 2006-01-02 15:04:05</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

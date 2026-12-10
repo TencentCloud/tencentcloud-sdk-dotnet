@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetThreadMessageListRequest : AbstractModel
+    public class GetThreadMessageListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话 ID
         /// </summary>
-        [JsonProperty("ThreadID")]
+        [Newtonsoft.Json.JsonProperty("ThreadID")]
         public string ThreadID{ get; set; }
 
         /// <summary>
         /// 返回的消息条数，1 - 100 条
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 排序方式，按创建时间升序（asc）或降序（desc），默认为 desc
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
 

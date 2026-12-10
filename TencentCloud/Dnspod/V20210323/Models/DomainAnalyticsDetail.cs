@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainAnalyticsDetail : AbstractModel
+    public class DomainAnalyticsDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前统计维度解析量小计
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public ulong? Num{ get; set; }
 
         /// <summary>
         /// 按天统计时，为统计日期
         /// </summary>
-        [JsonProperty("DateKey")]
+        [Newtonsoft.Json.JsonProperty("DateKey")]
         public string DateKey{ get; set; }
 
         /// <summary>
         /// 按小时统计时，为统计的当前时间的小时数(0-23)，例：HourKey为23时，统计周期为22点-23点的解析量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HourKey")]
+        [Newtonsoft.Json.JsonProperty("HourKey")]
         public ulong? HourKey{ get; set; }
 
 

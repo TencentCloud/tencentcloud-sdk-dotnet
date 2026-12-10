@@ -17,29 +17,33 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegenerateKeysResponse : AbstractModel
+    public class RegenerateKeysResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>重新生成失败的Key的ID列表</p>
         /// </summary>
-        [JsonProperty("FailedKeyIds")]
+        [Newtonsoft.Json.JsonProperty("FailedKeyIds")]
         public string[] FailedKeyIds{ get; set; }
 
         /// <summary>
         /// <p>重新生成后的Key的信息</p>
         /// </summary>
-        [JsonProperty("RegeneratedKeys")]
+        [Newtonsoft.Json.JsonProperty("RegeneratedKeys")]
         public RegeneratedKey[] RegeneratedKeys{ get; set; }
+
+        /// <summary>
+        /// <p>跳过的Key</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SkippedKeyIds")]
+        public string[] SkippedKeyIds{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 
@@ -50,6 +54,7 @@ namespace TencentCloud.Clb.V20180317.Models
         {
             this.SetParamArraySimple(map, prefix + "FailedKeyIds.", this.FailedKeyIds);
             this.SetParamArrayObj(map, prefix + "RegeneratedKeys.", this.RegeneratedKeys);
+            this.SetParamArraySimple(map, prefix + "SkippedKeyIds.", this.SkippedKeyIds);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

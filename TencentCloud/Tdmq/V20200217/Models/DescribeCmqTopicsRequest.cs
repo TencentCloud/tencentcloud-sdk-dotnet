@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCmqTopicsRequest : AbstractModel
+    public class DescribeCmqTopicsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页时本页获取队列列表的起始位置。如果填写了该值，必须也要填写 limit 。该值缺省时，后台取默认值 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页时本页获取队列的个数，如果不传递该参数，则该参数默认为20，最大值为50。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 根据TopicName进行模糊搜索
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// CMQ 主题名称列表过滤
         /// </summary>
-        [JsonProperty("TopicNameList")]
+        [Newtonsoft.Json.JsonProperty("TopicNameList")]
         public string[] TopicNameList{ get; set; }
 
         /// <summary>
         /// 标签过滤查找时，需要设置为 true
         /// </summary>
-        [JsonProperty("IsTagFilter")]
+        [Newtonsoft.Json.JsonProperty("IsTagFilter")]
         public bool? IsTagFilter{ get; set; }
 
         /// <summary>
         /// 过滤器。目前支持按标签过滤，标签的Name需要加前缀“tag:”，例如：tag:负责人、tag:环境、tag:业务
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

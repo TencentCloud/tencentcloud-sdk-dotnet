@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Ext : AbstractModel
+    public class Ext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         [System.Obsolete]
         public string Value{ get; set; }
 

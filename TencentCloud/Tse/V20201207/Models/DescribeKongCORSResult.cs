@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKongCORSResult : AbstractModel
+    public class DescribeKongCORSResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public string SourceId{ get; set; }
 
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 跨域 Origins
         /// </summary>
-        [JsonProperty("Origins")]
+        [Newtonsoft.Json.JsonProperty("Origins")]
         public string[] Origins{ get; set; }
 
         /// <summary>
         /// 跨域 Headers
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public string[] Headers{ get; set; }
 
         /// <summary>
         /// 跨域 Methods
         /// </summary>
-        [JsonProperty("Methods")]
+        [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
         /// 跨域 ExposedHeaders
         /// </summary>
-        [JsonProperty("ExposedHeaders")]
+        [Newtonsoft.Json.JsonProperty("ExposedHeaders")]
         public string[] ExposedHeaders{ get; set; }
 
         /// <summary>
         /// 跨域OPTIONS请求缓存时间
         /// </summary>
-        [JsonProperty("MaxAge")]
+        [Newtonsoft.Json.JsonProperty("MaxAge")]
         public long? MaxAge{ get; set; }
 
         /// <summary>
         /// 跨域请求是否允许携带身份信息
         /// </summary>
-        [JsonProperty("Credentials")]
+        [Newtonsoft.Json.JsonProperty("Credentials")]
         public bool? Credentials{ get; set; }
 
         /// <summary>
         /// 跨域请求是否透传后端
         /// </summary>
-        [JsonProperty("PreFlightContinue")]
+        [Newtonsoft.Json.JsonProperty("PreFlightContinue")]
         public bool? PreFlightContinue{ get; set; }
 
 

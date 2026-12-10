@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vrs.V20200824.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTrainingTextRequest : AbstractModel
+    public class GetTrainingTextRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>复刻类型。<br>5 - 一句话声音复刻。</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// <p>音色场景。（仅支持一句话声音复刻，其余复刻类型不生效）<br>0 - 通用场景（默认）；<br>1 - 聊天场景；<br>2 - 阅读场景；<br>3 - 资讯播报场景。</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public long? Domain{ get; set; }
 
         /// <summary>
         /// <p>文本语种。（仅支持一句话声音复刻，其余复刻类型不生效）<br>1 - 中文（默认）。</p>
         /// </summary>
-        [JsonProperty("TextLanguage")]
+        [Newtonsoft.Json.JsonProperty("TextLanguage")]
         public long? TextLanguage{ get; set; }
 
 

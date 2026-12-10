@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DirectBindDeviceInFamilyRequest : AbstractModel
+    public class DirectBindDeviceInFamilyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 小程序appid
         /// </summary>
-        [JsonProperty("IotAppID")]
+        [Newtonsoft.Json.JsonProperty("IotAppID")]
         public string IotAppID{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserID")]
+        [Newtonsoft.Json.JsonProperty("UserID")]
         public string UserID{ get; set; }
 
         /// <summary>
         /// 家庭ID
         /// </summary>
-        [JsonProperty("FamilyId")]
+        [Newtonsoft.Json.JsonProperty("FamilyId")]
         public string FamilyId{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 房间ID
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CertIdRelatedWithLoadBalancers : AbstractModel
+    public class CertIdRelatedWithLoadBalancers : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书ID
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 与证书关联的负载均衡实例列表
         /// </summary>
-        [JsonProperty("LoadBalancers")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancers")]
         public LoadBalancer[] LoadBalancers{ get; set; }
 
 

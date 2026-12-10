@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsageDetailItem : AbstractModel
+    public class UsageDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主账号 UIN。</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>模型名称。</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>APIKey ID。</p>
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// <p>APIKey 名称。</p>
         /// </summary>
-        [JsonProperty("ApiKeyName")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyName")]
         public string ApiKeyName{ get; set; }
 
         /// <summary>
         /// <p>请求 ID。</p>
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// <p>请求时间（RFC3339 格式）。</p>
         /// </summary>
-        [JsonProperty("RequestTime")]
+        [Newtonsoft.Json.JsonProperty("RequestTime")]
         public string RequestTime{ get; set; }
 
         /// <summary>
         /// <p>输入 token 数。</p>
         /// </summary>
-        [JsonProperty("InputToken")]
+        [Newtonsoft.Json.JsonProperty("InputToken")]
         public long? InputToken{ get; set; }
 
         /// <summary>
         /// <p>缓存 token 数。</p>
         /// </summary>
-        [JsonProperty("CacheToken")]
+        [Newtonsoft.Json.JsonProperty("CacheToken")]
         public long? CacheToken{ get; set; }
 
         /// <summary>
         /// <p>输出 token 数。</p>
         /// </summary>
-        [JsonProperty("OutputToken")]
+        [Newtonsoft.Json.JsonProperty("OutputToken")]
         public long? OutputToken{ get; set; }
 
         /// <summary>
         /// <p>总 token 数。</p>
         /// </summary>
-        [JsonProperty("TotalToken")]
+        [Newtonsoft.Json.JsonProperty("TotalToken")]
         public long? TotalToken{ get; set; }
 
         /// <summary>
         /// <p>未命中缓存输入消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("InputQuota")]
+        [Newtonsoft.Json.JsonProperty("InputQuota")]
         public string InputQuota{ get; set; }
 
         /// <summary>
         /// <p>缓存消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("CacheQuota")]
+        [Newtonsoft.Json.JsonProperty("CacheQuota")]
         public string CacheQuota{ get; set; }
 
         /// <summary>
         /// <p>输出消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("OutputQuota")]
+        [Newtonsoft.Json.JsonProperty("OutputQuota")]
         public string OutputQuota{ get; set; }
 
         /// <summary>
         /// <p>总消耗额度。单位说明如下：</p><ul><li>套餐类型为专业套餐（enterprise），单位取值为积分；</li><li>套餐类型轻享套餐（enterprise-auto），单位取值为 token。</li></ul>
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public string TotalQuota{ get; set; }
 
         /// <summary>
         /// <p>协议类型，如 /plan/v3/chat/completions</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>客户端会话标识（X-Session-ID 原值，≤256 字节）</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>写缓存（5 分钟 TTL）积分</p>
         /// </summary>
-        [JsonProperty("CacheWrite5mQuota")]
+        [Newtonsoft.Json.JsonProperty("CacheWrite5mQuota")]
         public string CacheWrite5mQuota{ get; set; }
 
         /// <summary>
         /// <p>写缓存（1 小时 TTL）积分</p>
         /// </summary>
-        [JsonProperty("CacheWrite1hQuota")]
+        [Newtonsoft.Json.JsonProperty("CacheWrite1hQuota")]
         public string CacheWrite1hQuota{ get; set; }
 
         /// <summary>
         /// <p>写缓存（5 分钟 TTL）token 数。</p>
         /// </summary>
-        [JsonProperty("CacheWrite5mToken")]
+        [Newtonsoft.Json.JsonProperty("CacheWrite5mToken")]
         public long? CacheWrite5mToken{ get; set; }
 
         /// <summary>
         /// <p>写缓存（1 小时 TTL）token 数。</p>
         /// </summary>
-        [JsonProperty("CacheWrite1hToken")]
+        [Newtonsoft.Json.JsonProperty("CacheWrite1hToken")]
         public long? CacheWrite1hToken{ get; set; }
 
 

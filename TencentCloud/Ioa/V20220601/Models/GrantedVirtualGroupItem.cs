@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrantedVirtualGroupItem : AbstractModel
+    public class GrantedVirtualGroupItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账户组Id
         /// </summary>
-        [JsonProperty("VirtualGroupId")]
+        [Newtonsoft.Json.JsonProperty("VirtualGroupId")]
         public ulong? VirtualGroupId{ get; set; }
 
         /// <summary>
         /// 分组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 目录id
         /// </summary>
-        [JsonProperty("AccountCount")]
+        [Newtonsoft.Json.JsonProperty("AccountCount")]
         public ulong? AccountCount{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 关联id
         /// </summary>
-        [JsonProperty("RelationId")]
+        [Newtonsoft.Json.JsonProperty("RelationId")]
         public ulong? RelationId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20240718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IncrementalMigrationHttpOriginParameter : AbstractModel
+    public class IncrementalMigrationHttpOriginParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTP 头部透传信息。
         /// </summary>
-        [JsonProperty("HttpHeaderInfo")]
+        [Newtonsoft.Json.JsonProperty("HttpHeaderInfo")]
         public IncrementalMigrationHttpHeaderInfo HttpHeaderInfo{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>HTTPS：强制 HTTPS；</li>
         /// <li>FOLLOW：跟随请求协议。</li>若不填，默认取值 `FOLLOW`。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -44,13 +42,13 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>FOLLOW：全部透传；</li>
         /// <li>IGNORE：忽略，全部不透传。</li> 默认取值 `FOLLOW`。
         /// </summary>
-        [JsonProperty("QueryStringFollowMode")]
+        [Newtonsoft.Json.JsonProperty("QueryStringFollowMode")]
         public string QueryStringFollowMode{ get; set; }
 
         /// <summary>
         /// 重定向的 HTTP Code，目前仅支持 `301`，`302` 和 `307`。默认取值 `302`。
         /// </summary>
-        [JsonProperty("HttpRedirectCode")]
+        [Newtonsoft.Json.JsonProperty("HttpRedirectCode")]
         public ulong? HttpRedirectCode{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Vod.V20240718.Models
         /// <li>FOLLOW：跟随源站重定向；</li>
         /// <li>IGNORE：忽略源站重定向。</li> 默认取值 `FOLLOW` 跟随源站重定向，即源站返回 `3xx` 时，会默认跟随至对应源站拉取数据。
         /// </summary>
-        [JsonProperty("OriginRedirectionFollowMode")]
+        [Newtonsoft.Json.JsonProperty("OriginRedirectionFollowMode")]
         public string OriginRedirectionFollowMode{ get; set; }
 
 

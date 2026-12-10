@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class S3InputInfo : AbstractModel
+    public class S3InputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>S3 bucket。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("S3Bucket")]
+        [Newtonsoft.Json.JsonProperty("S3Bucket")]
         public string S3Bucket{ get; set; }
 
         /// <summary>
         /// <p>S3 bucket 对应的区域，目前支持：<br>us-east-1<br>eu-west-3</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("S3Region")]
+        [Newtonsoft.Json.JsonProperty("S3Region")]
         public string S3Region{ get; set; }
 
         /// <summary>
         /// <p>S3 bucket 中的媒体资源路径。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("S3Object")]
+        [Newtonsoft.Json.JsonProperty("S3Object")]
         public string S3Object{ get; set; }
 
         /// <summary>
         /// <p>AWS 内网访问 媒体资源的密钥id。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("S3SecretId")]
+        [Newtonsoft.Json.JsonProperty("S3SecretId")]
         public string S3SecretId{ get; set; }
 
         /// <summary>
         /// <p>AWS 内网访问 媒体资源的密钥key。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("S3SecretKey")]
+        [Newtonsoft.Json.JsonProperty("S3SecretKey")]
         public string S3SecretKey{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SignQrCode : AbstractModel
+    public class SignQrCode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,26 +27,26 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// 注: 需要保留此二维码ID, 用于后序通过<a href="https://qian.tencent.com/developers/partnerApis/templates/ChannelCancelMultiFlowSignQRCode" target="_blank">取消一码多扫二维码</a>关闭这个二维码的签署功能。	
         /// </summary>
-        [JsonProperty("QrCodeId")]
+        [Newtonsoft.Json.JsonProperty("QrCodeId")]
         public string QrCodeId{ get; set; }
 
         /// <summary>
         /// 二维码URL，可通过转换二维码的工具或代码组件将此URL转化为二维码，以便用户扫描进行流程签署。	
         /// </summary>
-        [JsonProperty("QrCodeUrl")]
+        [Newtonsoft.Json.JsonProperty("QrCodeUrl")]
         public string QrCodeUrl{ get; set; }
 
         /// <summary>
         /// 二维码的有截止时间，格式为Unix标准时间戳（秒），可以通过入参的QrEffectiveDay来设置有效期，默认为7天有效期。 
         /// 一旦超过二维码的有效期限，该二维码将自动失效。	
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public long? ExpiredTime{ get; set; }
 
         /// <summary>
         /// 微信小程序二维码
         /// </summary>
-        [JsonProperty("WeixinQrCodeUrl")]
+        [Newtonsoft.Json.JsonProperty("WeixinQrCodeUrl")]
         public string WeixinQrCodeUrl{ get; set; }
 
 

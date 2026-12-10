@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BiddingAppointResult : AbstractModel
+    public class BiddingAppointResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预约ID
         /// </summary>
-        [JsonProperty("BusinessID")]
+        [Newtonsoft.Json.JsonProperty("BusinessID")]
         public string BusinessID{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 预定价格 单位元
         /// </summary>
-        [JsonProperty("AppointPrice")]
+        [Newtonsoft.Json.JsonProperty("AppointPrice")]
         public ulong? AppointPrice{ get; set; }
 
         /// <summary>
         /// 预约保证金 单位元
         /// </summary>
-        [JsonProperty("AppointBondPrice")]
+        [Newtonsoft.Json.JsonProperty("AppointBondPrice")]
         public ulong? AppointBondPrice{ get; set; }
 
         /// <summary>
         /// 预约结束时间
         /// </summary>
-        [JsonProperty("AppointEndTime")]
+        [Newtonsoft.Json.JsonProperty("AppointEndTime")]
         public string AppointEndTime{ get; set; }
 
         /// <summary>
         /// 预约人数
         /// </summary>
-        [JsonProperty("AppointNum")]
+        [Newtonsoft.Json.JsonProperty("AppointNum")]
         public ulong? AppointNum{ get; set; }
 
         /// <summary>
         /// 1 已预约，2 竞价中，3 等待出价 4 竞价失败 5 等待支付 6 等待转移，7 转移中 8 交易成功 9 预约持有者赎回 10 竞价持有者赎回 11 其他阶段持有者赎回 12 违约
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

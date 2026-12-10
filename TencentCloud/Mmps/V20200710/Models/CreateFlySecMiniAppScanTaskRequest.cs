@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFlySecMiniAppScanTaskRequest : AbstractModel
+    public class CreateFlySecMiniAppScanTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 小程序AppID
         /// </summary>
-        [JsonProperty("MiniAppID")]
+        [Newtonsoft.Json.JsonProperty("MiniAppID")]
         public string MiniAppID{ get; set; }
 
         /// <summary>
         /// 诊断模式 1:基础诊断
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 小程序测试账号(自有账号体系需提供,其他情况不需要)
         /// </summary>
-        [JsonProperty("MiniAppTestAccount")]
+        [Newtonsoft.Json.JsonProperty("MiniAppTestAccount")]
         public string MiniAppTestAccount{ get; set; }
 
         /// <summary>
         /// 小程序测试密码(自有账号体系需提供,其他情况不需要)
         /// </summary>
-        [JsonProperty("MiniAppTestPwd")]
+        [Newtonsoft.Json.JsonProperty("MiniAppTestPwd")]
         public string MiniAppTestPwd{ get; set; }
 
         /// <summary>
         /// 小程序所属行业
         /// </summary>
-        [JsonProperty("Industry")]
+        [Newtonsoft.Json.JsonProperty("Industry")]
         public string Industry{ get; set; }
 
         /// <summary>
         /// 小程序调查问卷json字符串
         /// </summary>
-        [JsonProperty("SurveyContent")]
+        [Newtonsoft.Json.JsonProperty("SurveyContent")]
         public string SurveyContent{ get; set; }
 
         /// <summary>
         /// 手机号码
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 邮箱地址
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 商务合作接口人
         /// </summary>
-        [JsonProperty("SalesPerson")]
+        [Newtonsoft.Json.JsonProperty("SalesPerson")]
         public string SalesPerson{ get; set; }
 
         /// <summary>
         /// 诊断扫描版本 0:正式版 1:体验版
         /// </summary>
-        [JsonProperty("ScanVersion")]
+        [Newtonsoft.Json.JsonProperty("ScanVersion")]
         public long? ScanVersion{ get; set; }
 
 

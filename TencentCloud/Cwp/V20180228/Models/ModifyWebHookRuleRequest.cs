@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebHookRuleRequest : AbstractModel
+    public class ModifyWebHookRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则内容
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public WebHookRuleDetail Data{ get; set; }
 
 

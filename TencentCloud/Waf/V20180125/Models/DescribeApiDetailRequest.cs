@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiDetailRequest : AbstractModel
+    public class DescribeApiDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// Api名称
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// 请求方法
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 是否仅查询敏感的，1表示查询，0表示不查询
         /// </summary>
-        [JsonProperty("IsSensitive")]
+        [Newtonsoft.Json.JsonProperty("IsSensitive")]
         public long? IsSensitive{ get; set; }
 
         /// <summary>
         /// 是否仅查询泛化的，1表示查询，0表示不查询
         /// </summary>
-        [JsonProperty("IsPan")]
+        [Newtonsoft.Json.JsonProperty("IsPan")]
         public long? IsPan{ get; set; }
 
 

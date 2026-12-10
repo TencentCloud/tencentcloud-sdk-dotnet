@@ -17,23 +17,35 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubscribeCheckStepTip : AbstractModel
+    public class SubscribeCheckStepTip : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 错误或告警的详细信息
+        /// <p>错误码</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Code")]
+        public string Code{ get; set; }
+
+        /// <summary>
+        /// <p>错误或告警的详细信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
-        /// 帮助文档
+        /// <p>解决方式</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HelpDoc")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
+        public string Solution{ get; set; }
+
+        /// <summary>
+        /// <p>帮助文档</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HelpDoc")]
         public string HelpDoc{ get; set; }
 
 
@@ -42,7 +54,9 @@ namespace TencentCloud.Dts.V20211206.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "Code", this.Code);
             this.SetParamSimple(map, prefix + "Message", this.Message);
+            this.SetParamSimple(map, prefix + "Solution", this.Solution);
             this.SetParamSimple(map, prefix + "HelpDoc", this.HelpDoc);
         }
     }

@@ -17,149 +17,147 @@
 
 namespace TencentCloud.Tia.V20180226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Job : AbstractModel
+    public class Job : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 任务创建时间，格式为：2006-01-02 15:04:05.999999999 -0700 MST
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务开始时间，格式为：2006-01-02 15:04:05.999999999 -0700 MST
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间，格式为：2006-01-02 15:04:05.999999999 -0700 MST
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 任务状态，可能的状态为Created（已创建），Running（运行中），Succeeded（运行完成：成功），Failed（运行完成：失败）
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 任务状态信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 运行任务的配置信息
         /// </summary>
-        [JsonProperty("ScaleTier")]
+        [Newtonsoft.Json.JsonProperty("ScaleTier")]
         public string ScaleTier{ get; set; }
 
         /// <summary>
         /// （ScaleTier为Custom时）master机器类型
         /// </summary>
-        [JsonProperty("MasterType")]
+        [Newtonsoft.Json.JsonProperty("MasterType")]
         public string MasterType{ get; set; }
 
         /// <summary>
         /// （ScaleTier为Custom时）worker机器类型
         /// </summary>
-        [JsonProperty("WorkerType")]
+        [Newtonsoft.Json.JsonProperty("WorkerType")]
         public string WorkerType{ get; set; }
 
         /// <summary>
         /// （ScaleTier为Custom时）parameter server机器类型
         /// </summary>
-        [JsonProperty("ParameterServerType")]
+        [Newtonsoft.Json.JsonProperty("ParameterServerType")]
         public string ParameterServerType{ get; set; }
 
         /// <summary>
         /// （ScaleTier为Custom时）worker机器数量
         /// </summary>
-        [JsonProperty("WorkerCount")]
+        [Newtonsoft.Json.JsonProperty("WorkerCount")]
         public ulong? WorkerCount{ get; set; }
 
         /// <summary>
         /// （ScaleTier为Custom时）parameter server机器数量
         /// </summary>
-        [JsonProperty("ParameterServerCount")]
+        [Newtonsoft.Json.JsonProperty("ParameterServerCount")]
         public ulong? ParameterServerCount{ get; set; }
 
         /// <summary>
         /// 挂载的路径
         /// </summary>
-        [JsonProperty("PackageDir")]
+        [Newtonsoft.Json.JsonProperty("PackageDir")]
         public string[] PackageDir{ get; set; }
 
         /// <summary>
         /// 任务启动命令
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string[] Command{ get; set; }
 
         /// <summary>
         /// 任务启动参数
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string[] Args{ get; set; }
 
         /// <summary>
         /// 运行任务的集群
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public string Cluster{ get; set; }
 
         /// <summary>
         /// 运行任务的环境
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
         /// <summary>
         /// 任务删除时间，格式为：2006-01-02 15:04:05.999999999 -0700 MST
         /// </summary>
-        [JsonProperty("DelTime")]
+        [Newtonsoft.Json.JsonProperty("DelTime")]
         public string DelTime{ get; set; }
 
         /// <summary>
         /// 创建任务的AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// 创建任务的Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 创建任务的Debug模式
         /// </summary>
-        [JsonProperty("Debug")]
+        [Newtonsoft.Json.JsonProperty("Debug")]
         public bool? Debug{ get; set; }
 
         /// <summary>
         /// Runtime的额外配置信息
         /// </summary>
-        [JsonProperty("RuntimeConf")]
+        [Newtonsoft.Json.JsonProperty("RuntimeConf")]
         public string[] RuntimeConf{ get; set; }
 
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

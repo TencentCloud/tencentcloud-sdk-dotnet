@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthorizePrivilegesRequest : AbstractModel
+    public class AuthorizePrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - Schema，取catalogName.SchemaName
         /// - Table,，取catalogName.SchemaName.TableName
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public PrivilegeResource[] Resources{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         ///     - AllAccountUsers 全部用户
         ///     - 其他ID，取自DescribeTenantRole中的RoleId
         /// </summary>
-        [JsonProperty("Subjects")]
+        [Newtonsoft.Json.JsonProperty("Subjects")]
         public Subject[] Subjects{ get; set; }
 
         /// <summary>
         /// 权限点，来源于TCCATALOG模块的GetGrantPrivilegesSTD接口中返回的各类Privileges中的NAME
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public PrivilegeInfo[] Privileges{ get; set; }
 
 

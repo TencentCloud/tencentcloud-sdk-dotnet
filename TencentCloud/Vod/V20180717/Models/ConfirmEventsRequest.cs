@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConfirmEventsRequest : AbstractModel
+    public class ConfirmEventsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件句柄，即 [拉取事件通知](/document/product/266/33433) 接口输出参数中的 EventSet. EventHandle 字段。
         /// 数组长度限制：16。
         /// </summary>
-        [JsonProperty("EventHandles")]
+        [Newtonsoft.Json.JsonProperty("EventHandles")]
         public string[] EventHandles{ get; set; }
 
         /// <summary>
         /// 保留字段，特殊用途时使用。
         /// </summary>
-        [JsonProperty("ExtInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
 

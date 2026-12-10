@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SkillReferenceSummary : AbstractModel
+    public class SkillReferenceSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关联ID</p>
         /// </summary>
-        [JsonProperty("ReferenceId")]
+        [Newtonsoft.Json.JsonProperty("ReferenceId")]
         public string ReferenceId{ get; set; }
 
         /// <summary>
         /// <p>关联名称</p>
         /// </summary>
-        [JsonProperty("ReferenceName")]
+        [Newtonsoft.Json.JsonProperty("ReferenceName")]
         public string ReferenceName{ get; set; }
 
         /// <summary>
         /// <p>关联类型</p><p>枚举值:<br>| uint | 描述 |<br>| --- | --- |<br>| 0 | 占位 |<br>| 1 | ClawPro |<br>| 2 | agent |</p>
         /// </summary>
-        [JsonProperty("ReferenceType")]
+        [Newtonsoft.Json.JsonProperty("ReferenceType")]
         public long? ReferenceType{ get; set; }
 
         /// <summary>
         /// <p>空间ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>空间名称</p>
         /// </summary>
-        [JsonProperty("SpaceName")]
+        [Newtonsoft.Json.JsonProperty("SpaceName")]
         public string SpaceName{ get; set; }
 
         /// <summary>
         /// <p>Reference实例拥有者</p>
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// <p>应用标识</p>
         /// </summary>
-        [JsonProperty("AppIdentity")]
+        [Newtonsoft.Json.JsonProperty("AppIdentity")]
         public AppIdentity AppIdentity{ get; set; }
 
 

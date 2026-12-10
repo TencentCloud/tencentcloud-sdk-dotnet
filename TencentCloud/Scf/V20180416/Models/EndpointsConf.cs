@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndpointsConf : AbstractModel
+    public class EndpointsConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 函数名
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数别名或版本
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// 路径,取值规范：/，/*，/xxx，/xxx/a，/xxx/*"
         /// </summary>
-        [JsonProperty("PathMatch")]
+        [Newtonsoft.Json.JsonProperty("PathMatch")]
         public string PathMatch{ get; set; }
 
         /// <summary>
         /// 路径重写策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PathRewrite")]
+        [Newtonsoft.Json.JsonProperty("PathRewrite")]
         public PathRewriteRule[] PathRewrite{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ItemLevel : AbstractModel
+    public class ItemLevel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分级标识名称，1-60个字符，仅允许输入中文、英文字母、数字、'_'、'-'，并且开头和结尾需为中文、英文字母或者数字，Name不可重复
         /// </summary>
-        [JsonProperty("LevelRiskName")]
+        [Newtonsoft.Json.JsonProperty("LevelRiskName")]
         public string LevelRiskName{ get; set; }
 
         /// <summary>
         /// 分级标识对应的风险分数值，1-10，最小为1，最大为10
         /// </summary>
-        [JsonProperty("LevelRiskScore")]
+        [Newtonsoft.Json.JsonProperty("LevelRiskScore")]
         public long? LevelRiskScore{ get; set; }
 
 

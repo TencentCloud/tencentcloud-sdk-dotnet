@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomainPriceListRequest : AbstractModel
+    public class DescribeDomainPriceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询指定域名后缀的域名价格列表，若不指定域名后缀，默认查询所有后缀的域名价格列表。
         /// </summary>
-        [JsonProperty("TldList")]
+        [Newtonsoft.Json.JsonProperty("TldList")]
         public string[] TldList{ get; set; }
 
         /// <summary>
         /// 查询购买的年份，默认会列出所有年份的价格，可选值【1,10】
         /// </summary>
-        [JsonProperty("Year")]
+        [Newtonsoft.Json.JsonProperty("Year")]
         public long?[] Year{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// redem 赎回
         /// tran 转入
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string[] Operation{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRealServersStatusRequest : AbstractModel
+    public class DescribeRealServersStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站ID列表
         /// </summary>
-        [JsonProperty("RealServerIds")]
+        [Newtonsoft.Json.JsonProperty("RealServerIds")]
         public string[] RealServerIds{ get; set; }
 
 

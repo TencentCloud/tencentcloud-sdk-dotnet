@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterSchedulerPolicyRequest : AbstractModel
+    public class ModifyClusterSchedulerPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// SchedulerPolicy配置信息
         /// </summary>
-        [JsonProperty("SchedulerPolicyConfig")]
+        [Newtonsoft.Json.JsonProperty("SchedulerPolicyConfig")]
         public SchedulerPolicyConfig[] SchedulerPolicyConfig{ get; set; }
 
         /// <summary>
         /// 客户端连接
         /// </summary>
-        [JsonProperty("ClientConnection")]
+        [Newtonsoft.Json.JsonProperty("ClientConnection")]
         public ClientConnection ClientConnection{ get; set; }
 
         /// <summary>
         /// 扩展调度器
         /// </summary>
-        [JsonProperty("Extenders")]
+        [Newtonsoft.Json.JsonProperty("Extenders")]
         public Extenders[] Extenders{ get; set; }
 
         /// <summary>
         /// 高性能模式
         /// </summary>
-        [JsonProperty("HighPerformance")]
+        [Newtonsoft.Json.JsonProperty("HighPerformance")]
         public bool? HighPerformance{ get; set; }
 
 

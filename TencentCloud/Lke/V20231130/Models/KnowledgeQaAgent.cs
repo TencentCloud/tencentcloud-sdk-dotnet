@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeQaAgent : AbstractModel
+    public class KnowledgeQaAgent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协同方式，1：自由转交，2：工作流编排，3：Plan-and-Execute
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentCollaboration")]
+        [Newtonsoft.Json.JsonProperty("AgentCollaboration")]
         public ulong? AgentCollaboration{ get; set; }
 
         /// <summary>
         /// 应用配置agent关联的工作流
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Workflow")]
+        [Newtonsoft.Json.JsonProperty("Workflow")]
         public KnowledgeQaWorkflowInfo Workflow{ get; set; }
 
 

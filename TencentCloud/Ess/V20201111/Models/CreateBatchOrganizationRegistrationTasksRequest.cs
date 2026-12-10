@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBatchOrganizationRegistrationTasksRequest : AbstractModel
+    public class CreateBatchOrganizationRegistrationTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 组织机构注册信息。
         /// 一次最多支持10条认证流
         /// </summary>
-        [JsonProperty("RegistrationOrganizations")]
+        [Newtonsoft.Json.JsonProperty("RegistrationOrganizations")]
         public RegistrationOrganizationInfo[] RegistrationOrganizations{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。
         /// 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>SHORT_H5：生成H5跳转短链</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Endpoint")]
+        [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
         /// <summary>
@@ -70,7 +68,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// p.s.
         /// 请注意， 如果使用单链接的模式并且认证方式是授权书方式的时候，必须在接口中传递超管授权书。
         /// </summary>
-        [JsonProperty("BatchAuthMethod")]
+        [Newtonsoft.Json.JsonProperty("BatchAuthMethod")]
         public ulong? BatchAuthMethod{ get; set; }
 
 

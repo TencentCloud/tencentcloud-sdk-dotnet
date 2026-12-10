@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseNfcDataRequest : AbstractModel
+    public class ParseNfcDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 前端SDK返回。
         /// </summary>
-        [JsonProperty("ReqId")]
+        [Newtonsoft.Json.JsonProperty("ReqId")]
         public string ReqId{ get; set; }
 
 

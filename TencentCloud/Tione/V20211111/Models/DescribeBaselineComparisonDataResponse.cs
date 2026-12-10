@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBaselineComparisonDataResponse : AbstractModel
+    public class DescribeBaselineComparisonDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 按评测类型分组返回，QUALITY 在前、EFFICIENCY 在后，组内共同评测集置顶
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvaluationSets")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSets")]
         public BaselineComparisonEvaluationSetOption[] EvaluationSets{ get; set; }
 
         /// <summary>
         /// 全部已选基线在上述评测集和指标上的原始值 雷达图、柱状图、基准模型差值和效果聚合指标由前端计算，后端不保存选择
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricPoints")]
+        [Newtonsoft.Json.JsonProperty("MetricPoints")]
         public ComparisonMetricPoint[] MetricPoints{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

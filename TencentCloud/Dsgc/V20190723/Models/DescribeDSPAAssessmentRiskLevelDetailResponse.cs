@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDSPAAssessmentRiskLevelDetailResponse : AbstractModel
+    public class DescribeDSPAAssessmentRiskLevelDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险级别名称
         /// </summary>
-        [JsonProperty("RiskLevelName")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelName")]
         public string RiskLevelName{ get; set; }
 
         /// <summary>
         /// 风险级别描述
         /// </summary>
-        [JsonProperty("RiskLevelDescription")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelDescription")]
         public string RiskLevelDescription{ get; set; }
 
         /// <summary>
         /// 分类分级id
         /// </summary>
-        [JsonProperty("IdentifyComplianceId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyComplianceId")]
         public long? IdentifyComplianceId{ get; set; }
 
         /// <summary>
         /// 分类分级模板名称
         /// </summary>
-        [JsonProperty("IdentifyComplianceName")]
+        [Newtonsoft.Json.JsonProperty("IdentifyComplianceName")]
         public string IdentifyComplianceName{ get; set; }
 
         /// <summary>
         /// 风险数据
         /// </summary>
-        [JsonProperty("RiskLevelMatrix")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelMatrix")]
         public RiskLevelMatrix[] RiskLevelMatrix{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

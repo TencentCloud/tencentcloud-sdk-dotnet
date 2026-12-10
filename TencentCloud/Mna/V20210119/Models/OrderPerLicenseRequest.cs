@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrderPerLicenseRequest : AbstractModel
+    public class OrderPerLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 购买永久授权License的设备ID，如果是厂商未激活设备采用HardwareId
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备类型，0: SDK，1: CPE，作为用户创建或激活设备时传0，作为厂商创建待激活设备时传1
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 购买失败后是否回滚（删除）设备，默认false，如果设备绑定了生效中的流量包则不能回滚。
         /// </summary>
-        [JsonProperty("RollBack")]
+        [Newtonsoft.Json.JsonProperty("RollBack")]
         public bool? RollBack{ get; set; }
 
         /// <summary>
         /// 是否自动选择代金券，默认false。
         /// 有多张券时的选择策略：按照可支付订单全部金额的券，先到期的券，可抵扣金额最大的券，余额最小的券，现金券 这个优先级进行扣券，且最多只抵扣一张券。
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
         /// <summary>
         /// 指定代金券ID。自动选择代金券时此参数无效。目前只允许传入一张代金券。
         /// 注：若指定的代金券不符合订单抵扣条件，则正常支付，不扣券
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
 

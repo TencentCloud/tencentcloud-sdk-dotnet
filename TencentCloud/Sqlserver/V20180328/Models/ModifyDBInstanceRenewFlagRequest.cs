@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceRenewFlagRequest : AbstractModel
+    public class ModifyDBInstanceRenewFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例续费状态标记信息
         /// </summary>
-        [JsonProperty("RenewFlags")]
+        [Newtonsoft.Json.JsonProperty("RenewFlags")]
         public InstanceRenewInfo[] RenewFlags{ get; set; }
 
 

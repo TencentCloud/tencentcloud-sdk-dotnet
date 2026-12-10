@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlueprintBundle : AbstractModel
+    public class BlueprintBundle : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐ID。可以通过[DescribeBundles](https://cloud.tencent.com/document/product/1207/47575)接口返回的BundleId获取。
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// 是否支持 Linux/Unix 平台。
         /// </summary>
-        [JsonProperty("SupportLinuxUnixPlatform")]
+        [Newtonsoft.Json.JsonProperty("SupportLinuxUnixPlatform")]
         public bool? SupportLinuxUnixPlatform{ get; set; }
 
         /// <summary>
         /// 是否支持 Windows 平台。
         /// </summary>
-        [JsonProperty("SupportWindowsPlatform")]
+        [Newtonsoft.Json.JsonProperty("SupportWindowsPlatform")]
         public bool? SupportWindowsPlatform{ get; set; }
 
         /// <summary>
         /// 套餐当前单位价格信息。
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public Price Price{ get; set; }
 
         /// <summary>
         /// 套餐售卖状态,取值:‘AVAILABLE’(可用) , ‘SOLD_OUT’(售罄)。
         /// </summary>
-        [JsonProperty("BundleSalesState")]
+        [Newtonsoft.Json.JsonProperty("BundleSalesState")]
         public string BundleSalesState{ get; set; }
 
         /// <summary>
         /// 套餐类型。
         /// </summary>
-        [JsonProperty("BundleType")]
+        [Newtonsoft.Json.JsonProperty("BundleType")]
         public string BundleType{ get; set; }
 
         /// <summary>
         /// 套餐类型描述信息。
         /// </summary>
-        [JsonProperty("BundleTypeDescription")]
+        [Newtonsoft.Json.JsonProperty("BundleTypeDescription")]
         public string BundleTypeDescription{ get; set; }
 
         /// <summary>
         /// 套餐类型权重。取值越小排序越靠前。
         /// </summary>
-        [JsonProperty("BundleTypePriority")]
+        [Newtonsoft.Json.JsonProperty("BundleTypePriority")]
         public long? BundleTypePriority{ get; set; }
 
         /// <summary>
         /// 套餐展示标签。
         /// </summary>
-        [JsonProperty("BundleDisplayLabel")]
+        [Newtonsoft.Json.JsonProperty("BundleDisplayLabel")]
         public string BundleDisplayLabel{ get; set; }
 
         /// <summary>
         /// 支持人数。
         /// </summary>
-        [JsonProperty("SupportSlot")]
+        [Newtonsoft.Json.JsonProperty("SupportSlot")]
         public long? SupportSlot{ get; set; }
 
         /// <summary>
         /// 内存大小，单位 GB。
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
@@ -95,43 +93,43 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 取值范围： 
         /// <li> CLOUD_SSD：SSD 云硬盘</li><li> CLOUD_PREMIUM：高性能云硬盘</li>
         /// </summary>
-        [JsonProperty("SystemDiskType")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskType")]
         public string SystemDiskType{ get; set; }
 
         /// <summary>
         /// 系统盘大小。单位GB。
         /// </summary>
-        [JsonProperty("SystemDiskSize")]
+        [Newtonsoft.Json.JsonProperty("SystemDiskSize")]
         public long? SystemDiskSize{ get; set; }
 
         /// <summary>
         /// 每月网络流量，单位 GB。
         /// </summary>
-        [JsonProperty("MonthlyTraffic")]
+        [Newtonsoft.Json.JsonProperty("MonthlyTraffic")]
         public long? MonthlyTraffic{ get; set; }
 
         /// <summary>
         /// CPU 核数。
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public long? CPU{ get; set; }
 
         /// <summary>
         /// 峰值带宽，单位 Mbps。
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 网络计费类型。
         /// </summary>
-        [JsonProperty("InternetChargeType")]
+        [Newtonsoft.Json.JsonProperty("InternetChargeType")]
         public string InternetChargeType{ get; set; }
 
         /// <summary>
         /// 流量是否无上限。
         /// </summary>
-        [JsonProperty("TrafficUnlimited")]
+        [Newtonsoft.Json.JsonProperty("TrafficUnlimited")]
         public bool? TrafficUnlimited{ get; set; }
 
 

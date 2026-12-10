@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAigcAudioTaskResponse : AbstractModel
+    public class DescribeAigcAudioTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务当前状态。 WAIT：等待中， RUN：执行中， FAIL：任务失败， DONE：任务成功。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>当任务状态为 FAIL时，返回失败信息。</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>输出的音频信息。</p>
         /// </summary>
-        [JsonProperty("AudioInfos")]
+        [Newtonsoft.Json.JsonProperty("AudioInfos")]
         public AigcAudioOutputAudioInfo[] AudioInfos{ get; set; }
 
         /// <summary>
         /// <p>输出的视频信息，仅视频配音等场景会输出。</p>
         /// </summary>
-        [JsonProperty("VideoInfos")]
+        [Newtonsoft.Json.JsonProperty("VideoInfos")]
         public AigcAudioOutputVideoInfo[] VideoInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

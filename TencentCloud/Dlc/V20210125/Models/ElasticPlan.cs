@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ElasticPlan : AbstractModel
+    public class ElasticPlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小集群数
         /// </summary>
-        [JsonProperty("MinElasticClusters")]
+        [Newtonsoft.Json.JsonProperty("MinElasticClusters")]
         public long? MinElasticClusters{ get; set; }
 
         /// <summary>
         /// 最大集群数
         /// </summary>
-        [JsonProperty("MaxElasticClusters")]
+        [Newtonsoft.Json.JsonProperty("MaxElasticClusters")]
         public long? MaxElasticClusters{ get; set; }
 
         /// <summary>
         /// 最大排队时间
         /// </summary>
-        [JsonProperty("TolerableQueueTime")]
+        [Newtonsoft.Json.JsonProperty("TolerableQueueTime")]
         public long? TolerableQueueTime{ get; set; }
 
         /// <summary>
         /// 开始时间，Once格式：yyyy-MM-dd HH:mm:ss; 非Once格式： HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，Once格式：yyyy-MM-dd HH:mm:ss; 非Once格式： HH:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 分时弹性上限
         /// </summary>
-        [JsonProperty("ElasticLimit")]
+        [Newtonsoft.Json.JsonProperty("ElasticLimit")]
         public long? ElasticLimit{ get; set; }
 
 

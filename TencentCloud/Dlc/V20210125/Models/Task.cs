@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Task : AbstractModel
+    public class Task : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SQL查询任务
         /// </summary>
-        [JsonProperty("SQLTask")]
+        [Newtonsoft.Json.JsonProperty("SQLTask")]
         public SQLTask SQLTask{ get; set; }
 
         /// <summary>
         /// Spark SQL查询任务
         /// </summary>
-        [JsonProperty("SparkSQLTask")]
+        [Newtonsoft.Json.JsonProperty("SparkSQLTask")]
         public SQLTask SparkSQLTask{ get; set; }
 
 

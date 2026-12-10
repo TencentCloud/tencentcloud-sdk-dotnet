@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceProxySlowlogDetail : AbstractModel
+    public class InstanceProxySlowlogDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>慢查询耗时时长。单位：毫秒。</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// <p>客户端地址。</p>
         /// </summary>
-        [JsonProperty("Client")]
+        [Newtonsoft.Json.JsonProperty("Client")]
         public string Client{ get; set; }
 
         /// <summary>
         /// <p>慢查询的命令。</p>
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// <p>慢查询详细命令行信息。</p>
         /// </summary>
-        [JsonProperty("CommandLine")]
+        [Newtonsoft.Json.JsonProperty("CommandLine")]
         public string CommandLine{ get; set; }
 
         /// <summary>
         /// <p>执行时间。</p>
         /// </summary>
-        [JsonProperty("ExecuteTime")]
+        [Newtonsoft.Json.JsonProperty("ExecuteTime")]
         public string ExecuteTime{ get; set; }
 
         /// <summary>
         /// <p>收客户端请求时长(ms)</p>
         /// </summary>
-        [JsonProperty("RecvClientEnd")]
+        [Newtonsoft.Json.JsonProperty("RecvClientEnd")]
         public long? RecvClientEnd{ get; set; }
 
         /// <summary>
         /// <p>发送客户端请求时长(ms)</p>
         /// </summary>
-        [JsonProperty("SendClientEnd")]
+        [Newtonsoft.Json.JsonProperty("SendClientEnd")]
         public long? SendClientEnd{ get; set; }
 
         /// <summary>
         /// <p>Proxy节点ID。</p>
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
 

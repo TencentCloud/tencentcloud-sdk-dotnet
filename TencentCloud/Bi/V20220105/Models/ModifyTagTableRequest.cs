@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTagTableRequest : AbstractModel
+    public class ModifyTagTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签表名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 标签表关联的项目id
         /// </summary>
-        [JsonProperty("AutoImportProjectId")]
+        [Newtonsoft.Json.JsonProperty("AutoImportProjectId")]
         public long? AutoImportProjectId{ get; set; }
 
         /// <summary>
         /// 标签表关联的数据表id
         /// </summary>
-        [JsonProperty("AutoImportTableId")]
+        [Newtonsoft.Json.JsonProperty("AutoImportTableId")]
         public long? AutoImportTableId{ get; set; }
 
         /// <summary>
         /// uin对应字段
         /// </summary>
-        [JsonProperty("AutoImportUinField")]
+        [Newtonsoft.Json.JsonProperty("AutoImportUinField")]
         public string AutoImportUinField{ get; set; }
 
         /// <summary>
         /// 标签表id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

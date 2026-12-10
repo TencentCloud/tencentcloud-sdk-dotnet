@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomPersonFilter : AbstractModel
+    public class CustomPersonFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待查询的人物姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 待过滤的自定义类型Id数组
         /// </summary>
-        [JsonProperty("CategoryIdSet")]
+        [Newtonsoft.Json.JsonProperty("CategoryIdSet")]
         public string[] CategoryIdSet{ get; set; }
 
         /// <summary>
         /// 待过滤的自定义人物Id数组
         /// </summary>
-        [JsonProperty("PersonIdSet")]
+        [Newtonsoft.Json.JsonProperty("PersonIdSet")]
         public string[] PersonIdSet{ get; set; }
 
         /// <summary>
         /// 一级自定义人物类型数组
         /// </summary>
-        [JsonProperty("L1CategorySet")]
+        [Newtonsoft.Json.JsonProperty("L1CategorySet")]
         public string[] L1CategorySet{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UCBActionProportion : AbstractModel
+    public class UCBActionProportion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 比例
         /// </summary>
-        [JsonProperty("Proportion")]
+        [Newtonsoft.Json.JsonProperty("Proportion")]
         public float? Proportion{ get; set; }
 
 

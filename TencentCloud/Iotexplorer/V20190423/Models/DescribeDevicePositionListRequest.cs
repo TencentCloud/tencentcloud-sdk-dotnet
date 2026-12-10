@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDevicePositionListRequest : AbstractModel
+    public class DescribeDevicePositionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品标识列表
         /// </summary>
-        [JsonProperty("ProductIdList")]
+        [Newtonsoft.Json.JsonProperty("ProductIdList")]
         public string[] ProductIdList{ get; set; }
 
         /// <summary>
         /// 坐标类型
         /// </summary>
-        [JsonProperty("CoordinateType")]
+        [Newtonsoft.Json.JsonProperty("CoordinateType")]
         public long? CoordinateType{ get; set; }
 
         /// <summary>
         /// 分页偏移
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页的大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

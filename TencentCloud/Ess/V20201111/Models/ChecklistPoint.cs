@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChecklistPoint : AbstractModel
+    public class ChecklistPoint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合同风险审查清单检查点名称</p>
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点详细描述，说明具体风险信息</p>
         /// </summary>
-        [JsonProperty("Explanation")]
+        [Newtonsoft.Json.JsonProperty("Explanation")]
         public string Explanation{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点对应的风险等级，一般分为 高风险、中风险、一般风险</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点ID，创建清单时无需填写</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点是否不可缺失，若为true，相关条款未出现在内容中，视作风险</p>
         /// </summary>
-        [JsonProperty("IsIndispensable")]
+        [Newtonsoft.Json.JsonProperty("IsIndispensable")]
         public bool? IsIndispensable{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点是否要求和参考条款一致</p>
         /// </summary>
-        [JsonProperty("IsConsistentWithReferenceItem")]
+        [Newtonsoft.Json.JsonProperty("IsConsistentWithReferenceItem")]
         public bool? IsConsistentWithReferenceItem{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点参考条款，用于辅助审查</p>
         /// </summary>
-        [JsonProperty("ReferenceItem")]
+        [Newtonsoft.Json.JsonProperty("ReferenceItem")]
         public string ReferenceItem{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点固定修改建议，优先级高于AiSuggestion</p>
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点AI修改建议提示，会参考该配置生成对应的修改建议</p>
         /// </summary>
-        [JsonProperty("AiSuggestion")]
+        [Newtonsoft.Json.JsonProperty("AiSuggestion")]
         public string AiSuggestion{ get; set; }
 
         /// <summary>
         /// <p>合同风险审查清单检查点表现标签，用于自定义不同的风险类型</p>
         /// </summary>
-        [JsonProperty("RiskPresentation")]
+        [Newtonsoft.Json.JsonProperty("RiskPresentation")]
         public string[] RiskPresentation{ get; set; }
 
 

@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Column : AbstractModel
+    public class Column : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>列名称，不区分大小写，最大支持25个字符。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>string|tinyint|smallint|int|bigint|boolean|float|double|decimal|timestamp|date|binary|array|map|struct|uniontype</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>对该类的注释。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// <p>表示整个 numeric 的长度</p>
         /// </summary>
-        [JsonProperty("Precision")]
+        [Newtonsoft.Json.JsonProperty("Precision")]
         public long? Precision{ get; set; }
 
         /// <summary>
         /// <p>表示小数部分的长度</p>
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public long? Scale{ get; set; }
 
         /// <summary>
         /// <p>是否为null</p>
         /// </summary>
-        [JsonProperty("Nullable")]
+        [Newtonsoft.Json.JsonProperty("Nullable")]
         public string Nullable{ get; set; }
 
         /// <summary>
         /// <p>字段位置，小的在前</p>
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
         /// <summary>
         /// <p>字段创建时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>字段修改时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// <p>是否为分区字段</p>
         /// </summary>
-        [JsonProperty("IsPartition")]
+        [Newtonsoft.Json.JsonProperty("IsPartition")]
         public bool? IsPartition{ get; set; }
 
         /// <summary>
         /// <p>数据脱敏策略信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataMaskStrategyInfo")]
+        [Newtonsoft.Json.JsonProperty("DataMaskStrategyInfo")]
         public DataMaskStrategyInfo DataMaskStrategyInfo{ get; set; }
 
         /// <summary>
         /// <p>数据字段说明</p>
         /// </summary>
-        [JsonProperty("TypeText")]
+        [Newtonsoft.Json.JsonProperty("TypeText")]
         public string TypeText{ get; set; }
 
 

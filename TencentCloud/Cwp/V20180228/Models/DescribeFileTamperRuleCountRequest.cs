@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileTamperRuleCountRequest : AbstractModel
+    public class DescribeFileTamperRuleCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询的主机uuids 一次性最多只能查100个
         /// </summary>
-        [JsonProperty("Uuids")]
+        [Newtonsoft.Json.JsonProperty("Uuids")]
         public string[] Uuids{ get; set; }
 
 

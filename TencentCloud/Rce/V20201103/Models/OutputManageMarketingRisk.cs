@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputManageMarketingRisk : AbstractModel
+    public class OutputManageMarketingRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>错误码，0 表示成功，非0表示失败错误码。<br>0：成功<br>1002：参数错误<br>4300：未开通服务<br>4301：后端未创建对应产品<br>6000：系统内部错误</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// <p>UTF-8编码，出错消息。</p>
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>业务详情。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public OutputManageMarketingRiskValue Value{ get; set; }
 
         /// <summary>
         /// <p>控制台显示的req_id。</p>
         /// </summary>
-        [JsonProperty("UUid")]
+        [Newtonsoft.Json.JsonProperty("UUid")]
         public string UUid{ get; set; }
 
 

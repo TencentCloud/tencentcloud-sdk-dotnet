@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIngressRequest : AbstractModel
+    public class ModifyIngressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Ingress 规则配置
         /// </summary>
-        [JsonProperty("Ingress")]
+        [Newtonsoft.Json.JsonProperty("Ingress")]
         public IngressInfo Ingress{ get; set; }
 
         /// <summary>
         /// 来源渠道
         /// </summary>
-        [JsonProperty("SourceChannel")]
+        [Newtonsoft.Json.JsonProperty("SourceChannel")]
         public long? SourceChannel{ get; set; }
 
 

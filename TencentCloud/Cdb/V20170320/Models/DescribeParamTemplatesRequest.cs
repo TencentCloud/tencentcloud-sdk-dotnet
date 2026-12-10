@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeParamTemplatesRequest : AbstractModel
+    public class DescribeParamTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎版本，缺省则查询所有。可取值为：5.5、5.6、5.7、8.0。
         /// </summary>
-        [JsonProperty("EngineVersions")]
+        [Newtonsoft.Json.JsonProperty("EngineVersions")]
         public string[] EngineVersions{ get; set; }
 
         /// <summary>
         /// 引擎类型，缺省则查询所有。可取值为：InnoDB、RocksDB，不区分大小写。
         /// </summary>
-        [JsonProperty("EngineTypes")]
+        [Newtonsoft.Json.JsonProperty("EngineTypes")]
         public string[] EngineTypes{ get; set; }
 
         /// <summary>
         /// 模板名称，缺省则查询所有。支持模糊匹配。
         /// </summary>
-        [JsonProperty("TemplateNames")]
+        [Newtonsoft.Json.JsonProperty("TemplateNames")]
         public string[] TemplateNames{ get; set; }
 
         /// <summary>
         /// 模板 ID，缺省则查询所有。
         /// </summary>
-        [JsonProperty("TemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TemplateIds")]
         public long?[] TemplateIds{ get; set; }
 
 

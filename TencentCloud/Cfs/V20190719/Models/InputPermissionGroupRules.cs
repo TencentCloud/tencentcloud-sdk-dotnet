@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputPermissionGroupRules : AbstractModel
+    public class InputPermissionGroupRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 允许访问的客户端IP
         /// </summary>
-        [JsonProperty("AuthClientIp")]
+        [Newtonsoft.Json.JsonProperty("AuthClientIp")]
         public string AuthClientIp{ get; set; }
 
         /// <summary>
         /// 读写权限, ro为只读，rw为读写
         /// </summary>
-        [JsonProperty("RWPermission")]
+        [Newtonsoft.Json.JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }
 
         /// <summary>
         /// 用户权限。其中all_squash为所有访问用户都会被映射为匿名用户或用户组；no_all_squash为访问用户会先与本机用户匹配，匹配失败后再映射为匿名用户或用户组；root_squash为将来访的root用户映射为匿名用户或用户组；no_root_squash为来访的root用户保持root帐号权限。
         /// </summary>
-        [JsonProperty("UserPermission")]
+        [Newtonsoft.Json.JsonProperty("UserPermission")]
         public string UserPermission{ get; set; }
 
         /// <summary>
         /// 规则优先级，1-100。 其中 1 为最高，100为最低
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
 

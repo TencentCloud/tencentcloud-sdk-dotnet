@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyDomainInfoRequest : AbstractModel
+    public class BatchModifyDomainInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量修改的域名数组
         /// 个数最大不超过4000
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 模板ID 
         /// 可从[DescribeTemplateList](https://cloud.tencent.com/document/api/242/48940)接口获取
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Domain.V20180808.Models
         /// false：关闭60天内禁止转移注册商锁定
         /// 默认 true
         /// </summary>
-        [JsonProperty("LockTransfer")]
+        [Newtonsoft.Json.JsonProperty("LockTransfer")]
         public bool? LockTransfer{ get; set; }
 
 

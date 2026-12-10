@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAssistantCidrRequest : AbstractModel
+    public class DeleteAssistantCidrRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `VPC`实例`ID`。形如：`vpc-6v2ht8q5`。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// CIDR数组，格式如["10.0.0.0/16", "172.16.0.0/16"]。
         /// </summary>
-        [JsonProperty("CidrBlocks")]
+        [Newtonsoft.Json.JsonProperty("CidrBlocks")]
         public string[] CidrBlocks{ get; set; }
 
 

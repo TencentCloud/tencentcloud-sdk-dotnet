@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficSandboxDLPFileSizeRange : AbstractModel
+    public class TrafficSandboxDLPFileSizeRange : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下限，单位 Byte；0 表示无下限
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public ulong? Min{ get; set; }
 
         /// <summary>
         /// 上限，单位 Byte；0 表示无上限
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public ulong? Max{ get; set; }
 
 

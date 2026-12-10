@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataSourceLinkApp : AbstractModel
+    public class DataSourceLinkApp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 是否编辑状态使用
         /// </summary>
-        [JsonProperty("EditStatusUse")]
+        [Newtonsoft.Json.JsonProperty("EditStatusUse")]
         public long? EditStatusUse{ get; set; }
 
         /// <summary>
         /// 是否预览状态使用
         /// </summary>
-        [JsonProperty("PreviewStatusUse")]
+        [Newtonsoft.Json.JsonProperty("PreviewStatusUse")]
         public long? PreviewStatusUse{ get; set; }
 
         /// <summary>
         /// 是否正式状态使用
         /// </summary>
-        [JsonProperty("OnlineStatusUse")]
+        [Newtonsoft.Json.JsonProperty("OnlineStatusUse")]
         public long? OnlineStatusUse{ get; set; }
 
         /// <summary>
         /// 数据源ID
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
 

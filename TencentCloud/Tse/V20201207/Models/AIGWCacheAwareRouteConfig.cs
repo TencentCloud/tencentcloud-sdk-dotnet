@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWCacheAwareRouteConfig : AbstractModel
+    public class AIGWCacheAwareRouteConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>前缀缓存感知路由模型服务列表</p>
         /// </summary>
-        [JsonProperty("Candidates")]
+        [Newtonsoft.Json.JsonProperty("Candidates")]
         public AIGWCacheAwareRouteCandidate[] Candidates{ get; set; }
 
 

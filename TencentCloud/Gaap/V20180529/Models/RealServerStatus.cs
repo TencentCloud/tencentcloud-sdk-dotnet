@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RealServerStatus : AbstractModel
+    public class RealServerStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站ID。
         /// </summary>
-        [JsonProperty("RealServerId")]
+        [Newtonsoft.Json.JsonProperty("RealServerId")]
         public string RealServerId{ get; set; }
 
         /// <summary>
         /// 0表示未被绑定 1表示被规则或者监听器绑定。
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public long? BindStatus{ get; set; }
 
         /// <summary>
         /// 绑定此源站的通道ID，没有绑定时为空字符串。
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 绑定此源站的通道组ID，没有绑定时为空字符串。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

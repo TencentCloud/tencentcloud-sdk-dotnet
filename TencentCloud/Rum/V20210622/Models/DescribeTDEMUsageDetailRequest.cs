@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMUsageDetailRequest : AbstractModel
+    public class DescribeTDEMUsageDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开始时间，YYYY-MM-DD HH:00:00（小时对齐，必填）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间，YYYY-MM-DD HH:00:00（小时对齐，必填）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>可选关键字，匹配业务系统名称、应用名称或应用 ID</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>分页偏移，默认 0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>每页数量，默认 20，上限 100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>演示模式开关</p>
         /// </summary>
-        [JsonProperty("DemoMode")]
+        [Newtonsoft.Json.JsonProperty("DemoMode")]
         public bool? DemoMode{ get; set; }
 
 

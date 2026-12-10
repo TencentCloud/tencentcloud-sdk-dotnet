@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FBKeyValue : AbstractModel
+    public class FBKeyValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定按 Key 闪回的目标 Key （键） 。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 指定按 Key 闪回的目标 Key 所对应的 Value（值）。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

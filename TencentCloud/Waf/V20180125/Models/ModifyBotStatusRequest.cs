@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBotStatusRequest : AbstractModel
+    public class ModifyBotStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 类别
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// BOT模块开关状态，传入'0'表示关闭，'1'表示开启
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 是否是bot4.0版本
         /// </summary>
-        [JsonProperty("IsVersionFour")]
+        [Newtonsoft.Json.JsonProperty("IsVersionFour")]
         public bool? IsVersionFour{ get; set; }
 
         /// <summary>
         /// 传入Bot版本号，场景化版本为"4.1.0"
         /// </summary>
-        [JsonProperty("BotVersion")]
+        [Newtonsoft.Json.JsonProperty("BotVersion")]
         public string BotVersion{ get; set; }
 
         /// <summary>
         /// 批量开启BOT开关的域名列表
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
 

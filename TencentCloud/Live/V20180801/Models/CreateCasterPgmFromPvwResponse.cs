@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCasterPgmFromPvwResponse : AbstractModel
+    public class CreateCasterPgmFromPvwResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主监任务的rtmp协议预览地址。 
         /// 注：该地址仅供预览，不可分发。
         /// </summary>
-        [JsonProperty("PgmPlayUrl")]
+        [Newtonsoft.Json.JsonProperty("PgmPlayUrl")]
         public string PgmPlayUrl{ get; set; }
 
         /// <summary>
         /// 注：该字段已废弃，请结合腾讯云直播播放地址生成策略生成cdn播放地址
         /// </summary>
-        [JsonProperty("CdnPlayUrl")]
+        [Newtonsoft.Json.JsonProperty("CdnPlayUrl")]
         public string CdnPlayUrl{ get; set; }
 
         /// <summary>
         /// 主监任务在腾讯云直播侧的流ID。
         /// </summary>
-        [JsonProperty("CdnStreamId")]
+        [Newtonsoft.Json.JsonProperty("CdnStreamId")]
         public string CdnStreamId{ get; set; }
 
         /// <summary>
@@ -49,13 +47,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1.该预览地址仅作为预览，不可分发。
         /// 2.webrtc播放地址需配合腾讯云快直播播放sdk使用。
         /// </summary>
-        [JsonProperty("PgmWebRTCPlayUrl")]
+        [Newtonsoft.Json.JsonProperty("PgmWebRTCPlayUrl")]
         public string PgmWebRTCPlayUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

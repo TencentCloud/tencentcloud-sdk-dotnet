@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMusicSaleStatusRequest : AbstractModel
+    public class DescribeMusicSaleStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲Id集合，可传单个，也可传多个，上线查询单次50个
         /// </summary>
-        [JsonProperty("MusicIds")]
+        [Newtonsoft.Json.JsonProperty("MusicIds")]
         public string[] MusicIds{ get; set; }
 
         /// <summary>
         /// 查询哪个渠道的数据，1为曲库包，2为单曲
         /// </summary>
-        [JsonProperty("PurchaseType")]
+        [Newtonsoft.Json.JsonProperty("PurchaseType")]
         public long? PurchaseType{ get; set; }
 
 

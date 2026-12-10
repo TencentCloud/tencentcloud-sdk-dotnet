@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtraInfo : AbstractModel
+    public class ExtraInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 命中模板的详细信息，仅返回命中的相似度最高的模板信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetrievalLivenessExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("RetrievalLivenessExtraInfo")]
         public RetrievalLivenessExtraInfo[] RetrievalLivenessExtraInfo{ get; set; }
 
 

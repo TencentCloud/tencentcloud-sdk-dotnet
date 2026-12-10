@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RabbitMQClusterSpecInfo : AbstractModel
+    public class RabbitMQClusterSpecInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群规格名称
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// 峰值tps
         /// </summary>
-        [JsonProperty("MaxTps")]
+        [Newtonsoft.Json.JsonProperty("MaxTps")]
         public ulong? MaxTps{ get; set; }
 
         /// <summary>
         /// 最大队列数
         /// </summary>
-        [JsonProperty("MaxQueueNum")]
+        [Newtonsoft.Json.JsonProperty("MaxQueueNum")]
         public ulong? MaxQueueNum{ get; set; }
 
         /// <summary>
         /// 最大交换机数
         /// </summary>
-        [JsonProperty("MaxExchangeNum")]
+        [Newtonsoft.Json.JsonProperty("MaxExchangeNum")]
         public ulong? MaxExchangeNum{ get; set; }
 
         /// <summary>
         /// 最大vhost数
         /// </summary>
-        [JsonProperty("MaxVhostNum")]
+        [Newtonsoft.Json.JsonProperty("MaxVhostNum")]
         public ulong? MaxVhostNum{ get; set; }
 
         /// <summary>
         /// 最大连接数
         /// </summary>
-        [JsonProperty("MaxConnNum")]
+        [Newtonsoft.Json.JsonProperty("MaxConnNum")]
         public ulong? MaxConnNum{ get; set; }
 
         /// <summary>
         /// 最大用户数
         /// </summary>
-        [JsonProperty("MaxUserNum")]
+        [Newtonsoft.Json.JsonProperty("MaxUserNum")]
         public ulong? MaxUserNum{ get; set; }
 
         /// <summary>
         /// 峰值带宽，已废弃
         /// </summary>
-        [JsonProperty("MaxBandWidth")]
+        [Newtonsoft.Json.JsonProperty("MaxBandWidth")]
         public ulong? MaxBandWidth{ get; set; }
 
         /// <summary>
         /// 公网带宽，已废弃
         /// </summary>
-        [JsonProperty("PublicNetworkTps")]
+        [Newtonsoft.Json.JsonProperty("PublicNetworkTps")]
         public ulong? PublicNetworkTps{ get; set; }
 
         /// <summary>
         /// 实例对应的功能列表，true表示支持，false 表示不支持
         /// </summary>
-        [JsonProperty("Features")]
+        [Newtonsoft.Json.JsonProperty("Features")]
         public string Features{ get; set; }
 
 

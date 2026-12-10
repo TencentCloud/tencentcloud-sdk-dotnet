@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccelerateAreasInfo : AbstractModel
+    public class ModifyAccelerateAreasInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>加速地域</p>
         /// </summary>
-        [JsonProperty("AccelerateRegion")]
+        [Newtonsoft.Json.JsonProperty("AccelerateRegion")]
         public string AccelerateRegion{ get; set; }
 
         /// <summary>
         /// <p>带宽</p><p>单位：Mbps</p>
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// <p>公网质量类型</p><p>枚举值：</p><ul><li>BGP： BGP</li><li>QUALITY_BGP： 精品BGP</li><li>STATIC_IP： 三网</li></ul>
         /// </summary>
-        [JsonProperty("IspType")]
+        [Newtonsoft.Json.JsonProperty("IspType")]
         public string IspType{ get; set; }
 
         /// <summary>
         /// <p>IP 地址协议</p><p>枚举值：</p><ul><li>IPv4： IPv4</li></ul>
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
 

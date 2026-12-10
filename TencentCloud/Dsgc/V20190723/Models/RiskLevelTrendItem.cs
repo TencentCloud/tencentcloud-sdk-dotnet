@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskLevelTrendItem : AbstractModel
+    public class RiskLevelTrendItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 高风险数量
         /// </summary>
-        [JsonProperty("High")]
+        [Newtonsoft.Json.JsonProperty("High")]
         public ulong? High{ get; set; }
 
         /// <summary>
         /// 中风险数量
         /// </summary>
-        [JsonProperty("Medium")]
+        [Newtonsoft.Json.JsonProperty("Medium")]
         public ulong? Medium{ get; set; }
 
         /// <summary>
         /// 低风险数量
         /// </summary>
-        [JsonProperty("Low")]
+        [Newtonsoft.Json.JsonProperty("Low")]
         public ulong? Low{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
 

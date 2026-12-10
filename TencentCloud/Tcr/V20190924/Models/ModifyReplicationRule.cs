@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReplicationRule : AbstractModel
+    public class ModifyReplicationRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目标命名空间</p>
         /// </summary>
-        [JsonProperty("DestNamespace")]
+        [Newtonsoft.Json.JsonProperty("DestNamespace")]
         public string DestNamespace{ get; set; }
 
         /// <summary>
         /// <p>是否覆盖</p>
         /// </summary>
-        [JsonProperty("Override")]
+        [Newtonsoft.Json.JsonProperty("Override")]
         public bool? Override{ get; set; }
 
         /// <summary>
         /// <p>是否同步删除事件</p>
         /// </summary>
-        [JsonProperty("Deletion")]
+        [Newtonsoft.Json.JsonProperty("Deletion")]
         public bool? Deletion{ get; set; }
 
         /// <summary>
         /// <p>过滤同步条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ReplicationFilter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>是否开启规则</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
 

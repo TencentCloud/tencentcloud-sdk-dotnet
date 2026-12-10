@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GrantResourceOperationByAccounts : AbstractModel
+    public class GrantResourceOperationByAccounts : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作类型: 1-增加授权 2-删除授权;
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public ulong? OperationType{ get; set; }
 
         /// <summary>
         /// 资源或资源组Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public ulong? ResourceId{ get; set; }
 
         /// <summary>
         /// 资源类型 ,1:资源 2:资源组
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public ulong? ResourceType{ get; set; }
 
         /// <summary>
         /// 过期时间,时间戳(秒)
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }
 
         /// <summary>
         /// 账号userid
         /// </summary>
-        [JsonProperty("AccountUserId")]
+        [Newtonsoft.Json.JsonProperty("AccountUserId")]
         public string AccountUserId{ get; set; }
 
         /// <summary>
         /// 账号目录ID
         /// </summary>
-        [JsonProperty("MenuId")]
+        [Newtonsoft.Json.JsonProperty("MenuId")]
         public ulong? MenuId{ get; set; }
 
 

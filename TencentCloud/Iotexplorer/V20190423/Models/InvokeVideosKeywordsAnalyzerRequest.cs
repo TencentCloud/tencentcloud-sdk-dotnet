@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvokeVideosKeywordsAnalyzerRequest : AbstractModel
+    public class InvokeVideosKeywordsAnalyzerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// 1. 单位为毫秒（ms）
         /// 2. 时间区间必须控制在某一个自然天内，不支持跨天
         /// </summary>
-        [JsonProperty("StartTimeMs")]
+        [Newtonsoft.Json.JsonProperty("StartTimeMs")]
         public long? StartTimeMs{ get; set; }
 
         /// <summary>
@@ -53,19 +51,19 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// 1. 单位为毫秒（ms）
         /// 2. 时间区间必须控制在某一个自然天内，不支持跨天
         /// </summary>
-        [JsonProperty("EndTimeMs")]
+        [Newtonsoft.Json.JsonProperty("EndTimeMs")]
         public long? EndTimeMs{ get; set; }
 
         /// <summary>
         /// 返回的关键词的最大数量，默认为5；最大不能超过10
         /// </summary>
-        [JsonProperty("KeywordsMaxNum")]
+        [Newtonsoft.Json.JsonProperty("KeywordsMaxNum")]
         public ulong? KeywordsMaxNum{ get; set; }
 
         /// <summary>
         /// 返回的关键词的语言类型，支持的类型有：en-US、zh-CN
         /// </summary>
-        [JsonProperty("KeywordsLang")]
+        [Newtonsoft.Json.JsonProperty("KeywordsLang")]
         public string KeywordsLang{ get; set; }
 
 

@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseDetail : AbstractModel
+    public class LicenseDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 授权ID
         /// </summary>
-        [JsonProperty("LicenseId")]
+        [Newtonsoft.Json.JsonProperty("LicenseId")]
         public ulong? LicenseId{ get; set; }
 
         /// <summary>
         /// 授权类型,0 专业版-按量计费, 1专业版-包年包月 , 2 旗舰版-包年包月
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public ulong? LicenseType{ get; set; }
 
         /// <summary>
         /// 授权状态 0 未使用,1 部分使用, 2 已用完, 3 不可用
         /// </summary>
-        [JsonProperty("LicenseStatus")]
+        [Newtonsoft.Json.JsonProperty("LicenseStatus")]
         public ulong? LicenseStatus{ get; set; }
 
         /// <summary>
         /// 总授权数
         /// </summary>
-        [JsonProperty("LicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("LicenseCnt")]
         public ulong? LicenseCnt{ get; set; }
 
         /// <summary>
         /// 已使用授权数
         /// </summary>
-        [JsonProperty("UsedLicenseCnt")]
+        [Newtonsoft.Json.JsonProperty("UsedLicenseCnt")]
         public ulong? UsedLicenseCnt{ get; set; }
 
         /// <summary>
         /// 订单状态 1 正常 2隔离, 3销毁
         /// </summary>
-        [JsonProperty("OrderStatus")]
+        [Newtonsoft.Json.JsonProperty("OrderStatus")]
         public ulong? OrderStatus{ get; set; }
 
         /// <summary>
         /// 截止日期
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
         /// 订单资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 0 初始化,1 自动续费,2 不自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// 任务ID ,默认0 ,查询绑定进度用
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public ulong? TaskId{ get; set; }
 
         /// <summary>
         /// 购买时间
         /// </summary>
-        [JsonProperty("BuyTime")]
+        [Newtonsoft.Json.JsonProperty("BuyTime")]
         public string BuyTime{ get; set; }
 
         /// <summary>
         /// 是否试用订单.
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public ulong? SourceType{ get; set; }
 
         /// <summary>
         /// 资源别名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 平台标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tags[] Tags{ get; set; }
 
         /// <summary>
         /// 冻结数,当为0时 为未冻结,非0 则表示冻结授权数额
         /// </summary>
-        [JsonProperty("FreezeNum")]
+        [Newtonsoft.Json.JsonProperty("FreezeNum")]
         public long? FreezeNum{ get; set; }
 
 

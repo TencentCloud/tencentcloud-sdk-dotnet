@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerBaseConfigDiff : AbstractModel
+    public class ServerBaseConfigDiff : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字符串参数 Key：EnvParam
         /// </summary>
-        [JsonProperty("StrParams")]
+        [Newtonsoft.Json.JsonProperty("StrParams")]
         public ObjectKV[] StrParams{ get; set; }
 
 

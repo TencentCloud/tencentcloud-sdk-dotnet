@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHostStatusRequest : AbstractModel
+    public class ModifyHostStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名状态列表
         /// </summary>
-        [JsonProperty("HostsStatus")]
+        [Newtonsoft.Json.JsonProperty("HostsStatus")]
         public HostStatus[] HostsStatus{ get; set; }
 
 

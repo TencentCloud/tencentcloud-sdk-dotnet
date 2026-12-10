@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftTemplate : AbstractModel
+    public class TimeShiftTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板名称。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 时移时长。
         /// 单位：秒。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// 单位：s。
         /// 默认值：5。
         /// </summary>
-        [JsonProperty("ItemDuration")]
+        [Newtonsoft.Json.JsonProperty("ItemDuration")]
         public ulong? ItemDuration{ get; set; }
 
         /// <summary>
         /// 模板id。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public ulong? TemplateId{ get; set; }
 
         /// <summary>
         /// 模板描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Overseas：海外及港澳台地区；
         /// 默认值：Mainland。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
@@ -72,14 +70,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// 为true则将录制原始流。
         /// 默认值：false。
         /// </summary>
-        [JsonProperty("RemoveWatermark")]
+        [Newtonsoft.Json.JsonProperty("RemoveWatermark")]
         public bool? RemoveWatermark{ get; set; }
 
         /// <summary>
         /// 转码流id列表。
         /// 此参数仅在 RemoveWatermark为false时生效。
         /// </summary>
-        [JsonProperty("TranscodeTemplateIds")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTemplateIds")]
         public ulong?[] TranscodeTemplateIds{ get; set; }
 
 

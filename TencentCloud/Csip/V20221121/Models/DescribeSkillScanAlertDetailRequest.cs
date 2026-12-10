@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillScanAlertDetailRequest : AbstractModel
+    public class DescribeSkillScanAlertDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警记录 ID<br>取值参考：通过 DescribeSkillScanAlertList 接口获取</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 集团账号的成员 id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

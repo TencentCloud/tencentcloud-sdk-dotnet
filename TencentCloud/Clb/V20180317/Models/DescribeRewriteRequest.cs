@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRewriteRequest : AbstractModel
+    public class DescribeRewriteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 负载均衡监听器ID数组。
         /// </summary>
-        [JsonProperty("SourceListenerIds")]
+        [Newtonsoft.Json.JsonProperty("SourceListenerIds")]
         public string[] SourceListenerIds{ get; set; }
 
         /// <summary>
         /// 负载均衡转发规则的ID数组。
         /// </summary>
-        [JsonProperty("SourceLocationIds")]
+        [Newtonsoft.Json.JsonProperty("SourceLocationIds")]
         public string[] SourceLocationIds{ get; set; }
 
 

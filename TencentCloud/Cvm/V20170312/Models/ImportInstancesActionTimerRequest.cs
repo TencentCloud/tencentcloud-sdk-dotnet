@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportInstancesActionTimerRequest : AbstractModel
+    public class ImportInstancesActionTimerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id列表，可通过 [DescribeInstances](https://cloud.tencent.com/document/api/213/15728) 接口返回值中的`InstanceId`获取。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 定时器任务信息，目前仅支持定时销毁。
         /// </summary>
-        [JsonProperty("ActionTimer")]
+        [Newtonsoft.Json.JsonProperty("ActionTimer")]
         public ActionTimer ActionTimer{ get; set; }
 
 

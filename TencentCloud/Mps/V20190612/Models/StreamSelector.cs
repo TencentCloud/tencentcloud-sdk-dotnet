@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamSelector : AbstractModel
+    public class StreamSelector : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 选择类型: PID | TRACK
         /// </summary>
-        [JsonProperty("SelectorType")]
+        [Newtonsoft.Json.JsonProperty("SelectorType")]
         public string SelectorType{ get; set; }
 
         /// <summary>
         /// 根据 PID 配置选择器
         /// </summary>
-        [JsonProperty("PidSelector")]
+        [Newtonsoft.Json.JsonProperty("PidSelector")]
         public PidSelector PidSelector{ get; set; }
 
         /// <summary>
         /// 根据 Track 配置选择器
         /// </summary>
-        [JsonProperty("TrackSelector")]
+        [Newtonsoft.Json.JsonProperty("TrackSelector")]
         public TrackSelector TrackSelector{ get; set; }
 
 

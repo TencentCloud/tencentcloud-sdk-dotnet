@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimilarQuestionModifySpec : AbstractModel
+    public class SimilarQuestionModifySpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>相似问内容（CREATE 与 UPDATE 必填）</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>操作类型：1=新增，2=修改，3=删除<table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>MODIFY_ACTION_UNKNOWN</td><td>0</td><td></td></tr><tr><td>MODIFY_ACTION_CREATE</td><td>1</td><td>新增</td></tr><tr><td>MODIFY_ACTION_UPDATE</td><td>2</td><td>修改</td></tr><tr><td>MODIFY_ACTION_DELETE</td><td>3</td><td>删除</td></tr></tbody></table></p>
         /// </summary>
-        [JsonProperty("ModifyAction")]
+        [Newtonsoft.Json.JsonProperty("ModifyAction")]
         public long? ModifyAction{ get; set; }
 
         /// <summary>
         /// <p>相似问 ID（UPDATE 与 DELETE 必填）</p>
         /// </summary>
-        [JsonProperty("SimilarQuestionId")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestionId")]
         public string SimilarQuestionId{ get; set; }
 
 

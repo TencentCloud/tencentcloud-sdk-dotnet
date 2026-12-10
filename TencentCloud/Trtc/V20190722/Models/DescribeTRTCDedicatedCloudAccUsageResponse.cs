@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTRTCDedicatedCloudAccUsageResponse : AbstractModel
+    public class DescribeTRTCDedicatedCloudAccUsageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用量指标名列表
         /// </summary>
-        [JsonProperty("UsageKey")]
+        [Newtonsoft.Json.JsonProperty("UsageKey")]
         public string[] UsageKey{ get; set; }
 
         /// <summary>
         /// 用量明细列表
         /// </summary>
-        [JsonProperty("UsageList")]
+        [Newtonsoft.Json.JsonProperty("UsageList")]
         public UsageList[] UsageList{ get; set; }
 
         /// <summary>
         /// 汇总用量列表
         /// </summary>
-        [JsonProperty("TotalUsage")]
+        [Newtonsoft.Json.JsonProperty("TotalUsage")]
         public ulong?[] TotalUsage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

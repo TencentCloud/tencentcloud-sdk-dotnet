@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetRenewalRequest : AbstractModel
+    public class SetRenewalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品编码。
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 地域编码。
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// 实例ID，仅支持指定一个。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// NOTIFY_AND_AUTO_RENEW：自动续费
         /// DISABLE_NOTIFY_AND_MANUAL_RENEW：到期不续
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 如果是年，支持：1-5
         /// 实际按产品侧支持的范围为主
         /// </summary>
-        [JsonProperty("RenewPeriod")]
+        [Newtonsoft.Json.JsonProperty("RenewPeriod")]
         public string RenewPeriod{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// y 年，m 月
         /// 实际按产品侧支持的范围为主
         /// </summary>
-        [JsonProperty("RenewPeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("RenewPeriodUnit")]
         public string RenewPeriodUnit{ get; set; }
 
 

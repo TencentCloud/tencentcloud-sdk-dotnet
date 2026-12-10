@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecuteConfig : AbstractModel
+    public class ExecuteConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Prompt配置</p>
         /// </summary>
-        [JsonProperty("PromptConfig")]
+        [Newtonsoft.Json.JsonProperty("PromptConfig")]
         public AppTriggerPromptExecuteConfig PromptConfig{ get; set; }
 
         /// <summary>
         /// <p>工作流配置</p>
         /// </summary>
-        [JsonProperty("WorkflowConfig")]
+        [Newtonsoft.Json.JsonProperty("WorkflowConfig")]
         public AppTriggerWorkflowExecuteConfig WorkflowConfig{ get; set; }
 
 

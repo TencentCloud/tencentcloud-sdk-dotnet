@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupObjectItem : AbstractModel
+    public class BackupObjectItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 库名。
         /// </summary>
-        [JsonProperty("DBName")]
+        [Newtonsoft.Json.JsonProperty("DBName")]
         public string DBName{ get; set; }
 
         /// <summary>
         /// 重命名后的库名。
         /// </summary>
-        [JsonProperty("NewDBName")]
+        [Newtonsoft.Json.JsonProperty("NewDBName")]
         public string NewDBName{ get; set; }
 
         /// <summary>
         /// schema 名。
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 重命名后的 schema 名。
         /// </summary>
-        [JsonProperty("NewSchemaName")]
+        [Newtonsoft.Json.JsonProperty("NewSchemaName")]
         public string NewSchemaName{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "all" - 当前对象下的所有对象;
         /// "partial" - 当前对象下的部分对象。
         /// </summary>
-        [JsonProperty("DbMode")]
+        [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
@@ -61,14 +59,14 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// "all" - 当前对象下的所有对象;
         /// "partial" - 当前对象下的部分对象。
         /// </summary>
-        [JsonProperty("TableMode")]
+        [Newtonsoft.Json.JsonProperty("TableMode")]
         public string TableMode{ get; set; }
 
         /// <summary>
         /// 表对象详情。当 TableMode 为 partial，即选择部分表备份时，此参数需要填写。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public BackupTableItem[] Tables{ get; set; }
 
 

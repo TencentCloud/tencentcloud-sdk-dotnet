@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneConf : AbstractModel
+    public class ZoneConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区部署方式，可能的值为：0-单可用区；1-多可用区
         /// </summary>
-        [JsonProperty("DeployMode")]
+        [Newtonsoft.Json.JsonProperty("DeployMode")]
         public long?[] DeployMode{ get; set; }
 
         /// <summary>
         /// 主实例所在的可用区
         /// </summary>
-        [JsonProperty("MasterZone")]
+        [Newtonsoft.Json.JsonProperty("MasterZone")]
         public string[] MasterZone{ get; set; }
 
         /// <summary>
         /// 实例为多可用区部署时，备库1所在的可用区
         /// </summary>
-        [JsonProperty("SlaveZone")]
+        [Newtonsoft.Json.JsonProperty("SlaveZone")]
         public string[] SlaveZone{ get; set; }
 
         /// <summary>
         /// 实例为多可用区部署时，备库2所在的可用区
         /// </summary>
-        [JsonProperty("BackupZone")]
+        [Newtonsoft.Json.JsonProperty("BackupZone")]
         public string[] BackupZone{ get; set; }
 
 

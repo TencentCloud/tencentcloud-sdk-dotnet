@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetTypeTopResponse : AbstractModel
+    public class DescribeAssetTypeTopResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号Top5
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public AssetKeyVal[] User{ get; set; }
 
         /// <summary>
         /// 端口Top5
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public AssetKeyVal[] Port{ get; set; }
 
         /// <summary>
         /// 进程Top5
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public AssetKeyVal[] Process{ get; set; }
 
         /// <summary>
         /// 软件Top5
         /// </summary>
-        [JsonProperty("Software")]
+        [Newtonsoft.Json.JsonProperty("Software")]
         public AssetKeyVal[] Software{ get; set; }
 
         /// <summary>
         /// 数据库Top5
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public AssetKeyVal[] Database{ get; set; }
 
         /// <summary>
         /// Web应用Top5
         /// </summary>
-        [JsonProperty("WebApp")]
+        [Newtonsoft.Json.JsonProperty("WebApp")]
         public AssetKeyVal[] WebApp{ get; set; }
 
         /// <summary>
         /// Web站点Top5
         /// </summary>
-        [JsonProperty("WebLocation")]
+        [Newtonsoft.Json.JsonProperty("WebLocation")]
         public AssetKeyVal[] WebLocation{ get; set; }
 
         /// <summary>
         /// Web框架Top5
         /// </summary>
-        [JsonProperty("WebFrame")]
+        [Newtonsoft.Json.JsonProperty("WebFrame")]
         public AssetKeyVal[] WebFrame{ get; set; }
 
         /// <summary>
         /// Web服务Top5
         /// </summary>
-        [JsonProperty("WebService")]
+        [Newtonsoft.Json.JsonProperty("WebService")]
         public AssetKeyVal[] WebService{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

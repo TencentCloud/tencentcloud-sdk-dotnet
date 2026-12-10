@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBCustomClusterDetailRequest : AbstractModel
+    public class DescribeDBCustomClusterDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DB Custom 集群ID</p><p>入参限制：必须为此账号拥有的DB Custom集群</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

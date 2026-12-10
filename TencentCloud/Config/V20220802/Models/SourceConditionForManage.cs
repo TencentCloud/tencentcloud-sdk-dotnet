@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceConditionForManage : AbstractModel
+    public class SourceConditionForManage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 条件为空，合规：COMPLIANT，不合规：NON_COMPLIANT，无法应用：NOT_APPLICABLE
         /// </summary>
-        [JsonProperty("EmptyAs")]
+        [Newtonsoft.Json.JsonProperty("EmptyAs")]
         public string EmptyAs{ get; set; }
 
         /// <summary>
         /// 配置路径
         /// </summary>
-        [JsonProperty("SelectPath")]
+        [Newtonsoft.Json.JsonProperty("SelectPath")]
         public string SelectPath{ get; set; }
 
         /// <summary>
         /// 操作运算符
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 是否必须
         /// </summary>
-        [JsonProperty("Required")]
+        [Newtonsoft.Json.JsonProperty("Required")]
         public bool? Required{ get; set; }
 
         /// <summary>
         /// 期望值
         /// </summary>
-        [JsonProperty("DesiredValue")]
+        [Newtonsoft.Json.JsonProperty("DesiredValue")]
         public string DesiredValue{ get; set; }
 
 

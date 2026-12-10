@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplicationObject : AbstractModel
+    public class ReplicationObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源端实例类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SrcInstanceType")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceType")]
         public string SrcInstanceType{ get; set; }
 
         /// <summary>
         /// 源端集群Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SrcClusterId")]
+        [Newtonsoft.Json.JsonProperty("SrcClusterId")]
         public string SrcClusterId{ get; set; }
 
         /// <summary>
         /// 源端实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// 复制任务ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplicationJobId")]
+        [Newtonsoft.Json.JsonProperty("ReplicationJobId")]
         public string ReplicationJobId{ get; set; }
 
         /// <summary>
         /// 同步对象详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MigrateObjects")]
+        [Newtonsoft.Json.JsonProperty("MigrateObjects")]
         public MigrateOpt MigrateObjects{ get; set; }
 
 

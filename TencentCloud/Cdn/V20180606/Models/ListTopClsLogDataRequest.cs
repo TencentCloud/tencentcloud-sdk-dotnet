@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListTopClsLogDataRequest : AbstractModel
+    public class ListTopClsLogDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要查询的日志集ID
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// 需要查询的日志主题ID组合，多个以逗号分隔
         /// </summary>
-        [JsonProperty("TopicIds")]
+        [Newtonsoft.Json.JsonProperty("TopicIds")]
         public string TopicIds{ get; set; }
 
         /// <summary>
         /// 需要查询的日志的起始时间，格式 YYYY-mm-dd HH:MM:SS
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 需要查询的日志的结束时间，格式 YYYY-mm-dd HH:MM:SS，时间跨度应小于10分钟
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 指定域名查询
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -60,25 +58,25 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// /files/* 表示所有以/files/开头的请求
         /// *.jpg 表示所有以.jpg结尾的请求
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 接入渠道，cdn或者ecdn，默认值为cdn
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public string Channel{ get; set; }
 
         /// <summary>
         /// 要查询的Top条数，建议最大值100，默认为10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 按请求量排序， asc（升序）或者 desc（降序），默认为 desc
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
 

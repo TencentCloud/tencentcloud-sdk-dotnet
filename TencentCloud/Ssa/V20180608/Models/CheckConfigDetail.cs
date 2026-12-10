@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckConfigDetail : AbstractModel
+    public class CheckConfigDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 检查项名称
         /// </summary>
-        [JsonProperty("CheckName")]
+        [Newtonsoft.Json.JsonProperty("CheckName")]
         public string CheckName{ get; set; }
 
         /// <summary>
         /// 检查项内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 检查项处置方案
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 检查项帮助文档
         /// </summary>
-        [JsonProperty("Doc")]
+        [Newtonsoft.Json.JsonProperty("Doc")]
         public string Doc{ get; set; }
 
         /// <summary>
         /// 未通过总数
         /// </summary>
-        [JsonProperty("ErrorCount")]
+        [Newtonsoft.Json.JsonProperty("ErrorCount")]
         public long? ErrorCount{ get; set; }
 
         /// <summary>
         /// 是否通过检查
         /// </summary>
-        [JsonProperty("IsPass")]
+        [Newtonsoft.Json.JsonProperty("IsPass")]
         public long? IsPass{ get; set; }
 
         /// <summary>
         /// 通过检查项
         /// </summary>
-        [JsonProperty("SafeCount")]
+        [Newtonsoft.Json.JsonProperty("SafeCount")]
         public long? SafeCount{ get; set; }
 
         /// <summary>
         /// 忽略检查项
         /// </summary>
-        [JsonProperty("IgnoreCount")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCount")]
         public long? IgnoreCount{ get; set; }
 
         /// <summary>
         /// 风险检查项
         /// </summary>
-        [JsonProperty("RiskCount")]
+        [Newtonsoft.Json.JsonProperty("RiskCount")]
         public long? RiskCount{ get; set; }
 
         /// <summary>
         /// 检查项英文
         /// </summary>
-        [JsonProperty("NameEn")]
+        [Newtonsoft.Json.JsonProperty("NameEn")]
         public string NameEn{ get; set; }
 
         /// <summary>
         /// 检查项类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// res_count
         /// </summary>
-        [JsonProperty("ResCount")]
+        [Newtonsoft.Json.JsonProperty("ResCount")]
         public long? ResCount{ get; set; }
 
         /// <summary>
         /// 是否忽略
         /// </summary>
-        [JsonProperty("IsIgnore")]
+        [Newtonsoft.Json.JsonProperty("IsIgnore")]
         public long? IsIgnore{ get; set; }
 
 

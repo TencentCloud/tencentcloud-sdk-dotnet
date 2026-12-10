@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplyChainMakerBatchUserCertRequest : AbstractModel
+    public class ApplyChainMakerBatchUserCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络ID，可在区块链网络详情或列表中获取
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 证书标识和证书请求文件，可参考TBaaS证书生成相关文档生成证书请求文件
         /// </summary>
-        [JsonProperty("SignUserCsrList")]
+        [Newtonsoft.Json.JsonProperty("SignUserCsrList")]
         public SignCertCsr[] SignUserCsrList{ get; set; }
 
 

@@ -17,38 +17,36 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LinkMaterialInfo : AbstractModel
+    public class LinkMaterialInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 素材基本信息。
         /// </summary>
-        [JsonProperty("BasicInfo")]
+        [Newtonsoft.Json.JsonProperty("BasicInfo")]
         public MaterialBasicInfo BasicInfo{ get; set; }
 
         /// <summary>
         /// 视频素材信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoMaterial")]
+        [Newtonsoft.Json.JsonProperty("VideoMaterial")]
         public VideoMaterial VideoMaterial{ get; set; }
 
         /// <summary>
         /// 音频素材信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioMaterial")]
+        [Newtonsoft.Json.JsonProperty("AudioMaterial")]
         public AudioMaterial AudioMaterial{ get; set; }
 
         /// <summary>
         /// 图片素材信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageMaterial")]
+        [Newtonsoft.Json.JsonProperty("ImageMaterial")]
         public ImageMaterial ImageMaterial{ get; set; }
 
 

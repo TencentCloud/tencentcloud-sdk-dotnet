@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCcnInstanceRegionStatusRequest : AbstractModel
+    public class DescribeCcnInstanceRegionStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云联网ID</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// <p>要查询引流网络部署状态的云联网关联的实例ID列表</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>引流路由方法 0:多路由表, 1:策略路由</p>
         /// </summary>
-        [JsonProperty("RoutingMode")]
+        [Newtonsoft.Json.JsonProperty("RoutingMode")]
         public ulong? RoutingMode{ get; set; }
 
 

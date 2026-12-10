@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChangeLog : AbstractModel
+    public class ChangeLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 变更类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChangeType")]
+        [Newtonsoft.Json.JsonProperty("ChangeType")]
         public string ChangeType{ get; set; }
 
         /// <summary>
         /// 修改前的值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OldValue")]
+        [Newtonsoft.Json.JsonProperty("OldValue")]
         public string OldValue{ get; set; }
 
         /// <summary>
         /// 修改后的值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewValue")]
+        [Newtonsoft.Json.JsonProperty("NewValue")]
         public string NewValue{ get; set; }
 
         /// <summary>
         /// 修改人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedAccount")]
+        [Newtonsoft.Json.JsonProperty("ModifiedAccount")]
         public string ModifiedAccount{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// 修改原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ChangeReason")]
+        [Newtonsoft.Json.JsonProperty("ChangeReason")]
         public string ChangeReason{ get; set; }
 
         /// <summary>
         /// 修改人名字
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifiedAccountName")]
+        [Newtonsoft.Json.JsonProperty("ModifiedAccountName")]
         public string ModifiedAccountName{ get; set; }
 
 

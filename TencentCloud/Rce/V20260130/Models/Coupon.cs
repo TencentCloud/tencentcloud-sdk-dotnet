@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Coupon : AbstractModel
+    public class Coupon : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>优惠券ID</p>
         /// </summary>
-        [JsonProperty("CouponId")]
+        [Newtonsoft.Json.JsonProperty("CouponId")]
         public string CouponId{ get; set; }
 
         /// <summary>
         /// <p>优惠券名称</p>
         /// </summary>
-        [JsonProperty("CouponName")]
+        [Newtonsoft.Json.JsonProperty("CouponName")]
         public string CouponName{ get; set; }
 
         /// <summary>
         /// <p>优惠券开始时间</p><p>参数格式：符合ISO 8601标准的带UTC时区的毫秒级时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>优惠券过期时间</p><p>参数格式：符合ISO 8601标准的带UTC时区的毫秒级时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>折扣百分比，如果折扣为 10%，则发送“0.1”</p>
         /// </summary>
-        [JsonProperty("PercentageRate")]
+        [Newtonsoft.Json.JsonProperty("PercentageRate")]
         public float? PercentageRate{ get; set; }
 
         /// <summary>
         /// <p>折扣金额</p>
         /// </summary>
-        [JsonProperty("DiscountAmount")]
+        [Newtonsoft.Json.JsonProperty("DiscountAmount")]
         public Amount DiscountAmount{ get; set; }
 
         /// <summary>
         /// <p>优惠券门槛</p>
         /// </summary>
-        [JsonProperty("Threshold")]
+        [Newtonsoft.Json.JsonProperty("Threshold")]
         public float? Threshold{ get; set; }
 
 

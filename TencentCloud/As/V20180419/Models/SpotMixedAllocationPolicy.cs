@@ -17,18 +17,16 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpotMixedAllocationPolicy : AbstractModel
+    public class SpotMixedAllocationPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 混合模式下，基础容量的大小，基础容量部分固定为按量计费实例。默认值 0，最大不可超过伸缩组的最大实例数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BaseCapacity")]
+        [Newtonsoft.Json.JsonProperty("BaseCapacity")]
         public ulong? BaseCapacity{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.As.V20180419.Models
         /// 比如，总期望实例数取 3，基础容量取 1，超基础部分按量百分比取 1，则最终按量 2 台（1 台来自基础容量，1 台按百分比向上取整得到），竞价 1台。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OnDemandPercentageAboveBaseCapacity")]
+        [Newtonsoft.Json.JsonProperty("OnDemandPercentageAboveBaseCapacity")]
         public ulong? OnDemandPercentageAboveBaseCapacity{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <br><li> CAPACITY_OPTIMIZED，容量优化策略。对于启动配置内的所有机型，按照各机型在各可用区的库存情况由大到小依次尝试。优先尝试购买剩余库存最大的机型，这样可尽量降低竞价实例被动回收的发生概率。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpotAllocationStrategy")]
+        [Newtonsoft.Json.JsonProperty("SpotAllocationStrategy")]
         public string SpotAllocationStrategy{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.As.V20180419.Models
         /// 默认取值： TRUE。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompensateWithBaseInstance")]
+        [Newtonsoft.Json.JsonProperty("CompensateWithBaseInstance")]
         public bool? CompensateWithBaseInstance{ get; set; }
 
 

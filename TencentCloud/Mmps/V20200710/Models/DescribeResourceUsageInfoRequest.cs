@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceUsageInfoRequest : AbstractModel
+    public class DescribeResourceUsageInfoRequest : TencentCloud.Common.AbstractModel
     {
         
 

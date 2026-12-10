@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WatermarkInput : AbstractModel
+    public class WatermarkInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印模板 ID。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
         /// <summary>
         /// 文字内容，长度不超过100个字符。仅当水印类型为文字水印时填写。
         /// 文字水印不支持截图打水印。
         /// </summary>
-        [JsonProperty("TextContent")]
+        [Newtonsoft.Json.JsonProperty("TextContent")]
         public string TextContent{ get; set; }
 
         /// <summary>
         /// SVG 内容。长度不超过 2000000 个字符。仅当水印类型为 SVG 水印时填写。
         /// SVG 水印不支持截图打水印。
         /// </summary>
-        [JsonProperty("SvgContent")]
+        [Newtonsoft.Json.JsonProperty("SvgContent")]
         public string SvgContent{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当数值大于0时（假设为 n），表示水印从画面开始的第 n 秒出现；</li>
         /// <li>当数值小于0时（假设为 -n），表示水印从离画面结束 n 秒前开始出现。</li>
         /// </summary>
-        [JsonProperty("StartTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("StartTimeOffset")]
         public float? StartTimeOffset{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>当数值大于0时（假设为 n），表示水印持续到第 n 秒时消失；</li>
         /// <li>当数值小于0时（假设为 -n），表示水印持续到离画面结束 n 秒前消失。</li>
         /// </summary>
-        [JsonProperty("EndTimeOffset")]
+        [Newtonsoft.Json.JsonProperty("EndTimeOffset")]
         public float? EndTimeOffset{ get; set; }
 
 

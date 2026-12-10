@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpgradeInstanceProductVersionRequest : AbstractModel
+    public class UpgradeInstanceProductVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>变更的目标产品类型。</p><p>枚举值：</p><ul><li>localv2： 通用 II 型</li></ul>
         /// </summary>
-        [JsonProperty("TargetProductVersion")]
+        [Newtonsoft.Json.JsonProperty("TargetProductVersion")]
         public string TargetProductVersion{ get; set; }
 
         /// <summary>
         /// <p>切换时间。</p><ul><li>1：维护时间窗切换。</li><li>2：立即切换。</li></ul>
         /// </summary>
-        [JsonProperty("SwitchOption")]
+        [Newtonsoft.Json.JsonProperty("SwitchOption")]
         public long? SwitchOption{ get; set; }
 
         /// <summary>
         /// <p>指定实例 ID。例如：crs-xjhsdj****，请登录<a href="https://console.cloud.tencent.com/redis#/">Redis控制台</a>在实例列表复制实例 ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

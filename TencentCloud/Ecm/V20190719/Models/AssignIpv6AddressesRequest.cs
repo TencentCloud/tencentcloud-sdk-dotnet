@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssignIpv6AddressesRequest : AbstractModel
+    public class AssignIpv6AddressesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ECM 地域
         /// </summary>
-        [JsonProperty("EcmRegion")]
+        [Newtonsoft.Json.JsonProperty("EcmRegion")]
         public string EcmRegion{ get; set; }
 
         /// <summary>
         /// 弹性网卡实例ID，形如：eni-1snva0vd。目前只支持主网卡上分配。
         /// </summary>
-        [JsonProperty("NetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 指定的IPv6地址列表，单次最多指定10个。与入参Ipv6AddressCount合并计算配额。与Ipv6AddressCount必填一个。
         /// </summary>
-        [JsonProperty("Ipv6Addresses")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Addresses")]
         public Ipv6Address[] Ipv6Addresses{ get; set; }
 
         /// <summary>
         /// 自动分配IPv6地址个数，内网IP地址个数总和不能超过配数。与入参Ipv6Addresses合并计算配额。与Ipv6Addresses必填一个。
         /// </summary>
-        [JsonProperty("Ipv6AddressCount")]
+        [Newtonsoft.Json.JsonProperty("Ipv6AddressCount")]
         public long? Ipv6AddressCount{ get; set; }
 
         /// <summary>
@@ -54,25 +52,25 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// CUCC：中国联通
         /// CMCC：中国移动
         /// </summary>
-        [JsonProperty("ISPType")]
+        [Newtonsoft.Json.JsonProperty("ISPType")]
         public string ISPType{ get; set; }
 
         /// <summary>
         /// 是否跳过校验一个网卡只能分配一个IPv6 CIDR。该字段通常为true（用于兼容存量子机只有一个地址的情形）。
         /// </summary>
-        [JsonProperty("SkipCheckIPv6Address")]
+        [Newtonsoft.Json.JsonProperty("SkipCheckIPv6Address")]
         public bool? SkipCheckIPv6Address{ get; set; }
 
         /// <summary>
         /// 是否跳过自动开通公网带宽。通常为true(根据运营系统的用户配置来决定是否自动开通，以支持当前子机购买时的行为）。
         /// </summary>
-        [JsonProperty("SkipAllocateBandwidth")]
+        [Newtonsoft.Json.JsonProperty("SkipAllocateBandwidth")]
         public bool? SkipAllocateBandwidth{ get; set; }
 
         /// <summary>
         /// 该字段没有使用（已过期）。
         /// </summary>
-        [JsonProperty("Ipv6ISP")]
+        [Newtonsoft.Json.JsonProperty("Ipv6ISP")]
         [System.Obsolete]
         public string Ipv6ISP{ get; set; }
 

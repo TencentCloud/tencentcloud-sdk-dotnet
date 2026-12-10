@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRecordBatchRequest : AbstractModel
+    public class CreateRecordBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId
+        /// <p>域名ID，多个域名ID用英文逗号进行分割。可以通过接口DescribeDomainList查到所有的Domain以及DomainId</p>
         /// </summary>
-        [JsonProperty("DomainIdList")]
+        [Newtonsoft.Json.JsonProperty("DomainIdList")]
         public string[] DomainIdList{ get; set; }
 
         /// <summary>
-        /// 记录数组
+        /// <p>记录数组</p>
         /// </summary>
-        [JsonProperty("RecordList")]
+        [Newtonsoft.Json.JsonProperty("RecordList")]
         public AddRecordBatch[] RecordList{ get; set; }
 
 

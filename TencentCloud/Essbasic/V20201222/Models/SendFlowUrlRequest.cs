@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendFlowUrlRequest : AbstractModel
+    public class SendFlowUrlRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 需要推送合同的流程ID
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 签署人ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 签署控件信息 (支持添加多个控件)
         /// </summary>
-        [JsonProperty("SignComponents")]
+        [Newtonsoft.Json.JsonProperty("SignComponents")]
         public Component[] SignComponents{ get; set; }
 
         /// <summary>
         /// 签署人手机号 (如果选择短信验证码签署，则此字段必填)
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 签署人对应的子机构ID，个人签署者此字段不填
         /// </summary>
-        [JsonProperty("SubOrganizationId")]
+        [Newtonsoft.Json.JsonProperty("SubOrganizationId")]
         public string SubOrganizationId{ get; set; }
 
         /// <summary>
@@ -69,56 +67,56 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// 5. THIRD - 第三方 (暂不支持)
         /// 6. OFFLINE - 线下人工审核
         /// </summary>
-        [JsonProperty("VerifyChannel")]
+        [Newtonsoft.Json.JsonProperty("VerifyChannel")]
         public string[] VerifyChannel{ get; set; }
 
         /// <summary>
         /// 签署链接失效截止时间，默认为7天
         /// </summary>
-        [JsonProperty("Deadline")]
+        [Newtonsoft.Json.JsonProperty("Deadline")]
         public long? Deadline{ get; set; }
 
         /// <summary>
         /// 是否为最后一个签署人。若为最后一人，本次签署完成以后自动归档
         /// </summary>
-        [JsonProperty("IsLastApprover")]
+        [Newtonsoft.Json.JsonProperty("IsLastApprover")]
         public bool? IsLastApprover{ get; set; }
 
         /// <summary>
         /// 签署完成后，前端跳转的url
         /// </summary>
-        [JsonProperty("JumpUrl")]
+        [Newtonsoft.Json.JsonProperty("JumpUrl")]
         public string JumpUrl{ get; set; }
 
         /// <summary>
         /// 短信模板
         /// 默认使用腾讯电子签官方短信模板，如有自定义需求，请通过客户经理或邮件至e-contract@tencent.com与我们联系。
         /// </summary>
-        [JsonProperty("SmsTemplate")]
+        [Newtonsoft.Json.JsonProperty("SmsTemplate")]
         public SmsTemplate SmsTemplate{ get; set; }
 
         /// <summary>
         /// 签署前置条件：是否要全文阅读，默认否
         /// </summary>
-        [JsonProperty("IsFullText")]
+        [Newtonsoft.Json.JsonProperty("IsFullText")]
         public bool? IsFullText{ get; set; }
 
         /// <summary>
         /// 签署前置条件：强制用户阅读待签署文件时长，默认不限制
         /// </summary>
-        [JsonProperty("PreReadTime")]
+        [Newtonsoft.Json.JsonProperty("PreReadTime")]
         public long? PreReadTime{ get; set; }
 
         /// <summary>
         /// 当前参与者是否支持线下核身,默认为不支持
         /// </summary>
-        [JsonProperty("CanOffLine")]
+        [Newtonsoft.Json.JsonProperty("CanOffLine")]
         public bool? CanOffLine{ get; set; }
 
         /// <summary>
         /// 签署任务的回调地址
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
 

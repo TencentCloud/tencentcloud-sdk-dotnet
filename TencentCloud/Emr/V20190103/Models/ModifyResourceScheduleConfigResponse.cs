@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourceScheduleConfigResponse : AbstractModel
+    public class ModifyResourceScheduleConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// true为草稿，表示还没有刷新资源池
         /// </summary>
-        [JsonProperty("IsDraft")]
+        [Newtonsoft.Json.JsonProperty("IsDraft")]
         public bool? IsDraft{ get; set; }
 
         /// <summary>
         /// 校验错误信息，如果不为空，则说明校验失败，配置没有成功
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
         /// <summary>
         /// 返回数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

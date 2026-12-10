@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPServerACLResult : AbstractModel
+    public class AIGWMCPServerACLResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>黑白名单鉴权类型</p><p>枚举值：</p><ul><li>None： 不鉴权</li><li>Allow： 白名单</li><li>Deny： 黑名单</li></ul>
         /// </summary>
-        [JsonProperty("ACLType")]
+        [Newtonsoft.Json.JsonProperty("ACLType")]
         public string ACLType{ get; set; }
 
         /// <summary>
         /// <p>关联的消费者ID列表</p>
         /// </summary>
-        [JsonProperty("ACLConsumers")]
+        [Newtonsoft.Json.JsonProperty("ACLConsumers")]
         public AIGWACLSubject[] ACLConsumers{ get; set; }
 
         /// <summary>
         /// <p>关联的消费者组ID列表</p>
         /// </summary>
-        [JsonProperty("ACLConsumerGroups")]
+        [Newtonsoft.Json.JsonProperty("ACLConsumerGroups")]
         public AIGWACLSubject[] ACLConsumerGroups{ get; set; }
 
         /// <summary>
         /// <p>认证类型</p><p>枚举值：</p><ul><li>None： 无认证</li><li>ApiKey： API Key认证</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
 

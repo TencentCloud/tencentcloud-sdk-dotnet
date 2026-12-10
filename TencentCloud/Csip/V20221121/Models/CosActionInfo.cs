@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosActionInfo : AbstractModel
+    public class CosActionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接口名
         /// </summary>
-        [JsonProperty("ActionName")]
+        [Newtonsoft.Json.JsonProperty("ActionName")]
         public string ActionName{ get; set; }
 
         /// <summary>
         /// 接口中文名
         /// </summary>
-        [JsonProperty("ActionNameCn")]
+        [Newtonsoft.Json.JsonProperty("ActionNameCn")]
         public string ActionNameCn{ get; set; }
 
         /// <summary>
         /// 接口描述
         /// </summary>
-        [JsonProperty("ActionDescription")]
+        [Newtonsoft.Json.JsonProperty("ActionDescription")]
         public string ActionDescription{ get; set; }
 
 

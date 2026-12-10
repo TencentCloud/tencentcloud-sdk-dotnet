@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cms.V20190321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Similar : AbstractModel
+    public class Similar : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,20 +31,20 @@ namespace TencentCloud.Cms.V20190321.Models
         /// 20007：谩骂 
         /// 24001：暴恐
         /// </summary>
-        [JsonProperty("EvilType")]
+        [Newtonsoft.Json.JsonProperty("EvilType")]
         public long? EvilType{ get; set; }
 
         /// <summary>
         /// 处置判定 0：未匹配到 1：恶意 2：白样本
         /// </summary>
-        [JsonProperty("HitFlag")]
+        [Newtonsoft.Json.JsonProperty("HitFlag")]
         public long? HitFlag{ get; set; }
 
         /// <summary>
         /// 返回的种子url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SeedUrl")]
+        [Newtonsoft.Json.JsonProperty("SeedUrl")]
         public string SeedUrl{ get; set; }
 
 

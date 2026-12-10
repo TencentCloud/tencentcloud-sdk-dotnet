@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopAITranscriptionRequest : AbstractModel
+    public class StopAITranscriptionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一标识转录任务。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

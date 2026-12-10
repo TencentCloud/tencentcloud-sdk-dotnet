@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TWeCallActiveInfo : AbstractModel
+    public class TWeCallActiveInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 小程序ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         [System.Obsolete]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// Sn信息
         /// </summary>
-        [JsonProperty("Sn")]
+        [Newtonsoft.Json.JsonProperty("Sn")]
         public string Sn{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("PkgType")]
+        [Newtonsoft.Json.JsonProperty("PkgType")]
         public long? PkgType{ get; set; }
 
 

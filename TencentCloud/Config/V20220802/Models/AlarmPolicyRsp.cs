@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmPolicyRsp : AbstractModel
+    public class AlarmPolicyRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警策略唯一标识id
         /// </summary>
-        [JsonProperty("AlarmPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AlarmPolicyId")]
         public ulong? AlarmPolicyId{ get; set; }
 
         /// <summary>
         /// 策略名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 事件类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 1：当前账号  2：多账号
         /// </summary>
-        [JsonProperty("EventScope")]
+        [Newtonsoft.Json.JsonProperty("EventScope")]
         public long?[] EventScope{ get; set; }
 
         /// <summary>
         /// 1：高风险  2：中风险 3：低风险
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long?[] RiskLevel{ get; set; }
 
         /// <summary>
         /// 通知周期，1-7数字分别代表周一至周日
         /// </summary>
-        [JsonProperty("NoticePeriod")]
+        [Newtonsoft.Json.JsonProperty("NoticePeriod")]
         public long?[] NoticePeriod{ get; set; }
 
         /// <summary>
         /// 通知时间段
         /// </summary>
-        [JsonProperty("NoticeTime")]
+        [Newtonsoft.Json.JsonProperty("NoticeTime")]
         public string NoticeTime{ get; set; }
 
         /// <summary>
         /// 通知机制
         /// </summary>
-        [JsonProperty("NotificationMechanism")]
+        [Newtonsoft.Json.JsonProperty("NotificationMechanism")]
         public string NotificationMechanism{ get; set; }
 
         /// <summary>
         /// 策略状态 1：启动  2：停止
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusGrafanaInfo : AbstractModel
+    public class PrometheusGrafanaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 域名，只有开启外网访问才有效果
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 内网地址，或者外网地址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Tke.V20180525.Models
         /// opening = 正在开启外网访问
         /// open  = 已开启外网访问
         /// </summary>
-        [JsonProperty("Internet")]
+        [Newtonsoft.Json.JsonProperty("Internet")]
         public string Internet{ get; set; }
 
         /// <summary>
         /// grafana管理员用户名
         /// </summary>
-        [JsonProperty("AdminUser")]
+        [Newtonsoft.Json.JsonProperty("AdminUser")]
         public string AdminUser{ get; set; }
 
 

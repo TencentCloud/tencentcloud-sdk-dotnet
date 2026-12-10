@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Topic : AbstractModel
+    public class Topic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TopicId
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// Topic名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 产品Id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 消息最大生命周期
         /// </summary>
-        [JsonProperty("MsgLife")]
+        [Newtonsoft.Json.JsonProperty("MsgLife")]
         public ulong? MsgLife{ get; set; }
 
         /// <summary>
         /// 消息最大大小
         /// </summary>
-        [JsonProperty("MsgSize")]
+        [Newtonsoft.Json.JsonProperty("MsgSize")]
         public ulong? MsgSize{ get; set; }
 
         /// <summary>
         /// 消息最大数量
         /// </summary>
-        [JsonProperty("MsgCount")]
+        [Newtonsoft.Json.JsonProperty("MsgCount")]
         public ulong? MsgCount{ get; set; }
 
         /// <summary>
         /// 已删除
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public ulong? Deleted{ get; set; }
 
         /// <summary>
         /// Topic完整路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

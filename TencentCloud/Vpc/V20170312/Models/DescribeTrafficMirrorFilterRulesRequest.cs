@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrafficMirrorFilterRulesRequest : AbstractModel
+    public class DescribeTrafficMirrorFilterRulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像唯一ID
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 流量镜像出站、入站过滤唯一ID列表。
         /// </summary>
-        [JsonProperty("TrafficMirrorFilterRuleIds")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorFilterRuleIds")]
         public string[] TrafficMirrorFilterRuleIds{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// <li>description - String - （过滤条件）描述。 </li>
         /// <li>direction - String - （过滤条件）方向, 支持类型：INGRESS， EGRESS。</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 偏移量。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 请求对象个数。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

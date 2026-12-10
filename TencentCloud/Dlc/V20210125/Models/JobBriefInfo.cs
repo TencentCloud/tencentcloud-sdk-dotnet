@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobBriefInfo : AbstractModel
+    public class JobBriefInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业唯一标识.</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>作业名称.</p>
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// <p>创建/提交者子账号 UIN。</p>
         /// </summary>
-        [JsonProperty("CreatorSubUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorSubUin")]
         public string CreatorSubUin{ get; set; }
 
         /// <summary>
         /// <p>作业状态.</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>引擎大类.</p>
         /// </summary>
-        [JsonProperty("MajorType")]
+        [Newtonsoft.Json.JsonProperty("MajorType")]
         public string MajorType{ get; set; }
 
         /// <summary>
         /// <p>引擎子类型.</p>
         /// </summary>
-        [JsonProperty("MinorType")]
+        [Newtonsoft.Json.JsonProperty("MinorType")]
         public string MinorType{ get; set; }
 
         /// <summary>
         /// <p>运行模式（WAREHOUSE / JOB）.</p>
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// <p>计算仓库 ID，RunMode=WAREHOUSE 时非空.</p>
         /// </summary>
-        [JsonProperty("WarehouseId")]
+        [Newtonsoft.Json.JsonProperty("WarehouseId")]
         public string WarehouseId{ get; set; }
 
         /// <summary>
         /// <p>资源分区编码.</p>
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
         /// <p>资源分区展示名（解析不到时为空）.</p>
         /// </summary>
-        [JsonProperty("PartitionName")]
+        [Newtonsoft.Json.JsonProperty("PartitionName")]
         public string PartitionName{ get; set; }
 
         /// <summary>
         /// <p>队列名称.</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>流作业 checkpoint 路径（MinorType=SPARK_STREAM 时非空）。同一流作业的多次运行必须复用同一路径，变更等于重置消费进度。</p>
         /// </summary>
-        [JsonProperty("CheckpointLocation")]
+        [Newtonsoft.Json.JsonProperty("CheckpointLocation")]
         public string CheckpointLocation{ get; set; }
 
         /// <summary>
         /// <p>创建时间（Unix 毫秒时间戳）.</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>提交时间（Unix 毫秒时间戳）.</p>
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public long? SubmitTime{ get; set; }
 
         /// <summary>
         /// <p>完成时间（Unix 毫秒时间戳）.</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public long? FinishTime{ get; set; }
 
         /// <summary>
         /// <p>运行时长（毫秒）.</p>
         /// </summary>
-        [JsonProperty("RunningTimeMs")]
+        [Newtonsoft.Json.JsonProperty("RunningTimeMs")]
         public long? RunningTimeMs{ get; set; }
 
         /// <summary>
         /// <p>计算仓库名称（列表整页批量反查填充；warehouse 模式下非空）.</p>
         /// </summary>
-        [JsonProperty("WarehouseName")]
+        [Newtonsoft.Json.JsonProperty("WarehouseName")]
         public string WarehouseName{ get; set; }
 
 

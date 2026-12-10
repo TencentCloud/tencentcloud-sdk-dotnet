@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApolloEnvParam : AbstractModel
+    public class ApolloEnvParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -36,37 +34,37 @@ namespace TencentCloud.Tse.V20201207.Models
         /// -2C4G
         /// 兼容原spec-xxxxxx形式的规格ID
         /// </summary>
-        [JsonProperty("EngineResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("EngineResourceSpec")]
         public string EngineResourceSpec{ get; set; }
 
         /// <summary>
         /// 环境内引擎的节点数量
         /// </summary>
-        [JsonProperty("EngineNodeNum")]
+        [Newtonsoft.Json.JsonProperty("EngineNodeNum")]
         public long? EngineNodeNum{ get; set; }
 
         /// <summary>
         /// 配置存储空间大小，以GB为单位
         /// </summary>
-        [JsonProperty("StorageCapacity")]
+        [Newtonsoft.Json.JsonProperty("StorageCapacity")]
         public long? StorageCapacity{ get; set; }
 
         /// <summary>
         /// VPC ID。在 VPC 的子网内分配一个 IP 作为 ConfigServer 的访问地址
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网 ID。在 VPC 的子网内分配一个 IP 作为 ConfigServer 的访问地址
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 环境描述
         /// </summary>
-        [JsonProperty("EnvDesc")]
+        [Newtonsoft.Json.JsonProperty("EnvDesc")]
         public string EnvDesc{ get; set; }
 
 

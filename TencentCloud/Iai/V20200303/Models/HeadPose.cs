@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HeadPose : AbstractModel
+    public class HeadPose : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 上下偏移[-30,30]。
         /// </summary>
-        [JsonProperty("Pitch")]
+        [Newtonsoft.Json.JsonProperty("Pitch")]
         public long? Pitch{ get; set; }
 
         /// <summary>
         /// 左右偏移[-30,30]。
         /// </summary>
-        [JsonProperty("Yaw")]
+        [Newtonsoft.Json.JsonProperty("Yaw")]
         public long? Yaw{ get; set; }
 
         /// <summary>
         /// 平面旋转[-180,180]。
         /// </summary>
-        [JsonProperty("Roll")]
+        [Newtonsoft.Json.JsonProperty("Roll")]
         public long? Roll{ get; set; }
 
 

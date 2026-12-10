@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Evt.V20250217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRoleUserRequest : AbstractModel
+    public class CreateRoleUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>自定义角色体系的ID</p><p>角色体系ID</p>
         /// </summary>
-        [JsonProperty("RoleSystemId")]
+        [Newtonsoft.Json.JsonProperty("RoleSystemId")]
         public long? RoleSystemId{ get; set; }
 
         /// <summary>
         /// <p>要添加的自定义用户ID，建议与腾讯云-子用户的用户名称保持一致</p><p>人员ID</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>自定义用户的名称</p><p>人员名称</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>是否启用当前用户</p>枚举值：<ul><li> 1： 启用</li><li> 2： 禁用</li></ul><p>是否启用</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public ulong? Enabled{ get; set; }
 
         /// <summary>
         /// <p>自定义用户的手机号</p><p>手机号</p>
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// <p>自定义用户的身份属性列表</p><p>属性列表</p>
         /// </summary>
-        [JsonProperty("Attributes")]
+        [Newtonsoft.Json.JsonProperty("Attributes")]
         public UserAttribute[] Attributes{ get; set; }
 
         /// <summary>
         /// <p>自定义用户与腾讯云-子用户关联，如果不传默认按照子用户名称进行匹配</p>
         /// </summary>
-        [JsonProperty("TencentUin")]
+        [Newtonsoft.Json.JsonProperty("TencentUin")]
         public ulong? TencentUin{ get; set; }
 
 

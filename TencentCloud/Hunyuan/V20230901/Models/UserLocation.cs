@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserLocation : AbstractModel
+    public class UserLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表示位置类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 用户近似位置的详细信息
         /// </summary>
-        [JsonProperty("Approximate")]
+        [Newtonsoft.Json.JsonProperty("Approximate")]
         public Approximate Approximate{ get; set; }
 
 

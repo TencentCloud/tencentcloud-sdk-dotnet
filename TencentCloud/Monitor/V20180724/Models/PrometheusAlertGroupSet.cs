@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusAlertGroupSet : AbstractModel
+    public class PrometheusAlertGroupSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警分组ID，满足正则表达式<code>alert-[a-z0-9]{8}</code></p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>告警分组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>腾讯云可观测平台告警模板ID ，返回告警模板转换后的notice ID。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AMPReceivers")]
+        [Newtonsoft.Json.JsonProperty("AMPReceivers")]
         public string[] AMPReceivers{ get; set; }
 
         /// <summary>
         /// <p>自定义告警模板</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomReceiver")]
+        [Newtonsoft.Json.JsonProperty("CustomReceiver")]
         public PrometheusAlertCustomReceiver CustomReceiver{ get; set; }
 
         /// <summary>
         /// <p>告警通知间隔</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RepeatInterval")]
+        [Newtonsoft.Json.JsonProperty("RepeatInterval")]
         public string RepeatInterval{ get; set; }
 
         /// <summary>
         /// <p>若告警分组通过模板创建，则返回模板ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>分组内告警规则详情</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public PrometheusAlertGroupRuleSet[] Rules{ get; set; }
 
         /// <summary>
         /// <p>分组创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>分组更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>最后修改人子账号uin</p>
         /// </summary>
-        [JsonProperty("LastModifySubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("LastModifySubAccountUin")]
         public string LastModifySubAccountUin{ get; set; }
 
 

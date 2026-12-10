@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRoute : AbstractModel
+    public class CcnRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>路由策略ID</p>
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public string RouteId{ get; set; }
 
         /// <summary>
         /// <p>目的端</p>
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// <p>下一跳类型（关联实例类型），所有类型：VPC、DIRECTCONNECT</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>下一跳（关联实例）</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>下一跳名称（关联实例名称）</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>下一跳所属地域（关联实例所属地域）</p>
         /// </summary>
-        [JsonProperty("InstanceRegion")]
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
         public string InstanceRegion{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>路由是否启用</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>关联实例所属UIN（根账号）</p>
         /// </summary>
-        [JsonProperty("InstanceUin")]
+        [Newtonsoft.Json.JsonProperty("InstanceUin")]
         public string InstanceUin{ get; set; }
 
         /// <summary>
         /// <p>路由的扩展状态</p>
         /// </summary>
-        [JsonProperty("ExtraState")]
+        [Newtonsoft.Json.JsonProperty("ExtraState")]
         public string ExtraState{ get; set; }
 
         /// <summary>
         /// <p>是否动态路由</p>
         /// </summary>
-        [JsonProperty("IsBgp")]
+        [Newtonsoft.Json.JsonProperty("IsBgp")]
         public bool? IsBgp{ get; set; }
 
         /// <summary>
         /// <p>路由优先级</p>
         /// </summary>
-        [JsonProperty("RoutePriority")]
+        [Newtonsoft.Json.JsonProperty("RoutePriority")]
         public ulong? RoutePriority{ get; set; }
 
         /// <summary>
         /// <p>下一跳扩展名称（关联实例的扩展名称）</p>
         /// </summary>
-        [JsonProperty("InstanceExtraName")]
+        [Newtonsoft.Json.JsonProperty("InstanceExtraName")]
         public string InstanceExtraName{ get; set; }
 
         /// <summary>
         /// <p>实例类型</p>
         /// </summary>
-        [JsonProperty("AliasType")]
+        [Newtonsoft.Json.JsonProperty("AliasType")]
         public string AliasType{ get; set; }
 
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("AliasInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AliasInstanceId")]
         public string AliasInstanceId{ get; set; }
 
         /// <summary>
         /// <p>路由表ID</p>
         /// </summary>
-        [JsonProperty("RouteTableId")]
+        [Newtonsoft.Json.JsonProperty("RouteTableId")]
         public string RouteTableId{ get; set; }
 
         /// <summary>
         /// <p>AS-PATH</p>
         /// </summary>
-        [JsonProperty("AsPath")]
+        [Newtonsoft.Json.JsonProperty("AsPath")]
         public string AsPath{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTWeTalkAgentRequest : AbstractModel
+    public class CreateTWeTalkAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>语音识别配置</p>
         /// </summary>
-        [JsonProperty("STTConfig")]
+        [Newtonsoft.Json.JsonProperty("STTConfig")]
         public TalkSTTConfig STTConfig{ get; set; }
 
         /// <summary>
         /// <p>大模型配置</p>
         /// </summary>
-        [JsonProperty("LLMConfig")]
+        [Newtonsoft.Json.JsonProperty("LLMConfig")]
         public TalkLLMConfig LLMConfig{ get; set; }
 
         /// <summary>
         /// <p>语音合成配置</p>
         /// </summary>
-        [JsonProperty("TTSConfig")]
+        [Newtonsoft.Json.JsonProperty("TTSConfig")]
         public TalkTTSConfig TTSConfig{ get; set; }
 
         /// <summary>
         /// <p>智能体名称；为空时使用默认智能体名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>智能体描述，最长1024字符</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>对话行为配置</p>
         /// </summary>
-        [JsonProperty("ConversationConfig")]
+        [Newtonsoft.Json.JsonProperty("ConversationConfig")]
         public TalkConversationConfig ConversationConfig{ get; set; }
 
         /// <summary>
         /// <p>长期记忆配置</p>
         /// </summary>
-        [JsonProperty("MemoryConfig")]
+        [Newtonsoft.Json.JsonProperty("MemoryConfig")]
         public TalkMemoryConfig MemoryConfig{ get; set; }
 
         /// <summary>
         /// <p>IoT工具配置列表</p>
         /// </summary>
-        [JsonProperty("IOTTools")]
+        [Newtonsoft.Json.JsonProperty("IOTTools")]
         public TalkIOTTool[] IOTTools{ get; set; }
 
         /// <summary>
         /// <p>Webhook工具配置列表</p>
         /// </summary>
-        [JsonProperty("WebhookTools")]
+        [Newtonsoft.Json.JsonProperty("WebhookTools")]
         public TalkWebhookTool[] WebhookTools{ get; set; }
 
         /// <summary>
         /// <p>元信息扩展JSON对象字符串</p>
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public string Metadata{ get; set; }
 
         /// <summary>
         /// <p>回调配置</p>
         /// </summary>
-        [JsonProperty("EventCallbackConfig")]
+        [Newtonsoft.Json.JsonProperty("EventCallbackConfig")]
         public TalkEventCallbackConfig EventCallbackConfig{ get; set; }
 
 

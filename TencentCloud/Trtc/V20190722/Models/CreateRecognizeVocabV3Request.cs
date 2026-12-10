@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRecognizeVocabV3Request : AbstractModel
+    public class CreateRecognizeVocabV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>词表名称（同 SdkAppId 下唯一）</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>客户维度唯一标识</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>热词+权重数组</p>
         /// </summary>
-        [JsonProperty("WordWeights")]
+        [Newtonsoft.Json.JsonProperty("WordWeights")]
         public HotWord[] WordWeights{ get; set; }
 
         /// <summary>
         /// <p>文本形式热词</p>
         /// </summary>
-        [JsonProperty("WordWeightStr")]
+        [Newtonsoft.Json.JsonProperty("WordWeightStr")]
         public string WordWeightStr{ get; set; }
 
 

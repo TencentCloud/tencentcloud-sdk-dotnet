@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Drm.V20181115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FairPlayPemDigestInfo : AbstractModel
+    public class FairPlayPemDigestInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// fairplay 私钥pem id。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FairPlayPemId")]
+        [Newtonsoft.Json.JsonProperty("FairPlayPemId")]
         public ulong? FairPlayPemId{ get; set; }
 
         /// <summary>
         /// 私钥的优先级。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
         /// <summary>
         /// 私钥的md5 信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Md5Pem")]
+        [Newtonsoft.Json.JsonProperty("Md5Pem")]
         public string Md5Pem{ get; set; }
 
         /// <summary>
         /// ASK的md5信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Md5Ask")]
+        [Newtonsoft.Json.JsonProperty("Md5Ask")]
         public string Md5Ask{ get; set; }
 
         /// <summary>
         /// 私钥解密密钥的md5值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Md5PemDecryptKey")]
+        [Newtonsoft.Json.JsonProperty("Md5PemDecryptKey")]
         public string Md5PemDecryptKey{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainCertBindingsResponse : AbstractModel
+    public class DescribeLiveDomainCertBindingsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 有绑定证书的域名信息数组。
         /// </summary>
-        [JsonProperty("LiveDomainCertBindings")]
+        [Newtonsoft.Json.JsonProperty("LiveDomainCertBindings")]
         public LiveDomainCertBindings[] LiveDomainCertBindings{ get; set; }
 
         /// <summary>
         /// 总的记录行数，便于分页。
         /// </summary>
-        [JsonProperty("TotalNum")]
+        [Newtonsoft.Json.JsonProperty("TotalNum")]
         public long? TotalNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

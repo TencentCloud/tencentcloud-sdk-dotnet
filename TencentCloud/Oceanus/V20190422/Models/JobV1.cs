@@ -17,379 +17,440 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobV1 : AbstractModel
+    public class JobV1 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>可用区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>用户AppId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>用户UIN</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// <p>创建者UIN</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatorUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorUin")]
         public string CreatorUin{ get; set; }
 
         /// <summary>
         /// <p>作业名字</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>作业类型，1：sql作业，2：Jar作业</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobType")]
+        [Newtonsoft.Json.JsonProperty("JobType")]
         public long? JobType{ get; set; }
 
         /// <summary>
         /// <p>作业状态，1：未初始化，2：未发布，3：操作中，4：运行中，5：停止，6：暂停，-1：故障</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>作业创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>作业启动时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>作业停止时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StopTime")]
+        [Newtonsoft.Json.JsonProperty("StopTime")]
         public string StopTime{ get; set; }
 
         /// <summary>
         /// <p>作业更新时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>作业累计运行时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalRunMillis")]
+        [Newtonsoft.Json.JsonProperty("TotalRunMillis")]
         public long? TotalRunMillis{ get; set; }
 
         /// <summary>
         /// <p>备注信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>操作错误提示信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastOpResult")]
+        [Newtonsoft.Json.JsonProperty("LastOpResult")]
         public string LastOpResult{ get; set; }
 
         /// <summary>
         /// <p>集群名字</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>最新配置版本号，包括已经删除的版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatestJobConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestJobConfigVersion")]
         public long? LatestJobConfigVersion{ get; set; }
 
         /// <summary>
         /// <p>最新的版本号，不包括已经删除的版本号</p>
         /// </summary>
-        [JsonProperty("LatestValidJobConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestValidJobConfigVersion")]
         public long? LatestValidJobConfigVersion{ get; set; }
 
         /// <summary>
         /// <p>已发布的配置版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishedJobConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("PublishedJobConfigVersion")]
         public long? PublishedJobConfigVersion{ get; set; }
 
         /// <summary>
         /// <p>运行的CU数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningCuNum")]
+        [Newtonsoft.Json.JsonProperty("RunningCuNum")]
         public long? RunningCuNum{ get; set; }
 
         /// <summary>
         /// <p>作业内存规格</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CuMem")]
+        [Newtonsoft.Json.JsonProperty("CuMem")]
         public long? CuMem{ get; set; }
 
         /// <summary>
         /// <p>作业状态描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// <p>运行状态时表示单次运行时间</p><p>单位：毫秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurrentRunMillis")]
+        [Newtonsoft.Json.JsonProperty("CurrentRunMillis")]
         public long? CurrentRunMillis{ get; set; }
 
         /// <summary>
         /// <p>作业所在的集群ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>作业管理WEB UI 入口</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebUIUrl")]
+        [Newtonsoft.Json.JsonProperty("WebUIUrl")]
         public string WebUIUrl{ get; set; }
 
         /// <summary>
         /// <p>作业所在集群类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerType")]
+        [Newtonsoft.Json.JsonProperty("SchedulerType")]
         public long? SchedulerType{ get; set; }
 
         /// <summary>
         /// <p>作业所在集群状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterStatus")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatus")]
         public long? ClusterStatus{ get; set; }
 
         /// <summary>
         /// <p>细粒度下的运行的CU数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningCu")]
+        [Newtonsoft.Json.JsonProperty("RunningCu")]
         public float? RunningCu{ get; set; }
 
         /// <summary>
         /// <p>作业运行的 Flink 版本</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FlinkVersion")]
+        [Newtonsoft.Json.JsonProperty("FlinkVersion")]
         public string FlinkVersion{ get; set; }
 
         /// <summary>
         /// <p>工作空间 SerialId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// <p>工作空间名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WorkSpaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceName")]
         public string WorkSpaceName{ get; set; }
 
         /// <summary>
         /// <p>作业标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>作业异常事件信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventInfo")]
+        [Newtonsoft.Json.JsonProperty("EventInfo")]
         public JobEventInfo EventInfo{ get; set; }
 
         /// <summary>
         /// <p>描述信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>0:代表没开启调优任务，1:开启智能调优，2:代表定时调优</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScalingType")]
+        [Newtonsoft.Json.JsonProperty("ScalingType")]
         public long? ScalingType{ get; set; }
 
         /// <summary>
         /// <p>使用CPU数目</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningCpu")]
+        [Newtonsoft.Json.JsonProperty("RunningCpu")]
         public float? RunningCpu{ get; set; }
 
         /// <summary>
         /// <p>使用内存数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningMem")]
+        [Newtonsoft.Json.JsonProperty("RunningMem")]
         public float? RunningMem{ get; set; }
 
         /// <summary>
         /// <p>是否开了默认告警</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OpenJobDefaultAlarm")]
+        [Newtonsoft.Json.JsonProperty("OpenJobDefaultAlarm")]
         public long? OpenJobDefaultAlarm{ get; set; }
 
         /// <summary>
         /// <p>操作中描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProgressDesc")]
+        [Newtonsoft.Json.JsonProperty("ProgressDesc")]
         public string ProgressDesc{ get; set; }
 
         /// <summary>
         /// <p>停止持续告警</p>
         /// </summary>
-        [JsonProperty("ContinueAlarm")]
+        [Newtonsoft.Json.JsonProperty("ContinueAlarm")]
         public long? ContinueAlarm{ get; set; }
 
         /// <summary>
         /// <p>作业重启次数</p>
         /// </summary>
-        [JsonProperty("RestartCount")]
+        [Newtonsoft.Json.JsonProperty("RestartCount")]
         public long? RestartCount{ get; set; }
 
         /// <summary>
         /// <p>期望是开启默认告警</p>
         /// </summary>
-        [JsonProperty("ExpectJobDefaultAlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("ExpectJobDefaultAlarmStatus")]
         public long? ExpectJobDefaultAlarmStatus{ get; set; }
 
         /// <summary>
         /// <p>jdk版本</p>
         /// </summary>
-        [JsonProperty("JdkVersion")]
+        [Newtonsoft.Json.JsonProperty("JdkVersion")]
         public string JdkVersion{ get; set; }
 
         /// <summary>
         /// <p>状态桶名字</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StateCOSBucket")]
+        [Newtonsoft.Json.JsonProperty("StateCOSBucket")]
         public string StateCOSBucket{ get; set; }
 
         /// <summary>
         /// <p>新的状态桶名字</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewStateCOSBucket")]
+        [Newtonsoft.Json.JsonProperty("NewStateCOSBucket")]
         public string NewStateCOSBucket{ get; set; }
 
         /// <summary>
         /// <p>同类型</p><p>枚举值：</p><ul><li>0： 普通桶</li><li>1： 加速桶</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StateCOSBucketType")]
+        [Newtonsoft.Json.JsonProperty("StateCOSBucketType")]
         public long? StateCOSBucketType{ get; set; }
 
         /// <summary>
         /// <p>新的桶类型</p><p>枚举值：</p><ul><li>0： 普通桶</li><li>1： 加速桶</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NewStateCOSBucketType")]
+        [Newtonsoft.Json.JsonProperty("NewStateCOSBucketType")]
         public long? NewStateCOSBucketType{ get; set; }
 
         /// <summary>
         /// <p>健康分数</p>
         /// </summary>
-        [JsonProperty("HealthScore")]
+        [Newtonsoft.Json.JsonProperty("HealthScore")]
         public long? HealthScore{ get; set; }
 
         /// <summary>
         /// <p>最新诊断时间</p><p>参数格式：RFC3339</p>
         /// </summary>
-        [JsonProperty("LastDiagnoseTime")]
+        [Newtonsoft.Json.JsonProperty("LastDiagnoseTime")]
         public string LastDiagnoseTime{ get; set; }
 
         /// <summary>
         /// <p>负责人Uin</p>
         /// </summary>
-        [JsonProperty("ManagerUin")]
+        [Newtonsoft.Json.JsonProperty("ManagerUin")]
         public string ManagerUin{ get; set; }
 
         /// <summary>
         /// <p>启动位点</p>
         /// </summary>
-        [JsonProperty("StartupPoint")]
+        [Newtonsoft.Json.JsonProperty("StartupPoint")]
         public string StartupPoint{ get; set; }
 
         /// <summary>
         /// <p>是否有事件</p>
         /// </summary>
-        [JsonProperty("IsEvent")]
+        [Newtonsoft.Json.JsonProperty("IsEvent")]
         public bool? IsEvent{ get; set; }
 
         /// <summary>
         /// <p>是否告警</p>
         /// </summary>
-        [JsonProperty("IsAlarm")]
+        [Newtonsoft.Json.JsonProperty("IsAlarm")]
         public bool? IsAlarm{ get; set; }
+
+        /// <summary>
+        /// <p>Session名称</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SessionName")]
+        public string SessionName{ get; set; }
+
+        /// <summary>
+        /// <p>Session集群SerialId</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SessionClusterSerialId")]
+        public string SessionClusterSerialId{ get; set; }
+
+        /// <summary>
+        /// <p>运行模式</p><p>枚举值：</p><ul><li>0： 流</li><li>1： 批</li><li>2： 增量</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RunningMode")]
+        public long? RunningMode{ get; set; }
+
+        /// <summary>
+        /// <p>最近运行状态数组</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RecentStatuses")]
+        public long?[] RecentStatuses{ get; set; }
+
+        /// <summary>
+        /// <p>作业实例数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("JobInstanceCount")]
+        public long? JobInstanceCount{ get; set; }
+
+        /// <summary>
+        /// <p>增量作业调度间隔(秒)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleInterval")]
+        public long? ScheduleInterval{ get; set; }
+
+        /// <summary>
+        /// <p>增量作业下次触发时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("NextRunTime")]
+        public string NextRunTime{ get; set; }
+
+        /// <summary>
+        /// <p>开启调度</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleEnabled")]
+        public long? ScheduleEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>最近运行实例</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RecentInstances")]
+        public RecentInstance[] RecentInstances{ get; set; }
+
+        /// <summary>
+        /// <p>session集群状态</p><p>枚举值：</p><ul><li>3： 运行中</li><li>1： 停止</li><li>2： 开启中</li><li>4： 开启失败</li></ul>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SessionClusterStatus")]
+        public long? SessionClusterStatus{ get; set; }
 
 
         /// <summary>
@@ -451,6 +512,16 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "StartupPoint", this.StartupPoint);
             this.SetParamSimple(map, prefix + "IsEvent", this.IsEvent);
             this.SetParamSimple(map, prefix + "IsAlarm", this.IsAlarm);
+            this.SetParamSimple(map, prefix + "SessionName", this.SessionName);
+            this.SetParamSimple(map, prefix + "SessionClusterSerialId", this.SessionClusterSerialId);
+            this.SetParamSimple(map, prefix + "RunningMode", this.RunningMode);
+            this.SetParamArraySimple(map, prefix + "RecentStatuses.", this.RecentStatuses);
+            this.SetParamSimple(map, prefix + "JobInstanceCount", this.JobInstanceCount);
+            this.SetParamSimple(map, prefix + "ScheduleInterval", this.ScheduleInterval);
+            this.SetParamSimple(map, prefix + "NextRunTime", this.NextRunTime);
+            this.SetParamSimple(map, prefix + "ScheduleEnabled", this.ScheduleEnabled);
+            this.SetParamArrayObj(map, prefix + "RecentInstances.", this.RecentInstances);
+            this.SetParamSimple(map, prefix + "SessionClusterStatus", this.SessionClusterStatus);
         }
     }
 }

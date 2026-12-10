@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicRetentionTimeConfigRsp : AbstractModel
+    public class TopicRetentionTimeConfigRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 期望值，即用户配置的Topic消息保留时间(单位分钟)
         /// </summary>
-        [JsonProperty("Expect")]
+        [Newtonsoft.Json.JsonProperty("Expect")]
         public long? Expect{ get; set; }
 
         /// <summary>
         /// 当前值，即当前生效值(可能存在动态调整，单位分钟)
         /// </summary>
-        [JsonProperty("Current")]
+        [Newtonsoft.Json.JsonProperty("Current")]
         public long? Current{ get; set; }
 
         /// <summary>
         /// 最近变更时间
         /// </summary>
-        [JsonProperty("ModTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("ModTimeStamp")]
         public long? ModTimeStamp{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateShieldInstanceRequest : AbstractModel
+    public class CreateShieldInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待加固的应用信息
         /// </summary>
-        [JsonProperty("AppInfo")]
+        [Newtonsoft.Json.JsonProperty("AppInfo")]
         public AppInfo AppInfo{ get; set; }
 
         /// <summary>
         /// 加固服务信息
         /// </summary>
-        [JsonProperty("ServiceInfo")]
+        [Newtonsoft.Json.JsonProperty("ServiceInfo")]
         public ServiceInfo ServiceInfo{ get; set; }
 
 

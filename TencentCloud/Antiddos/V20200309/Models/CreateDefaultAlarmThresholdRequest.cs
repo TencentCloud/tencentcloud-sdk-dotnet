@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDefaultAlarmThresholdRequest : AbstractModel
+    public class CreateDefaultAlarmThresholdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 默认告警阈值配置
         /// </summary>
-        [JsonProperty("DefaultAlarmConfig")]
+        [Newtonsoft.Json.JsonProperty("DefaultAlarmConfig")]
         public DefaultAlarmThreshold DefaultAlarmConfig{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// bgpip(表示高防IP产品)
         /// ]
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
 

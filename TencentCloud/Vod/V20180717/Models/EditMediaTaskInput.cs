@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EditMediaTaskInput : AbstractModel
+    public class EditMediaTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入视频的来源类型，可以取的值为 File，Stream 两种。
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// 输入的视频文件信息，当 InputType 为 File 时，该字段有值。
         /// </summary>
-        [JsonProperty("FileInfoSet")]
+        [Newtonsoft.Json.JsonProperty("FileInfoSet")]
         public EditMediaFileInfo[] FileInfoSet{ get; set; }
 
         /// <summary>
         /// 输入的流信息，当 InputType 为 Stream 时，该字段有值。
         /// </summary>
-        [JsonProperty("StreamInfoSet")]
+        [Newtonsoft.Json.JsonProperty("StreamInfoSet")]
         public EditMediaStreamInfo[] StreamInfoSet{ get; set; }
 
 

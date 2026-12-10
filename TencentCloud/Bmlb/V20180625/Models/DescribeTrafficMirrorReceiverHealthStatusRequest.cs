@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrafficMirrorReceiverHealthStatusRequest : AbstractModel
+    public class DescribeTrafficMirrorReceiverHealthStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询所在的流量镜像ID。
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 流量镜像接收机实例ID和端口数组。
         /// </summary>
-        [JsonProperty("ReceiverSet")]
+        [Newtonsoft.Json.JsonProperty("ReceiverSet")]
         public DescribeTrafficMirrorReceiver[] ReceiverSet{ get; set; }
 
 

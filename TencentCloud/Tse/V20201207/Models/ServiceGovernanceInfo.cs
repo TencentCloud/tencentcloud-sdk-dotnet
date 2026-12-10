@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceGovernanceInfo : AbstractModel
+    public class ServiceGovernanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>引擎所在的地域</p>
         /// </summary>
-        [JsonProperty("EngineRegion")]
+        [Newtonsoft.Json.JsonProperty("EngineRegion")]
         public string EngineRegion{ get; set; }
 
         /// <summary>
         /// <p>服务治理引擎绑定的kubernetes集群信息</p>
         /// </summary>
-        [JsonProperty("BoundK8SInfos")]
+        [Newtonsoft.Json.JsonProperty("BoundK8SInfos")]
         public BoundK8SInfo[] BoundK8SInfos{ get; set; }
 
         /// <summary>
         /// <p>服务治理引擎绑定的网络信息</p>
         /// </summary>
-        [JsonProperty("VpcInfos")]
+        [Newtonsoft.Json.JsonProperty("VpcInfos")]
         public VpcInfo[] VpcInfos{ get; set; }
 
         /// <summary>
         /// <p>当前实例鉴权是否开启</p>
         /// </summary>
-        [JsonProperty("AuthOpen")]
+        [Newtonsoft.Json.JsonProperty("AuthOpen")]
         public bool? AuthOpen{ get; set; }
 
         /// <summary>
         /// <p>该实例支持的功能，鉴权就是 Auth</p>
         /// </summary>
-        [JsonProperty("Features")]
+        [Newtonsoft.Json.JsonProperty("Features")]
         public string[] Features{ get; set; }
 
         /// <summary>
         /// <p>主账户名默认为 polaris，该值为主账户的默认密码</p>
         /// </summary>
-        [JsonProperty("MainPassword")]
+        [Newtonsoft.Json.JsonProperty("MainPassword")]
         public string MainPassword{ get; set; }
 
         /// <summary>
         /// <p>服务治理pushgateway引擎绑定的网络信息</p>
         /// </summary>
-        [JsonProperty("PgwVpcInfos")]
+        [Newtonsoft.Json.JsonProperty("PgwVpcInfos")]
         public VpcInfo[] PgwVpcInfos{ get; set; }
 
         /// <summary>
         /// <p>服务治理限流server引擎绑定的网络信息</p>
         /// </summary>
-        [JsonProperty("LimiterVpcInfos")]
+        [Newtonsoft.Json.JsonProperty("LimiterVpcInfos")]
         public VpcInfo[] LimiterVpcInfos{ get; set; }
 
         /// <summary>
         /// <p>引擎关联CLS日志主题信息</p>
         /// </summary>
-        [JsonProperty("CLSTopics")]
+        [Newtonsoft.Json.JsonProperty("CLSTopics")]
         public PolarisCLSTopicInfo[] CLSTopics{ get; set; }
 
         /// <summary>
         /// <p>子用户密码</p>
         /// </summary>
-        [JsonProperty("SubPassword")]
+        [Newtonsoft.Json.JsonProperty("SubPassword")]
         public string SubPassword{ get; set; }
 
         /// <summary>
         /// <p>是否允许变更</p>
         /// </summary>
-        [JsonProperty("DisableMutation")]
+        [Newtonsoft.Json.JsonProperty("DisableMutation")]
         public bool? DisableMutation{ get; set; }
 
         /// <summary>
         /// <p>是否开启限流</p>
         /// </summary>
-        [JsonProperty("MaxCapacityLimitEnabled")]
+        [Newtonsoft.Json.JsonProperty("MaxCapacityLimitEnabled")]
         public bool? MaxCapacityLimitEnabled{ get; set; }
 
 

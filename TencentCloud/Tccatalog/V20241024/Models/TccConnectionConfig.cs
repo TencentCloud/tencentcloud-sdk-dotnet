@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tccatalog.V20241024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TccConnectionConfig : AbstractModel
+    public class TccConnectionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Tcc数据目录连接配置
         /// </summary>
-        [JsonProperty("TccHive")]
+        [Newtonsoft.Json.JsonProperty("TccHive")]
         public TccConnection TccHive{ get; set; }
 
 

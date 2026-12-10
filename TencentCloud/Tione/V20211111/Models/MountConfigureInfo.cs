@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MountConfigureInfo : AbstractModel
+    public class MountConfigureInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据源的相对路径，支持&lt;@subaccount&gt;这样的占位符</p>
         /// </summary>
-        [JsonProperty("WorkDir")]
+        [Newtonsoft.Json.JsonProperty("WorkDir")]
         public string WorkDir{ get; set; }
 
 

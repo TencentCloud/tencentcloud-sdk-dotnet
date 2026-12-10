@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRiskEventsStatusRequest : AbstractModel
+    public class ModifyRiskEventsStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作-0:标记已处理,1:忽略,2:删除记录,3:木马隔离,4:木马恢复隔离,5:木马信任,6:木马取消信任,7:查杀异常进程,8:加入白名单
         /// </summary>
-        [JsonProperty("Operate")]
+        [Newtonsoft.Json.JsonProperty("Operate")]
         public ulong? Operate{ get; set; }
 
         /// <summary>
         /// 操作事件类型，文件查杀：MALWARE，异常登录：HOST_LOGIN，密码破解：BRUTE_ATTACK，恶意请求：MALICIOUS_REQUEST，高危命令：BASH_EVENT，本地提权：PRIVILEGE_EVENT，反弹shell：REVERSE_SHELL. 异常进程:PROCESS
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// 需要修改的事件id 数组，支持批量
         /// </summary>
-        [JsonProperty("Ids")]
+        [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }
 
         /// <summary>
         /// 是否更新全部，即是否对所有的事件进行操作，当ids 不为空时，此参数无效
         /// </summary>
-        [JsonProperty("UpdateAll")]
+        [Newtonsoft.Json.JsonProperty("UpdateAll")]
         public bool? UpdateAll{ get; set; }
 
         /// <summary>
         /// 排除的事件id,当操作全部事件时，需要排除这次id
         /// </summary>
-        [JsonProperty("ExcludeId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeId")]
         public ulong?[] ExcludeId{ get; set; }
 
         /// <summary>
         /// 当Operate 是木马隔离时，表示是否要杀进程，其他操作无效
         /// </summary>
-        [JsonProperty("KillProcess")]
+        [Newtonsoft.Json.JsonProperty("KillProcess")]
         public bool? KillProcess{ get; set; }
 
         /// <summary>
         /// 当RiskType 为异地登录且ids为空时，可以修改所有来源ip的事件的状态
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string[] Ip{ get; set; }
 
         /// <summary>
@@ -83,14 +81,14 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>EndTime - String - 是否必填：否 - 进程启动时间-结束</li>
         /// <li>Status - String - 是否必填：否 - 状态筛选 0待处理；1查杀中;2已查杀3已退出;4已信任</li>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
         /// <summary>
         /// 当Operate 是木马隔离时
         /// <li> 本操作会修复被篡改的系统命令，计划任务等系统文件，操作中请确保yum/apt 可用。</li>
         /// </summary>
-        [JsonProperty("DoClean")]
+        [Newtonsoft.Json.JsonProperty("DoClean")]
         public bool? DoClean{ get; set; }
 
 

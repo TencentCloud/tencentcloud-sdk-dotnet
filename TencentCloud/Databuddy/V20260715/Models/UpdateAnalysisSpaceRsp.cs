@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAnalysisSpaceRsp : AbstractModel
+    public class UpdateAnalysisSpaceRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已更新的分析空间唯一标识，与请求中的 AnalysisSpaceId 一致。
         /// </summary>
-        [JsonProperty("AnalysisSpaceId")]
+        [Newtonsoft.Json.JsonProperty("AnalysisSpaceId")]
         public string AnalysisSpaceId{ get; set; }
 
 

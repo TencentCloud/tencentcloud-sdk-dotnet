@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProcessImageTemplateRequest : AbstractModel
+    public class CreateProcessImageTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片处理模板。
         /// </summary>
-        [JsonProperty("ProcessImageTemplate")]
+        [Newtonsoft.Json.JsonProperty("ProcessImageTemplate")]
         public ImageTaskInput ProcessImageTemplate{ get; set; }
 
         /// <summary>
         /// 图片处理模板名称，长度限制：64个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 图片处理模板描述信息，长度限制：256个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 图片处理模板拓展参数。
         /// </summary>
-        [JsonProperty("StdExtInfo")]
+        [Newtonsoft.Json.JsonProperty("StdExtInfo")]
         public string StdExtInfo{ get; set; }
 
 

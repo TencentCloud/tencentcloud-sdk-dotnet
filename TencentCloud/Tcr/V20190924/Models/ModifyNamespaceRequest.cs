@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNamespaceRequest : AbstractModel
+    public class ModifyNamespaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例Id</p>
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// <p>命名空间名称</p>
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// <p>访问级别，True为公开，False为私有</p>
         /// </summary>
-        [JsonProperty("IsPublic")]
+        [Newtonsoft.Json.JsonProperty("IsPublic")]
         public bool? IsPublic{ get; set; }
 
         /// <summary>
         /// <p>扫描级别，True为自动，False为手动</p>
         /// </summary>
-        [JsonProperty("IsAutoScan")]
+        [Newtonsoft.Json.JsonProperty("IsAutoScan")]
         public bool? IsAutoScan{ get; set; }
 
         /// <summary>
         /// <p>阻断开关，True为开放，False为关闭</p>
         /// </summary>
-        [JsonProperty("IsPreventVUL")]
+        [Newtonsoft.Json.JsonProperty("IsPreventVUL")]
         public bool? IsPreventVUL{ get; set; }
 
         /// <summary>
         /// <p>阻断漏洞等级，目前仅支持 low、medium、high</p>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public string Severity{ get; set; }
 
         /// <summary>
         /// <p>漏洞白名单列表</p>
         /// </summary>
-        [JsonProperty("CVEWhitelistItems")]
+        [Newtonsoft.Json.JsonProperty("CVEWhitelistItems")]
         public CVEWhitelistItem[] CVEWhitelistItems{ get; set; }
 
         /// <summary>
         /// <p>tag列表</p>
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification TagSpecification{ get; set; }
 
 

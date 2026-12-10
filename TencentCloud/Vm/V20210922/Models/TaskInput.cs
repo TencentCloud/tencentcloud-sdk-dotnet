@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskInput : AbstractModel
+    public class TaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据ID</p>
         /// </summary>
-        [JsonProperty("DataId")]
+        [Newtonsoft.Json.JsonProperty("DataId")]
         public string DataId{ get; set; }
 
         /// <summary>
         /// <p>任务名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>任务输入</p>
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public StorageInfo Input{ get; set; }
 
         /// <summary>
         /// <p>视频解码参数</p>
         /// </summary>
-        [JsonProperty("DecodeParams")]
+        [Newtonsoft.Json.JsonProperty("DecodeParams")]
         public DecodeParams DecodeParams{ get; set; }
 
 

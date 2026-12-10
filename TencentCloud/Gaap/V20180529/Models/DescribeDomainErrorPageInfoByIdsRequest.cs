@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDomainErrorPageInfoByIdsRequest : AbstractModel
+    public class DescribeDomainErrorPageInfoByIdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定制错误ID列表，最多支持10个
         /// </summary>
-        [JsonProperty("ErrorPageIds")]
+        [Newtonsoft.Json.JsonProperty("ErrorPageIds")]
         public string[] ErrorPageIds{ get; set; }
 
 

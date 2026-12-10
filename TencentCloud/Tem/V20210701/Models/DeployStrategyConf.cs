@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployStrategyConf : AbstractModel
+    public class DeployStrategyConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总分批数
         /// </summary>
-        [JsonProperty("TotalBatchCount")]
+        [Newtonsoft.Json.JsonProperty("TotalBatchCount")]
         public long? TotalBatchCount{ get; set; }
 
         /// <summary>
         /// beta分批实例数
         /// </summary>
-        [JsonProperty("BetaBatchNum")]
+        [Newtonsoft.Json.JsonProperty("BetaBatchNum")]
         public long? BetaBatchNum{ get; set; }
 
         /// <summary>
         /// 分批策略：0-全自动，1-全手动，2-beta分批，beta批一定是手动的，3-首次发布
         /// </summary>
-        [JsonProperty("DeployStrategyType")]
+        [Newtonsoft.Json.JsonProperty("DeployStrategyType")]
         public long? DeployStrategyType{ get; set; }
 
         /// <summary>
         /// 每批暂停间隔
         /// </summary>
-        [JsonProperty("BatchInterval")]
+        [Newtonsoft.Json.JsonProperty("BatchInterval")]
         public long? BatchInterval{ get; set; }
 
         /// <summary>
         /// 最小可用实例数
         /// </summary>
-        [JsonProperty("MinAvailable")]
+        [Newtonsoft.Json.JsonProperty("MinAvailable")]
         public long? MinAvailable{ get; set; }
 
         /// <summary>
         /// 是否强制发布
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
 

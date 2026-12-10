@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterPasswordComplexityResponse : AbstractModel
+    public class DescribeClusterPasswordComplexityResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据字典参数
         /// </summary>
-        [JsonProperty("ValidatePasswordDictionary")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordDictionary")]
         public ParamInfo ValidatePasswordDictionary{ get; set; }
 
         /// <summary>
         /// 密码长度
         /// </summary>
-        [JsonProperty("ValidatePasswordLength")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordLength")]
         public ParamInfo ValidatePasswordLength{ get; set; }
 
         /// <summary>
         /// 大小写敏感字符个数
         /// </summary>
-        [JsonProperty("ValidatePasswordMixedCaseCount")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordMixedCaseCount")]
         public ParamInfo ValidatePasswordMixedCaseCount{ get; set; }
 
         /// <summary>
         /// 数字个数
         /// </summary>
-        [JsonProperty("ValidatePasswordNumberCount")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordNumberCount")]
         public ParamInfo ValidatePasswordNumberCount{ get; set; }
 
         /// <summary>
         /// 密码等级
         /// </summary>
-        [JsonProperty("ValidatePasswordPolicy")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordPolicy")]
         public ParamInfo ValidatePasswordPolicy{ get; set; }
 
         /// <summary>
         /// 特殊字符个数
         /// </summary>
-        [JsonProperty("ValidatePasswordSpecialCharCount")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordSpecialCharCount")]
         public ParamInfo ValidatePasswordSpecialCharCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

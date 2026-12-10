@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHostRequest : AbstractModel
+    public class ModifyHostRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>编辑的域名配置信息</p>
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public HostRecord Host{ get; set; }
 
         /// <summary>
         /// <p>实例唯一ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
 

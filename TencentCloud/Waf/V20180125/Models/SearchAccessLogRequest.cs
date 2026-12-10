@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchAccessLogRequest : AbstractModel
+    public class SearchAccessLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串
+        /// <p>客户要查询的日志主题ID，每个客户都有对应的一个主题，新版本此字段填空字符串</p><p>可通过查询日志主题列表接口 DescribeTopics 获取或在控制台查看</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
-        /// 要查询的日志的起始时间，Unix时间戳，单位ms
+        /// <p>要查询的日志的起始时间，Unix时间戳，单位ms</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
-        /// 要查询的日志的结束时间，Unix时间戳，单位ms
+        /// <p>要查询的日志的结束时间，Unix时间戳，单位ms</p>
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
-        /// 查询语句，语句长度最大为4096
+        /// <p>查询语句，语句长度最大为4096</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
-        /// 单次查询返回的日志条数，最大值为100
+        /// <p>单次查询返回的日志条数，最大值为100</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// 新版本此字段失效，填空字符串，翻页使用Page
+        /// <p>新版本此字段失效，填空字符串，翻页使用Page</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
-        /// 日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc
+        /// <p>日志接口是否按时间排序返回；可选值：asc(升序)、desc(降序)，默认为 desc</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
-        /// 第几页，从0开始。新版本接口字段
+        /// <p>第几页，从0开始。新版本接口字段</p>
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

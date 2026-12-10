@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntegrationTaskResponse : AbstractModel
+    public class DescribeIntegrationTaskResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public IntegrationTaskInfo TaskInfo{ get; set; }
 
         /// <summary>
         /// <p>采集器统计信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public AgentStatus AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>任务版本信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskVersion")]
+        [Newtonsoft.Json.JsonProperty("TaskVersion")]
         public TaskVersionInstance TaskVersion{ get; set; }
 
         /// <summary>
         /// <p>历史实例信息</p>
         /// </summary>
-        [JsonProperty("TaskVersionList")]
+        [Newtonsoft.Json.JsonProperty("TaskVersionList")]
         public RealtimeTaskInstanceVO[] TaskVersionList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

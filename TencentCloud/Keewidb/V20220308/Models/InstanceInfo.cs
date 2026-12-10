@@ -17,323 +17,321 @@
 
 namespace TencentCloud.Keewidb.V20220308.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInfo : AbstractModel
+    public class InstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例名称。</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>实例 ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>用户的Appid。</p>
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public long? Appid{ get; set; }
 
         /// <summary>
         /// <p>项目 ID。</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>地域ID。<ul><li>1：广州。</li><li>4：上海。</li><li>8：北京。</li></ul></p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>可用区 ID。</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
         /// <p>VPC 网络 ID， 如：75101。该参数当前暂保留，可忽略。</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
         /// <p>实例当前状态。<ul><li>0：待初始化。</li><li>1：实例在流程中。</li><li>2：实例运行中。</li><li>-2：实例已隔离。</li><li>-3：实例待删除。</li></ul></p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>VPC 网络下子网 ID， 如：46315。该参数当前暂保留，可忽略。</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public long? SubnetId{ get; set; }
 
         /// <summary>
         /// <p>实例 VIP。</p>
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// <p>实例端口号。</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>实例创建时间。</p>
         /// </summary>
-        [JsonProperty("Createtime")]
+        [Newtonsoft.Json.JsonProperty("Createtime")]
         public string Createtime{ get; set; }
 
         /// <summary>
         /// <p>实例持久内存总容量大小，单位：MB。</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public float? Size{ get; set; }
 
         /// <summary>
         /// <p>实例类型。</p><p>枚举值：</p><ul><li>11： 存储版标准架构。</li><li>12： 存储版集群架构。</li><li>13： 极速版标准架构。</li><li>14： 极速版集群架构。</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>实例是否设置自动续费标识。<ul><li>1：设置自动续费。</li><li>0：未设置自动续费。</li></ul></p>
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>实例到期时间。</p>
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// <p>存储引擎。</p>
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// <p>产品类型。<ul><li>standalone ：标准版。</li><li>cluster ：集群版。</li></ul></p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
         /// <summary>
         /// <p>VPC 网络 ID， 如：vpc-fk33jsf4****。</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>VPC 网络下子网 ID，如：subnet-fd3j6l3****。</p>
         /// </summary>
-        [JsonProperty("UniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
         /// <p>计费模式。<ul><li>0：按量计费。</li><li>1：包年包月。</li></ul></p>
         /// </summary>
-        [JsonProperty("BillingMode")]
+        [Newtonsoft.Json.JsonProperty("BillingMode")]
         public long? BillingMode{ get; set; }
 
         /// <summary>
         /// <p>实例运行状态描述：如”实例运行中“。</p>
         /// </summary>
-        [JsonProperty("InstanceTitle")]
+        [Newtonsoft.Json.JsonProperty("InstanceTitle")]
         public string InstanceTitle{ get; set; }
 
         /// <summary>
         /// <p>计划下线时间。</p>
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// <p>流程中的实例，返回子状态。</p>
         /// </summary>
-        [JsonProperty("SubStatus")]
+        [Newtonsoft.Json.JsonProperty("SubStatus")]
         public long? SubStatus{ get; set; }
 
         /// <summary>
         /// <p>反亲和性标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>分片大小。</p>
         /// </summary>
-        [JsonProperty("RedisShardSize")]
+        [Newtonsoft.Json.JsonProperty("RedisShardSize")]
         public long? RedisShardSize{ get; set; }
 
         /// <summary>
         /// <p>分片数量。</p>
         /// </summary>
-        [JsonProperty("RedisShardNum")]
+        [Newtonsoft.Json.JsonProperty("RedisShardNum")]
         public long? RedisShardNum{ get; set; }
 
         /// <summary>
         /// <p>副本数量。</p>
         /// </summary>
-        [JsonProperty("RedisReplicasNum")]
+        [Newtonsoft.Json.JsonProperty("RedisReplicasNum")]
         public long? RedisReplicasNum{ get; set; }
 
         /// <summary>
         /// <p>计费 ID。</p>
         /// </summary>
-        [JsonProperty("PriceId")]
+        [Newtonsoft.Json.JsonProperty("PriceId")]
         public long? PriceId{ get; set; }
 
         /// <summary>
         /// <p>隔离时间。</p>
         /// </summary>
-        [JsonProperty("CloseTime")]
+        [Newtonsoft.Json.JsonProperty("CloseTime")]
         public string CloseTime{ get; set; }
 
         /// <summary>
         /// <p>从节点读取权重。</p>
         /// </summary>
-        [JsonProperty("SlaveReadWeight")]
+        [Newtonsoft.Json.JsonProperty("SlaveReadWeight")]
         public long? SlaveReadWeight{ get; set; }
 
         /// <summary>
         /// <p>实例关联的标签信息。</p>
         /// </summary>
-        [JsonProperty("InstanceTags")]
+        [Newtonsoft.Json.JsonProperty("InstanceTags")]
         public InstanceTagInfo[] InstanceTags{ get; set; }
 
         /// <summary>
         /// <p>项目名称。</p>
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>是否为免密实例；<ul><li>true：免密实例。</li><li>false：非免密实例。</li></ul></p>
         /// </summary>
-        [JsonProperty("NoAuth")]
+        [Newtonsoft.Json.JsonProperty("NoAuth")]
         public bool? NoAuth{ get; set; }
 
         /// <summary>
         /// <p>客户端连接数。</p>
         /// </summary>
-        [JsonProperty("ClientLimit")]
+        [Newtonsoft.Json.JsonProperty("ClientLimit")]
         public long? ClientLimit{ get; set; }
 
         /// <summary>
         /// <p>DTS状态（内部参数，用户可忽略）。</p>
         /// </summary>
-        [JsonProperty("DtsStatus")]
+        [Newtonsoft.Json.JsonProperty("DtsStatus")]
         public long? DtsStatus{ get; set; }
 
         /// <summary>
         /// <p>分片带宽上限，单位 MB。</p>
         /// </summary>
-        [JsonProperty("NetLimit")]
+        [Newtonsoft.Json.JsonProperty("NetLimit")]
         public long? NetLimit{ get; set; }
 
         /// <summary>
         /// <p>免密实例标识（内部参数，用户可忽略）。</p>
         /// </summary>
-        [JsonProperty("PasswordFree")]
+        [Newtonsoft.Json.JsonProperty("PasswordFree")]
         public long? PasswordFree{ get; set; }
 
         /// <summary>
         /// <p>实例只读标识（内部参数，用户可忽略）。</p>
         /// </summary>
-        [JsonProperty("ReadOnly")]
+        [Newtonsoft.Json.JsonProperty("ReadOnly")]
         public long? ReadOnly{ get; set; }
 
         /// <summary>
         /// <p>内部参数，用户可忽略。</p>
         /// </summary>
-        [JsonProperty("Vip6")]
+        [Newtonsoft.Json.JsonProperty("Vip6")]
         public string Vip6{ get; set; }
 
         /// <summary>
         /// <p>内部参数，用户可忽略。</p>
         /// </summary>
-        [JsonProperty("RemainBandwidthDuration")]
+        [Newtonsoft.Json.JsonProperty("RemainBandwidthDuration")]
         public string RemainBandwidthDuration{ get; set; }
 
         /// <summary>
         /// <p>实例的磁盘容量大小。</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>监控版本。<ul><li>1m：分钟粒度监控。</li><li>5s：5秒粒度监控。</li></ul></p>
         /// </summary>
-        [JsonProperty("MonitorVersion")]
+        [Newtonsoft.Json.JsonProperty("MonitorVersion")]
         public string MonitorVersion{ get; set; }
 
         /// <summary>
         /// <p>客户端最大连接数可设置的最小值。</p>
         /// </summary>
-        [JsonProperty("ClientLimitMin")]
+        [Newtonsoft.Json.JsonProperty("ClientLimitMin")]
         public long? ClientLimitMin{ get; set; }
 
         /// <summary>
         /// <p>客户端最大连接数可设置的最大值。</p>
         /// </summary>
-        [JsonProperty("ClientLimitMax")]
+        [Newtonsoft.Json.JsonProperty("ClientLimitMax")]
         public long? ClientLimitMax{ get; set; }
 
         /// <summary>
         /// <p>实例的节点详细信息。</p>
         /// </summary>
-        [JsonProperty("NodeSet")]
+        [Newtonsoft.Json.JsonProperty("NodeSet")]
         public NodeInfo[] NodeSet{ get; set; }
 
         /// <summary>
         /// <p>实例所在的地域信息，比如ap-guangzhou。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>实例内存容量，单位：GB。KeeWiDB 内存容量</p>
         /// </summary>
-        [JsonProperty("MachineMemory")]
+        [Newtonsoft.Json.JsonProperty("MachineMemory")]
         public long? MachineMemory{ get; set; }
 
         /// <summary>
         /// <p>单分片磁盘大小，单位：MB</p>
         /// </summary>
-        [JsonProperty("DiskShardSize")]
+        [Newtonsoft.Json.JsonProperty("DiskShardSize")]
         public long? DiskShardSize{ get; set; }
 
         /// <summary>
         /// <p>分片数量</p>
         /// </summary>
-        [JsonProperty("DiskShardNum")]
+        [Newtonsoft.Json.JsonProperty("DiskShardNum")]
         public long? DiskShardNum{ get; set; }
 
         /// <summary>
         /// <p>副本数量</p>
         /// </summary>
-        [JsonProperty("DiskReplicasNum")]
+        [Newtonsoft.Json.JsonProperty("DiskReplicasNum")]
         public long? DiskReplicasNum{ get; set; }
 
         /// <summary>
         /// <p>数据压缩开关。<ul><li>ON：开启。</li><li>OFF：关闭。</li></ul></p>
         /// </summary>
-        [JsonProperty("Compression")]
+        [Newtonsoft.Json.JsonProperty("Compression")]
         public string Compression{ get; set; }
 
 

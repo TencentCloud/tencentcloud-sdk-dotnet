@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosOption : AbstractModel
+    public class CosOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件系统本地挂载路径。</p>
         /// </summary>
-        [JsonProperty("LocalPath")]
+        [Newtonsoft.Json.JsonProperty("LocalPath")]
         public string LocalPath{ get; set; }
 
         /// <summary>
         /// <p>COS桶地址，可以在COS桶详情页查看。</p>
         /// </summary>
-        [JsonProperty("RemotePath")]
+        [Newtonsoft.Json.JsonProperty("RemotePath")]
         public string RemotePath{ get; set; }
 
         /// <summary>
         /// <p>cosfs2挂载工具支持的参数。</p>
         /// </summary>
-        [JsonProperty("MountParamsOption")]
+        [Newtonsoft.Json.JsonProperty("MountParamsOption")]
         public string MountParamsOption{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccessCertRequest : AbstractModel
+    public class CreateAccessCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>证书描述，不超过64字符</p>
         /// </summary>
-        [JsonProperty("CertDesc")]
+        [Newtonsoft.Json.JsonProperty("CertDesc")]
         public string CertDesc{ get; set; }
 
         /// <summary>
         /// <p>凭证类型</p><p>枚举值：</p><ul><li>ssh： 通用系列文件系统凭证</li><li>gss： Turbo系列文件系统凭证</li></ul><p>默认值：ssh</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

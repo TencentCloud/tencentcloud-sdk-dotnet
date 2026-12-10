@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSourceAssetRequest : AbstractModel
+    public class DescribeSourceAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ChooseType为1，查询已经分组的资产；ChooseType不为1查询没有分组的资产
         /// </summary>
-        [JsonProperty("ChooseType")]
+        [Newtonsoft.Json.JsonProperty("ChooseType")]
         public string ChooseType{ get; set; }
 
         /// <summary>
         /// 模糊查询
         /// </summary>
-        [JsonProperty("FuzzySearch")]
+        [Newtonsoft.Json.JsonProperty("FuzzySearch")]
         public string FuzzySearch{ get; set; }
 
         /// <summary>
         /// 资产类型 1公网 2内网
         /// </summary>
-        [JsonProperty("InsType")]
+        [Newtonsoft.Json.JsonProperty("InsType")]
         public string InsType{ get; set; }
 
         /// <summary>
         /// 查询单页的最大值；eg：10；则最多返回10条结果
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询结果的偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

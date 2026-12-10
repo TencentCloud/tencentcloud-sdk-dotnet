@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProductDynamicRegisterResponse : AbstractModel
+    public class ModifyProductDynamicRegisterResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动态注册类型，0-关闭 1-预创建设备 2-自动创建设备
         /// </summary>
-        [JsonProperty("RegisterType")]
+        [Newtonsoft.Json.JsonProperty("RegisterType")]
         public ulong? RegisterType{ get; set; }
 
         /// <summary>
         /// 动态注册产品密钥
         /// </summary>
-        [JsonProperty("ProductSecret")]
+        [Newtonsoft.Json.JsonProperty("ProductSecret")]
         public string ProductSecret{ get; set; }
 
         /// <summary>
         /// 动态注册设备上限
         /// </summary>
-        [JsonProperty("RegisterLimit")]
+        [Newtonsoft.Json.JsonProperty("RegisterLimit")]
         public ulong? RegisterLimit{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,158 +17,156 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskVersionDsDTO : AbstractModel
+    public class TaskVersionDsDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// 任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 版本号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionNum")]
+        [Newtonsoft.Json.JsonProperty("VersionNum")]
         public string VersionNum{ get; set; }
 
         /// <summary>
         /// 版本备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VersionRemark")]
+        [Newtonsoft.Json.JsonProperty("VersionRemark")]
         public string VersionRemark{ get; set; }
 
         /// <summary>
         /// 版本创建人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 版本创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 版本更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 最新调度计划变更时间 生产态存储
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastSchedulerCommitTime")]
+        [Newtonsoft.Json.JsonProperty("LastSchedulerCommitTime")]
         public string LastSchedulerCommitTime{ get; set; }
 
         /// <summary>
         /// 版本是否正在使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UsedVersion")]
+        [Newtonsoft.Json.JsonProperty("UsedVersion")]
         public long? UsedVersion{ get; set; }
 
         /// <summary>
         /// 任务信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskInfo")]
         public TaskDsDTO TaskInfo{ get; set; }
 
         /// <summary>
         /// 任务参数信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskParaInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskParaInfo")]
         public ParameterTaskDsDto[] TaskParaInfo{ get; set; }
 
         /// <summary>
         /// TaskInputParam输入参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskInputParam")]
+        [Newtonsoft.Json.JsonProperty("TaskInputParam")]
         public ParameterTaskInDsDto[] TaskInputParam{ get; set; }
 
         /// <summary>
         /// TaskOutputParam输出参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskOutputParam")]
+        [Newtonsoft.Json.JsonProperty("TaskOutputParam")]
         public ParameterTaskOutDsDto[] TaskOutputParam{ get; set; }
 
         /// <summary>
         /// 任务上游依赖信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskLinkInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskLinkInfo")]
         public TaskLinkDsDTO[] TaskLinkInfo{ get; set; }
 
         /// <summary>
         /// 审批状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveStatus")]
+        [Newtonsoft.Json.JsonProperty("ApproveStatus")]
         public string ApproveStatus{ get; set; }
 
         /// <summary>
         /// 审批人名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveName")]
+        [Newtonsoft.Json.JsonProperty("ApproveName")]
         public string ApproveName{ get; set; }
 
         /// <summary>
         /// 任务事件绑定
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskEventPublisher")]
+        [Newtonsoft.Json.JsonProperty("TaskEventPublisher")]
         public EventPublisherDTO[] TaskEventPublisher{ get; set; }
 
         /// <summary>
         /// 任务产出登记信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskRegisterOutputTable")]
+        [Newtonsoft.Json.JsonProperty("TaskRegisterOutputTable")]
         public TaskDataRegistryDTO[] TaskRegisterOutputTable{ get; set; }
 
         /// <summary>
         /// 循环依赖信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskCycleLinkInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskCycleLinkInfo")]
         public TaskCycleLinkDTO[] TaskCycleLinkInfo{ get; set; }
 
         /// <summary>
         /// 事件监听信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskEventListener")]
+        [Newtonsoft.Json.JsonProperty("TaskEventListener")]
         public EventListenerDTO[] TaskEventListener{ get; set; }
 
         /// <summary>
         /// 审批时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApproveTime")]
+        [Newtonsoft.Json.JsonProperty("ApproveTime")]
         public string ApproveTime{ get; set; }
 
 

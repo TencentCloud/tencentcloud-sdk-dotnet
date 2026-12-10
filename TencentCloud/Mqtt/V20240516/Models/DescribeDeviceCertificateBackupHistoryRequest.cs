@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceCertificateBackupHistoryRequest : AbstractModel
+    public class DescribeDeviceCertificateBackupHistoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>腾讯云MQTT实例ID，从 <a href="https://cloud.tencent.com/document/api/1778/111029">DescribeInstanceList</a>接口或控制台获得。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>目标集群的集群ID</p>
         /// </summary>
-        [JsonProperty("Destination")]
+        [Newtonsoft.Json.JsonProperty("Destination")]
         public string Destination{ get; set; }
 
         /// <summary>
         /// <p>CA证书的ID号</p>
         /// </summary>
-        [JsonProperty("CaSn")]
+        [Newtonsoft.Json.JsonProperty("CaSn")]
         public string CaSn{ get; set; }
 
         /// <summary>
         /// <p>设备证书的ID号</p>
         /// </summary>
-        [JsonProperty("DeviceCertificateSn")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateSn")]
         public string DeviceCertificateSn{ get; set; }
 
         /// <summary>
         /// <p>同步发生开始时间（毫秒级时间戳）</p>
         /// </summary>
-        [JsonProperty("ModificationTimeStart")]
+        [Newtonsoft.Json.JsonProperty("ModificationTimeStart")]
         public long? ModificationTimeStart{ get; set; }
 
         /// <summary>
         /// <p>同步结束时间（毫秒级时间戳）</p>
         /// </summary>
-        [JsonProperty("ModificationTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("ModificationTimeEnd")]
         public long? ModificationTimeEnd{ get; set; }
 
         /// <summary>
         /// <p>查询条数，默认20，最大1024</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

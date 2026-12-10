@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceExecutionPhase : AbstractModel
+    public class InstanceExecutionPhase : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该状态开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -44,14 +42,14 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// - HISTORY 表示 兼容2024-03-30之前的历史实例，之后实例无需关注次枚举类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DetailState")]
+        [Newtonsoft.Json.JsonProperty("DetailState")]
         public string DetailState{ get; set; }
 
         /// <summary>
         /// 该状态结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

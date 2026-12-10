@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReplaceFirewallTemplateRuleRequest : AbstractModel
+    public class ReplaceFirewallTemplateRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防火墙模板ID。可通过 [DescribeFirewallTemplates](https://cloud.tencent.com/document/product/1207/96874) 接口返回值中的 TemplateId 获取。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 防火墙模板规则ID。可通过 [DescribeFirewallTemplateRules](https://cloud.tencent.com/document/product/1207/96875) 接口返回值中的 TemplateRuleId 获取。
         /// </summary>
-        [JsonProperty("TemplateRuleId")]
+        [Newtonsoft.Json.JsonProperty("TemplateRuleId")]
         public string TemplateRuleId{ get; set; }
 
         /// <summary>
         /// 替换后的防火墙模板规则。
         /// </summary>
-        [JsonProperty("TemplateRule")]
+        [Newtonsoft.Json.JsonProperty("TemplateRule")]
         public FirewallRule TemplateRule{ get; set; }
 
 

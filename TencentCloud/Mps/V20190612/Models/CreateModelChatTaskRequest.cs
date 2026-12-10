@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateModelChatTaskRequest : AbstractModel
+    public class CreateModelChatTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型标识</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>对话消息数组</p>
         /// </summary>
-        [JsonProperty("Messages")]
+        [Newtonsoft.Json.JsonProperty("Messages")]
         public ModelChatMessageItem[] Messages{ get; set; }
 
         /// <summary>
         /// <p>回调通知配置</p>
         /// </summary>
-        [JsonProperty("TaskNotifyConfig")]
+        [Newtonsoft.Json.JsonProperty("TaskNotifyConfig")]
         public ModelChatTaskNotifyConfig TaskNotifyConfig{ get; set; }
 
 

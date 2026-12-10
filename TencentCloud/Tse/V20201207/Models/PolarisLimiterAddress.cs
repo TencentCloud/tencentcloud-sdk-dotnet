@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PolarisLimiterAddress : AbstractModel
+    public class PolarisLimiterAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC接入IP列表
         /// </summary>
-        [JsonProperty("IntranetAddress")]
+        [Newtonsoft.Json.JsonProperty("IntranetAddress")]
         public string IntranetAddress{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionTimer : AbstractModel
+    public class ActionTimer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定时器动作，目前仅支持销毁一个值：TerminateInstances。
         /// </summary>
-        [JsonProperty("TimerAction")]
+        [Newtonsoft.Json.JsonProperty("TimerAction")]
         public string TimerAction{ get; set; }
 
         /// <summary>
         /// 执行时间，按照ISO8601标准表示，并且使用UTC时间。格式为 YYYY-MM-DDThh:mm:ssZ。例如 2018-05-29T11:26:40Z，执行时间必须大于当前时间5分钟。
         /// </summary>
-        [JsonProperty("ActionTime")]
+        [Newtonsoft.Json.JsonProperty("ActionTime")]
         public string ActionTime{ get; set; }
 
         /// <summary>
         /// 扩展数据。仅做出参使用。
         /// </summary>
-        [JsonProperty("Externals")]
+        [Newtonsoft.Json.JsonProperty("Externals")]
         public Externals Externals{ get; set; }
 
         /// <summary>
         /// 定时器ID。仅做出参使用。
         /// </summary>
-        [JsonProperty("ActionTimerId")]
+        [Newtonsoft.Json.JsonProperty("ActionTimerId")]
         public string ActionTimerId{ get; set; }
 
         /// <summary>
         /// 定时器状态，仅做出参使用。取值范围：<br><li>UNDO：未执行</li> <li>DOING：正在执行</li><li>DONE：执行完成。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 定时器对应的实例ID。仅做出参使用。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

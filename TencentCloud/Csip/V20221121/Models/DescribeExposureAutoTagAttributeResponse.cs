@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExposureAutoTagAttributeResponse : AbstractModel
+    public class DescribeExposureAutoTagAttributeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产类型</p>
         /// </summary>
-        [JsonProperty("AssetTypeList")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeList")]
         public ExposeAssetTypeItem[] AssetTypeList{ get; set; }
 
         /// <summary>
         /// <p>标签集合</p>
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public AttributeOptionSet[] TagList{ get; set; }
 
         /// <summary>
         /// <p>开放状态集合</p>
         /// </summary>
-        [JsonProperty("OpenStatusList")]
+        [Newtonsoft.Json.JsonProperty("OpenStatusList")]
         public AttributeOptionSet[] OpenStatusList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

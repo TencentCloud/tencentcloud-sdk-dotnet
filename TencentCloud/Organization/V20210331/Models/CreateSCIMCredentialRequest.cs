@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSCIMCredentialRequest : AbstractModel
+    public class CreateSCIMCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间ID。z-前缀开头，后面是12位随机数字/小写字母
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 过期时间（秒），最小1小时，最大99年。如果不传则默认一年过期
         /// </summary>
-        [JsonProperty("ExpireDuration")]
+        [Newtonsoft.Json.JsonProperty("ExpireDuration")]
         public ulong? ExpireDuration{ get; set; }
 
 

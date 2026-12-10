@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateVoiceRequest : AbstractModel
+    public class UpdateVoiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音色Id</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>更新音色字段</p>
         /// </summary>
-        [JsonProperty("VoiceFields")]
+        [Newtonsoft.Json.JsonProperty("VoiceFields")]
         public VoiceUpdateFields VoiceFields{ get; set; }
 
         /// <summary>
         /// <p>扩展参数，json字符串</p>
         /// </summary>
-        [JsonProperty("ExtParam")]
+        [Newtonsoft.Json.JsonProperty("ExtParam")]
         public string ExtParam{ get; set; }
 
 

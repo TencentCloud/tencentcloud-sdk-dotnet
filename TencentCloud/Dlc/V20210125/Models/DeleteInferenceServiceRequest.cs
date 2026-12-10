@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteInferenceServiceRequest : AbstractModel
+    public class DeleteInferenceServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>推理服务ID</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>删除关联的 APIKeys</p>
         /// </summary>
-        [JsonProperty("DeleteBoundApiKeys")]
+        [Newtonsoft.Json.JsonProperty("DeleteBoundApiKeys")]
         public bool? DeleteBoundApiKeys{ get; set; }
 
 

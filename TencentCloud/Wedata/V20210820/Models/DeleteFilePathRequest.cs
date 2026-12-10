@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFilePathRequest : AbstractModel
+    public class DeleteFilePathRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceIds")]
+        [Newtonsoft.Json.JsonProperty("ResourceIds")]
         public string[] ResourceIds{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Wedata.V20210820.Models
         /// - true
         /// - false
         /// </summary>
-        [JsonProperty("UseStatus")]
+        [Newtonsoft.Json.JsonProperty("UseStatus")]
         public string UseStatus{ get; set; }
 
         /// <summary>
         /// 文件路径
         /// </summary>
-        [JsonProperty("FilePaths")]
+        [Newtonsoft.Json.JsonProperty("FilePaths")]
         public string[] FilePaths{ get; set; }
 
 

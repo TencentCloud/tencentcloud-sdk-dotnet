@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCosAuditObjectIdentifyStatusRequest : AbstractModel
+    public class ModifyCosAuditObjectIdentifyStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源id</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>文本识别状态</p>
         /// </summary>
-        [JsonProperty("TextIdentifyStatus")]
+        [Newtonsoft.Json.JsonProperty("TextIdentifyStatus")]
         public long? TextIdentifyStatus{ get; set; }
 
         /// <summary>
         /// <p>图片识别状态</p>
         /// </summary>
-        [JsonProperty("ImageIdentifyStatus")]
+        [Newtonsoft.Json.JsonProperty("ImageIdentifyStatus")]
         public long? ImageIdentifyStatus{ get; set; }
 
 

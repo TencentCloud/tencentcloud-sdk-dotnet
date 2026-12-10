@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcFwInstanceShow : AbstractModel
+    public class VpcFwInstanceShow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC防火墙实例ID
         /// </summary>
-        [JsonProperty("FwInsId")]
+        [Newtonsoft.Json.JsonProperty("FwInsId")]
         public string FwInsId{ get; set; }
 
         /// <summary>
         /// VPC防火墙实例名称
         /// </summary>
-        [JsonProperty("FwInsName")]
+        [Newtonsoft.Json.JsonProperty("FwInsName")]
         public string FwInsName{ get; set; }
 
         /// <summary>
         /// 网络经过VPC防火墙CVM所在地域
         /// </summary>
-        [JsonProperty("FwInsRegion")]
+        [Newtonsoft.Json.JsonProperty("FwInsRegion")]
         public string FwInsRegion{ get; set; }
 
 

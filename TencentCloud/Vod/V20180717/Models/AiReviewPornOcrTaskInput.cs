@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiReviewPornOcrTaskInput : AbstractModel
+    public class AiReviewPornOcrTaskInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 鉴别涉及令人反感的信息的模板 ID。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public ulong? Definition{ get; set; }
 
 

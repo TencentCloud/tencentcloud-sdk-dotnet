@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuntimeConfig : AbstractModel
+    public class RuntimeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>运行时类型，支持的类型有 docker、containerd</p>
         /// </summary>
-        [JsonProperty("RuntimeType")]
+        [Newtonsoft.Json.JsonProperty("RuntimeType")]
         public string RuntimeType{ get; set; }
 
         /// <summary>
         /// <p>运行时版本，参考：https://cloud.tencent.com/document/api/457/105241</p>
         /// </summary>
-        [JsonProperty("RuntimeVersion")]
+        [Newtonsoft.Json.JsonProperty("RuntimeVersion")]
         public string RuntimeVersion{ get; set; }
 
 

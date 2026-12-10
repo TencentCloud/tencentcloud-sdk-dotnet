@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecoverInstanceRequest : AbstractModel
+    public class RecoverInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定待恢复的实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Vdb.V20230616.Models
         /// - 单位：月。
         /// - 取值范围：1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 24, 36。默认为1。
         /// </summary>
-        [JsonProperty("PayPeriod")]
+        [Newtonsoft.Json.JsonProperty("PayPeriod")]
         public long? PayPeriod{ get; set; }
 
 

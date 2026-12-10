@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AICallExtractResultInfo : AbstractModel
+    public class AICallExtractResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>提取的类型是文本</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>提取的类型是选项</p>
         /// </summary>
-        [JsonProperty("Chosen")]
+        [Newtonsoft.Json.JsonProperty("Chosen")]
         public string[] Chosen{ get; set; }
 
         /// <summary>
         /// <p>提取类型是布尔值</p>
         /// </summary>
-        [JsonProperty("Boolean")]
+        [Newtonsoft.Json.JsonProperty("Boolean")]
         public bool? Boolean{ get; set; }
 
         /// <summary>
         /// <p>提取类型是数字</p>
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public float? Number{ get; set; }
 
 

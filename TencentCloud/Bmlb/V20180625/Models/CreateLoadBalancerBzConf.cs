@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoadBalancerBzConf : AbstractModel
+    public class CreateLoadBalancerBzConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 按月/按小时计费。
         /// </summary>
-        [JsonProperty("BzPayMode")]
+        [Newtonsoft.Json.JsonProperty("BzPayMode")]
         public string BzPayMode{ get; set; }
 
         /// <summary>
         /// 四层可选按带宽，连接数衡量。
         /// </summary>
-        [JsonProperty("BzL4Metrics")]
+        [Newtonsoft.Json.JsonProperty("BzL4Metrics")]
         public string BzL4Metrics{ get; set; }
 
         /// <summary>
         /// 七层可选按qps衡量。
         /// </summary>
-        [JsonProperty("BzL7Metrics")]
+        [Newtonsoft.Json.JsonProperty("BzL7Metrics")]
         public string BzL7Metrics{ get; set; }
 
 

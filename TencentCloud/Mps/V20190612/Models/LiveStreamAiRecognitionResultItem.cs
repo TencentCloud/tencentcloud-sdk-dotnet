@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamAiRecognitionResultItem : AbstractModel
+    public class LiveStreamAiRecognitionResultItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,61 +33,61 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ObjectRecognition：目标检测。</li>
         /// <li>TagRecognition：精彩打点。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 人脸识别结果，当 Type 为
         /// FaceRecognition 时有效。
         /// </summary>
-        [JsonProperty("FaceRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("FaceRecognitionResultSet")]
         public LiveStreamFaceRecognitionResult[] FaceRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// 语音关键词识别结果，当 Type 为
         /// AsrWordsRecognition 时有效。
         /// </summary>
-        [JsonProperty("AsrWordsRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("AsrWordsRecognitionResultSet")]
         public LiveStreamAsrWordsRecognitionResult[] AsrWordsRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// 文本关键词识别结果，当 Type 为
         /// OcrWordsRecognition 时有效。
         /// </summary>
-        [JsonProperty("OcrWordsRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("OcrWordsRecognitionResultSet")]
         public LiveStreamOcrWordsRecognitionResult[] OcrWordsRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// 语音全文识别结果，当 Type 为
         /// AsrFullTextRecognition 时有效。
         /// </summary>
-        [JsonProperty("AsrFullTextRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("AsrFullTextRecognitionResultSet")]
         public LiveStreamAsrFullTextRecognitionResult[] AsrFullTextRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// 文本全文识别结果，当 Type 为
         /// OcrFullTextRecognition 时有效。
         /// </summary>
-        [JsonProperty("OcrFullTextRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("OcrFullTextRecognitionResultSet")]
         public LiveStreamOcrFullTextRecognitionResult[] OcrFullTextRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// 翻译结果，当Type 为 TransTextRecognition 时有效。
         /// </summary>
-        [JsonProperty("TransTextRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("TransTextRecognitionResultSet")]
         public LiveStreamTransTextRecognitionResult[] TransTextRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// 目标检测结果，当Type为 ObjectRecognition 时有效。
         /// </summary>
-        [JsonProperty("ObjectRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("ObjectRecognitionResultSet")]
         public LiveStreamObjectRecognitionResult[] ObjectRecognitionResultSet{ get; set; }
 
         /// <summary>
         /// 打点结果，当Type 为 TagRecognition 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagRecognitionResultSet")]
+        [Newtonsoft.Json.JsonProperty("TagRecognitionResultSet")]
         public LiveStreamTagRecognitionResult[] TagRecognitionResultSet{ get; set; }
 
 

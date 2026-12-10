@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ic.V20190307.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSmsRequest : AbstractModel
+    public class DescribeSmsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("Sdkappid")]
+        [Newtonsoft.Json.JsonProperty("Sdkappid")]
         public long? Sdkappid{ get; set; }
 
         /// <summary>
         /// 卡片ID
         /// </summary>
-        [JsonProperty("Iccid")]
+        [Newtonsoft.Json.JsonProperty("Iccid")]
         public string Iccid{ get; set; }
 
         /// <summary>
         /// 卡片号码
         /// </summary>
-        [JsonProperty("Msisdn")]
+        [Newtonsoft.Json.JsonProperty("Msisdn")]
         public string Msisdn{ get; set; }
 
         /// <summary>
         /// 短信类型
         /// </summary>
-        [JsonProperty("SmsType")]
+        [Newtonsoft.Json.JsonProperty("SmsType")]
         public long? SmsType{ get; set; }
 
         /// <summary>
         /// 开始时间  YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 结束时间  YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 小于200
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

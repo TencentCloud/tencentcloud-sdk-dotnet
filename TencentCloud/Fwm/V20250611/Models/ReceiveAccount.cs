@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReceiveAccount : AbstractModel
+    public class ReceiveAccount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 租户 uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 租户名称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 0=账号uin，1=账号组
         /// </summary>
-        [JsonProperty("ReceiverType")]
+        [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public long? ReceiverType{ get; set; }
 
         /// <summary>
         /// 只有ReceiverType 是 1 时 才返回账号列表
         /// </summary>
-        [JsonProperty("Members")]
+        [Newtonsoft.Json.JsonProperty("Members")]
         public MemberInfo[] Members{ get; set; }
 
 

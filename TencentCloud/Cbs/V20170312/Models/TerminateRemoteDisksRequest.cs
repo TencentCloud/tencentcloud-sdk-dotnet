@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateRemoteDisksRequest : AbstractModel
+    public class TerminateRemoteDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>一个或多个单副本SSD硬盘ID。</p>
         /// </summary>
-        [JsonProperty("RemoteDiskIds")]
+        [Newtonsoft.Json.JsonProperty("RemoteDiskIds")]
         public string[] RemoteDiskIds{ get; set; }
 
 

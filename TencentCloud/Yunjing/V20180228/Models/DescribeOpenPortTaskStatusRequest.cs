@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOpenPortTaskStatusRequest : AbstractModel
+    public class DescribeOpenPortTaskStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云镜客户端唯一Uuid。
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
 

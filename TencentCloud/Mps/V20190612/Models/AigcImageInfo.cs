@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcImageInfo : AbstractModel
+    public class AigcImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于指导视频生成的图片 URL。该URL需外网可访问。同时允许爬虫拉取。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 1. 当模型使用Vidu的q2多参考生图时，也可用于指定主体id。
         /// 2. 当使用GV模型时，可作为参考方式,可选asset(素材)、style(风格)。
         /// </summary>
-        [JsonProperty("ReferenceType")]
+        [Newtonsoft.Json.JsonProperty("ReferenceType")]
         public string ReferenceType{ get; set; }
 
 

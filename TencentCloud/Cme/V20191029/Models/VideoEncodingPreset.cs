@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEncodingPreset : AbstractModel
+    public class VideoEncodingPreset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 配置 ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 配置名。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>mp4 ；</li>
         /// <li>mov 。</li>
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>1：去除。</li>
         /// 默认值：0。
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public long? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -59,19 +57,19 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>1：去除。</li>
         /// 默认值：0。
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public long? RemoveAudio{ get; set; }
 
         /// <summary>
         /// 视频编码配置中的视频设置。
         /// </summary>
-        [JsonProperty("VideoSetting")]
+        [Newtonsoft.Json.JsonProperty("VideoSetting")]
         public VideoEncodingPresetVideoSetting VideoSetting{ get; set; }
 
         /// <summary>
         /// 视频编码配置中的音频设置。
         /// </summary>
-        [JsonProperty("AudioSetting")]
+        [Newtonsoft.Json.JsonProperty("AudioSetting")]
         public VideoEncodingPresetAudioSetting AudioSetting{ get; set; }
 
 

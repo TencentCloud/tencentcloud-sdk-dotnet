@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProbeConfig : AbstractModel
+    public class ProbeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>HTTP GET请求进行健康检查</p>
         /// </summary>
-        [JsonProperty("HttpGet")]
+        [Newtonsoft.Json.JsonProperty("HttpGet")]
         public HttpConfig HttpGet{ get; set; }
 
         /// <summary>
         /// <p>容器启动后，等待多少秒开始第一次探测</p>
         /// </summary>
-        [JsonProperty("InitialDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("InitialDelaySeconds")]
         public long? InitialDelaySeconds{ get; set; }
 
         /// <summary>
         /// <p>每次执行探测的间隔时间（秒）</p>
         /// </summary>
-        [JsonProperty("PeriodSeconds")]
+        [Newtonsoft.Json.JsonProperty("PeriodSeconds")]
         public long? PeriodSeconds{ get; set; }
 
         /// <summary>
         /// <p>每次探测等待响应的超时时间（秒）</p>
         /// </summary>
-        [JsonProperty("TimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("TimeoutSeconds")]
         public long? TimeoutSeconds{ get; set; }
 
         /// <summary>
         /// <p>探测失败后，最小连续成功次数才被认为成功</p>
         /// </summary>
-        [JsonProperty("SuccessThreshold")]
+        [Newtonsoft.Json.JsonProperty("SuccessThreshold")]
         public long? SuccessThreshold{ get; set; }
 
         /// <summary>
         /// <p>探测失败后，Kubernetes的重试次数</p>
         /// </summary>
-        [JsonProperty("FailureThreshold")]
+        [Newtonsoft.Json.JsonProperty("FailureThreshold")]
         public long? FailureThreshold{ get; set; }
 
         /// <summary>
         /// <p>TCP Socket请求进行健康检查</p>
         /// </summary>
-        [JsonProperty("TcpSocket")]
+        [Newtonsoft.Json.JsonProperty("TcpSocket")]
         public TcpSocketConfig TcpSocket{ get; set; }
 
 

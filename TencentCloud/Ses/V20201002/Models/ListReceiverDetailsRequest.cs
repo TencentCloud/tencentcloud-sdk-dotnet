@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListReceiverDetailsRequest : AbstractModel
+    public class ListReceiverDetailsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 收件人列表ID,CreateReceiver接口创建收件人列表时会返回该值
         /// </summary>
-        [JsonProperty("ReceiverId")]
+        [Newtonsoft.Json.JsonProperty("ReceiverId")]
         public ulong? ReceiverId{ get; set; }
 
         /// <summary>
         /// 偏移量，整型，从0开始
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 限制数目，整型,不超过100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 收件人地址，长度0-50，示例：xxx@te.com，支持模糊查询
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 搜索开始时间
         /// </summary>
-        [JsonProperty("CreateTimeBegin")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeBegin")]
         public string CreateTimeBegin{ get; set; }
 
         /// <summary>
         /// 搜索结束时间
         /// </summary>
-        [JsonProperty("CreateTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeEnd")]
         public string CreateTimeEnd{ get; set; }
 
         /// <summary>
         /// 1:有效，2:无效
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

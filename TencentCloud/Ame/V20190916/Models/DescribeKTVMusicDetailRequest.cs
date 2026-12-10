@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVMusicDetailRequest : AbstractModel
+    public class DescribeKTVMusicDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 曲目 Id
         /// </summary>
-        [JsonProperty("MusicId")]
+        [Newtonsoft.Json.JsonProperty("MusicId")]
         public string MusicId{ get; set; }
 
 

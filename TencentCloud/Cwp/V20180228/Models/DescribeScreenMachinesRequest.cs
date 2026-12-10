@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScreenMachinesRequest : AbstractModel
+    public class DescribeScreenMachinesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机区域
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
         /// IP 支持内网IP,主机别名
         /// </summary>
-        [JsonProperty("MachineIpOrAlias")]
+        [Newtonsoft.Json.JsonProperty("MachineIpOrAlias")]
         public string MachineIpOrAlias{ get; set; }
 
         /// <summary>
         /// 风险状态类型：0：全部类型，1：风险主机，2：潜在风险主机 ， 3：已关机/离线主机，4：无风险主机
         /// </summary>
-        [JsonProperty("SecurityStatus")]
+        [Newtonsoft.Json.JsonProperty("SecurityStatus")]
         public ulong? SecurityStatus{ get; set; }
 
 

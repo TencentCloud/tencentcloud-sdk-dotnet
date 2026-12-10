@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrtcUsage : AbstractModel
+    public class TrtcUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间点，格式为YYYY-MM-DD HH:mm:ss。多天查询时，HH:mm:ss为00:00:00。
         /// </summary>
-        [JsonProperty("TimeKey")]
+        [Newtonsoft.Json.JsonProperty("TimeKey")]
         public string TimeKey{ get; set; }
 
         /// <summary>
         /// 时间点时间戳
         /// </summary>
-        [JsonProperty("TimeStampKey")]
+        [Newtonsoft.Json.JsonProperty("TimeStampKey")]
         public ulong? TimeStampKey{ get; set; }
 
         /// <summary>
         /// 用量数组。每个数值含义与UsageKey对应。单位:分钟。
         /// </summary>
-        [JsonProperty("UsageValue")]
+        [Newtonsoft.Json.JsonProperty("UsageValue")]
         public float?[] UsageValue{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DockerContainerVolume : AbstractModel
+    public class DockerContainerVolume : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器路径
         /// </summary>
-        [JsonProperty("ContainerPath")]
+        [Newtonsoft.Json.JsonProperty("ContainerPath")]
         public string ContainerPath{ get; set; }
 
         /// <summary>
         /// 主机路径
         /// </summary>
-        [JsonProperty("HostPath")]
+        [Newtonsoft.Json.JsonProperty("HostPath")]
         public string HostPath{ get; set; }
 
 

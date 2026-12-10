@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageDetail : AbstractModel
+    public class PackageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// AppId账户ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 资源包唯一ID
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 成功抵扣容量
         /// </summary>
-        [JsonProperty("SuccessDeductSpec")]
+        [Newtonsoft.Json.JsonProperty("SuccessDeductSpec")]
         public float? SuccessDeductSpec{ get; set; }
 
         /// <summary>
         /// 截止当前，资源包已使用的容量
         /// </summary>
-        [JsonProperty("PackageTotalUsedSpec")]
+        [Newtonsoft.Json.JsonProperty("PackageTotalUsedSpec")]
         public float? PackageTotalUsedSpec{ get; set; }
 
         /// <summary>
         /// 抵扣开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 抵扣结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 扩展信息
         /// </summary>
-        [JsonProperty("ExtendInfo")]
+        [Newtonsoft.Json.JsonProperty("ExtendInfo")]
         public string ExtendInfo{ get; set; }
 
 

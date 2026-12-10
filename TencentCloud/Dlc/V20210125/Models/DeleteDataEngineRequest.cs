@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDataEngineRequest : AbstractModel
+    public class DeleteDataEngineRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>删除虚拟集群的名称数组</p>
         /// </summary>
-        [JsonProperty("DataEngineNames")]
+        [Newtonsoft.Json.JsonProperty("DataEngineNames")]
         public string[] DataEngineNames{ get; set; }
 
 

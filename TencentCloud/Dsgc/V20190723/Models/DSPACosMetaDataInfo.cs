@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DSPACosMetaDataInfo : AbstractModel
+    public class DSPACosMetaDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// COS桶名
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// COS桶创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 1 -- 有效，0 -- 无效，资源可能已被删除。
         /// </summary>
-        [JsonProperty("Valid")]
+        [Newtonsoft.Json.JsonProperty("Valid")]
         public long? Valid{ get; set; }
 
         /// <summary>
         /// DSPA为COS资源生成的资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// COS资源所处的地域
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// COS桶绑定状态
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public string BindStatus{ get; set; }
 
         /// <summary>
         /// COS桶存储量
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public float? Storage{ get; set; }
 
         /// <summary>
         /// 治理授权状态，0:关闭 1：开启
         /// </summary>
-        [JsonProperty("GovernAuthStatus")]
+        [Newtonsoft.Json.JsonProperty("GovernAuthStatus")]
         public long? GovernAuthStatus{ get; set; }
 
 

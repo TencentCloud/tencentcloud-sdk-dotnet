@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceStatusStatRequest : AbstractModel
+    public class DescribeDeviceStatusStatRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所属空间地理层级，必填。0表示查询所有层级（1、2）的设备状态，1表示楼栋，2表示楼层
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 空间位置，非必填。为空表示查询所有（1，2）层级
         /// </summary>
-        [JsonProperty("SpaceCodeSet")]
+        [Newtonsoft.Json.JsonProperty("SpaceCodeSet")]
         public string[] SpaceCodeSet{ get; set; }
 
         /// <summary>
         /// 设备类型，非必填。为空表示查询所有设备类型
         /// </summary>
-        [JsonProperty("DeviceTypeSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceTypeSet")]
         public string[] DeviceTypeSet{ get; set; }
 
 

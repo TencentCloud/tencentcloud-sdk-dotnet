@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateEdgeClusterVersionRequest : AbstractModel
+    public class UpdateEdgeClusterVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群 Id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 需要升级到的版本
         /// </summary>
-        [JsonProperty("EdgeVersion")]
+        [Newtonsoft.Json.JsonProperty("EdgeVersion")]
         public string EdgeVersion{ get; set; }
 
         /// <summary>
         /// 自定义边缘组件镜像仓库前缀
         /// </summary>
-        [JsonProperty("RegistryPrefix")]
+        [Newtonsoft.Json.JsonProperty("RegistryPrefix")]
         public string RegistryPrefix{ get; set; }
 
         /// <summary>
         /// 是否跳过预检查阶段
         /// </summary>
-        [JsonProperty("SkipPreCheck")]
+        [Newtonsoft.Json.JsonProperty("SkipPreCheck")]
         public bool? SkipPreCheck{ get; set; }
 
 

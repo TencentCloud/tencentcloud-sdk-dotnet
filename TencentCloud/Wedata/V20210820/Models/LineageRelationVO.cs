@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineageRelationVO : AbstractModel
+    public class LineageRelationVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelationId")]
+        [Newtonsoft.Json.JsonProperty("RelationId")]
         public string RelationId{ get; set; }
 
         /// <summary>
         /// 源端唯一血缘ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceQualifiedId")]
+        [Newtonsoft.Json.JsonProperty("SourceQualifiedId")]
         public string SourceQualifiedId{ get; set; }
 
         /// <summary>
         /// 目标端唯一血缘ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetQualifiedId")]
+        [Newtonsoft.Json.JsonProperty("TargetQualifiedId")]
         public string TargetQualifiedId{ get; set; }
 
         /// <summary>
         /// 血缘加工过程
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Processes")]
+        [Newtonsoft.Json.JsonProperty("Processes")]
         public LineageProcessVO[] Processes{ get; set; }
 
 

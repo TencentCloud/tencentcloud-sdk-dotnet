@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVideoEncodingPresetRequest : AbstractModel
+    public class ModifyVideoEncodingPresetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台名称，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 配置 ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 更改后的视频编码配置名，不填则不修改。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>1：去除。</li>
         /// 默认值：0。
         /// </summary>
-        [JsonProperty("RemoveVideo")]
+        [Newtonsoft.Json.JsonProperty("RemoveVideo")]
         public long? RemoveVideo{ get; set; }
 
         /// <summary>
@@ -57,19 +55,19 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>1：去除。</li>
         /// 默认值：0。
         /// </summary>
-        [JsonProperty("RemoveAudio")]
+        [Newtonsoft.Json.JsonProperty("RemoveAudio")]
         public long? RemoveAudio{ get; set; }
 
         /// <summary>
         /// 更改后的编码配置的视频设置。
         /// </summary>
-        [JsonProperty("VideoSetting")]
+        [Newtonsoft.Json.JsonProperty("VideoSetting")]
         public VideoEncodingPresetVideoSettingForUpdate VideoSetting{ get; set; }
 
         /// <summary>
         /// 更改后的编码配置的音频设置。
         /// </summary>
-        [JsonProperty("AudioSetting")]
+        [Newtonsoft.Json.JsonProperty("AudioSetting")]
         public VideoEncodingPresetAudioSettingForUpdate AudioSetting{ get; set; }
 
 

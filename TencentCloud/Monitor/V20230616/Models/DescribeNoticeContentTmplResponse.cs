@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNoticeContentTmplResponse : AbstractModel
+    public class DescribeNoticeContentTmplResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义通知内容模板
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoticeContentTmpls")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentTmpls")]
         public NoticeContentTmpl[] NoticeContentTmpls{ get; set; }
 
         /// <summary>
         /// 通知内容模板绑定的告警策略数量
         /// </summary>
-        [JsonProperty("NoticeContentTmplBindPolicyCounts")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentTmplBindPolicyCounts")]
         public NoticeContentTmplBindPolicyCount[] NoticeContentTmplBindPolicyCounts{ get; set; }
 
         /// <summary>
         /// 分页数
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 结果总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

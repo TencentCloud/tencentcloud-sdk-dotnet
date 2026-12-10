@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetLicenseStatResponse : AbstractModel
+    public class GetLicenseStatResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 有效授权
         /// </summary>
-        [JsonProperty("Valid")]
+        [Newtonsoft.Json.JsonProperty("Valid")]
         public long? Valid{ get; set; }
 
         /// <summary>
         /// 已绑定授权
         /// </summary>
-        [JsonProperty("Bound")]
+        [Newtonsoft.Json.JsonProperty("Bound")]
         public long? Bound{ get; set; }
 
         /// <summary>
         /// 未绑定授权
         /// </summary>
-        [JsonProperty("UnBound")]
+        [Newtonsoft.Json.JsonProperty("UnBound")]
         public long? UnBound{ get; set; }
 
         /// <summary>
         /// 过期授权
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public long? Expire{ get; set; }
 
         /// <summary>
         /// 当月用量超时授权个数
         /// </summary>
-        [JsonProperty("MonthlyExpire")]
+        [Newtonsoft.Json.JsonProperty("MonthlyExpire")]
         public long? MonthlyExpire{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

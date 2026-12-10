@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuiltInEvaluationDataset : AbstractModel
+    public class BuiltInEvaluationDataset : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内置评测集 ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 内置评测集名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 内置评测集简介
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 内置评测集样例
         /// </summary>
-        [JsonProperty("Samples")]
+        [Newtonsoft.Json.JsonProperty("Samples")]
         public BuiltInEvaluationDatasetItem[] Samples{ get; set; }
 
         /// <summary>
         /// 评测指标简介
         /// </summary>
-        [JsonProperty("MetricIntros")]
+        [Newtonsoft.Json.JsonProperty("MetricIntros")]
         public MetricIntro[] MetricIntros{ get; set; }
 
 

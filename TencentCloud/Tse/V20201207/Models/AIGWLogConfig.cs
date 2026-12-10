@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLogConfig : AbstractModel
+    public class AIGWLogConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启请求 payload 记录日志</p>
         /// </summary>
-        [JsonProperty("EnableRequestLogPayloads")]
+        [Newtonsoft.Json.JsonProperty("EnableRequestLogPayloads")]
         public bool? EnableRequestLogPayloads{ get; set; }
 
         /// <summary>
         /// <p>是否开启响应 payload 记录日志</p>
         /// </summary>
-        [JsonProperty("EnableResponseLogPayloads")]
+        [Newtonsoft.Json.JsonProperty("EnableResponseLogPayloads")]
         public bool? EnableResponseLogPayloads{ get; set; }
 
         /// <summary>
         /// <p>日志记录的请求body的最大字节数</p><p>取值范围：[512, 1048576]</p><p>EnableRequestLogPayloads 为true时必填</p>
         /// </summary>
-        [JsonProperty("RequestLogPayloadMaxSize")]
+        [Newtonsoft.Json.JsonProperty("RequestLogPayloadMaxSize")]
         public long? RequestLogPayloadMaxSize{ get; set; }
 
         /// <summary>
         /// <p>日志记录的响应body的最大字节数</p><p>取值范围：[512, 1048576]</p><p>EnableResponseLogPayloads 为true时必填</p>
         /// </summary>
-        [JsonProperty("ResponseLogPayloadMaxSize")]
+        [Newtonsoft.Json.JsonProperty("ResponseLogPayloadMaxSize")]
         public long? ResponseLogPayloadMaxSize{ get; set; }
 
         /// <summary>
-        /// <p>请求 payload access log 输出模式</p><p>枚举值：</p><ul><li>raw： access log 中 body 记录客户端原始请求</li><li>processed： access log 中 body 记录 AI 网关协议适配、改写、归一化后的 OpenAI-compatible 内容</li></ul>
+        /// <p>请求 payload access log 输出模式。MCP情况下不需要传入</p><p>枚举值：</p><ul><li>raw： access log 中 body 记录客户端原始请求</li><li>processed： access log 中 body 记录 AI 网关协议适配、改写、归一化后的 OpenAI-compatible 内容</li></ul>
         /// </summary>
-        [JsonProperty("RequestLogPayloadMode")]
+        [Newtonsoft.Json.JsonProperty("RequestLogPayloadMode")]
         public string RequestLogPayloadMode{ get; set; }
 
         /// <summary>
-        /// <p>上游原始 payload access log 输出模式</p><p>枚举值：</p><ul><li>raw： access log 中 body 记录客户端原始上游响应</li><li>processed： access log 中 body 记录 AI 网关协议适配、改写、归一化后的 OpenAI-compatible 内容</li></ul>
+        /// <p>上游原始 payload access log 输出模式。MCP情况下不需要传入</p><p>枚举值：</p><ul><li>raw： access log 中 body 记录客户端原始上游响应</li><li>processed： access log 中 body 记录 AI 网关协议适配、改写、归一化后的 OpenAI-compatible 内容</li></ul>
         /// </summary>
-        [JsonProperty("ResponseLogPayloadMode")]
+        [Newtonsoft.Json.JsonProperty("ResponseLogPayloadMode")]
         public string ResponseLogPayloadMode{ get; set; }
 
         /// <summary>
         /// <p>请求 Body 大小裁剪策略</p><p>枚举值：</p><ul><li>Bounded： 裁剪大小</li><li>UnBounded： 不裁剪大小</li></ul>
         /// </summary>
-        [JsonProperty("RequestLogPayloadTruncationPolicy")]
+        [Newtonsoft.Json.JsonProperty("RequestLogPayloadTruncationPolicy")]
         public string RequestLogPayloadTruncationPolicy{ get; set; }
 
         /// <summary>
         /// <p>响应 Body 大小裁剪策略</p><p>枚举值：</p><ul><li>Bounded： 裁剪大小</li><li>UnBounded： 不裁剪大小</li></ul>
         /// </summary>
-        [JsonProperty("ResponseLogPayloadTruncationPolicy")]
+        [Newtonsoft.Json.JsonProperty("ResponseLogPayloadTruncationPolicy")]
         public string ResponseLogPayloadTruncationPolicy{ get; set; }
 
 

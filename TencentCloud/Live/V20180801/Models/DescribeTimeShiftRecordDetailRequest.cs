@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTimeShiftRecordDetailRequest : AbstractModel
+    public class DescribeTimeShiftRecordDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推流域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 推流路径。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 查询范围起始时间，Unix 时间戳。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 查询范围终止时间，Unix 时间戳。 
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 推流域名所属组，没有域名组或者域名组为空字符串可不填。
         /// </summary>
-        [JsonProperty("DomainGroup")]
+        [Newtonsoft.Json.JsonProperty("DomainGroup")]
         public string DomainGroup{ get; set; }
 
         /// <summary>
         /// 转码模板ID，转码模板ID为0可不填。
         /// </summary>
-        [JsonProperty("TransCodeId")]
+        [Newtonsoft.Json.JsonProperty("TransCodeId")]
         public ulong? TransCodeId{ get; set; }
 
 

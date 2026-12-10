@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProtectionSettingRequest : AbstractModel
+    public class ModifyProtectionSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Csip.V20221121.Models
         /// - TCSS_HOST 容器主机节点
         /// - TCSS_EKS 容器超级节点
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 防护配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public ModifyProtectionSetting[] Config{ get; set; }
 
         /// <summary>
         /// 是否全部,这里需要配合筛选条件Filters
         /// </summary>
-        [JsonProperty("IsALL")]
+        [Newtonsoft.Json.JsonProperty("IsALL")]
         public bool? IsALL{ get; set; }
 
         /// <summary>
         /// 过滤参数,这里IsALL=true生效,结果作用到Config里
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filters[] Filters{ get; set; }
 
 

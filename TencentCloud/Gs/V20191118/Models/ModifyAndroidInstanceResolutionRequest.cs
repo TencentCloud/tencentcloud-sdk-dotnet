@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAndroidInstanceResolutionRequest : AbstractModel
+    public class ModifyAndroidInstanceResolutionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例 ID
         /// </summary>
-        [JsonProperty("AndroidInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceId")]
         public string AndroidInstanceId{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Gs.V20191118.Models
         /// 实例类型为单开（A1）：建议设置为 1080
         /// 实例类型为双开（A2） 及以上：建议设置为 720
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Gs.V20191118.Models
         /// 实例类型为单开（A1）：建议设置为 1920
         /// 实例类型为双开（A2） 及以上：建议设置为 1280
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public ulong? Height{ get; set; }
 
         /// <summary>
@@ -51,13 +49,13 @@ namespace TencentCloud.Gs.V20191118.Models
         /// 分辨率为 720x1280：建议配置为 320
         /// 分辨率为  1080x1920：建议配置为 480
         /// </summary>
-        [JsonProperty("DPI")]
+        [Newtonsoft.Json.JsonProperty("DPI")]
         public ulong? DPI{ get; set; }
 
         /// <summary>
         /// 帧率。ResolutionType 为 PHYSICAL 时才会修改帧率。另外建议按照以下数值设置，避免出现性能不足问题： 实例类型为单开（A1）：建议设置为 60 实例类型为双开（A2） 及以上：建议设置为 30
         /// </summary>
-        [JsonProperty("FPS")]
+        [Newtonsoft.Json.JsonProperty("FPS")]
         public ulong? FPS{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Gs.V20191118.Models
         /// OVERRIDE：默认值，修改覆盖（显示）分辨率
         /// PHYSICAL：修改物理分辨率
         /// </summary>
-        [JsonProperty("ResolutionType")]
+        [Newtonsoft.Json.JsonProperty("ResolutionType")]
         public string ResolutionType{ get; set; }
 
 

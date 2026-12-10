@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{C24FD66F-D1E5-392B-9497-95B74C57D999}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1550</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -72,6 +72,7 @@
     <Compile Include="V20201016\Models\AnalysisDimensional.cs" />
     <Compile Include="V20201016\Models\AnonymousInfo.cs" />
     <Compile Include="V20201016\Models\AnonymousLoginInfo.cs" />
+    <Compile Include="V20201016\Models\ApiKeyListItem.cs" />
     <Compile Include="V20201016\Models\ApplyConfigToMachineGroupRequest.cs" />
     <Compile Include="V20201016\Models\ApplyConfigToMachineGroupResponse.cs" />
     <Compile Include="V20201016\Models\AppointLabel.cs" />
@@ -125,6 +126,8 @@
     <Compile Include="V20201016\Models\CreateAlarmResponse.cs" />
     <Compile Include="V20201016\Models\CreateAlarmShieldRequest.cs" />
     <Compile Include="V20201016\Models\CreateAlarmShieldResponse.cs" />
+    <Compile Include="V20201016\Models\CreateApiKeyRequest.cs" />
+    <Compile Include="V20201016\Models\CreateApiKeyResponse.cs" />
     <Compile Include="V20201016\Models\CreateCLSDeliverTaskRequest.cs" />
     <Compile Include="V20201016\Models\CreateCLSDeliverTaskResponse.cs" />
     <Compile Include="V20201016\Models\CreateCloudProductLogCollectionRequest.cs" />
@@ -222,6 +225,8 @@
     <Compile Include="V20201016\Models\DeleteAlarmResponse.cs" />
     <Compile Include="V20201016\Models\DeleteAlarmShieldRequest.cs" />
     <Compile Include="V20201016\Models\DeleteAlarmShieldResponse.cs" />
+    <Compile Include="V20201016\Models\DeleteApiKeyRequest.cs" />
+    <Compile Include="V20201016\Models\DeleteApiKeyResponse.cs" />
     <Compile Include="V20201016\Models\DeleteCLSDeliverTaskRequest.cs" />
     <Compile Include="V20201016\Models\DeleteCLSDeliverTaskResponse.cs" />
     <Compile Include="V20201016\Models\DeleteCloudProductLogCollectionRequest.cs" />
@@ -316,6 +321,10 @@
     <Compile Include="V20201016\Models\DescribeAlarmsResponse.cs" />
     <Compile Include="V20201016\Models\DescribeAlertRecordHistoryRequest.cs" />
     <Compile Include="V20201016\Models\DescribeAlertRecordHistoryResponse.cs" />
+    <Compile Include="V20201016\Models\DescribeApiKeyRequest.cs" />
+    <Compile Include="V20201016\Models\DescribeApiKeyResponse.cs" />
+    <Compile Include="V20201016\Models\DescribeApiKeysRequest.cs" />
+    <Compile Include="V20201016\Models\DescribeApiKeysResponse.cs" />
     <Compile Include="V20201016\Models\DescribeCLSDeliverTasksRequest.cs" />
     <Compile Include="V20201016\Models\DescribeCLSDeliverTasksResponse.cs" />
     <Compile Include="V20201016\Models\DescribeCloudProductLogTasksRequest.cs" />
@@ -543,6 +552,8 @@
     <Compile Include="V20201016\Models\ModifyAlarmResponse.cs" />
     <Compile Include="V20201016\Models\ModifyAlarmShieldRequest.cs" />
     <Compile Include="V20201016\Models\ModifyAlarmShieldResponse.cs" />
+    <Compile Include="V20201016\Models\ModifyApiKeyStatusRequest.cs" />
+    <Compile Include="V20201016\Models\ModifyApiKeyStatusResponse.cs" />
     <Compile Include="V20201016\Models\ModifyCLSDeliverTaskRequest.cs" />
     <Compile Include="V20201016\Models\ModifyCLSDeliverTaskResponse.cs" />
     <Compile Include="V20201016\Models\ModifyCloudProductLogCollectionRequest.cs" />

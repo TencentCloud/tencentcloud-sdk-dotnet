@@ -17,284 +17,282 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Instance : AbstractModel
+    public class Instance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 机器名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 机器内网地址IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LanIp")]
+        [Newtonsoft.Json.JsonProperty("LanIp")]
         public string LanIp{ get; set; }
 
         /// <summary>
         /// 机器外网地址IP
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WanIp")]
+        [Newtonsoft.Json.JsonProperty("WanIp")]
         public string WanIp{ get; set; }
 
         /// <summary>
         /// 机器描述信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceDesc")]
         public string InstanceDesc{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// VM的状态 虚机：虚机的状态 容器：Pod所在虚机的状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// VM的可使用状态 虚机：虚机是否能够作为资源使用 容器：虚机是否能够作为资源部署POD
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceAvailableStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceAvailableStatus")]
         public string InstanceAvailableStatus{ get; set; }
 
         /// <summary>
         /// 服务下的服务实例的状态 虚机：应用是否可用 + Agent状态 容器：Pod状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceInstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("ServiceInstanceStatus")]
         public string ServiceInstanceStatus{ get; set; }
 
         /// <summary>
         /// 标识此instance是否已添加在tsf中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CountInTsf")]
+        [Newtonsoft.Json.JsonProperty("CountInTsf")]
         public long? CountInTsf{ get; set; }
 
         /// <summary>
         /// 机器所属部署组ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 机器所属应用ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 机器所属应用名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 机器实例在CVM的创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceCreatedTime")]
+        [Newtonsoft.Json.JsonProperty("InstanceCreatedTime")]
         public string InstanceCreatedTime{ get; set; }
 
         /// <summary>
         /// 机器实例在CVM的过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("InstanceExpiredTime")]
         public string InstanceExpiredTime{ get; set; }
 
         /// <summary>
         /// 机器实例在CVM的计费模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceChargeType")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }
 
         /// <summary>
         /// 机器实例总CPU信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceTotalCpu")]
+        [Newtonsoft.Json.JsonProperty("InstanceTotalCpu")]
         public float? InstanceTotalCpu{ get; set; }
 
         /// <summary>
         /// 机器实例总内存信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceTotalMem")]
+        [Newtonsoft.Json.JsonProperty("InstanceTotalMem")]
         public float? InstanceTotalMem{ get; set; }
 
         /// <summary>
         /// 机器实例使用的CPU信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceUsedCpu")]
+        [Newtonsoft.Json.JsonProperty("InstanceUsedCpu")]
         public float? InstanceUsedCpu{ get; set; }
 
         /// <summary>
         /// 机器实例使用的内存信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceUsedMem")]
+        [Newtonsoft.Json.JsonProperty("InstanceUsedMem")]
         public float? InstanceUsedMem{ get; set; }
 
         /// <summary>
         /// 机器实例Limit CPU信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceLimitCpu")]
+        [Newtonsoft.Json.JsonProperty("InstanceLimitCpu")]
         public float? InstanceLimitCpu{ get; set; }
 
         /// <summary>
         /// 机器实例Limit 内存信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceLimitMem")]
+        [Newtonsoft.Json.JsonProperty("InstanceLimitMem")]
         public float? InstanceLimitMem{ get; set; }
 
         /// <summary>
         /// 包版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstancePkgVersion")]
+        [Newtonsoft.Json.JsonProperty("InstancePkgVersion")]
         public string InstancePkgVersion{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 机器实例业务状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RestrictState")]
+        [Newtonsoft.Json.JsonProperty("RestrictState")]
         public string RestrictState{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 实例执行状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperationState")]
+        [Newtonsoft.Json.JsonProperty("OperationState")]
         public long? OperationState{ get; set; }
 
         /// <summary>
         /// NamespaceId Ns ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// InstanceZoneId 可用区ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceZoneId")]
+        [Newtonsoft.Json.JsonProperty("InstanceZoneId")]
         public string InstanceZoneId{ get; set; }
 
         /// <summary>
         /// InstanceImportMode 导入模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceImportMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceImportMode")]
         public string InstanceImportMode{ get; set; }
 
         /// <summary>
         /// ApplicationType应用类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// ApplicationResourceType 资源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApplicationResourceType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationResourceType")]
         public string ApplicationResourceType{ get; set; }
 
         /// <summary>
         /// sidecar状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceSidecarStatus")]
+        [Newtonsoft.Json.JsonProperty("ServiceSidecarStatus")]
         public string ServiceSidecarStatus{ get; set; }
 
         /// <summary>
         /// 部署组名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// NS名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// 健康检查原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// agent版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// 容器母机实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("NodeInstanceId")]
         public string NodeInstanceId{ get; set; }
 
 

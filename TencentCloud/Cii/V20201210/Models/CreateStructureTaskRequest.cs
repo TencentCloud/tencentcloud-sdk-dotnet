@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cii.V20201210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStructureTaskRequest : AbstractModel
+    public class CreateStructureTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保单号
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 客户号
         /// </summary>
-        [JsonProperty("CustomerId")]
+        [Newtonsoft.Json.JsonProperty("CustomerId")]
         public string CustomerId{ get; set; }
 
         /// <summary>
         /// 客户姓名
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
         /// <summary>
         /// 文件类型，目前只支持体检报告类型，对应的值为：HealthReport
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public string TaskType{ get; set; }
 
         /// <summary>
         /// 报告年份
         /// </summary>
-        [JsonProperty("Year")]
+        [Newtonsoft.Json.JsonProperty("Year")]
         public string Year{ get; set; }
 
         /// <summary>
         /// 报告文件上传的地址列表，需按顺序排列。如果使用ImageList参数，置为空数组即可
         /// </summary>
-        [JsonProperty("FileList")]
+        [Newtonsoft.Json.JsonProperty("FileList")]
         public string[] FileList{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Cii.V20201210.Models
         /// LifeInsurance：寿险
         /// AccidentInsurance：意外险
         /// </summary>
-        [JsonProperty("InsuranceTypes")]
+        [Newtonsoft.Json.JsonProperty("InsuranceTypes")]
         public string[] InsuranceTypes{ get; set; }
 
         /// <summary>
         /// 报告上传的图片内容数组，图片内容采用base64编码，需按顺序排列
         /// </summary>
-        [JsonProperty("ImageList")]
+        [Newtonsoft.Json.JsonProperty("ImageList")]
         public string[] ImageList{ get; set; }
 
 

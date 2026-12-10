@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentAppMcpServerDTO : AbstractModel
+    public class AgentAppMcpServerDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>mcp server id</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>是否需要鉴权（已废弃，请勿使用）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NeedAuth")]
+        [Newtonsoft.Json.JsonProperty("NeedAuth")]
         [System.Obsolete]
         public bool? NeedAuth{ get; set; }
 
@@ -42,7 +40,7 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>凭据代填的ID（已废弃，请勿使用）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AgentCredentialID")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialID")]
         [System.Obsolete]
         public string AgentCredentialID{ get; set; }
 
@@ -50,14 +48,14 @@ namespace TencentCloud.Apis.V20240801.Models
         /// <p>应用为OAuth2认证时，sse模式请求mcp时的资源标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SSEResourceIdentifier")]
+        [Newtonsoft.Json.JsonProperty("SSEResourceIdentifier")]
         public string SSEResourceIdentifier{ get; set; }
 
         /// <summary>
         /// <p>应用为OAuth2认证时，streamable模式请求mcp时的资源标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StreamableResourceIdentifier")]
+        [Newtonsoft.Json.JsonProperty("StreamableResourceIdentifier")]
         public string StreamableResourceIdentifier{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEvaluationJudgeAdjustmentResponseRequest : AbstractModel
+    public class DescribeEvaluationJudgeAdjustmentResponseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// 调试推理待评测模型配置详情
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public EvalModel Model{ get; set; }
 
         /// <summary>
         /// 调试推理数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string[] Data{ get; set; }
 
         /// <summary>
         /// 数据集详情
         /// </summary>
-        [JsonProperty("Dataset")]
+        [Newtonsoft.Json.JsonProperty("Dataset")]
         public SimpleCFSConfig Dataset{ get; set; }
 
 

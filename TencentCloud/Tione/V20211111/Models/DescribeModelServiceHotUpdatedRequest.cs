@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeModelServiceHotUpdatedRequest : AbstractModel
+    public class DescribeModelServiceHotUpdatedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像信息，配置服务运行所需的镜像地址等信息
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// 模型信息，需要挂载模型时填写
         /// </summary>
-        [JsonProperty("ModelInfo")]
+        [Newtonsoft.Json.JsonProperty("ModelInfo")]
         public ModelInfo ModelInfo{ get; set; }
 
         /// <summary>
         /// 挂载信息
         /// </summary>
-        [JsonProperty("VolumeMount")]
+        [Newtonsoft.Json.JsonProperty("VolumeMount")]
         public VolumeMount VolumeMount{ get; set; }
 
 

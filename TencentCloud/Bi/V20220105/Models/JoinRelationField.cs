@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JoinRelationField : AbstractModel
+    public class JoinRelationField : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段关联关系id,前端使用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldJoinId")]
+        [Newtonsoft.Json.JsonProperty("FieldJoinId")]
         public string FieldJoinId{ get; set; }
 
         /// <summary>
         /// 原表字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceField")]
+        [Newtonsoft.Json.JsonProperty("SourceField")]
         public TableField SourceField{ get; set; }
 
         /// <summary>
         /// 目标表字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetField")]
+        [Newtonsoft.Json.JsonProperty("TargetField")]
         public TableField TargetField{ get; set; }
 
 

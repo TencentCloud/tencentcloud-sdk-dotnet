@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileObject : AbstractModel
+    public class FileObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件标识符，可在各个API中引用。
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 对象类型，始终为 file。
         /// </summary>
-        [JsonProperty("Object")]
+        [Newtonsoft.Json.JsonProperty("Object")]
         public string Object{ get; set; }
 
         /// <summary>
         /// 文件大小，单位为字节。
         /// </summary>
-        [JsonProperty("Bytes")]
+        [Newtonsoft.Json.JsonProperty("Bytes")]
         public ulong? Bytes{ get; set; }
 
         /// <summary>
         /// 文件创建时的 Unix 时间戳（秒）。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public long? CreatedAt{ get; set; }
 
         /// <summary>
         /// 文件名。
         /// </summary>
-        [JsonProperty("Filename")]
+        [Newtonsoft.Json.JsonProperty("Filename")]
         public string Filename{ get; set; }
 
         /// <summary>
         /// 上传文件的用途。
         /// </summary>
-        [JsonProperty("Purpose")]
+        [Newtonsoft.Json.JsonProperty("Purpose")]
         public string Purpose{ get; set; }
 
 

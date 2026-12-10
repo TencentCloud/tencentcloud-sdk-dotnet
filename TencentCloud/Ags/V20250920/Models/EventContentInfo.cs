@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventContentInfo : AbstractModel
+    public class EventContentInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色，最大长度 64 字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Role")]
+        [Newtonsoft.Json.JsonProperty("Role")]
         public string Role{ get; set; }
 
         /// <summary>
         /// 内容片段列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Parts")]
+        [Newtonsoft.Json.JsonProperty("Parts")]
         public EventPartInfo[] Parts{ get; set; }
 
 

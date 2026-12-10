@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskGroup : AbstractModel
+    public class DiskGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 磁盘规格。
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public DiskSpec Spec{ get; set; }
 
         /// <summary>
         /// 同类型磁盘数量。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

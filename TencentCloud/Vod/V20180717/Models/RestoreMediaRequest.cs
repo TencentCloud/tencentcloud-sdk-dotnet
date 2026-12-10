@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreMediaRequest : AbstractModel
+    public class RestoreMediaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体文件唯一标识列表，最大长度：100。
         /// </summary>
-        [JsonProperty("FileIds")]
+        [Newtonsoft.Json.JsonProperty("FileIds")]
         public string[] FileIds{ get; set; }
 
         /// <summary>
         /// 解冻出的临时媒体文件的可访问持续时长，必须大于0，单位为“天”。
         /// </summary>
-        [JsonProperty("RestoreDay")]
+        [Newtonsoft.Json.JsonProperty("RestoreDay")]
         public ulong? RestoreDay{ get; set; }
 
         /// <summary>
         /// <b>点播[应用](/document/product/266/14574) ID。从2023年12月25日起开通点播的客户，如访问点播应用中的资源（无论是默认应用还是新创建的应用），必须将该字段填写为应用 ID。</b>
         /// </summary>
-        [JsonProperty("SubAppId")]
+        [Newtonsoft.Json.JsonProperty("SubAppId")]
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>标准模式：Standard，解冻任务在24小时后完成。</li>
         /// <li>批量模式：Bulk，解冻任务在48小时后完成。</li>
         /// </summary>
-        [JsonProperty("RestoreTier")]
+        [Newtonsoft.Json.JsonProperty("RestoreTier")]
         public string RestoreTier{ get; set; }
 
 

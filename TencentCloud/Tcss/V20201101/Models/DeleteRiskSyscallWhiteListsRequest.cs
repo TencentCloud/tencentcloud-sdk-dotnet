@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteRiskSyscallWhiteListsRequest : AbstractModel
+    public class DeleteRiskSyscallWhiteListsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白名单ids
         /// </summary>
-        [JsonProperty("WhiteListIdSet")]
+        [Newtonsoft.Json.JsonProperty("WhiteListIdSet")]
         public string[] WhiteListIdSet{ get; set; }
 
 

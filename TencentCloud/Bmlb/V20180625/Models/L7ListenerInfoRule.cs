@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L7ListenerInfoRule : AbstractModel
+    public class L7ListenerInfoRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 转发域名实例ID。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 当前绑定关系的健康检查状态（Dead代表不健康，Alive代表健康）。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 创建时间戳。
         /// </summary>
-        [JsonProperty("AddTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AddTimestamp")]
         public string AddTimestamp{ get; set; }
 
         /// <summary>
         /// 该转发域名下面的转发路径列表。
         /// </summary>
-        [JsonProperty("LocationSet")]
+        [Newtonsoft.Json.JsonProperty("LocationSet")]
         public L7ListenerInfoLocation[] LocationSet{ get; set; }
 
 

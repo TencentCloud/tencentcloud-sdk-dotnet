@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastVideoSetting : AbstractModel
+    public class MediaCastVideoSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频宽度，单位：px，默认值为1280。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 视频高度，单位：px，默认值为720。支持的视频分辨率最大为1920*1080。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 视频码率，单位：kbps，默认值为2500。最大值为10000 kbps。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// 视频帧率，单位：Hz，默认值为25。最大值为60。
         /// </summary>
-        [JsonProperty("FrameRate")]
+        [Newtonsoft.Json.JsonProperty("FrameRate")]
         public float? FrameRate{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetworkInterfaceLimitRequest : AbstractModel
+    public class DescribeNetworkInterfaceLimitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要查询的CVM实例ID或弹性网卡ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

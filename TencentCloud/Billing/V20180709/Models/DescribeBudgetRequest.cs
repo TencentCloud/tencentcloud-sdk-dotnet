@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBudgetRequest : AbstractModel
+    public class DescribeBudgetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页码，整型
         /// </summary>
-        [JsonProperty("PageNo")]
+        [Newtonsoft.Json.JsonProperty("PageNo")]
         public long? PageNo{ get; set; }
 
         /// <summary>
         /// 每页数目，整型
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 预算项目id
         /// </summary>
-        [JsonProperty("BudgetId")]
+        [Newtonsoft.Json.JsonProperty("BudgetId")]
         public string BudgetId{ get; set; }
 
         /// <summary>
         /// 预算名称
         /// </summary>
-        [JsonProperty("BudgetName")]
+        [Newtonsoft.Json.JsonProperty("BudgetName")]
         public string BudgetName{ get; set; }
 
         /// <summary>
         /// EXPIRED失效，ACTIVE生效中， ACTIVATED待生效
         /// </summary>
-        [JsonProperty("BudgetStatus")]
+        [Newtonsoft.Json.JsonProperty("BudgetStatus")]
         public string BudgetStatus{ get; set; }
 
         /// <summary>
         /// DAY天 MONTH月度 QUARTER季度 YEAR年度
         /// </summary>
-        [JsonProperty("CycleTypes")]
+        [Newtonsoft.Json.JsonProperty("CycleTypes")]
         public string[] CycleTypes{ get; set; }
 
 

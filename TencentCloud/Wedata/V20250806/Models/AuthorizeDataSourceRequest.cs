@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthorizeDataSourceRequest : AbstractModel
+    public class AuthorizeDataSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源ID
         /// </summary>
-        [JsonProperty("DataSourceId")]
+        [Newtonsoft.Json.JsonProperty("DataSourceId")]
         public string DataSourceId{ get; set; }
 
         /// <summary>
         /// 授权给的目标项目id
         /// </summary>
-        [JsonProperty("AuthProjectId")]
+        [Newtonsoft.Json.JsonProperty("AuthProjectId")]
         public string AuthProjectId{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 与AuthProjectId参数只能选填一个
         /// 当授权给多个对象时，项目id必须一致
         /// </summary>
-        [JsonProperty("AuthUsers")]
+        [Newtonsoft.Json.JsonProperty("AuthUsers")]
         public string[] AuthUsers{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitHunyuanTo3DUVJobRequest : AbstractModel
+    public class SubmitHunyuanTo3DUVJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需进行UV展开的3D文件URL，可支持FBX,OBJ,GLB格式。
         /// </summary>
-        [JsonProperty("File")]
+        [Newtonsoft.Json.JsonProperty("File")]
         public InputFile3D File{ get; set; }
 
 

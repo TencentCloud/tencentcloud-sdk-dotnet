@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEDRManualScanRequest : AbstractModel
+    public class CreateEDRManualScanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产选择方式：all-全部资产/tag-按标签选择(仅主机)/direct-直接选择</p>
         /// </summary>
-        [JsonProperty("AssetSelectionType")]
+        [Newtonsoft.Json.JsonProperty("AssetSelectionType")]
         public string AssetSelectionType{ get; set; }
 
         /// <summary>
         /// <p>检测模式：full-全盘检测/quick-快速检测/include-仅检测指定路径/exclude-排除指定路径</p>
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public string ScanType{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>直接选择的主机列表（AssetSelectionType=direct或all时使用）</p>
         /// </summary>
-        [JsonProperty("InstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] InstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>剔除的主机列表（AssetSelectionType=all时使用）</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDsWithAppId")]
         public InstanceIDWithAppIdItem[] ExcludeInstanceIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>主机对应的标签ID</p>
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public ulong?[] TagIds{ get; set; }
 
         /// <summary>
         /// <p>直接选择的集群列表</p>
         /// </summary>
-        [JsonProperty("ClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDsWithAppId")]
         public ClusterWithAppIdItem[] ClusterIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>剔除的集群列表（AssetSelectionType=all时使用）</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDsWithAppId")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDsWithAppId")]
         public ClusterWithAppIdItem[] ExcludeClusterIDsWithAppId{ get; set; }
 
         /// <summary>
         /// <p>自选路径列表（ScanType=include或exclude时必填，最多100条）</p>
         /// </summary>
-        [JsonProperty("CustomPaths")]
+        [Newtonsoft.Json.JsonProperty("CustomPaths")]
         public string[] CustomPaths{ get; set; }
 
         /// <summary>
         /// <p>超时时间（秒），上限7200</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>是否开启深度检测：0-否/1-是</p>
         /// </summary>
-        [JsonProperty("EnableMemShellScan")]
+        [Newtonsoft.Json.JsonProperty("EnableMemShellScan")]
         public long? EnableMemShellScan{ get; set; }
 
 

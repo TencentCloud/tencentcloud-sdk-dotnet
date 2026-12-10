@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDBDiagReportUrlsRequest : AbstractModel
+    public class CreateDBDiagReportUrlsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务产品类型，支持值包括：&quot;mysql&quot; - 云数据库 MySQL，&quot;redis&quot; - 云数据库 Redis，&quot;cynosdb&quot; - 云数据库 TDSQL-C for MySQL，&quot;mongodb&quot; - 云数据库 MongoDB，&quot;postgres&quot; - 云数据库 PostgreSQL。</p>
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// <p>异步任务ID列表。</p>
         /// </summary>
-        [JsonProperty("AsyncRequestIds")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestIds")]
         public long?[] AsyncRequestIds{ get; set; }
 
 

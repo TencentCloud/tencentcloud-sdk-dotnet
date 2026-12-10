@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupGlobalConfs : AbstractModel
+    public class GroupGlobalConfs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 伸缩组信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupGlobalConf")]
+        [Newtonsoft.Json.JsonProperty("GroupGlobalConf")]
         public AutoScaleResourceConf GroupGlobalConf{ get; set; }
 
         /// <summary>
         /// 当前伸缩组扩容出来的节点数量。
         /// </summary>
-        [JsonProperty("CurrentNodes")]
+        [Newtonsoft.Json.JsonProperty("CurrentNodes")]
         public long? CurrentNodes{ get; set; }
 
         /// <summary>
         /// 当前伸缩组扩容出来的后付费节点数量。
         /// </summary>
-        [JsonProperty("CurrentPostPaidNodes")]
+        [Newtonsoft.Json.JsonProperty("CurrentPostPaidNodes")]
         public long? CurrentPostPaidNodes{ get; set; }
 
         /// <summary>
         /// 当前伸缩组扩容出来的竞价实例节点数量。
         /// </summary>
-        [JsonProperty("CurrentSpotPaidNodes")]
+        [Newtonsoft.Json.JsonProperty("CurrentSpotPaidNodes")]
         public long? CurrentSpotPaidNodes{ get; set; }
 
 

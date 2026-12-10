@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcSubjectOutput : AbstractModel
+    public class CreateAigcSubjectOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>主体ID。</p>
         /// </summary>
-        [JsonProperty("SubjectId")]
+        [Newtonsoft.Json.JsonProperty("SubjectId")]
         public string SubjectId{ get; set; }
 
         /// <summary>
         /// <p>主体信息。</p>
         /// </summary>
-        [JsonProperty("SubjectInfo")]
+        [Newtonsoft.Json.JsonProperty("SubjectInfo")]
         public string SubjectInfo{ get; set; }
 
 

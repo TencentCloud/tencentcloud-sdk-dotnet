@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaQualityRestorationTaskResult : AbstractModel
+    public class MediaQualityRestorationTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 画质重生任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 画质重生处理后文件的详细信息。
         /// </summary>
-        [JsonProperty("SubTaskResult")]
+        [Newtonsoft.Json.JsonProperty("SubTaskResult")]
         public SubTaskResultItem[] SubTaskResult{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTableColumnsRequest : AbstractModel
+    public class GetTableColumnsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据表GUID
         /// </summary>
-        [JsonProperty("TableGuid")]
+        [Newtonsoft.Json.JsonProperty("TableGuid")]
         public string TableGuid{ get; set; }
 
 

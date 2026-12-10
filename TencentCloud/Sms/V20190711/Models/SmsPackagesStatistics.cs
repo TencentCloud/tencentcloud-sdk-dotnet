@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Sms.V20190711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmsPackagesStatistics : AbstractModel
+    public class SmsPackagesStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>套餐包创建时间，标准时间，例如：2019-10-08 17:18:37。</p>
         /// </summary>
-        [JsonProperty("PackageCreateTime")]
+        [Newtonsoft.Json.JsonProperty("PackageCreateTime")]
         public string PackageCreateTime{ get; set; }
 
         /// <summary>
         /// <p>套餐包创建时间，UNIX 时间戳。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("PackageCreateUnixTime")]
+        [Newtonsoft.Json.JsonProperty("PackageCreateUnixTime")]
         public ulong? PackageCreateUnixTime{ get; set; }
 
         /// <summary>
         /// <p>套餐包生效时间，标准时间，例如：2019-10-08 17:18:37。</p>
         /// </summary>
-        [JsonProperty("PackageEffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("PackageEffectiveTime")]
         public string PackageEffectiveTime{ get; set; }
 
         /// <summary>
         /// <p>套餐包生效时间，UNIX 时间戳。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("PackageEffectiveUnixTime")]
+        [Newtonsoft.Json.JsonProperty("PackageEffectiveUnixTime")]
         public ulong? PackageEffectiveUnixTime{ get; set; }
 
         /// <summary>
         /// <p>套餐包过期时间，标准时间，例如：2019-10-08 17:18:37。</p>
         /// </summary>
-        [JsonProperty("PackageExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("PackageExpiredTime")]
         public string PackageExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>套餐包过期时间，UNIX 时间戳。</p><p>单位：秒</p>
         /// </summary>
-        [JsonProperty("PackageExpiredUnixTime")]
+        [Newtonsoft.Json.JsonProperty("PackageExpiredUnixTime")]
         public ulong? PackageExpiredUnixTime{ get; set; }
 
         /// <summary>
         /// <p>套餐包条数。</p><p>单位：条</p>
         /// </summary>
-        [JsonProperty("AmountOfPackage")]
+        [Newtonsoft.Json.JsonProperty("AmountOfPackage")]
         public ulong? AmountOfPackage{ get; set; }
 
         /// <summary>
         /// <p>套餐包类别。</p><p>枚举值：</p><ul><li>0： 赠送套餐包</li><li>1： 购买套餐包</li></ul>
         /// </summary>
-        [JsonProperty("TypeOfPackage")]
+        [Newtonsoft.Json.JsonProperty("TypeOfPackage")]
         public ulong? TypeOfPackage{ get; set; }
 
         /// <summary>
         /// <p>套餐包 ID。</p>
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public ulong? PackageId{ get; set; }
 
         /// <summary>
         /// <p>当前使用量。</p><p>单位：条</p>
         /// </summary>
-        [JsonProperty("CurrentUsage")]
+        [Newtonsoft.Json.JsonProperty("CurrentUsage")]
         public ulong? CurrentUsage{ get; set; }
 
 

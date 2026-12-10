@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaDataSumResponse : AbstractModel
+    public class DescribeCaptchaDataSumResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求总量
         /// </summary>
-        [JsonProperty("GetSum")]
+        [Newtonsoft.Json.JsonProperty("GetSum")]
         public long? GetSum{ get; set; }
 
         /// <summary>
         /// 请求验证成功量
         /// </summary>
-        [JsonProperty("VfySuccSum")]
+        [Newtonsoft.Json.JsonProperty("VfySuccSum")]
         public long? VfySuccSum{ get; set; }
 
         /// <summary>
         /// 请求验证量
         /// </summary>
-        [JsonProperty("VfySum")]
+        [Newtonsoft.Json.JsonProperty("VfySum")]
         public long? VfySum{ get; set; }
 
         /// <summary>
         /// 拦截攻击量
         /// </summary>
-        [JsonProperty("AttackSum")]
+        [Newtonsoft.Json.JsonProperty("AttackSum")]
         public long? AttackSum{ get; set; }
 
         /// <summary>
         /// 返回信息
         /// </summary>
-        [JsonProperty("CaptchaMsg")]
+        [Newtonsoft.Json.JsonProperty("CaptchaMsg")]
         public string CaptchaMsg{ get; set; }
 
         /// <summary>
         /// 成功返回0  其它失败
         /// </summary>
-        [JsonProperty("CaptchaCode")]
+        [Newtonsoft.Json.JsonProperty("CaptchaCode")]
         public long? CaptchaCode{ get; set; }
 
         /// <summary>
         /// 票据校验总量
         /// </summary>
-        [JsonProperty("CheckTicketSum")]
+        [Newtonsoft.Json.JsonProperty("CheckTicketSum")]
         public long? CheckTicketSum{ get; set; }
 
         /// <summary>
         /// 票据验证通过量
         /// </summary>
-        [JsonProperty("TicketThroughputSum")]
+        [Newtonsoft.Json.JsonProperty("TicketThroughputSum")]
         public long? TicketThroughputSum{ get; set; }
 
         /// <summary>
         /// 票据验证拦截量
         /// </summary>
-        [JsonProperty("TicketInterceptSum")]
+        [Newtonsoft.Json.JsonProperty("TicketInterceptSum")]
         public long? TicketInterceptSum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

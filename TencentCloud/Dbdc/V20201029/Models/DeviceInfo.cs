@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceInfo : AbstractModel
+    public class DeviceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public long? DeviceId{ get; set; }
 
         /// <summary>
         /// 设备No
         /// </summary>
-        [JsonProperty("DeviceNo")]
+        [Newtonsoft.Json.JsonProperty("DeviceNo")]
         public string DeviceNo{ get; set; }
 
         /// <summary>
         /// 设备类型
         /// </summary>
-        [JsonProperty("DevClass")]
+        [Newtonsoft.Json.JsonProperty("DevClass")]
         public string DevClass{ get; set; }
 
         /// <summary>
         /// 设备总内存，单位GB
         /// </summary>
-        [JsonProperty("MaxMemory")]
+        [Newtonsoft.Json.JsonProperty("MaxMemory")]
         public float? MaxMemory{ get; set; }
 
         /// <summary>
         /// 设备总磁盘，单位GB
         /// </summary>
-        [JsonProperty("MaxDisk")]
+        [Newtonsoft.Json.JsonProperty("MaxDisk")]
         public float? MaxDisk{ get; set; }
 
         /// <summary>
         /// 设备剩余内存，单位GB
         /// </summary>
-        [JsonProperty("RestMemory")]
+        [Newtonsoft.Json.JsonProperty("RestMemory")]
         public float? RestMemory{ get; set; }
 
         /// <summary>
         /// 设备剩余磁盘，单位GB
         /// </summary>
-        [JsonProperty("RestDisk")]
+        [Newtonsoft.Json.JsonProperty("RestDisk")]
         public float? RestDisk{ get; set; }
 
         /// <summary>
         /// 设备机器个数
         /// </summary>
-        [JsonProperty("RawDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("RawDeviceNum")]
         public ulong? RawDeviceNum{ get; set; }
 
         /// <summary>
         /// 数据库实例个数
         /// </summary>
-        [JsonProperty("InstanceNum")]
+        [Newtonsoft.Json.JsonProperty("InstanceNum")]
         public ulong? InstanceNum{ get; set; }
 
 

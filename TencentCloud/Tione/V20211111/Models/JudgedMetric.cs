@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JudgedMetric : AbstractModel
+    public class JudgedMetric : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指标名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>指标值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public float? Value{ get; set; }
 
         /// <summary>
         /// <p>值是否无效</p>
         /// </summary>
-        [JsonProperty("IsInvalid")]
+        [Newtonsoft.Json.JsonProperty("IsInvalid")]
         public bool? IsInvalid{ get; set; }
 
         /// <summary>
         /// <p>单位</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationInfo : AbstractModel
+    public class ApplicationInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用名称</p>
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// <p>Ios应用的唯一标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// <p>应用类型，formal： 正式应用，test：测试应用</p>
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// <p>license数组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Licenses")]
+        [Newtonsoft.Json.JsonProperty("Licenses")]
         public License[] Licenses{ get; set; }
 
         /// <summary>
         /// <p>license 秘钥</p>
         /// </summary>
-        [JsonProperty("LicenseKey")]
+        [Newtonsoft.Json.JsonProperty("LicenseKey")]
         public string LicenseKey{ get; set; }
 
         /// <summary>
         /// <p>安卓应用的唯一标识</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>用户应用Id</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public ulong? ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>视立方下载license的url</p>
         /// </summary>
-        [JsonProperty("LicenseUrl")]
+        [Newtonsoft.Json.JsonProperty("LicenseUrl")]
         public string LicenseUrl{ get; set; }
 
         /// <summary>
         /// <p>优图美视信息列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("XMagics")]
+        [Newtonsoft.Json.JsonProperty("XMagics")]
         public XMagicInfo[] XMagics{ get; set; }
 
         /// <summary>
         /// <p>Mac  进程名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MacBundleId")]
+        [Newtonsoft.Json.JsonProperty("MacBundleId")]
         public string MacBundleId{ get; set; }
 
         /// <summary>
         /// <p>windows 进程名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WinProcessName")]
+        [Newtonsoft.Json.JsonProperty("WinProcessName")]
         public string WinProcessName{ get; set; }
 
         /// <summary>
         /// <p>web端Domain列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DomainList")]
+        [Newtonsoft.Json.JsonProperty("DomainList")]
         public string[] DomainList{ get; set; }
 
         /// <summary>
         /// <p>账号AppId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>扩展包名数量上限</p>
         /// </summary>
-        [JsonProperty("NameLimit")]
+        [Newtonsoft.Json.JsonProperty("NameLimit")]
         public ulong? NameLimit{ get; set; }
 
         /// <summary>
         /// <p>linux 进程名</p>
         /// </summary>
-        [JsonProperty("LinuxProcessName")]
+        [Newtonsoft.Json.JsonProperty("LinuxProcessName")]
         public string LinuxProcessName{ get; set; }
 
 

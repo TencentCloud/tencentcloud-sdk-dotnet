@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySampleRateRequest : AbstractModel
+    public class ModifySampleRateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>会话采样率</p>
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public float? SampleRate{ get; set; }
 
         /// <summary>
         /// <p>录制采样率</p>
         /// </summary>
-        [JsonProperty("ReplaySampleRate")]
+        [Newtonsoft.Json.JsonProperty("ReplaySampleRate")]
         public float? ReplaySampleRate{ get; set; }
 
 

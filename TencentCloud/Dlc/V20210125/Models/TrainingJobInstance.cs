@@ -17,233 +17,231 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrainingJobInstance : AbstractModel
+    public class TrainingJobInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例 ID（即 RayJob UUID）</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>关联配置 ID</p>
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// <p>配置名称</p>
         /// </summary>
-        [JsonProperty("SpecName")]
+        [Newtonsoft.Json.JsonProperty("SpecName")]
         public string SpecName{ get; set; }
 
         /// <summary>
         /// <p>作业优先级（1-9，数字越大优先级越高）</p>
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
         /// <summary>
         /// <p>综合状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>错误信息</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>RayJob 实际启动时间（毫秒）</p>
         /// </summary>
-        [JsonProperty("JobCreateTime")]
+        [Newtonsoft.Json.JsonProperty("JobCreateTime")]
         public long? JobCreateTime{ get; set; }
 
         /// <summary>
         /// <p>RayJob 运行时长（毫秒）</p>
         /// </summary>
-        [JsonProperty("JobRunningTime")]
+        [Newtonsoft.Json.JsonProperty("JobRunningTime")]
         public long? JobRunningTime{ get; set; }
 
         /// <summary>
         /// <p>Ray Dashboard History 链接</p>
         /// </summary>
-        [JsonProperty("HistoryUrl")]
+        [Newtonsoft.Json.JsonProperty("HistoryUrl")]
         public string HistoryUrl{ get; set; }
 
         /// <summary>
         /// <p>创建人</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>子账号 UIN</p>
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>子账号名称</p>
         /// </summary>
-        [JsonProperty("SubAccountName")]
+        [Newtonsoft.Json.JsonProperty("SubAccountName")]
         public string SubAccountName{ get; set; }
 
         /// <summary>
         /// <p>创建时间（毫秒时间戳）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>资源分区 ID</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionId")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionId")]
         public string ResourcePartitionId{ get; set; }
 
         /// <summary>
         /// <p>资源分区名称</p>
         /// </summary>
-        [JsonProperty("ResourcePartitionName")]
+        [Newtonsoft.Json.JsonProperty("ResourcePartitionName")]
         public string ResourcePartitionName{ get; set; }
 
         /// <summary>
         /// <p>队列名称</p>
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// <p>所属队列别名</p>
         /// </summary>
-        [JsonProperty("QueueAlias")]
+        [Newtonsoft.Json.JsonProperty("QueueAlias")]
         public string QueueAlias{ get; set; }
 
         /// <summary>
         /// <p>提交时 runtime_env JSON</p>
         /// </summary>
-        [JsonProperty("RuntimeEnv")]
+        [Newtonsoft.Json.JsonProperty("RuntimeEnv")]
         public string RuntimeEnv{ get; set; }
 
         /// <summary>
         /// <p>提交时 entrypoint</p>
         /// </summary>
-        [JsonProperty("Entrypoint")]
+        [Newtonsoft.Json.JsonProperty("Entrypoint")]
         public string Entrypoint{ get; set; }
 
         /// <summary>
         /// <p>提交时镜像</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>提交时资源配置 JSON</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>提交时存储卷挂载配置 JSON</p>
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// <p>提交时高级参数 JSON</p>
         /// </summary>
-        [JsonProperty("AdvancedOptions")]
+        [Newtonsoft.Json.JsonProperty("AdvancedOptions")]
         public string AdvancedOptions{ get; set; }
 
         /// <summary>
         /// <p>训练子类型快照（LAB / CUSTOM_CODE / POST_TRAINING）</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// <p>提交时代码包 URL</p>
         /// </summary>
-        [JsonProperty("CodePackageUrl")]
+        [Newtonsoft.Json.JsonProperty("CodePackageUrl")]
         public string CodePackageUrl{ get; set; }
 
         /// <summary>
         /// <p>提交时 MLflow 配置 JSON</p>
         /// </summary>
-        [JsonProperty("MlFlowConfig")]
+        [Newtonsoft.Json.JsonProperty("MlFlowConfig")]
         public string MlFlowConfig{ get; set; }
 
         /// <summary>
         /// <p>Checkpoint 挂载摘要（实例级）</p>
         /// </summary>
-        [JsonProperty("CheckpointMountInfo")]
+        [Newtonsoft.Json.JsonProperty("CheckpointMountInfo")]
         public CheckpointMountInfo CheckpointMountInfo{ get; set; }
 
         /// <summary>
         /// <p>训练方式（sft / dpo / cpt / grpo），仅 POST_TRAINING 有值</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>基础模型 modelUid（仅 POST_TRAINING 有值，用于关联推理模型仓库）</p>
         /// </summary>
-        [JsonProperty("BaseModelUid")]
+        [Newtonsoft.Json.JsonProperty("BaseModelUid")]
         public string BaseModelUid{ get; set; }
 
         /// <summary>
         /// <p>基础模型名称（仅 POST_TRAINING 有值）</p>
         /// </summary>
-        [JsonProperty("BaseModelName")]
+        [Newtonsoft.Json.JsonProperty("BaseModelName")]
         public string BaseModelName{ get; set; }
 
         /// <summary>
         /// <p>标签列表（TagKey-TagValue）</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>创建实例时的数据集挂载列表快照（List&lt;DatasetMount&gt;，仅详情返回）</p>
         /// </summary>
-        [JsonProperty("Datasets")]
+        [Newtonsoft.Json.JsonProperty("Datasets")]
         public DatasetMount[] Datasets{ get; set; }
 
         /// <summary>
         /// <p>创建实例时的 Checkpoint 产出配置快照（仅详情返回）</p>
         /// </summary>
-        [JsonProperty("Checkpoint")]
+        [Newtonsoft.Json.JsonProperty("Checkpoint")]
         public CheckpointConfig Checkpoint{ get; set; }
 
         /// <summary>
         /// <p>创建实例时的调优参数快照（仅 POST_TRAINING，仅详情返回）</p>
         /// </summary>
-        [JsonProperty("TuningParams")]
+        [Newtonsoft.Json.JsonProperty("TuningParams")]
         public TrainingTuningParams TuningParams{ get; set; }
 
         /// <summary>
         /// <p>创建实例时的断点续训意图声明快照（仅详情返回）</p>
         /// </summary>
-        [JsonProperty("ResumeTraining")]
+        [Newtonsoft.Json.JsonProperty("ResumeTraining")]
         public bool? ResumeTraining{ get; set; }
 
         /// <summary>
         /// <p>自定义网络配置</p>
         /// </summary>
-        [JsonProperty("NetworkConfig")]
+        [Newtonsoft.Json.JsonProperty("NetworkConfig")]
         public string NetworkConfig{ get; set; }
 
         /// <summary>
         /// <p>断点续训来源实例 ID（仅续训产生的实例有值，仅详情返回）</p>
         /// </summary>
-        [JsonProperty("ResumeSourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ResumeSourceInstanceId")]
         public string ResumeSourceInstanceId{ get; set; }
 
 

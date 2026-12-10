@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEksContainerInstanceLogRequest : AbstractModel
+    public class DescribeEksContainerInstanceLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Eks Container Instance Id，即容器实例Id
         /// </summary>
-        [JsonProperty("EksCiId")]
+        [Newtonsoft.Json.JsonProperty("EksCiId")]
         public string EksCiId{ get; set; }
 
         /// <summary>
         /// 容器名称，单容器的实例可选填。如果为多容器实例，请指定容器名称。
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// 返回最新日志行数，默认500，最大2000。日志内容最大返回 1M 数据。
         /// </summary>
-        [JsonProperty("Tail")]
+        [Newtonsoft.Json.JsonProperty("Tail")]
         public ulong? Tail{ get; set; }
 
         /// <summary>
         /// UTC时间，RFC3339标准
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 是否是查上一个容器（如果容器退出重启了）
         /// </summary>
-        [JsonProperty("Previous")]
+        [Newtonsoft.Json.JsonProperty("Previous")]
         public bool? Previous{ get; set; }
 
         /// <summary>
         /// 查询最近多少秒内的日志
         /// </summary>
-        [JsonProperty("SinceSeconds")]
+        [Newtonsoft.Json.JsonProperty("SinceSeconds")]
         public ulong? SinceSeconds{ get; set; }
 
         /// <summary>
         /// 日志总大小限制
         /// </summary>
-        [JsonProperty("LimitBytes")]
+        [Newtonsoft.Json.JsonProperty("LimitBytes")]
         public ulong? LimitBytes{ get; set; }
 
 

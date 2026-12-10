@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetentionRuleItem : AbstractModel
+    public class RetentionRuleItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>版本保留规则</p>
         /// </summary>
-        [JsonProperty("RetentionPolicy")]
+        [Newtonsoft.Json.JsonProperty("RetentionPolicy")]
         public RetentionRule RetentionPolicy{ get; set; }
 
         /// <summary>
         /// <p>标签过滤器</p>
         /// </summary>
-        [JsonProperty("TagFilter")]
+        [Newtonsoft.Json.JsonProperty("TagFilter")]
         public FilterSelector TagFilter{ get; set; }
 
         /// <summary>
         /// <p>仓库过滤器</p>
         /// </summary>
-        [JsonProperty("RepositoryFilter")]
+        [Newtonsoft.Json.JsonProperty("RepositoryFilter")]
         public FilterSelector RepositoryFilter{ get; set; }
 
 

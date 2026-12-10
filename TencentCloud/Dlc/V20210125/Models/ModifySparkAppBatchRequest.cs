@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySparkAppBatchRequest : AbstractModel
+    public class ModifySparkAppBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要批量修改的Spark作业任务ID列表
         /// </summary>
-        [JsonProperty("SparkAppId")]
+        [Newtonsoft.Json.JsonProperty("SparkAppId")]
         public string[] SparkAppId{ get; set; }
 
         /// <summary>
         /// 引擎ID
         /// </summary>
-        [JsonProperty("DataEngine")]
+        [Newtonsoft.Json.JsonProperty("DataEngine")]
         public string DataEngine{ get; set; }
 
         /// <summary>
         /// driver规格：small,medium,large,xlarge；内存型(引擎类型)：m.small,m.medium,m.large,m.xlarge
         /// </summary>
-        [JsonProperty("AppDriverSize")]
+        [Newtonsoft.Json.JsonProperty("AppDriverSize")]
         public string AppDriverSize{ get; set; }
 
         /// <summary>
         /// executor规格：small,medium,large,xlarge；内存型(引擎类型)：m.small,m.medium,m.large,m.xlarge
         /// </summary>
-        [JsonProperty("AppExecutorSize")]
+        [Newtonsoft.Json.JsonProperty("AppExecutorSize")]
         public string AppExecutorSize{ get; set; }
 
         /// <summary>
         /// 指定executor数量，最小值为1，最大值小于集群规格
         /// </summary>
-        [JsonProperty("AppExecutorNums")]
+        [Newtonsoft.Json.JsonProperty("AppExecutorNums")]
         public ulong? AppExecutorNums{ get; set; }
 
         /// <summary>
         /// 指定executor max数量（动态配置场景下），最小值为1，最大值小于集群规格（当ExecutorMaxNumbers小于ExecutorNums时，改值设定为ExecutorNums）
         /// </summary>
-        [JsonProperty("AppExecutorMaxNumbers")]
+        [Newtonsoft.Json.JsonProperty("AppExecutorMaxNumbers")]
         public ulong? AppExecutorMaxNumbers{ get; set; }
 
         /// <summary>
         /// 任务资源配置是否继承集群模板，0（默认）不继承，1：继承
         /// </summary>
-        [JsonProperty("IsInherit")]
+        [Newtonsoft.Json.JsonProperty("IsInherit")]
         public ulong? IsInherit{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTacticRequest : AbstractModel
+    public class DescribeTacticRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略ID
         /// </summary>
-        [JsonProperty("TacticID")]
+        [Newtonsoft.Json.JsonProperty("TacticID")]
         public long? TacticID{ get; set; }
 
 

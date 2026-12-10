@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSnapshotOverviewRequest : AbstractModel
+    public class DescribeSnapshotOverviewRequest : TencentCloud.Common.AbstractModel
     {
         
 

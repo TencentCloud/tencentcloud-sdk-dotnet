@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Snapshot : AbstractModel
+    public class Snapshot : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>快照所在的位置。</p>
         /// </summary>
-        [JsonProperty("Placement")]
+        [Newtonsoft.Json.JsonProperty("Placement")]
         public Placement Placement{ get; set; }
 
         /// <summary>
         /// <p>是否为跨地域复制的快照。取值范围：</p><ul>    <li>true：表示为跨地域复制的快照。</li>    <li>false：本地域的快照。</li></ul>
         /// </summary>
-        [JsonProperty("CopyFromRemote")]
+        [Newtonsoft.Json.JsonProperty("CopyFromRemote")]
         public bool? CopyFromRemote{ get; set; }
 
         /// <summary>
         /// <p>快照的状态。取值范围：</p><ul>    <li>NORMAL：正常</li>    <li>CREATING：创建中</li>    <li>ROLLBACKING：回滚中</li>    <li>COPYING_FROM_REMOTE：跨地域复制中</li>    <li>CHECKING_COPIED：复制校验中</li>    <li>TORECYCLE：待回收</li></ul>
         /// </summary>
-        [JsonProperty("SnapshotState")]
+        [Newtonsoft.Json.JsonProperty("SnapshotState")]
         public string SnapshotState{ get; set; }
 
         /// <summary>
         /// <p>是否为永久快照。取值范围：</p><ul>    <li>true：永久快照</li>    <li>false：非永久快照</li></ul>
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// <p>快照名称，用户自定义的快照别名。调用<a href="/document/product/362/15650">ModifySnapshotAttribute</a>可修改此字段。</p>
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
         /// <p>快照到期时间。如果快照为永久保留，此字段为空。</p>
         /// </summary>
-        [JsonProperty("DeadlineTime")]
+        [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
         /// <p>快照创建进度百分比，快照创建成功后此字段恒为100。</p>
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public ulong? Percent{ get; set; }
 
         /// <summary>
         /// <p>快照关联的镜像列表。</p>
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public Image[] Images{ get; set; }
 
         /// <summary>
         /// <p>快照当前被共享数。</p>
         /// </summary>
-        [JsonProperty("ShareReference")]
+        [Newtonsoft.Json.JsonProperty("ShareReference")]
         public ulong? ShareReference{ get; set; }
 
         /// <summary>
         /// <p>快照类型，目前该项取值可以为<code>PRIVATE_SNAPSHOT</code>（私有快照）或者<code>SHARED_SNAPSHOT</code>（共享快照）</p>
         /// </summary>
-        [JsonProperty("SnapshotType")]
+        [Newtonsoft.Json.JsonProperty("SnapshotType")]
         public string SnapshotType{ get; set; }
 
         /// <summary>
         /// <p>创建此快照的云硬盘大小，单位GiB。</p>
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// <p>创建此快照的云硬盘ID。</p>
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// <p>快照正在跨地域复制的目的地域，若没有则返回<code>[]</code>。</p>
         /// </summary>
-        [JsonProperty("CopyingToRegions")]
+        [Newtonsoft.Json.JsonProperty("CopyingToRegions")]
         public string[] CopyingToRegions{ get; set; }
 
         /// <summary>
         /// <p>是否为加密盘创建的快照。取值范围：</p><ul>    <li>true：该快照为加密盘创建的</li>    <li>false：非加密盘创建的快照</li></ul>
         /// </summary>
-        [JsonProperty("Encrypt")]
+        [Newtonsoft.Json.JsonProperty("Encrypt")]
         public bool? Encrypt{ get; set; }
 
         /// <summary>
         /// <p>快照的创建时间。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>快照关联的镜像个数。</p>
         /// </summary>
-        [JsonProperty("ImageCount")]
+        [Newtonsoft.Json.JsonProperty("ImageCount")]
         public ulong? ImageCount{ get; set; }
 
         /// <summary>
         /// <p>创建此快照的云硬盘类型。取值范围：</p><ul>    <li>SYSTEM_DISK：系统盘</li>    <li>DATA_DISK：数据盘</li></ul>
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// <p>快照ID。</p>
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// <p>快照开始共享的时间。</p>
         /// </summary>
-        [JsonProperty("TimeStartShare")]
+        [Newtonsoft.Json.JsonProperty("TimeStartShare")]
         public string TimeStartShare{ get; set; }
 
         /// <summary>
         /// <p>快照绑定的标签列表。</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>快照是否锁定。取值范围：</p><ul>    <li>true：已锁定</li>    <li>false：未锁定</li></ul>
         /// </summary>
-        [JsonProperty("IsLocked")]
+        [Newtonsoft.Json.JsonProperty("IsLocked")]
         public bool? IsLocked{ get; set; }
 
         /// <summary>
         /// <p>快照记录的最新修改时间</p>
         /// </summary>
-        [JsonProperty("LatestModifyTime")]
+        [Newtonsoft.Json.JsonProperty("LatestModifyTime")]
         public string LatestModifyTime{ get; set; }
 
         /// <summary>
         /// <p>自动快照策略ID，仅当该快照由自动快照策略方式创建时才会返回。</p>
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// <p>快照模式。取值为 INSTANT_SNAPSHOT 表示极速快照，STANDARD_SNAPSHOT 表示普通快照。</p><p>枚举值：</p><ul><li>INSTANT_SNAPSHOT： 极速快照</li><li>STANDARD_SNAPSHOT： 普通快照</li></ul>
         /// </summary>
-        [JsonProperty("SnapshotMode")]
+        [Newtonsoft.Json.JsonProperty("SnapshotMode")]
         public string SnapshotMode{ get; set; }
 
 

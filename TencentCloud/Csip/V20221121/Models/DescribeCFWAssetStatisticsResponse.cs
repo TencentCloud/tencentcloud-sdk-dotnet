@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCFWAssetStatisticsResponse : AbstractModel
+    public class DescribeCFWAssetStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络资产总数
         /// </summary>
-        [JsonProperty("NetworkTotal")]
+        [Newtonsoft.Json.JsonProperty("NetworkTotal")]
         public long? NetworkTotal{ get; set; }
 
         /// <summary>
         /// 资产clb数量
         /// </summary>
-        [JsonProperty("ClbTotal")]
+        [Newtonsoft.Json.JsonProperty("ClbTotal")]
         public long? ClbTotal{ get; set; }
 
         /// <summary>
         /// nat数量
         /// </summary>
-        [JsonProperty("NatTotal")]
+        [Newtonsoft.Json.JsonProperty("NatTotal")]
         public long? NatTotal{ get; set; }
 
         /// <summary>
         /// 公网ip数量
         /// </summary>
-        [JsonProperty("PublicAssetTotal")]
+        [Newtonsoft.Json.JsonProperty("PublicAssetTotal")]
         public long? PublicAssetTotal{ get; set; }
 
         /// <summary>
         /// 主机数量
         /// </summary>
-        [JsonProperty("CVMAssetTotal")]
+        [Newtonsoft.Json.JsonProperty("CVMAssetTotal")]
         public long? CVMAssetTotal{ get; set; }
 
         /// <summary>
         /// 配置风险
         /// </summary>
-        [JsonProperty("CFGTotal")]
+        [Newtonsoft.Json.JsonProperty("CFGTotal")]
         public long? CFGTotal{ get; set; }
 
         /// <summary>
         /// 端口风险
         /// </summary>
-        [JsonProperty("PortTotal")]
+        [Newtonsoft.Json.JsonProperty("PortTotal")]
         public long? PortTotal{ get; set; }
 
         /// <summary>
         /// 内容风险
         /// </summary>
-        [JsonProperty("WebsiteTotal")]
+        [Newtonsoft.Json.JsonProperty("WebsiteTotal")]
         public long? WebsiteTotal{ get; set; }
 
         /// <summary>
         /// 风险服务暴露
         /// </summary>
-        [JsonProperty("ServerTotal")]
+        [Newtonsoft.Json.JsonProperty("ServerTotal")]
         public long? ServerTotal{ get; set; }
 
         /// <summary>
         /// 弱口令风险
         /// </summary>
-        [JsonProperty("WeakPasswordTotal")]
+        [Newtonsoft.Json.JsonProperty("WeakPasswordTotal")]
         public long? WeakPasswordTotal{ get; set; }
 
         /// <summary>
         /// 漏洞风险
         /// </summary>
-        [JsonProperty("VULTotal")]
+        [Newtonsoft.Json.JsonProperty("VULTotal")]
         public long? VULTotal{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAgeDetectTaskRequest : AbstractModel
+    public class CreateAgeDetectTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public long? BizId{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Gme.V20180711.Models
         /// <li>DataId：数据的唯一ID</li>
         /// <li>Url：数据文件的url，为 urlencode 编码，流式则为拉流地址</li>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public AgeDetectTask[] Tasks{ get; set; }
 
         /// <summary>
         /// 任务结束时gme后台会自动触发回调
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public string Callback{ get; set; }
 
 

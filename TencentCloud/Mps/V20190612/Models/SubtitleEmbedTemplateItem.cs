@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleEmbedTemplateItem : AbstractModel
+    public class SubtitleEmbedTemplateItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字幕压制模板唯一标识
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 字幕压制模板名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 字幕压制模板描述信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -50,38 +48,38 @@ namespace TencentCloud.Mps.V20190612.Models
         /// * Custom：用户自定义模板。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 删除标记，0 未删除 1 删除
         /// </summary>
-        [JsonProperty("DeleteTag")]
+        [Newtonsoft.Json.JsonProperty("DeleteTag")]
         public long? DeleteTag{ get; set; }
 
         /// <summary>
         /// 模板创建时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 模板最后修改时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/862/37710#52)。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 字幕压制模块配置
         /// </summary>
-        [JsonProperty("SubtitleEmbedConfig")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEmbedConfig")]
         public SubtitleEmbedConfig SubtitleEmbedConfig{ get; set; }
 
         /// <summary>
         /// 字幕压制模板英文名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AliasName")]
+        [Newtonsoft.Json.JsonProperty("AliasName")]
         public string AliasName{ get; set; }
 
 

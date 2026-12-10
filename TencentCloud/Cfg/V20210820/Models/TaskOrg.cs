@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskOrg : AbstractModel
+    public class TaskOrg : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 演练角色
         /// </summary>
-        [JsonProperty("TaskRole")]
+        [Newtonsoft.Json.JsonProperty("TaskRole")]
         public string TaskRole{ get; set; }
 
         /// <summary>
         /// 负责人
         /// </summary>
-        [JsonProperty("TaskOperator")]
+        [Newtonsoft.Json.JsonProperty("TaskOperator")]
         public string TaskOperator{ get; set; }
 
 

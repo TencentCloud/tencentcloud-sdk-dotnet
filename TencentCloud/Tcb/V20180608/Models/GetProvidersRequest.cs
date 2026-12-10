@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetProvidersRequest : AbstractModel
+    public class GetProvidersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境 ID，用于指定需要查询配置第三方身份源的云开发环境。
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
 

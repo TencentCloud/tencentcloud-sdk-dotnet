@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckBashPolicyParamsRequest : AbstractModel
+    public class CheckBashPolicyParamsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,37 +29,37 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// <li>Name PProcess 父进程</li>
         /// <li>Name AProcess 祖先进程</li>
         /// </summary>
-        [JsonProperty("CheckField")]
+        [Newtonsoft.Json.JsonProperty("CheckField")]
         public string CheckField{ get; set; }
 
         /// <summary>
         /// 在事件列表中新增白名时需要提交事件ID
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public ulong? EventId{ get; set; }
 
         /// <summary>
         /// 填入的规则名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 该字段不在维护,如果填入该参数,自动替换到Rules.Process
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public string Rule{ get; set; }
 
         /// <summary>
         /// 编辑时传的规则id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 规则表达式
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public PolicyRules Rules{ get; set; }
 
 

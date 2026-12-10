@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPRegionInfo : AbstractModel
+    public class IPRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IP 地址，IPV4 或 IPV6。
         /// </summary>
-        [JsonProperty("IP")]
+        [Newtonsoft.Json.JsonProperty("IP")]
         public string IP{ get; set; }
 
         /// <summary>
@@ -35,7 +33,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>yes：该 IP 属于 EdgeOne 节点；</li>
         /// <li>no：该 IP 不属于 EdgeOne 节点。</li>
         /// </summary>
-        [JsonProperty("IsEdgeOneIP")]
+        [Newtonsoft.Json.JsonProperty("IsEdgeOneIP")]
         public string IsEdgeOneIP{ get; set; }
 
 

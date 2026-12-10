@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JoinRoomInput : AbstractModel
+    public class JoinRoomInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC进房参数
         /// </summary>
-        [JsonProperty("TRTCJoinRoomInput")]
+        [Newtonsoft.Json.JsonProperty("TRTCJoinRoomInput")]
         public TRTCJoinRoomInput TRTCJoinRoomInput{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSpaceKibanaToolsRequest : AbstractModel
+    public class DescribeSpaceKibanaToolsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// space的ID
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
 

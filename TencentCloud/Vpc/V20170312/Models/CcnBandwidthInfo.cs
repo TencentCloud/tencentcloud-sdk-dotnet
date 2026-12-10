@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnBandwidthInfo : AbstractModel
+    public class CcnBandwidthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 带宽所属的云联网ID。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 实例的创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 实例的过期时间
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// 带宽实例的唯一ID。
         /// </summary>
-        [JsonProperty("RegionFlowControlId")]
+        [Newtonsoft.Json.JsonProperty("RegionFlowControlId")]
         public string RegionFlowControlId{ get; set; }
 
         /// <summary>
         /// 带宽是否自动续费的标记。
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public string RenewFlag{ get; set; }
 
         /// <summary>
         /// 描述带宽的地域和限速上限信息。在地域间限速的情况下才会返回参数，出口限速模式不返回。
         /// </summary>
-        [JsonProperty("CcnRegionBandwidthLimit")]
+        [Newtonsoft.Json.JsonProperty("CcnRegionBandwidthLimit")]
         public CcnRegionBandwidthLimit CcnRegionBandwidthLimit{ get; set; }
 
         /// <summary>
         /// 云市场实例ID。
         /// </summary>
-        [JsonProperty("MarketId")]
+        [Newtonsoft.Json.JsonProperty("MarketId")]
         public string MarketId{ get; set; }
 
         /// <summary>
         /// 资源绑定的标签列表
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// `true表示`Qos默认带宽；`false`表示非Qos默认带宽；
         /// </summary>
-        [JsonProperty("DefaultQosBandwidthFlag")]
+        [Newtonsoft.Json.JsonProperty("DefaultQosBandwidthFlag")]
         public bool? DefaultQosBandwidthFlag{ get; set; }
 
         /// <summary>
         /// 服务等级信息。
         /// </summary>
-        [JsonProperty("QosLevel")]
+        [Newtonsoft.Json.JsonProperty("QosLevel")]
         public string QosLevel{ get; set; }
 
 

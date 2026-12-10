@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverwriteWhiteBoxDeviceFingerprintsRequest : AbstractModel
+    public class OverwriteWhiteBoxDeviceFingerprintsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白盒密钥ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 设备指纹列表，如果列表为空，则表示删除该密钥对应的所有指纹信息。列表最大长度不超过200。
         /// </summary>
-        [JsonProperty("DeviceFingerprints")]
+        [Newtonsoft.Json.JsonProperty("DeviceFingerprints")]
         public DeviceFingerprint[] DeviceFingerprints{ get; set; }
 
 

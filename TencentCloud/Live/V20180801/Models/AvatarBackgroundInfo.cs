@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvatarBackgroundInfo : AbstractModel
+    public class AvatarBackgroundInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 背景 ID。
         /// </summary>
-        [JsonProperty("BackgroundId")]
+        [Newtonsoft.Json.JsonProperty("BackgroundId")]
         public string BackgroundId{ get; set; }
 
         /// <summary>
         /// 背景场景。如：带货，娱乐等。
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// 竖屏背景图片 URL。
         /// </summary>
-        [JsonProperty("VerticalImageUrl")]
+        [Newtonsoft.Json.JsonProperty("VerticalImageUrl")]
         public string VerticalImageUrl{ get; set; }
 
         /// <summary>
         /// 横屏背景图片 URL。
         /// </summary>
-        [JsonProperty("HorizontalImageUrl")]
+        [Newtonsoft.Json.JsonProperty("HorizontalImageUrl")]
         public string HorizontalImageUrl{ get; set; }
 
 

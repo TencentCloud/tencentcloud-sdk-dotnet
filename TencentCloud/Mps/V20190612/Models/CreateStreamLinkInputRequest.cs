@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStreamLinkInputRequest : AbstractModel
+    public class CreateStreamLinkInputRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>媒体传输流ID。</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>流的输入组。</p>
         /// </summary>
-        [JsonProperty("InputGroup")]
+        [Newtonsoft.Json.JsonProperty("InputGroup")]
         public CreateInput[] InputGroup{ get; set; }
 
 

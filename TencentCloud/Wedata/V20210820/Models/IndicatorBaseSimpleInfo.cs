@@ -17,73 +17,71 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IndicatorBaseSimpleInfo : AbstractModel
+    public class IndicatorBaseSimpleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MeasureUnit")]
+        [Newtonsoft.Json.JsonProperty("MeasureUnit")]
         public long? MeasureUnit{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndicatorCode")]
+        [Newtonsoft.Json.JsonProperty("IndicatorCode")]
         public string IndicatorCode{ get; set; }
 
         /// <summary>
         /// 业务负责人名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizOwnerName")]
+        [Newtonsoft.Json.JsonProperty("BizOwnerName")]
         public string BizOwnerName{ get; set; }
 
         /// <summary>
         /// 技术服务站名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TechOwnerName")]
+        [Newtonsoft.Json.JsonProperty("TechOwnerName")]
         public string TechOwnerName{ get; set; }
 
         /// <summary>
         /// 业务口径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizCaliber")]
+        [Newtonsoft.Json.JsonProperty("BizCaliber")]
         public string BizCaliber{ get; set; }
 
         /// <summary>
         /// 指标类型（1-原子指标 2-衍生指标 3-复合指标）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IndicatorType")]
+        [Newtonsoft.Json.JsonProperty("IndicatorType")]
         public long? IndicatorType{ get; set; }
 
 

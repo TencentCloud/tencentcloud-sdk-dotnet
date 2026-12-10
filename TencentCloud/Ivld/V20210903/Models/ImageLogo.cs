@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageLogo : AbstractModel
+    public class ImageLogo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片中出现的Logo识别结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// Logo在图片中出现的位置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppearRect")]
+        [Newtonsoft.Json.JsonProperty("AppearRect")]
         public Rectf AppearRect{ get; set; }
 
 

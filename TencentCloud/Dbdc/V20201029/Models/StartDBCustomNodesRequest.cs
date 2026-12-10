@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartDBCustomNodesRequest : AbstractModel
+    public class StartDBCustomNodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节点 ID 列表</p><p>入参限制：最多支持 100 个</p>
         /// </summary>
-        [JsonProperty("NodeIds")]
+        [Newtonsoft.Json.JsonProperty("NodeIds")]
         public string[] NodeIds{ get; set; }
 
 

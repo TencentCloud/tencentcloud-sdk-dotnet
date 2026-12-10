@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBackupGroupsRequest : AbstractModel
+    public class DeleteBackupGroupsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份组ID列表。
         /// </summary>
-        [JsonProperty("BackupGroupIds")]
+        [Newtonsoft.Json.JsonProperty("BackupGroupIds")]
         public string[] BackupGroupIds{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuildContext : AbstractModel
+    public class BuildContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>构建路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>构建产物输出路径</p>
         /// </summary>
-        [JsonProperty("OutPut")]
+        [Newtonsoft.Json.JsonProperty("OutPut")]
         public string OutPut{ get; set; }
 
 

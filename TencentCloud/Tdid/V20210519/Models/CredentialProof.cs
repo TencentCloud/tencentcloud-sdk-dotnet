@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CredentialProof : AbstractModel
+    public class CredentialProof : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可验证凭证内容
         /// </summary>
-        [JsonProperty("Credential")]
+        [Newtonsoft.Json.JsonProperty("Credential")]
         public string Credential{ get; set; }
 
 

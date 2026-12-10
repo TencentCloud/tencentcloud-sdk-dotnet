@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterPodAssetsResponse : AbstractModel
+    public class DescribeClusterPodAssetsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列表
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public AssetClusterPod[] Data{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 集群pod状态枚举
         /// </summary>
-        [JsonProperty("PodStatusList")]
+        [Newtonsoft.Json.JsonProperty("PodStatusList")]
         public FilterDataObject[] PodStatusList{ get; set; }
 
         /// <summary>
         /// 命名空间枚举
         /// </summary>
-        [JsonProperty("NamespaceList")]
+        [Newtonsoft.Json.JsonProperty("NamespaceList")]
         public FilterDataObject[] NamespaceList{ get; set; }
 
         /// <summary>
         /// 地域枚举
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public FilterDataObject[] RegionList{ get; set; }
 
         /// <summary>
         /// 租户枚举
         /// </summary>
-        [JsonProperty("AppIdList")]
+        [Newtonsoft.Json.JsonProperty("AppIdList")]
         public FilterDataObject[] AppIdList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TsfPageBusinessLogV2 : AbstractModel
+    public class TsfPageBusinessLogV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总条数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>业务日志列表</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public BusinessLogV2[] Content{ get; set; }
 
         /// <summary>
         /// <p>游标ID</p>
         /// </summary>
-        [JsonProperty("ScrollId")]
+        [Newtonsoft.Json.JsonProperty("ScrollId")]
         public string ScrollId{ get; set; }
 
         /// <summary>
         /// <p>查询状态，SUCCESS：查询成功完成，ERROR_RANGE_EXCEED：查询范围过大异常，ERROR_COMPLEX_CONDITION：查询条件复杂异常，ERROR_OTHER_CAUSE：其他异常</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>查询es时，使用searchAfter返回的游标</p>
         /// </summary>
-        [JsonProperty("SearchAfter")]
+        [Newtonsoft.Json.JsonProperty("SearchAfter")]
         public string[] SearchAfter{ get; set; }
 
         /// <summary>
         /// <p>是否压缩</p>
         /// </summary>
-        [JsonProperty("Compressed")]
+        [Newtonsoft.Json.JsonProperty("Compressed")]
         public bool? Compressed{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Anicloud.V20220923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckAppidExistRequest : AbstractModel
+    public class CheckAppidExistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务的appid
         /// </summary>
-        [JsonProperty("SDKAppid")]
+        [Newtonsoft.Json.JsonProperty("SDKAppid")]
         public string SDKAppid{ get; set; }
 
         /// <summary>
         /// sub product code
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

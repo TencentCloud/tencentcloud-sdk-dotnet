@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Vdb.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesRequest : AbstractModel
+    public class DescribeInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID数组。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 实例名称，支持模糊搜索。
         /// </summary>
-        [JsonProperty("InstanceNames")]
+        [Newtonsoft.Json.JsonProperty("InstanceNames")]
         public string[] InstanceNames{ get; set; }
 
         /// <summary>
         /// 实例模糊搜索字段。
         /// </summary>
-        [JsonProperty("InstanceKeys")]
+        [Newtonsoft.Json.JsonProperty("InstanceKeys")]
         public string[] InstanceKeys{ get; set; }
 
         /// <summary>
         /// 根据状态获取实例， 为空则获取全部非隔离和非下线的实例。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string[] Status{ get; set; }
 
         /// <summary>
         /// 按照引擎筛选实例。
         /// </summary>
-        [JsonProperty("EngineNames")]
+        [Newtonsoft.Json.JsonProperty("EngineNames")]
         [System.Obsolete]
         public string[] EngineNames{ get; set; }
 
         /// <summary>
         /// 按照版本筛选实例。
         /// </summary>
-        [JsonProperty("EngineVersions")]
+        [Newtonsoft.Json.JsonProperty("EngineVersions")]
         public string[] EngineVersions{ get; set; }
 
         /// <summary>
         /// 按照api版本筛选实例
         /// </summary>
-        [JsonProperty("ApiVersions")]
+        [Newtonsoft.Json.JsonProperty("ApiVersions")]
         public string[] ApiVersions{ get; set; }
 
         /// <summary>
         /// 按照创建时间筛选实例。
         /// </summary>
-        [JsonProperty("CreateAt")]
+        [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
         /// 按照可用区筛选实例。
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         [System.Obsolete]
         public string[] Zones{ get; set; }
 
         /// <summary>
         /// 排序字段。
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
         /// <summary>
         /// 排序方式。
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// 查询开始位置。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 列表查询数量。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 按照标签筛选实例
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// 任务状态：1-待执行任务；2-密钥更新中；3-网络变更中；4-参数变更中；5-embedding变更中；6-ai套件变更中；7-滚动升级中；8-纵向扩容中；9-纵向缩容中；10-横向扩容中；11-横向缩容中
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long?[] TaskStatus{ get; set; }
 
         /// <summary>
         /// 根据实例vip搜索实例
         /// </summary>
-        [JsonProperty("Networks")]
+        [Newtonsoft.Json.JsonProperty("Networks")]
         public string[] Networks{ get; set; }
 
 

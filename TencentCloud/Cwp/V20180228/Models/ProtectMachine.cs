@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectMachine : AbstractModel
+    public class ProtectMachine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 机器IP
         /// </summary>
-        [JsonProperty("HostIp")]
+        [Newtonsoft.Json.JsonProperty("HostIp")]
         public string HostIp{ get; set; }
 
         /// <summary>
         /// 防护目录数
         /// </summary>
-        [JsonProperty("SafeguardDirNum")]
+        [Newtonsoft.Json.JsonProperty("SafeguardDirNum")]
         public ulong? SafeguardDirNum{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CronHorizontalAutoscaler : AbstractModel
+    public class CronHorizontalAutoscaler : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 定时伸缩策略名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -38,25 +36,25 @@ namespace TencentCloud.Tem.V20210701.Models
         /// * * 0-3 （每周日到周三）
         /// 1,11,21 * *（每个月1号，11号，21号）
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// 定时伸缩策略明细
         /// </summary>
-        [JsonProperty("Schedules")]
+        [Newtonsoft.Json.JsonProperty("Schedules")]
         public CronHorizontalAutoscalerSchedule[] Schedules{ get; set; }
 
         /// <summary>
         /// 是否启用
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 策略优先级，值越大优先级越高，0为最小值
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
 

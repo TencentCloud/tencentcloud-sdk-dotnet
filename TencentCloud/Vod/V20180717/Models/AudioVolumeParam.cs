@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioVolumeParam : AbstractModel
+    public class AudioVolumeParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>1表示静音。</li>
         /// 默认是0。
         /// </summary>
-        [JsonProperty("Mute")]
+        [Newtonsoft.Json.JsonProperty("Mute")]
         public long? Mute{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>0和1：表示不改变。</li>
         /// 默认是0。
         /// </summary>
-        [JsonProperty("Gain")]
+        [Newtonsoft.Json.JsonProperty("Gain")]
         public float? Gain{ get; set; }
 
 

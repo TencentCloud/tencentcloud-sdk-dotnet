@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstancePasswordComplexityRequest : AbstractModel
+    public class ModifyInstancePasswordComplexityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要修改密码复杂度的实例 ID。可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 接口获取。
         /// 说明：支持输入多个实例 ID 进行修改。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Cdb.V20170320.Models
         /// 选项 validate_password_number_count，表示数字的最小字符数。
         /// 选项 validate_password_special_char_count，表示特殊字符的最小字符数。
         /// </summary>
-        [JsonProperty("ParamList")]
+        [Newtonsoft.Json.JsonProperty("ParamList")]
         public Parameter[] ParamList{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Eis.V20200715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EisConnectionOperation : AbstractModel
+    public class EisConnectionOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接器操作名称
         /// </summary>
-        [JsonProperty("OperationName")]
+        [Newtonsoft.Json.JsonProperty("OperationName")]
         public string OperationName{ get; set; }
 
         /// <summary>
         /// 连接器展示名称
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 操作是否为触发器
         /// </summary>
-        [JsonProperty("IsTrigger")]
+        [Newtonsoft.Json.JsonProperty("IsTrigger")]
         public bool? IsTrigger{ get; set; }
 
 

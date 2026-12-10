@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateDBCustomNodeRequest : AbstractModel
+    public class IsolateDBCustomNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DB Custom 节点ID</p>
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
 

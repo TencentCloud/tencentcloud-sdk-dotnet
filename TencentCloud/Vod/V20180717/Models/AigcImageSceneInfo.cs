@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AigcImageSceneInfo : AbstractModel
+    public class AigcImageSceneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>AI生图场景类型，可选值：</p><ul><li><code>ai_try_on</code>：AI 换装。</li><li><code>product_image</code>：AI 生商品图。</li><li><code>outpainting</code>: AI 扩图。</li></ul><p>下列 <code>Type</code> 已废弃，后续不再更新：</p><ul><li><code>change_clothes</code></li><li><code>change_clothes_under</code></li><li><code>change_clothes_top_wear</code></li><li><code>change_clothes_bottom_wear</code></li><li><code>change_clothes_full_wear</code></li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>当 Type 为 ai_try_on 时必填，表示 AI 换装配置参数。</p>
         /// </summary>
-        [JsonProperty("AiTryOnConfig")]
+        [Newtonsoft.Json.JsonProperty("AiTryOnConfig")]
         public AiTryOnConfig AiTryOnConfig{ get; set; }
 
         /// <summary>
         /// <p><strong>已废弃，请使用AiTryOnConfig。</strong>当 Type 下列类型时，则该项为必填，表示AI 换衣生图配置参数：</p><ul><li>change_clothes</li><li>change_clothes_under</li></ul>
         /// </summary>
-        [JsonProperty("ChangeClothesConfig")]
+        [Newtonsoft.Json.JsonProperty("ChangeClothesConfig")]
         public ChangeClothesConfig ChangeClothesConfig{ get; set; }
 
         /// <summary>
         /// <p>当 Type 为 product_image 时必填，表示AI 生商品图配置参数。</p>
         /// </summary>
-        [JsonProperty("ProductImageConfig")]
+        [Newtonsoft.Json.JsonProperty("ProductImageConfig")]
         public ProductImageConfig ProductImageConfig{ get; set; }
 
 

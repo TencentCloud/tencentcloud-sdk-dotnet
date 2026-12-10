@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CurrentOp : AbstractModel
+    public class CurrentOp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作序号。
         /// </summary>
-        [JsonProperty("OpId")]
+        [Newtonsoft.Json.JsonProperty("OpId")]
         public long? OpId{ get; set; }
 
         /// <summary>
         /// 操作所在的命名空间，形式如db.collection。
         /// </summary>
-        [JsonProperty("Ns")]
+        [Newtonsoft.Json.JsonProperty("Ns")]
         public string Ns{ get; set; }
 
         /// <summary>
         /// 操作执行语句。
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
@@ -53,25 +51,25 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - remove：删除操作。
         /// - killcursors：释放查询游标的操作。
         /// </summary>
-        [JsonProperty("Op")]
+        [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
         /// 操作所在的分片名称。
         /// </summary>
-        [JsonProperty("ReplicaSetName")]
+        [Newtonsoft.Json.JsonProperty("ReplicaSetName")]
         public string ReplicaSetName{ get; set; }
 
         /// <summary>
         /// 操作所在的节点名称。
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// 操作详细信息。
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
@@ -79,19 +77,19 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - primary：主节点。
         /// - secondary：从节点。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 操作已执行时间（ms）。
         /// </summary>
-        [JsonProperty("MicrosecsRunning")]
+        [Newtonsoft.Json.JsonProperty("MicrosecsRunning")]
         public ulong? MicrosecsRunning{ get; set; }
 
         /// <summary>
         /// 当前操作所在节点信息。
         /// </summary>
-        [JsonProperty("ExecNode")]
+        [Newtonsoft.Json.JsonProperty("ExecNode")]
         public string ExecNode{ get; set; }
 
 

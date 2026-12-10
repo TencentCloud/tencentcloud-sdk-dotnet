@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FinishFailoverCopyPairsRequest : AbstractModel
+    public class FinishFailoverCopyPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>复制对ID列表。长度范围 [1, 50]。当 CopyPairType=INSTANCE 时传 CVM 复制对ID，否则传云盘/CFS 复制对ID。</p>
         /// </summary>
-        [JsonProperty("CopyPairIds")]
+        [Newtonsoft.Json.JsonProperty("CopyPairIds")]
         public string[] CopyPairIds{ get; set; }
 
         /// <summary>
         /// <p>要完成切换的复制对类型。枚举值：DISK / INSTANCE / CFS。</p>
         /// </summary>
-        [JsonProperty("CopyPairType")]
+        [Newtonsoft.Json.JsonProperty("CopyPairType")]
         public string CopyPairType{ get; set; }
 
 

@@ -17,150 +17,154 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecretMetadata : AbstractModel
+    public class SecretMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>凭据名称</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>凭据的描述信息</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>用于加密凭据的KMS KeyId</p>
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>创建者UIN</p>
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
         /// <p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>凭据删除日期，对于status为PendingDelete 的有效，unix时间戳</p>
         /// </summary>
-        [JsonProperty("DeleteTime")]
+        [Newtonsoft.Json.JsonProperty("DeleteTime")]
         public ulong? DeleteTime{ get; set; }
 
         /// <summary>
         /// <p>凭据创建时间，unix时间戳</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>用于加密凭据的KMS CMK类型，DEFAULT 表示SecretsManager 创建的默认密钥， CUSTOMER 表示用户指定的密钥</p>
         /// </summary>
-        [JsonProperty("KmsKeyType")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyType")]
         public string KmsKeyType{ get; set; }
 
         /// <summary>
         /// <p>1:--开启轮转；0--禁止轮转</p>
         /// </summary>
-        [JsonProperty("RotationStatus")]
+        [Newtonsoft.Json.JsonProperty("RotationStatus")]
         public long? RotationStatus{ get; set; }
 
         /// <summary>
         /// <p>下一次轮转开始时间，uinx 时间戳</p>
         /// </summary>
-        [JsonProperty("NextRotationTime")]
+        [Newtonsoft.Json.JsonProperty("NextRotationTime")]
         public ulong? NextRotationTime{ get; set; }
 
         /// <summary>
         /// <p>0 -- 用户自定义凭据；<br>1 -- 云产品凭据；<br>2 -- SSH密钥对凭据；<br>3 -- 云API密钥对凭据；<br>4 -- Redis类型凭据；</p>
         /// </summary>
-        [JsonProperty("SecretType")]
+        [Newtonsoft.Json.JsonProperty("SecretType")]
         public long? SecretType{ get; set; }
 
         /// <summary>
         /// <p>云产品名称，仅在SecretType为1，即凭据类型为云产品凭据时生效</p>
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// <p>当凭据类型为SSH密钥对凭据时，此字段有效，用于表示SSH密钥对凭据的名称。</p>
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// <p>当凭据类型为SSH密钥对凭据时，此字段有效，用于表示SSH密钥对所属的项目ID。</p>
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// <p>当凭据类型为SSH密钥对凭据时，此字段有效，用于表示SSH密钥对所关联的CVM实例ID。</p>
         /// </summary>
-        [JsonProperty("AssociatedInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("AssociatedInstanceIDs")]
         public string[] AssociatedInstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>当凭据类型为云API密钥对凭据时，此字段有效，用于表示云API密钥对所属的用户UIN。</p>
         /// </summary>
-        [JsonProperty("TargetUin")]
+        [Newtonsoft.Json.JsonProperty("TargetUin")]
         public ulong? TargetUin{ get; set; }
 
         /// <summary>
         /// <p>轮转的频率，以天作为单位，在轮转开启状态下生效。</p>
         /// </summary>
-        [JsonProperty("RotationFrequency")]
+        [Newtonsoft.Json.JsonProperty("RotationFrequency")]
         public long? RotationFrequency{ get; set; }
 
         /// <summary>
         /// <p>云产品凭据对应的云产品实例 ID 号。</p>
         /// </summary>
-        [JsonProperty("ResourceID")]
+        [Newtonsoft.Json.JsonProperty("ResourceID")]
         public string ResourceID{ get; set; }
 
         /// <summary>
         /// <p>用户指定的轮转开始时间。</p>
         /// </summary>
-        [JsonProperty("RotationBeginTime")]
+        [Newtonsoft.Json.JsonProperty("RotationBeginTime")]
         public string RotationBeginTime{ get; set; }
 
         /// <summary>
         /// <p>凭据加密类型</p><p>枚举值：</p><ul><li>0： KMS 密钥加密</li><li>1： 软密钥加密</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public ulong? EncryptType{ get; set; }
 
         /// <summary>
         /// <p>凭据密钥加密切换中</p>
         /// </summary>
-        [JsonProperty("EncryptSwitching")]
+        [Newtonsoft.Json.JsonProperty("EncryptSwitching")]
         public bool? EncryptSwitching{ get; set; }
 
         /// <summary>
         /// <p>创建者 UIN 字符串</p>
         /// </summary>
-        [JsonProperty("CreateUinString")]
+        [Newtonsoft.Json.JsonProperty("CreateUinString")]
         public string CreateUinString{ get; set; }
 
         /// <summary>
         /// <p>所属者 UIN 字符串</p><p>用以兼容uint64,防止精度丢失</p>
         /// </summary>
-        [JsonProperty("TargetUinString")]
+        [Newtonsoft.Json.JsonProperty("TargetUinString")]
         public string TargetUinString{ get; set; }
+
+        /// <summary>
+        /// 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Owner")]
+        public SecretAccount Owner{ get; set; }
 
 
         /// <summary>
@@ -191,6 +195,7 @@ namespace TencentCloud.Ssm.V20190923.Models
             this.SetParamSimple(map, prefix + "EncryptSwitching", this.EncryptSwitching);
             this.SetParamSimple(map, prefix + "CreateUinString", this.CreateUinString);
             this.SetParamSimple(map, prefix + "TargetUinString", this.TargetUinString);
+            this.SetParamObj(map, prefix + "Owner.", this.Owner);
         }
     }
 }

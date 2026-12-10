@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Action : AbstractModel
+    public class Action : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> Http应答（HttpResponse）。</li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NormalAction")]
+        [Newtonsoft.Json.JsonProperty("NormalAction")]
         public NormalAction NormalAction{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> 修改HTTP响应头（ResponseHeader）。</li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RewriteAction")]
+        [Newtonsoft.Json.JsonProperty("RewriteAction")]
         public RewriteAction RewriteAction{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> 状态码缓存 TTL（StatusCodeCache）。</li>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CodeAction")]
+        [Newtonsoft.Json.JsonProperty("CodeAction")]
         public CodeAction CodeAction{ get; set; }
 
 

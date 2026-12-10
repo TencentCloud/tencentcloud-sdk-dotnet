@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentKnowledgeFilterDocAndAnswer : AbstractModel
+    public class AgentKnowledgeFilterDocAndAnswer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文档ID列表
         /// </summary>
-        [JsonProperty("DocBizIds")]
+        [Newtonsoft.Json.JsonProperty("DocBizIds")]
         public string[] DocBizIds{ get; set; }
 
         /// <summary>
         /// 问答
         /// </summary>
-        [JsonProperty("AllQa")]
+        [Newtonsoft.Json.JsonProperty("AllQa")]
         public bool? AllQa{ get; set; }
 
 

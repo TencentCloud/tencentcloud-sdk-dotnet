@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TranslationNatRuleInput : AbstractModel
+    public class TranslationNatRuleInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转换规则目标，可选值"LOCAL","PEER"。
         /// </summary>
-        [JsonProperty("TranslationDirection")]
+        [Newtonsoft.Json.JsonProperty("TranslationDirection")]
         public string TranslationDirection{ get; set; }
 
         /// <summary>
         /// 转换规则类型，可选值"NETWORK_LAYER","TRANSPORT_LAYER"。分别对应三层、四层。
         /// </summary>
-        [JsonProperty("TranslationType")]
+        [Newtonsoft.Json.JsonProperty("TranslationType")]
         public string TranslationType{ get; set; }
 
         /// <summary>
         /// 映射后`IP`,当转换规则类型为四层时为`IP`池。
         /// </summary>
-        [JsonProperty("TranslationIp")]
+        [Newtonsoft.Json.JsonProperty("TranslationIp")]
         public string TranslationIp{ get; set; }
 
         /// <summary>
         /// 转换规则描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 映射前`IP`,当转换规则类型为三层时有效。
         /// </summary>
-        [JsonProperty("OriginalIp")]
+        [Newtonsoft.Json.JsonProperty("OriginalIp")]
         public string OriginalIp{ get; set; }
 
 

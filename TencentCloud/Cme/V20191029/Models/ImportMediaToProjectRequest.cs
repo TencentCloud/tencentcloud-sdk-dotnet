@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportMediaToProjectRequest : AbstractModel
+    public class ImportMediaToProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台 Id，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 项目 Id。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
@@ -43,25 +41,25 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注意：如果不填默认为云点播文件，如果媒体存储在非腾讯云点播中，都需要使用媒资绑定。
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 云点播媒资文件 Id，当 SourceType 取值 VOD 或者缺省的时候必填。
         /// </summary>
-        [JsonProperty("VodFileId")]
+        [Newtonsoft.Json.JsonProperty("VodFileId")]
         public string VodFileId{ get; set; }
 
         /// <summary>
         /// 原始媒资文件信息，当 SourceType 取值 EXTERNAL 的时候必填。
         /// </summary>
-        [JsonProperty("ExternalMediaInfo")]
+        [Newtonsoft.Json.JsonProperty("ExternalMediaInfo")]
         public ExternalMediaInfo ExternalMediaInfo{ get; set; }
 
         /// <summary>
         /// 媒体名称，不能超过30个字符。如果不填，则媒体名称为点播媒资文件名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -70,13 +68,13 @@ namespace TencentCloud.Cme.V20191029.Models
         /// 
         /// 注意：如果填0或者不填则不进行处理，如果原始视频不可在浏览器直接播放将无法在编辑页面编辑。
         /// </summary>
-        [JsonProperty("PreProcessDefinition")]
+        [Newtonsoft.Json.JsonProperty("PreProcessDefinition")]
         public long? PreProcessDefinition{ get; set; }
 
         /// <summary>
         /// 操作者。如不填，默认为 `cmeid_system`，表示平台管理员操作，可以向所有视频编辑项目导入媒体；如果指定操作者，则操作者必须为项目所有者。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

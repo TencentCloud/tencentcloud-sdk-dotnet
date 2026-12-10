@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcCidrBlock : AbstractModel
+    public class VpcCidrBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子网Id
         /// </summary>
-        [JsonProperty("CidrId")]
+        [Newtonsoft.Json.JsonProperty("CidrId")]
         public string CidrId{ get; set; }
 
         /// <summary>
         /// 子网网段
         /// </summary>
-        [JsonProperty("CidrAddr")]
+        [Newtonsoft.Json.JsonProperty("CidrAddr")]
         public string CidrAddr{ get; set; }
 
 

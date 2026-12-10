@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordBackupTemplateRequest : AbstractModel
+    public class DescribeRecordBackupTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板ID（从查询录像上云模板列表接口ListRecordBackupTemplates中获取）
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

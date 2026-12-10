@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OverviewLogStorageDetail : AbstractModel
+    public class OverviewLogStorageDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志已使用存储容量，单位为 Byte。</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("UsedBytes")]
+        [Newtonsoft.Json.JsonProperty("UsedBytes")]
         public long? UsedBytes{ get; set; }
 
         /// <summary>
         /// <p>日志总存储容量，单位为 Byte。</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("TotalBytes")]
+        [Newtonsoft.Json.JsonProperty("TotalBytes")]
         public long? TotalBytes{ get; set; }
 
         /// <summary>
         /// <p>日志保留天数。</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("StorageDay")]
+        [Newtonsoft.Json.JsonProperty("StorageDay")]
         public long? StorageDay{ get; set; }
 
         /// <summary>
         /// <p>NDR 日志保留天数。</p><p>单位：天</p>
         /// </summary>
-        [JsonProperty("NDRStorageDay")]
+        [Newtonsoft.Json.JsonProperty("NDRStorageDay")]
         public long? NDRStorageDay{ get; set; }
 
         /// <summary>
         /// <p>访问控制日志占用容量，单位为 Byte。</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("AclSize")]
+        [Newtonsoft.Json.JsonProperty("AclSize")]
         public long? AclSize{ get; set; }
 
         /// <summary>
         /// <p>入侵检测日志占用容量，单位为 Byte。</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("IdsSize")]
+        [Newtonsoft.Json.JsonProperty("IdsSize")]
         public long? IdsSize{ get; set; }
 
         /// <summary>
         /// <p>流量日志占用容量，单位为 Byte。</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("NetFlowSize")]
+        [Newtonsoft.Json.JsonProperty("NetFlowSize")]
         public long? NetFlowSize{ get; set; }
 
         /// <summary>
         /// <p>操作日志占用容量，单位为 Byte。</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("OperateSize")]
+        [Newtonsoft.Json.JsonProperty("OperateSize")]
         public long? OperateSize{ get; set; }
 
         /// <summary>
         /// <p>NDR 风险日志占用容量，单位为 Byte。</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("NDRRiskSize")]
+        [Newtonsoft.Json.JsonProperty("NDRRiskSize")]
         public long? NDRRiskSize{ get; set; }
 
         /// <summary>
         /// <p>NDR 流量日志占用容量，单位为 Byte。</p><p>单位：Byte</p>
         /// </summary>
-        [JsonProperty("NDRNetFlowSize")]
+        [Newtonsoft.Json.JsonProperty("NDRNetFlowSize")]
         public long? NDRNetFlowSize{ get; set; }
 
         /// <summary>
         /// <p>日志存储计费模式标识。</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// <p>是否因欠费停止写入日志的状态标识。</p>
         /// </summary>
-        [JsonProperty("ArrearsStopWriting")]
+        [Newtonsoft.Json.JsonProperty("ArrearsStopWriting")]
         public long? ArrearsStopWriting{ get; set; }
 
 

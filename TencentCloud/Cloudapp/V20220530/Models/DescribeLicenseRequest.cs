@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudapp.V20220530.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLicenseRequest : AbstractModel
+    public class DescribeLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可选过滤器
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

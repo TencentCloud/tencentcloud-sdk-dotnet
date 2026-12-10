@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndorserGroup : AbstractModel
+    public class EndorserGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 背书组织名称
         /// </summary>
-        [JsonProperty("EndorserGroupName")]
+        [Newtonsoft.Json.JsonProperty("EndorserGroupName")]
         public string EndorserGroupName{ get; set; }
 
         /// <summary>
         /// 背书节点列表
         /// </summary>
-        [JsonProperty("EndorserPeerList")]
+        [Newtonsoft.Json.JsonProperty("EndorserPeerList")]
         public string[] EndorserPeerList{ get; set; }
 
 

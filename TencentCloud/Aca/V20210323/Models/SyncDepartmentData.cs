@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncDepartmentData : AbstractModel
+    public class SyncDepartmentData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作类型 1:获取科室列表  2:同步科室信息（增、改） 3:删除科室
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public long? Cmd{ get; set; }
 
         /// <summary>
         /// 科室列表
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public Department[] List{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountAttribute : AbstractModel
+    public class AccountAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 属性名
         /// </summary>
-        [JsonProperty("AttributeName")]
+        [Newtonsoft.Json.JsonProperty("AttributeName")]
         public string AttributeName{ get; set; }
 
         /// <summary>
         /// 属性值
         /// </summary>
-        [JsonProperty("AttributeValues")]
+        [Newtonsoft.Json.JsonProperty("AttributeValues")]
         public string[] AttributeValues{ get; set; }
 
 

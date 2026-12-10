@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuantileEntity : AbstractModel
+    public class QuantileEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最大值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxValue")]
+        [Newtonsoft.Json.JsonProperty("MaxValue")]
         public string MaxValue{ get; set; }
 
         /// <summary>
         /// 最小值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinValue")]
+        [Newtonsoft.Json.JsonProperty("MinValue")]
         public string MinValue{ get; set; }
 
         /// <summary>
         /// 五分位值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FifthPositionValue")]
+        [Newtonsoft.Json.JsonProperty("FifthPositionValue")]
         public string FifthPositionValue{ get; set; }
 
         /// <summary>
         /// 九分位值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NinthPositionValue")]
+        [Newtonsoft.Json.JsonProperty("NinthPositionValue")]
         public string NinthPositionValue{ get; set; }
 
 

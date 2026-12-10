@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclRule : AbstractModel
+    public class AclRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACL规则名
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// ckafka集群实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// ACL规则匹配类型，目前只支持前缀匹配，枚举值列表：PREFIXED
         /// </summary>
-        [JsonProperty("PatternType")]
+        [Newtonsoft.Json.JsonProperty("PatternType")]
         public string PatternType{ get; set; }
 
         /// <summary>
         /// 表示前缀匹配的前缀的值
         /// </summary>
-        [JsonProperty("Pattern")]
+        [Newtonsoft.Json.JsonProperty("Pattern")]
         public string Pattern{ get; set; }
 
         /// <summary>
         /// Acl资源类型,目前只支持Topic,枚举值列表：Topic
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 该规则所包含的ACL信息
         /// </summary>
-        [JsonProperty("AclList")]
+        [Newtonsoft.Json.JsonProperty("AclList")]
         public string AclList{ get; set; }
 
         /// <summary>
         /// 规则所创建的时间
         /// </summary>
-        [JsonProperty("CreateTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStamp")]
         public string CreateTimeStamp{ get; set; }
 
         /// <summary>
         /// 预设ACL规则是否应用到新增的topic中
         /// </summary>
-        [JsonProperty("IsApplied")]
+        [Newtonsoft.Json.JsonProperty("IsApplied")]
         public long? IsApplied{ get; set; }
 
         /// <summary>
         /// 规则更新时间
         /// </summary>
-        [JsonProperty("UpdateTimeStamp")]
+        [Newtonsoft.Json.JsonProperty("UpdateTimeStamp")]
         public string UpdateTimeStamp{ get; set; }
 
         /// <summary>
         /// 规则的备注
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 其中一个显示的对应的TopicName
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 应用该ACL规则的Topic数
         /// </summary>
-        [JsonProperty("TopicCount")]
+        [Newtonsoft.Json.JsonProperty("TopicCount")]
         public long? TopicCount{ get; set; }
 
         /// <summary>
         /// patternType的中文显示
         /// </summary>
-        [JsonProperty("PatternTypeTitle")]
+        [Newtonsoft.Json.JsonProperty("PatternTypeTitle")]
         public string PatternTypeTitle{ get; set; }
 
 

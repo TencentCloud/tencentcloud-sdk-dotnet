@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallSource : AbstractModel
+    public class CallSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境 UUID（来源于上报字段 channel_uuid）；公有云可为空，不能用 deployment_type 替代</p>
         /// </summary>
-        [JsonProperty("DeploymentUuid")]
+        [Newtonsoft.Json.JsonProperty("DeploymentUuid")]
         public string DeploymentUuid{ get; set; }
 
         /// <summary>
         /// <p>空间 ID</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>空间名称；空间不存在或查询失败时为空</p>
         /// </summary>
-        [JsonProperty("SpaceName")]
+        [Newtonsoft.Json.JsonProperty("SpaceName")]
         public string SpaceName{ get; set; }
 
         /// <summary>
         /// <p>调用主体 ID，含义由 subject_type 决定（如 app_id、kb_id 等）</p>
         /// </summary>
-        [JsonProperty("SubjectId")]
+        [Newtonsoft.Json.JsonProperty("SubjectId")]
         public string SubjectId{ get; set; }
 
         /// <summary>
         /// <p>调用主体名称</p>
         /// </summary>
-        [JsonProperty("SubjectName")]
+        [Newtonsoft.Json.JsonProperty("SubjectName")]
         public string SubjectName{ get; set; }
 
         /// <summary>
         /// <p>调用主体类型：APP/KB/WIDGET/OPEN_CLAW/KB_RECALL_TEST/WORKBENCH/MODEL_API</p><table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>METRIC_SOURCE_TYPE_UNSPECIFIED</td><td>0</td><td></td></tr><tr><td>METRIC_SOURCE_TYPE_APP</td><td>1</td><td>应用开发</td></tr><tr><td>METRIC_SOURCE_TYPE_KB</td><td>2</td><td>知识库</td></tr><tr><td>METRIC_SOURCE_TYPE_WIDGET</td><td>3</td><td>Widget</td></tr><tr><td>METRIC_SOURCE_TYPE_OPEN_CLAW</td><td>4</td><td>ClawPro</td></tr><tr><td>METRIC_SOURCE_TYPE_KB_RECALL_TEST</td><td>5</td><td>知识库召回测试</td></tr><tr><td>METRIC_SOURCE_TYPE_WORKBENCH</td><td>6</td><td>智能工作台</td></tr><tr><td>METRIC_SOURCE_TYPE_MODEL_API</td><td>7</td><td>模型 API 调用</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("SubjectType")]
+        [Newtonsoft.Json.JsonProperty("SubjectType")]
         public long? SubjectType{ get; set; }
 
 

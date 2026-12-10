@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRiskDnsEventDetailResponse : AbstractModel
+    public class DescribeRiskDnsEventDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 事件ID
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         public ulong? EventID{ get; set; }
 
         /// <summary>
         /// 事件类型，恶意域名请求：DOMAIN，恶意IP请求：IP
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// 恶意请求次数
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public ulong? EventCount{ get; set; }
 
         /// <summary>
         /// 首次发现时间
         /// </summary>
-        [JsonProperty("FoundTime")]
+        [Newtonsoft.Json.JsonProperty("FoundTime")]
         public string FoundTime{ get; set; }
 
         /// <summary>
         /// 最近生成时间
         /// </summary>
-        [JsonProperty("LatestFoundTime")]
+        [Newtonsoft.Json.JsonProperty("LatestFoundTime")]
         public string LatestFoundTime{ get; set; }
 
         /// <summary>
         /// 容器ID
         /// </summary>
-        [JsonProperty("ContainerID")]
+        [Newtonsoft.Json.JsonProperty("ContainerID")]
         public string ContainerID{ get; set; }
 
         /// <summary>
         /// 容器名称
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
@@ -75,7 +73,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 解除隔离中  RESTORING
         /// 解除隔离失败 RESTORE_FAILED
         /// </summary>
-        [JsonProperty("ContainerNetStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetStatus")]
         public string ContainerNetStatus{ get; set; }
 
         /// <summary>
@@ -88,7 +86,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 正在重启中: RESTARTING
         /// 迁移中: REMOVING
         /// </summary>
-        [JsonProperty("ContainerStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
         public string ContainerStatus{ get; set; }
 
         /// <summary>
@@ -101,79 +99,79 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// "RESOURCE_LIMIT"      //隔离操作资源超限
         /// "UNKNOW"              // 原因未知
         /// </summary>
-        [JsonProperty("ContainerNetSubStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerNetSubStatus")]
         public string ContainerNetSubStatus{ get; set; }
 
         /// <summary>
         /// 容器隔离操作来源
         /// </summary>
-        [JsonProperty("ContainerIsolateOperationSrc")]
+        [Newtonsoft.Json.JsonProperty("ContainerIsolateOperationSrc")]
         public string ContainerIsolateOperationSrc{ get; set; }
 
         /// <summary>
         /// 镜像ID
         /// </summary>
-        [JsonProperty("ImageID")]
+        [Newtonsoft.Json.JsonProperty("ImageID")]
         public string ImageID{ get; set; }
 
         /// <summary>
         /// 镜像名称
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// 外网IP
         /// </summary>
-        [JsonProperty("PublicIP")]
+        [Newtonsoft.Json.JsonProperty("PublicIP")]
         public string PublicIP{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// 事件描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 解决方案
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
         /// <summary>
         /// 参考链接
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string[] Reference{ get; set; }
 
         /// <summary>
         /// 恶意域名或IP
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 恶意IP所属城市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
@@ -181,109 +179,109 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// SYSTEM：系统规则
         ///  USER：用户自定义
         /// </summary>
-        [JsonProperty("MatchRuleType")]
+        [Newtonsoft.Json.JsonProperty("MatchRuleType")]
         public string MatchRuleType{ get; set; }
 
         /// <summary>
         /// 标签特征
         /// </summary>
-        [JsonProperty("FeatureLabel")]
+        [Newtonsoft.Json.JsonProperty("FeatureLabel")]
         public string FeatureLabel{ get; set; }
 
         /// <summary>
         /// 进程权限
         /// </summary>
-        [JsonProperty("ProcessAuthority")]
+        [Newtonsoft.Json.JsonProperty("ProcessAuthority")]
         public string ProcessAuthority{ get; set; }
 
         /// <summary>
         /// 进程md5
         /// </summary>
-        [JsonProperty("ProcessMd5")]
+        [Newtonsoft.Json.JsonProperty("ProcessMd5")]
         public string ProcessMd5{ get; set; }
 
         /// <summary>
         /// 进程启动用户
         /// </summary>
-        [JsonProperty("ProcessStartUser")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartUser")]
         public string ProcessStartUser{ get; set; }
 
         /// <summary>
         /// 进程用户组
         /// </summary>
-        [JsonProperty("ProcessUserGroup")]
+        [Newtonsoft.Json.JsonProperty("ProcessUserGroup")]
         public string ProcessUserGroup{ get; set; }
 
         /// <summary>
         /// 进程路径
         /// </summary>
-        [JsonProperty("ProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ProcessPath")]
         public string ProcessPath{ get; set; }
 
         /// <summary>
         /// 进程树
         /// </summary>
-        [JsonProperty("ProcessTree")]
+        [Newtonsoft.Json.JsonProperty("ProcessTree")]
         public string ProcessTree{ get; set; }
 
         /// <summary>
         /// 进程命令行参数
         /// </summary>
-        [JsonProperty("ProcessParam")]
+        [Newtonsoft.Json.JsonProperty("ProcessParam")]
         public string ProcessParam{ get; set; }
 
         /// <summary>
         /// 父进程启动用户
         /// </summary>
-        [JsonProperty("ParentProcessStartUser")]
+        [Newtonsoft.Json.JsonProperty("ParentProcessStartUser")]
         public string ParentProcessStartUser{ get; set; }
 
         /// <summary>
         /// 父进程用户组
         /// </summary>
-        [JsonProperty("ParentProcessUserGroup")]
+        [Newtonsoft.Json.JsonProperty("ParentProcessUserGroup")]
         public string ParentProcessUserGroup{ get; set; }
 
         /// <summary>
         /// 父进程路径
         /// </summary>
-        [JsonProperty("ParentProcessPath")]
+        [Newtonsoft.Json.JsonProperty("ParentProcessPath")]
         public string ParentProcessPath{ get; set; }
 
         /// <summary>
         /// 父进程命令行参数
         /// </summary>
-        [JsonProperty("ParentProcessParam")]
+        [Newtonsoft.Json.JsonProperty("ParentProcessParam")]
         public string ParentProcessParam{ get; set; }
 
         /// <summary>
         /// 祖先进程启动用户
         /// </summary>
-        [JsonProperty("AncestorProcessStartUser")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcessStartUser")]
         public string AncestorProcessStartUser{ get; set; }
 
         /// <summary>
         /// 祖先进程用户组
         /// </summary>
-        [JsonProperty("AncestorProcessUserGroup")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcessUserGroup")]
         public string AncestorProcessUserGroup{ get; set; }
 
         /// <summary>
         /// 祖先进程路径
         /// </summary>
-        [JsonProperty("AncestorProcessPath")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcessPath")]
         public string AncestorProcessPath{ get; set; }
 
         /// <summary>
         /// 祖先进程命令行参数
         /// </summary>
-        [JsonProperty("AncestorProcessParam")]
+        [Newtonsoft.Json.JsonProperty("AncestorProcessParam")]
         public string AncestorProcessParam{ get; set; }
 
         /// <summary>
         /// 主机ID
         /// </summary>
-        [JsonProperty("HostID")]
+        [Newtonsoft.Json.JsonProperty("HostID")]
         public string HostID{ get; set; }
 
         /// <summary>
@@ -293,103 +291,103 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// EVENT_IGNORE： 已忽略
         /// EVENT_ADD_WHITE：已加白
         /// </summary>
-        [JsonProperty("EventStatus")]
+        [Newtonsoft.Json.JsonProperty("EventStatus")]
         public string EventStatus{ get; set; }
 
         /// <summary>
         /// 操作时间
         /// </summary>
-        [JsonProperty("OperationTime")]
+        [Newtonsoft.Json.JsonProperty("OperationTime")]
         public string OperationTime{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 节点类型
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// 节点子网ID
         /// </summary>
-        [JsonProperty("NodeSubNetID")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetID")]
         public string NodeSubNetID{ get; set; }
 
         /// <summary>
         /// 节点子网名称
         /// </summary>
-        [JsonProperty("NodeSubNetName")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetName")]
         public string NodeSubNetName{ get; set; }
 
         /// <summary>
         /// 节点子网网段
         /// </summary>
-        [JsonProperty("NodeSubNetCIDR")]
+        [Newtonsoft.Json.JsonProperty("NodeSubNetCIDR")]
         public string NodeSubNetCIDR{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// podip
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// pod状态
         /// </summary>
-        [JsonProperty("PodStatus")]
+        [Newtonsoft.Json.JsonProperty("PodStatus")]
         public string PodStatus{ get; set; }
 
         /// <summary>
         /// 节点唯一id
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
         /// <summary>
         /// 节点ID名称
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// Namespace
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 工作负载类型
         /// </summary>
-        [JsonProperty("WorkloadType")]
+        [Newtonsoft.Json.JsonProperty("WorkloadType")]
         public string WorkloadType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

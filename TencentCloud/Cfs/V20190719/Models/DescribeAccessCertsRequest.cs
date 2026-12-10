@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessCertsRequest : AbstractModel
+    public class DescribeAccessCertsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>访问凭证描述</p>
         /// </summary>
-        [JsonProperty("CertDesc")]
+        [Newtonsoft.Json.JsonProperty("CertDesc")]
         public string CertDesc{ get; set; }
 
         /// <summary>
         /// <p>访问凭证ID列表</p>
         /// </summary>
-        [JsonProperty("CertIds")]
+        [Newtonsoft.Json.JsonProperty("CertIds")]
         public string[] CertIds{ get; set; }
 
         /// <summary>
         /// <p>起始位置</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>长度</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

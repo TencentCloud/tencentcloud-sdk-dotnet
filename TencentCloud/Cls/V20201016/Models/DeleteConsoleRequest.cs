@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteConsoleRequest : AbstractModel
+    public class DeleteConsoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DataSight控制台Id</p>
         /// </summary>
-        [JsonProperty("ConsoleId")]
+        [Newtonsoft.Json.JsonProperty("ConsoleId")]
         public string ConsoleId{ get; set; }
 
 

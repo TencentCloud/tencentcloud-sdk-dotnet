@@ -18,25 +18,22 @@
 namespace TencentCloud.Csip.V20221121
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Csip.V20221121.Models;
 
-   public class CsipClient : AbstractClient{
+   public class CsipClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "csip.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1548";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public CsipClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public CsipClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Csip.V20221121
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public CsipClient(Credential credential, string region, ClientProfile profile)
+        public CsipClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -10304,6 +10301,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 查询日志接入概览信息列表。返回当前版本配置、检索页的 V1 栏，以及存储页和投递页使用的可配置产品列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessConfigResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessConfigResponse> DescribeLogAnalysisAccessConfig(DescribeLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessConfigResponse>(req, "DescribeLogAnalysisAccessConfig");
+        }
+
+        /// <summary>
+        /// 查询日志接入概览信息列表。返回当前版本配置、检索页的 V1 栏，以及存储页和投递页使用的可配置产品列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessConfigResponse"/></returns>
+        public DescribeLogAnalysisAccessConfigResponse DescribeLogAnalysisAccessConfigSync(DescribeLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessConfigResponse>(req, "DescribeLogAnalysisAccessConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 获取防卸载全局配置
         /// </summary>
         /// <param name="req"><see cref="DescribeLoginTypeGlobalConfRequest"/></param>
@@ -14965,6 +14983,48 @@ namespace TencentCloud.Csip.V20221121
         public ModifyImageVulWhitelistResponse ModifyImageVulWhitelistSync(ModifyImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<ModifyImageVulWhitelistResponse>(req, "ModifyImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 保存CLS投递规则
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryDetailRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisCLSDeliveryDetailResponse"/></returns>
+        public Task<ModifyLogAnalysisCLSDeliveryDetailResponse> ModifyLogAnalysisCLSDeliveryDetail(ModifyLogAnalysisCLSDeliveryDetailRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryDetailResponse>(req, "ModifyLogAnalysisCLSDeliveryDetail");
+        }
+
+        /// <summary>
+        /// 保存CLS投递规则
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryDetailRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisCLSDeliveryDetailResponse"/></returns>
+        public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetailSync(ModifyLogAnalysisCLSDeliveryDetailRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryDetailResponse>(req, "ModifyLogAnalysisCLSDeliveryDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 保存用户存储地域
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisStoreRegionRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisStoreRegionResponse"/></returns>
+        public Task<ModifyLogAnalysisStoreRegionResponse> ModifyLogAnalysisStoreRegion(ModifyLogAnalysisStoreRegionRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisStoreRegionResponse>(req, "ModifyLogAnalysisStoreRegion");
+        }
+
+        /// <summary>
+        /// 保存用户存储地域
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisStoreRegionRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisStoreRegionResponse"/></returns>
+        public ModifyLogAnalysisStoreRegionResponse ModifyLogAnalysisStoreRegionSync(ModifyLogAnalysisStoreRegionRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisStoreRegionResponse>(req, "ModifyLogAnalysisStoreRegion")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

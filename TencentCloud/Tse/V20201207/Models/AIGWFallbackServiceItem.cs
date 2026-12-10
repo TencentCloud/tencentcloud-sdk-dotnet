@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWFallbackServiceItem : AbstractModel
+    public class AIGWFallbackServiceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型服务 Id</p>
         /// </summary>
-        [JsonProperty("ModelServiceId")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceId")]
         public string ModelServiceId{ get; set; }
 
         /// <summary>
         /// <p>模型服务名</p>
         /// </summary>
-        [JsonProperty("ModelServiceName")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceName")]
         public string ModelServiceName{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineTag : AbstractModel
+    public class MachineTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关联标签ID</p>
         /// </summary>
-        [JsonProperty("Rid")]
+        [Newtonsoft.Json.JsonProperty("Rid")]
         public long? Rid{ get; set; }
 
         /// <summary>
         /// <p>标签名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>标签ID</p>
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public ulong? TagId{ get; set; }
 
 

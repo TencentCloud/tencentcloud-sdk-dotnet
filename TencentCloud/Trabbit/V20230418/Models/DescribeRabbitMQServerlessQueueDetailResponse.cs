@@ -17,203 +17,201 @@
 
 namespace TencentCloud.Trabbit.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRabbitMQServerlessQueueDetailResponse : AbstractModel
+    public class DescribeRabbitMQServerlessQueueDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>Vhost参数</p>
         /// </summary>
-        [JsonProperty("VirtualHost")]
+        [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
         /// <p>队列名称</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>队列类型,取值classic或quorum</p>
         /// </summary>
-        [JsonProperty("QueueType")]
+        [Newtonsoft.Json.JsonProperty("QueueType")]
         public string QueueType{ get; set; }
 
         /// <summary>
         /// <p>在线消费者数量</p>
         /// </summary>
-        [JsonProperty("Consumers")]
+        [Newtonsoft.Json.JsonProperty("Consumers")]
         public long? Consumers{ get; set; }
 
         /// <summary>
         /// <p>持久标记</p>
         /// </summary>
-        [JsonProperty("Durable")]
+        [Newtonsoft.Json.JsonProperty("Durable")]
         public bool? Durable{ get; set; }
 
         /// <summary>
         /// <p>自动清除</p>
         /// </summary>
-        [JsonProperty("AutoDelete")]
+        [Newtonsoft.Json.JsonProperty("AutoDelete")]
         public bool? AutoDelete{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>MessageTTL参数,classic类型专用</p>
         /// </summary>
-        [JsonProperty("MessageTTL")]
+        [Newtonsoft.Json.JsonProperty("MessageTTL")]
         public long? MessageTTL{ get; set; }
 
         /// <summary>
         /// <p>AutoExpire参数</p>
         /// </summary>
-        [JsonProperty("AutoExpire")]
+        [Newtonsoft.Json.JsonProperty("AutoExpire")]
         public long? AutoExpire{ get; set; }
 
         /// <summary>
         /// <p>MaxLength参数</p>
         /// </summary>
-        [JsonProperty("MaxLength")]
+        [Newtonsoft.Json.JsonProperty("MaxLength")]
         public long? MaxLength{ get; set; }
 
         /// <summary>
         /// <p>MaxLengthBytes参数</p>
         /// </summary>
-        [JsonProperty("MaxLengthBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxLengthBytes")]
         public long? MaxLengthBytes{ get; set; }
 
         /// <summary>
         /// <p>DeliveryLimit参数,quorum类型专用</p>
         /// </summary>
-        [JsonProperty("DeliveryLimit")]
+        [Newtonsoft.Json.JsonProperty("DeliveryLimit")]
         public long? DeliveryLimit{ get; set; }
 
         /// <summary>
         /// <p>OverflowBehaviour参数,取值为drop-head, reject-publish或reject-publish-dlx</p>
         /// </summary>
-        [JsonProperty("OverflowBehaviour")]
+        [Newtonsoft.Json.JsonProperty("OverflowBehaviour")]
         public string OverflowBehaviour{ get; set; }
 
         /// <summary>
         /// <p>DeadLetterExchange参数</p>
         /// </summary>
-        [JsonProperty("DeadLetterExchange")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterExchange")]
         public string DeadLetterExchange{ get; set; }
 
         /// <summary>
         /// <p>DeadLetterRoutingKey参数</p>
         /// </summary>
-        [JsonProperty("DeadLetterRoutingKey")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterRoutingKey")]
         public string DeadLetterRoutingKey{ get; set; }
 
         /// <summary>
         /// <p>SingleActiveConsumer参数</p>
         /// </summary>
-        [JsonProperty("SingleActiveConsumer")]
+        [Newtonsoft.Json.JsonProperty("SingleActiveConsumer")]
         public bool? SingleActiveConsumer{ get; set; }
 
         /// <summary>
         /// <p>MaximumPriority参数,classic类型专用</p>
         /// </summary>
-        [JsonProperty("MaximumPriority")]
+        [Newtonsoft.Json.JsonProperty("MaximumPriority")]
         public long? MaximumPriority{ get; set; }
 
         /// <summary>
         /// <p>LazyMode参数,classic类型专用</p>
         /// </summary>
-        [JsonProperty("LazyMode")]
+        [Newtonsoft.Json.JsonProperty("LazyMode")]
         public bool? LazyMode{ get; set; }
 
         /// <summary>
         /// <p>MasterLocator参数,classic类型专用</p>
         /// </summary>
-        [JsonProperty("MasterLocator")]
+        [Newtonsoft.Json.JsonProperty("MasterLocator")]
         public string MasterLocator{ get; set; }
 
         /// <summary>
         /// <p>MaxInMemoryLength参数,quorum类型专用</p>
         /// </summary>
-        [JsonProperty("MaxInMemoryLength")]
+        [Newtonsoft.Json.JsonProperty("MaxInMemoryLength")]
         public long? MaxInMemoryLength{ get; set; }
 
         /// <summary>
         /// <p>MaxInMemoryBytes参数,quorum类型专用</p>
         /// </summary>
-        [JsonProperty("MaxInMemoryBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxInMemoryBytes")]
         public long? MaxInMemoryBytes{ get; set; }
 
         /// <summary>
         /// <p>创建时间戳,单位秒</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>节点</p>
         /// </summary>
-        [JsonProperty("Node")]
+        [Newtonsoft.Json.JsonProperty("Node")]
         public string Node{ get; set; }
 
         /// <summary>
         /// <p>仲裁队列死信一致性策略</p>
         /// </summary>
-        [JsonProperty("DeadLetterStrategy")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterStrategy")]
         public string DeadLetterStrategy{ get; set; }
 
         /// <summary>
         /// <p>仲裁队列的领导者选举策略</p>
         /// </summary>
-        [JsonProperty("QueueLeaderLocator")]
+        [Newtonsoft.Json.JsonProperty("QueueLeaderLocator")]
         public string QueueLeaderLocator{ get; set; }
 
         /// <summary>
         /// <p>仲裁队列的初始副本组大小</p>
         /// </summary>
-        [JsonProperty("QuorumInitialGroupSize")]
+        [Newtonsoft.Json.JsonProperty("QuorumInitialGroupSize")]
         public long? QuorumInitialGroupSize{ get; set; }
 
         /// <summary>
         /// <p>是否为独占队列</p>
         /// </summary>
-        [JsonProperty("Exclusive")]
+        [Newtonsoft.Json.JsonProperty("Exclusive")]
         public bool? Exclusive{ get; set; }
 
         /// <summary>
         /// <p>生效的策略名</p>
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// <p>扩展参数 key-value</p>
         /// </summary>
-        [JsonProperty("Arguments")]
+        [Newtonsoft.Json.JsonProperty("Arguments")]
         public string Arguments{ get; set; }
 
         /// <summary>
         /// <p>消费超时时间</p><p>单位：分</p><p>默认值：30</p>
         /// </summary>
-        [JsonProperty("ConsumerTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConsumerTimeout")]
         public long? ConsumerTimeout{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

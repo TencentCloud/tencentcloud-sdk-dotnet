@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndpointService : AbstractModel
+    public class EndpointService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子网剩余IP数</p>
         /// </summary>
-        [JsonProperty("SubnetLessIp")]
+        [Newtonsoft.Json.JsonProperty("SubnetLessIp")]
         public ulong? SubnetLessIp{ get; set; }
 
 

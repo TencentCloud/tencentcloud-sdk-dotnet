@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoSnapshotPolicy : AbstractModel
+    public class AutoSnapshotPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已绑定当前定期快照策略的云盘ID列表。
         /// DescribeDiskAssociatedAutoSnapshotPolicy场景下该字段返回为空。
         /// </summary>
-        [JsonProperty("DiskIdSet")]
+        [Newtonsoft.Json.JsonProperty("DiskIdSet")]
         public string[] DiskIdSet{ get; set; }
 
         /// <summary>
         /// 定期快照策略是否激活。
         /// </summary>
-        [JsonProperty("IsActivated")]
+        [Newtonsoft.Json.JsonProperty("IsActivated")]
         public bool? IsActivated{ get; set; }
 
         /// <summary>
@@ -44,100 +42,100 @@ namespace TencentCloud.Cbs.V20170312.Models
         ///   <li>ISOLATED：已隔离</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyState")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyState")]
         public string AutoSnapshotPolicyState{ get; set; }
 
         /// <summary>
         /// 是否是跨账号复制快照, 1：是, 0: 不是
         /// </summary>
-        [JsonProperty("IsCopyToRemote")]
+        [Newtonsoft.Json.JsonProperty("IsCopyToRemote")]
         public ulong? IsCopyToRemote{ get; set; }
 
         /// <summary>
         /// 使用该定期快照策略创建出来的快照是否永久保留。
         /// </summary>
-        [JsonProperty("IsPermanent")]
+        [Newtonsoft.Json.JsonProperty("IsPermanent")]
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
         /// 定期快照下次触发的时间。
         /// </summary>
-        [JsonProperty("NextTriggerTime")]
+        [Newtonsoft.Json.JsonProperty("NextTriggerTime")]
         public string NextTriggerTime{ get; set; }
 
         /// <summary>
         /// 定期快照策略名称。
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyName")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyName")]
         public string AutoSnapshotPolicyName{ get; set; }
 
         /// <summary>
         /// 定期快照策略ID。
         /// </summary>
-        [JsonProperty("AutoSnapshotPolicyId")]
+        [Newtonsoft.Json.JsonProperty("AutoSnapshotPolicyId")]
         public string AutoSnapshotPolicyId{ get; set; }
 
         /// <summary>
         /// 定期快照的执行策略。
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public Policy[] Policy{ get; set; }
 
         /// <summary>
         /// 定期快照策略的创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 使用该定期快照策略创建出来的快照保留天数。
         /// </summary>
-        [JsonProperty("RetentionDays")]
+        [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
         /// <summary>
         /// 复制的目标账户ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CopyToAccountUin")]
+        [Newtonsoft.Json.JsonProperty("CopyToAccountUin")]
         public string CopyToAccountUin{ get; set; }
 
         /// <summary>
         /// 已绑定当前定期快照策略的实例ID列表。
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 该定期快照创建的快照可以保留的月数。
         /// </summary>
-        [JsonProperty("RetentionMonths")]
+        [Newtonsoft.Json.JsonProperty("RetentionMonths")]
         public ulong? RetentionMonths{ get; set; }
 
         /// <summary>
         /// 该定期快照创建的快照最大保留数量。
         /// </summary>
-        [JsonProperty("RetentionAmount")]
+        [Newtonsoft.Json.JsonProperty("RetentionAmount")]
         public ulong? RetentionAmount{ get; set; }
 
         /// <summary>
         /// 定期快照高级保留策略。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AdvancedRetentionPolicy")]
+        [Newtonsoft.Json.JsonProperty("AdvancedRetentionPolicy")]
         public AdvancedRetentionPolicy AdvancedRetentionPolicy{ get; set; }
 
         /// <summary>
         /// 该复制快照策略的源端账户ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CopyFromAccountUin")]
+        [Newtonsoft.Json.JsonProperty("CopyFromAccountUin")]
         public string CopyFromAccountUin{ get; set; }
 
         /// <summary>
         /// 标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

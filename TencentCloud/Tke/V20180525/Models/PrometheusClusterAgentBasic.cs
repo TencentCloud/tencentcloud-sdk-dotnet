@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusClusterAgentBasic : AbstractModel
+    public class PrometheusClusterAgentBasic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("ClusterType")]
+        [Newtonsoft.Json.JsonProperty("ClusterType")]
         public string ClusterType{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 是否开启公网CLB
         /// </summary>
-        [JsonProperty("EnableExternal")]
+        [Newtonsoft.Json.JsonProperty("EnableExternal")]
         public bool? EnableExternal{ get; set; }
 
         /// <summary>
         /// 集群内部署组件的pod配置
         /// </summary>
-        [JsonProperty("InClusterPodConfig")]
+        [Newtonsoft.Json.JsonProperty("InClusterPodConfig")]
         public PrometheusClusterAgentPodConfig InClusterPodConfig{ get; set; }
 
         /// <summary>
         /// 该集群采集的所有指标都会带上这些labels
         /// </summary>
-        [JsonProperty("ExternalLabels")]
+        [Newtonsoft.Json.JsonProperty("ExternalLabels")]
         public Label[] ExternalLabels{ get; set; }
 
         /// <summary>
         /// 是否安装默认采集配置
         /// </summary>
-        [JsonProperty("NotInstallBasicScrape")]
+        [Newtonsoft.Json.JsonProperty("NotInstallBasicScrape")]
         public bool? NotInstallBasicScrape{ get; set; }
 
         /// <summary>
         /// 是否采集指标，true代表drop所有指标，false代表采集默认指标
         /// </summary>
-        [JsonProperty("NotScrape")]
+        [Newtonsoft.Json.JsonProperty("NotScrape")]
         public bool? NotScrape{ get; set; }
 
 

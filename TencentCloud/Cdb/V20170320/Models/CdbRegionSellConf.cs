@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdbRegionSellConf : AbstractModel
+    public class CdbRegionSellConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域中文名称
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 所属大区
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 是否为默认地域
         /// </summary>
-        [JsonProperty("IsDefaultRegion")]
+        [Newtonsoft.Json.JsonProperty("IsDefaultRegion")]
         public long? IsDefaultRegion{ get; set; }
 
         /// <summary>
         /// 地域名称
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 地域的可用区售卖配置
         /// </summary>
-        [JsonProperty("RegionConfig")]
+        [Newtonsoft.Json.JsonProperty("RegionConfig")]
         public CdbZoneSellConf[] RegionConfig{ get; set; }
 
 

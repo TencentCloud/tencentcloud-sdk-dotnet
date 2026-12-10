@@ -17,85 +17,83 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewInstancesInfo : AbstractModel
+    public class RenewInstancesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点资源ID
         /// </summary>
-        [JsonProperty("EmrResourceId")]
+        [Newtonsoft.Json.JsonProperty("EmrResourceId")]
         public string EmrResourceId{ get; set; }
 
         /// <summary>
         /// 节点类型。0:common节点；1:master节点
         /// ；2:core节点；3:task节点
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public long? Flag{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 节点内存描述
         /// </summary>
-        [JsonProperty("MemDesc")]
+        [Newtonsoft.Json.JsonProperty("MemDesc")]
         public string MemDesc{ get; set; }
 
         /// <summary>
         /// 节点核数
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public long? CpuNum{ get; set; }
 
         /// <summary>
         /// 硬盘大小
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public string DiskSize{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 节点规格
         /// </summary>
-        [JsonProperty("Spec")]
+        [Newtonsoft.Json.JsonProperty("Spec")]
         public string Spec{ get; set; }
 
         /// <summary>
         /// 磁盘类型
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public long? StorageType{ get; set; }
 
         /// <summary>
         /// 系统盘大小
         /// </summary>
-        [JsonProperty("RootSize")]
+        [Newtonsoft.Json.JsonProperty("RootSize")]
         public long? RootSize{ get; set; }
 
         /// <summary>
         /// 系统盘类型
         /// </summary>
-        [JsonProperty("RootStorageType")]
+        [Newtonsoft.Json.JsonProperty("RootStorageType")]
         public long? RootStorageType{ get; set; }
 
         /// <summary>
         /// 数据盘信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MCMultiDisk")]
+        [Newtonsoft.Json.JsonProperty("MCMultiDisk")]
         public MultiDiskMC[] MCMultiDisk{ get; set; }
 
 

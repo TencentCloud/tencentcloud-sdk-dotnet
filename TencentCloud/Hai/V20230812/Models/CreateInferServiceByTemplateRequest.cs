@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInferServiceByTemplateRequest : AbstractModel
+    public class CreateInferServiceByTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模版ID</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// <p>服务名称</p>
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// <p>副本数</p>
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// <p>付费方式：POSTPAID_BY_HOUR 按量后付费，PREPAID_BY_MONTH 包年包月，SPOT 竞价售卖（竞价需先调用 BidSpotInferService 对套餐出价）</p>
         /// </summary>
-        [JsonProperty("ServiceChargeType")]
+        [Newtonsoft.Json.JsonProperty("ServiceChargeType")]
         public string ServiceChargeType{ get; set; }
 
         /// <summary>
         /// <p>描述了服务的超参数配置</p>
         /// </summary>
-        [JsonProperty("HyperParam")]
+        [Newtonsoft.Json.JsonProperty("HyperParam")]
         public HyperParam HyperParam{ get; set; }
 
         /// <summary>
         /// <p>网络设置</p>
         /// </summary>
-        [JsonProperty("NetworkSetting")]
+        [Newtonsoft.Json.JsonProperty("NetworkSetting")]
         public NetworkSetting NetworkSetting{ get; set; }
 
         /// <summary>
         /// <p>推理服务安全类型</p><p>枚举值：</p><ul><li>STANDARD： 标准推理服务</li><li>CONFIDENTIAL： 可信推理服务</li></ul>
         /// </summary>
-        [JsonProperty("SecurityType")]
+        [Newtonsoft.Json.JsonProperty("SecurityType")]
         public string SecurityType{ get; set; }
 
         /// <summary>
         /// <p>包年包月参数(ServiceChargeType为包月时必填)</p>
         /// </summary>
-        [JsonProperty("ServiceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("ServiceChargePrepaid")]
         public ServiceChargePrepaid ServiceChargePrepaid{ get; set; }
 
 

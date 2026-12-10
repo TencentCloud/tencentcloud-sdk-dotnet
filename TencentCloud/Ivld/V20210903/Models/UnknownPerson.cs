@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnknownPerson : AbstractModel
+    public class UnknownPerson : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视觉出现信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoAppearSet")]
+        [Newtonsoft.Json.JsonProperty("VideoAppearSet")]
         public VideoAppearInfo[] VideoAppearSet{ get; set; }
 
         /// <summary>
         /// 未知人物是否可以入库(只有当未知人物人脸小图质量分符合要求时才可入库)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PutLibraryAllowed")]
+        [Newtonsoft.Json.JsonProperty("PutLibraryAllowed")]
         public bool? PutLibraryAllowed{ get; set; }
 
         /// <summary>
         /// 内容审核结果: 0-正常;1-涉政;其他待确定
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AuditClass")]
+        [Newtonsoft.Json.JsonProperty("AuditClass")]
         public long? AuditClass{ get; set; }
 
 

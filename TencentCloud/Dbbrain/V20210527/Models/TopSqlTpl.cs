@@ -17,241 +17,239 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopSqlTpl : AbstractModel
+    public class TopSqlTpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>执行次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecTimes")]
+        [Newtonsoft.Json.JsonProperty("ExecTimes")]
         public long? ExecTimes{ get; set; }
 
         /// <summary>
         /// <p>SQL模板Id，数据类型Long。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlTemplateId")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplateId")]
         public string SqlTemplateId{ get; set; }
 
         /// <summary>
         /// <p>最小影响行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AffectRowsMin")]
+        [Newtonsoft.Json.JsonProperty("AffectRowsMin")]
         public long? AffectRowsMin{ get; set; }
 
         /// <summary>
         /// <p>sql模板</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public string SqlTemplate{ get; set; }
 
         /// <summary>
         /// <p>表名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>最大影响行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AffectRowsMax")]
+        [Newtonsoft.Json.JsonProperty("AffectRowsMax")]
         public long? AffectRowsMax{ get; set; }
 
         /// <summary>
         /// <p>sql类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlType")]
+        [Newtonsoft.Json.JsonProperty("SqlType")]
         public string SqlType{ get; set; }
 
         /// <summary>
         /// <p>影响行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AffectRows")]
+        [Newtonsoft.Json.JsonProperty("AffectRows")]
         public long? AffectRows{ get; set; }
 
         /// <summary>
         /// <p>DB名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DB")]
+        [Newtonsoft.Json.JsonProperty("DB")]
         public string DB{ get; set; }
 
         /// <summary>
         /// <p>最小锁等待时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LockWaitTimeMin")]
+        [Newtonsoft.Json.JsonProperty("LockWaitTimeMin")]
         public float? LockWaitTimeMin{ get; set; }
 
         /// <summary>
         /// <p>cpu时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuTime")]
+        [Newtonsoft.Json.JsonProperty("CpuTime")]
         public float? CpuTime{ get; set; }
 
         /// <summary>
         /// <p>最大io等待时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IoWaitTimeMax")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTimeMax")]
         public float? IoWaitTimeMax{ get; set; }
 
         /// <summary>
         /// <p>最大锁等待时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LockWaitTimeMax")]
+        [Newtonsoft.Json.JsonProperty("LockWaitTimeMax")]
         public float? LockWaitTimeMax{ get; set; }
 
         /// <summary>
         /// <p>最小检查行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckRowsMin")]
+        [Newtonsoft.Json.JsonProperty("CheckRowsMin")]
         public long? CheckRowsMin{ get; set; }
 
         /// <summary>
         /// <p>检查行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckRows")]
+        [Newtonsoft.Json.JsonProperty("CheckRows")]
         public long? CheckRows{ get; set; }
 
         /// <summary>
         /// <p>最大cpu时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuTimeMax")]
+        [Newtonsoft.Json.JsonProperty("CpuTimeMax")]
         public float? CpuTimeMax{ get; set; }
 
         /// <summary>
         /// <p>最小io等待时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IoWaitTimeMin")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTimeMin")]
         public float? IoWaitTimeMin{ get; set; }
 
         /// <summary>
         /// <p>最大执行时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatencyMax")]
+        [Newtonsoft.Json.JsonProperty("LatencyMax")]
         public float? LatencyMax{ get; set; }
 
         /// <summary>
         /// <p>io等待时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IoWaitTime")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTime")]
         public float? IoWaitTime{ get; set; }
 
         /// <summary>
         /// <p>最大检查行数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckRowsMax")]
+        [Newtonsoft.Json.JsonProperty("CheckRowsMax")]
         public long? CheckRowsMax{ get; set; }
 
         /// <summary>
         /// <p>最小cpu时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CpuTimeMin")]
+        [Newtonsoft.Json.JsonProperty("CpuTimeMin")]
         public float? CpuTimeMin{ get; set; }
 
         /// <summary>
         /// <p>sql详情</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// <p>锁等待时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LockWaitTime")]
+        [Newtonsoft.Json.JsonProperty("LockWaitTime")]
         public float? LockWaitTime{ get; set; }
 
         /// <summary>
         /// <p>最小执行时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LatencyMin")]
+        [Newtonsoft.Json.JsonProperty("LatencyMin")]
         public float? LatencyMin{ get; set; }
 
         /// <summary>
         /// <p>执行时间，单位秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public float? Latency{ get; set; }
 
         /// <summary>
         /// <p>queryTime 占比，单位%</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryTimeRatio")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeRatio")]
         public string QueryTimeRatio{ get; set; }
 
         /// <summary>
         /// <p>平均扫描行数</p>
         /// </summary>
-        [JsonProperty("CheckRowsAvg")]
+        [Newtonsoft.Json.JsonProperty("CheckRowsAvg")]
         public long? CheckRowsAvg{ get; set; }
 
         /// <summary>
         /// <p>平均cpu时间</p>
         /// </summary>
-        [JsonProperty("CpuTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("CpuTimeAvg")]
         public float? CpuTimeAvg{ get; set; }
 
         /// <summary>
         /// <p>平均io等待时间</p>
         /// </summary>
-        [JsonProperty("IoWaitTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("IoWaitTimeAvg")]
         public float? IoWaitTimeAvg{ get; set; }
 
         /// <summary>
         /// <p>平均执行时间</p>
         /// </summary>
-        [JsonProperty("LatencyAvg")]
+        [Newtonsoft.Json.JsonProperty("LatencyAvg")]
         public float? LatencyAvg{ get; set; }
 
         /// <summary>
         /// <p>平均锁等待时长</p>
         /// </summary>
-        [JsonProperty("LockWaitTimeAvg")]
+        [Newtonsoft.Json.JsonProperty("LockWaitTimeAvg")]
         public float? LockWaitTimeAvg{ get; set; }
 
         /// <summary>
         /// <p>发送行数</p>
         /// </summary>
-        [JsonProperty("SentRows")]
+        [Newtonsoft.Json.JsonProperty("SentRows")]
         public long? SentRows{ get; set; }
 
         /// <summary>
         /// <p>平均发送行数</p>
         /// </summary>
-        [JsonProperty("SentRowsAvg")]
+        [Newtonsoft.Json.JsonProperty("SentRowsAvg")]
         public long? SentRowsAvg{ get; set; }
 
         /// <summary>
         /// <p>平均影响行数</p>
         /// </summary>
-        [JsonProperty("AffectRowsAvg")]
+        [Newtonsoft.Json.JsonProperty("AffectRowsAvg")]
         public long? AffectRowsAvg{ get; set; }
 
 

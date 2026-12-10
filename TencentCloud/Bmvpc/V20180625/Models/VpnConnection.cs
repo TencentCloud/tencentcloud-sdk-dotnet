@@ -17,133 +17,131 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpnConnection : AbstractModel
+    public class VpnConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道实例ID。
         /// </summary>
-        [JsonProperty("VpnConnectionId")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionId")]
         public string VpnConnectionId{ get; set; }
 
         /// <summary>
         /// 通道名称。
         /// </summary>
-        [JsonProperty("VpnConnectionName")]
+        [Newtonsoft.Json.JsonProperty("VpnConnectionName")]
         public string VpnConnectionName{ get; set; }
 
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPN网关实例ID。
         /// </summary>
-        [JsonProperty("VpnGatewayId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayId")]
         public string VpnGatewayId{ get; set; }
 
         /// <summary>
         /// 对端网关实例ID。
         /// </summary>
-        [JsonProperty("CustomerGatewayId")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayId")]
         public string CustomerGatewayId{ get; set; }
 
         /// <summary>
         /// 预共享密钥。
         /// </summary>
-        [JsonProperty("PreShareKey")]
+        [Newtonsoft.Json.JsonProperty("PreShareKey")]
         public string PreShareKey{ get; set; }
 
         /// <summary>
         /// 通道传输协议。
         /// </summary>
-        [JsonProperty("VpnProto")]
+        [Newtonsoft.Json.JsonProperty("VpnProto")]
         public string VpnProto{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 通道的生产状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 通道连接状态
         /// </summary>
-        [JsonProperty("NetStatus")]
+        [Newtonsoft.Json.JsonProperty("NetStatus")]
         public string NetStatus{ get; set; }
 
         /// <summary>
         /// SPD。
         /// </summary>
-        [JsonProperty("SecurityPolicyDatabaseSet")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyDatabaseSet")]
         public SecurityPolicyDatabase[] SecurityPolicyDatabaseSet{ get; set; }
 
         /// <summary>
         /// IKE选项。
         /// </summary>
-        [JsonProperty("IKEOptionsSpecification")]
+        [Newtonsoft.Json.JsonProperty("IKEOptionsSpecification")]
         public IKEOptionsSpecification IKEOptionsSpecification{ get; set; }
 
         /// <summary>
         /// IPSEC选项。
         /// </summary>
-        [JsonProperty("IPSECOptionsSpecification")]
+        [Newtonsoft.Json.JsonProperty("IPSECOptionsSpecification")]
         public IPSECOptionsSpecification IPSECOptionsSpecification{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// VPC网段
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// VPC名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// VPN网关名称
         /// </summary>
-        [JsonProperty("VpnGatewayName")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayName")]
         public string VpnGatewayName{ get; set; }
 
         /// <summary>
         /// 对端网关名称
         /// </summary>
-        [JsonProperty("CustomerGatewayName")]
+        [Newtonsoft.Json.JsonProperty("CustomerGatewayName")]
         public string CustomerGatewayName{ get; set; }
 
         /// <summary>
         /// IPSEC VPN通道路由策略目的端地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DestinationCidr")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidr")]
         public string[] DestinationCidr{ get; set; }
 
         /// <summary>
         /// IPSEC VPN通道路由策略源端地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceCidr")]
+        [Newtonsoft.Json.JsonProperty("SourceCidr")]
         public string[] SourceCidr{ get; set; }
 
 

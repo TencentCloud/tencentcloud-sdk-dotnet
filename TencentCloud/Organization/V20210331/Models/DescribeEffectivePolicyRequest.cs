@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEffectivePolicyRequest : AbstractModel
+    public class DescribeEffectivePolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号uin或者节点id。
         /// </summary>
-        [JsonProperty("TargetId")]
+        [Newtonsoft.Json.JsonProperty("TargetId")]
         public ulong? TargetId{ get; set; }
 
 

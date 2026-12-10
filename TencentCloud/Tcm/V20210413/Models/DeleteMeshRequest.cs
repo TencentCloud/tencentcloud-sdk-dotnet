@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteMeshRequest : AbstractModel
+    public class DeleteMeshRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要删除的MeshId
         /// </summary>
-        [JsonProperty("MeshId")]
+        [Newtonsoft.Json.JsonProperty("MeshId")]
         public string MeshId{ get; set; }
 
         /// <summary>
         /// CLS组件是否被删除
         /// </summary>
-        [JsonProperty("NeedDeleteCLS")]
+        [Newtonsoft.Json.JsonProperty("NeedDeleteCLS")]
         public bool? NeedDeleteCLS{ get; set; }
 
         /// <summary>
         /// TMP组件是否被删除
         /// </summary>
-        [JsonProperty("NeedDeleteTMP")]
+        [Newtonsoft.Json.JsonProperty("NeedDeleteTMP")]
         public bool? NeedDeleteTMP{ get; set; }
 
         /// <summary>
         /// APM组件是否被删除
         /// </summary>
-        [JsonProperty("NeedDeleteAPM")]
+        [Newtonsoft.Json.JsonProperty("NeedDeleteAPM")]
         public bool? NeedDeleteAPM{ get; set; }
 
         /// <summary>
         /// Grafana组件是否被删除
         /// </summary>
-        [JsonProperty("NeedDeleteGrafana")]
+        [Newtonsoft.Json.JsonProperty("NeedDeleteGrafana")]
         public bool? NeedDeleteGrafana{ get; set; }
 
 

@@ -17,209 +17,207 @@
 
 namespace TencentCloud.Irp.V20220324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DocItem : AbstractModel
+    public class DocItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内容唯一id
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 内容类型
         /// </summary>
-        [JsonProperty("ItemType")]
+        [Newtonsoft.Json.JsonProperty("ItemType")]
         public ulong? ItemType{ get; set; }
 
         /// <summary>
         /// 内容状态：1 - 上架， 2 - 下架
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 内容生成时间，秒级时间戳（1639624786），需大于0
         /// </summary>
-        [JsonProperty("PublishTimestamp")]
+        [Newtonsoft.Json.JsonProperty("PublishTimestamp")]
         public long? PublishTimestamp{ get; set; }
 
         /// <summary>
         /// 物料来源ID
         /// </summary>
-        [JsonProperty("SourceId")]
+        [Newtonsoft.Json.JsonProperty("SourceId")]
         public long? SourceId{ get; set; }
 
         /// <summary>
         /// 标题名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 内容正文
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 作者
         /// </summary>
-        [JsonProperty("Author")]
+        [Newtonsoft.Json.JsonProperty("Author")]
         public string Author{ get; set; }
 
         /// <summary>
         /// 作者id
         /// </summary>
-        [JsonProperty("AuthorId")]
+        [Newtonsoft.Json.JsonProperty("AuthorId")]
         public string AuthorId{ get; set; }
 
         /// <summary>
         /// 标签关键词，多个用英文分号分割
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// 内容物料描述：物料的描述信息，推荐系统会对内容的描述信息，使用否LP技术，进行分词、提取关键词，作为news的特征使用。
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 图片url
         /// </summary>
-        [JsonProperty("PicUrlList")]
+        [Newtonsoft.Json.JsonProperty("PicUrlList")]
         public string[] PicUrlList{ get; set; }
 
         /// <summary>
         /// 视频url
         /// </summary>
-        [JsonProperty("VideoUrlList")]
+        [Newtonsoft.Json.JsonProperty("VideoUrlList")]
         public string[] VideoUrlList{ get; set; }
 
         /// <summary>
         /// 视频时长，时间秒
         /// </summary>
-        [JsonProperty("VideoDuration")]
+        [Newtonsoft.Json.JsonProperty("VideoDuration")]
         public long? VideoDuration{ get; set; }
 
         /// <summary>
         /// 类目层级数，例如3级类目，则填3，和CategoryPath字段的类数据匹配
         /// </summary>
-        [JsonProperty("CategoryLevel")]
+        [Newtonsoft.Json.JsonProperty("CategoryLevel")]
         public long? CategoryLevel{ get; set; }
 
         /// <summary>
         /// 类目路径，一级二级三级等依次用英文冒号联接，如体育：“足球:巴塞罗那”
         /// </summary>
-        [JsonProperty("CategoryPath")]
+        [Newtonsoft.Json.JsonProperty("CategoryPath")]
         public string CategoryPath{ get; set; }
 
         /// <summary>
         /// 国家，统一用简写，比如中国则填写CN
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 省
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 城市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 区县
         /// </summary>
-        [JsonProperty("District")]
+        [Newtonsoft.Json.JsonProperty("District")]
         public string District{ get; set; }
 
         /// <summary>
         /// 内容过期时间，秒级时间戳（1639624786），如未填，则默认PublishTimestamp往后延一年
         /// </summary>
-        [JsonProperty("ExpireTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ExpireTimestamp")]
         public long? ExpireTimestamp{ get; set; }
 
         /// <summary>
         /// 所属话题
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 作者粉丝数
         /// </summary>
-        [JsonProperty("AuthorFans")]
+        [Newtonsoft.Json.JsonProperty("AuthorFans")]
         public long? AuthorFans{ get; set; }
 
         /// <summary>
         /// 作者评级
         /// </summary>
-        [JsonProperty("AuthorLevel")]
+        [Newtonsoft.Json.JsonProperty("AuthorLevel")]
         public string AuthorLevel{ get; set; }
 
         /// <summary>
         /// 内容累计收藏次数
         /// </summary>
-        [JsonProperty("CollectCnt")]
+        [Newtonsoft.Json.JsonProperty("CollectCnt")]
         public long? CollectCnt{ get; set; }
 
         /// <summary>
         /// 内容累积点赞次数
         /// </summary>
-        [JsonProperty("PraiseCnt")]
+        [Newtonsoft.Json.JsonProperty("PraiseCnt")]
         public long? PraiseCnt{ get; set; }
 
         /// <summary>
         /// 内容累计评论次数
         /// </summary>
-        [JsonProperty("CommentCnt")]
+        [Newtonsoft.Json.JsonProperty("CommentCnt")]
         public long? CommentCnt{ get; set; }
 
         /// <summary>
         /// 内容累计分享次数
         /// </summary>
-        [JsonProperty("ShareCnt")]
+        [Newtonsoft.Json.JsonProperty("ShareCnt")]
         public long? ShareCnt{ get; set; }
 
         /// <summary>
         /// 内容累积打赏数
         /// </summary>
-        [JsonProperty("RewardCnt")]
+        [Newtonsoft.Json.JsonProperty("RewardCnt")]
         public long? RewardCnt{ get; set; }
 
         /// <summary>
         /// 内容质量评分，类似豆瓣电影的评分，这里为100分制，比如97分，满分100分，最低0分，范围外的将会被拦截
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
         /// 内容池id，用于分内容池召回，一个内容支持指定一个或多个内容池， 内容池id不建议使用0（0表示不区分内容池）
         /// </summary>
-        [JsonProperty("PoolIdList")]
+        [Newtonsoft.Json.JsonProperty("PoolIdList")]
         public string[] PoolIdList{ get; set; }
 
         /// <summary>
         /// 描述用户标签
         /// </summary>
-        [JsonProperty("TagInfoList")]
+        [Newtonsoft.Json.JsonProperty("TagInfoList")]
         public TagInfo[] TagInfoList{ get; set; }
 
         /// <summary>
         /// json字符串，用于物料数据的扩展
         /// </summary>
-        [JsonProperty("Extension")]
+        [Newtonsoft.Json.JsonProperty("Extension")]
         public string Extension{ get; set; }
 
 

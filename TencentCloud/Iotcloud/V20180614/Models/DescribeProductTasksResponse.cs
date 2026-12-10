@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductTasksResponse : AbstractModel
+    public class DescribeProductTasksResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合条件的任务总个数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 任务详细信息列表
         /// </summary>
-        [JsonProperty("TaskInfos")]
+        [Newtonsoft.Json.JsonProperty("TaskInfos")]
         public ProductTaskInfo[] TaskInfos{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

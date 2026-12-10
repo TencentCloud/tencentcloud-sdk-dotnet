@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordPlanItem : AbstractModel
+    public class RecordPlanItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计划ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 计划名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 时间模板ID
         /// </summary>
-        [JsonProperty("TimeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("TimeTemplateId")]
         public string TimeTemplateId{ get; set; }
 
         /// <summary>
         /// 时间模板名称
         /// </summary>
-        [JsonProperty("TimeTemplateName")]
+        [Newtonsoft.Json.JsonProperty("TimeTemplateName")]
         public string TimeTemplateName{ get; set; }
 
         /// <summary>
         /// 录制类型
         /// </summary>
-        [JsonProperty("EventId")]
+        [Newtonsoft.Json.JsonProperty("EventId")]
         public long? EventId{ get; set; }
 
         /// <summary>
         /// 绑定的设备列表
         /// </summary>
-        [JsonProperty("Devices")]
+        [Newtonsoft.Json.JsonProperty("Devices")]
         public DeviceItem[] Devices{ get; set; }
 
         /// <summary>
         /// 录像存储天数
         /// </summary>
-        [JsonProperty("RecordStorageTime")]
+        [Newtonsoft.Json.JsonProperty("RecordStorageTime")]
         public long? RecordStorageTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkConfiguration : AbstractModel
+    public class NetworkConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络模式（当前支持 PUBLIC, VPC, SANDBOX）
         /// </summary>
-        [JsonProperty("NetworkMode")]
+        [Newtonsoft.Json.JsonProperty("NetworkMode")]
         public string NetworkMode{ get; set; }
 
         /// <summary>
         /// VPC网络相关配置
         /// </summary>
-        [JsonProperty("VpcConfig")]
+        [Newtonsoft.Json.JsonProperty("VpcConfig")]
         public VPCConfig VpcConfig{ get; set; }
 
 

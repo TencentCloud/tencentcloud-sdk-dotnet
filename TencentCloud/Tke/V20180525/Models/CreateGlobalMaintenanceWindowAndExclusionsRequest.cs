@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateGlobalMaintenanceWindowAndExclusionsRequest : AbstractModel
+    public class CreateGlobalMaintenanceWindowAndExclusionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 维护开始时间
         /// </summary>
-        [JsonProperty("MaintenanceTime")]
+        [Newtonsoft.Json.JsonProperty("MaintenanceTime")]
         public string MaintenanceTime{ get; set; }
 
         /// <summary>
         /// 维护时长(小时)
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 维护周期（一周中的哪几天）
         /// </summary>
-        [JsonProperty("DayOfWeek")]
+        [Newtonsoft.Json.JsonProperty("DayOfWeek")]
         public string[] DayOfWeek{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("TargetRegions")]
+        [Newtonsoft.Json.JsonProperty("TargetRegions")]
         public string[] TargetRegions{ get; set; }
 
         /// <summary>
         /// 维护排除项
         /// </summary>
-        [JsonProperty("Exclusions")]
+        [Newtonsoft.Json.JsonProperty("Exclusions")]
         public MaintenanceExclusion[] Exclusions{ get; set; }
 
 

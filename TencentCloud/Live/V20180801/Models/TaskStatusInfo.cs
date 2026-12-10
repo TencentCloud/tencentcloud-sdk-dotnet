@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskStatusInfo : AbstractModel
+    public class TaskStatusInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前使用的源 URL。
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// 点播源任务的轮播次数。
         /// </summary>
-        [JsonProperty("LoopedTimes")]
+        [Newtonsoft.Json.JsonProperty("LoopedTimes")]
         public long? LoopedTimes{ get; set; }
 
         /// <summary>
         /// 点播源的播放偏移，单位：秒。
         /// </summary>
-        [JsonProperty("OffsetTime")]
+        [Newtonsoft.Json.JsonProperty("OffsetTime")]
         public long? OffsetTime{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2022-02-11T10:00:00Z。
         /// 注意：UTC时间与北京时间相差八小时。
         /// </summary>
-        [JsonProperty("ReportTime")]
+        [Newtonsoft.Json.JsonProperty("ReportTime")]
         public string ReportTime{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// active - 活跃，
         /// inactive - 不活跃。
         /// </summary>
-        [JsonProperty("RunStatus")]
+        [Newtonsoft.Json.JsonProperty("RunStatus")]
         public string RunStatus{ get; set; }
 
         /// <summary>
         /// 点播源的文件时长，单位：秒。
         /// </summary>
-        [JsonProperty("FileDuration")]
+        [Newtonsoft.Json.JsonProperty("FileDuration")]
         public long? FileDuration{ get; set; }
 
         /// <summary>
         /// 下一进度点播文件 URL。
         /// </summary>
-        [JsonProperty("NextFileUrl")]
+        [Newtonsoft.Json.JsonProperty("NextFileUrl")]
         public string NextFileUrl{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TRTCParams : AbstractModel
+    public class TRTCParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC入参: TRTC的实例ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// TRTC入参: 用户加入房间的ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// TRTC入参: 用户的签名用来鉴权
         /// </summary>
-        [JsonProperty("UserSig")]
+        [Newtonsoft.Json.JsonProperty("UserSig")]
         public string UserSig{ get; set; }
 
         /// <summary>
         /// TRTC入参: 加入的TRTC房间名称
         /// </summary>
-        [JsonProperty("StrRoomId")]
+        [Newtonsoft.Json.JsonProperty("StrRoomId")]
         public string StrRoomId{ get; set; }
 
         /// <summary>
         /// TRTC入参: 校验TRTC的KEY
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
 

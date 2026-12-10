@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetLoadSummary : AbstractModel
+    public class AssetLoadSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,13 +32,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 80%～100%
         /// ]
         /// </summary>
-        [JsonProperty("Counts")]
+        [Newtonsoft.Json.JsonProperty("Counts")]
         public ulong?[] Counts{ get; set; }
 
         /// <summary>
         /// 负载Top5
         /// </summary>
-        [JsonProperty("Top5")]
+        [Newtonsoft.Json.JsonProperty("Top5")]
         public AssetLoadDetail[] Top5{ get; set; }
 
 

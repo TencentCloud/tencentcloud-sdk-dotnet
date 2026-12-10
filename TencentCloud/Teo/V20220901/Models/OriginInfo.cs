@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginInfo : AbstractModel
+    public class OriginInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>SPACE：源站卸载，当前仅白名单开放；</li>
         /// <li>LB：负载均衡，当前仅白名单开放。</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>当 OriginType = LB 时，该参数为负载均衡实例 ID，该功能当前仅白名单开放；如果引用了其它站点的负载均衡，格式为{负载均衡 ID}@{ZoneID}。例如：lb-2rxpamcyqfzg@zone-38moq1z10wwwy；</li>
         /// <li>当 OriginType = SPACE 时，该参数为源站卸载空间 ID，该功能当前仅白名单开放。</li>
         /// </summary>
-        [JsonProperty("Origin")]
+        [Newtonsoft.Json.JsonProperty("Origin")]
         public string Origin{ get; set; }
 
         /// <summary>
         /// 备用源站组 ID，该参数仅在 OriginType = ORIGIN_GROUP 时生效，该字段为旧版能力，调用后控制台无法进行配置修改，如需使用请提交工单咨询。
         /// </summary>
-        [JsonProperty("BackupOrigin")]
+        [Newtonsoft.Json.JsonProperty("BackupOrigin")]
         public string BackupOrigin{ get; set; }
 
         /// <summary>
@@ -61,13 +59,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：使用私有鉴权；</li>
         /// <li>off：不使用私有鉴权。</li>不填写时，默认值为off。
         /// </summary>
-        [JsonProperty("PrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("PrivateAccess")]
         public string PrivateAccess{ get; set; }
 
         /// <summary>
         /// 私有鉴权使用参数，该参数仅当源站类型 PrivateAccess = on 时会生效。
         /// </summary>
-        [JsonProperty("PrivateParameters")]
+        [Newtonsoft.Json.JsonProperty("PrivateParameters")]
         public PrivateParameter[] PrivateParameters{ get; set; }
 
         /// <summary>
@@ -76,13 +74,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// 当 OriginType = ORIGIN_GROUP 时，回源 HOST 头遵循源站组内配置，如果没有配置则默认为加速域名。
         /// 当 OriginType = VOD 或 SPACE 时，无需配置该头部，按对应的回源域名生效。
         /// </summary>
-        [JsonProperty("HostHeader")]
+        [Newtonsoft.Json.JsonProperty("HostHeader")]
         public string HostHeader{ get; set; }
 
         /// <summary>
         /// VODEO 子应用 ID。该参数当 OriginType = VODEO 时必填。
         /// </summary>
-        [JsonProperty("VodeoSubAppId")]
+        [Newtonsoft.Json.JsonProperty("VodeoSubAppId")]
         [System.Obsolete]
         public long? VodeoSubAppId{ get; set; }
 
@@ -91,27 +89,27 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>All：当前应用下所有存储桶；</li> 
         /// <li>Bucket：指定的某一个存储桶。</li>
         /// </summary>
-        [JsonProperty("VodeoDistributionRange")]
+        [Newtonsoft.Json.JsonProperty("VodeoDistributionRange")]
         [System.Obsolete]
         public string VodeoDistributionRange{ get; set; }
 
         /// <summary>
         /// VODEO 存储桶 ID，该参数当 OriginType = VODEO 且 VodeoDistributionRange = Bucket 时必填。
         /// </summary>
-        [JsonProperty("VodeoBucketId")]
+        [Newtonsoft.Json.JsonProperty("VodeoBucketId")]
         [System.Obsolete]
         public string VodeoBucketId{ get; set; }
 
         /// <summary>
         /// 云点播回源范围，该参数当 OriginType = VOD 时生效。取值有：<li>all：当前源站对应的云点播应用内所有文件；</li><li>bucket：当前源站对应的云点播应用下指定某一个存储桶内的文件，通过参数 VodBucketId 来指定存储桶。</li>不填写时，默认值为 all。
         /// </summary>
-        [JsonProperty("VodOriginScope")]
+        [Newtonsoft.Json.JsonProperty("VodOriginScope")]
         public string VodOriginScope{ get; set; }
 
         /// <summary>
         /// VOD 存储桶 ID，该参数当 OriginType = VOD 且 VodOriginScope = bucket 时必填。数据来源：云点播专业版应用下存储桶的存储 ID 。
         /// </summary>
-        [JsonProperty("VodBucketId")]
+        [Newtonsoft.Json.JsonProperty("VodBucketId")]
         public string VodBucketId{ get; set; }
 
 

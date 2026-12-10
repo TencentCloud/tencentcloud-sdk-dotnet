@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclRegInfo : AbstractModel
+    public class AclRegInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域KEY
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// 地域名称
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// 上级地域信息
         /// </summary>
-        [JsonProperty("Parent")]
+        [Newtonsoft.Json.JsonProperty("Parent")]
         public string Parent{ get; set; }
 
         /// <summary>
         /// 中文拼音首字母
         /// </summary>
-        [JsonProperty("ZhKey")]
+        [Newtonsoft.Json.JsonProperty("ZhKey")]
         public string ZhKey{ get; set; }
 
         /// <summary>
         /// 英文首字母
         /// </summary>
-        [JsonProperty("EnKey")]
+        [Newtonsoft.Json.JsonProperty("EnKey")]
         public string EnKey{ get; set; }
 
         /// <summary>
         /// 是否为地区
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public long? Area{ get; set; }
 
         /// <summary>
         /// 是否为省份、城市
         /// </summary>
-        [JsonProperty("IsCity")]
+        [Newtonsoft.Json.JsonProperty("IsCity")]
         public long? IsCity{ get; set; }
 
         /// <summary>
         /// 序号
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public long? Num{ get; set; }
 
         /// <summary>
         /// 是否支持旁路
         /// </summary>
-        [JsonProperty("ForBypass")]
+        [Newtonsoft.Json.JsonProperty("ForBypass")]
         public long? ForBypass{ get; set; }
 
         /// <summary>
         /// 是否支持串行
         /// </summary>
-        [JsonProperty("ForSerial")]
+        [Newtonsoft.Json.JsonProperty("ForSerial")]
         public long? ForSerial{ get; set; }
 
         /// <summary>
         /// 是否支持NAT
         /// </summary>
-        [JsonProperty("ForNat")]
+        [Newtonsoft.Json.JsonProperty("ForNat")]
         public long? ForNat{ get; set; }
 
 

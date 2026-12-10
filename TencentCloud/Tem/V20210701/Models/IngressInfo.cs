@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IngressInfo : AbstractModel
+    public class IngressInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
         /// ip version
         /// </summary>
-        [JsonProperty("AddressIPVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIPVersion")]
         public string AddressIPVersion{ get; set; }
 
         /// <summary>
         /// ingress name
         /// </summary>
-        [JsonProperty("IngressName")]
+        [Newtonsoft.Json.JsonProperty("IngressName")]
         public string IngressName{ get; set; }
 
         /// <summary>
         /// rules 配置
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public IngressRule[] Rules{ get; set; }
 
         /// <summary>
         /// clb ID
         /// </summary>
-        [JsonProperty("ClbId")]
+        [Newtonsoft.Json.JsonProperty("ClbId")]
         public string ClbId{ get; set; }
 
         /// <summary>
         /// 环境namespace
         /// </summary>
-        [JsonProperty("ClusterNamespace")]
+        [Newtonsoft.Json.JsonProperty("ClusterNamespace")]
         public string ClusterNamespace{ get; set; }
 
         /// <summary>
         /// tls 配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tls")]
+        [Newtonsoft.Json.JsonProperty("Tls")]
         public IngressTls[] Tls{ get; set; }
 
         /// <summary>
         /// 环境集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// clb ip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 是否混合 https，默认 false，可选值 true 代表有 https 协议监听
         /// </summary>
-        [JsonProperty("Mixed")]
+        [Newtonsoft.Json.JsonProperty("Mixed")]
         public bool? Mixed{ get; set; }
 
         /// <summary>
@@ -96,13 +94,13 @@ namespace TencentCloud.Tem.V20210701.Models
         /// - AUTO（自动重定向http到https）
         /// - NONE（不使用重定向）
         /// </summary>
-        [JsonProperty("RewriteType")]
+        [Newtonsoft.Json.JsonProperty("RewriteType")]
         public string RewriteType{ get; set; }
 
         /// <summary>
         /// clb 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
 

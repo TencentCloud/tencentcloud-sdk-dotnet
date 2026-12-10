@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneViralReference : AbstractModel
+    public class CloneViralReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服饰套装参考图，多套按视频中的分段换装</p>
         /// </summary>
-        [JsonProperty("Outfits")]
+        [Newtonsoft.Json.JsonProperty("Outfits")]
         public string[] Outfits{ get; set; }
 
         /// <summary>
         /// <p>背景/场景参考图</p>
         /// </summary>
-        [JsonProperty("Backgrounds")]
+        [Newtonsoft.Json.JsonProperty("Backgrounds")]
         public string[] Backgrounds{ get; set; }
 
 

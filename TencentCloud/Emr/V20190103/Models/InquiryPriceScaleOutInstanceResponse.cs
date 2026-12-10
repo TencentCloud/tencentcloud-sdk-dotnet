@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceScaleOutInstanceResponse : AbstractModel
+    public class InquiryPriceScaleOutInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>原价，单位为元。</p>
         /// </summary>
-        [JsonProperty("OriginalCost")]
+        [Newtonsoft.Json.JsonProperty("OriginalCost")]
         public string OriginalCost{ get; set; }
 
         /// <summary>
         /// <p>折扣价，单位为元。</p>
         /// </summary>
-        [JsonProperty("DiscountCost")]
+        [Newtonsoft.Json.JsonProperty("DiscountCost")]
         public string DiscountCost{ get; set; }
 
         /// <summary>
         /// <p>扩容的时间单位。取值范围：</p><li>s：表示秒。</li><li>m：表示月份。</li>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// <p>询价的节点规格。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PriceSpec")]
+        [Newtonsoft.Json.JsonProperty("PriceSpec")]
         public PriceResource PriceSpec{ get; set; }
 
         /// <summary>
         /// <p>对应入参MultipleResources中多个规格的询价结果，其它出参返回的是第一个规格的询价结果</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MultipleEmrPrice")]
+        [Newtonsoft.Json.JsonProperty("MultipleEmrPrice")]
         public EmrPrice[] MultipleEmrPrice{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

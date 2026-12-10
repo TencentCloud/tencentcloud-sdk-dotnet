@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttributeLabel : AbstractModel
+    public class AttributeLabel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标准词ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelBizId")]
+        [Newtonsoft.Json.JsonProperty("LabelBizId")]
         public string LabelBizId{ get; set; }
 
         /// <summary>
         /// 标准词名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelName")]
+        [Newtonsoft.Json.JsonProperty("LabelName")]
         public string LabelName{ get; set; }
 
         /// <summary>
         /// 同义词名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SimilarLabels")]
+        [Newtonsoft.Json.JsonProperty("SimilarLabels")]
         public string[] SimilarLabels{ get; set; }
 
 

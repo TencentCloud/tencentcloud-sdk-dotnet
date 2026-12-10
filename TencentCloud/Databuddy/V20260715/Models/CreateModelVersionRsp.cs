@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateModelVersionRsp : AbstractModel
+    public class CreateModelVersionRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建成功
         /// </summary>
-        [JsonProperty("Created")]
+        [Newtonsoft.Json.JsonProperty("Created")]
         public bool? Created{ get; set; }
 
 

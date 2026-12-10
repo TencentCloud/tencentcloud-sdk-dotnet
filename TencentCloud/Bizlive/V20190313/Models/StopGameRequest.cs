@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bizlive.V20190313.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopGameRequest : AbstractModel
+    public class StopGameRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 游戏用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
 

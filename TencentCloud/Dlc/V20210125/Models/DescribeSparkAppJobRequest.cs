@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSparkAppJobRequest : AbstractModel
+    public class DescribeSparkAppJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// spark作业Id，与JobName同时存在时，JobName无效，JobId与JobName至少存在一个
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// spark作业名
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisteredDeviceNetTypeInfo : AbstractModel
+    public class RegisteredDeviceNetTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 普通设备数
         /// </summary>
-        [JsonProperty("NormalDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("NormalDeviceNum")]
         public long? NormalDeviceNum{ get; set; }
 
         /// <summary>
         /// 蓝牙设备数
         /// </summary>
-        [JsonProperty("BluetoothDeviceNum")]
+        [Newtonsoft.Json.JsonProperty("BluetoothDeviceNum")]
         public long? BluetoothDeviceNum{ get; set; }
 
 

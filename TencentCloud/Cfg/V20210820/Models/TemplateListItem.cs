@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateListItem : AbstractModel
+    public class TemplateListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 经验库ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 经验库标题
         /// </summary>
-        [JsonProperty("TemplateTitle")]
+        [Newtonsoft.Json.JsonProperty("TemplateTitle")]
         public string TemplateTitle{ get; set; }
 
         /// <summary>
         /// 经验库描述
         /// </summary>
-        [JsonProperty("TemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TemplateDescription")]
         public string TemplateDescription{ get; set; }
 
         /// <summary>
         /// 经验库标签
         /// </summary>
-        [JsonProperty("TemplateTag")]
+        [Newtonsoft.Json.JsonProperty("TemplateTag")]
         public string TemplateTag{ get; set; }
 
         /// <summary>
         /// 经验库状态。1 -- 使用中，2 -- 停用
         /// </summary>
-        [JsonProperty("TemplateIsUsed")]
+        [Newtonsoft.Json.JsonProperty("TemplateIsUsed")]
         public long? TemplateIsUsed{ get; set; }
 
         /// <summary>
         /// 经验库创建时间
         /// </summary>
-        [JsonProperty("TemplateCreateTime")]
+        [Newtonsoft.Json.JsonProperty("TemplateCreateTime")]
         public string TemplateCreateTime{ get; set; }
 
         /// <summary>
         /// 经验库更新时间
         /// </summary>
-        [JsonProperty("TemplateUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("TemplateUpdateTime")]
         public string TemplateUpdateTime{ get; set; }
 
         /// <summary>
         /// 经验库关联的任务数量
         /// </summary>
-        [JsonProperty("TemplateUsedNum")]
+        [Newtonsoft.Json.JsonProperty("TemplateUsedNum")]
         public long? TemplateUsedNum{ get; set; }
 
         /// <summary>
         /// 经验库来源 0-自建经验 1-专家推荐
         /// </summary>
-        [JsonProperty("TemplateSource")]
+        [Newtonsoft.Json.JsonProperty("TemplateSource")]
         public long? TemplateSource{ get; set; }
 
 

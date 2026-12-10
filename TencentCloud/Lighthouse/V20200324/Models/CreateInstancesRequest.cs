@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInstancesRequest : AbstractModel
+    public class CreateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 套餐ID。可以通过调用 [DescribeBundles](https://cloud.tencent.com/document/api/1207/47575) 接口获取。
         /// </summary>
-        [JsonProperty("BundleId")]
+        [Newtonsoft.Json.JsonProperty("BundleId")]
         public string BundleId{ get; set; }
 
         /// <summary>
         /// 镜像ID。可以通过调用 [DescribeBlueprints](https://cloud.tencent.com/document/api/1207/47689) 接口获取。
         /// </summary>
-        [JsonProperty("BlueprintId")]
+        [Newtonsoft.Json.JsonProperty("BlueprintId")]
         public string BlueprintId{ get; set; }
 
         /// <summary>
         /// 当前实例仅支持预付费模式，即包年包月相关参数设置，单位（月）。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。该参数必传。
         /// </summary>
-        [JsonProperty("InstanceChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("InstanceChargePrepaid")]
         public InstanceChargePrepaid InstanceChargePrepaid{ get; set; }
 
         /// <summary>
         /// 实例显示名称。
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 购买实例数量。包年包月实例取值范围：[1，30]。默认取值：1。指定购买实例的数量不能超过用户所能购买的剩余配额数量
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public ulong? InstanceCount{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 不填此参数，表示为随机可用区。
         /// 可通过 <a href="https://cloud.tencent.com/document/product/1207/57513" target="_blank">DescribeZones</a>接口获取指定地域下的可用区列表信息
         /// </summary>
-        [JsonProperty("Zones")]
+        [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
@@ -69,37 +67,37 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 如果检查通过，则返回RequestId.
         /// false（默认）：发送正常请求，通过检查后直接创建实例
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// 用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 实例登录密码信息配置。默认缺失情况下代表用户选择实例创建后设置登录密码。
         /// </summary>
-        [JsonProperty("LoginConfiguration")]
+        [Newtonsoft.Json.JsonProperty("LoginConfiguration")]
         public LoginConfiguration LoginConfiguration{ get; set; }
 
         /// <summary>
         /// 要创建的容器配置列表。
         /// </summary>
-        [JsonProperty("Containers")]
+        [Newtonsoft.Json.JsonProperty("Containers")]
         public DockerContainerConfiguration[] Containers{ get; set; }
 
         /// <summary>
         /// 是否自动使用代金券。默认不使用。
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public bool? AutoVoucher{ get; set; }
 
         /// <summary>
         /// 防火墙模板ID。若不指定该参数，则使用默认防火墙策略。
         /// </summary>
-        [JsonProperty("FirewallTemplateId")]
+        [Newtonsoft.Json.JsonProperty("FirewallTemplateId")]
         public string FirewallTemplateId{ get; set; }
 
         /// <summary>
@@ -109,27 +107,27 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// 如果标签不存在会为您自动创建标签。
         /// 数组最多支持10个元素。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 创建实例后自动执行的命令。
         /// </summary>
-        [JsonProperty("InitCommand")]
+        [Newtonsoft.Json.JsonProperty("InitCommand")]
         public Command InitCommand{ get; set; }
 
         /// <summary>
         /// 主域名。
         /// 注意：域名指定后，仅支持购买一台实例（参数InstanceCount=1）。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 子域名。
         /// 注意：域名指定后，仅支持购买一台实例（参数InstanceCount=1）。
         /// </summary>
-        [JsonProperty("Subdomain")]
+        [Newtonsoft.Json.JsonProperty("Subdomain")]
         public string Subdomain{ get; set; }
 
 

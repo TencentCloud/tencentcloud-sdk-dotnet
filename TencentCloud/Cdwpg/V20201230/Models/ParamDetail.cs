@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamDetail : AbstractModel
+    public class ParamDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名
         /// </summary>
-        [JsonProperty("ParamName")]
+        [Newtonsoft.Json.JsonProperty("ParamName")]
         public string ParamName{ get; set; }
 
         /// <summary>
         /// 默认值
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// 是否需要重启
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
         /// <summary>
         /// 当前运行值
         /// </summary>
-        [JsonProperty("RunningValue")]
+        [Newtonsoft.Json.JsonProperty("RunningValue")]
         public string RunningValue{ get; set; }
 
         /// <summary>
         /// 取值范围
         /// </summary>
-        [JsonProperty("ValueRange")]
+        [Newtonsoft.Json.JsonProperty("ValueRange")]
         public ValueRange ValueRange{ get; set; }
 
         /// <summary>
         /// 单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// 英文简介
         /// </summary>
-        [JsonProperty("ShortDesc")]
+        [Newtonsoft.Json.JsonProperty("ShortDesc")]
         public string ShortDesc{ get; set; }
 
         /// <summary>
         /// 参数名
         /// </summary>
-        [JsonProperty("ParameterName")]
+        [Newtonsoft.Json.JsonProperty("ParameterName")]
         public string ParameterName{ get; set; }
 
         /// <summary>
         /// 最新修改值
         /// </summary>
-        [JsonProperty("LatestValue")]
+        [Newtonsoft.Json.JsonProperty("LatestValue")]
         public string LatestValue{ get; set; }
 
 

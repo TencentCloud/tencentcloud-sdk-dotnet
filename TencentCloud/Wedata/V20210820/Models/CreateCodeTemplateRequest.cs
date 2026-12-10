@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCodeTemplateRequest : AbstractModel
+    public class CreateCodeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 模版名
         /// </summary>
-        [JsonProperty("CodeTemplateName")]
+        [Newtonsoft.Json.JsonProperty("CodeTemplateName")]
         public string CodeTemplateName{ get; set; }
 
         /// <summary>
         /// 30Python，32DLC，50 DLC-PySpark
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// 模版描述
         /// </summary>
-        [JsonProperty("CodeTemplateDesc")]
+        [Newtonsoft.Json.JsonProperty("CodeTemplateDesc")]
         public string CodeTemplateDesc{ get; set; }
 
         /// <summary>
         /// 文件夹ID
         /// </summary>
-        [JsonProperty("FolderId")]
+        [Newtonsoft.Json.JsonProperty("FolderId")]
         public string FolderId{ get; set; }
 
         /// <summary>
         /// Base64转化的脚本内容
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// 代码模板类型
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLiveChannelRequest : AbstractModel
+    public class CreateLiveChannelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播频道名称
         /// </summary>
-        [JsonProperty("LiveChannelName")]
+        [Newtonsoft.Json.JsonProperty("LiveChannelName")]
         public string LiveChannelName{ get; set; }
 
         /// <summary>
         /// 直播频道类型 1：固定直播；2：移动直播
         /// </summary>
-        [JsonProperty("LiveChannelType")]
+        [Newtonsoft.Json.JsonProperty("LiveChannelType")]
         public long? LiveChannelType{ get; set; }
 
 

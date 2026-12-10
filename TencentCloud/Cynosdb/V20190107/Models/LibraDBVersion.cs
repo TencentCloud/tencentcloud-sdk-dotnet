@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LibraDBVersion : AbstractModel
+    public class LibraDBVersion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本号
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 版本tag
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 是否可以使用该版本
         /// </summary>
-        [JsonProperty("HasPermission")]
+        [Newtonsoft.Json.JsonProperty("HasPermission")]
         public bool? HasPermission{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateExperimentRsp : AbstractModel
+    public class CreateExperimentRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建的实验ID
         /// </summary>
-        [JsonProperty("ExperimentId")]
+        [Newtonsoft.Json.JsonProperty("ExperimentId")]
         public string ExperimentId{ get; set; }
 
 

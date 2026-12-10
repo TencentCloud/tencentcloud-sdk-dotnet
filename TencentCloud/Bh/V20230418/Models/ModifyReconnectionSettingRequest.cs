@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyReconnectionSettingRequest : AbstractModel
+    public class ModifyReconnectionSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重试次数,取值范围：0-20
         /// </summary>
-        [JsonProperty("ReconnectionMaxCount")]
+        [Newtonsoft.Json.JsonProperty("ReconnectionMaxCount")]
         public ulong? ReconnectionMaxCount{ get; set; }
 
         /// <summary>
         /// true：限制重连次数，false：不限制重连次数
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
 

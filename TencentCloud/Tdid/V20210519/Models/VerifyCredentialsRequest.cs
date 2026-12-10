@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyCredentialsRequest : AbstractModel
+    public class VerifyCredentialsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0:仅验证签名，1:验证签名和链上状态，2, 仅验证链上状态，默认为0, 3.验证DID和凭证状态以及签名，4. 验证历史凭证有效性
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public ulong? VerifyType{ get; set; }
 
         /// <summary>
         /// 凭证内容
         /// </summary>
-        [JsonProperty("CredentialData")]
+        [Newtonsoft.Json.JsonProperty("CredentialData")]
         public string CredentialData{ get; set; }
 
         /// <summary>
         /// DID应用id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
 

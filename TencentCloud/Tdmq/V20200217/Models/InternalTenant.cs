@@ -17,159 +17,157 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternalTenant : AbstractModel
+    public class InternalTenant : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 虚拟集群ID
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 虚拟集群名称
         /// </summary>
-        [JsonProperty("TenantName")]
+        [Newtonsoft.Json.JsonProperty("TenantName")]
         public string TenantName{ get; set; }
 
         /// <summary>
         /// 客户UIN
         /// </summary>
-        [JsonProperty("CustomerUin")]
+        [Newtonsoft.Json.JsonProperty("CustomerUin")]
         public string CustomerUin{ get; set; }
 
         /// <summary>
         /// 客户的APPID
         /// </summary>
-        [JsonProperty("CustomerAppId")]
+        [Newtonsoft.Json.JsonProperty("CustomerAppId")]
         public string CustomerAppId{ get; set; }
 
         /// <summary>
         /// 物理集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 集群协议类型，支持的值为TDMQ，ROCKETMQ，AMQP，CMQ
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 命名空间配额
         /// </summary>
-        [JsonProperty("MaxNamespaces")]
+        [Newtonsoft.Json.JsonProperty("MaxNamespaces")]
         public long? MaxNamespaces{ get; set; }
 
         /// <summary>
         /// 已使用命名空间配额
         /// </summary>
-        [JsonProperty("UsedNamespaces")]
+        [Newtonsoft.Json.JsonProperty("UsedNamespaces")]
         public long? UsedNamespaces{ get; set; }
 
         /// <summary>
         /// Topic配额
         /// </summary>
-        [JsonProperty("MaxTopics")]
+        [Newtonsoft.Json.JsonProperty("MaxTopics")]
         public long? MaxTopics{ get; set; }
 
         /// <summary>
         /// 已使用Topic配额
         /// </summary>
-        [JsonProperty("UsedTopics")]
+        [Newtonsoft.Json.JsonProperty("UsedTopics")]
         public long? UsedTopics{ get; set; }
 
         /// <summary>
         /// Topic分区数配额
         /// </summary>
-        [JsonProperty("MaxPartitions")]
+        [Newtonsoft.Json.JsonProperty("MaxPartitions")]
         public long? MaxPartitions{ get; set; }
 
         /// <summary>
         /// 已使用Topic分区数配额
         /// </summary>
-        [JsonProperty("UsedPartitions")]
+        [Newtonsoft.Json.JsonProperty("UsedPartitions")]
         public long? UsedPartitions{ get; set; }
 
         /// <summary>
         /// 存储配额, byte为单位
         /// </summary>
-        [JsonProperty("MaxMsgBacklogSize")]
+        [Newtonsoft.Json.JsonProperty("MaxMsgBacklogSize")]
         public ulong? MaxMsgBacklogSize{ get; set; }
 
         /// <summary>
         /// 命名空间最大生产TPS
         /// </summary>
-        [JsonProperty("MaxPublishTps")]
+        [Newtonsoft.Json.JsonProperty("MaxPublishTps")]
         public ulong? MaxPublishTps{ get; set; }
 
         /// <summary>
         /// 消息最大保留时间，秒为单位
         /// </summary>
-        [JsonProperty("MaxRetention")]
+        [Newtonsoft.Json.JsonProperty("MaxRetention")]
         public ulong? MaxRetention{ get; set; }
 
         /// <summary>
         /// 创建时间，毫秒为单位
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间，毫秒为单位
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// 命名空间最大消费TPS
         /// </summary>
-        [JsonProperty("MaxDispatchTps")]
+        [Newtonsoft.Json.JsonProperty("MaxDispatchTps")]
         public ulong? MaxDispatchTps{ get; set; }
 
         /// <summary>
         /// 命名空间最大消费带宽，byte为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxDispatchRateInBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxDispatchRateInBytes")]
         public ulong? MaxDispatchRateInBytes{ get; set; }
 
         /// <summary>
         /// 命名空间最大生产带宽，byte为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxPublishRateInBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxPublishRateInBytes")]
         public ulong? MaxPublishRateInBytes{ get; set; }
 
         /// <summary>
         /// 消息最大保留空间，MB为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxRetentionSizeInMB")]
+        [Newtonsoft.Json.JsonProperty("MaxRetentionSizeInMB")]
         public ulong? MaxRetentionSizeInMB{ get; set; }
 
         /// <summary>
         /// public Access Enabled
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicAccessEnabled")]
+        [Newtonsoft.Json.JsonProperty("PublicAccessEnabled")]
         public bool? PublicAccessEnabled{ get; set; }
 
         /// <summary>
         /// 实例标签列表
         /// </summary>
-        [JsonProperty("TagList")]
+        [Newtonsoft.Json.JsonProperty("TagList")]
         public string[] TagList{ get; set; }
 
         /// <summary>
         /// 实例规格
         /// </summary>
-        [JsonProperty("TenantSpec")]
+        [Newtonsoft.Json.JsonProperty("TenantSpec")]
         public string TenantSpec{ get; set; }
 
 

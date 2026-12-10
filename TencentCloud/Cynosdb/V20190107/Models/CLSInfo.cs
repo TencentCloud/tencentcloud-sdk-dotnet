@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CLSInfo : AbstractModel
+    public class CLSInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// reuse:使用已有日志主题，使用TopicId指定日志主题。
         /// 不允许使用已有日志主题且新建日志集的组合。
         /// </summary>
-        [JsonProperty("TopicOperation")]
+        [Newtonsoft.Json.JsonProperty("TopicOperation")]
         public string TopicOperation{ get; set; }
 
         /// <summary>
@@ -39,37 +37,37 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         /// reuse:使用已有日志集，使用GroupId指定日志集。
         /// 不允许使用已有日志主题且新建日志集的组合。
         /// </summary>
-        [JsonProperty("GroupOperation")]
+        [Newtonsoft.Json.JsonProperty("GroupOperation")]
         public string GroupOperation{ get; set; }
 
         /// <summary>
         /// 日志投递地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 日志主题id
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 日志主题name
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// 日志集id
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 日志集name
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
 

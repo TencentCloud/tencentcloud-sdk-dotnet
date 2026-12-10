@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HasAuthUser : AbstractModel
+    public class HasAuthUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 第三方应用平台自定义，对应第三方平台子客企业员工的唯一标识。
         /// 
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
 

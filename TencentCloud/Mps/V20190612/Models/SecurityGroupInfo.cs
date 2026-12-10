@@ -17,49 +17,47 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroupInfo : AbstractModel
+    public class SecurityGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>安全组 ID。</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>安全组名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>白名单列表。</p>
         /// </summary>
-        [JsonProperty("Whitelist")]
+        [Newtonsoft.Json.JsonProperty("Whitelist")]
         public string[] Whitelist{ get; set; }
 
         /// <summary>
         /// <p>绑定的输入流列表。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OccupiedInputs")]
+        [Newtonsoft.Json.JsonProperty("OccupiedInputs")]
         public string[] OccupiedInputs{ get; set; }
 
         /// <summary>
         /// <p>安全组地址。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>绑定的输出流列表。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OccupiedOutputs")]
+        [Newtonsoft.Json.JsonProperty("OccupiedOutputs")]
         public string[] OccupiedOutputs{ get; set; }
 
 

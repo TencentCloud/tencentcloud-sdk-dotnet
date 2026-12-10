@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetRegionsRequest : AbstractModel
+    public class GetRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
 

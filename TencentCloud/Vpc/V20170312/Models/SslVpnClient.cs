@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SslVpnClient : AbstractModel
+    public class SslVpnClient : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPC实例ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// SSL-VPN-SERVER 实例ID。
         /// </summary>
-        [JsonProperty("SslVpnServerId")]
+        [Newtonsoft.Json.JsonProperty("SslVpnServerId")]
         public string SslVpnServerId{ get; set; }
 
         /// <summary>
@@ -44,31 +42,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 3.已过期
         /// 4.创建出错
         /// </summary>
-        [JsonProperty("CertStatus")]
+        [Newtonsoft.Json.JsonProperty("CertStatus")]
         public ulong? CertStatus{ get; set; }
 
         /// <summary>
         /// SSL-VPN-CLIENT 实例ID。
         /// </summary>
-        [JsonProperty("SslVpnClientId")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientId")]
         public string SslVpnClientId{ get; set; }
 
         /// <summary>
         /// 证书开始时间。
         /// </summary>
-        [JsonProperty("CertBeginTime")]
+        [Newtonsoft.Json.JsonProperty("CertBeginTime")]
         public string CertBeginTime{ get; set; }
 
         /// <summary>
         /// 证书到期时间。
         /// </summary>
-        [JsonProperty("CertEndTime")]
+        [Newtonsoft.Json.JsonProperty("CertEndTime")]
         public string CertEndTime{ get; set; }
 
         /// <summary>
         /// CLIENT NAME。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -82,7 +80,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 6 已连通
         /// 7 未知
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
 

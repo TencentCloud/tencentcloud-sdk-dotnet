@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostResource : AbstractModel
+    public class HostResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用宿主机实例总CPU核数
         /// </summary>
-        [JsonProperty("CpuTotal")]
+        [Newtonsoft.Json.JsonProperty("CpuTotal")]
         public ulong? CpuTotal{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例可用CPU核数
         /// </summary>
-        [JsonProperty("CpuAvailable")]
+        [Newtonsoft.Json.JsonProperty("CpuAvailable")]
         public ulong? CpuAvailable{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例总内存大小（单位为:GiB）
         /// </summary>
-        [JsonProperty("MemTotal")]
+        [Newtonsoft.Json.JsonProperty("MemTotal")]
         public float? MemTotal{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例可用内存大小（单位为:GiB）
         /// </summary>
-        [JsonProperty("MemAvailable")]
+        [Newtonsoft.Json.JsonProperty("MemAvailable")]
         public float? MemAvailable{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例总磁盘大小（单位为:GiB）
         /// </summary>
-        [JsonProperty("DiskTotal")]
+        [Newtonsoft.Json.JsonProperty("DiskTotal")]
         public ulong? DiskTotal{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例可用磁盘大小（单位为:GiB）
         /// </summary>
-        [JsonProperty("DiskAvailable")]
+        [Newtonsoft.Json.JsonProperty("DiskAvailable")]
         public ulong? DiskAvailable{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例磁盘类型
         /// </summary>
-        [JsonProperty("DiskType")]
+        [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例总GPU卡数
         /// </summary>
-        [JsonProperty("GpuTotal")]
+        [Newtonsoft.Json.JsonProperty("GpuTotal")]
         public ulong? GpuTotal{ get; set; }
 
         /// <summary>
         /// 专用宿主机实例可用GPU卡数
         /// </summary>
-        [JsonProperty("GpuAvailable")]
+        [Newtonsoft.Json.JsonProperty("GpuAvailable")]
         public ulong? GpuAvailable{ get; set; }
 
         /// <summary>
         /// CDH 拥有者
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExclusiveOwner")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveOwner")]
         public string ExclusiveOwner{ get; set; }
 
 

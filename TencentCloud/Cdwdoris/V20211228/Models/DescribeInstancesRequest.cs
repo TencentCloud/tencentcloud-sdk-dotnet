@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstancesRequest : AbstractModel
+    public class DescribeInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索的集群id名称
         /// </summary>
-        [JsonProperty("SearchInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SearchInstanceId")]
         public string SearchInstanceId{ get; set; }
 
         /// <summary>
         /// 搜索的集群name
         /// </summary>
-        [JsonProperty("SearchInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SearchInstanceName")]
         public string SearchInstanceName{ get; set; }
 
         /// <summary>
         /// 分页参数，第一页为0，第二页为10
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页参数，分页步长，默认为10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 搜索标签列表，没匹配到则不过滤集群列表
         /// </summary>
-        [JsonProperty("SearchTags")]
+        [Newtonsoft.Json.JsonProperty("SearchTags")]
         public SearchTags[] SearchTags{ get; set; }
 
         /// <summary>
         /// 0 : 存算一体,1：存算分离,2:ALL
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
 

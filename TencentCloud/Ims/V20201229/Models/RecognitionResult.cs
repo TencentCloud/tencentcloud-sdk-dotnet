@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ims.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecognitionResult : AbstractModel
+    public class RecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前可能的取值：Scene（图片场景模型）
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// Label对应模型下的识别标签信息
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public RecognitionTag[] Tags{ get; set; }
 
 

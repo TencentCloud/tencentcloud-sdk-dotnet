@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetList : AbstractModel
+    public class AssetList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源类型
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// 数据源信息
         /// </summary>
-        [JsonProperty("DataSourceInfo")]
+        [Newtonsoft.Json.JsonProperty("DataSourceInfo")]
         public DataSourceInfo[] DataSourceInfo{ get; set; }
 
 

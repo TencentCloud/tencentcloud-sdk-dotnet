@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDDoSPolicyCaseRequest : AbstractModel
+    public class ModifyDDoSPolicyCaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 大禹子产品代号（bgpip表示高防IP；bgp表示独享包；bgp-multip表示共享包；net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 策略场景ID
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public string SceneId{ get; set; }
 
         /// <summary>
         /// 开发平台，取值[PC（PC客户端）， MOBILE（移动端）， TV（电视端）， SERVER（主机）]
         /// </summary>
-        [JsonProperty("PlatformTypes")]
+        [Newtonsoft.Json.JsonProperty("PlatformTypes")]
         public string[] PlatformTypes{ get; set; }
 
         /// <summary>
         /// 细分品类，取值[WEB（网站）， GAME（游戏）， APP（应用）， OTHER（其他）]
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// 应用协议，取值[tcp（TCP协议），udp（UDP协议），icmp（ICMP协议），all（其他协议）]
         /// </summary>
-        [JsonProperty("AppProtocols")]
+        [Newtonsoft.Json.JsonProperty("AppProtocols")]
         public string[] AppProtocols{ get; set; }
 
         /// <summary>
         /// TCP业务起始端口，取值(0, 65535]
         /// </summary>
-        [JsonProperty("TcpSportStart")]
+        [Newtonsoft.Json.JsonProperty("TcpSportStart")]
         public string TcpSportStart{ get; set; }
 
         /// <summary>
         /// TCP业务结束端口，取值(0, 65535]，必须大于等于TCP业务起始端口
         /// </summary>
-        [JsonProperty("TcpSportEnd")]
+        [Newtonsoft.Json.JsonProperty("TcpSportEnd")]
         public string TcpSportEnd{ get; set; }
 
         /// <summary>
         /// UDP业务起始端口，取值范围(0, 65535]
         /// </summary>
-        [JsonProperty("UdpSportStart")]
+        [Newtonsoft.Json.JsonProperty("UdpSportStart")]
         public string UdpSportStart{ get; set; }
 
         /// <summary>
         /// UDP业务结束端口，取值范围(0, 65535)，必须大于等于UDP业务起始端口
         /// </summary>
-        [JsonProperty("UdpSportEnd")]
+        [Newtonsoft.Json.JsonProperty("UdpSportEnd")]
         public string UdpSportEnd{ get; set; }
 
         /// <summary>
         /// 是否有海外客户，取值[no（没有）, yes（有）]
         /// </summary>
-        [JsonProperty("HasAbroad")]
+        [Newtonsoft.Json.JsonProperty("HasAbroad")]
         public string HasAbroad{ get; set; }
 
         /// <summary>
         /// 是否会主动对外发起TCP请求，取值[no（不会）, yes（会）]
         /// </summary>
-        [JsonProperty("HasInitiateTcp")]
+        [Newtonsoft.Json.JsonProperty("HasInitiateTcp")]
         public string HasInitiateTcp{ get; set; }
 
         /// <summary>
         /// 是否会主动对外发起UDP业务请求，取值[no（不会）, yes（会）]
         /// </summary>
-        [JsonProperty("HasInitiateUdp")]
+        [Newtonsoft.Json.JsonProperty("HasInitiateUdp")]
         public string HasInitiateUdp{ get; set; }
 
         /// <summary>
         /// 主动发起TCP请求的端口，取值范围(0, 65535]
         /// </summary>
-        [JsonProperty("PeerTcpPort")]
+        [Newtonsoft.Json.JsonProperty("PeerTcpPort")]
         public string PeerTcpPort{ get; set; }
 
         /// <summary>
         /// 主动发起UDP请求的端口，取值范围(0, 65535]
         /// </summary>
-        [JsonProperty("PeerUdpPort")]
+        [Newtonsoft.Json.JsonProperty("PeerUdpPort")]
         public string PeerUdpPort{ get; set; }
 
         /// <summary>
         /// TCP载荷的固定特征码，字符串长度小于512
         /// </summary>
-        [JsonProperty("TcpFootprint")]
+        [Newtonsoft.Json.JsonProperty("TcpFootprint")]
         public string TcpFootprint{ get; set; }
 
         /// <summary>
         /// UDP载荷的固定特征码，字符串长度小于512
         /// </summary>
-        [JsonProperty("UdpFootprint")]
+        [Newtonsoft.Json.JsonProperty("UdpFootprint")]
         public string UdpFootprint{ get; set; }
 
         /// <summary>
         /// Web业务的API的URL
         /// </summary>
-        [JsonProperty("WebApiUrl")]
+        [Newtonsoft.Json.JsonProperty("WebApiUrl")]
         public string[] WebApiUrl{ get; set; }
 
         /// <summary>
         /// TCP业务报文长度最小值，取值范围(0, 1500)
         /// </summary>
-        [JsonProperty("MinTcpPackageLen")]
+        [Newtonsoft.Json.JsonProperty("MinTcpPackageLen")]
         public string MinTcpPackageLen{ get; set; }
 
         /// <summary>
         /// TCP业务报文长度最大值，取值范围(0, 1500)，必须大于等于TCP业务报文长度最小值
         /// </summary>
-        [JsonProperty("MaxTcpPackageLen")]
+        [Newtonsoft.Json.JsonProperty("MaxTcpPackageLen")]
         public string MaxTcpPackageLen{ get; set; }
 
         /// <summary>
         /// UDP业务报文长度最小值，取值范围(0, 1500)
         /// </summary>
-        [JsonProperty("MinUdpPackageLen")]
+        [Newtonsoft.Json.JsonProperty("MinUdpPackageLen")]
         public string MinUdpPackageLen{ get; set; }
 
         /// <summary>
         /// UDP业务报文长度最大值，取值范围(0, 1500)，必须大于等于UDP业务报文长度最小值
         /// </summary>
-        [JsonProperty("MaxUdpPackageLen")]
+        [Newtonsoft.Json.JsonProperty("MaxUdpPackageLen")]
         public string MaxUdpPackageLen{ get; set; }
 
         /// <summary>
         /// 是否有VPN业务，取值[no（没有）, yes（有）]
         /// </summary>
-        [JsonProperty("HasVPN")]
+        [Newtonsoft.Json.JsonProperty("HasVPN")]
         public string HasVPN{ get; set; }
 
         /// <summary>
         /// TCP业务端口列表，同时支持单个端口和端口段，字符串格式，例如：80,443,700-800,53,1000-3000
         /// </summary>
-        [JsonProperty("TcpPortList")]
+        [Newtonsoft.Json.JsonProperty("TcpPortList")]
         public string TcpPortList{ get; set; }
 
         /// <summary>
         /// UDP业务端口列表，同时支持单个端口和端口段，字符串格式，例如：80,443,700-800,53,1000-3000
         /// </summary>
-        [JsonProperty("UdpPortList")]
+        [Newtonsoft.Json.JsonProperty("UdpPortList")]
         public string UdpPortList{ get; set; }
 
 

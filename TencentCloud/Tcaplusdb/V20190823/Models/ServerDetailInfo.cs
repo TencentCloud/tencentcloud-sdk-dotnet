@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerDetailInfo : AbstractModel
+    public class ServerDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// svr唯一id
         /// </summary>
-        [JsonProperty("ServerUid")]
+        [Newtonsoft.Json.JsonProperty("ServerUid")]
         public string ServerUid{ get; set; }
 
         /// <summary>
         /// 机器类型
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 内存占用量
         /// </summary>
-        [JsonProperty("MemoryRate")]
+        [Newtonsoft.Json.JsonProperty("MemoryRate")]
         public long? MemoryRate{ get; set; }
 
         /// <summary>
         /// 磁盘占用量
         /// </summary>
-        [JsonProperty("DiskRate")]
+        [Newtonsoft.Json.JsonProperty("DiskRate")]
         public long? DiskRate{ get; set; }
 
         /// <summary>
         /// 读次数
         /// </summary>
-        [JsonProperty("ReadNum")]
+        [Newtonsoft.Json.JsonProperty("ReadNum")]
         public long? ReadNum{ get; set; }
 
         /// <summary>
         /// 写次数
         /// </summary>
-        [JsonProperty("WriteNum")]
+        [Newtonsoft.Json.JsonProperty("WriteNum")]
         public long? WriteNum{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeESAggregationsRequest : AbstractModel
+    public class DescribeESAggregationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES聚合条件JSON
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
 

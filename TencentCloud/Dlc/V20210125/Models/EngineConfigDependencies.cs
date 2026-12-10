@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EngineConfigDependencies : AbstractModel
+    public class EngineConfigDependencies : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>JAR 列表：每行一个 COS 路径或 Maven GAV。</p>
         /// </summary>
-        [JsonProperty("Jars")]
+        [Newtonsoft.Json.JsonProperty("Jars")]
         public string[] Jars{ get; set; }
 
         /// <summary>
         /// <p>files 列表：COS 路径，下载到 executor 工作目录（不解压）。</p>
         /// </summary>
-        [JsonProperty("Files")]
+        [Newtonsoft.Json.JsonProperty("Files")]
         public string[] Files{ get; set; }
 
         /// <summary>
         /// <p>archives 列表：COS 路径，下载并解压到 executor 工作目录。</p>
         /// </summary>
-        [JsonProperty("Archives")]
+        [Newtonsoft.Json.JsonProperty("Archives")]
         public string[] Archives{ get; set; }
 
         /// <summary>
         /// <p>pyFiles 列表：COS 路径（.py/.zip/.egg/.whl），等价 Spark --py-files。</p>
         /// </summary>
-        [JsonProperty("PyFiles")]
+        [Newtonsoft.Json.JsonProperty("PyFiles")]
         public string[] PyFiles{ get; set; }
 
 

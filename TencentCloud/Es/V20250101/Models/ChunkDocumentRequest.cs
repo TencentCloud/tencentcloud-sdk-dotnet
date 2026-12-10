@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChunkDocumentRequest : AbstractModel
+    public class ChunkDocumentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 切片文件信息。
         /// </summary>
-        [JsonProperty("Document")]
+        [Newtonsoft.Json.JsonProperty("Document")]
         public ChunkDocument Document{ get; set; }
 
         /// <summary>
         /// 模型名称，可选模型列表：doc-chunk。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 文件切片配置。
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public ChunkConfig Config{ get; set; }
 
 

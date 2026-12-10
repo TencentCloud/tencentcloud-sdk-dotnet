@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Device : AbstractModel
+    public class Device : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 已经绑定license数量
         /// </summary>
-        [JsonProperty("LicenseCount")]
+        [Newtonsoft.Json.JsonProperty("LicenseCount")]
         public long? LicenseCount{ get; set; }
 
         /// <summary>
         /// 剩余天数：天
         /// </summary>
-        [JsonProperty("RemainDay")]
+        [Newtonsoft.Json.JsonProperty("RemainDay")]
         public long? RemainDay{ get; set; }
 
         /// <summary>
         /// 过期时间：s
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 服务时长：s
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// 已经绑定licenseId列表
         /// </summary>
-        [JsonProperty("LicenseIds")]
+        [Newtonsoft.Json.JsonProperty("LicenseIds")]
         public string[] LicenseIds{ get; set; }
 
         /// <summary>
         /// 每月license的限定时长
         /// </summary>
-        [JsonProperty("MonthlyRemainTime")]
+        [Newtonsoft.Json.JsonProperty("MonthlyRemainTime")]
         public long? MonthlyRemainTime{ get; set; }
 
         /// <summary>
         /// 月封顶时长（分钟)
         /// </summary>
-        [JsonProperty("LimitedTime")]
+        [Newtonsoft.Json.JsonProperty("LimitedTime")]
         public long? LimitedTime{ get; set; }
 
 

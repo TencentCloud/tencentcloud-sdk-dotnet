@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEipRequest : AbstractModel
+    public class DeleteEipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Eip实例ID列表
         /// </summary>
-        [JsonProperty("EipIds")]
+        [Newtonsoft.Json.JsonProperty("EipIds")]
         public string[] EipIds{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulLevelSummaryResponse : AbstractModel
+    public class DescribeVulLevelSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 高危漏洞数
         /// </summary>
-        [JsonProperty("HighLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("HighLevelVulCount")]
         public long? HighLevelVulCount{ get; set; }
 
         /// <summary>
         /// 中危漏洞数
         /// </summary>
-        [JsonProperty("MediumLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("MediumLevelVulCount")]
         public long? MediumLevelVulCount{ get; set; }
 
         /// <summary>
         /// 低危漏洞数
         /// </summary>
-        [JsonProperty("LowLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("LowLevelVulCount")]
         public long? LowLevelVulCount{ get; set; }
 
         /// <summary>
         /// 严重漏洞数
         /// </summary>
-        [JsonProperty("CriticalLevelVulCount")]
+        [Newtonsoft.Json.JsonProperty("CriticalLevelVulCount")]
         public long? CriticalLevelVulCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

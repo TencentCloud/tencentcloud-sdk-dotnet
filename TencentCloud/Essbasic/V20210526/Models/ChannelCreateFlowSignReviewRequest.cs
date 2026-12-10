@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateFlowSignReviewRequest : AbstractModel
+    public class ChannelCreateFlowSignReviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// </ul>
         /// 第三方平台子客企业和员工必须已经经过实名认证
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 合同流程ID，为32位字符串。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>REJECT: 审核拒绝（流程状态不变，可以继续调用审核接口通过审核）</li>
         /// <li>SIGN_REJECT:拒签(流程终止，流程状态变为拒签状态)</li></ul>
         /// </summary>
-        [JsonProperty("ReviewType")]
+        [Newtonsoft.Json.JsonProperty("ReviewType")]
         public string ReviewType{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>当ReviewType 是拒绝（REJECT） 时此字段必填。</li>
         /// <li>当ReviewType 是拒绝（SIGN_REJECT） 时此字段必填。</li></ul>
         /// </summary>
-        [JsonProperty("ReviewMessage")]
+        [Newtonsoft.Json.JsonProperty("ReviewMessage")]
         public string ReviewMessage{ get; set; }
 
         /// <summary>
@@ -68,7 +66,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li> **发起签署流程时，指定签署人需要审批（即签署人需要审批
         /// <a href="https://qian.tencent.com/developers/partnerApis/dataTypes#flowapproverinfo" target="_blank">ApproverNeedSignReview</a>为true），则必须指定RecipientId**</li><li>**如果签署审核节点是个人， 此参数必填**。</li></ul>
         /// </summary>
-        [JsonProperty("RecipientId")]
+        [Newtonsoft.Json.JsonProperty("RecipientId")]
         public string RecipientId{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <li>注意：`该字段不传或者为空，则默认为SignReview签署审核，走签署审核流程`</li></ul>
         /// 
         /// </summary>
-        [JsonProperty("OperateType")]
+        [Newtonsoft.Json.JsonProperty("OperateType")]
         public string OperateType{ get; set; }
 
 

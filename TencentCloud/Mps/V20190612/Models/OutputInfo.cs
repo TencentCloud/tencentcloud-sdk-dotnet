@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputInfo : AbstractModel
+    public class OutputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HLS DASH。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// output group名称，可以和source的group名称对应关联起来。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// channel program调度后输出的文件名。
         /// </summary>
-        [JsonProperty("ManifestName")]
+        [Newtonsoft.Json.JsonProperty("ManifestName")]
         public string ManifestName{ get; set; }
 
         /// <summary>
         /// Type为HLS时manifest配置使用的字段。
         /// </summary>
-        [JsonProperty("ManifestConf")]
+        [Newtonsoft.Json.JsonProperty("ManifestConf")]
         public ManifestInfo ManifestConf{ get; set; }
 
         /// <summary>
         /// 播放地址。
         /// </summary>
-        [JsonProperty("PlaybackURL")]
+        [Newtonsoft.Json.JsonProperty("PlaybackURL")]
         public string PlaybackURL{ get; set; }
 
         /// <summary>
         /// Type为DASH时manifest配置使用的字段。
         /// </summary>
-        [JsonProperty("DashManifestConf")]
+        [Newtonsoft.Json.JsonProperty("DashManifestConf")]
         public DashManifestInfo DashManifestConf{ get; set; }
 
 

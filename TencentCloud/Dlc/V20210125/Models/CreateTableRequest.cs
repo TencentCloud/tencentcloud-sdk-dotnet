@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTableRequest : AbstractModel
+    public class CreateTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据表配置信息
         /// </summary>
-        [JsonProperty("TableInfo")]
+        [Newtonsoft.Json.JsonProperty("TableInfo")]
         public TableInfo TableInfo{ get; set; }
 
 

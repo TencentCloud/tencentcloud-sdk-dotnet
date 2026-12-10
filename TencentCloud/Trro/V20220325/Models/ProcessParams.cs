@@ -17,29 +17,33 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessParams : AbstractModel
+    public class ProcessParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标注处理模式，预留字段</p>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>标注档位</p>
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
+
+        /// <summary>
+        /// <p>产出类型清单，取值由标注模式定义</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OutputList")]
+        public string[] OutputList{ get; set; }
 
         /// <summary>
         /// <p>通用扩展参数，json格式字符串</p>
         /// </summary>
-        [JsonProperty("ExtraParams")]
+        [Newtonsoft.Json.JsonProperty("ExtraParams")]
         public string ExtraParams{ get; set; }
 
 
@@ -50,6 +54,7 @@ namespace TencentCloud.Trro.V20220325.Models
         {
             this.SetParamSimple(map, prefix + "Mode", this.Mode);
             this.SetParamSimple(map, prefix + "Edition", this.Edition);
+            this.SetParamArraySimple(map, prefix + "OutputList.", this.OutputList);
             this.SetParamSimple(map, prefix + "ExtraParams", this.ExtraParams);
         }
     }

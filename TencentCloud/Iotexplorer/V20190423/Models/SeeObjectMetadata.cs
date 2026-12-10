@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeObjectMetadata : AbstractModel
+    public class SeeObjectMetadata : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>对象 Key</p>
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// <p>对象的 COS URI</p>
         /// </summary>
-        [JsonProperty("COSURI")]
+        [Newtonsoft.Json.JsonProperty("COSURI")]
         public string COSURI{ get; set; }
 
         /// <summary>
         /// <p>对象的 MIME 类型</p>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// <p>对象大小，单位：字节</p>
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>对象的 ETag</p>
         /// </summary>
-        [JsonProperty("ETag")]
+        [Newtonsoft.Json.JsonProperty("ETag")]
         public string ETag{ get; set; }
 
         /// <summary>
         /// <p>对象最后修改时间，秒级 UNIX 时间戳</p>
         /// </summary>
-        [JsonProperty("LastModified")]
+        [Newtonsoft.Json.JsonProperty("LastModified")]
         public long? LastModified{ get; set; }
 
         /// <summary>
         /// <p>对象的自定义元数据列表</p>
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public SeeObjectMetadataEntry[] Metadata{ get; set; }
 
 

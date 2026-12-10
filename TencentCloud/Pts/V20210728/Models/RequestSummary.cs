@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestSummary : AbstractModel
+    public class RequestSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求URL
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// 请求方法
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 请求次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 请求响应平均耗时，单位秒
         /// </summary>
-        [JsonProperty("Average")]
+        [Newtonsoft.Json.JsonProperty("Average")]
         public float? Average{ get; set; }
 
         /// <summary>
         /// 请求p90耗时，单位秒
         /// </summary>
-        [JsonProperty("P90")]
+        [Newtonsoft.Json.JsonProperty("P90")]
         public float? P90{ get; set; }
 
         /// <summary>
         /// 请求p95耗时，单位秒
         /// </summary>
-        [JsonProperty("P95")]
+        [Newtonsoft.Json.JsonProperty("P95")]
         public float? P95{ get; set; }
 
         /// <summary>
         /// 请求最小耗时，单位秒
         /// </summary>
-        [JsonProperty("Min")]
+        [Newtonsoft.Json.JsonProperty("Min")]
         public float? Min{ get; set; }
 
         /// <summary>
         /// 请求最大耗时，单位秒
         /// </summary>
-        [JsonProperty("Max")]
+        [Newtonsoft.Json.JsonProperty("Max")]
         public float? Max{ get; set; }
 
         /// <summary>
         /// 请求错误率
         /// </summary>
-        [JsonProperty("ErrorPercentage")]
+        [Newtonsoft.Json.JsonProperty("ErrorPercentage")]
         public float? ErrorPercentage{ get; set; }
 
         /// <summary>
         /// 请求p99耗时，单位秒
         /// </summary>
-        [JsonProperty("P99")]
+        [Newtonsoft.Json.JsonProperty("P99")]
         public float? P99{ get; set; }
 
         /// <summary>
         /// 响应状态码
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 响应详情
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// 平均rps, 单位req/s
         /// </summary>
-        [JsonProperty("RPS")]
+        [Newtonsoft.Json.JsonProperty("RPS")]
         public float? RPS{ get; set; }
 
 

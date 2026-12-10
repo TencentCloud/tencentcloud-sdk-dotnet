@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperatorInfo : AbstractModel
+    public class OperatorInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>操作者子账号 UIN</p>
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// <p>操作者子账号名称</p>
         /// </summary>
-        [JsonProperty("SubUinName")]
+        [Newtonsoft.Json.JsonProperty("SubUinName")]
         public string SubUinName{ get; set; }
 
         /// <summary>
         /// <p>是否为平台操作</p>
         /// </summary>
-        [JsonProperty("IsPlatformOperator")]
+        [Newtonsoft.Json.JsonProperty("IsPlatformOperator")]
         public bool? IsPlatformOperator{ get; set; }
 
         /// <summary>
         /// <p>操作类型</p>
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioEncodeParams : AbstractModel
+    public class AudioEncodeParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频采样率，取值为[48000, 44100]，单位是Hz。
         /// </summary>
-        [JsonProperty("SampleRate")]
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
         public ulong? SampleRate{ get; set; }
 
         /// <summary>
         /// 音频声道数，取值范围[1,2]，1表示音频为单声道，2表示音频为双声道。
         /// </summary>
-        [JsonProperty("Channel")]
+        [Newtonsoft.Json.JsonProperty("Channel")]
         public ulong? Channel{ get; set; }
 
         /// <summary>
         /// 音频码率，取值范围[8,500]，单位为kbps。
         /// </summary>
-        [JsonProperty("BitRate")]
+        [Newtonsoft.Json.JsonProperty("BitRate")]
         public ulong? BitRate{ get; set; }
 
         /// <summary>
         /// 音量，取值范围[0,300]。默认100，表示原始音量；0表示静音。
         /// </summary>
-        [JsonProperty("Volume")]
+        [Newtonsoft.Json.JsonProperty("Volume")]
         public ulong? Volume{ get; set; }
 
 

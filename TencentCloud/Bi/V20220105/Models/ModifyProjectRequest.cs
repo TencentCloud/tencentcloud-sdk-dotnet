@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyProjectRequest : AbstractModel
+    public class ModifyProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目Id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>颜色值</p>
         /// </summary>
-        [JsonProperty("ColorCode")]
+        [Newtonsoft.Json.JsonProperty("ColorCode")]
         public string ColorCode{ get; set; }
 
         /// <summary>
         /// <p>图标</p>
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Mark")]
+        [Newtonsoft.Json.JsonProperty("Mark")]
         public string Mark{ get; set; }
 
         /// <summary>
         /// <p>可申请</p>
         /// </summary>
-        [JsonProperty("IsApply")]
+        [Newtonsoft.Json.JsonProperty("IsApply")]
         public bool? IsApply{ get; set; }
 
         /// <summary>
         /// <p>种子</p>
         /// </summary>
-        [JsonProperty("Seed")]
+        [Newtonsoft.Json.JsonProperty("Seed")]
         public string Seed{ get; set; }
 
         /// <summary>
         /// <p>默认看板</p><p>枚举值：</p><ul><li>1： 项目看板</li><li>2： 我的看板</li></ul>
         /// </summary>
-        [JsonProperty("DefaultPanelType")]
+        [Newtonsoft.Json.JsonProperty("DefaultPanelType")]
         public long? DefaultPanelType{ get; set; }
 
         /// <summary>
         /// <p>2</p>
         /// </summary>
-        [JsonProperty("PanelScope")]
+        [Newtonsoft.Json.JsonProperty("PanelScope")]
         public string PanelScope{ get; set; }
 
         /// <summary>
         /// <p>项目管理平台</p>
         /// </summary>
-        [JsonProperty("ManagePlatform")]
+        [Newtonsoft.Json.JsonProperty("ManagePlatform")]
         public string ManagePlatform{ get; set; }
 
 

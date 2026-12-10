@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RobLockState : AbstractModel
+    public class RobLockState : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否可以抢锁
         /// </summary>
-        [JsonProperty("IsRob")]
+        [Newtonsoft.Json.JsonProperty("IsRob")]
         public bool? IsRob{ get; set; }
 
         /// <summary>
         /// 当前持锁人
         /// </summary>
-        [JsonProperty("Locker")]
+        [Newtonsoft.Json.JsonProperty("Locker")]
         public string Locker{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnlockMetaDataRequest : AbstractModel
+    public class UnlockMetaDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 锁ID
         /// </summary>
-        [JsonProperty("LockId")]
+        [Newtonsoft.Json.JsonProperty("LockId")]
         public long? LockId{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
 

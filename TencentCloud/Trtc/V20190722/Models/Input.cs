@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Input : AbstractModel
+    public class Input : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>直播拉流地址</p><p>入参限制：字符长度小于2048</p>
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// <p>显式协议</p><p>枚举值：</p><ul><li>rtmp： rtmp协议</li></ul>
         /// </summary>
-        [JsonProperty("Format")]
+        [Newtonsoft.Json.JsonProperty("Format")]
         public string Format{ get; set; }
 
         /// <summary>
         /// <p>声网拉流进房参数</p>
         /// </summary>
-        [JsonProperty("AgoraParam")]
+        [Newtonsoft.Json.JsonProperty("AgoraParam")]
         public AgoraParam AgoraParam{ get; set; }
 
         /// <summary>
         /// <p>网易云信(NERTC)频道拉流参数</p>
         /// </summary>
-        [JsonProperty("NeteaseParam")]
+        [Newtonsoft.Json.JsonProperty("NeteaseParam")]
         public NeteaseParam NeteaseParam{ get; set; }
 
         /// <summary>
         /// <p>火山(Volc)房间拉流参数</p>
         /// </summary>
-        [JsonProperty("VolcParam")]
+        [Newtonsoft.Json.JsonProperty("VolcParam")]
         public VolcParam VolcParam{ get; set; }
 
 

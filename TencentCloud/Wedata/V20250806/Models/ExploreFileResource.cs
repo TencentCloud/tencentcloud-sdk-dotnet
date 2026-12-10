@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExploreFileResource : AbstractModel
+    public class ExploreFileResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源类型，只能是这两种类型: folder, script
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 资源ID：目录id或脚本id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// id全路径，用于递归鉴权
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceIdForPath")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdForPath")]
         public string ResourceIdForPath{ get; set; }
 
         /// <summary>
         /// cfs路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceCFSPath")]
+        [Newtonsoft.Json.JsonProperty("ResourceCFSPath")]
         public string ResourceCFSPath{ get; set; }
 
 

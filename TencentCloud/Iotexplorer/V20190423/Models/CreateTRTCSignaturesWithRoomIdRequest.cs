@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTRTCSignaturesWithRoomIdRequest : AbstractModel
+    public class CreateTRTCSignaturesWithRoomIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TRTC进房间的用户名称数组，数组元素不可重复，最长不超过 10 个。
         /// </summary>
-        [JsonProperty("TRTCUserIds")]
+        [Newtonsoft.Json.JsonProperty("TRTCUserIds")]
         public string[] TRTCUserIds{ get; set; }
 
         /// <summary>
         /// 房间id
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
 

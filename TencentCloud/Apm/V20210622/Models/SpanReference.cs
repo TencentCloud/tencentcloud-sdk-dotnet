@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpanReference : AbstractModel
+    public class SpanReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 关联关系类型
         /// </summary>
-        [JsonProperty("RefType")]
+        [Newtonsoft.Json.JsonProperty("RefType")]
         public string RefType{ get; set; }
 
         /// <summary>
         /// Span ID
         /// </summary>
-        [JsonProperty("SpanID")]
+        [Newtonsoft.Json.JsonProperty("SpanID")]
         public string SpanID{ get; set; }
 
         /// <summary>
         /// Trace ID
         /// </summary>
-        [JsonProperty("TraceID")]
+        [Newtonsoft.Json.JsonProperty("TraceID")]
         public string TraceID{ get; set; }
 
 

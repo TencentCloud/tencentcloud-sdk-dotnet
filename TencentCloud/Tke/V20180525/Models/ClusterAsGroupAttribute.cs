@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterAsGroupAttribute : AbstractModel
+    public class ClusterAsGroupAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 伸缩组ID
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// 是否开启
         /// </summary>
-        [JsonProperty("AutoScalingGroupEnabled")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupEnabled")]
         public bool? AutoScalingGroupEnabled{ get; set; }
 
         /// <summary>
         /// 伸缩组最大最小实例数
         /// </summary>
-        [JsonProperty("AutoScalingGroupRange")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupRange")]
         public AutoScalingGroupRange AutoScalingGroupRange{ get; set; }
 
 

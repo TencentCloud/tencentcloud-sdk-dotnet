@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafConfig : AbstractModel
+    public class WafConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> on：开启；</li>
         /// <li> off：关闭。</li>开关仅与配置是否生效有关，即使为off（关闭），也可以正常修改配置的内容。
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> stricter：超严格；</li>
         /// <li> custom：自定义。</li>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> block：阻断（全局阻断，但可对详细规则配置观察）；</li>
         /// <li> observe：观察（无论详细规则配置什么，都为观察）。</li>
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 托管规则详细配置。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("WafRule")]
+        [Newtonsoft.Json.JsonProperty("WafRule")]
         public WafRule WafRule{ get; set; }
 
         /// <summary>
         /// AI规则引擎防护配置。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("AiRule")]
+        [Newtonsoft.Json.JsonProperty("AiRule")]
         public AiRule AiRule{ get; set; }
 
 

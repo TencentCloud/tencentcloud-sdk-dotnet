@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttrLabelRefer : AbstractModel
+    public class AttrLabelRefer : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签来源，1：标签。
         /// 使用标签引用信息时，Source、AttributeBizId和LabelBizIds都需填写。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// 标签ID
         /// </summary>
-        [JsonProperty("AttributeBizId")]
+        [Newtonsoft.Json.JsonProperty("AttributeBizId")]
         public string AttributeBizId{ get; set; }
 
         /// <summary>
         /// 标签值ID
         /// </summary>
-        [JsonProperty("LabelBizIds")]
+        [Newtonsoft.Json.JsonProperty("LabelBizIds")]
         public string[] LabelBizIds{ get; set; }
 
 

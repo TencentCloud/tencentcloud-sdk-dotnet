@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrationAction : AbstractModel
+    public class MigrationAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 支持的所有操作，值包括：view(查看任务) ，modify(修改任务)， start(启动任务)，incremental(创建增量任务)，delete(删除任务)，upload(获取上传权限)。
         /// </summary>
-        [JsonProperty("AllAction")]
+        [Newtonsoft.Json.JsonProperty("AllAction")]
         public string[] AllAction{ get; set; }
 
         /// <summary>
         /// 当前状态允许的操作，AllAction的子集,为空表示禁止所有操作
         /// </summary>
-        [JsonProperty("AllowedAction")]
+        [Newtonsoft.Json.JsonProperty("AllowedAction")]
         public string[] AllowedAction{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TmsConfigDTO : AbstractModel
+    public class TmsConfigDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>检测范围,请求/响应</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string[] Scope{ get; set; }
 
         /// <summary>
         /// <p>检测形式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// <p>执行动作</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// <p>合并请求检测event数，联动Mode字段sync</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MergeCount")]
+        [Newtonsoft.Json.JsonProperty("MergeCount")]
         public ulong? MergeCount{ get; set; }
 
         /// <summary>
         /// <p>风控策略</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public string BizType{ get; set; }
 
         /// <summary>
         /// <p>响应拦截内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InterceptMessage")]
+        [Newtonsoft.Json.JsonProperty("InterceptMessage")]
         public string InterceptMessage{ get; set; }
 
         /// <summary>
         /// <p>检测上下文</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContextScope")]
+        [Newtonsoft.Json.JsonProperty("ContextScope")]
         public string ContextScope{ get; set; }
 
         /// <summary>
         /// <p>检测内容类型</p>
         /// </summary>
-        [JsonProperty("CheckTargets")]
+        [Newtonsoft.Json.JsonProperty("CheckTargets")]
         public string[] CheckTargets{ get; set; }
 
 

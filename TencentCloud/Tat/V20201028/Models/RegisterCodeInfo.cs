@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegisterCodeInfo : AbstractModel
+    public class RegisterCodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 注册码ID。
         /// </summary>
-        [JsonProperty("RegisterCodeId")]
+        [Newtonsoft.Json.JsonProperty("RegisterCodeId")]
         public string RegisterCodeId{ get; set; }
 
         /// <summary>
         /// 注册码描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 注册实例名称前缀。
         /// </summary>
-        [JsonProperty("InstanceNamePrefix")]
+        [Newtonsoft.Json.JsonProperty("InstanceNamePrefix")]
         public string InstanceNamePrefix{ get; set; }
 
         /// <summary>
         /// 该注册码允许注册的实例数目。
         /// </summary>
-        [JsonProperty("RegisterLimit")]
+        [Newtonsoft.Json.JsonProperty("RegisterLimit")]
         public long? RegisterLimit{ get; set; }
 
         /// <summary>
@@ -53,25 +51,25 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
         /// <summary>
         /// 该注册码限制tat_agent只能从IpAddressRange所描述公网出口进行注册。
         /// </summary>
-        [JsonProperty("IpAddressRange")]
+        [Newtonsoft.Json.JsonProperty("IpAddressRange")]
         public string IpAddressRange{ get; set; }
 
         /// <summary>
         /// 该注册码是否可用。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 该注册码已注册数目。
         /// </summary>
-        [JsonProperty("RegisteredCount")]
+        [Newtonsoft.Json.JsonProperty("RegisteredCount")]
         public long? RegisteredCount{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
@@ -87,7 +85,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 格式为： YYYY-MM-DDThh:mm:ssZ。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
 

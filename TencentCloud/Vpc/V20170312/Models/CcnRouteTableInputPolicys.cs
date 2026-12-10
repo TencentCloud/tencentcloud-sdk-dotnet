@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnRouteTableInputPolicys : AbstractModel
+    public class CcnRouteTableInputPolicys : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略列表。
         /// </summary>
-        [JsonProperty("Policys")]
+        [Newtonsoft.Json.JsonProperty("Policys")]
         public CcnRouteTableInputPolicy[] Policys{ get; set; }
 
         /// <summary>
         /// 版本号。
         /// </summary>
-        [JsonProperty("PolicyVersion")]
+        [Newtonsoft.Json.JsonProperty("PolicyVersion")]
         public ulong? PolicyVersion{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

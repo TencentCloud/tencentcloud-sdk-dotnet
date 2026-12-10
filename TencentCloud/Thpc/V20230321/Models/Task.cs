@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Task : AbstractModel
+    public class Task : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 作业任务的应用环境配置信息。
         /// </summary>
-        [JsonProperty("Application")]
+        [Newtonsoft.Json.JsonProperty("Application")]
         public Application Application{ get; set; }
 
         /// <summary>
         /// 作业任务名称。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 作业任务所需的节点数/副本数。
         /// </summary>
-        [JsonProperty("TaskInstanceNum")]
+        [Newtonsoft.Json.JsonProperty("TaskInstanceNum")]
         public ulong? TaskInstanceNum{ get; set; }
 
         /// <summary>
         /// 任务超时时间(单位：秒)。
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
 

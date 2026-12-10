@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepoInfo : AbstractModel
+    public class RepoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 仓库名称
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 仓库类型
         /// </summary>
-        [JsonProperty("RepoType")]
+        [Newtonsoft.Json.JsonProperty("RepoType")]
         public string RepoType{ get; set; }
 
         /// <summary>
         /// Tag数量
         /// </summary>
-        [JsonProperty("TagCount")]
+        [Newtonsoft.Json.JsonProperty("TagCount")]
         public long? TagCount{ get; set; }
 
         /// <summary>
         /// 是否为公开
         /// </summary>
-        [JsonProperty("Public")]
+        [Newtonsoft.Json.JsonProperty("Public")]
         public long? Public{ get; set; }
 
         /// <summary>
         /// 是否为用户收藏
         /// </summary>
-        [JsonProperty("IsUserFavor")]
+        [Newtonsoft.Json.JsonProperty("IsUserFavor")]
         public bool? IsUserFavor{ get; set; }
 
         /// <summary>
         /// 是否为腾讯云官方仓库
         /// </summary>
-        [JsonProperty("IsQcloudOfficial")]
+        [Newtonsoft.Json.JsonProperty("IsQcloudOfficial")]
         public bool? IsQcloudOfficial{ get; set; }
 
         /// <summary>
         /// 被收藏的个数
         /// </summary>
-        [JsonProperty("FavorCount")]
+        [Newtonsoft.Json.JsonProperty("FavorCount")]
         public long? FavorCount{ get; set; }
 
         /// <summary>
         /// 拉取的数量
         /// </summary>
-        [JsonProperty("PullCount")]
+        [Newtonsoft.Json.JsonProperty("PullCount")]
         public long? PullCount{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 仓库创建时间
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
         /// 仓库更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

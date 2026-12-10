@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CaptchaOperDataRes : AbstractModel
+    public class CaptchaOperDataRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 验证码加载耗时数据返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperDataLoadTimeUnitArray")]
+        [Newtonsoft.Json.JsonProperty("OperDataLoadTimeUnitArray")]
         public CaptchaOperDataLoadTimeUnit[] OperDataLoadTimeUnitArray{ get; set; }
 
         /// <summary>
         /// 验证码拦截情况数据返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperDataInterceptUnitArray")]
+        [Newtonsoft.Json.JsonProperty("OperDataInterceptUnitArray")]
         public CaptchaOperDataInterceptUnit[] OperDataInterceptUnitArray{ get; set; }
 
         /// <summary>
         /// 验证码尝试次数数据返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperDataTryTimesUnitArray")]
+        [Newtonsoft.Json.JsonProperty("OperDataTryTimesUnitArray")]
         public CaptchaOperDataTryTimesUnit[] OperDataTryTimesUnitArray{ get; set; }
 
         /// <summary>
         /// 验证码尝试次数分布数据返回
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperDataTryTimesDistributeUnitArray")]
+        [Newtonsoft.Json.JsonProperty("OperDataTryTimesDistributeUnitArray")]
         public CaptchaOperDataTryTimesDistributeUnit[] OperDataTryTimesDistributeUnitArray{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddComplianceAssetPolicySetToWhitelistRequest : AbstractModel
+    public class AddComplianceAssetPolicySetToWhitelistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产ID+检查项IDs. 列表
         /// </summary>
-        [JsonProperty("AssetPolicySetList")]
+        [Newtonsoft.Json.JsonProperty("AssetPolicySetList")]
         public ComplianceAssetPolicySetItem[] AssetPolicySetList{ get; set; }
 
         /// <summary>
         /// 扫描资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
 

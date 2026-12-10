@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KnowledgeBaseInfo : AbstractModel
+    public class KnowledgeBaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享知识库业务ID
         /// </summary>
-        [JsonProperty("KnowledgeBizId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBizId")]
         public string KnowledgeBizId{ get; set; }
 
         /// <summary>
         /// 共享知识库名称
         /// </summary>
-        [JsonProperty("KnowledgeName")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeName")]
         public string KnowledgeName{ get; set; }
 
         /// <summary>
         /// 共享知识库描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeDescription")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeDescription")]
         public string KnowledgeDescription{ get; set; }
 
         /// <summary>
         /// Embedding模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EmbeddingModel")]
+        [Newtonsoft.Json.JsonProperty("EmbeddingModel")]
         public string EmbeddingModel{ get; set; }
 
         /// <summary>
         /// 问答提取模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QaExtractModel")]
+        [Newtonsoft.Json.JsonProperty("QaExtractModel")]
         public string QaExtractModel{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 共享知识库类型，0普通，1公众号
         /// </summary>
-        [JsonProperty("KnowledgeType")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeType")]
         public long? KnowledgeType{ get; set; }
 
         /// <summary>
         /// 拥有者id
         /// </summary>
-        [JsonProperty("OwnerStaffId")]
+        [Newtonsoft.Json.JsonProperty("OwnerStaffId")]
         public string OwnerStaffId{ get; set; }
 
         /// <summary>
         /// 知识库文档数量,当前仅支持公众号知识库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DocTotal")]
+        [Newtonsoft.Json.JsonProperty("DocTotal")]
         public long? DocTotal{ get; set; }
 
         /// <summary>
         /// 知识库处理中状态标记，1：向量embedding变更中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProcessingFlags")]
+        [Newtonsoft.Json.JsonProperty("ProcessingFlags")]
         public long?[] ProcessingFlags{ get; set; }
 
         /// <summary>
         /// 知识库拥有者的名字
         /// </summary>
-        [JsonProperty("OwnerStaffName")]
+        [Newtonsoft.Json.JsonProperty("OwnerStaffName")]
         public string OwnerStaffName{ get; set; }
 
 

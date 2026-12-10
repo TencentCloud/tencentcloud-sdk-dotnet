@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeIntervalStrategy : AbstractModel
+    public class TimeIntervalStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始扩容时间。
         /// 说明：此值的格式为 Integer 的时间戳（秒级）。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束扩容时间。
         /// 说明：此值的格式为 Integer 的时间戳（秒级）。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
 

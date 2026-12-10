@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAgentRunModeRequest : AbstractModel
+    public class ModifyAgentRunModeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>自定义模式配置</p>
         /// </summary>
-        [JsonProperty("CustomPolicy")]
+        [Newtonsoft.Json.JsonProperty("CustomPolicy")]
         public CustomAgentRunModePolicy CustomPolicy{ get; set; }
 
         /// <summary>
         /// <p>高安全防护模式quuid列表</p>
         /// </summary>
-        [JsonProperty("AdvanceModeQuuids")]
+        [Newtonsoft.Json.JsonProperty("AdvanceModeQuuids")]
         public string[] AdvanceModeQuuids{ get; set; }
 
         /// <summary>
         /// <p>自定义模式quuid列表</p>
         /// </summary>
-        [JsonProperty("CustomModeQuuids")]
+        [Newtonsoft.Json.JsonProperty("CustomModeQuuids")]
         public string[] CustomModeQuuids{ get; set; }
 
         /// <summary>
         /// <p>日志增强开关,0：关闭，1：打开</p>
         /// </summary>
-        [JsonProperty("EnhanceLogMode")]
+        [Newtonsoft.Json.JsonProperty("EnhanceLogMode")]
         public ulong? EnhanceLogMode{ get; set; }
 
         /// <summary>
         /// <p>文件查杀自动poc模式开关，0：关闭，1：打开</p>
         /// </summary>
-        [JsonProperty("MalwarePocMode")]
+        [Newtonsoft.Json.JsonProperty("MalwarePocMode")]
         public ulong? MalwarePocMode{ get; set; }
 
         /// <summary>
         /// <p>五元组是否上报源端口，0:不上报，1:上报</p>
         /// </summary>
-        [JsonProperty("ReportSourcePort")]
+        [Newtonsoft.Json.JsonProperty("ReportSourcePort")]
         public ulong? ReportSourcePort{ get; set; }
 
         /// <summary>
         /// <p>日志采集设置，采集TCP源端口tcp_src_port，TCP入向日志tcp_ingress，HTTP出向连接日志http_egress，HTTP入向连接日志http_ingress，应用访问日志app_access</p>
         /// </summary>
-        [JsonProperty("LogCollectSettings")]
+        [Newtonsoft.Json.JsonProperty("LogCollectSettings")]
         public string[] LogCollectSettings{ get; set; }
 
 

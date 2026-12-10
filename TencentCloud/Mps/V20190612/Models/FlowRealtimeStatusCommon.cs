@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowRealtimeStatusCommon : AbstractModel
+    public class FlowRealtimeStatusCommon : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前连接状态，Connected|Waiting|Idle。
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 连接模式，Listener|Caller。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 已连接时长，单位为ms。
         /// </summary>
-        [JsonProperty("ConnectedTime")]
+        [Newtonsoft.Json.JsonProperty("ConnectedTime")]
         public long? ConnectedTime{ get; set; }
 
         /// <summary>
         /// 实时码率，单位为bps。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
         /// <summary>
         /// 重试次数。
         /// </summary>
-        [JsonProperty("Reconnections")]
+        [Newtonsoft.Json.JsonProperty("Reconnections")]
         public long? Reconnections{ get; set; }
 
 

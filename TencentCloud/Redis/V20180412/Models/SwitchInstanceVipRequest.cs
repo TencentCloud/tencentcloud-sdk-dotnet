@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchInstanceVipRequest : AbstractModel
+    public class SwitchInstanceVipRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源实例 ID，请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("SrcInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SrcInstanceId")]
         public string SrcInstanceId{ get; set; }
 
         /// <summary>
         /// 目标实例 ID，请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。
         /// </summary>
-        [JsonProperty("DstInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DstInstanceId")]
         public string DstInstanceId{ get; set; }
 
         /// <summary>
         /// 单位为秒。源实例与目标实例间DTS已断开时间。如果 DTS 断开时间大于TimeDelay，则不切换VIP，建议尽量根据业务设置一个可接受的值。
         /// </summary>
-        [JsonProperty("TimeDelay")]
+        [Newtonsoft.Json.JsonProperty("TimeDelay")]
         public long? TimeDelay{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1：强制切换。
         /// - 0：不强制切换。
         /// </summary>
-        [JsonProperty("ForceSwitch")]
+        [Newtonsoft.Json.JsonProperty("ForceSwitch")]
         public long? ForceSwitch{ get; set; }
 
         /// <summary>
         /// now: 立即切换，syncComplete：等待同步完成后切换
         /// </summary>
-        [JsonProperty("SwitchTime")]
+        [Newtonsoft.Json.JsonProperty("SwitchTime")]
         public string SwitchTime{ get; set; }
 
 

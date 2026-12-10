@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCosAuditPayInfoRequest : AbstractModel
+    public class DescribeCosAuditPayInfoRequest : TencentCloud.Common.AbstractModel
     {
         
 

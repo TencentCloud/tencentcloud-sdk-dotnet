@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SchedulingDomain : AbstractModel
+    public class SchedulingDomain : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调度域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// BGP线路IP列表
         /// </summary>
-        [JsonProperty("BGPIpList")]
+        [Newtonsoft.Json.JsonProperty("BGPIpList")]
         public string[] BGPIpList{ get; set; }
 
         /// <summary>
         /// 电信线路IP列表
         /// </summary>
-        [JsonProperty("CTCCIpList")]
+        [Newtonsoft.Json.JsonProperty("CTCCIpList")]
         public string[] CTCCIpList{ get; set; }
 
         /// <summary>
         /// 联通线路IP列表
         /// </summary>
-        [JsonProperty("CUCCIpList")]
+        [Newtonsoft.Json.JsonProperty("CUCCIpList")]
         public string[] CUCCIpList{ get; set; }
 
         /// <summary>
         /// 移动线路IP列表
         /// </summary>
-        [JsonProperty("CMCCIpList")]
+        [Newtonsoft.Json.JsonProperty("CMCCIpList")]
         public string[] CMCCIpList{ get; set; }
 
         /// <summary>
         /// 海外线路IP列表
         /// </summary>
-        [JsonProperty("OverseaIpList")]
+        [Newtonsoft.Json.JsonProperty("OverseaIpList")]
         public string[] OverseaIpList{ get; set; }
 
         /// <summary>
         /// 调度方式，当前仅支持优先级, 取值为priority
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// ttl
         /// </summary>
-        [JsonProperty("TTL")]
+        [Newtonsoft.Json.JsonProperty("TTL")]
         public ulong? TTL{ get; set; }
 
         /// <summary>
         /// 状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

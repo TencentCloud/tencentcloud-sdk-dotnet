@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LaunchTemplateInfo : AbstractModel
+    public class LaunchTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例启动模版本号。
         /// </summary>
-        [JsonProperty("LatestVersionNumber")]
+        [Newtonsoft.Json.JsonProperty("LatestVersionNumber")]
         public ulong? LatestVersionNumber{ get; set; }
 
         /// <summary>
         /// 实例启动模板ID。
         /// </summary>
-        [JsonProperty("LaunchTemplateId")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateId")]
         public string LaunchTemplateId{ get; set; }
 
         /// <summary>
         /// 实例启动模板名。
         /// </summary>
-        [JsonProperty("LaunchTemplateName")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateName")]
         public string LaunchTemplateName{ get; set; }
 
         /// <summary>
         /// 实例启动模板默认版本号。
         /// </summary>
-        [JsonProperty("DefaultVersionNumber")]
+        [Newtonsoft.Json.JsonProperty("DefaultVersionNumber")]
         public ulong? DefaultVersionNumber{ get; set; }
 
         /// <summary>
         /// 实例启动模板包含的版本总数量。
         /// </summary>
-        [JsonProperty("LaunchTemplateVersionCount")]
+        [Newtonsoft.Json.JsonProperty("LaunchTemplateVersionCount")]
         public ulong? LaunchTemplateVersionCount{ get; set; }
 
         /// <summary>
         /// 创建该模板的用户UIN。
         /// </summary>
-        [JsonProperty("CreatedBy")]
+        [Newtonsoft.Json.JsonProperty("CreatedBy")]
         public string CreatedBy{ get; set; }
 
         /// <summary>
         /// 创建该模板的时间。
         /// </summary>
-        [JsonProperty("CreationTime")]
+        [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelDeleteRoleUsersRequest : AbstractModel
+    public class ChannelDeleteRoleUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代理信息此接口Agent.ProxyOrganizationOpenId、Agent. ProxyOperator.OpenId、Agent.AppId 必填。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 角色Id（非超管或法人角色Id）
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// 电子签用户ID列表，与OpenIds参数二选一,优先UserIds参数，最多两百
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// 操作人信息
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 客户系统用户ID列表，与UserIds参数二选一,优先UserIds参数，最多两百
         /// </summary>
-        [JsonProperty("OpenIds")]
+        [Newtonsoft.Json.JsonProperty("OpenIds")]
         public string[] OpenIds{ get; set; }
 
 

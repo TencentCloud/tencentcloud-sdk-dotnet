@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectedWords : AbstractModel
+    public class DetectedWords : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>置信度 0 ~100。</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// <p>候选字Character。</p>
         /// </summary>
-        [JsonProperty("Character")]
+        [Newtonsoft.Json.JsonProperty("Character")]
         public string Character{ get; set; }
 
 

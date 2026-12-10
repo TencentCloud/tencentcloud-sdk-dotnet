@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateInstancesRequest : AbstractModel
+    public class IsolateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID列表。一个或多个待操作的实例ID。可通过[DescribeInstances](https://cloud.tencent.com/document/api/1207/47573)接口返回值中的InstanceId获取。每次请求退还实例和数据盘数量总计上限为20。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// FALSE：表示退还实例同时不再退还其挂载的数据盘。
         /// 默认取值：TRUE。
         /// </summary>
-        [JsonProperty("IsolateDataDisk")]
+        [Newtonsoft.Json.JsonProperty("IsolateDataDisk")]
         public bool? IsolateDataDisk{ get; set; }
 
 

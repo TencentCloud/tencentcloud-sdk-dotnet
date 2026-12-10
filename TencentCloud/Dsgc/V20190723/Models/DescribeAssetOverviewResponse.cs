@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetOverviewResponse : AbstractModel
+    public class DescribeAssetOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据库实例id
         /// </summary>
-        [JsonProperty("DBInstanceNums")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceNums")]
         public long? DBInstanceNums{ get; set; }
 
         /// <summary>
         /// 数据库个数
         /// </summary>
-        [JsonProperty("DBNums")]
+        [Newtonsoft.Json.JsonProperty("DBNums")]
         public long? DBNums{ get; set; }
 
         /// <summary>
         /// 表的个数
         /// </summary>
-        [JsonProperty("TableNums")]
+        [Newtonsoft.Json.JsonProperty("TableNums")]
         public long? TableNums{ get; set; }
 
         /// <summary>
         /// 字段个数
         /// </summary>
-        [JsonProperty("FieldNums")]
+        [Newtonsoft.Json.JsonProperty("FieldNums")]
         public long? FieldNums{ get; set; }
 
         /// <summary>
         /// 数据库实例的分布情况
         /// </summary>
-        [JsonProperty("DBInstanceDistribution")]
+        [Newtonsoft.Json.JsonProperty("DBInstanceDistribution")]
         public Note[] DBInstanceDistribution{ get; set; }
 
         /// <summary>
         /// db分布情况
         /// </summary>
-        [JsonProperty("DBDistribution")]
+        [Newtonsoft.Json.JsonProperty("DBDistribution")]
         public Note[] DBDistribution{ get; set; }
 
         /// <summary>
         /// cos桶的数量
         /// </summary>
-        [JsonProperty("BucketNums")]
+        [Newtonsoft.Json.JsonProperty("BucketNums")]
         public long? BucketNums{ get; set; }
 
         /// <summary>
         /// 文件个数
         /// </summary>
-        [JsonProperty("FileNums")]
+        [Newtonsoft.Json.JsonProperty("FileNums")]
         public long? FileNums{ get; set; }
 
         /// <summary>
         /// 用于对用户进行提示信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// es实例数量
         /// </summary>
-        [JsonProperty("EsInstanceNums")]
+        [Newtonsoft.Json.JsonProperty("EsInstanceNums")]
         public ulong? EsInstanceNums{ get; set; }
 
         /// <summary>
         /// es索引数量
         /// </summary>
-        [JsonProperty("EsIndexNums")]
+        [Newtonsoft.Json.JsonProperty("EsIndexNums")]
         public ulong? EsIndexNums{ get; set; }
 
         /// <summary>
         /// es字段数量
         /// </summary>
-        [JsonProperty("EsFieldNums")]
+        [Newtonsoft.Json.JsonProperty("EsFieldNums")]
         public ulong? EsFieldNums{ get; set; }
 
         /// <summary>
         /// mongo实例数量
         /// </summary>
-        [JsonProperty("MongoInstanceNums")]
+        [Newtonsoft.Json.JsonProperty("MongoInstanceNums")]
         public ulong? MongoInstanceNums{ get; set; }
 
         /// <summary>
         /// mongo数据库数量
         /// </summary>
-        [JsonProperty("MongoDbNums")]
+        [Newtonsoft.Json.JsonProperty("MongoDbNums")]
         public ulong? MongoDbNums{ get; set; }
 
         /// <summary>
         /// mongo集合数量
         /// </summary>
-        [JsonProperty("MongoColNums")]
+        [Newtonsoft.Json.JsonProperty("MongoColNums")]
         public ulong? MongoColNums{ get; set; }
 
         /// <summary>
         /// mongo字段数量
         /// </summary>
-        [JsonProperty("MongoFieldNums")]
+        [Newtonsoft.Json.JsonProperty("MongoFieldNums")]
         public ulong? MongoFieldNums{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

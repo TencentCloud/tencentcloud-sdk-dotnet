@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunFailoverCopyPairsRequest : AbstractModel
+    public class RunFailoverCopyPairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>复制对ID列表</p>
         /// </summary>
-        [JsonProperty("CopyPairIds")]
+        [Newtonsoft.Json.JsonProperty("CopyPairIds")]
         public string[] CopyPairIds{ get; set; }
 
         /// <summary>
         /// <p>复制对类型，枚举值：INSTANCE。</p><p>枚举值：</p><ul><li>INSTANCE： CVM复制对</li></ul>
         /// </summary>
-        [JsonProperty("CopyPairType")]
+        [Newtonsoft.Json.JsonProperty("CopyPairType")]
         public string CopyPairType{ get; set; }
 
         /// <summary>
         /// <p>切换类型，支持WAIT和NOW</p>
         /// </summary>
-        [JsonProperty("FailoverType")]
+        [Newtonsoft.Json.JsonProperty("FailoverType")]
         public string FailoverType{ get; set; }
 
         /// <summary>
         /// <p>故障切换成功后是否自动关机生产端实例，默认为true</p>
         /// </summary>
-        [JsonProperty("StopSourceInstance")]
+        [Newtonsoft.Json.JsonProperty("StopSourceInstance")]
         public bool? StopSourceInstance{ get; set; }
 
 

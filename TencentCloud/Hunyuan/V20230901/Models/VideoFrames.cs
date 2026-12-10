@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoFrames : AbstractModel
+    public class VideoFrames : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频图像帧列表，图像帧传url，最大支持传入数量为512帧
         /// </summary>
-        [JsonProperty("Frames")]
+        [Newtonsoft.Json.JsonProperty("Frames")]
         public string[] Frames{ get; set; }
 
 

@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAppResponse : AbstractModel
+    public class DescribeAppResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID
         /// </summary>
-        [JsonProperty("AppBizId")]
+        [Newtonsoft.Json.JsonProperty("AppBizId")]
         public string AppBizId{ get; set; }
 
         /// <summary>
         /// 应用类型；knowledge_qa-知识问答管理；summary-知识摘要；classifys-知识标签提取
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// 应用类型说明
         /// </summary>
-        [JsonProperty("AppTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("AppTypeDesc")]
         public string AppTypeDesc{ get; set; }
 
         /// <summary>
         /// 应用类型说明
         /// </summary>
-        [JsonProperty("BaseConfig")]
+        [Newtonsoft.Json.JsonProperty("BaseConfig")]
         public BaseConfig BaseConfig{ get; set; }
 
         /// <summary>
         /// 应用配置
         /// </summary>
-        [JsonProperty("AppConfig")]
+        [Newtonsoft.Json.JsonProperty("AppConfig")]
         public AppConfig AppConfig{ get; set; }
 
         /// <summary>
         /// 头像是否在申诉中
         /// </summary>
-        [JsonProperty("AvatarInAppeal")]
+        [Newtonsoft.Json.JsonProperty("AvatarInAppeal")]
         public bool? AvatarInAppeal{ get; set; }
 
         /// <summary>
         /// 角色描述是否在申诉中
         /// </summary>
-        [JsonProperty("RoleInAppeal")]
+        [Newtonsoft.Json.JsonProperty("RoleInAppeal")]
         public bool? RoleInAppeal{ get; set; }
 
         /// <summary>
         /// 名称是否在申诉中
         /// </summary>
-        [JsonProperty("NameInAppeal")]
+        [Newtonsoft.Json.JsonProperty("NameInAppeal")]
         public bool? NameInAppeal{ get; set; }
 
         /// <summary>
         /// 欢迎语是否在申诉中
         /// </summary>
-        [JsonProperty("GreetingInAppeal")]
+        [Newtonsoft.Json.JsonProperty("GreetingInAppeal")]
         public bool? GreetingInAppeal{ get; set; }
 
         /// <summary>
         /// 未知问题回复语是否在申诉中
         /// </summary>
-        [JsonProperty("BareAnswerInAppeal")]
+        [Newtonsoft.Json.JsonProperty("BareAnswerInAppeal")]
         public bool? BareAnswerInAppeal{ get; set; }
 
         /// <summary>
         /// 应用appKey
         /// </summary>
-        [JsonProperty("AppKey")]
+        [Newtonsoft.Json.JsonProperty("AppKey")]
         public string AppKey{ get; set; }
 
         /// <summary>
         /// 应用状态，1：未上线，2：运行中，3：停用
         /// </summary>
-        [JsonProperty("AppStatus")]
+        [Newtonsoft.Json.JsonProperty("AppStatus")]
         public ulong? AppStatus{ get; set; }
 
         /// <summary>
         /// 状态说明
         /// </summary>
-        [JsonProperty("AppStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("AppStatusDesc")]
         public string AppStatusDesc{ get; set; }
 
         /// <summary>
         /// 应用是否在复制中
         /// </summary>
-        [JsonProperty("IsCopying")]
+        [Newtonsoft.Json.JsonProperty("IsCopying")]
         public bool? IsCopying{ get; set; }
 
         /// <summary>
         /// 智能体类型 dialogue 对话式智能体，wechat 公众号智能体
         /// </summary>
-        [JsonProperty("AgentType")]
+        [Newtonsoft.Json.JsonProperty("AgentType")]
         public string AgentType{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

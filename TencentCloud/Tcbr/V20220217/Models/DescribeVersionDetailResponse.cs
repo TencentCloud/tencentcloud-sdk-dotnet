@@ -17,136 +17,134 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVersionDetailResponse : AbstractModel
+    public class DescribeVersionDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>版本名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>端口号</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>cpu 规格</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// <p>mem 规格</p>
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public float? Mem{ get; set; }
 
         /// <summary>
         /// <p>最小副本数</p>
         /// </summary>
-        [JsonProperty("MinNum")]
+        [Newtonsoft.Json.JsonProperty("MinNum")]
         public long? MinNum{ get; set; }
 
         /// <summary>
         /// <p>最大副本数</p>
         /// </summary>
-        [JsonProperty("MaxNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNum")]
         public long? MaxNum{ get; set; }
 
         /// <summary>
         /// <p>扩缩容策略</p>
         /// </summary>
-        [JsonProperty("PolicyDetails")]
+        [Newtonsoft.Json.JsonProperty("PolicyDetails")]
         public HpaPolicy[] PolicyDetails{ get; set; }
 
         /// <summary>
         /// <p>Dockerfile path</p>
         /// </summary>
-        [JsonProperty("Dockerfile")]
+        [Newtonsoft.Json.JsonProperty("Dockerfile")]
         public string Dockerfile{ get; set; }
 
         /// <summary>
         /// <p>目标目录</p>
         /// </summary>
-        [JsonProperty("BuildDir")]
+        [Newtonsoft.Json.JsonProperty("BuildDir")]
         public string BuildDir{ get; set; }
 
         /// <summary>
         /// <p>环境变量</p>
         /// </summary>
-        [JsonProperty("EnvParams")]
+        [Newtonsoft.Json.JsonProperty("EnvParams")]
         public string EnvParams{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// <p>日志采集路径</p>
         /// </summary>
-        [JsonProperty("LogPath")]
+        [Newtonsoft.Json.JsonProperty("LogPath")]
         public string LogPath{ get; set; }
 
         /// <summary>
         /// <p>entryPoint</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EntryPoint")]
+        [Newtonsoft.Json.JsonProperty("EntryPoint")]
         public string EntryPoint{ get; set; }
 
         /// <summary>
         /// <p>Cmd</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string Cmd{ get; set; }
 
         /// <summary>
         /// <p>vpc conf</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcConf")]
+        [Newtonsoft.Json.JsonProperty("VpcConf")]
         public VpcConf VpcConf{ get; set; }
 
         /// <summary>
         /// <p>volume conf</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumesConf")]
+        [Newtonsoft.Json.JsonProperty("VolumesConf")]
         public VolumeConf[] VolumesConf{ get; set; }
 
         /// <summary>
         /// <p>buildpack 信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BuildPacks")]
+        [Newtonsoft.Json.JsonProperty("BuildPacks")]
         public BuildPacksInfo BuildPacks{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

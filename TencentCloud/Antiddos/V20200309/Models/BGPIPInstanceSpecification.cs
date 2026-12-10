@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BGPIPInstanceSpecification : AbstractModel
+    public class BGPIPInstanceSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保底防护峰值，单位Mbps
         /// </summary>
-        [JsonProperty("ProtectBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ProtectBandwidth")]
         public ulong? ProtectBandwidth{ get; set; }
 
         /// <summary>
         /// CC防护峰值，单位qps
         /// </summary>
-        [JsonProperty("ProtectCCQPS")]
+        [Newtonsoft.Json.JsonProperty("ProtectCCQPS")]
         public ulong? ProtectCCQPS{ get; set; }
 
         /// <summary>
         /// 正常业务带宽，单位Mbps
         /// </summary>
-        [JsonProperty("NormalBandwidth")]
+        [Newtonsoft.Json.JsonProperty("NormalBandwidth")]
         public ulong? NormalBandwidth{ get; set; }
 
         /// <summary>
         /// 转发规则数，单位条
         /// </summary>
-        [JsonProperty("ForwardRulesLimit")]
+        [Newtonsoft.Json.JsonProperty("ForwardRulesLimit")]
         public ulong? ForwardRulesLimit{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 1：开启了自动续费
         /// ]
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// 99：第三方合作线路
         /// ]
         /// </summary>
-        [JsonProperty("Line")]
+        [Newtonsoft.Json.JsonProperty("Line")]
         public ulong? Line{ get; set; }
 
         /// <summary>
         /// 弹性防护峰值，单位Mbps
         /// </summary>
-        [JsonProperty("ElasticBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
         public ulong? ElasticBandwidth{ get; set; }
 
 

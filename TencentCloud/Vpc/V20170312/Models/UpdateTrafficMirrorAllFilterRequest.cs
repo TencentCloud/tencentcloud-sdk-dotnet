@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTrafficMirrorAllFilterRequest : AbstractModel
+    public class UpdateTrafficMirrorAllFilterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>流量镜像实例ID</p>
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// <p>流量镜像采集方向</p>
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// <p>流量镜像采集对象</p>
         /// </summary>
-        [JsonProperty("CollectorSrcs")]
+        [Newtonsoft.Json.JsonProperty("CollectorSrcs")]
         public string[] CollectorSrcs{ get; set; }
 
         /// <summary>
         /// <p>流量镜像需要过滤的natgw实例</p>
         /// </summary>
-        [JsonProperty("NatId")]
+        [Newtonsoft.Json.JsonProperty("NatId")]
         public string NatId{ get; set; }
 
         /// <summary>
         /// <p>流量镜像需要过滤的五元组规则</p>
         /// </summary>
-        [JsonProperty("CollectorNormalFilters")]
+        [Newtonsoft.Json.JsonProperty("CollectorNormalFilters")]
         public TrafficMirrorFilter[] CollectorNormalFilters{ get; set; }
 
         /// <summary>
         /// <p>流量镜像入站过滤规则。</p>
         /// </summary>
-        [JsonProperty("IngressFilterRules")]
+        [Newtonsoft.Json.JsonProperty("IngressFilterRules")]
         public TrafficMirrorFilter[] IngressFilterRules{ get; set; }
 
         /// <summary>
         /// <p>流量镜像出站过滤规则。</p>
         /// </summary>
-        [JsonProperty("EgressFilterRules")]
+        [Newtonsoft.Json.JsonProperty("EgressFilterRules")]
         public TrafficMirrorFilter[] EgressFilterRules{ get; set; }
 
 

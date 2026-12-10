@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainControlPolicyRequest : AbstractModel
+    public class CreateDomainControlPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>策略描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>策略类型，取值范围[&quot;WHITE&quot;,&quot;BLACK&quot;]，WHITE - 白名单策略；BLACK - 黑名单策略；默认 值为BLACK</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>域名控制规则详情</p>
         /// </summary>
-        [JsonProperty("DetailSet")]
+        [Newtonsoft.Json.JsonProperty("DetailSet")]
         public DomainControlDetail[] DetailSet{ get; set; }
 
         /// <summary>
         /// <p>IP控制规则详情</p>
         /// </summary>
-        [JsonProperty("IpDetailSet")]
+        [Newtonsoft.Json.JsonProperty("IpDetailSet")]
         public IpControlDetail[] IpDetailSet{ get; set; }
 
         /// <summary>
         /// <p>作用到的实例列表</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

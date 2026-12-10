@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StreamConnectProjectInput : AbstractModel
+    public class StreamConnectProjectInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云转推主输入源信息。
         /// </summary>
-        [JsonProperty("MainInput")]
+        [Newtonsoft.Json.JsonProperty("MainInput")]
         public StreamInputInfo MainInput{ get; set; }
 
         /// <summary>
         /// 云转推备输入源信息。
         /// </summary>
-        [JsonProperty("BackupInput")]
+        [Newtonsoft.Json.JsonProperty("BackupInput")]
         public StreamInputInfo BackupInput{ get; set; }
 
         /// <summary>
         /// 云转推输出源信息。
         /// </summary>
-        [JsonProperty("Outputs")]
+        [Newtonsoft.Json.JsonProperty("Outputs")]
         public StreamConnectOutput[] Outputs{ get; set; }
 
 

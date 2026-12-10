@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskFilter : AbstractModel
+    public class TaskFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒资文件类型
         /// </summary>
-        [JsonProperty("MediaTypeSet")]
+        [Newtonsoft.Json.JsonProperty("MediaTypeSet")]
         public long?[] MediaTypeSet{ get; set; }
 
         /// <summary>
         /// 待筛选的任务状态列表
         /// </summary>
-        [JsonProperty("TaskStatusSet")]
+        [Newtonsoft.Json.JsonProperty("TaskStatusSet")]
         public long?[] TaskStatusSet{ get; set; }
 
         /// <summary>
         /// 待筛选的任务名称数组
         /// </summary>
-        [JsonProperty("TaskNameSet")]
+        [Newtonsoft.Json.JsonProperty("TaskNameSet")]
         public string[] TaskNameSet{ get; set; }
 
         /// <summary>
         /// TaskId数组
         /// </summary>
-        [JsonProperty("TaskIdSet")]
+        [Newtonsoft.Json.JsonProperty("TaskIdSet")]
         public string[] TaskIdSet{ get; set; }
 
         /// <summary>
         /// 媒资文件名数组
         /// </summary>
-        [JsonProperty("MediaNameSet")]
+        [Newtonsoft.Json.JsonProperty("MediaNameSet")]
         public string[] MediaNameSet{ get; set; }
 
         /// <summary>
         /// 媒资语言类型
         /// </summary>
-        [JsonProperty("MediaLangSet")]
+        [Newtonsoft.Json.JsonProperty("MediaLangSet")]
         public long?[] MediaLangSet{ get; set; }
 
         /// <summary>
         /// 媒资素材一级类型
         /// </summary>
-        [JsonProperty("MediaLabelSet")]
+        [Newtonsoft.Json.JsonProperty("MediaLabelSet")]
         public long?[] MediaLabelSet{ get; set; }
 
         /// <summary>
         /// 媒资自定义标签数组
         /// </summary>
-        [JsonProperty("LabelSet")]
+        [Newtonsoft.Json.JsonProperty("LabelSet")]
         public string[] LabelSet{ get; set; }
 
 

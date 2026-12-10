@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ai3d.V20250513.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitHunyuanTo3DRapidJobRequest : AbstractModel
+    public class SubmitHunyuanTo3DRapidJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// 最多支持200个 utf-8 字符。
         /// 文生3D, ImageBase64、ImageUrl和 Prompt必填其一，且Prompt和ImageBase64/ImageUrl不能同时存在。
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// 格式: jpg，png，jpeg，webp.
         /// lmageBase64、lmageUr和 Prompt必填其一，且Prompt和lmageBase64/mageUr不能同时存在。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// 格式: jpg，png，jpeg，webp.
         /// lmageBase64、lmageUr和 Prompt必填其一，且Prompt和lmageBase64/mageUr不能同时存在。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -55,19 +53,19 @@ namespace TencentCloud.Ai3d.V20250513.Models
         /// 生成模型文件组默认返回obj格式。
         /// 可选值：OBJ，GLB，STL，USDZ，FBX，MP4。
         /// </summary>
-        [JsonProperty("ResultFormat")]
+        [Newtonsoft.Json.JsonProperty("ResultFormat")]
         public string ResultFormat{ get; set; }
 
         /// <summary>
         /// 是否开启 PBR材质生成，默认 false。
         /// </summary>
-        [JsonProperty("EnablePBR")]
+        [Newtonsoft.Json.JsonProperty("EnablePBR")]
         public bool? EnablePBR{ get; set; }
 
         /// <summary>
         /// 是否开启单几何生成选项，开启后会生成不带纹理的3D模型（白模）； 开启时，生成模型文件不支持OBJ格式，默认生成模型文件为GLB格式。
         /// </summary>
-        [JsonProperty("EnableGeometry")]
+        [Newtonsoft.Json.JsonProperty("EnableGeometry")]
         public bool? EnableGeometry{ get; set; }
 
 

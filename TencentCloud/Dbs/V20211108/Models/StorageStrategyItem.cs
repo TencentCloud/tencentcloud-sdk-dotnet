@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageStrategyItem : AbstractModel
+    public class StorageStrategyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储类型。目前仅支持 "system" - DBS 内置存储。默认值为 "system"。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
@@ -38,28 +36,28 @@ namespace TencentCloud.Dbs.V20211108.Models
         /// 当该参数用作入参时，默认值为 "UnEncrypted"。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
         /// <summary>
         /// 日志保留时间，单位为天。取值范围为[7, 3650]，默认值为 30。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BackupRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("BackupRetentionPeriod")]
         public long? BackupRetentionPeriod{ get; set; }
 
         /// <summary>
         /// 全量备份存储策略。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FullStorageStrategy")]
+        [Newtonsoft.Json.JsonProperty("FullStorageStrategy")]
         public StorageStrategySingle FullStorageStrategy{ get; set; }
 
         /// <summary>
         /// 增量备份存储策略。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncStorageStrategy")]
+        [Newtonsoft.Json.JsonProperty("IncStorageStrategy")]
         public StorageStrategySingle IncStorageStrategy{ get; set; }
 
 

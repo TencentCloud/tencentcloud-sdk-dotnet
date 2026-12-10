@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubTaskTranscodeInfo : AbstractModel
+    public class SubTaskTranscodeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子任务名称。
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// 目标文件信息。
         /// </summary>
-        [JsonProperty("TargetInfo")]
+        [Newtonsoft.Json.JsonProperty("TargetInfo")]
         public TargetInfo TargetInfo{ get; set; }
 
         /// <summary>
         /// 视频剪辑信息。注意：如果填写了EditInfo，则VideoInfo和AudioInfo必填
         /// </summary>
-        [JsonProperty("EditInfo")]
+        [Newtonsoft.Json.JsonProperty("EditInfo")]
         public EditInfo EditInfo{ get; set; }
 
         /// <summary>
         /// 视频转码信息，不填保持和源文件一致。
         /// </summary>
-        [JsonProperty("VideoInfo")]
+        [Newtonsoft.Json.JsonProperty("VideoInfo")]
         public VideoInfo VideoInfo{ get; set; }
 
         /// <summary>
         /// 音频转码信息，不填保持和源文件一致。
         /// </summary>
-        [JsonProperty("AudioInfo")]
+        [Newtonsoft.Json.JsonProperty("AudioInfo")]
         public AudioInfo AudioInfo{ get; set; }
 
         /// <summary>
         /// 指定封装信息。
         /// </summary>
-        [JsonProperty("MuxInfo")]
+        [Newtonsoft.Json.JsonProperty("MuxInfo")]
         public MuxInfo MuxInfo{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyseConditions : AbstractModel
+    public class AnalyseConditions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品名称代码</p>
         /// </summary>
-        [JsonProperty("BusinessCodes")]
+        [Newtonsoft.Json.JsonProperty("BusinessCodes")]
         public string BusinessCodes{ get; set; }
 
         /// <summary>
         /// <p>子产品名称代码</p>
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string ProductCodes{ get; set; }
 
         /// <summary>
         /// <p>组件类型代码</p>
         /// </summary>
-        [JsonProperty("ComponentCode")]
+        [Newtonsoft.Json.JsonProperty("ComponentCode")]
         public string ComponentCode{ get; set; }
 
         /// <summary>
         /// <p>可用区ID：资源所属可用区ID</p>
         /// </summary>
-        [JsonProperty("ZoneIds")]
+        [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string ZoneIds{ get; set; }
 
         /// <summary>
         /// <p>地域ID:资源所属地域ID</p>
         /// </summary>
-        [JsonProperty("RegionIds")]
+        [Newtonsoft.Json.JsonProperty("RegionIds")]
         public string RegionIds{ get; set; }
 
         /// <summary>
         /// <p>项目ID:资源所属项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string ProjectIds{ get; set; }
 
         /// <summary>
         /// <p>计费模式 prePay(表示包年包月)/postPay(表示按量计费)</p>
         /// </summary>
-        [JsonProperty("PayModes")]
+        [Newtonsoft.Json.JsonProperty("PayModes")]
         public string PayModes{ get; set; }
 
         /// <summary>
         /// <p>交易类型，查询交易类型（请使用交易类型code入参）</p>
         /// </summary>
-        [JsonProperty("ActionTypes")]
+        [Newtonsoft.Json.JsonProperty("ActionTypes")]
         public string ActionTypes{ get; set; }
 
         /// <summary>
         /// <p>分账标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// <p>费用类型，查询费用类型（请使用费用类型code入参）入参枚举如下</p><p>枚举值：</p><ul><li>cashPayAmount： 现金</li><li>incentivePayAmount： 赠送金</li><li>voucherPayAmount： 优惠券</li><li>transferPayAmount： 分成金</li></ul>
         /// </summary>
-        [JsonProperty("FeeType")]
+        [Newtonsoft.Json.JsonProperty("FeeType")]
         public string FeeType{ get; set; }
 
         /// <summary>
         /// <p>查询成本分析数据的用户UIN</p>
         /// </summary>
-        [JsonProperty("PayerUins")]
+        [Newtonsoft.Json.JsonProperty("PayerUins")]
         public string PayerUins{ get; set; }
 
         /// <summary>
         /// <p>使用资源的用户UIN</p>
         /// </summary>
-        [JsonProperty("OwnerUins")]
+        [Newtonsoft.Json.JsonProperty("OwnerUins")]
         public string OwnerUins{ get; set; }
 
         /// <summary>
         /// <p>消耗类型，查询消耗类型（请使用消耗类型code入参）</p>
         /// </summary>
-        [JsonProperty("ConsumptionTypes")]
+        [Newtonsoft.Json.JsonProperty("ConsumptionTypes")]
         public string ConsumptionTypes{ get; set; }
 
 

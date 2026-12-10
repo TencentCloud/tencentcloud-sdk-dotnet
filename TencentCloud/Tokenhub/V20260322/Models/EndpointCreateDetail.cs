@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EndpointCreateDetail : AbstractModel
+    public class EndpointCreateDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>预付费包 id</p>
         /// </summary>
-        [JsonProperty("PreResourceId")]
+        [Newtonsoft.Json.JsonProperty("PreResourceId")]
         public string PreResourceId{ get; set; }
 
 

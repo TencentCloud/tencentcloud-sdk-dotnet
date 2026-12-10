@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteListenersResponse : AbstractModel
+    public class DeleteListenersResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除操作失败的监听器ID列表
         /// </summary>
-        [JsonProperty("OperationFailedListenerSet")]
+        [Newtonsoft.Json.JsonProperty("OperationFailedListenerSet")]
         public string[] OperationFailedListenerSet{ get; set; }
 
         /// <summary>
         /// 删除操作成功的监听器ID列表
         /// </summary>
-        [JsonProperty("OperationSucceedListenerSet")]
+        [Newtonsoft.Json.JsonProperty("OperationSucceedListenerSet")]
         public string[] OperationSucceedListenerSet{ get; set; }
 
         /// <summary>
         /// 无效的监听器ID列表，如：监听器不存在，监听器对应实例不匹配
         /// </summary>
-        [JsonProperty("InvalidStatusListenerSet")]
+        [Newtonsoft.Json.JsonProperty("InvalidStatusListenerSet")]
         public string[] InvalidStatusListenerSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

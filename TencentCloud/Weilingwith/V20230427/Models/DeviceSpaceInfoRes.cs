@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceSpaceInfoRes : AbstractModel
+    public class DeviceSpaceInfoRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 建筑id
         /// </summary>
-        [JsonProperty("BuildingId")]
+        [Newtonsoft.Json.JsonProperty("BuildingId")]
         public string BuildingId{ get; set; }
 
         /// <summary>
         /// 构件id
         /// </summary>
-        [JsonProperty("ElementId")]
+        [Newtonsoft.Json.JsonProperty("ElementId")]
         public string ElementId{ get; set; }
 
         /// <summary>
         /// 构件类型
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public string EntityType{ get; set; }
 
         /// <summary>
         /// 构件名称
         /// </summary>
-        [JsonProperty("ElementName")]
+        [Newtonsoft.Json.JsonProperty("ElementName")]
         public string ElementName{ get; set; }
 
         /// <summary>
         /// 构件级别
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 底部标高（单位mm）
         /// </summary>
-        [JsonProperty("BottomHeight")]
+        [Newtonsoft.Json.JsonProperty("BottomHeight")]
         public long? BottomHeight{ get; set; }
 
         /// <summary>
         /// 空间编码
         /// </summary>
-        [JsonProperty("SpaceCode")]
+        [Newtonsoft.Json.JsonProperty("SpaceCode")]
         public string SpaceCode{ get; set; }
 
 

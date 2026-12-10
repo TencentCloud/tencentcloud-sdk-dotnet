@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatCompletionsRequest : AbstractModel
+    public class ChatCompletionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>virtual key，用于向代理网关鉴权</p>
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
         /// <p>多模态附件列表</p>
         /// </summary>
-        [JsonProperty("Attachments")]
+        [Newtonsoft.Json.JsonProperty("Attachments")]
         public MultiModalityAttachments[] Attachments{ get; set; }
 
         /// <summary>
         /// <p>聊天内容</p>
         /// </summary>
-        [JsonProperty("ChatContent")]
+        [Newtonsoft.Json.JsonProperty("ChatContent")]
         public string ChatContent{ get; set; }
 
         /// <summary>
         /// <p>模型名称，配置的模型标识</p><p>示例：gpt-4o、deepseek-chat</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>模型路由实例ID</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>请求路径</p><p>默认值：/v1/chat/completions</p><p>新增 /v1/realtime：通过实例 HTTPS 端点建立 WSS 连接完成单轮调试。此时需要提供 ModelRouterId、Model 和与实例关联的 ApiKey；ChatContent 与音频附件不能同时为空。最多一个 Type=audio 附件，Data 为 PCM WAV 纯 Base64（非 data URL），原始文件不超过 5 MiB，时长大于 0 且不超过 10 秒。返回文本/转写及可选 ChatResponseAudio。</p>
         /// </summary>
-        [JsonProperty("RequestPath")]
+        [Newtonsoft.Json.JsonProperty("RequestPath")]
         public string RequestPath{ get; set; }
 
 

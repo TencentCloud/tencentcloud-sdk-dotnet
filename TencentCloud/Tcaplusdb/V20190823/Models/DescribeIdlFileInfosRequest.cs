@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIdlFileInfosRequest : AbstractModel
+    public class DescribeIdlFileInfosRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件所属集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 文件所属表格组ID
         /// </summary>
-        [JsonProperty("TableGroupIds")]
+        [Newtonsoft.Json.JsonProperty("TableGroupIds")]
         public string[] TableGroupIds{ get; set; }
 
         /// <summary>
         /// 指定文件ID列表
         /// </summary>
-        [JsonProperty("IdlFileIds")]
+        [Newtonsoft.Json.JsonProperty("IdlFileIds")]
         public string[] IdlFileIds{ get; set; }
 
         /// <summary>
         /// 查询列表偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 查询列表返回记录数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

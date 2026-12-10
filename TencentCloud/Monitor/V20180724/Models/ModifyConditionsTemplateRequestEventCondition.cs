@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyConditionsTemplateRequestEventCondition : AbstractModel
+    public class ModifyConditionsTemplateRequestEventCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警通知周期
         /// </summary>
-        [JsonProperty("AlarmNotifyPeriod")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyPeriod")]
         [System.Obsolete]
         public string AlarmNotifyPeriod{ get; set; }
 
         /// <summary>
         /// 告警通知方式
         /// </summary>
-        [JsonProperty("AlarmNotifyType")]
+        [Newtonsoft.Json.JsonProperty("AlarmNotifyType")]
         [System.Obsolete]
         public string AlarmNotifyType{ get; set; }
 
         /// <summary>
         /// 事件ID
         /// </summary>
-        [JsonProperty("EventID")]
+        [Newtonsoft.Json.JsonProperty("EventID")]
         [System.Obsolete]
         public string EventID{ get; set; }
 
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         [System.Obsolete]
         public long? RuleID{ get; set; }
 
         /// <summary>
         /// 重构后的eventType
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 事件描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

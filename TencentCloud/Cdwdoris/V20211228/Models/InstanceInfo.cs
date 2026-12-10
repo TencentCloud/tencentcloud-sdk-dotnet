@@ -17,397 +17,395 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInfo : AbstractModel
+    public class InstanceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群实例ID, &quot;cdwdoris-xxxx&quot; 字符串类型</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>集群实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>状态,<br>Init  创建中<br>Serving   运行中<br>Isolated   已隔离<br>Changing  变更中</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>地域, ap-guangzhou</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>可用区， ap-guangzhou-3</p>
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// <p>私有网络名称</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>子网名称</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>付费类型，&quot;hour&quot;, &quot;prepay&quot;</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p>
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// <p>数据节点描述信息</p>
         /// </summary>
-        [JsonProperty("MasterSummary")]
+        [Newtonsoft.Json.JsonProperty("MasterSummary")]
         public NodesSummary MasterSummary{ get; set; }
 
         /// <summary>
         /// <p>zookeeper节点描述信息</p>
         /// </summary>
-        [JsonProperty("CoreSummary")]
+        [Newtonsoft.Json.JsonProperty("CoreSummary")]
         public NodesSummary CoreSummary{ get; set; }
 
         /// <summary>
         /// <p>高可用，&quot;true&quot; &quot;false&quot;</p>
         /// </summary>
-        [JsonProperty("HA")]
+        [Newtonsoft.Json.JsonProperty("HA")]
         public string HA{ get; set; }
 
         /// <summary>
         /// <p>高可用类型：<br>0：非高可用<br>1：读高可用<br>2：读写高可用。</p>
         /// </summary>
-        [JsonProperty("HaType")]
+        [Newtonsoft.Json.JsonProperty("HaType")]
         public long? HaType{ get; set; }
 
         /// <summary>
         /// <p>访问地址，例如 &quot;10.0.0.1:9000&quot;</p>
         /// </summary>
-        [JsonProperty("AccessInfo")]
+        [Newtonsoft.Json.JsonProperty("AccessInfo")]
         public string AccessInfo{ get; set; }
 
         /// <summary>
         /// <p>记录ID，数值型</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>regionId, 表示地域</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// <p>可用区说明，例如 &quot;广州三区&quot;</p>
         /// </summary>
-        [JsonProperty("ZoneDesc")]
+        [Newtonsoft.Json.JsonProperty("ZoneDesc")]
         public string ZoneDesc{ get; set; }
 
         /// <summary>
         /// <p>错误流程说明信息</p>
         /// </summary>
-        [JsonProperty("FlowMsg")]
+        [Newtonsoft.Json.JsonProperty("FlowMsg")]
         public string FlowMsg{ get; set; }
 
         /// <summary>
         /// <p>状态描述，例如“运行中”等</p>
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// <p>自动续费标记</p>
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public bool? RenewFlag{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>监控信息</p>
         /// </summary>
-        [JsonProperty("Monitor")]
+        [Newtonsoft.Json.JsonProperty("Monitor")]
         public string Monitor{ get; set; }
 
         /// <summary>
         /// <p>是否开通日志</p>
         /// </summary>
-        [JsonProperty("HasClsTopic")]
+        [Newtonsoft.Json.JsonProperty("HasClsTopic")]
         public bool? HasClsTopic{ get; set; }
 
         /// <summary>
         /// <p>日志主题ID</p>
         /// </summary>
-        [JsonProperty("ClsTopicId")]
+        [Newtonsoft.Json.JsonProperty("ClsTopicId")]
         public string ClsTopicId{ get; set; }
 
         /// <summary>
         /// <p>日志集ID</p>
         /// </summary>
-        [JsonProperty("ClsLogSetId")]
+        [Newtonsoft.Json.JsonProperty("ClsLogSetId")]
         public string ClsLogSetId{ get; set; }
 
         /// <summary>
         /// <p>是否支持xml配置管理</p>
         /// </summary>
-        [JsonProperty("EnableXMLConfig")]
+        [Newtonsoft.Json.JsonProperty("EnableXMLConfig")]
         public long? EnableXMLConfig{ get; set; }
 
         /// <summary>
         /// <p>区域</p>
         /// </summary>
-        [JsonProperty("RegionDesc")]
+        [Newtonsoft.Json.JsonProperty("RegionDesc")]
         public string RegionDesc{ get; set; }
 
         /// <summary>
         /// <p>弹性网卡地址</p>
         /// </summary>
-        [JsonProperty("Eip")]
+        [Newtonsoft.Json.JsonProperty("Eip")]
         public string Eip{ get; set; }
 
         /// <summary>
         /// <p>冷热分层系数</p>
         /// </summary>
-        [JsonProperty("CosMoveFactor")]
+        [Newtonsoft.Json.JsonProperty("CosMoveFactor")]
         public long? CosMoveFactor{ get; set; }
 
         /// <summary>
         /// <p>external/local/yunti</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// <p>cos桶</p>
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// <p>cbs</p>
         /// </summary>
-        [JsonProperty("CanAttachCbs")]
+        [Newtonsoft.Json.JsonProperty("CanAttachCbs")]
         public bool? CanAttachCbs{ get; set; }
 
         /// <summary>
         /// <p>小版本</p>
         /// </summary>
-        [JsonProperty("BuildVersion")]
+        [Newtonsoft.Json.JsonProperty("BuildVersion")]
         public string BuildVersion{ get; set; }
 
         /// <summary>
         /// <p>组件信息<br>注：这里返回类型实际为map[string]struct类型，并非显示的string类型，可以参考“示例值”进行数据的解析。</p>
         /// </summary>
-        [JsonProperty("Components")]
+        [Newtonsoft.Json.JsonProperty("Components")]
         public string Components{ get; set; }
 
         /// <summary>
         /// <p>判断审计日志表是否有catalog字段</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IfExistCatalog")]
+        [Newtonsoft.Json.JsonProperty("IfExistCatalog")]
         [System.Obsolete]
         public long? IfExistCatalog{ get; set; }
 
         /// <summary>
         /// <p>页面特性，用于前端屏蔽一些页面入口</p>
         /// </summary>
-        [JsonProperty("Characteristic")]
+        [Newtonsoft.Json.JsonProperty("Characteristic")]
         public string[] Characteristic{ get; set; }
 
         /// <summary>
         /// <p>超时时间 单位s</p>
         /// </summary>
-        [JsonProperty("RestartTimeout")]
+        [Newtonsoft.Json.JsonProperty("RestartTimeout")]
         public string RestartTimeout{ get; set; }
 
         /// <summary>
         /// <p>内核优雅重启超时时间，如果为-1说明未设置</p>
         /// </summary>
-        [JsonProperty("GraceShutdownWaitSeconds")]
+        [Newtonsoft.Json.JsonProperty("GraceShutdownWaitSeconds")]
         public string GraceShutdownWaitSeconds{ get; set; }
 
         /// <summary>
         /// <p>表名大小写是否敏感，0：敏感；1：不敏感，以小写进行比较；2：不敏感，表名改为以小写存储</p>
         /// </summary>
-        [JsonProperty("CaseSensitive")]
+        [Newtonsoft.Json.JsonProperty("CaseSensitive")]
         public long? CaseSensitive{ get; set; }
 
         /// <summary>
         /// <p>用户是否可以绑定安全组</p>
         /// </summary>
-        [JsonProperty("IsWhiteSGs")]
+        [Newtonsoft.Json.JsonProperty("IsWhiteSGs")]
         public bool? IsWhiteSGs{ get; set; }
 
         /// <summary>
         /// <p>已绑定的安全组信息</p>
         /// </summary>
-        [JsonProperty("BindSGs")]
+        [Newtonsoft.Json.JsonProperty("BindSGs")]
         public string[] BindSGs{ get; set; }
 
         /// <summary>
         /// <p>是否为多可用区</p>
         /// </summary>
-        [JsonProperty("EnableMultiZones")]
+        [Newtonsoft.Json.JsonProperty("EnableMultiZones")]
         public bool? EnableMultiZones{ get; set; }
 
         /// <summary>
         /// <p>用户可用区和子网信息</p>
         /// </summary>
-        [JsonProperty("UserNetworkInfos")]
+        [Newtonsoft.Json.JsonProperty("UserNetworkInfos")]
         public string UserNetworkInfos{ get; set; }
 
         /// <summary>
         /// <p>是否启用冷热分层。0：未开启 1：已开启</p>
         /// </summary>
-        [JsonProperty("EnableCoolDown")]
+        [Newtonsoft.Json.JsonProperty("EnableCoolDown")]
         public long? EnableCoolDown{ get; set; }
 
         /// <summary>
         /// <p>冷热分层使用COS桶</p>
         /// </summary>
-        [JsonProperty("CoolDownBucket")]
+        [Newtonsoft.Json.JsonProperty("CoolDownBucket")]
         public string CoolDownBucket{ get; set; }
 
         /// <summary>
         /// <p>实例扩展信息</p>
         /// </summary>
-        [JsonProperty("Details")]
+        [Newtonsoft.Json.JsonProperty("Details")]
         public InstanceDetail Details{ get; set; }
 
         /// <summary>
         /// <p>是否启用DLC 0:关闭 1:开启</p>
         /// </summary>
-        [JsonProperty("EnableDlc")]
+        [Newtonsoft.Json.JsonProperty("EnableDlc")]
         public long? EnableDlc{ get; set; }
 
         /// <summary>
         /// <p>账户类型 0:普通用户 1:CAM用户</p>
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public long? AccountType{ get; set; }
 
         /// <summary>
         /// <p>监控模式 0: 老监控 1：新监控</p>
         /// </summary>
-        [JsonProperty("MonitorMode")]
+        [Newtonsoft.Json.JsonProperty("MonitorMode")]
         public long? MonitorMode{ get; set; }
 
         /// <summary>
         /// <p>cn节点信息</p>
         /// </summary>
-        [JsonProperty("CNSummary")]
+        [Newtonsoft.Json.JsonProperty("CNSummary")]
         public NodesSummary CNSummary{ get; set; }
 
         /// <summary>
         /// <p>计算组个数</p>
         /// </summary>
-        [JsonProperty("ComputeGroupCount")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroupCount")]
         public long? ComputeGroupCount{ get; set; }
 
         /// <summary>
         /// <p>存算分离cos存储数据</p>
         /// </summary>
-        [JsonProperty("CosStorageSize")]
+        [Newtonsoft.Json.JsonProperty("CosStorageSize")]
         public float? CosStorageSize{ get; set; }
 
         /// <summary>
         /// <p>存算分离的指标 当是true 不支持新建计算组</p>
         /// </summary>
-        [JsonProperty("IsMasterNonVM")]
+        [Newtonsoft.Json.JsonProperty("IsMasterNonVM")]
         public bool? IsMasterNonVM{ get; set; }
 
         /// <summary>
         /// <p>Cos容量包大小</p>
         /// </summary>
-        [JsonProperty("CosPkgCapacity")]
+        [Newtonsoft.Json.JsonProperty("CosPkgCapacity")]
         public long? CosPkgCapacity{ get; set; }
 
         /// <summary>
         /// <p>集群是否使用托管桶</p>
         /// </summary>
-        [JsonProperty("UseManagedBucket")]
+        [Newtonsoft.Json.JsonProperty("UseManagedBucket")]
         public bool? UseManagedBucket{ get; set; }
 
         /// <summary>
         /// <p>集群类型</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>对应主集群</p>
         /// </summary>
-        [JsonProperty("MasterInstance")]
+        [Newtonsoft.Json.JsonProperty("MasterInstance")]
         public string MasterInstance{ get; set; }
 
         /// <summary>
         /// <p>对应备集群</p>
         /// </summary>
-        [JsonProperty("SlaveInstances")]
+        [Newtonsoft.Json.JsonProperty("SlaveInstances")]
         public string[] SlaveInstances{ get; set; }
 
         /// <summary>
         /// <p>ccr服务部署节点ip</p>
         /// </summary>
-        [JsonProperty("SyncerIp")]
+        [Newtonsoft.Json.JsonProperty("SyncerIp")]
         public string SyncerIp{ get; set; }
 
         /// <summary>
         /// <p>是否支持sql convertor</p>
         /// </summary>
-        [JsonProperty("EnableSqlConv")]
+        [Newtonsoft.Json.JsonProperty("EnableSqlConv")]
         public long? EnableSqlConv{ get; set; }
 
         /// <summary>
         /// <p>集群时区，默认+08:00</p>
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// <p>缓存盘介质：任一计算组为单副本SSD即ELASTIC_REMOTE_SSD（不支持变配多可用区部署等），否则为默认计算组介质；非存算分离为空</p>
         /// </summary>
-        [JsonProperty("CacheDiskType")]
+        [Newtonsoft.Json.JsonProperty("CacheDiskType")]
         public string CacheDiskType{ get; set; }
 
 

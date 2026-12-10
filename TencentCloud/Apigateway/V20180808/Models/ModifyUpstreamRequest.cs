@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUpstreamRequest : AbstractModel
+    public class ModifyUpstreamRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后端通道唯一ID
         /// </summary>
-        [JsonProperty("UpstreamId")]
+        [Newtonsoft.Json.JsonProperty("UpstreamId")]
         public string UpstreamId{ get; set; }
 
         /// <summary>
         /// 后端通道名字
         /// </summary>
-        [JsonProperty("UpstreamName")]
+        [Newtonsoft.Json.JsonProperty("UpstreamName")]
         public string UpstreamName{ get; set; }
 
         /// <summary>
         /// 后端通道描述
         /// </summary>
-        [JsonProperty("UpstreamDescription")]
+        [Newtonsoft.Json.JsonProperty("UpstreamDescription")]
         public string UpstreamDescription{ get; set; }
 
         /// <summary>
         /// 后端协议，取值范围：HTTP, HTTPS
         /// </summary>
-        [JsonProperty("Scheme")]
+        [Newtonsoft.Json.JsonProperty("Scheme")]
         public string Scheme{ get; set; }
 
         /// <summary>
         /// 后端访问类型，取值范围：IP_PORT, K8S
         /// </summary>
-        [JsonProperty("UpstreamType")]
+        [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public string UpstreamType{ get; set; }
 
         /// <summary>
         /// 负载均衡算法，取值范围：ROUND_ROBIN
         /// </summary>
-        [JsonProperty("Algorithm")]
+        [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }
 
         /// <summary>
         /// VPC唯一ID
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// 请求重试次数，默认3次
         /// </summary>
-        [JsonProperty("Retries")]
+        [Newtonsoft.Json.JsonProperty("Retries")]
         public ulong? Retries{ get; set; }
 
         /// <summary>
         /// 网关转发到后端的 Host 请求头
         /// </summary>
-        [JsonProperty("UpstreamHost")]
+        [Newtonsoft.Json.JsonProperty("UpstreamHost")]
         public string UpstreamHost{ get; set; }
 
         /// <summary>
         /// 后端节点列表
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public UpstreamNode[] Nodes{ get; set; }
 
         /// <summary>
         /// 健康检查配置，目前只支持VPC通道
         /// </summary>
-        [JsonProperty("HealthChecker")]
+        [Newtonsoft.Json.JsonProperty("HealthChecker")]
         public UpstreamHealthChecker HealthChecker{ get; set; }
 
         /// <summary>
         /// 容器服务配置
         /// </summary>
-        [JsonProperty("K8sService")]
+        [Newtonsoft.Json.JsonProperty("K8sService")]
         public K8sService[] K8sService{ get; set; }
 
 

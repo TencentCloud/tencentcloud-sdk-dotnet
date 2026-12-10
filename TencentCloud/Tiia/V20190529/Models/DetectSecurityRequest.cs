@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tiia.V20190529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DetectSecurityRequest : AbstractModel
+    public class DetectSecurityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 建议：
         /// • 接口响应时间会受到图片下载时间的影响，建议使用更可靠的存储服务，推荐将图片存储在腾讯云COS。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
@@ -43,14 +41,14 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 支持的图片格式：PNG、JPG、JPEG、暂不支持GIF格式。
         /// 支持的图片大小：所下载图片经Base64编码后不超过5M。
         /// </summary>
-        [JsonProperty("ImageBase64")]
+        [Newtonsoft.Json.JsonProperty("ImageBase64")]
         public string ImageBase64{ get; set; }
 
         /// <summary>
         /// 人体检测模型开关，“true”为开启，“false”为关闭
         /// 开启后可先对图片中的人体进行检测之后再进行属性识别，默认为开启
         /// </summary>
-        [JsonProperty("EnableDetect")]
+        [Newtonsoft.Json.JsonProperty("EnableDetect")]
         public bool? EnableDetect{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Tiia.V20190529.Models
         /// 默认为开启，仅在人体检测开关开启时可配置，人体检测模型关闭时人体优选也关闭
         /// 如开启人体优选，检测到的人体分辨率需不大于1920*1080 pixel
         /// </summary>
-        [JsonProperty("EnablePreferred")]
+        [Newtonsoft.Json.JsonProperty("EnablePreferred")]
         public bool? EnablePreferred{ get; set; }
 
 

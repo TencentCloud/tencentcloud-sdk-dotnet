@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRotationDetailResponse : AbstractModel
+    public class DescribeRotationDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 否允许轮转，true表示开启轮转，false表示禁止轮转。
+        /// <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
         /// </summary>
-        [JsonProperty("EnableRotation")]
+        [Newtonsoft.Json.JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }
 
         /// <summary>
-        /// 轮转的频率，以天为单位，默认为1天。
+        /// <p>凭据配置的轮转周期。云产品凭据和访问密钥凭据以天为单位。</p>
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public long? Frequency{ get; set; }
 
         /// <summary>
-        /// 最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+        /// <p>最近一次轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
         /// </summary>
-        [JsonProperty("LatestRotateTime")]
+        [Newtonsoft.Json.JsonProperty("LatestRotateTime")]
         public string LatestRotateTime{ get; set; }
 
         /// <summary>
-        /// 下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。
+        /// <p>下一次开始轮转的时间，显式可见的时间字符串，格式 2006-01-02 15:04:05。</p>
         /// </summary>
-        [JsonProperty("NextRotateBeginTime")]
+        [Newtonsoft.Json.JsonProperty("NextRotateBeginTime")]
         public string NextRotateBeginTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

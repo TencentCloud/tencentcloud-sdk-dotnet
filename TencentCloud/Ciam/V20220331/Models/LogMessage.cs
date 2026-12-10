@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogMessage : AbstractModel
+    public class LogMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志标识
         /// </summary>
-        [JsonProperty("LogId")]
+        [Newtonsoft.Json.JsonProperty("LogId")]
         public string LogId{ get; set; }
 
         /// <summary>
         /// 租户ID
         /// </summary>
-        [JsonProperty("TenantId")]
+        [Newtonsoft.Json.JsonProperty("TenantId")]
         public string TenantId{ get; set; }
 
         /// <summary>
         /// 用户池ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// 事件编码
         /// </summary>
-        [JsonProperty("EventCode")]
+        [Newtonsoft.Json.JsonProperty("EventCode")]
         public string EventCode{ get; set; }
 
         /// <summary>
         /// 事件发生时间戳，单位：毫秒
         /// </summary>
-        [JsonProperty("EventDate")]
+        [Newtonsoft.Json.JsonProperty("EventDate")]
         public long? EventDate{ get; set; }
 
         /// <summary>
         /// 描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
@@ -67,75 +65,75 @@ namespace TencentCloud.Ciam.V20220331.Models
         /// <li> **TENANT** </li>  租户
         /// <li> **USER** </li>  用户
         /// </summary>
-        [JsonProperty("Participant")]
+        [Newtonsoft.Json.JsonProperty("Participant")]
         public string Participant{ get; set; }
 
         /// <summary>
         /// 应用clientId
         /// </summary>
-        [JsonProperty("ApplicationClientId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationClientId")]
         public string ApplicationClientId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 认证源ID
         /// </summary>
-        [JsonProperty("AuthSourceId")]
+        [Newtonsoft.Json.JsonProperty("AuthSourceId")]
         public string AuthSourceId{ get; set; }
 
         /// <summary>
         /// 认证源名称
         /// </summary>
-        [JsonProperty("AuthSourceName")]
+        [Newtonsoft.Json.JsonProperty("AuthSourceName")]
         public string AuthSourceName{ get; set; }
 
         /// <summary>
         /// 认证源类型
         /// </summary>
-        [JsonProperty("AuthSourceType")]
+        [Newtonsoft.Json.JsonProperty("AuthSourceType")]
         public string AuthSourceType{ get; set; }
 
         /// <summary>
         /// 认证源类别
         /// </summary>
-        [JsonProperty("AuthSourceCategory")]
+        [Newtonsoft.Json.JsonProperty("AuthSourceCategory")]
         public string AuthSourceCategory{ get; set; }
 
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 用户代理
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 详情
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 日志结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ActionResult")]
+        [Newtonsoft.Json.JsonProperty("ActionResult")]
         public string ActionResult{ get; set; }
 
 

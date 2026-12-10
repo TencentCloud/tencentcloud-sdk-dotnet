@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vm.V20210922.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Duration : AbstractModel
+    public class Duration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>音频开始偏移</p><p>单位：s</p>
         /// </summary>
-        [JsonProperty("Start")]
+        [Newtonsoft.Json.JsonProperty("Start")]
         public float? Start{ get; set; }
 
         /// <summary>
         /// <p>音频结束偏移</p><p>单位：s</p>
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public float? End{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateVoicePrintRequest : AbstractModel
+    public class UpdateVoicePrintRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 声纹信息ID
         /// </summary>
-        [JsonProperty("VoicePrintId")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintId")]
         public string VoicePrintId{ get; set; }
 
         /// <summary>
         /// 毫秒时间戳
         /// </summary>
-        [JsonProperty("ReqTimestamp")]
+        [Newtonsoft.Json.JsonProperty("ReqTimestamp")]
         public ulong? ReqTimestamp{ get; set; }
 
         /// <summary>
         /// 音频格式,目前只支持0,代表wav
         /// </summary>
-        [JsonProperty("AudioFormat")]
+        [Newtonsoft.Json.JsonProperty("AudioFormat")]
         public ulong? AudioFormat{ get; set; }
 
         /// <summary>
         /// 整个wav音频文件的base64字符串,其中wav文件限定为16k采样率, 16bit位深, 单声道, 8到18秒音频时长,有效音频不小于6秒(不能有太多静音段),编码数据大小不超过2M
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public string Audio{ get; set; }
 
         /// <summary>
         /// 和声纹绑定的MetaInfo，长度最大不超过512
         /// </summary>
-        [JsonProperty("AudioMetaInfo")]
+        [Newtonsoft.Json.JsonProperty("AudioMetaInfo")]
         public string AudioMetaInfo{ get; set; }
 
 

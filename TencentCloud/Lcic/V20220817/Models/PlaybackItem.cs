@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PlaybackItem : AbstractModel
+    public class PlaybackItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>房间id</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>回放地址</p>
         /// </summary>
-        [JsonProperty("PlaybackUrl")]
+        [Newtonsoft.Json.JsonProperty("PlaybackUrl")]
         public string PlaybackUrl{ get; set; }
 
         /// <summary>
         /// <p>录制时长</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// <p>录制开始时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>文件大小。</p><p>单位：MB</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public float? FileSize{ get; set; }
 
 

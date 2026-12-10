@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Identity : AbstractModel
+    public class Identity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统一社会信用代码
         /// </summary>
-        [JsonProperty("CreditCode")]
+        [Newtonsoft.Json.JsonProperty("CreditCode")]
         public string CreditCode{ get; set; }
 
         /// <summary>
         /// 组织机构代码
         /// </summary>
-        [JsonProperty("OrgCode")]
+        [Newtonsoft.Json.JsonProperty("OrgCode")]
         public string OrgCode{ get; set; }
 
         /// <summary>
         /// 营业执照注册编号
         /// </summary>
-        [JsonProperty("RegNo")]
+        [Newtonsoft.Json.JsonProperty("RegNo")]
         public string RegNo{ get; set; }
 
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("EntName")]
+        [Newtonsoft.Json.JsonProperty("EntName")]
         public string EntName{ get; set; }
 
         /// <summary>
         /// 修改人法人代表姓名
         /// </summary>
-        [JsonProperty("LegalRepName")]
+        [Newtonsoft.Json.JsonProperty("LegalRepName")]
         public string LegalRepName{ get; set; }
 
         /// <summary>
         /// 渠道经营状态
         /// </summary>
-        [JsonProperty("OpState")]
+        [Newtonsoft.Json.JsonProperty("OpState")]
         public string OpState{ get; set; }
 
         /// <summary>
         /// 经营期限自(格式YYYY-MM-DD)
         /// </summary>
-        [JsonProperty("OpFromDate")]
+        [Newtonsoft.Json.JsonProperty("OpFromDate")]
         public string OpFromDate{ get; set; }
 
         /// <summary>
         /// 经营期限至
         /// </summary>
-        [JsonProperty("OpToDate")]
+        [Newtonsoft.Json.JsonProperty("OpToDate")]
         public string OpToDate{ get; set; }
 
         /// <summary>
         /// 成立日期(格式YYYY-MM-DD)
         /// </summary>
-        [JsonProperty("EstabDate")]
+        [Newtonsoft.Json.JsonProperty("EstabDate")]
         public string EstabDate{ get; set; }
 
         /// <summary>
         /// 核准日期(格式YYYY-MM-DD)
         /// </summary>
-        [JsonProperty("ApprDate")]
+        [Newtonsoft.Json.JsonProperty("ApprDate")]
         public string ApprDate{ get; set; }
 
         /// <summary>
         /// 吊销日期(格式YYYY-MM-DD)
         /// </summary>
-        [JsonProperty("RevoDate")]
+        [Newtonsoft.Json.JsonProperty("RevoDate")]
         public string RevoDate{ get; set; }
 
         /// <summary>
         /// 注销日期(格式YYYY-MM-DD)
         /// </summary>
-        [JsonProperty("CancelDate")]
+        [Newtonsoft.Json.JsonProperty("CancelDate")]
         public string CancelDate{ get; set; }
 
         /// <summary>
         /// 登记机关
         /// </summary>
-        [JsonProperty("RegOrg")]
+        [Newtonsoft.Json.JsonProperty("RegOrg")]
         public string RegOrg{ get; set; }
 
         /// <summary>
         /// 企业类型编码
         /// </summary>
-        [JsonProperty("EntTypeCode")]
+        [Newtonsoft.Json.JsonProperty("EntTypeCode")]
         public string EntTypeCode{ get; set; }
 
         /// <summary>
         /// 企业类型
         /// </summary>
-        [JsonProperty("EntType")]
+        [Newtonsoft.Json.JsonProperty("EntType")]
         public string EntType{ get; set; }
 
         /// <summary>
         /// 经营业务范围
         /// </summary>
-        [JsonProperty("BizScope")]
+        [Newtonsoft.Json.JsonProperty("BizScope")]
         public string BizScope{ get; set; }
 
         /// <summary>
         /// 许可经营项目
         /// </summary>
-        [JsonProperty("LicenseBizItem")]
+        [Newtonsoft.Json.JsonProperty("LicenseBizItem")]
         public string LicenseBizItem{ get; set; }
 
         /// <summary>
         /// 注册地址行政编号
         /// </summary>
-        [JsonProperty("RegAreaCode")]
+        [Newtonsoft.Json.JsonProperty("RegAreaCode")]
         public string RegAreaCode{ get; set; }
 
         /// <summary>
         /// 注册地址
         /// </summary>
-        [JsonProperty("RegAddress")]
+        [Newtonsoft.Json.JsonProperty("RegAddress")]
         public string RegAddress{ get; set; }
 
         /// <summary>
         /// 注册资本币种
         /// </summary>
-        [JsonProperty("RegCapitalCurtype")]
+        [Newtonsoft.Json.JsonProperty("RegCapitalCurtype")]
         public string RegCapitalCurtype{ get; set; }
 
         /// <summary>
         /// 注册资本（万元）
         /// </summary>
-        [JsonProperty("RegCapital")]
+        [Newtonsoft.Json.JsonProperty("RegCapital")]
         public string RegCapital{ get; set; }
 
         /// <summary>
         /// 实收资本（万元）
         /// </summary>
-        [JsonProperty("PaidCapital")]
+        [Newtonsoft.Json.JsonProperty("PaidCapital")]
         public string PaidCapital{ get; set; }
 
         /// <summary>
         /// 原注册号
         /// </summary>
-        [JsonProperty("OriRegNo")]
+        [Newtonsoft.Json.JsonProperty("OriRegNo")]
         public string OriRegNo{ get; set; }
 
         /// <summary>
         /// 企业英文名称
         /// </summary>
-        [JsonProperty("EntNameEng")]
+        [Newtonsoft.Json.JsonProperty("EntNameEng")]
         public string EntNameEng{ get; set; }
 
         /// <summary>
         /// 曾用名
         /// </summary>
-        [JsonProperty("OriEntName")]
+        [Newtonsoft.Json.JsonProperty("OriEntName")]
         public string OriEntName{ get; set; }
 
         /// <summary>
@@ -184,13 +182,13 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 撤销 = 5
         /// 其他 = 99
         /// </summary>
-        [JsonProperty("OpStateCode")]
+        [Newtonsoft.Json.JsonProperty("OpStateCode")]
         public long? OpStateCode{ get; set; }
 
         /// <summary>
         /// 查询日期(格式YYYY-MM-DD)
         /// </summary>
-        [JsonProperty("SearchDate")]
+        [Newtonsoft.Json.JsonProperty("SearchDate")]
         public string SearchDate{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceScalingDownRequest : AbstractModel
+    public class InstanceScalingDownRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ckafka集群实例Id,可通过[DescribeInstances](https://cloud.tencent.com/document/product/597/40835)接口获取
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 缩容模式  1:稳定变配 
         /// 2.高速变配
         /// </summary>
-        [JsonProperty("UpgradeStrategy")]
+        [Newtonsoft.Json.JsonProperty("UpgradeStrategy")]
         public long? UpgradeStrategy{ get; set; }
 
         /// <summary>
@@ -42,21 +40,21 @@ namespace TencentCloud.Ckafka.V20190819.Models
         /// 可以通过以下链接查看规格限制：https://cloud.tencent.com/document/product/597/122562
         /// 
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 峰值带宽 单位 MB/s
         /// 可以通过以下链接查看规格限制及对应步长: https://cloud.tencent.com/document/product/597/11745
         /// </summary>
-        [JsonProperty("BandWidth")]
+        [Newtonsoft.Json.JsonProperty("BandWidth")]
         public long? BandWidth{ get; set; }
 
         /// <summary>
         /// 分区上限 最大值: 40000, 步长: 100
         /// 可以通过以下链接查看规格限制: https://cloud.tencent.com/document/product/597/122563
         /// </summary>
-        [JsonProperty("Partition")]
+        [Newtonsoft.Json.JsonProperty("Partition")]
         public long? Partition{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAndDDLSupport : AbstractModel
+    public class CreateAndDDLSupport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否支持select
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportSelect")]
+        [Newtonsoft.Json.JsonProperty("SupportSelect")]
         public bool? SupportSelect{ get; set; }
 
         /// <summary>
         /// 是否支持ddl
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportDdl")]
+        [Newtonsoft.Json.JsonProperty("SupportDdl")]
         public bool? SupportDdl{ get; set; }
 
 

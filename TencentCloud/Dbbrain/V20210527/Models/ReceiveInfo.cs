@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReceiveInfo : AbstractModel
+    public class ReceiveInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接收组
         /// </summary>
-        [JsonProperty("ReceiveGroup")]
+        [Newtonsoft.Json.JsonProperty("ReceiveGroup")]
         public long?[] ReceiveGroup{ get; set; }
 
         /// <summary>
         /// 最后接收时间，格式: "HH:mm:ss"
         /// </summary>
-        [JsonProperty("EndReceiveTime")]
+        [Newtonsoft.Json.JsonProperty("EndReceiveTime")]
         public string EndReceiveTime{ get; set; }
 
         /// <summary>
         /// 接收名
         /// </summary>
-        [JsonProperty("ReceiveName")]
+        [Newtonsoft.Json.JsonProperty("ReceiveName")]
         public string ReceiveName{ get; set; }
 
         /// <summary>
         /// 推送渠道
         /// </summary>
-        [JsonProperty("SendChannel")]
+        [Newtonsoft.Json.JsonProperty("SendChannel")]
         public long?[] SendChannel{ get; set; }
 
         /// <summary>
         /// 开始时间，格式: "HH:mm:ss"
         /// </summary>
-        [JsonProperty("StartReceiveTime")]
+        [Newtonsoft.Json.JsonProperty("StartReceiveTime")]
         public string StartReceiveTime{ get; set; }
 
         /// <summary>
         /// 接收用户列表
         /// </summary>
-        [JsonProperty("ReceiveUin")]
+        [Newtonsoft.Json.JsonProperty("ReceiveUin")]
         public ReceiveUin[] ReceiveUin{ get; set; }
 
 

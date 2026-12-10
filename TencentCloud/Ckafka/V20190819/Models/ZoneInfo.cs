@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneInfo : AbstractModel
+    public class ZoneInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可用区</p>
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// <p>是否内部APP</p><p>枚举值：</p><ul><li>0： 外部</li><li>1： 内部</li></ul><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("IsInternalApp")]
+        [Newtonsoft.Json.JsonProperty("IsInternalApp")]
         public long? IsInternalApp{ get; set; }
 
         /// <summary>
         /// <p>应用标识</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>可用区是否售罄标识，true表示已售罄，false表示未售罄。</p>
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public bool? Flag{ get; set; }
 
         /// <summary>
         /// <p>可用区名称</p>
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// <p>可用区状态</p><p>枚举值：</p><ul><li>3： 开启</li><li>4： 关闭</li></ul><p>可用区状态以SoldOut为准</p>
         /// </summary>
-        [JsonProperty("ZoneStatus")]
+        [Newtonsoft.Json.JsonProperty("ZoneStatus")]
         public long? ZoneStatus{ get; set; }
 
         /// <summary>
         /// <p>额外标识</p>
         /// </summary>
-        [JsonProperty("Exflag")]
+        [Newtonsoft.Json.JsonProperty("Exflag")]
         [System.Obsolete]
         public string Exflag{ get; set; }
 
         /// <summary>
         /// <p>true为售罄，false为未售罄</p>
         /// </summary>
-        [JsonProperty("SoldOut")]
+        [Newtonsoft.Json.JsonProperty("SoldOut")]
         public string SoldOut{ get; set; }
 
         /// <summary>
         /// <p>标准版售罄信息</p>
         /// </summary>
-        [JsonProperty("SalesInfo")]
+        [Newtonsoft.Json.JsonProperty("SalesInfo")]
         public SaleInfo[] SalesInfo{ get; set; }
 
         /// <summary>
         /// <p>额外标识</p>
         /// </summary>
-        [JsonProperty("ExtraFlag")]
+        [Newtonsoft.Json.JsonProperty("ExtraFlag")]
         public string ExtraFlag{ get; set; }
 
 

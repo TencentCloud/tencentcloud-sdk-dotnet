@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticStorageInfo : AbstractModel
+    public class StaticStorageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 静态CDN域名
         /// </summary>
-        [JsonProperty("StaticDomain")]
+        [Newtonsoft.Json.JsonProperty("StaticDomain")]
         public string StaticDomain{ get; set; }
 
         /// <summary>
         /// 静态CDN默认文件夹，当前为根目录
         /// </summary>
-        [JsonProperty("DefaultDirName")]
+        [Newtonsoft.Json.JsonProperty("DefaultDirName")]
         public string DefaultDirName{ get; set; }
 
         /// <summary>
         /// 资源状态(process/online/offline/init)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// cos所属区域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// bucket信息
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGatewayCurrentOriginACL : AbstractModel
+    public class MultiPathGatewayCurrentOriginACL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回源 IP 网段详情。
         /// </summary>
-        [JsonProperty("EntireAddresses")]
+        [Newtonsoft.Json.JsonProperty("EntireAddresses")]
         public Addresses EntireAddresses{ get; set; }
 
         /// <summary>
         /// 版本号。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>false：未完成更新至最新回源 IP 的确认；</li>
         /// 注意：本参数返回 false 时，请及时确认您的源站防火墙配置是否已更新至最新的回源 IP 网段，以避免出现回源失败。
         /// </summary>
-        [JsonProperty("IsPlaned")]
+        [Newtonsoft.Json.JsonProperty("IsPlaned")]
         public string IsPlaned{ get; set; }
 
 

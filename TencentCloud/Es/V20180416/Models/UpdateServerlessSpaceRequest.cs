@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateServerlessSpaceRequest : AbstractModel
+    public class UpdateServerlessSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Serveless索引空间ID
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// Serveless索引空间名
         /// </summary>
-        [JsonProperty("SpaceName")]
+        [Newtonsoft.Json.JsonProperty("SpaceName")]
         public string SpaceName{ get; set; }
 
         /// <summary>
         /// kibana内网开关
         /// </summary>
-        [JsonProperty("KibanaPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaPrivateAccess")]
         public string KibanaPrivateAccess{ get; set; }
 
         /// <summary>
         /// kibana公网开关
         /// </summary>
-        [JsonProperty("KibanaPublicAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaPublicAccess")]
         public string KibanaPublicAccess{ get; set; }
 
         /// <summary>
         /// kibana公网白名单
         /// </summary>
-        [JsonProperty("KibanaPublicAcl")]
+        [Newtonsoft.Json.JsonProperty("KibanaPublicAcl")]
         public EsAcl KibanaPublicAcl{ get; set; }
 
 

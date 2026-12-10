@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWarningListRequest : AbstractModel
+    public class DescribeWarningListRequest : TencentCloud.Common.AbstractModel
     {
         
 

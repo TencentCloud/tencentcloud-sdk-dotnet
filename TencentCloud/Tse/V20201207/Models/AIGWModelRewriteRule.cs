@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWModelRewriteRule : AbstractModel
+    public class AIGWModelRewriteRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>原始模型</p>
         /// </summary>
-        [JsonProperty("SourceModel")]
+        [Newtonsoft.Json.JsonProperty("SourceModel")]
         public string SourceModel{ get; set; }
 
         /// <summary>
         /// <p>目标模型</p>
         /// </summary>
-        [JsonProperty("TargetModel")]
+        [Newtonsoft.Json.JsonProperty("TargetModel")]
         public string TargetModel{ get; set; }
 
 

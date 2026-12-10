@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEncodingPresetVideoSetting : AbstractModel
+    public class VideoEncodingPresetVideoSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频流的编码格式，可选值：
         /// <li>H264：H.264 编码。</li>
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
@@ -42,14 +40,14 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li>短边尺寸为 720，则导出视频的分辨率为 720 * 1280。</li>
         /// 默认值：1080。
         /// </summary>
-        [JsonProperty("ShortEdge")]
+        [Newtonsoft.Json.JsonProperty("ShortEdge")]
         public ulong? ShortEdge{ get; set; }
 
         /// <summary>
         /// 指定码率，单位 bps。当该参数为'0'时则不强制限定码率。
         /// 默认值：0。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public ulong? Bitrate{ get; set; }
 
 

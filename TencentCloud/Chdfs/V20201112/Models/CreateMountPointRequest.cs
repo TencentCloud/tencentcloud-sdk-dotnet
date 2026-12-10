@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMountPointRequest : AbstractModel
+    public class CreateMountPointRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 挂载点名称
         /// </summary>
-        [JsonProperty("MountPointName")]
+        [Newtonsoft.Json.JsonProperty("MountPointName")]
         public string MountPointName{ get; set; }
 
         /// <summary>
         /// 文件系统ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 挂载点状态（1：打开；2：关闭）
         /// </summary>
-        [JsonProperty("MountPointStatus")]
+        [Newtonsoft.Json.JsonProperty("MountPointStatus")]
         public ulong? MountPointStatus{ get; set; }
 
 

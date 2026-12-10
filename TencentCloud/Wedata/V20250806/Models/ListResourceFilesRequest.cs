@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListResourceFilesRequest : AbstractModel
+    public class ListResourceFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 数据页数，大于等于1。默认1
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public ulong? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页显示的数据条数，最小为10条，最大为200 条。默认10
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 资源文件名称(模糊搜索关键词)
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 资源文件所属文件夹路径(如/a/b/c，查询c文件夹下的资源文件)
         /// </summary>
-        [JsonProperty("ParentFolderPath")]
+        [Newtonsoft.Json.JsonProperty("ParentFolderPath")]
         public string ParentFolderPath{ get; set; }
 
         /// <summary>
         /// 创建人ID, 可通过DescribeCurrentUserInfo接口获取
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// 更新时间范围,开始时间, 格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ModifyTimeStart")]
+        [Newtonsoft.Json.JsonProperty("ModifyTimeStart")]
         public string ModifyTimeStart{ get; set; }
 
         /// <summary>
         /// 更新时间范围,结束时间, 格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ModifyTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("ModifyTimeEnd")]
         public string ModifyTimeEnd{ get; set; }
 
         /// <summary>
         /// 创建时间范围,开始时间, 格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTimeStart")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeStart")]
         public string CreateTimeStart{ get; set; }
 
         /// <summary>
         /// 创建时间范围,结束时间, 格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("CreateTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreateTimeEnd")]
         public string CreateTimeEnd{ get; set; }
 
 

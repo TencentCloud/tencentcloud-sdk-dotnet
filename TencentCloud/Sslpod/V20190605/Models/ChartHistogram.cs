@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChartHistogram : AbstractModel
+    public class ChartHistogram : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 项目值
         /// </summary>
-        [JsonProperty("Children")]
+        [Newtonsoft.Json.JsonProperty("Children")]
         public ChartNameValue[] Children{ get; set; }
 
 

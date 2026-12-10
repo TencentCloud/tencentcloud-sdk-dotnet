@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceNetworkAddressRequest : AbstractModel
+    public class ModifyDBInstanceNetworkAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定需修改网络的实例 ID。例如：cmgo-p8vn****。请登录 <a href="https://console.cloud.tencent.com/mongodb">MongoDB 控制台</a>在实例列表复制实例 ID。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>原 IP 地址保留时长。</p><ul><li>单位为分钟，0表示立即回收原 IP 地址。</li><li>原 IP 将在约定时间后释放，在释放前原 IP和新 IP均可访问。</li></ul>
         /// </summary>
-        [JsonProperty("OldIpExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("OldIpExpiredTime")]
         public ulong? OldIpExpiredTime{ get; set; }
 
         /// <summary>
         /// <p>切换后的私有网络 ID，若实例当前为基础网络，该字段无需配置。请通过接口 <a href="https://cloud.tencent.com/document/product/240/38568">DescribeDBInstances</a> 获取私有网络 ID。</p>
         /// </summary>
-        [JsonProperty("NewUniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("NewUniqVpcId")]
         public string NewUniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>切换后私有网络的子网 ID。若实例当前为基础网络，该字段无需配置。请通过接口 <a href="https://cloud.tencent.com/document/product/240/38568">DescribeDBInstances</a> 获取私有网络的子网 ID。</p>
         /// </summary>
-        [JsonProperty("NewUniqSubnetId")]
+        [Newtonsoft.Json.JsonProperty("NewUniqSubnetId")]
         public string NewUniqSubnetId{ get; set; }
 
         /// <summary>
         /// <p>IP 地址信息，包含新 IP 地址与 原 IP 地址。</p>
         /// </summary>
-        [JsonProperty("NetworkAddresses")]
+        [Newtonsoft.Json.JsonProperty("NetworkAddresses")]
         public ModifyNetworkAddress[] NetworkAddresses{ get; set; }
 
 

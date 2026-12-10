@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoraDeviceResponse : AbstractModel
+    public class CreateLoraDeviceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// LoRa应用UUID
         /// </summary>
-        [JsonProperty("AppEui")]
+        [Newtonsoft.Json.JsonProperty("AppEui")]
         public string AppEui{ get; set; }
 
         /// <summary>
         /// LoRa设备UUID
         /// </summary>
-        [JsonProperty("DeviceEui")]
+        [Newtonsoft.Json.JsonProperty("DeviceEui")]
         public string DeviceEui{ get; set; }
 
         /// <summary>
         /// 设备类型,目前支持A、B、C三种
         /// </summary>
-        [JsonProperty("ClassType")]
+        [Newtonsoft.Json.JsonProperty("ClassType")]
         public string ClassType{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

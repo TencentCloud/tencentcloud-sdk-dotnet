@@ -17,79 +17,77 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataServicePublishedApiListResp : AbstractModel
+    public class DescribeDataServicePublishedApiListResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 服务Api名称
         /// </summary>
-        [JsonProperty("ApiName")]
+        [Newtonsoft.Json.JsonProperty("ApiName")]
         public string ApiName{ get; set; }
 
         /// <summary>
         /// 所属目录名称
         /// </summary>
-        [JsonProperty("ApiFolderName")]
+        [Newtonsoft.Json.JsonProperty("ApiFolderName")]
         public string ApiFolderName{ get; set; }
 
         /// <summary>
         /// 服务Api标签名称集合
         /// </summary>
-        [JsonProperty("ApiTagNames")]
+        [Newtonsoft.Json.JsonProperty("ApiTagNames")]
         public string ApiTagNames{ get; set; }
 
         /// <summary>
         /// 服务负责人
         /// </summary>
-        [JsonProperty("OwnerName")]
+        [Newtonsoft.Json.JsonProperty("OwnerName")]
         public string OwnerName{ get; set; }
 
         /// <summary>
         /// 服务创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// Api的id
         /// </summary>
-        [JsonProperty("ApiId")]
+        [Newtonsoft.Json.JsonProperty("ApiId")]
         public string ApiId{ get; set; }
 
         /// <summary>
         /// 服务Api认证方式 0:免认证 1:应用认证
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
         /// <summary>
         /// 服务Api状态 0:创建 1:已上线 2:已删除 3:已下线
         /// </summary>
-        [JsonProperty("ApiStatus")]
+        [Newtonsoft.Json.JsonProperty("ApiStatus")]
         public long? ApiStatus{ get; set; }
 
         /// <summary>
         /// 配置方式 0:向导、1、脚本、2、注册Api
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigType")]
+        [Newtonsoft.Json.JsonProperty("ConfigType")]
         public ulong? ConfigType{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
 

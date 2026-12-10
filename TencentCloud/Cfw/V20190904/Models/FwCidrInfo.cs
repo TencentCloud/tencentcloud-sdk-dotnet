@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FwCidrInfo : AbstractModel
+    public class FwCidrInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防火墙使用的网段类型，值VpcSelf/Assis/Custom分别代表自有网段优先/扩展网段优先/自定义
         /// </summary>
-        [JsonProperty("FwCidrType")]
+        [Newtonsoft.Json.JsonProperty("FwCidrType")]
         public string FwCidrType{ get; set; }
 
         /// <summary>
         /// 为每个vpc指定防火墙的网段
         /// </summary>
-        [JsonProperty("FwCidrLst")]
+        [Newtonsoft.Json.JsonProperty("FwCidrLst")]
         public FwVpcCidr[] FwCidrLst{ get; set; }
 
         /// <summary>
         /// 其他防火墙占用网段，一般是防火墙需要独占vpc时指定的网段
         /// </summary>
-        [JsonProperty("ComFwCidr")]
+        [Newtonsoft.Json.JsonProperty("ComFwCidr")]
         public string ComFwCidr{ get; set; }
 
 

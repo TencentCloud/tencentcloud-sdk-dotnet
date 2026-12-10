@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PkgInfo : AbstractModel
+    public class PkgInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 程序包ID
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// 程序包名
         /// </summary>
-        [JsonProperty("PkgName")]
+        [Newtonsoft.Json.JsonProperty("PkgName")]
         public string PkgName{ get; set; }
 
         /// <summary>
         /// 程序包类型
         /// </summary>
-        [JsonProperty("PkgType")]
+        [Newtonsoft.Json.JsonProperty("PkgType")]
         public string PkgType{ get; set; }
 
         /// <summary>
         /// 程序包版本
         /// </summary>
-        [JsonProperty("PkgVersion")]
+        [Newtonsoft.Json.JsonProperty("PkgVersion")]
         public string PkgVersion{ get; set; }
 
         /// <summary>
         /// 程序包描述
         /// </summary>
-        [JsonProperty("PkgDesc")]
+        [Newtonsoft.Json.JsonProperty("PkgDesc")]
         public string PkgDesc{ get; set; }
 
         /// <summary>
         /// 上传时间
         /// </summary>
-        [JsonProperty("UploadTime")]
+        [Newtonsoft.Json.JsonProperty("UploadTime")]
         public string UploadTime{ get; set; }
 
         /// <summary>
         /// 程序包MD5
         /// </summary>
-        [JsonProperty("Md5")]
+        [Newtonsoft.Json.JsonProperty("Md5")]
         public string Md5{ get; set; }
 
         /// <summary>
         /// 程序包状态
         /// </summary>
-        [JsonProperty("PkgPubStatus")]
+        [Newtonsoft.Json.JsonProperty("PkgPubStatus")]
         public long? PkgPubStatus{ get; set; }
 
         /// <summary>
         /// 程序包关联关系
         /// </summary>
-        [JsonProperty("PkgBindInfo")]
+        [Newtonsoft.Json.JsonProperty("PkgBindInfo")]
         public PkgBind[] PkgBindInfo{ get; set; }
 
 

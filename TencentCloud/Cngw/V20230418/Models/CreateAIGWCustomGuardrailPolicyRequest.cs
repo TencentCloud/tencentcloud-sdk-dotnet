@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAIGWCustomGuardrailPolicyRequest : AbstractModel
+    public class CreateAIGWCustomGuardrailPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例 ID</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>策略名称，同一网关内唯一，长度 1～64</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>审核服务配置</p>
         /// </summary>
-        [JsonProperty("ServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("ServiceConfig")]
         public CustomGuardrailServiceConfigInput ServiceConfig{ get; set; }
 
         /// <summary>
         /// <p>审核响应判定配置</p>
         /// </summary>
-        [JsonProperty("DecisionConfig")]
+        [Newtonsoft.Json.JsonProperty("DecisionConfig")]
         public CustomGuardrailDecisionConfigInput DecisionConfig{ get; set; }
 
         /// <summary>
         /// <p>资源绑定范围，global 或 resource。修改时传入的是新的完整范围，不是增量追加。</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public CustomGuardrailScopeInput Scope{ get; set; }
 
         /// <summary>
         /// <p>必填，必须显式选择鉴权类型；无鉴权填写 {"AuthType":"none"}。</p>
         /// </summary>
-        [JsonProperty("AuthConfig")]
+        [Newtonsoft.Json.JsonProperty("AuthConfig")]
         public CustomGuardrailAuthConfigInput AuthConfig{ get; set; }
 
         /// <summary>
         /// <p>必填，Direction、HandleAction、TimeoutMs、FailureMode 四项均须显式填写。</p>
         /// </summary>
-        [JsonProperty("BehaviorConfig")]
+        [Newtonsoft.Json.JsonProperty("BehaviorConfig")]
         public CustomGuardrailBehaviorConfigInput BehaviorConfig{ get; set; }
 
         /// <summary>
         /// <p>策略描述，最长 200</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>是否启用策略，默认 true</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>过滤与采样配置</p>
         /// </summary>
-        [JsonProperty("FilterConfig")]
+        [Newtonsoft.Json.JsonProperty("FilterConfig")]
         public CustomGuardrailFilterConfigInput FilterConfig{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextFormulaInfo : AbstractModel
+    public class TextFormulaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别出的文本行内容
         /// </summary>
-        [JsonProperty("DetectedText")]
+        [Newtonsoft.Json.JsonProperty("DetectedText")]
         public string DetectedText{ get; set; }
 
         /// <summary>
         /// 识别出的文本行内容坐标
         /// </summary>
-        [JsonProperty("Coord")]
+        [Newtonsoft.Json.JsonProperty("Coord")]
         public Polygon Coord{ get; set; }
 
 

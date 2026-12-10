@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmListRequest : AbstractModel
+    public class DescribeAlarmListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 告警开始时间，必填,时间戳秒
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public long? BeginTime{ get; set; }
 
         /// <summary>
         /// 告警结束时间，必填，时间戳秒
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 分页查询，第几页
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页条数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 工作空间id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 告警状态
         /// </summary>
-        [JsonProperty("Statuses")]
+        [Newtonsoft.Json.JsonProperty("Statuses")]
         public string[] Statuses{ get; set; }
 
         /// <summary>
         /// 告警类型
         /// </summary>
-        [JsonProperty("AlarmTypeSet")]
+        [Newtonsoft.Json.JsonProperty("AlarmTypeSet")]
         public AlarmTypeInfo[] AlarmTypeSet{ get; set; }
 
         /// <summary>
         /// 告警级别id
         /// </summary>
-        [JsonProperty("LevelSet")]
+        [Newtonsoft.Json.JsonProperty("LevelSet")]
         public long?[] LevelSet{ get; set; }
 
         /// <summary>
         /// 告警id
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public string[] IdSet{ get; set; }
 
         /// <summary>
         /// 应用id
         /// </summary>
-        [JsonProperty("AppIdSet")]
+        [Newtonsoft.Json.JsonProperty("AppIdSet")]
         public long?[] AppIdSet{ get; set; }
 
         /// <summary>
         /// 设备id
         /// </summary>
-        [JsonProperty("WIDSet")]
+        [Newtonsoft.Json.JsonProperty("WIDSet")]
         public string[] WIDSet{ get; set; }
 
         /// <summary>
         /// 空间层级
         /// </summary>
-        [JsonProperty("SpaceCodeSet")]
+        [Newtonsoft.Json.JsonProperty("SpaceCodeSet")]
         public string[] SpaceCodeSet{ get; set; }
 
         /// <summary>
         /// 应用扩展字段1
         /// </summary>
-        [JsonProperty("ExtendOne")]
+        [Newtonsoft.Json.JsonProperty("ExtendOne")]
         public string[] ExtendOne{ get; set; }
 
         /// <summary>
         /// 应用扩展字段2
         /// </summary>
-        [JsonProperty("ExtendTwo")]
+        [Newtonsoft.Json.JsonProperty("ExtendTwo")]
         public string[] ExtendTwo{ get; set; }
 
         /// <summary>
         /// 当前告警处理人，填孪生中台的用户id
         /// </summary>
-        [JsonProperty("ProcessorSet")]
+        [Newtonsoft.Json.JsonProperty("ProcessorSet")]
         public string[] ProcessorSet{ get; set; }
 
         /// <summary>
         /// 分组id
         /// </summary>
-        [JsonProperty("GroupIdSet")]
+        [Newtonsoft.Json.JsonProperty("GroupIdSet")]
         public long?[] GroupIdSet{ get; set; }
 
 

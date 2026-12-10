@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetTablesRsp : AbstractModel
+    public class GetTablesRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表信息列表。注意：仅返回当前workspace有权限的catalog下的表，无权限的表会被静默跳过
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public TableInfo[] Items{ get; set; }
 
 

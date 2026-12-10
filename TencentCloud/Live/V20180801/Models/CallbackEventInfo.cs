@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallbackEventInfo : AbstractModel
+    public class CallbackEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）yyyy-MM-dd HH:mm:ss：使用此格式时，默认代表北京时间。
         /// 接口返回的时间格式和查询请求传入的时间格式一致。
         /// </summary>
-        [JsonProperty("EventTime")]
+        [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }
 
         /// <summary>
         /// 事件类型。
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public ulong? EventType{ get; set; }
 
         /// <summary>
         /// 回调请求。
         /// </summary>
-        [JsonProperty("Request")]
+        [Newtonsoft.Json.JsonProperty("Request")]
         public string Request{ get; set; }
 
         /// <summary>
         /// 回调响应。
         /// </summary>
-        [JsonProperty("Response")]
+        [Newtonsoft.Json.JsonProperty("Response")]
         public string Response{ get; set; }
 
         /// <summary>
@@ -59,19 +57,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）yyyy-MM-dd HH:mm:ss：使用此格式时，默认代表北京时间。
         /// 接口返回的时间格式和查询请求传入的时间格式一致。
         /// </summary>
-        [JsonProperty("ResponseTime")]
+        [Newtonsoft.Json.JsonProperty("ResponseTime")]
         public string ResponseTime{ get; set; }
 
         /// <summary>
         /// 回调结果。
         /// </summary>
-        [JsonProperty("ResultCode")]
+        [Newtonsoft.Json.JsonProperty("ResultCode")]
         public ulong? ResultCode{ get; set; }
 
         /// <summary>
         /// 流名称。
         /// </summary>
-        [JsonProperty("StreamId")]
+        [Newtonsoft.Json.JsonProperty("StreamId")]
         public string StreamId{ get; set; }
 
 

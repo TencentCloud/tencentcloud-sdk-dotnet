@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEventConfigResponse : AbstractModel
+    public class DescribeEventConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接收事件通知的方式。"PUSH" 为 [普通回调](https://cloud.tencent.com/document/product/266/33779#.E6.99.AE.E9.80.9A.E5.9B.9E.E8.B0.83)，"PULL" 为 [可靠回调](https://cloud.tencent.com/document/product/266/33779#.E5.8F.AF.E9.9D.A0.E5.9B.9E.E8.B0.83)。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 采用 [普通回调](https://cloud.tencent.com/document/product/266/33779#.E6.99.AE.E9.80.9A.E5.9B.9E.E8.B0.83) 模式时，用于接收 V3 版本事件通知的地址。
         /// </summary>
-        [JsonProperty("NotificationUrl")]
+        [Newtonsoft.Json.JsonProperty("NotificationUrl")]
         public string NotificationUrl{ get; set; }
 
         /// <summary>
         /// 是否接收 [视频上传完成](https://cloud.tencent.com/document/product/266/7830) 事件通知，"OFF" 为忽略该事件通知，"ON" 为接收事件通知。
         /// </summary>
-        [JsonProperty("UploadMediaCompleteEventSwitch")]
+        [Newtonsoft.Json.JsonProperty("UploadMediaCompleteEventSwitch")]
         public string UploadMediaCompleteEventSwitch{ get; set; }
 
         /// <summary>
         /// 是否接收 [视频删除完成](https://cloud.tencent.com/document/product/266/13434) 事件通知，"OFF" 为忽略该事件通知，"ON" 为接收事件通知。
         /// </summary>
-        [JsonProperty("DeleteMediaCompleteEventSwitch")]
+        [Newtonsoft.Json.JsonProperty("DeleteMediaCompleteEventSwitch")]
         public string DeleteMediaCompleteEventSwitch{ get; set; }
 
         /// <summary>
         /// 是否接收剪辑固化完成事件通知，"OFF" 为忽略该事件通知，"ON" 为接收事件通知。
         /// </summary>
-        [JsonProperty("PersistenceCompleteEventSwitch")]
+        [Newtonsoft.Json.JsonProperty("PersistenceCompleteEventSwitch")]
         public string PersistenceCompleteEventSwitch{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

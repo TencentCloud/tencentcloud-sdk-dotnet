@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductTemplate : AbstractModel
+    public class ProductTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实体ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 分类字段
         /// </summary>
-        [JsonProperty("CategoryKey")]
+        [Newtonsoft.Json.JsonProperty("CategoryKey")]
         public string CategoryKey{ get; set; }
 
         /// <summary>
         /// 分类名称
         /// </summary>
-        [JsonProperty("CategoryName")]
+        [Newtonsoft.Json.JsonProperty("CategoryName")]
         public string CategoryName{ get; set; }
 
         /// <summary>
         /// 上层实体ID
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public long? ParentId{ get; set; }
 
         /// <summary>
         /// 物模型
         /// </summary>
-        [JsonProperty("ModelTemplate")]
+        [Newtonsoft.Json.JsonProperty("ModelTemplate")]
         public string ModelTemplate{ get; set; }
 
         /// <summary>
         /// 排列顺序
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ListOrder")]
+        [Newtonsoft.Json.JsonProperty("ListOrder")]
         public long? ListOrder{ get; set; }
 
         /// <summary>
         /// 分类图标地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IconUrl")]
+        [Newtonsoft.Json.JsonProperty("IconUrl")]
         public string IconUrl{ get; set; }
 
         /// <summary>
         /// 九宫格图片地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IconUrlGrid")]
+        [Newtonsoft.Json.JsonProperty("IconUrlGrid")]
         public string IconUrlGrid{ get; set; }
 
 

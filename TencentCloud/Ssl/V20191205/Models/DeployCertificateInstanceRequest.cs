@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployCertificateInstanceRequest : AbstractModel
+    public class DeployCertificateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待部署的证书ID
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// - mqtt: InstanceId|CertId, 例：["mqtt-rdnwp7kb|gehs6jsx"]
         /// - gaap: InstanceId|ListenerId 例：["ga-a3e4z3ae|lsr-a73amjob"]
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// - mqtt
         /// <dx-alert infotype="explain" title="">当云资源类型传入clb、waf、apigateway、cos、lighthouse、tke、tse、tcb、mqtt 时，公共参数Region必传。</dx-alert>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
@@ -79,13 +77,13 @@ namespace TencentCloud.Ssl.V20191205.Models
         /// 1： 域名https已开启。
         /// 0： 域名https已关闭。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 是否查询缓存，1：是； 0：否， 默认为查询缓存，默认缓存半小时
         /// </summary>
-        [JsonProperty("IsCache")]
+        [Newtonsoft.Json.JsonProperty("IsCache")]
         public ulong? IsCache{ get; set; }
 
 

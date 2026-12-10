@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Npp.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetVirtualNumResponse : AbstractModel
+    public class GetVirtualNumResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 错误码
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 绑定 ID，该 ID 全局唯一
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BindId")]
+        [Newtonsoft.Json.JsonProperty("BindId")]
         public string BindId{ get; set; }
 
         /// <summary>
         /// 中间号还剩引用计数，如果计数为 0 会解绑
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RefNum")]
+        [Newtonsoft.Json.JsonProperty("RefNum")]
         public string RefNum{ get; set; }
 
         /// <summary>
         /// 中间号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VirtualNum")]
+        [Newtonsoft.Json.JsonProperty("VirtualNum")]
         public string VirtualNum{ get; set; }
 
         /// <summary>
         /// 错误原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

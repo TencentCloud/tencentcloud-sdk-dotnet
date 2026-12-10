@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HTTPSListener : AbstractModel
+    public class HTTPSListener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 监听器名称
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 监听器端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 监听器协议， HTTP表示HTTP，HTTPS表示HTTPS，此结构取值HTTPS
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -56,38 +54,38 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 3表示源站调整中；
         /// 4表示配置变更中。
         /// </summary>
-        [JsonProperty("ListenerStatus")]
+        [Newtonsoft.Json.JsonProperty("ListenerStatus")]
         public ulong? ListenerStatus{ get; set; }
 
         /// <summary>
         /// 监听器服务器SSL证书ID
         /// </summary>
-        [JsonProperty("CertificateId")]
+        [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }
 
         /// <summary>
         /// 监听器后端转发源站协议
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public string ForwardProtocol{ get; set; }
 
         /// <summary>
         /// 监听器创建时间，Unix时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 服务器SSL证书的别名
         /// </summary>
-        [JsonProperty("CertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("CertificateAlias")]
         public string CertificateAlias{ get; set; }
 
         /// <summary>
         /// 监听器客户端CA证书ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientCertificateId")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateId")]
         public string ClientCertificateId{ get; set; }
 
         /// <summary>
@@ -95,20 +93,20 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0表示单向认证；
         /// 1表示双向认证。
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public long? AuthType{ get; set; }
 
         /// <summary>
         /// 客户端CA证书别名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClientCertificateAlias")]
+        [Newtonsoft.Json.JsonProperty("ClientCertificateAlias")]
         public string ClientCertificateAlias{ get; set; }
 
         /// <summary>
         /// 多客户端CA证书别名信息
         /// </summary>
-        [JsonProperty("PolyClientCertificateAliasInfo")]
+        [Newtonsoft.Json.JsonProperty("PolyClientCertificateAliasInfo")]
         public CertificateAliasInfo[] PolyClientCertificateAliasInfo{ get; set; }
 
         /// <summary>
@@ -117,32 +115,32 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 1，持Http3接入。
         /// 注意：如果支持了Http3的功能，那么该监听器会占用对应的UDP接入端口，不可再创建相同端口的UDP监听器。
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
         /// <summary>
         /// 监听器的通道ID，如果监听器属于通道组，则为null
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 监听器的通道组ID，如果监听器属于通道，则为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 支持的TLS版本
         /// </summary>
-        [JsonProperty("TLSSupportVersion")]
+        [Newtonsoft.Json.JsonProperty("TLSSupportVersion")]
         public string[] TLSSupportVersion{ get; set; }
 
         /// <summary>
         /// 支持的TLS密码套件
         /// </summary>
-        [JsonProperty("TLSCiphers")]
+        [Newtonsoft.Json.JsonProperty("TLSCiphers")]
         public string TLSCiphers{ get; set; }
 
 

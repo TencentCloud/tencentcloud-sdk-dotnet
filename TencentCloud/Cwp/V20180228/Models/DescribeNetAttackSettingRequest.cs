@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNetAttackSettingRequest : AbstractModel
+    public class DescribeNetAttackSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品类型 0-主机安全 1-安全中心</p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public ulong? ProductType{ get; set; }
 
 

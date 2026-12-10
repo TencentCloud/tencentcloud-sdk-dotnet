@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyBizLicenseEnterprise3Request : AbstractModel
+    public class VerifyBizLicenseEnterprise3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>统一社会信用代码</p>
         /// </summary>
-        [JsonProperty("CreditCode")]
+        [Newtonsoft.Json.JsonProperty("CreditCode")]
         public string CreditCode{ get; set; }
 
         /// <summary>
         /// <p>企业名称</p>
         /// </summary>
-        [JsonProperty("EntName")]
+        [Newtonsoft.Json.JsonProperty("EntName")]
         public string EntName{ get; set; }
 
         /// <summary>
         /// <p>法人代表</p>
         /// </summary>
-        [JsonProperty("LrName")]
+        [Newtonsoft.Json.JsonProperty("LrName")]
         public string LrName{ get; set; }
 
         /// <summary>
         /// <p>核验类型 </p><p>枚举值：</p><ul><li>ENT_2META： 企业名称 、统一社会信用代码</li><li>ENT_3META： 企业名称 、统一社会信用代码 、法人代表名称</li></ul>
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
 

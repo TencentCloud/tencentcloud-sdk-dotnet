@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCfwShareRoleRequest : AbstractModel
+    public class ModifyCfwShareRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云防火墙共享角色，取值：sharer（共享者）、user（使用者）、none（无共享角色）。共享者→使用者禁止直接变更，需先设为 none
         /// </summary>
-        [JsonProperty("CfwShareRole")]
+        [Newtonsoft.Json.JsonProperty("CfwShareRole")]
         public string CfwShareRole{ get; set; }
 
         /// <summary>
         /// 使用者Id
         /// </summary>
-        [JsonProperty("UserMemberId")]
+        [Newtonsoft.Json.JsonProperty("UserMemberId")]
         public string UserMemberId{ get; set; }
 
         /// <summary>
         /// 共享者账号ID，CfwShareRole 为 user 时必填
         /// </summary>
-        [JsonProperty("SharerMemberId")]
+        [Newtonsoft.Json.JsonProperty("SharerMemberId")]
         public string SharerMemberId{ get; set; }
 
 

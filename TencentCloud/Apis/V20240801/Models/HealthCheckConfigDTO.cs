@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HealthCheckConfigDTO : AbstractModel
+    public class HealthCheckConfigDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 健康检查路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPath")]
         public string HealthCheckPath{ get; set; }
 
         /// <summary>
         /// 状态码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ValidHealthCheckStatusCode")]
+        [Newtonsoft.Json.JsonProperty("ValidHealthCheckStatusCode")]
         public long?[] ValidHealthCheckStatusCode{ get; set; }
 
         /// <summary>
-        /// 请求的超时时间
+        /// <p>请求的超时时间</p><p>单位：秒</p><p>请求的超时时间，单位：秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckTimeout")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckTimeout")]
         public long? HealthCheckTimeout{ get; set; }
 
 

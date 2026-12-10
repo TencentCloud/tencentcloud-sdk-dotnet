@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleOutInstanceRequest : AbstractModel
+    public class ScaleOutInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例唯一ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 节点类型，DATA：clickhouse节点，COMMON：为zookeeper节点
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 调整clickhouse节点数量
         /// </summary>
-        [JsonProperty("NodeCount")]
+        [Newtonsoft.Json.JsonProperty("NodeCount")]
         public long? NodeCount{ get; set; }
 
         /// <summary>
         /// v_cluster分组，	
         /// 新增扩容节点将加入到已选择的v_cluster分组中，提交同步VIP生效.
         /// </summary>
-        [JsonProperty("ScaleOutCluster")]
+        [Newtonsoft.Json.JsonProperty("ScaleOutCluster")]
         public string ScaleOutCluster{ get; set; }
 
         /// <summary>
         /// 子网剩余ip数量，用于判断当前实例子网剩余ip数是否能扩容。需要根据实际填写
         /// </summary>
-        [JsonProperty("UserSubnetIPNum")]
+        [Newtonsoft.Json.JsonProperty("UserSubnetIPNum")]
         public long? UserSubnetIPNum{ get; set; }
 
         /// <summary>
         /// 同步元数据节点IP （uip），扩容的时候必填
         /// </summary>
-        [JsonProperty("ScaleOutNodeIp")]
+        [Newtonsoft.Json.JsonProperty("ScaleOutNodeIp")]
         public string ScaleOutNodeIp{ get; set; }
 
         /// <summary>
         /// 缩容节点shard的节点IP （uip），其中ha集群需要主副节点ip都传入以逗号分隔，缩容的时候必填
         /// </summary>
-        [JsonProperty("ReduceShardInfo")]
+        [Newtonsoft.Json.JsonProperty("ReduceShardInfo")]
         public string[] ReduceShardInfo{ get; set; }
 
 

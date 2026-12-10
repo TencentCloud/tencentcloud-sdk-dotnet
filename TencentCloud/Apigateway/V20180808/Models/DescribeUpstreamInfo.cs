@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUpstreamInfo : AbstractModel
+    public class DescribeUpstreamInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 查询列表
         /// </summary>
-        [JsonProperty("UpstreamSet")]
+        [Newtonsoft.Json.JsonProperty("UpstreamSet")]
         public UpstreamInfo[] UpstreamSet{ get; set; }
 
 

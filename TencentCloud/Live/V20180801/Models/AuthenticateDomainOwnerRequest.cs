@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthenticateDomainOwnerRequest : AbstractModel
+    public class AuthenticateDomainOwnerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要验证的域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// fileCheck ：立即验证 web 文件是否与待验证内容一致，成功则保存记录。
         /// dbCheck :  检查是否已经验证成功过。
         /// </summary>
-        [JsonProperty("VerifyType")]
+        [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }
 
 

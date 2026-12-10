@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTemplateRequest : AbstractModel
+    public class ModifyTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证件信息
         /// </summary>
-        [JsonProperty("CertificateInfo")]
+        [Newtonsoft.Json.JsonProperty("CertificateInfo")]
         public CertificateInfo CertificateInfo{ get; set; }
 
         /// <summary>
         /// 联系人信息
         /// </summary>
-        [JsonProperty("ContactInfo")]
+        [Newtonsoft.Json.JsonProperty("ContactInfo")]
         public ContactInfo ContactInfo{ get; set; }
 
         /// <summary>
         /// 模板ID
         /// 可通过接口: [DescribeTemplateList](https://cloud.tencent.com/document/product/242/48940)
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
 

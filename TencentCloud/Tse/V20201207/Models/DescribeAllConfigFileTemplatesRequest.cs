@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAllConfigFileTemplatesRequest : AbstractModel
+    public class DescribeAllConfigFileTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TSE实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

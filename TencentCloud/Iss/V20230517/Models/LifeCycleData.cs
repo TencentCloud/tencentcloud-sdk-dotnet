@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifeCycleData : AbstractModel
+    public class LifeCycleData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云文件热存储时长，单位天，最小1天，最大3650天
         /// </summary>
-        [JsonProperty("Transition")]
+        [Newtonsoft.Json.JsonProperty("Transition")]
         public long? Transition{ get; set; }
 
         /// <summary>
         /// 云文件冷存储时长， 单位天，0表示不设置，设置时最小60天，Expiration字段加Transition字段不超过3650天
         /// </summary>
-        [JsonProperty("Expiration")]
+        [Newtonsoft.Json.JsonProperty("Expiration")]
         public long? Expiration{ get; set; }
 
 

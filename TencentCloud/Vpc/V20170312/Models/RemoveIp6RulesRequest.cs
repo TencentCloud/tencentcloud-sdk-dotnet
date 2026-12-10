@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveIp6RulesRequest : AbstractModel
+    public class RemoveIp6RulesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// IPV6转换规则所属的转换实例唯一ID，形如ip6-xxxxxxxx
         /// </summary>
-        [JsonProperty("Ip6TranslatorId")]
+        [Newtonsoft.Json.JsonProperty("Ip6TranslatorId")]
         public string Ip6TranslatorId{ get; set; }
 
         /// <summary>
         /// 待删除IPV6转换规则，形如rule6-xxxxxxxx
         /// </summary>
-        [JsonProperty("Ip6RuleIds")]
+        [Newtonsoft.Json.JsonProperty("Ip6RuleIds")]
         public string[] Ip6RuleIds{ get; set; }
 
 

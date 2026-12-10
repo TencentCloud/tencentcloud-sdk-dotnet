@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigFileReleasesRequest : AbstractModel
+    public class DescribeConfigFileReleasesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 配置分组
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public string Group{ get; set; }
 
         /// <summary>
         /// 文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 只保护处于使用状态
         /// </summary>
-        [JsonProperty("OnlyUse")]
+        [Newtonsoft.Json.JsonProperty("OnlyUse")]
         public bool? OnlyUse{ get; set; }
 
         /// <summary>
         /// 发布名称
         /// </summary>
-        [JsonProperty("ReleaseName")]
+        [Newtonsoft.Json.JsonProperty("ReleaseName")]
         public string ReleaseName{ get; set; }
 
         /// <summary>
         /// 排序字段，mtime/version/name
         /// ，默认version
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序，asc/desc，默认 desc
         /// </summary>
-        [JsonProperty("OrderDesc")]
+        [Newtonsoft.Json.JsonProperty("OrderDesc")]
         public string OrderDesc{ get; set; }
 
         /// <summary>
         /// 配置发布ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
 

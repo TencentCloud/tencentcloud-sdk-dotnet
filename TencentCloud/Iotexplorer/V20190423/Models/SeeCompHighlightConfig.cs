@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SeeCompHighlightConfig : AbstractModel
+    public class SeeCompHighlightConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否禁用视频浓缩
         /// </summary>
-        [JsonProperty("DisableHighlight")]
+        [Newtonsoft.Json.JsonProperty("DisableHighlight")]
         public bool? DisableHighlight{ get; set; }
 
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// - `pet`：宠物
         /// - `vehicle`：车辆
         /// </summary>
-        [JsonProperty("DetectTypes")]
+        [Newtonsoft.Json.JsonProperty("DetectTypes")]
         public string[] DetectTypes{ get; set; }
 
         /// <summary>
         /// 指定是否返回浓缩视频的摘要文本
         /// </summary>
-        [JsonProperty("EnableSummary")]
+        [Newtonsoft.Json.JsonProperty("EnableSummary")]
         public bool? EnableSummary{ get; set; }
 
         /// <summary>
         /// 指定返回的关键帧图像数量
         /// </summary>
-        [JsonProperty("KeyFramesNum")]
+        [Newtonsoft.Json.JsonProperty("KeyFramesNum")]
         public long? KeyFramesNum{ get; set; }
 
 

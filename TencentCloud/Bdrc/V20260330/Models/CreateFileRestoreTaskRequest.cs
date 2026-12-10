@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFileRestoreTaskRequest : AbstractModel
+    public class CreateFileRestoreTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待恢复的备份ID</p>
         /// </summary>
-        [JsonProperty("BackupId")]
+        [Newtonsoft.Json.JsonProperty("BackupId")]
         public string BackupId{ get; set; }
 
         /// <summary>
         /// <p>目标实例ID</p>
         /// </summary>
-        [JsonProperty("TargetResourceId")]
+        [Newtonsoft.Json.JsonProperty("TargetResourceId")]
         public string TargetResourceId{ get; set; }
 
         /// <summary>
         /// <ol><li>恢复路径列表（1-500项）；2. CVM和CFS文件备份不传则使用备份点中所有路径，COS备份该参数必填；3. 必须是绝对路径；</li></ol>
         /// </summary>
-        [JsonProperty("RestorePaths")]
+        [Newtonsoft.Json.JsonProperty("RestorePaths")]
         public string[] RestorePaths{ get; set; }
 
         /// <summary>
         /// <p>目标位置</p><ol><li>不传则恢复到原始路径</li><li>cos恢复时不能以【/】开头</li></ol>
         /// </summary>
-        [JsonProperty("TargetLocation")]
+        [Newtonsoft.Json.JsonProperty("TargetLocation")]
         public string TargetLocation{ get; set; }
 
         /// <summary>
         /// <p>冲突处理策略：skip-跳过/&quot;         &quot;overwrite-覆盖/newer-保留较新的版本/&quot;         &quot;if_changed-内容变化时覆盖，默认overwrite</p>
         /// </summary>
-        [JsonProperty("ConflictStrategy")]
+        [Newtonsoft.Json.JsonProperty("ConflictStrategy")]
         public string ConflictStrategy{ get; set; }
 
 

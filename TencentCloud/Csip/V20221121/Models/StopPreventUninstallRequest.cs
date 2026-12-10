@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopPreventUninstallRequest : AbstractModel
+    public class StopPreventUninstallRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否关闭全局 0 否 1 是</p>
         /// </summary>
-        [JsonProperty("StopGlobal")]
+        [Newtonsoft.Json.JsonProperty("StopGlobal")]
         public ulong? StopGlobal{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>不是全局的情况下关闭的quuid集合</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string[] Quuid{ get; set; }
 
 

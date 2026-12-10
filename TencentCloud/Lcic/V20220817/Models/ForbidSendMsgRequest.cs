@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForbidSendMsgRequest : AbstractModel
+    public class ForbidSendMsgRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 低代码互动课堂的SdkAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 课堂ID
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// 需要禁言的用户账号，最多支持500个账号
         /// </summary>
-        [JsonProperty("MembersAccount")]
+        [Newtonsoft.Json.JsonProperty("MembersAccount")]
         public string[] MembersAccount{ get; set; }
 
         /// <summary>
         /// 需禁言时间，单位为秒，为0时表示取消禁言，4294967295为永久禁言。
         /// </summary>
-        [JsonProperty("MuteTime")]
+        [Newtonsoft.Json.JsonProperty("MuteTime")]
         public ulong? MuteTime{ get; set; }
 
 

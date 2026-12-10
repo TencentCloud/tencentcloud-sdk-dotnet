@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeTemplateSpec : AbstractModel
+    public class TimeTemplateSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一周中的周几
         /// </summary>
-        [JsonProperty("DayofWeek")]
+        [Newtonsoft.Json.JsonProperty("DayofWeek")]
         public long? DayofWeek{ get; set; }
 
         /// <summary>
         /// 时间片段的开始时分。格式【HH:MM】
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 时间片段的结束时分。格式【HH:MM】
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
 

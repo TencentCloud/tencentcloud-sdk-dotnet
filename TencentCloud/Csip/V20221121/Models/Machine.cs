@@ -17,221 +17,219 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Machine : AbstractModel
+    public class Machine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Agent状态，取值：ONLINE-在线，OFFLINE-离线，UNINSTALL-未安装</p>
         /// </summary>
-        [JsonProperty("AgentStatus")]
+        [Newtonsoft.Json.JsonProperty("AgentStatus")]
         public string AgentStatus{ get; set; }
 
         /// <summary>
         /// <p>Agent版本</p>
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// <p>账号AppId</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>云服务商</p>
         /// </summary>
-        [JsonProperty("CloudFromEnum")]
+        [Newtonsoft.Json.JsonProperty("CloudFromEnum")]
         public string CloudFromEnum{ get; set; }
 
         /// <summary>
         /// <p>云标签列表</p>
         /// </summary>
-        [JsonProperty("CloudTags")]
+        [Newtonsoft.Json.JsonProperty("CloudTags")]
         public Tag[] CloudTags{ get; set; }
 
         /// <summary>
         /// <p>CSIP防护类型，取值：BASIC-基础版，PRO-专业版，ULTIMATE-旗舰版</p>
         /// </summary>
-        [JsonProperty("CsipProtectType")]
+        [Newtonsoft.Json.JsonProperty("CsipProtectType")]
         public string CsipProtectType{ get; set; }
 
         /// <summary>
         /// <p>暴露状态</p>
         /// </summary>
-        [JsonProperty("ExposedStatus")]
+        [Newtonsoft.Json.JsonProperty("ExposedStatus")]
         public string ExposedStatus{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>实例状态，取值：RUNNING-运行中，STOPPED-已关机，EXPIRED-待回收</p>
         /// </summary>
-        [JsonProperty("InstanceStatus")]
+        [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
         /// <p>网卡IP列表</p>
         /// </summary>
-        [JsonProperty("IpList")]
+        [Newtonsoft.Json.JsonProperty("IpList")]
         public string[] IpList{ get; set; }
 
         /// <summary>
         /// <p>是否为新增主机（15天内新增）</p>
         /// </summary>
-        [JsonProperty("IsNew")]
+        [Newtonsoft.Json.JsonProperty("IsNew")]
         public bool? IsNew{ get; set; }
 
         /// <summary>
         /// <p>内核版本</p>
         /// </summary>
-        [JsonProperty("KernelVersion")]
+        [Newtonsoft.Json.JsonProperty("KernelVersion")]
         public string KernelVersion{ get; set; }
 
         /// <summary>
         /// <p>最近一次离线时间（Unix时间戳）</p>
         /// </summary>
-        [JsonProperty("LatestOfflineTime")]
+        [Newtonsoft.Json.JsonProperty("LatestOfflineTime")]
         public long? LatestOfflineTime{ get; set; }
 
         /// <summary>
         /// <p>内网IP</p>
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// <p>主机名称</p>
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
         /// <p>操作系统</p>
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// <p>外网IP</p>
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// <p>付费模式，取值：PREPAID-预付费，POSTPAID-后付费</p>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// <p>项目ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public ulong? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>防护类型，取值：NONE-无防护，BASIC-基础版，PRO-专业版，ULTIMATE-旗舰版，PRO_LH-轻量版</p>
         /// </summary>
-        [JsonProperty("ProtectType")]
+        [Newtonsoft.Json.JsonProperty("ProtectType")]
         public string ProtectType{ get; set; }
 
         /// <summary>
         /// <p>主机唯一标识</p>
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// <p>地域信息</p>
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// <p>备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>资产标签列表</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public MiniTagItem[] TagItems{ get; set; }
 
         /// <summary>
         /// <p>标签修改信息</p>
         /// </summary>
-        [JsonProperty("TagModifyInfo")]
+        [Newtonsoft.Json.JsonProperty("TagModifyInfo")]
         public AssetTagModifyAssetItem TagModifyInfo{ get; set; }
 
         /// <summary>
         /// <p>TAT状态，取值：ONLINE-在线，OFFLINE-离线</p>
         /// </summary>
-        [JsonProperty("TatStatus")]
+        [Newtonsoft.Json.JsonProperty("TatStatus")]
         public string TatStatus{ get; set; }
 
         /// <summary>
         /// <p>Agent唯一标识</p>
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// <p>VPC ID</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>主机节点类型</p><p>枚举值：</p><ul><li>NONE： 主机节点</li><li>CLUSTER： 集群节点</li><li>CONTAINER： 容器节点</li></ul>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// <p>容器防护状态</p><p>枚举值：</p><ul><li>Enabled： 开启防护</li><li>Disabled： 关闭防护</li><li>Unknown： 未知</li></ul>
         /// </summary>
-        [JsonProperty("ContainerDefendStatus")]
+        [Newtonsoft.Json.JsonProperty("ContainerDefendStatus")]
         public string ContainerDefendStatus{ get; set; }
 
         /// <summary>
         /// <p>容器数量</p>
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public ulong? ContainerCount{ get; set; }
 
         /// <summary>
         /// <p>核数</p>
         /// </summary>
-        [JsonProperty("CpuCoreCount")]
+        [Newtonsoft.Json.JsonProperty("CpuCoreCount")]
         public ulong? CpuCoreCount{ get; set; }
 
         /// <summary>
         /// <p>是否支持迁移</p>
         /// </summary>
-        [JsonProperty("MigrationRequired")]
+        [Newtonsoft.Json.JsonProperty("MigrationRequired")]
         public bool? MigrationRequired{ get; set; }
 
         /// <summary>
         /// <p>是否支持暴露面扫描</p>
         /// </summary>
-        [JsonProperty("IsSupportXSPM")]
+        [Newtonsoft.Json.JsonProperty("IsSupportXSPM")]
         public bool? IsSupportXSPM{ get; set; }
 
         /// <summary>
         /// <p>是否能解绑</p>
         /// </summary>
-        [JsonProperty("CanUnbind")]
+        [Newtonsoft.Json.JsonProperty("CanUnbind")]
         public bool? CanUnbind{ get; set; }
 
 

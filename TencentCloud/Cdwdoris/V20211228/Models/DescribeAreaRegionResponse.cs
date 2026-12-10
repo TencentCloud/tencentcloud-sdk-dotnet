@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAreaRegionResponse : AbstractModel
+    public class DescribeAreaRegionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域列表
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public RegionAreaInfo[] Items{ get; set; }
 
         /// <summary>
         /// 前端规则描述
         /// </summary>
-        [JsonProperty("FrontEndRules")]
+        [Newtonsoft.Json.JsonProperty("FrontEndRules")]
         public FrontEndRule[] FrontEndRules{ get; set; }
 
         /// <summary>
         /// 返回可用的白名单名称
         /// </summary>
-        [JsonProperty("AvailableWhiteListNames")]
+        [Newtonsoft.Json.JsonProperty("AvailableWhiteListNames")]
         public string[] AvailableWhiteListNames{ get; set; }
 
         /// <summary>
         /// 隔离天数
         /// </summary>
-        [JsonProperty("IsolationDays")]
+        [Newtonsoft.Json.JsonProperty("IsolationDays")]
         public long? IsolationDays{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyUserManagerPwdRequest : AbstractModel
+    public class ModifyUserManagerPwdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>密码</p>
         /// </summary>
-        [JsonProperty("PassWord")]
+        [Newtonsoft.Json.JsonProperty("PassWord")]
         public string PassWord{ get; set; }
 
         /// <summary>
         /// <p>是否同步密码</p>
         /// </summary>
-        [JsonProperty("SyncPwd")]
+        [Newtonsoft.Json.JsonProperty("SyncPwd")]
         public bool? SyncPwd{ get; set; }
 
 

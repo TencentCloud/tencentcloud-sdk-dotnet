@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWafProtectionRequest : AbstractModel
+    public class DescribeWafProtectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关ID
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
@@ -37,14 +35,14 @@ namespace TencentCloud.Tse.V20201207.Models
         /// - Route  路由
         /// - Object  对象
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         [System.Obsolete]
         public string Type{ get; set; }
 
         /// <summary>
         /// 防护资源类型列表，支持查询多个类型（Global、Service、Route、Object）。为空时，默认查询Global类型。
         /// </summary>
-        [JsonProperty("TypeList")]
+        [Newtonsoft.Json.JsonProperty("TypeList")]
         public string[] TypeList{ get; set; }
 
 

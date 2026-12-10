@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSandboxACLRuleRequest : AbstractModel
+    public class CreateSandboxACLRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则名称
         /// 入参限制：长度 1-128
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HIGH：高危
         /// CRITICAL：严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
@@ -49,14 +47,14 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HOST：主机
         /// CONTAINER：容器
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// 生效范围
         /// 入参限制：EffectScope.EffectType=INCLUDE 时 EffectAssets 必须非空
         /// </summary>
-        [JsonProperty("EffectScope")]
+        [Newtonsoft.Json.JsonProperty("EffectScope")]
         public TrafficSandboxEffectScope EffectScope{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// ON：启用
         /// OFF：禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -75,21 +73,21 @@ namespace TencentCloud.Csip.V20221121.Models
         /// BLOCK：拦截并告警
         /// MONITOR：告警
         /// </summary>
-        [JsonProperty("RuleAction")]
+        [Newtonsoft.Json.JsonProperty("RuleAction")]
         public string RuleAction{ get; set; }
 
         /// <summary>
         /// 引用的系统规则 ID 列表
         /// 入参限制：最多 100 个；与 UserRuleContent 至少提供其一
         /// </summary>
-        [JsonProperty("SystemRuleIDList")]
+        [Newtonsoft.Json.JsonProperty("SystemRuleIDList")]
         public long?[] SystemRuleIDList{ get; set; }
 
         /// <summary>
         /// 用户自定义规则内容
         /// 入参限制：最多 100 条子规则；与 SystemRuleIDList 至少提供其一
         /// </summary>
-        [JsonProperty("UserRuleContent")]
+        [Newtonsoft.Json.JsonProperty("UserRuleContent")]
         public TrafficSandboxACLRuleContentItem[] UserRuleContent{ get; set; }
 
 

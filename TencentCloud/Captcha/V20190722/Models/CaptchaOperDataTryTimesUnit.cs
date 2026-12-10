@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CaptchaOperDataTryTimesUnit : AbstractModel
+    public class CaptchaOperDataTryTimesUnit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("DateKey")]
+        [Newtonsoft.Json.JsonProperty("DateKey")]
         public string DateKey{ get; set; }
 
         /// <summary>
         /// 平均尝试次数
         /// </summary>
-        [JsonProperty("CntPerPass")]
+        [Newtonsoft.Json.JsonProperty("CntPerPass")]
         public float?[] CntPerPass{ get; set; }
 
         /// <summary>
         /// market平均尝试次数
         /// </summary>
-        [JsonProperty("MarketCntPerPass")]
+        [Newtonsoft.Json.JsonProperty("MarketCntPerPass")]
         public float? MarketCntPerPass{ get; set; }
 
 

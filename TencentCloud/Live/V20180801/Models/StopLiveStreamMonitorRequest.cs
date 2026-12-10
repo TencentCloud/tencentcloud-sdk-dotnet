@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopLiveStreamMonitorRequest : AbstractModel
+    public class StopLiveStreamMonitorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监播ID
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public string MonitorId{ get; set; }
 
 

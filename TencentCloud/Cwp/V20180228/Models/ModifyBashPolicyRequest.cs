@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBashPolicyRequest : AbstractModel
+    public class ModifyBashPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 具体的策略配置
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public BashPolicy Policy{ get; set; }
 
 

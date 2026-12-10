@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListAnalysisSpacesRequest : AbstractModel
+    public class ListAnalysisSpacesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间 ID。可从当前 DataBuddy 工作空间上下文获取。</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>分析空间类型过滤，枚举值：1=普通空间（默认），2=临时分析空间；null/0 视为 1</p>
         /// </summary>
-        [JsonProperty("SpaceType")]
+        [Newtonsoft.Json.JsonProperty("SpaceType")]
         public long? SpaceType{ get; set; }
 
         /// <summary>
         /// <p>页码，从 1 开始；未传默认 1，显式传入必须大于等于 1。</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页数量；未传默认 10，显式传入必须在 10 到 200 之间。</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>名称关键字</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>分析空间id列表（通过listAnalysisSpace接口获取）</p>
         /// </summary>
-        [JsonProperty("AnalysisSpaceIds")]
+        [Newtonsoft.Json.JsonProperty("AnalysisSpaceIds")]
         public string[] AnalysisSpaceIds{ get; set; }
 
         /// <summary>
         /// <p>起始更新时间，毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("StartUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("StartUpdateTime")]
         public long? StartUpdateTime{ get; set; }
 
 

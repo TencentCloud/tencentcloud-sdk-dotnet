@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OnlineSearchOptions : AbstractModel
+    public class OnlineSearchOptions : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索引擎。支持 bing 和 sogou。
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
 

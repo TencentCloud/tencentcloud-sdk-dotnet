@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileCounterSignResultResponse : AbstractModel
+    public class DescribeFileCounterSignResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,25 +31,25 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li><b>FAILED</b>: 执行失败</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 加签完成后新的文件Id
         /// </summary>
-        [JsonProperty("ResultFileId")]
+        [Newtonsoft.Json.JsonProperty("ResultFileId")]
         public string ResultFileId{ get; set; }
 
         /// <summary>
         /// 失败的错误信息，加签任务失败的情况下会返回。
         /// </summary>
-        [JsonProperty("ErrorDetail")]
+        [Newtonsoft.Json.JsonProperty("ErrorDetail")]
         public string ErrorDetail{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

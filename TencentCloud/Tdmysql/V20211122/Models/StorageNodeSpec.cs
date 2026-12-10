@@ -17,80 +17,78 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StorageNodeSpec : AbstractModel
+    public class StorageNodeSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>规格码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpecCode")]
+        [Newtonsoft.Json.JsonProperty("SpecCode")]
         public string SpecCode{ get; set; }
 
         /// <summary>
         /// <p>存储节点CPU核数</p>
         /// </summary>
-        [JsonProperty("StorageNodeCpu")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
         public long? StorageNodeCpu{ get; set; }
 
         /// <summary>
         /// <p>存储节点内存大小</p>
         /// </summary>
-        [JsonProperty("StorageNodeMem")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
         public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>存储节点最大数量</p>
         /// </summary>
-        [JsonProperty("StorageNodeMaxNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMaxNum")]
         public long? StorageNodeMaxNum{ get; set; }
 
         /// <summary>
         /// <p>存储节点磁盘大小上限</p>
         /// </summary>
-        [JsonProperty("StorageNodeMaxDisk")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMaxDisk")]
         public long? StorageNodeMaxDisk{ get; set; }
 
         /// <summary>
         /// <p>存储节点最小数量</p>
         /// </summary>
-        [JsonProperty("StorageNodeMinNum")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMinNum")]
         public long? StorageNodeMinNum{ get; set; }
 
         /// <summary>
         /// <p>存储节点磁盘大小下限</p>
         /// </summary>
-        [JsonProperty("StorageNodeMinDisk")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeMinDisk")]
         public long? StorageNodeMinDisk{ get; set; }
 
         /// <summary>
         /// <p>磁盘类型，CLOUD_HSSD增强型SSD,CLOUD_TCS本地SSD盘</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>存储节点默认磁盘大小，用于前端展示</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageNodeDefaultDisk")]
+        [Newtonsoft.Json.JsonProperty("StorageNodeDefaultDisk")]
         public long? StorageNodeDefaultDisk{ get; set; }
 
         /// <summary>
         /// <p>规格支持计费模式列表</p>
         /// </summary>
-        [JsonProperty("InstanceMode")]
+        [Newtonsoft.Json.JsonProperty("InstanceMode")]
         public string[] InstanceMode{ get; set; }
 
         /// <summary>
         /// <p>磁盘类型CLOUD_DISK：云盘LOCAL_DISK：本地盘</p>
         /// </summary>
-        [JsonProperty("DiskTypeCategory")]
+        [Newtonsoft.Json.JsonProperty("DiskTypeCategory")]
         public string DiskTypeCategory{ get; set; }
 
 

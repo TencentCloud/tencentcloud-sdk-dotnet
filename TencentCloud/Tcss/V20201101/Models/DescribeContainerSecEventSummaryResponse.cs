@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeContainerSecEventSummaryResponse : AbstractModel
+    public class DescribeContainerSecEventSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 未处理逃逸事件
         /// </summary>
-        [JsonProperty("UnhandledEscapeCnt")]
+        [Newtonsoft.Json.JsonProperty("UnhandledEscapeCnt")]
         public ulong? UnhandledEscapeCnt{ get; set; }
 
         /// <summary>
         /// 未处理反弹shell事件
         /// </summary>
-        [JsonProperty("UnhandledReverseShellCnt")]
+        [Newtonsoft.Json.JsonProperty("UnhandledReverseShellCnt")]
         public ulong? UnhandledReverseShellCnt{ get; set; }
 
         /// <summary>
         /// 未处理高危系统调用
         /// </summary>
-        [JsonProperty("UnhandledRiskSyscallCnt")]
+        [Newtonsoft.Json.JsonProperty("UnhandledRiskSyscallCnt")]
         public ulong? UnhandledRiskSyscallCnt{ get; set; }
 
         /// <summary>
         /// 未处理异常进程
         /// </summary>
-        [JsonProperty("UnhandledAbnormalProcessCnt")]
+        [Newtonsoft.Json.JsonProperty("UnhandledAbnormalProcessCnt")]
         public ulong? UnhandledAbnormalProcessCnt{ get; set; }
 
         /// <summary>
         /// 未处理文件篡改
         /// </summary>
-        [JsonProperty("UnhandledFileCnt")]
+        [Newtonsoft.Json.JsonProperty("UnhandledFileCnt")]
         public ulong? UnhandledFileCnt{ get; set; }
 
         /// <summary>
         /// 未处理木马事件
         /// </summary>
-        [JsonProperty("UnhandledVirusEventCnt")]
+        [Newtonsoft.Json.JsonProperty("UnhandledVirusEventCnt")]
         public ulong? UnhandledVirusEventCnt{ get; set; }
 
         /// <summary>
         /// 未处理恶意外连事件
         /// </summary>
-        [JsonProperty("UnhandledMaliciousConnectionEventCnt")]
+        [Newtonsoft.Json.JsonProperty("UnhandledMaliciousConnectionEventCnt")]
         public ulong? UnhandledMaliciousConnectionEventCnt{ get; set; }
 
         /// <summary>
         /// 未处理k8sApi事件
         /// </summary>
-        [JsonProperty("UnhandledK8sApiEventCnt")]
+        [Newtonsoft.Json.JsonProperty("UnhandledK8sApiEventCnt")]
         public ulong? UnhandledK8sApiEventCnt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

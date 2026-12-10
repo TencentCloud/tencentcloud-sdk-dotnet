@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchRunSummary : AbstractModel
+    public class BatchRunSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 	失败数量
         /// </summary>
-        [JsonProperty("FailedCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCount")]
         public long? FailedCount{ get; set; }
 
         /// <summary>
         /// 	成功数量
         /// </summary>
-        [JsonProperty("SuccessCount")]
+        [Newtonsoft.Json.JsonProperty("SuccessCount")]
         public long? SuccessCount{ get; set; }
 
         /// <summary>
         /// 总批次
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 失败的下标
         /// </summary>
-        [JsonProperty("FailedIndexList")]
+        [Newtonsoft.Json.JsonProperty("FailedIndexList")]
         public long?[] FailedIndexList{ get; set; }
 
         /// <summary>
         /// 	上一轮完成的批次
         /// </summary>
-        [JsonProperty("JustCompletedIndexList")]
+        [Newtonsoft.Json.JsonProperty("JustCompletedIndexList")]
         public long?[] JustCompletedIndexList{ get; set; }
 
         /// <summary>
         /// 运行中的下标
         /// </summary>
-        [JsonProperty("RunningIndexList")]
+        [Newtonsoft.Json.JsonProperty("RunningIndexList")]
         public long?[] RunningIndexList{ get; set; }
 
         /// <summary>
         /// 成功的下标
         /// </summary>
-        [JsonProperty("SuccessIndexList")]
+        [Newtonsoft.Json.JsonProperty("SuccessIndexList")]
         public long?[] SuccessIndexList{ get; set; }
 
 

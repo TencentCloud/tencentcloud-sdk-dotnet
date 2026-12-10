@@ -17,126 +17,124 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlowQueriesItem : AbstractModel
+    public class SlowQueriesItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行时间戳
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 执行时长，单位秒
         /// </summary>
-        [JsonProperty("QueryTime")]
+        [Newtonsoft.Json.JsonProperty("QueryTime")]
         public float? QueryTime{ get; set; }
 
         /// <summary>
         /// sql语句
         /// </summary>
-        [JsonProperty("SqlText")]
+        [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
         /// 客户端host
         /// </summary>
-        [JsonProperty("UserHost")]
+        [Newtonsoft.Json.JsonProperty("UserHost")]
         public string UserHost{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// 锁时长，单位秒
         /// </summary>
-        [JsonProperty("LockTime")]
+        [Newtonsoft.Json.JsonProperty("LockTime")]
         public float? LockTime{ get; set; }
 
         /// <summary>
         /// 扫描行数
         /// </summary>
-        [JsonProperty("RowsExamined")]
+        [Newtonsoft.Json.JsonProperty("RowsExamined")]
         public long? RowsExamined{ get; set; }
 
         /// <summary>
         /// 返回行数
         /// </summary>
-        [JsonProperty("RowsSent")]
+        [Newtonsoft.Json.JsonProperty("RowsSent")]
         public long? RowsSent{ get; set; }
 
         /// <summary>
         /// sql模板
         /// </summary>
-        [JsonProperty("SqlTemplate")]
+        [Newtonsoft.Json.JsonProperty("SqlTemplate")]
         public string SqlTemplate{ get; set; }
 
         /// <summary>
         /// sql语句md5
         /// </summary>
-        [JsonProperty("SqlMd5")]
+        [Newtonsoft.Json.JsonProperty("SqlMd5")]
         public string SqlMd5{ get; set; }
 
         /// <summary>
         /// 远程读取次数
         /// 数据库内核版本大于3.1.12
         /// </summary>
-        [JsonProperty("SyncReadCountRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncReadCountRemote")]
         public long? SyncReadCountRemote{ get; set; }
 
         /// <summary>
         /// 远程读取的字节数
         /// 数据库内核版本大于3.1.12
         /// </summary>
-        [JsonProperty("SyncReadBytesRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncReadBytesRemote")]
         public long? SyncReadBytesRemote{ get; set; }
 
         /// <summary>
         /// 远程读取所花费的时间（微秒）
         /// 数据库内核版本大于3.1.12
         /// </summary>
-        [JsonProperty("SyncReadTimeRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncReadTimeRemote")]
         public long? SyncReadTimeRemote{ get; set; }
 
         /// <summary>
         /// 远程写入次数
         /// 数据库内核版本大于3.1.12
         /// </summary>
-        [JsonProperty("SyncWriteCountRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncWriteCountRemote")]
         public long? SyncWriteCountRemote{ get; set; }
 
         /// <summary>
         /// 远程写入的字节数。
         /// 数据库内核版本大于3.1.12
         /// </summary>
-        [JsonProperty("SyncWriteBytesRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncWriteBytesRemote")]
         public long? SyncWriteBytesRemote{ get; set; }
 
         /// <summary>
         /// 远程写入所花费的时间（微秒）。
         /// 数据库内核版本大于3.1.12
         /// </summary>
-        [JsonProperty("SyncWriteTimeRemote")]
+        [Newtonsoft.Json.JsonProperty("SyncWriteTimeRemote")]
         public long? SyncWriteTimeRemote{ get; set; }
 
         /// <summary>
         /// 事务提交延迟（微秒）
         /// 数据库内核版本大于3.1.12
         /// </summary>
-        [JsonProperty("TrxCommitDelay")]
+        [Newtonsoft.Json.JsonProperty("TrxCommitDelay")]
         public long? TrxCommitDelay{ get; set; }
 
 

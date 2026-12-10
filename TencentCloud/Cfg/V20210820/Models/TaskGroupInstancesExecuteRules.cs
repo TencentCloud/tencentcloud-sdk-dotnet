@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskGroupInstancesExecuteRules : AbstractModel
+    public class TaskGroupInstancesExecuteRules : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例选取模式</p><p>枚举值：</p><ul><li>1： 全部注入</li><li>2： 随机选取指定比例注入</li><li>3： 随机选取指定数量注入</li></ul>
         /// </summary>
-        [JsonProperty("TaskGroupInstancesExecuteMode")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstancesExecuteMode")]
         public long? TaskGroupInstancesExecuteMode{ get; set; }
 
         /// <summary>
         /// <p>按比例选取模式下选取比例</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstancesExecutePercent")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstancesExecutePercent")]
         public long? TaskGroupInstancesExecutePercent{ get; set; }
 
         /// <summary>
         /// <p>按数量选取模式下选取数量</p>
         /// </summary>
-        [JsonProperty("TaskGroupInstancesExecuteNum")]
+        [Newtonsoft.Json.JsonProperty("TaskGroupInstancesExecuteNum")]
         public long? TaskGroupInstancesExecuteNum{ get; set; }
 
 

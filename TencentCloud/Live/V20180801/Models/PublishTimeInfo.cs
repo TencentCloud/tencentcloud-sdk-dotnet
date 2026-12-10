@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishTimeInfo : AbstractModel
+    public class PublishTimeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推流时间。
         /// UTC 格式，例如：2018-06-29T19:00:00Z。
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
 

@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNotebookRequest : AbstractModel
+    public class ModifyNotebookRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>notebook id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>名称。不超过60个字符，仅支持中英文、数字、下划线&quot;_&quot;、短横&quot;-&quot;，只能以中英文、数字开头</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>（不允许修改）计算资源付费模式 ，可选值为：<br>PREPAID：预付费，即包年包月<br>POSTPAID_BY_HOUR：按小时后付费</p>
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// <p>计算资源配置</p>
         /// </summary>
-        [JsonProperty("ResourceConf")]
+        [Newtonsoft.Json.JsonProperty("ResourceConf")]
         public ResourceConf ResourceConf{ get; set; }
 
         /// <summary>
         /// <p>是否自动停止</p>
         /// </summary>
-        [JsonProperty("AutoStopping")]
+        [Newtonsoft.Json.JsonProperty("AutoStopping")]
         public bool? AutoStopping{ get; set; }
 
         /// <summary>
         /// <p>是否访问公网</p>
         /// </summary>
-        [JsonProperty("DirectInternetAccess")]
+        [Newtonsoft.Json.JsonProperty("DirectInternetAccess")]
         public bool? DirectInternetAccess{ get; set; }
 
         /// <summary>
         /// <p>是否ROOT权限</p>
         /// </summary>
-        [JsonProperty("RootAccess")]
+        [Newtonsoft.Json.JsonProperty("RootAccess")]
         public bool? RootAccess{ get; set; }
 
         /// <summary>
         /// <p>是否上报日志</p>
         /// </summary>
-        [JsonProperty("LogEnable")]
+        [Newtonsoft.Json.JsonProperty("LogEnable")]
         public bool? LogEnable{ get; set; }
 
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// <p>资源组ID(for预付费)</p>
         /// </summary>
-        [JsonProperty("ResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }
 
         /// <summary>
         /// <p>（不允许修改）Vpc-Id</p>
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// <p>（不允许修改）子网Id</p>
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>存储卷大小，单位GB</p>
         /// </summary>
-        [JsonProperty("VolumeSizeInGB")]
+        [Newtonsoft.Json.JsonProperty("VolumeSizeInGB")]
         public ulong? VolumeSizeInGB{ get; set; }
 
         /// <summary>
         /// <p>（不允许修改）存储的类型。取值包含：<br>    FREE:    预付费的免费存储<br>    CLOUD_PREMIUM： 高性能云硬盘<br>    CLOUD_SSD： SSD云硬盘<br>    CFS:     CFS存储，包含NFS和turbo</p>
         /// </summary>
-        [JsonProperty("VolumeSourceType")]
+        [Newtonsoft.Json.JsonProperty("VolumeSourceType")]
         public string VolumeSourceType{ get; set; }
 
         /// <summary>
         /// <p>（不允许修改）CFS存储的配置</p>
         /// </summary>
-        [JsonProperty("VolumeSourceCFS")]
+        [Newtonsoft.Json.JsonProperty("VolumeSourceCFS")]
         public CFSConfig VolumeSourceCFS{ get; set; }
 
         /// <summary>
         /// <p>日志配置</p>
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public LogConfig LogConfig{ get; set; }
 
         /// <summary>
         /// <p>生命周期脚本的ID</p>
         /// </summary>
-        [JsonProperty("LifecycleScriptId")]
+        [Newtonsoft.Json.JsonProperty("LifecycleScriptId")]
         public string LifecycleScriptId{ get; set; }
 
         /// <summary>
         /// <p>默认GIT存储库的ID</p>
         /// </summary>
-        [JsonProperty("DefaultCodeRepoId")]
+        [Newtonsoft.Json.JsonProperty("DefaultCodeRepoId")]
         public string DefaultCodeRepoId{ get; set; }
 
         /// <summary>
         /// <p>其他GIT存储库的ID，最多3个</p>
         /// </summary>
-        [JsonProperty("AdditionalCodeRepoIds")]
+        [Newtonsoft.Json.JsonProperty("AdditionalCodeRepoIds")]
         public string[] AdditionalCodeRepoIds{ get; set; }
 
         /// <summary>
         /// <p>自动停止时间，单位小时</p>
         /// </summary>
-        [JsonProperty("AutomaticStopTime")]
+        [Newtonsoft.Json.JsonProperty("AutomaticStopTime")]
         public long? AutomaticStopTime{ get; set; }
 
         /// <summary>
         /// <p>标签配置</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>数据配置，只支持WEDATA_HDFS</p>
         /// </summary>
-        [JsonProperty("DataConfigs")]
+        [Newtonsoft.Json.JsonProperty("DataConfigs")]
         public DataConfig[] DataConfigs{ get; set; }
 
         /// <summary>
         /// <p>镜像信息</p>
         /// </summary>
-        [JsonProperty("ImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ImageInfo")]
         public ImageInfo ImageInfo{ get; set; }
 
         /// <summary>
         /// <p>镜像类型，包括SYSTEM、TCR、CCR</p>
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// <p>SSH配置</p>
         /// </summary>
-        [JsonProperty("SSHConfig")]
+        [Newtonsoft.Json.JsonProperty("SSHConfig")]
         public SSHConfig SSHConfig{ get; set; }
 
         /// <summary>
         /// <p>自定义环境变量</p>
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public EnvVar[] Envs{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

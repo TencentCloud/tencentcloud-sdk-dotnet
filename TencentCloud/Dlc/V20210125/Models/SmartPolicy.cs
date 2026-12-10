@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartPolicy : AbstractModel
+    public class SmartPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基础信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BaseInfo")]
+        [Newtonsoft.Json.JsonProperty("BaseInfo")]
         public SmartPolicyBaseInfo BaseInfo{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public SmartOptimizerPolicy Policy{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OwnNumberApplyDetailItem : AbstractModel
+    public class OwnNumberApplyDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 号码类型：0-呼入|1-呼出|2-呼入呼出
         /// </summary>
-        [JsonProperty("CallType")]
+        [Newtonsoft.Json.JsonProperty("CallType")]
         public long? CallType{ get; set; }
 
         /// <summary>
         /// 线路号码
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// 最大并发呼叫数
         /// </summary>
-        [JsonProperty("MaxCallCount")]
+        [Newtonsoft.Json.JsonProperty("MaxCallCount")]
         public long? MaxCallCount{ get; set; }
 
         /// <summary>
         /// 每秒最大并发数
         /// </summary>
-        [JsonProperty("MaxCallPSec")]
+        [Newtonsoft.Json.JsonProperty("MaxCallPSec")]
         public long? MaxCallPSec{ get; set; }
 
         /// <summary>
         /// 呼出被叫格式，使用 {+E.164} 或 {E.164}, 
         /// </summary>
-        [JsonProperty("OutboundCalleeFormat")]
+        [Newtonsoft.Json.JsonProperty("OutboundCalleeFormat")]
         public string OutboundCalleeFormat{ get; set; }
 
         /// <summary>
         /// 运营商号码
         /// </summary>
-        [JsonProperty("CarrierPhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("CarrierPhoneNumber")]
         public string CarrierPhoneNumber{ get; set; }
 
 

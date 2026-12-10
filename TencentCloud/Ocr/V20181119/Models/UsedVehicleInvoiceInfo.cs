@@ -17,230 +17,228 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UsedVehicleInvoiceInfo : AbstractModel
+    public class UsedVehicleInvoiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所属税局</p>
         /// </summary>
-        [JsonProperty("TaxBureau")]
+        [Newtonsoft.Json.JsonProperty("TaxBureau")]
         public string TaxBureau{ get; set; }
 
         /// <summary>
         /// <p>买方单位/个人</p>
         /// </summary>
-        [JsonProperty("Buyer")]
+        [Newtonsoft.Json.JsonProperty("Buyer")]
         public string Buyer{ get; set; }
 
         /// <summary>
         /// <p>买方单位代码/身份证号码</p>
         /// </summary>
-        [JsonProperty("BuyerNo")]
+        [Newtonsoft.Json.JsonProperty("BuyerNo")]
         public string BuyerNo{ get; set; }
 
         /// <summary>
         /// <p>买方单位/个人地址</p>
         /// </summary>
-        [JsonProperty("BuyerAddress")]
+        [Newtonsoft.Json.JsonProperty("BuyerAddress")]
         public string BuyerAddress{ get; set; }
 
         /// <summary>
         /// <p>买方单位电话</p>
         /// </summary>
-        [JsonProperty("BuyerTel")]
+        [Newtonsoft.Json.JsonProperty("BuyerTel")]
         public string BuyerTel{ get; set; }
 
         /// <summary>
         /// <p>卖方单位/个人</p>
         /// </summary>
-        [JsonProperty("Seller")]
+        [Newtonsoft.Json.JsonProperty("Seller")]
         public string Seller{ get; set; }
 
         /// <summary>
         /// <p>卖方单位代码/身份证号码</p>
         /// </summary>
-        [JsonProperty("SellerNo")]
+        [Newtonsoft.Json.JsonProperty("SellerNo")]
         public string SellerNo{ get; set; }
 
         /// <summary>
         /// <p>卖方单位/个人地址</p>
         /// </summary>
-        [JsonProperty("SellerAddress")]
+        [Newtonsoft.Json.JsonProperty("SellerAddress")]
         public string SellerAddress{ get; set; }
 
         /// <summary>
         /// <p>卖方单位电话</p>
         /// </summary>
-        [JsonProperty("SellerTel")]
+        [Newtonsoft.Json.JsonProperty("SellerTel")]
         public string SellerTel{ get; set; }
 
         /// <summary>
         /// <p>车牌照号</p>
         /// </summary>
-        [JsonProperty("VehicleLicenseNo")]
+        [Newtonsoft.Json.JsonProperty("VehicleLicenseNo")]
         public string VehicleLicenseNo{ get; set; }
 
         /// <summary>
         /// <p>登记证号</p>
         /// </summary>
-        [JsonProperty("RegisterNo")]
+        [Newtonsoft.Json.JsonProperty("RegisterNo")]
         public string RegisterNo{ get; set; }
 
         /// <summary>
         /// <p>车架号/车辆识别代码</p>
         /// </summary>
-        [JsonProperty("VehicleIdentifyNo")]
+        [Newtonsoft.Json.JsonProperty("VehicleIdentifyNo")]
         public string VehicleIdentifyNo{ get; set; }
 
         /// <summary>
         /// <p>转入地车辆管理所名称</p>
         /// </summary>
-        [JsonProperty("ManagementOffice")]
+        [Newtonsoft.Json.JsonProperty("ManagementOffice")]
         public string ManagementOffice{ get; set; }
 
         /// <summary>
         /// <p>车价合计</p>
         /// </summary>
-        [JsonProperty("VehicleTotalPrice")]
+        [Newtonsoft.Json.JsonProperty("VehicleTotalPrice")]
         public string VehicleTotalPrice{ get; set; }
 
         /// <summary>
         /// <p>经营、拍卖单位</p>
         /// </summary>
-        [JsonProperty("Auctioneer")]
+        [Newtonsoft.Json.JsonProperty("Auctioneer")]
         public string Auctioneer{ get; set; }
 
         /// <summary>
         /// <p>经营、拍卖单位地址</p>
         /// </summary>
-        [JsonProperty("AuctioneerAddress")]
+        [Newtonsoft.Json.JsonProperty("AuctioneerAddress")]
         public string AuctioneerAddress{ get; set; }
 
         /// <summary>
         /// <p>经营、拍卖单位纳税人识别号</p>
         /// </summary>
-        [JsonProperty("AuctioneerTaxpayerNum")]
+        [Newtonsoft.Json.JsonProperty("AuctioneerTaxpayerNum")]
         public string AuctioneerTaxpayerNum{ get; set; }
 
         /// <summary>
         /// <p>经营、拍卖单位开户银行、账号</p>
         /// </summary>
-        [JsonProperty("AuctioneerBankAccount")]
+        [Newtonsoft.Json.JsonProperty("AuctioneerBankAccount")]
         public string AuctioneerBankAccount{ get; set; }
 
         /// <summary>
         /// <p>经营、拍卖单位电话</p>
         /// </summary>
-        [JsonProperty("AuctioneerTel")]
+        [Newtonsoft.Json.JsonProperty("AuctioneerTel")]
         public string AuctioneerTel{ get; set; }
 
         /// <summary>
         /// <p>二手车市场</p>
         /// </summary>
-        [JsonProperty("Market")]
+        [Newtonsoft.Json.JsonProperty("Market")]
         public string Market{ get; set; }
 
         /// <summary>
         /// <p>二手车市场纳税人识别号</p>
         /// </summary>
-        [JsonProperty("MarketTaxpayerNum")]
+        [Newtonsoft.Json.JsonProperty("MarketTaxpayerNum")]
         public string MarketTaxpayerNum{ get; set; }
 
         /// <summary>
         /// <p>二手车市场地址</p>
         /// </summary>
-        [JsonProperty("MarketAddress")]
+        [Newtonsoft.Json.JsonProperty("MarketAddress")]
         public string MarketAddress{ get; set; }
 
         /// <summary>
         /// <p>二手车市场开户银行账号</p>
         /// </summary>
-        [JsonProperty("MarketBankAccount")]
+        [Newtonsoft.Json.JsonProperty("MarketBankAccount")]
         public string MarketBankAccount{ get; set; }
 
         /// <summary>
         /// <p>二手车市场电话</p>
         /// </summary>
-        [JsonProperty("MarketTel")]
+        [Newtonsoft.Json.JsonProperty("MarketTel")]
         public string MarketTel{ get; set; }
 
         /// <summary>
         /// <p>车价合计中文大写</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VehicleTotalPriceCN")]
+        [Newtonsoft.Json.JsonProperty("VehicleTotalPriceCN")]
         public string VehicleTotalPriceCN{ get; set; }
 
         /// <summary>
         /// <p>发票风险等级</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InvoiceRiskLevel")]
+        [Newtonsoft.Json.JsonProperty("InvoiceRiskLevel")]
         public string InvoiceRiskLevel{ get; set; }
 
         /// <summary>
         /// <p>车辆类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CarType")]
+        [Newtonsoft.Json.JsonProperty("CarType")]
         public string CarType{ get; set; }
 
         /// <summary>
         /// <p>厂牌型号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PlateModel")]
+        [Newtonsoft.Json.JsonProperty("PlateModel")]
         public string PlateModel{ get; set; }
 
         /// <summary>
         /// <p>作废人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AbandonerName")]
+        [Newtonsoft.Json.JsonProperty("AbandonerName")]
         public string AbandonerName{ get; set; }
 
         /// <summary>
         /// <p>作废日期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AbandonDate")]
+        [Newtonsoft.Json.JsonProperty("AbandonDate")]
         public string AbandonDate{ get; set; }
 
         /// <summary>
         /// <p>开票方类型：1 经营单位，2 拍卖单位，03 二手车市场。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IssuerType")]
+        [Newtonsoft.Json.JsonProperty("IssuerType")]
         public string IssuerType{ get; set; }
 
         /// <summary>
         /// <p>开票方纳税人识别号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IssuerTaxCode")]
+        [Newtonsoft.Json.JsonProperty("IssuerTaxCode")]
         public string IssuerTaxCode{ get; set; }
 
         /// <summary>
         /// <p>自行编码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomCode")]
+        [Newtonsoft.Json.JsonProperty("CustomCode")]
         public string CustomCode{ get; set; }
 
         /// <summary>
         /// <p>商品编码</p>
         /// </summary>
-        [JsonProperty("TaxClassifyCode")]
+        [Newtonsoft.Json.JsonProperty("TaxClassifyCode")]
         public string TaxClassifyCode{ get; set; }
 
         /// <summary>
         /// <p>零税率标识：空：非零税率，0：出口零税，1：免税，2：不征税，3 普通零税率</p>
         /// </summary>
-        [JsonProperty("ZeroTaxRateMark")]
+        [Newtonsoft.Json.JsonProperty("ZeroTaxRateMark")]
         public string ZeroTaxRateMark{ get; set; }
 
 

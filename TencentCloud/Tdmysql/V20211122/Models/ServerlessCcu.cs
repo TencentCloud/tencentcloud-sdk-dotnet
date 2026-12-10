@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerlessCcu : AbstractModel
+    public class ServerlessCcu : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ccu最小值</p>
         /// </summary>
-        [JsonProperty("MinCcu")]
+        [Newtonsoft.Json.JsonProperty("MinCcu")]
         public float? MinCcu{ get; set; }
 
         /// <summary>
         /// <p>ccu最大值范围</p>
         /// </summary>
-        [JsonProperty("MaxCcu")]
+        [Newtonsoft.Json.JsonProperty("MaxCcu")]
         public float?[] MaxCcu{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeVideoStream : AbstractModel
+    public class ComposeVideoStream : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频流的编码方式，可选值：
         /// <li>H.264：H.264 编码（默认）。</li>
         /// </summary>
-        [JsonProperty("Codec")]
+        [Newtonsoft.Json.JsonProperty("Codec")]
         public string Codec{ get; set; }
 
         /// <summary>
         /// 视频帧率，取值范围：[0, 60]，单位：Hz。  
         /// 默认值：0，表示和第一个视频帧率一致。
         /// </summary>
-        [JsonProperty("Fps")]
+        [Newtonsoft.Json.JsonProperty("Fps")]
         public long? Fps{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 如果设置，编码时会尽量按该码率进行编码。
         /// 如果不设置，服务将通过画面复杂度自动采用合适的码率。
         /// </summary>
-        [JsonProperty("Bitrate")]
+        [Newtonsoft.Json.JsonProperty("Bitrate")]
         public long? Bitrate{ get; set; }
 
 

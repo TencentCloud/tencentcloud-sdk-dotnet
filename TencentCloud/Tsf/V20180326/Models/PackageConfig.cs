@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageConfig : AbstractModel
+    public class PackageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 程序包存储空间大小，单位字节
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SpaceSize")]
+        [Newtonsoft.Json.JsonProperty("SpaceSize")]
         public ulong? SpaceSize{ get; set; }
 
 

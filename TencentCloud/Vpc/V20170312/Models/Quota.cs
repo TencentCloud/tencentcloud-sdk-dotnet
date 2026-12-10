@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Quota : AbstractModel
+    public class Quota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -42,25 +40,25 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// - `BandwidthGuaranteedRatio`：用户当前地域下，保底带宽包默认保底比例；
         /// - `TezBandwidthGuaranteedRatio`：用户当前地域下，边缘可用区保底带宽包默认保底比例；
         /// </summary>
-        [JsonProperty("QuotaId")]
+        [Newtonsoft.Json.JsonProperty("QuotaId")]
         public string QuotaId{ get; set; }
 
         /// <summary>
         /// 当前数量
         /// </summary>
-        [JsonProperty("QuotaCurrent")]
+        [Newtonsoft.Json.JsonProperty("QuotaCurrent")]
         public long? QuotaCurrent{ get; set; }
 
         /// <summary>
         /// 配额数量
         /// </summary>
-        [JsonProperty("QuotaLimit")]
+        [Newtonsoft.Json.JsonProperty("QuotaLimit")]
         public long? QuotaLimit{ get; set; }
 
         /// <summary>
         /// 配额所属的网络组
         /// </summary>
-        [JsonProperty("QuotaGroup")]
+        [Newtonsoft.Json.JsonProperty("QuotaGroup")]
         public string QuotaGroup{ get; set; }
 
 

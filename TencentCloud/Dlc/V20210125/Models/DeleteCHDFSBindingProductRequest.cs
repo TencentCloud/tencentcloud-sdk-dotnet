@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCHDFSBindingProductRequest : AbstractModel
+    public class DeleteCHDFSBindingProductRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要解绑的元数据加速桶名
         /// </summary>
-        [JsonProperty("MountPoint")]
+        [Newtonsoft.Json.JsonProperty("MountPoint")]
         public string MountPoint{ get; set; }
 
         /// <summary>
         /// 桶的类型，分为cos和lakefs
         /// </summary>
-        [JsonProperty("BucketType")]
+        [Newtonsoft.Json.JsonProperty("BucketType")]
         public string BucketType{ get; set; }
 
         /// <summary>
         /// 产品名称
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 引擎名称，ProductName选择DLC产品时，必传此参数。其他产品可不传
         /// </summary>
-        [JsonProperty("EngineName")]
+        [Newtonsoft.Json.JsonProperty("EngineName")]
         public string EngineName{ get; set; }
 
         /// <summary>
         /// vpc信息，ProductName选择other时，必传此参数
         /// </summary>
-        [JsonProperty("VpcInfo")]
+        [Newtonsoft.Json.JsonProperty("VpcInfo")]
         public VpcInfo[] VpcInfo{ get; set; }
 
 

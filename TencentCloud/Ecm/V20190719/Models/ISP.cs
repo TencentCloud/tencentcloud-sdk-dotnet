@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ISP : AbstractModel
+    public class ISP : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运营商ID
         /// </summary>
-        [JsonProperty("ISPId")]
+        [Newtonsoft.Json.JsonProperty("ISPId")]
         public string ISPId{ get; set; }
 
         /// <summary>
         /// 运营商名称
         /// </summary>
-        [JsonProperty("ISPName")]
+        [Newtonsoft.Json.JsonProperty("ISPName")]
         public string ISPName{ get; set; }
 
 

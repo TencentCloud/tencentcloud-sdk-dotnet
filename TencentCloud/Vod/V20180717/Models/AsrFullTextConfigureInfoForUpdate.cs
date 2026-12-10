@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrFullTextConfigureInfoForUpdate : AbstractModel
+    public class AsrFullTextConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ON：开启智能语音全文识别任务；</li>
         /// <li>OFF：关闭智能语音全文识别任务。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 字幕格式列表操作信息。
         /// </summary>
-        [JsonProperty("SubtitleFormatsOperation")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormatsOperation")]
         public SubtitleFormatsOperation SubtitleFormatsOperation{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>srt：生成 SRT 字幕文件。</li>
         /// <font color='red'>注意：此字段已废弃，建议使用 SubtitleFormatsOperation。</font>
         /// </summary>
-        [JsonProperty("SubtitleFormat")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFormat")]
         [System.Obsolete]
         public string SubtitleFormat{ get; set; }
 
@@ -55,13 +53,13 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>ja：日语；</li>
         /// <li>zh-ca：粤语。</li>
         /// </summary>
-        [JsonProperty("SrcLanguage")]
+        [Newtonsoft.Json.JsonProperty("SrcLanguage")]
         public string SrcLanguage{ get; set; }
 
         /// <summary>
         /// 指定字幕名称，长度限制：64 个字符。该值将用于播放器展示。
         /// </summary>
-        [JsonProperty("SubtitleName")]
+        [Newtonsoft.Json.JsonProperty("SubtitleName")]
         public string SubtitleName{ get; set; }
 
 

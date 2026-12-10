@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaSourceData : AbstractModel
+    public class MediaSourceData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,34 +31,34 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>WebPageRecord：来自全景录制。</li>
         /// <li>Unknown：未知来源。</li>
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
         /// 用户创建文件时透传的字段。
         /// </summary>
-        [JsonProperty("SourceContext")]
+        [Newtonsoft.Json.JsonProperty("SourceContext")]
         public string SourceContext{ get; set; }
 
         /// <summary>
         /// 直播录制信息，当文件来源为 Record 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LiveRecordInfo")]
+        [Newtonsoft.Json.JsonProperty("LiveRecordInfo")]
         public LiveRecordInfo LiveRecordInfo{ get; set; }
 
         /// <summary>
         /// TRTC 伴生录制信息，当文件来源为 TrtcRecord 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrtcRecordInfo")]
+        [Newtonsoft.Json.JsonProperty("TrtcRecordInfo")]
         public TrtcRecordInfo TrtcRecordInfo{ get; set; }
 
         /// <summary>
         /// 全景录制信息，当文件来源为 WebPageRecord 时有效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebPageRecordInfo")]
+        [Newtonsoft.Json.JsonProperty("WebPageRecordInfo")]
         public WebPageRecordInfo WebPageRecordInfo{ get; set; }
 
 

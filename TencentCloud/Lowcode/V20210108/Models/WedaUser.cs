@@ -17,180 +17,178 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WedaUser : AbstractModel
+    public class WedaUser : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云主账号uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public long? Uin{ get; set; }
 
         /// <summary>
         /// 名字
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 环境
         /// </summary>
-        [JsonProperty("Env")]
+        [Newtonsoft.Json.JsonProperty("Env")]
         public long? Env{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 昵称
         /// </summary>
-        [JsonProperty("NickName")]
+        [Newtonsoft.Json.JsonProperty("NickName")]
         public string NickName{ get; set; }
 
         /// <summary>
         /// 邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 手机号
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 用户uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 渠道，1:自建；2:企业微信导入
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public long? Source{ get; set; }
 
         /// <summary>
         /// 微信openid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OpenId")]
+        [Newtonsoft.Json.JsonProperty("OpenId")]
         public string OpenId{ get; set; }
 
         /// <summary>
         /// 关联角色
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedRoles")]
+        [Newtonsoft.Json.JsonProperty("RelatedRoles")]
         public WedaRole[] RelatedRoles{ get; set; }
 
         /// <summary>
         /// 企业微信userid
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WechatUserId")]
+        [Newtonsoft.Json.JsonProperty("WechatUserId")]
         public string WechatUserId{ get; set; }
 
         /// <summary>
         /// 内部用户类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternalUserType")]
+        [Newtonsoft.Json.JsonProperty("InternalUserType")]
         public long? InternalUserType{ get; set; }
 
         /// <summary>
         /// 微搭用户id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public long? UserId{ get; set; }
 
         /// <summary>
         /// 所属部门名称
         /// </summary>
-        [JsonProperty("OrgName")]
+        [Newtonsoft.Json.JsonProperty("OrgName")]
         public string OrgName{ get; set; }
 
         /// <summary>
         /// 用户schema
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserSchema")]
+        [Newtonsoft.Json.JsonProperty("UserSchema")]
         public string UserSchema{ get; set; }
 
         /// <summary>
         /// 用户扩展信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserExtend")]
+        [Newtonsoft.Json.JsonProperty("UserExtend")]
         public string UserExtend{ get; set; }
 
         /// <summary>
         /// 用户是否授权License
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsLicensed")]
+        [Newtonsoft.Json.JsonProperty("IsLicensed")]
         public bool? IsLicensed{ get; set; }
 
         /// <summary>
         /// 权限组数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelatedRoleGroups")]
+        [Newtonsoft.Json.JsonProperty("RelatedRoleGroups")]
         public RoleGroup[] RelatedRoleGroups{ get; set; }
 
         /// <summary>
         /// 兼岗部门
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Orgs")]
+        [Newtonsoft.Json.JsonProperty("Orgs")]
         public OrgResp[] Orgs{ get; set; }
 
         /// <summary>
         /// 主岗部门
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MainOrg")]
+        [Newtonsoft.Json.JsonProperty("MainOrg")]
         public OrgResp[] MainOrg{ get; set; }
 
         /// <summary>
         /// 直属上级
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentUserId")]
+        [Newtonsoft.Json.JsonProperty("ParentUserId")]
         public long? ParentUserId{ get; set; }
 
         /// <summary>
         /// 主列字段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrimaryColumn")]
+        [Newtonsoft.Json.JsonProperty("PrimaryColumn")]
         public string PrimaryColumn{ get; set; }
 
         /// <summary>
         /// 用户头像
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvatarUrl")]
+        [Newtonsoft.Json.JsonProperty("AvatarUrl")]
         public string AvatarUrl{ get; set; }
 
         /// <summary>
         /// 最后登录时间
         /// </summary>
-        [JsonProperty("LastLoginTime")]
+        [Newtonsoft.Json.JsonProperty("LastLoginTime")]
         public string LastLoginTime{ get; set; }
 
 

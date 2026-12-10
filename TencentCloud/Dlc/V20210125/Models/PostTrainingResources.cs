@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PostTrainingResources : AbstractModel
+    public class PostTrainingResources : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Head 节点资源规格</p>
         /// </summary>
-        [JsonProperty("Head")]
+        [Newtonsoft.Json.JsonProperty("Head")]
         public HeadSpecDTO Head{ get; set; }
 
         /// <summary>
         /// <p>Worker 节点资源规格</p>
         /// </summary>
-        [JsonProperty("Worker")]
+        [Newtonsoft.Json.JsonProperty("Worker")]
         public WorkerSpecDTO[] Worker{ get; set; }
 
 

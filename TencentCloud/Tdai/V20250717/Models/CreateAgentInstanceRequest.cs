@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAgentInstanceRequest : AbstractModel
+    public class CreateAgentInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>智能体ID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>智能体版本</p>
         /// </summary>
-        [JsonProperty("AgentVersion")]
+        [Newtonsoft.Json.JsonProperty("AgentVersion")]
         public string AgentVersion{ get; set; }
 
         /// <summary>
         /// <p>实例名</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>智能体实例的参数列表</p>
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public Parameter[] Parameters{ get; set; }
 
         /// <summary>
         /// <p>资源的标签信息</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagItem[] Tags{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("Skills")]
+        [Newtonsoft.Json.JsonProperty("Skills")]
         public string[] Skills{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("SoulId")]
+        [Newtonsoft.Json.JsonProperty("SoulId")]
         public long? SoulId{ get; set; }
 
         /// <summary>
         /// <p>无</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>企业版是否使用平台大账号模式发货</p>
         /// </summary>
-        [JsonProperty("UsePlatformAccount")]
+        [Newtonsoft.Json.JsonProperty("UsePlatformAccount")]
         public bool? UsePlatformAccount{ get; set; }
 
         /// <summary>
         /// <p>是否是免部署实例</p>
         /// </summary>
-        [JsonProperty("DeploymentFree")]
+        [Newtonsoft.Json.JsonProperty("DeploymentFree")]
         public bool? DeploymentFree{ get; set; }
 
         /// <summary>
         /// <p>是否支持记忆</p>
         /// </summary>
-        [JsonProperty("EnableMemory")]
+        [Newtonsoft.Json.JsonProperty("EnableMemory")]
         public bool? EnableMemory{ get; set; }
 
 

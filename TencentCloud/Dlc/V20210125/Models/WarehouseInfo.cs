@@ -17,132 +17,130 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WarehouseInfo : AbstractModel
+    public class WarehouseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>仓库 id（格式 "dlc-wh-xxxxxxxx"）.</p>
         /// </summary>
-        [JsonProperty("WarehouseId")]
+        [Newtonsoft.Json.JsonProperty("WarehouseId")]
         public string WarehouseId{ get; set; }
 
         /// <summary>
         /// <p>仓库名称，租户内唯一。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>创建者子账号 UIN。</p>
         /// </summary>
-        [JsonProperty("CreatorSubUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorSubUin")]
         public string CreatorSubUin{ get; set; }
 
         /// <summary>
         /// <p>仓库描述信息。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>fermion 合并后的单一状态。取值：STARTING / RUNNING / STOPPING / STOPPED / UPDATING / UNAVAILABLE / DESTROYING（销毁中，只读：不接受任何生命周期操作）。</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// <p>资源池编码.</p>
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
         /// <p>资源池展示名（解析不到时为空）.</p>
         /// </summary>
-        [JsonProperty("PartitionName")]
+        [Newtonsoft.Json.JsonProperty("PartitionName")]
         public string PartitionName{ get; set; }
 
         /// <summary>
         /// <p>资源组/队列名。</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>规格详情（profile 完整基础信息，describe 与 list 均返回）.</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProfileDetail")]
+        [Newtonsoft.Json.JsonProperty("ProfileDetail")]
         public WarehouseProfileBriefInfo ProfileDetail{ get; set; }
 
         /// <summary>
         /// <p>创建时间（毫秒时间戳）。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最后更新时间（毫秒时间戳）。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>活跃集群数（describe 与 list 均返回）。集群明细等完整快照仅 DescribeWarehouseDetail 的 Observability 返回。</p>
         /// </summary>
-        [JsonProperty("ActiveClusters")]
+        [Newtonsoft.Json.JsonProperty("ActiveClusters")]
         public long? ActiveClusters{ get; set; }
 
         /// <summary>
         /// <p>最小集群数（即最小实例数下限；describe 与 list 均返回）.</p>
         /// </summary>
-        [JsonProperty("MinClusters")]
+        [Newtonsoft.Json.JsonProperty("MinClusters")]
         public long? MinClusters{ get; set; }
 
         /// <summary>
         /// <p>最大集群数（即最大实例数上限；describe 与 list 均返回）.</p>
         /// </summary>
-        [JsonProperty("MaxClusters")]
+        [Newtonsoft.Json.JsonProperty("MaxClusters")]
         public long? MaxClusters{ get; set; }
 
         /// <summary>
         /// <p>运行时/镜像.</p>
         /// </summary>
-        [JsonProperty("RuntimeCode")]
+        [Newtonsoft.Json.JsonProperty("RuntimeCode")]
         public string RuntimeCode{ get; set; }
 
         /// <summary>
         /// <p>运行时展示名（如 Spark 3.5.5），与 RuntimeCode 配套；解析不到时为空.</p>
         /// </summary>
-        [JsonProperty("RuntimeName")]
+        [Newtonsoft.Json.JsonProperty("RuntimeName")]
         public string RuntimeName{ get; set; }
 
         /// <summary>
         /// <p>Catalog 版本码.</p>
         /// </summary>
-        [JsonProperty("SysCatalogVersion")]
+        [Newtonsoft.Json.JsonProperty("SysCatalogVersion")]
         public string SysCatalogVersion{ get; set; }
 
         /// <summary>
         /// <p>环境变量.</p>
         /// </summary>
-        [JsonProperty("EnvVars")]
+        [Newtonsoft.Json.JsonProperty("EnvVars")]
         public KVPair[] EnvVars{ get; set; }
 
         /// <summary>
         /// <p>静态运行参数（RuntimeConf）：spark.* KV 的 JSON 字符串（如 "{\"spark.sql.shuffle.partitions\":\"400\"}"），spark-submit 时生效。</p>
         /// </summary>
-        [JsonProperty("RuntimeConf")]
+        [Newtonsoft.Json.JsonProperty("RuntimeConf")]
         public string RuntimeConf{ get; set; }
 
         /// <summary>
         /// <p>动态参数（DynamicProperties）：spark.* KV 的 JSON 字符串，运行期生效（会话级，openSession 弱注入，即改即生效）。</p>
         /// </summary>
-        [JsonProperty("DynamicProperties")]
+        [Newtonsoft.Json.JsonProperty("DynamicProperties")]
         public string DynamicProperties{ get; set; }
 
 

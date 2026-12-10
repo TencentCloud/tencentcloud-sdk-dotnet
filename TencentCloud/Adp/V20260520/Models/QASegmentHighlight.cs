@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QASegmentHighlight : AbstractModel
+    public class QASegmentHighlight : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>高亮结束位置</p>
         /// </summary>
-        [JsonProperty("EndPos")]
+        [Newtonsoft.Json.JsonProperty("EndPos")]
         public string EndPos{ get; set; }
 
         /// <summary>
         /// <p>高亮起始位置</p>
         /// </summary>
-        [JsonProperty("StartPos")]
+        [Newtonsoft.Json.JsonProperty("StartPos")]
         public string StartPos{ get; set; }
 
 

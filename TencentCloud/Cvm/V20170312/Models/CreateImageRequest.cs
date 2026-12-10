@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateImageRequest : AbstractModel
+    public class CreateImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像名称。
         /// 最多支持60个字符。
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
@@ -36,21 +34,21 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// InstanceId 和 SnapshotIds 为二选一必填参数。
         /// 可通过 [DescribeInstances](https://cloud.tencent.com/document/api/213/15728) 接口返回值中的`InstanceId`获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 镜像描述。
         /// 最多支持 256 个字符。
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// 是否执行强制关机以制作镜像。
         /// 取值范围：<br><li>true：表示关机之后制作镜像</li><br><li>false：表示开机状态制作镜像</li><br><br>默认取值：false。<br><br>开机状态制作镜像，可能导致部分数据未备份，影响数据安全。
         /// </summary>
-        [JsonProperty("ForcePoweroff")]
+        [Newtonsoft.Json.JsonProperty("ForcePoweroff")]
         public string ForcePoweroff{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// 
         /// 关于Sysprep的详情请参考[链接](https://cloud.tencent.com/document/product/213/43498)。
         /// </summary>
-        [JsonProperty("Sysprep")]
+        [Newtonsoft.Json.JsonProperty("Sysprep")]
         public string Sysprep{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// DataDiskIds 只能在指定 InstanceId 实例所包含的数据盘范围内指定。
         /// 可通过 [DescribeInstances](https://cloud.tencent.com/document/api/213/15728) 接口返回值中的 `DataDisks` 获取。
         /// </summary>
-        [JsonProperty("DataDiskIds")]
+        [Newtonsoft.Json.JsonProperty("DataDiskIds")]
         public string[] DataDiskIds{ get; set; }
 
         /// <summary>
@@ -75,26 +73,26 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// InstanceId 和 SnapshotIds 为二选一必填参数。
         /// 可通过 [DescribeSnapshots](https://cloud.tencent.com/document/product/362/15647) 接口返回值中的`SnapshotId`获取。
         /// </summary>
-        [JsonProperty("SnapshotIds")]
+        [Newtonsoft.Json.JsonProperty("SnapshotIds")]
         public string[] SnapshotIds{ get; set; }
 
         /// <summary>
         /// 检测本次请求的是否成功，但不会对操作的资源产生任何影响。默认取值为false。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// 标签描述列表。通过指定该参数可以同时绑定标签到自定义镜像。
         /// 可通过 [DescribeTags](https://cloud.tencent.com/document/api/651/35316) 接口返回值中的 `TagKey` 和 `TagValue` 获取。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
         /// 镜像族
         /// </summary>
-        [JsonProperty("ImageFamily")]
+        [Newtonsoft.Json.JsonProperty("ImageFamily")]
         public string ImageFamily{ get; set; }
 
 

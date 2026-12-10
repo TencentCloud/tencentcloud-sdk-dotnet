@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyOAuthSettingRequest : AbstractModel
+    public class ModifyOAuthSettingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启OAuth认证，false-不开启，true-开启。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
         /// OAuth认证方式。
         /// </summary>
-        [JsonProperty("AuthMethod")]
+        [Newtonsoft.Json.JsonProperty("AuthMethod")]
         public string AuthMethod{ get; set; }
 
         /// <summary>
         /// OAuth认证客户端Id
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// OAuth认证客户端密钥
         /// </summary>
-        [JsonProperty("ClientSecret")]
+        [Newtonsoft.Json.JsonProperty("ClientSecret")]
         public string ClientSecret{ get; set; }
 
         /// <summary>
         /// 获取OAuth认证授权码URL
         /// </summary>
-        [JsonProperty("CodeUrl")]
+        [Newtonsoft.Json.JsonProperty("CodeUrl")]
         public string CodeUrl{ get; set; }
 
         /// <summary>
         /// 获取OAuth令牌URL
         /// </summary>
-        [JsonProperty("TokenUrl")]
+        [Newtonsoft.Json.JsonProperty("TokenUrl")]
         public string TokenUrl{ get; set; }
 
         /// <summary>
         /// 获取OAuth用户信息URL
         /// </summary>
-        [JsonProperty("UserInfoUrl")]
+        [Newtonsoft.Json.JsonProperty("UserInfoUrl")]
         public string UserInfoUrl{ get; set; }
 
         /// <summary>
         /// 使用Okta认证时指定范围。为空时默认使用 openid、profile、email。
         /// </summary>
-        [JsonProperty("Scopes")]
+        [Newtonsoft.Json.JsonProperty("Scopes")]
         public string[] Scopes{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPolicyModelInput : AbstractModel
+    public class BackupPolicyModelInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份结束时间</p>
         /// </summary>
-        [JsonProperty("BackupEndTime")]
+        [Newtonsoft.Json.JsonProperty("BackupEndTime")]
         public string BackupEndTime{ get; set; }
 
         /// <summary>
         /// <p>备份方式  physical 物理备份 snapshot 快照备份</p>
         /// </summary>
-        [JsonProperty("BackupMethod")]
+        [Newtonsoft.Json.JsonProperty("BackupMethod")]
         public string BackupMethod{ get; set; }
 
         /// <summary>
         /// <p>备份开始时间</p>
         /// </summary>
-        [JsonProperty("BackupStartTime")]
+        [Newtonsoft.Json.JsonProperty("BackupStartTime")]
         public string BackupStartTime{ get; set; }
 
         /// <summary>
         /// <p>是否开启全量备份</p>
         /// </summary>
-        [JsonProperty("EnableFull")]
+        [Newtonsoft.Json.JsonProperty("EnableFull")]
         public long? EnableFull{ get; set; }
 
         /// <summary>
         /// <p>是否开启日志备份</p>
         /// </summary>
-        [JsonProperty("EnableLog")]
+        [Newtonsoft.Json.JsonProperty("EnableLog")]
         public long? EnableLog{ get; set; }
 
         /// <summary>
         /// <p>全备保留时间,目前只能设置7天</p>
         /// </summary>
-        [JsonProperty("FullRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("FullRetentionPeriod")]
         public long? FullRetentionPeriod{ get; set; }
 
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>日志保留天数，目前只能设置保留7天</p>
         /// </summary>
-        [JsonProperty("LogRetentionPeriod")]
+        [Newtonsoft.Json.JsonProperty("LogRetentionPeriod")]
         public long? LogRetentionPeriod{ get; set; }
 
         /// <summary>
         /// <p>一周的哪几天进行备份</p>
         /// </summary>
-        [JsonProperty("PeriodTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodTime")]
         public string PeriodTime{ get; set; }
 
         /// <summary>
         /// <p>存储类型:COS,SNAPSHOT</p>枚举值：<ul><li> COS： COS存储</li><li> SNAPSHOT： 云盘快照</li></ul>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ciam.V20220331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateApiImportUserJobRequest : AbstractModel
+    public class CreateApiImportUserJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户目录ID
         /// </summary>
-        [JsonProperty("UserStoreId")]
+        [Newtonsoft.Json.JsonProperty("UserStoreId")]
         public string UserStoreId{ get; set; }
 
         /// <summary>
         /// 导入的用户数据
         /// </summary>
-        [JsonProperty("DataFlowUserCreateList")]
+        [Newtonsoft.Json.JsonProperty("DataFlowUserCreateList")]
         public ImportUser[] DataFlowUserCreateList{ get; set; }
 
 

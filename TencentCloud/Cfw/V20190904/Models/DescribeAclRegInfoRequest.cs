@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAclRegInfoRequest : AbstractModel
+    public class DescribeAclRegInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 防火墙类型 SERIAL：串行、NAT：NAT防火墙，BYPASS：旁路防火墙
         /// </summary>
-        [JsonProperty("FwType")]
+        [Newtonsoft.Json.JsonProperty("FwType")]
         public string[] FwType{ get; set; }
 
 

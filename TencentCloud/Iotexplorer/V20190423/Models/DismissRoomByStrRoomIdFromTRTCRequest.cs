@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DismissRoomByStrRoomIdFromTRTCRequest : AbstractModel
+    public class DismissRoomByStrRoomIdFromTRTCRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 房间id
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
 

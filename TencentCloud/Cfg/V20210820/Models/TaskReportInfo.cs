@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskReportInfo : AbstractModel
+    public class TaskReportInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 0--未开始，1--正在导出，2--导出成功，3--导出失败
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public long? Stage{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 有效期截止时间
         /// </summary>
-        [JsonProperty("ExpirationTime")]
+        [Newtonsoft.Json.JsonProperty("ExpirationTime")]
         public string ExpirationTime{ get; set; }
 
         /// <summary>
         /// 是否有效
         /// </summary>
-        [JsonProperty("Expired")]
+        [Newtonsoft.Json.JsonProperty("Expired")]
         public bool? Expired{ get; set; }
 
         /// <summary>
         /// 演练报告cos文件地址
         /// </summary>
-        [JsonProperty("CosUrl")]
+        [Newtonsoft.Json.JsonProperty("CosUrl")]
         public string CosUrl{ get; set; }
 
         /// <summary>
         /// 演练报告导出日志
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Log")]
+        [Newtonsoft.Json.JsonProperty("Log")]
         public string Log{ get; set; }
 
         /// <summary>
         /// 0--未开始，1--正在归档，2--归档成功，3--归档失败
         /// </summary>
-        [JsonProperty("ArchiveStage")]
+        [Newtonsoft.Json.JsonProperty("ArchiveStage")]
         public long? ArchiveStage{ get; set; }
 
         /// <summary>
         /// 归档时间
         /// </summary>
-        [JsonProperty("ArchiveTime")]
+        [Newtonsoft.Json.JsonProperty("ArchiveTime")]
         public string ArchiveTime{ get; set; }
 
         /// <summary>
         /// 归档ID
         /// </summary>
-        [JsonProperty("ArchiveUuid")]
+        [Newtonsoft.Json.JsonProperty("ArchiveUuid")]
         public string ArchiveUuid{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VsmDigestItem : AbstractModel
+    public class VsmDigestItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>计数</p>
         /// </summary>
-        [JsonProperty("DigestVer")]
+        [Newtonsoft.Json.JsonProperty("DigestVer")]
         public long? DigestVer{ get; set; }
 
         /// <summary>
         /// <p>摘要值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

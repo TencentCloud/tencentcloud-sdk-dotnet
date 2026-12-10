@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CodeRepo : AbstractModel
+    public class CodeRepo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 代码仓库地址
         /// </summary>
-        [JsonProperty("RepoUrl")]
+        [Newtonsoft.Json.JsonProperty("RepoUrl")]
         public string RepoUrl{ get; set; }
 
         /// <summary>
         /// 分支名
         /// </summary>
-        [JsonProperty("Branch")]
+        [Newtonsoft.Json.JsonProperty("Branch")]
         public string Branch{ get; set; }
 
         /// <summary>
         /// Commit信息
         /// </summary>
-        [JsonProperty("GitCommitPipelines")]
+        [Newtonsoft.Json.JsonProperty("GitCommitPipelines")]
         public string[] GitCommitPipelines{ get; set; }
 
         /// <summary>
         /// 数据库ORM类型
         /// </summary>
-        [JsonProperty("GitORMType")]
+        [Newtonsoft.Json.JsonProperty("GitORMType")]
         public string GitORMType{ get; set; }
 
         /// <summary>
         /// 代码编写语言
         /// </summary>
-        [JsonProperty("GitCodeLanguage")]
+        [Newtonsoft.Json.JsonProperty("GitCodeLanguage")]
         public string GitCodeLanguage{ get; set; }
 
 

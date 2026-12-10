@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrationNodeSchemaMapping : AbstractModel
+    public class IntegrationNodeSchemaMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务节点的源schema id
         /// </summary>
-        [JsonProperty("SourceSchemaId")]
+        [Newtonsoft.Json.JsonProperty("SourceSchemaId")]
         public string SourceSchemaId{ get; set; }
 
         /// <summary>
         /// 任务节点目标schema id
         /// </summary>
-        [JsonProperty("SinkSchemaId")]
+        [Newtonsoft.Json.JsonProperty("SinkSchemaId")]
         public string SinkSchemaId{ get; set; }
 
 

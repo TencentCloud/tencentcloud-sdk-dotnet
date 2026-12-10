@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceAssetSummary : AbstractModel
+    public class ComplianceAssetSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产类别。
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 是否为客户的首次检测。与CheckStatus配合使用。
         /// </summary>
-        [JsonProperty("IsCustomerFirstCheck")]
+        [Newtonsoft.Json.JsonProperty("IsCustomerFirstCheck")]
         public bool? IsCustomerFirstCheck{ get; set; }
 
         /// <summary>
@@ -49,127 +47,127 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 
         /// CHECK_FAILED, 检测失败
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public string CheckStatus{ get; set; }
 
         /// <summary>
         /// 此类别的检测进度，为 0~100 的数。若未在检测中，无此字段。
         /// </summary>
-        [JsonProperty("CheckProgress")]
+        [Newtonsoft.Json.JsonProperty("CheckProgress")]
         public float? CheckProgress{ get; set; }
 
         /// <summary>
         /// 此类资产通过的检测项的数目。
         /// </summary>
-        [JsonProperty("PassedPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("PassedPolicyItemCount")]
         public ulong? PassedPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 此类资产未通过的检测的数目。
         /// </summary>
-        [JsonProperty("FailedPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedPolicyItemCount")]
         public ulong? FailedPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 此类资产下未通过的严重级别的检测项的数目。
         /// </summary>
-        [JsonProperty("FailedCriticalPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedCriticalPolicyItemCount")]
         public ulong? FailedCriticalPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 此类资产下未通过的高危检测项的数目。
         /// </summary>
-        [JsonProperty("FailedHighRiskPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedHighRiskPolicyItemCount")]
         public ulong? FailedHighRiskPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 此类资产下未通过的中危检测项的数目。
         /// </summary>
-        [JsonProperty("FailedMediumRiskPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedMediumRiskPolicyItemCount")]
         public ulong? FailedMediumRiskPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 此类资产下未通过的低危检测项的数目。
         /// </summary>
-        [JsonProperty("FailedLowRiskPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("FailedLowRiskPolicyItemCount")]
         public ulong? FailedLowRiskPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 此类资产下提示级别的检测项的数目。
         /// </summary>
-        [JsonProperty("NoticePolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("NoticePolicyItemCount")]
         public ulong? NoticePolicyItemCount{ get; set; }
 
         /// <summary>
         /// 通过检测的资产的数目。
         /// </summary>
-        [JsonProperty("PassedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("PassedAssetCount")]
         public ulong? PassedAssetCount{ get; set; }
 
         /// <summary>
         /// 未通过检测的资产的数目。
         /// </summary>
-        [JsonProperty("FailedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("FailedAssetCount")]
         public ulong? FailedAssetCount{ get; set; }
 
         /// <summary>
         /// 此类资产的合规率，0~100的数。
         /// </summary>
-        [JsonProperty("AssetPassedRate")]
+        [Newtonsoft.Json.JsonProperty("AssetPassedRate")]
         public float? AssetPassedRate{ get; set; }
 
         /// <summary>
         /// 检测失败的资产的数目。
         /// </summary>
-        [JsonProperty("ScanFailedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("ScanFailedAssetCount")]
         public ulong? ScanFailedAssetCount{ get; set; }
 
         /// <summary>
         /// 上次检测的耗时，单位为秒。
         /// </summary>
-        [JsonProperty("CheckCostTime")]
+        [Newtonsoft.Json.JsonProperty("CheckCostTime")]
         public float? CheckCostTime{ get; set; }
 
         /// <summary>
         /// 上次检测的时间。
         /// </summary>
-        [JsonProperty("LastCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LastCheckTime")]
         public string LastCheckTime{ get; set; }
 
         /// <summary>
         /// 定时检测规则。
         /// </summary>
-        [JsonProperty("PeriodRule")]
+        [Newtonsoft.Json.JsonProperty("PeriodRule")]
         public CompliancePeriodTaskRule PeriodRule{ get; set; }
 
         /// <summary>
         /// 已开启的检查项总数
         /// </summary>
-        [JsonProperty("OpenPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("OpenPolicyItemCount")]
         public ulong? OpenPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 已忽略的检查项总数
         /// </summary>
-        [JsonProperty("IgnoredPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("IgnoredPolicyItemCount")]
         public ulong? IgnoredPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 总检测项数
         /// </summary>
-        [JsonProperty("TotalPolicyItemCount")]
+        [Newtonsoft.Json.JsonProperty("TotalPolicyItemCount")]
         public ulong? TotalPolicyItemCount{ get; set; }
 
         /// <summary>
         /// 检测主机数
         /// </summary>
-        [JsonProperty("DetectHostCount")]
+        [Newtonsoft.Json.JsonProperty("DetectHostCount")]
         public ulong? DetectHostCount{ get; set; }
 
         /// <summary>
         /// 当前任务剩余时间，单位秒
         /// </summary>
-        [JsonProperty("LeftTime")]
+        [Newtonsoft.Json.JsonProperty("LeftTime")]
         public ulong? LeftTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DefaultServerCertInfo : AbstractModel
+    public class DefaultServerCertInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务器证书 ID。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
         /// <summary>
         /// 证书备注名。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
@@ -42,31 +40,31 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>upload:用户上传;</li>
         /// <li>managed:腾讯云托管。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 证书过期时间。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 证书生效时间。
         /// </summary>
-        [JsonProperty("EffectiveTime")]
+        [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public string EffectiveTime{ get; set; }
 
         /// <summary>
         /// 证书公用名。
         /// </summary>
-        [JsonProperty("CommonName")]
+        [Newtonsoft.Json.JsonProperty("CommonName")]
         public string CommonName{ get; set; }
 
         /// <summary>
         /// 证书SAN域名。
         /// </summary>
-        [JsonProperty("SubjectAltName")]
+        [Newtonsoft.Json.JsonProperty("SubjectAltName")]
         public string[] SubjectAltName{ get; set; }
 
         /// <summary>
@@ -75,19 +73,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>deployed: 已部署；</li>
         /// <li>failed: 部署失败。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// Status为失败时,此字段返回失败原因。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 证书算法。
         /// </summary>
-        [JsonProperty("SignAlgo")]
+        [Newtonsoft.Json.JsonProperty("SignAlgo")]
         public string SignAlgo{ get; set; }
 
 

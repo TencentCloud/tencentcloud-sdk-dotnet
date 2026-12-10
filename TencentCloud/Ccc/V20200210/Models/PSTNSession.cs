@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PSTNSession : AbstractModel
+    public class PSTNSession : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话 ID
         /// </summary>
-        [JsonProperty("SessionID")]
+        [Newtonsoft.Json.JsonProperty("SessionID")]
         public string SessionID{ get; set; }
 
         /// <summary>
         /// 会话临时房间 ID
         /// </summary>
-        [JsonProperty("RoomID")]
+        [Newtonsoft.Json.JsonProperty("RoomID")]
         public string RoomID{ get; set; }
 
         /// <summary>
         /// 主叫
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public string Caller{ get; set; }
 
         /// <summary>
         /// 被叫
         /// </summary>
-        [JsonProperty("Callee")]
+        [Newtonsoft.Json.JsonProperty("Callee")]
         public string Callee{ get; set; }
 
         /// <summary>
         /// 开始时间，Unix 时间戳
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public long? StartTimestamp{ get; set; }
 
         /// <summary>
         /// 振铃时间，Unix 时间戳
         /// </summary>
-        [JsonProperty("RingTimestamp")]
+        [Newtonsoft.Json.JsonProperty("RingTimestamp")]
         public long? RingTimestamp{ get; set; }
 
         /// <summary>
         /// 接听时间，Unix 时间戳
         /// </summary>
-        [JsonProperty("AcceptTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AcceptTimestamp")]
         public long? AcceptTimestamp{ get; set; }
 
         /// <summary>
         /// 座席邮箱
         /// </summary>
-        [JsonProperty("StaffEmail")]
+        [Newtonsoft.Json.JsonProperty("StaffEmail")]
         public string StaffEmail{ get; set; }
 
         /// <summary>
         /// 座席工号
         /// </summary>
-        [JsonProperty("StaffNumber")]
+        [Newtonsoft.Json.JsonProperty("StaffNumber")]
         public string StaffNumber{ get; set; }
 
         /// <summary>
@@ -85,37 +83,37 @@ namespace TencentCloud.Ccc.V20200210.Models
         /// inProgress 进行中
         /// finished 已完成
         /// </summary>
-        [JsonProperty("SessionStatus")]
+        [Newtonsoft.Json.JsonProperty("SessionStatus")]
         public string SessionStatus{ get; set; }
 
         /// <summary>
         /// 会话呼叫方向， 0 呼入 | 1 - 呼出
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
 
         /// <summary>
         /// 转外线使用的号码（转外线主叫）
         /// </summary>
-        [JsonProperty("OutBoundCaller")]
+        [Newtonsoft.Json.JsonProperty("OutBoundCaller")]
         public string OutBoundCaller{ get; set; }
 
         /// <summary>
         /// 转外线被叫
         /// </summary>
-        [JsonProperty("OutBoundCallee")]
+        [Newtonsoft.Json.JsonProperty("OutBoundCallee")]
         public string OutBoundCallee{ get; set; }
 
         /// <summary>
         /// 主叫号码保护ID，开启号码保护映射功能时有效，且Caller字段置空
         /// </summary>
-        [JsonProperty("ProtectedCaller")]
+        [Newtonsoft.Json.JsonProperty("ProtectedCaller")]
         public string ProtectedCaller{ get; set; }
 
         /// <summary>
         /// 被叫号码保护ID，开启号码保护映射功能时有效，且Callee字段置空
         /// </summary>
-        [JsonProperty("ProtectedCallee")]
+        [Newtonsoft.Json.JsonProperty("ProtectedCallee")]
         public string ProtectedCallee{ get; set; }
 
 

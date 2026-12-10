@@ -17,106 +17,104 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextVehicleFront : AbstractModel
+    public class TextVehicleFront : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 号牌号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PlateNo")]
+        [Newtonsoft.Json.JsonProperty("PlateNo")]
         public string PlateNo{ get; set; }
 
         /// <summary>
         /// 车辆类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VehicleType")]
+        [Newtonsoft.Json.JsonProperty("VehicleType")]
         public string VehicleType{ get; set; }
 
         /// <summary>
         /// 所有人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 住址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 使用性质
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UseCharacter")]
+        [Newtonsoft.Json.JsonProperty("UseCharacter")]
         public string UseCharacter{ get; set; }
 
         /// <summary>
         /// 品牌型号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// 车辆识别代号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Vin")]
+        [Newtonsoft.Json.JsonProperty("Vin")]
         public string Vin{ get; set; }
 
         /// <summary>
         /// 发动机号码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineNo")]
+        [Newtonsoft.Json.JsonProperty("EngineNo")]
         public string EngineNo{ get; set; }
 
         /// <summary>
         /// 注册日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegisterDate")]
+        [Newtonsoft.Json.JsonProperty("RegisterDate")]
         public string RegisterDate{ get; set; }
 
         /// <summary>
         /// 发证日期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IssueDate")]
+        [Newtonsoft.Json.JsonProperty("IssueDate")]
         public string IssueDate{ get; set; }
 
         /// <summary>
         /// 印章
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Seal")]
+        [Newtonsoft.Json.JsonProperty("Seal")]
         public string Seal{ get; set; }
 
         /// <summary>
         /// 状态，该字段仅支持电子行驶证返回
         /// </summary>
-        [JsonProperty("StateElectronic")]
+        [Newtonsoft.Json.JsonProperty("StateElectronic")]
         public string StateElectronic{ get; set; }
 
         /// <summary>
         /// 检验有效期，该字段仅支持电子行驶证返回
         /// </summary>
-        [JsonProperty("InspectionValidityTimeElectronic")]
+        [Newtonsoft.Json.JsonProperty("InspectionValidityTimeElectronic")]
         public string InspectionValidityTimeElectronic{ get; set; }
 
         /// <summary>
         /// 生成时间，该字段仅支持电子行驶证返回
         /// </summary>
-        [JsonProperty("GenerationTimeElectronic")]
+        [Newtonsoft.Json.JsonProperty("GenerationTimeElectronic")]
         public string GenerationTimeElectronic{ get; set; }
 
 

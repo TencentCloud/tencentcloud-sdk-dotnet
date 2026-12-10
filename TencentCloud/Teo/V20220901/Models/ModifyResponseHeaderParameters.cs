@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResponseHeaderParameters : AbstractModel
+    public class ModifyResponseHeaderParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HTTP 回源头部规则列表。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeaderActions")]
+        [Newtonsoft.Json.JsonProperty("HeaderActions")]
         public HeaderAction[] HeaderActions{ get; set; }
 
 

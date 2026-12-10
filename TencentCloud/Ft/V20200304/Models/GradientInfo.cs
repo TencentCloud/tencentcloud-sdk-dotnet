@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ft.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GradientInfo : AbstractModel
+    public class GradientInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片的展示时长，即单张图片静止不变的时间。GIF默认每张图片0.7s，视频默认每张图片0.5s。最大取值1s。
         /// </summary>
-        [JsonProperty("Tempo")]
+        [Newtonsoft.Json.JsonProperty("Tempo")]
         public float? Tempo{ get; set; }
 
         /// <summary>
         /// 人像渐变的最长时间，即单张图片使用渐变特效的时间。 GIF默认值为0.5s，视频默值认为1s。最大取值1s。
         /// </summary>
-        [JsonProperty("MorphTime")]
+        [Newtonsoft.Json.JsonProperty("MorphTime")]
         public float? MorphTime{ get; set; }
 
 

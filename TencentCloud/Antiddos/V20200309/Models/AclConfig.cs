@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AclConfig : AbstractModel
+    public class AclConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议类型, 可取值tcp, udp, all
         /// </summary>
-        [JsonProperty("ForwardProtocol")]
+        [Newtonsoft.Json.JsonProperty("ForwardProtocol")]
         public string ForwardProtocol{ get; set; }
 
         /// <summary>
         /// 目的端口起始，可取值范围0~65535
         /// </summary>
-        [JsonProperty("DPortStart")]
+        [Newtonsoft.Json.JsonProperty("DPortStart")]
         public ulong? DPortStart{ get; set; }
 
         /// <summary>
         /// 目的端口结束，可取值范围0~65535
         /// </summary>
-        [JsonProperty("DPortEnd")]
+        [Newtonsoft.Json.JsonProperty("DPortEnd")]
         public ulong? DPortEnd{ get; set; }
 
         /// <summary>
         /// 来源端口起始，可取值范围0~65535
         /// </summary>
-        [JsonProperty("SPortStart")]
+        [Newtonsoft.Json.JsonProperty("SPortStart")]
         public ulong? SPortStart{ get; set; }
 
         /// <summary>
         /// 来源端口结束，可取值范围0~65535
         /// </summary>
-        [JsonProperty("SPortEnd")]
+        [Newtonsoft.Json.JsonProperty("SPortEnd")]
         public ulong? SPortEnd{ get; set; }
 
         /// <summary>
         /// 动作，可取值：drop， transmit， forward
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 策略优先级，数字越小，级别越高，该规则越靠前匹配，取值1-1000
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public ulong? Priority{ get; set; }
 
 

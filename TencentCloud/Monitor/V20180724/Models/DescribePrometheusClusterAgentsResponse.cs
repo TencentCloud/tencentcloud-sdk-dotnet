@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePrometheusClusterAgentsResponse : AbstractModel
+    public class DescribePrometheusClusterAgentsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 被关联集群信息
         /// </summary>
-        [JsonProperty("Agents")]
+        [Newtonsoft.Json.JsonProperty("Agents")]
         public PrometheusAgentOverview[] Agents{ get; set; }
 
         /// <summary>
         /// 被关联集群总量
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 是否为首次绑定，如果是首次绑定则需要安装预聚合规则
         /// </summary>
-        [JsonProperty("IsFirstBind")]
+        [Newtonsoft.Json.JsonProperty("IsFirstBind")]
         public bool? IsFirstBind{ get; set; }
 
         /// <summary>
         /// 实例组件是否需要更新镜像版本
         /// </summary>
-        [JsonProperty("ImageNeedUpdate")]
+        [Newtonsoft.Json.JsonProperty("ImageNeedUpdate")]
         public bool? ImageNeedUpdate{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

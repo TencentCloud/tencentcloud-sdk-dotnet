@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAgentRequest : AbstractModel
+    public class DeleteAgentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用Id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>待删除AgentId</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// 协作模式；0-Claw模式；1-Multi-Agent模式
         /// </summary>
-        [JsonProperty("CollaborationMode")]
+        [Newtonsoft.Json.JsonProperty("CollaborationMode")]
         public long? CollaborationMode{ get; set; }
 
 

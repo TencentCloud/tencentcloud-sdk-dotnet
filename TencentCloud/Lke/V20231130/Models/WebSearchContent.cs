@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebSearchContent : AbstractModel
+    public class WebSearchContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网页搜索结果，json格式的string
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
 

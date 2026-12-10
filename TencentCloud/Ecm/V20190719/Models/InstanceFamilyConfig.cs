@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceFamilyConfig : AbstractModel
+    public class InstanceFamilyConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机型名称
         /// </summary>
-        [JsonProperty("InstanceFamilyName")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamilyName")]
         public string InstanceFamilyName{ get; set; }
 
         /// <summary>
         /// 机型ID
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
 

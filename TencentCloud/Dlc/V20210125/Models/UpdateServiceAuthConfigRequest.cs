@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateServiceAuthConfigRequest : AbstractModel
+    public class UpdateServiceAuthConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>服务ID</p>
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
         /// <p>是否启用 API-Key 鉴权</p>
         /// </summary>
-        [JsonProperty("ApiKeyAuthEnabled")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyAuthEnabled")]
         public bool? ApiKeyAuthEnabled{ get; set; }
 
 

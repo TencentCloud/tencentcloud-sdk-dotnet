@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SuspectedDiagnosis : AbstractModel
+    public class SuspectedDiagnosis : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 疾病名称
         /// </summary>
-        [JsonProperty("DiseaseName")]
+        [Newtonsoft.Json.JsonProperty("DiseaseName")]
         public string DiseaseName{ get; set; }
 
         /// <summary>
         /// ICD代码
         /// </summary>
-        [JsonProperty("IcdCode")]
+        [Newtonsoft.Json.JsonProperty("IcdCode")]
         public string IcdCode{ get; set; }
 
         /// <summary>
         /// 症状
         /// </summary>
-        [JsonProperty("Symptom")]
+        [Newtonsoft.Json.JsonProperty("Symptom")]
         public string Symptom{ get; set; }
 
         /// <summary>
         /// 体征
         /// </summary>
-        [JsonProperty("Physi")]
+        [Newtonsoft.Json.JsonProperty("Physi")]
         public string Physi{ get; set; }
 
         /// <summary>
         /// 检查
         /// </summary>
-        [JsonProperty("Inspection")]
+        [Newtonsoft.Json.JsonProperty("Inspection")]
         public string Inspection{ get; set; }
 
         /// <summary>
         /// 疾病指南信息
         /// </summary>
-        [JsonProperty("DiseaseGuideInfo")]
+        [Newtonsoft.Json.JsonProperty("DiseaseGuideInfo")]
         public string DiseaseGuideInfo{ get; set; }
 
         /// <summary>
         /// 置信度
         /// </summary>
-        [JsonProperty("Probability")]
+        [Newtonsoft.Json.JsonProperty("Probability")]
         public float? Probability{ get; set; }
 
 

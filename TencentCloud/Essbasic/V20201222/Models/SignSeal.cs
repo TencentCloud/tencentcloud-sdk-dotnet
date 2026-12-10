@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SignSeal : AbstractModel
+    public class SignSeal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 签署控件ID
         /// </summary>
-        [JsonProperty("ComponentId")]
+        [Newtonsoft.Json.JsonProperty("ComponentId")]
         public string ComponentId{ get; set; }
 
         /// <summary>
@@ -37,25 +35,25 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// SIGN_DATE - 日期
         /// SIGN_IMAGE - 图片
         /// </summary>
-        [JsonProperty("SignType")]
+        [Newtonsoft.Json.JsonProperty("SignType")]
         public string SignType{ get; set; }
 
         /// <summary>
         /// 合同文件ID
         /// </summary>
-        [JsonProperty("FileIndex")]
+        [Newtonsoft.Json.JsonProperty("FileIndex")]
         public long? FileIndex{ get; set; }
 
         /// <summary>
         /// 印章ID，仅当 SignType 为 SIGN_SEAL 时必填
         /// </summary>
-        [JsonProperty("SealId")]
+        [Newtonsoft.Json.JsonProperty("SealId")]
         public string SealId{ get; set; }
 
         /// <summary>
         /// 签名内容，仅当 SignType 为SIGN_SIGNATURE或SIGN_IMAGE 时必填，base64编码
         /// </summary>
-        [JsonProperty("SealContent")]
+        [Newtonsoft.Json.JsonProperty("SealContent")]
         public string SealContent{ get; set; }
 
 

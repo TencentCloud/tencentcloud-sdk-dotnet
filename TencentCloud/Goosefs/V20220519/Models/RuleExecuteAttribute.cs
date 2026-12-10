@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleExecuteAttribute : AbstractModel
+    public class RuleExecuteAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>执行id</p>
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
         /// <p>开始执行时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>执行结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>执行状态</p><p>枚举值：</p><ul><li>0： 等待中</li><li>1： 执行中</li><li>2： 已完成</li><li>3： 已跳过</li></ul><p>默认值：0</p><p>已跳过是指任务排队超过了任务的等待时间会自动跳过</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>存储量</p><p>单位：GB</p><p>默认值：0</p><p>不足1G按照1G 统计</p>
         /// </summary>
-        [JsonProperty("Capacity")]
+        [Newtonsoft.Json.JsonProperty("Capacity")]
         public ulong? Capacity{ get; set; }
 
         /// <summary>
         /// <p>文件数</p>
         /// </summary>
-        [JsonProperty("FileCount")]
+        [Newtonsoft.Json.JsonProperty("FileCount")]
         public ulong? FileCount{ get; set; }
 
         /// <summary>
         /// <p>文件清单路径</p><p>参数格式：http://xxx/xxx/xx</p>
         /// </summary>
-        [JsonProperty("ManifestUrl")]
+        [Newtonsoft.Json.JsonProperty("ManifestUrl")]
         public string ManifestUrl{ get; set; }
 
 

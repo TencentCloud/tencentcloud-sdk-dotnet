@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationFinancialByMemberRequest : AbstractModel
+    public class DescribeOrganizationFinancialByMemberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询开始月份。格式：yyyy-mm，例如：2021-01。
         /// </summary>
-        [JsonProperty("Month")]
+        [Newtonsoft.Json.JsonProperty("Month")]
         public string Month{ get; set; }
 
         /// <summary>
         /// 限制数目。取值范围：1~50，默认值：10	
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量。取值是limit的整数倍，默认值 : 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 查询结束月份。格式：yyyy-mm，例如：2021-01,默认值为查询开始月份。
         /// </summary>
-        [JsonProperty("EndMonth")]
+        [Newtonsoft.Json.JsonProperty("EndMonth")]
         public string EndMonth{ get; set; }
 
         /// <summary>
         /// 查询成员列表。 最大100个
         /// </summary>
-        [JsonProperty("MemberUins")]
+        [Newtonsoft.Json.JsonProperty("MemberUins")]
         public long?[] MemberUins{ get; set; }
 
         /// <summary>
         /// 查询产品列表。 最大100个
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string[] ProductCodes{ get; set; }
 
 

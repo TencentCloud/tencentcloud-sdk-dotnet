@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RulesSettingAction : AbstractModel
+    public class RulesSettingAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -54,13 +52,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> TlsVersion；</li>
         /// <li> OcspStapling。</li>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 参数信息。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public RulesProperties[] Properties{ get; set; }
 
 

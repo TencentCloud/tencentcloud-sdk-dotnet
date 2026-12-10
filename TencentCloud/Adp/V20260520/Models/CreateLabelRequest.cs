@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLabelRequest : AbstractModel
+    public class CreateLabelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所属知识库 ID</p>
         /// </summary>
-        [JsonProperty("KbId")]
+        [Newtonsoft.Json.JsonProperty("KbId")]
         public string KbId{ get; set; }
 
         /// <summary>
         /// <p>标签名称（长度不小于 1 个字符）</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>标签值（标准词 + 同义词列表），其中 term_id 由后台生成、创建时留空</p>
         /// </summary>
-        [JsonProperty("TermList")]
+        [Newtonsoft.Json.JsonProperty("TermList")]
         public LabelTerm[] TermList{ get; set; }
 
 

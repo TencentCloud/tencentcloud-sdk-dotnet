@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeReleaseFileSignRequest : AbstractModel
+    public class DescribeReleaseFileSignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 超时时间，不填默认是 5 分钟
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// bucket类型，不填默认1:web，2:app
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public long? FileType{ get; set; }
 
         /// <summary>
         /// 获取临时签名的bucket是境内还是境外（1表示境外，其它表示境内）
         /// </summary>
-        [JsonProperty("Site")]
+        [Newtonsoft.Json.JsonProperty("Site")]
         public long? Site{ get; set; }
 
         /// <summary>
         /// ProjectID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
 

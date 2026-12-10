@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudAppTrigger : AbstractModel
+    public class CloudAppTrigger : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>webhook 配置</p>
         /// </summary>
-        [JsonProperty("Webhook")]
+        [Newtonsoft.Json.JsonProperty("Webhook")]
         public CloudAppWebHook Webhook{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceMaterialInfo : AbstractModel
+    public class DeviceMaterialInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 物料信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaterialInfo")]
+        [Newtonsoft.Json.JsonProperty("MaterialInfo")]
         public MaterialInfo MaterialInfo{ get; set; }
 
 

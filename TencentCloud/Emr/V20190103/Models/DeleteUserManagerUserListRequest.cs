@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteUserManagerUserListRequest : AbstractModel
+    public class DeleteUserManagerUserListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>集群用户名列表</p>
         /// </summary>
-        [JsonProperty("UserNameList")]
+        [Newtonsoft.Json.JsonProperty("UserNameList")]
         public string[] UserNameList{ get; set; }
 
         /// <summary>
         /// <p>tke/eks集群id，容器集群传</p>
         /// </summary>
-        [JsonProperty("TkeClusterId")]
+        [Newtonsoft.Json.JsonProperty("TkeClusterId")]
         public string TkeClusterId{ get; set; }
 
         /// <summary>
         /// <p>默认空，容器版传&quot;native&quot;</p>
         /// </summary>
-        [JsonProperty("DisplayStrategy")]
+        [Newtonsoft.Json.JsonProperty("DisplayStrategy")]
         public string DisplayStrategy{ get; set; }
 
         /// <summary>
         /// <p>用户组</p>
         /// </summary>
-        [JsonProperty("UserGroupList")]
+        [Newtonsoft.Json.JsonProperty("UserGroupList")]
         public UserAndGroup[] UserGroupList{ get; set; }
 
         /// <summary>
         /// <p>是否删除家目录，只针对cvm集群</p>
         /// </summary>
-        [JsonProperty("DeleteHomeDir")]
+        [Newtonsoft.Json.JsonProperty("DeleteHomeDir")]
         public bool? DeleteHomeDir{ get; set; }
 
 

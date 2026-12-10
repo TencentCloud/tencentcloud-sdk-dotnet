@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReservedPreDomainInfoRequest : AbstractModel
+    public class DeleteReservedPreDomainInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID列表
         /// </summary>
-        [JsonProperty("ResourceIdList")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdList")]
         public string[] ResourceIdList{ get; set; }
 
 

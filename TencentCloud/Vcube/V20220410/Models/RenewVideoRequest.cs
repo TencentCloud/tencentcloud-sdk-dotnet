@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewVideoRequest : AbstractModel
+    public class RenewVideoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要续期的视频播放license Id
         /// </summary>
-        [JsonProperty("LicenseId")]
+        [Newtonsoft.Json.JsonProperty("LicenseId")]
         public ulong? LicenseId{ get; set; }
 
 

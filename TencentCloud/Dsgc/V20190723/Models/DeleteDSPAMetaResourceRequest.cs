@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDSPAMetaResourceRequest : AbstractModel
+    public class DeleteDSPAMetaResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 用户云资源ID。
         /// </summary>
-        [JsonProperty("ResourceIDs")]
+        [Newtonsoft.Json.JsonProperty("ResourceIDs")]
         public string[] ResourceIDs{ get; set; }
 
 

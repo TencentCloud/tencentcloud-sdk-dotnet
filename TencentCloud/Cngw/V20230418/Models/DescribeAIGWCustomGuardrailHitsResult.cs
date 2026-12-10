@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIGWCustomGuardrailHitsResult : AbstractModel
+    public class DescribeAIGWCustomGuardrailHitsResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间范围和过滤条件内匹配的审核日志总数，分页前统计；不再限定为最多 1000 条。日志异常条目可能无法解析为 Hits。</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>当前页审核记录，按时间倒序；同一业务请求的多次送审会产生多条记录，不能直接把条数当业务请求数。</p>
         /// </summary>
-        [JsonProperty("Hits")]
+        [Newtonsoft.Json.JsonProperty("Hits")]
         public CustomGuardrailHit[] Hits{ get; set; }
 
         /// <summary>
         /// <p>兼容字段，当前分页查询返回 false；用 Offset、Limit、TotalCount 翻页。1000 条限制只适用于导出接口。</p>
         /// </summary>
-        [JsonProperty("Truncated")]
+        [Newtonsoft.Json.JsonProperty("Truncated")]
         public bool? Truncated{ get; set; }
 
 

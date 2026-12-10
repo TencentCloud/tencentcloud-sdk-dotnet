@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemEnvironmentStoppingStatus : AbstractModel
+    public class TemEnvironmentStoppingStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要停止的应用数量
         /// </summary>
-        [JsonProperty("ApplicationNumNeedToStop")]
+        [Newtonsoft.Json.JsonProperty("ApplicationNumNeedToStop")]
         public long? ApplicationNumNeedToStop{ get; set; }
 
         /// <summary>
         /// 已经停止的应用数量
         /// </summary>
-        [JsonProperty("StoppedApplicationNum")]
+        [Newtonsoft.Json.JsonProperty("StoppedApplicationNum")]
         public long? StoppedApplicationNum{ get; set; }
 
         /// <summary>
         /// 停止失败的应用数量
         /// </summary>
-        [JsonProperty("StopFailedApplicationNum")]
+        [Newtonsoft.Json.JsonProperty("StopFailedApplicationNum")]
         public long? StopFailedApplicationNum{ get; set; }
 
 

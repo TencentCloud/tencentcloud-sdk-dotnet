@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduleSettings : AbstractModel
+    public class ScheduleSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,13 +28,13 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - ONCE：单次执行
         /// - RECURRENCE：周期执行
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public string Policy{ get; set; }
 
         /// <summary>
         /// 触发 Crontab 表达式。Policy 为 RECURRENCE 时，需要指定此字段。Crontab 按北京时间解析。
         /// </summary>
-        [JsonProperty("Recurrence")]
+        [Newtonsoft.Json.JsonProperty("Recurrence")]
         public string Recurrence{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// 时间格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("InvokeTime")]
+        [Newtonsoft.Json.JsonProperty("InvokeTime")]
         public string InvokeTime{ get; set; }
 
 

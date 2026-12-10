@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetWatermarkRequest : AbstractModel
+    public class SetWatermarkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 低代码互动课堂的SdkAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 老师视频区域的水印参数地址，设置为空字符串表示删除
         /// </summary>
-        [JsonProperty("TeacherUrl")]
+        [Newtonsoft.Json.JsonProperty("TeacherUrl")]
         public string TeacherUrl{ get; set; }
 
         /// <summary>
         /// 白板视频区域的水印参数地址，设置为空字符串表示删除
         /// </summary>
-        [JsonProperty("BoardUrl")]
+        [Newtonsoft.Json.JsonProperty("BoardUrl")]
         public string BoardUrl{ get; set; }
 
         /// <summary>
         /// 视频默认图片（在没有视频流的时候显示），设置为空字符串表示删除
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
         /// <summary>
         /// 白板区域水印的宽度，取值:0-100，默认为0，表示区域X方向的百分比
         /// </summary>
-        [JsonProperty("BoardW")]
+        [Newtonsoft.Json.JsonProperty("BoardW")]
         public float? BoardW{ get; set; }
 
         /// <summary>
         /// 白板区域水印的高度，取值:0-100，默认为0, 表示区域Y方向的百分比
         /// </summary>
-        [JsonProperty("BoardH")]
+        [Newtonsoft.Json.JsonProperty("BoardH")]
         public float? BoardH{ get; set; }
 
         /// <summary>
         /// 白板区域水印X偏移, 取值:0-100, 表示区域X方向的百分比。比如50，则表示位于X轴中间
         /// </summary>
-        [JsonProperty("BoardX")]
+        [Newtonsoft.Json.JsonProperty("BoardX")]
         public float? BoardX{ get; set; }
 
         /// <summary>
         /// 白板区域水印Y偏移, 取值:0-100, 表示区域X方向的百分比。比如50，则表示位于X轴中间
         /// </summary>
-        [JsonProperty("BoardY")]
+        [Newtonsoft.Json.JsonProperty("BoardY")]
         public float? BoardY{ get; set; }
 
         /// <summary>
         /// 老师视频区域水印的宽度，取值:0-100，默认为0，表示区域X方向的百分比
         /// </summary>
-        [JsonProperty("TeacherW")]
+        [Newtonsoft.Json.JsonProperty("TeacherW")]
         public float? TeacherW{ get; set; }
 
         /// <summary>
         /// 老师视频区域水印的高度，取值:0-100，默认为0, 表示区域Y方向的百分比
         /// </summary>
-        [JsonProperty("TeacherH")]
+        [Newtonsoft.Json.JsonProperty("TeacherH")]
         public float? TeacherH{ get; set; }
 
         /// <summary>
         /// 老师视频区域水印X偏移, 取值:0-100, 表示区域X方向的百分比。比如50，则表示位于X轴中间
         /// </summary>
-        [JsonProperty("TeacherX")]
+        [Newtonsoft.Json.JsonProperty("TeacherX")]
         public float? TeacherX{ get; set; }
 
         /// <summary>
         /// 老师视频区域水印Y偏移, 取值:0-100, 表示区域X方向的百分比。比如50，则表示位于X轴中间
         /// </summary>
-        [JsonProperty("TeacherY")]
+        [Newtonsoft.Json.JsonProperty("TeacherY")]
         public float? TeacherY{ get; set; }
 
         /// <summary>
         /// 文字水印内容，设置为空字符串表示删除
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 文字水印颜色
         /// </summary>
-        [JsonProperty("TextColor")]
+        [Newtonsoft.Json.JsonProperty("TextColor")]
         public string TextColor{ get; set; }
 
 

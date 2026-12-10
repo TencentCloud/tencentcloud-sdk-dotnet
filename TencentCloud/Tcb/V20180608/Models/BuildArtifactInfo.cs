@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BuildArtifactInfo : AbstractModel
+    public class BuildArtifactInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产物类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>产物名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>产物状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>扩展详情 Json</p>
         /// </summary>
-        [JsonProperty("ContentJson")]
+        [Newtonsoft.Json.JsonProperty("ContentJson")]
         public string ContentJson{ get; set; }
 
 

@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RumAreaInfo : AbstractModel
+    public class RumAreaInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 片区Id
         /// </summary>
-        [JsonProperty("AreaId")]
+        [Newtonsoft.Json.JsonProperty("AreaId")]
         public long? AreaId{ get; set; }
 
         /// <summary>
         /// 片区状态(1=有效，2=无效)
         /// </summary>
-        [JsonProperty("AreaStatus")]
+        [Newtonsoft.Json.JsonProperty("AreaStatus")]
         public long? AreaStatus{ get; set; }
 
         /// <summary>
         /// 片区名称
         /// </summary>
-        [JsonProperty("AreaName")]
+        [Newtonsoft.Json.JsonProperty("AreaName")]
         public string AreaName{ get; set; }
 
         /// <summary>
         /// 片区Key
         /// </summary>
-        [JsonProperty("AreaKey")]
+        [Newtonsoft.Json.JsonProperty("AreaKey")]
         public string AreaKey{ get; set; }
 
         /// <summary>
         /// 地域码表 id
         /// </summary>
-        [JsonProperty("AreaRegionID")]
+        [Newtonsoft.Json.JsonProperty("AreaRegionID")]
         public string AreaRegionID{ get; set; }
 
         /// <summary>
         /// 地域码表 code 如 ap-xxx（xxx 为地域词）
         /// </summary>
-        [JsonProperty("AreaRegionCode")]
+        [Newtonsoft.Json.JsonProperty("AreaRegionCode")]
         public string AreaRegionCode{ get; set; }
 
         /// <summary>
         /// 地域缩写
         /// </summary>
-        [JsonProperty("AreaAbbr")]
+        [Newtonsoft.Json.JsonProperty("AreaAbbr")]
         public string AreaAbbr{ get; set; }
 
 

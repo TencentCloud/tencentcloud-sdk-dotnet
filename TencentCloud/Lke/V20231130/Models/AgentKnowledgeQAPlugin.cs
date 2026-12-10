@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentKnowledgeQAPlugin : AbstractModel
+    public class AgentKnowledgeQAPlugin : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 知识检索筛选范围
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public AgentKnowledgeFilter Filter{ get; set; }
 
 

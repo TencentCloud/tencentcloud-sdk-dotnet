@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConsumerGroupResponse : AbstractModel
+    public class ConsumerGroupResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 符合条件的消费组数量
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 主题列表
         /// </summary>
-        [JsonProperty("TopicList")]
+        [Newtonsoft.Json.JsonProperty("TopicList")]
         public ConsumerGroupTopic[] TopicList{ get; set; }
 
         /// <summary>
         /// 消费分组List
         /// </summary>
-        [JsonProperty("GroupList")]
+        [Newtonsoft.Json.JsonProperty("GroupList")]
         public ConsumerGroup[] GroupList{ get; set; }
 
         /// <summary>
         /// 所有分区数量
         /// </summary>
-        [JsonProperty("TotalPartition")]
+        [Newtonsoft.Json.JsonProperty("TotalPartition")]
         public long? TotalPartition{ get; set; }
 
         /// <summary>
         /// 监控的分区列表
         /// </summary>
-        [JsonProperty("PartitionListForMonitor")]
+        [Newtonsoft.Json.JsonProperty("PartitionListForMonitor")]
         public Partition[] PartitionListForMonitor{ get; set; }
 
         /// <summary>
         /// 主题总数
         /// </summary>
-        [JsonProperty("TotalTopic")]
+        [Newtonsoft.Json.JsonProperty("TotalTopic")]
         public long? TotalTopic{ get; set; }
 
         /// <summary>
         /// 监控的主题列表
         /// </summary>
-        [JsonProperty("TopicListForMonitor")]
+        [Newtonsoft.Json.JsonProperty("TopicListForMonitor")]
         public ConsumerGroupTopic[] TopicListForMonitor{ get; set; }
 
         /// <summary>
         /// 监控的组列表
         /// </summary>
-        [JsonProperty("GroupListForMonitor")]
+        [Newtonsoft.Json.JsonProperty("GroupListForMonitor")]
         public Group[] GroupListForMonitor{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdz.V20221123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudDedicatedZone : AbstractModel
+    public class CloudDedicatedZone : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专属可用区所属的可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 地域系统中的可用区ID
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 专属可用区名称
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 是否为轻量专属可用区
         /// </summary>
-        [JsonProperty("IsLiteMode")]
+        [Newtonsoft.Json.JsonProperty("IsLiteMode")]
         public bool? IsLiteMode{ get; set; }
 
         /// <summary>
         /// 可用区所在地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
 

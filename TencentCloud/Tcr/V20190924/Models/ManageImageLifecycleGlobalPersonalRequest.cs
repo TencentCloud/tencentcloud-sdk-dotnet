@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ManageImageLifecycleGlobalPersonalRequest : AbstractModel
+    public class ManageImageLifecycleGlobalPersonalRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// global_keep_last_days:全局保留最近几天的数据;global_keep_last_nums:全局保留最近多少个
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 策略值
         /// </summary>
-        [JsonProperty("Val")]
+        [Newtonsoft.Json.JsonProperty("Val")]
         public long? Val{ get; set; }
 
 

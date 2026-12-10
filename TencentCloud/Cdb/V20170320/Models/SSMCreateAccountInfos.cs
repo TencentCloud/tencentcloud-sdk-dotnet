@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SSMCreateAccountInfos : AbstractModel
+    public class SSMCreateAccountInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启SSM托管</p><p>枚举值：</p><ul><li>true： 开启托管</li><li>false： 不开启托管</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsOpenSSM")]
+        [Newtonsoft.Json.JsonProperty("IsOpenSSM")]
         public bool? IsOpenSSM{ get; set; }
 
         /// <summary>
         /// <p>是否创建轮转账号</p><p>枚举值：</p><ul><li>true： 创建轮转账号</li><li>false： 创建非轮转账号</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsRotationAccount")]
+        [Newtonsoft.Json.JsonProperty("IsRotationAccount")]
         public bool? IsRotationAccount{ get; set; }
 
         /// <summary>
         /// <p>凭据名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>KMS CMK ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>密钥类型</p><p>枚举值：</p><ul><li>0： KMS密码</li><li>1： 软件密钥</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public long? EncryptType{ get; set; }
 
         /// <summary>
         /// <p>是否开启轮转</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableRotation")]
+        [Newtonsoft.Json.JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }
 
         /// <summary>
         /// <p>轮转周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RotationFrequency")]
+        [Newtonsoft.Json.JsonProperty("RotationFrequency")]
         public long? RotationFrequency{ get; set; }
 
         /// <summary>
         /// <p>权限列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PrivilegesList")]
+        [Newtonsoft.Json.JsonProperty("PrivilegesList")]
         public PrivilegeGroup PrivilegesList{ get; set; }
 
         /// <summary>
         /// <p>独享版 KMS 集群 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KmsHsmClusterId")]
+        [Newtonsoft.Json.JsonProperty("KmsHsmClusterId")]
         public string KmsHsmClusterId{ get; set; }
 
 

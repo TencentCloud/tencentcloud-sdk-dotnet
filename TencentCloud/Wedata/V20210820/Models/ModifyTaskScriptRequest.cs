@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyTaskScriptRequest : AbstractModel
+    public class ModifyTaskScriptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 存在脚本的任务必填（shell任务、Hive任务、python任务等），脚本内容 base64编码
         /// </summary>
-        [JsonProperty("ScriptContent")]
+        [Newtonsoft.Json.JsonProperty("ScriptContent")]
         public string ScriptContent{ get; set; }
 
         /// <summary>
         /// 集成任务脚本配置
         /// </summary>
-        [JsonProperty("IntegrationNodeDetails")]
+        [Newtonsoft.Json.JsonProperty("IntegrationNodeDetails")]
         public IntegrationNodeDetail[] IntegrationNodeDetails{ get; set; }
 
 

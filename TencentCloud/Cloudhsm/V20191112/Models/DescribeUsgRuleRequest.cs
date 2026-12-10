@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cloudhsm.V20191112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUsgRuleRequest : AbstractModel
+    public class DescribeUsgRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全组Id列表
         /// </summary>
-        [JsonProperty("SgIds")]
+        [Newtonsoft.Json.JsonProperty("SgIds")]
         public string[] SgIds{ get; set; }
 
 

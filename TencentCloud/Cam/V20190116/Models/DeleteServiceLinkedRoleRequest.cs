@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteServiceLinkedRoleRequest : AbstractModel
+    public class DeleteServiceLinkedRoleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的服务相关角色的名称。
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
 

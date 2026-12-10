@@ -17,155 +17,153 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VatElectronicItemInfo : AbstractModel
+    public class VatElectronicItemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>项目名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>数量</p>
         /// </summary>
-        [JsonProperty("Quantity")]
+        [Newtonsoft.Json.JsonProperty("Quantity")]
         public string Quantity{ get; set; }
 
         /// <summary>
         /// <p>规格型号</p>
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// <p>单价</p>
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public string Price{ get; set; }
 
         /// <summary>
         /// <p>金额</p>
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// <p>税率</p>
         /// </summary>
-        [JsonProperty("TaxRate")]
+        [Newtonsoft.Json.JsonProperty("TaxRate")]
         public string TaxRate{ get; set; }
 
         /// <summary>
         /// <p>税额</p>
         /// </summary>
-        [JsonProperty("Tax")]
+        [Newtonsoft.Json.JsonProperty("Tax")]
         public string Tax{ get; set; }
 
         /// <summary>
         /// <p>单位</p>
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
         /// <summary>
         /// <p>运输工具类型</p>
         /// </summary>
-        [JsonProperty("VehicleType")]
+        [Newtonsoft.Json.JsonProperty("VehicleType")]
         public string VehicleType{ get; set; }
 
         /// <summary>
         /// <p>运输工具牌号</p>
         /// </summary>
-        [JsonProperty("VehicleBrand")]
+        [Newtonsoft.Json.JsonProperty("VehicleBrand")]
         public string VehicleBrand{ get; set; }
 
         /// <summary>
         /// <p>起始地</p>
         /// </summary>
-        [JsonProperty("DeparturePlace")]
+        [Newtonsoft.Json.JsonProperty("DeparturePlace")]
         public string DeparturePlace{ get; set; }
 
         /// <summary>
         /// <p>到达地</p>
         /// </summary>
-        [JsonProperty("ArrivalPlace")]
+        [Newtonsoft.Json.JsonProperty("ArrivalPlace")]
         public string ArrivalPlace{ get; set; }
 
         /// <summary>
         /// <p>运输货物名称，仅货物运输服务发票返回</p>
         /// </summary>
-        [JsonProperty("TransportItemsName")]
+        [Newtonsoft.Json.JsonProperty("TransportItemsName")]
         public string TransportItemsName{ get; set; }
 
         /// <summary>
         /// <p>建筑服务发生地，仅建筑发票返回</p>
         /// </summary>
-        [JsonProperty("PlaceOfBuildingService")]
+        [Newtonsoft.Json.JsonProperty("PlaceOfBuildingService")]
         public string PlaceOfBuildingService{ get; set; }
 
         /// <summary>
         /// <p>建筑项目名称，仅建筑发票返回</p>
         /// </summary>
-        [JsonProperty("BuildingName")]
+        [Newtonsoft.Json.JsonProperty("BuildingName")]
         public string BuildingName{ get; set; }
 
         /// <summary>
         /// <p>产权证书/不动产权证号，仅不动产经营租赁服务发票返回</p>
         /// </summary>
-        [JsonProperty("EstateNumber")]
+        [Newtonsoft.Json.JsonProperty("EstateNumber")]
         public string EstateNumber{ get; set; }
 
         /// <summary>
         /// <p>面积单位，仅不动产经营租赁服务发票返回</p>
         /// </summary>
-        [JsonProperty("AreaUnit")]
+        [Newtonsoft.Json.JsonProperty("AreaUnit")]
         public string AreaUnit{ get; set; }
 
         /// <summary>
         /// <p>出行人，仅旅客运输服务发票返回</p>
         /// </summary>
-        [JsonProperty("Traveler")]
+        [Newtonsoft.Json.JsonProperty("Traveler")]
         public string Traveler{ get; set; }
 
         /// <summary>
         /// <p>有效身份证件号，仅旅客运输服务发票返回</p>
         /// </summary>
-        [JsonProperty("TravelerID")]
+        [Newtonsoft.Json.JsonProperty("TravelerID")]
         public string TravelerID{ get; set; }
 
         /// <summary>
         /// <p>出行日期，仅旅客运输服务发票返回</p>
         /// </summary>
-        [JsonProperty("TravelDate")]
+        [Newtonsoft.Json.JsonProperty("TravelDate")]
         public string TravelDate{ get; set; }
 
         /// <summary>
         /// <p>等级，仅旅客运输服务发票返回</p>
         /// </summary>
-        [JsonProperty("TravelLevel")]
+        [Newtonsoft.Json.JsonProperty("TravelLevel")]
         public string TravelLevel{ get; set; }
 
         /// <summary>
         /// <p>通行日期起</p>
         /// </summary>
-        [JsonProperty("DateStart")]
+        [Newtonsoft.Json.JsonProperty("DateStart")]
         public string DateStart{ get; set; }
 
         /// <summary>
         /// <p>通行日期止</p>
         /// </summary>
-        [JsonProperty("DateEnd")]
+        [Newtonsoft.Json.JsonProperty("DateEnd")]
         public string DateEnd{ get; set; }
 
         /// <summary>
         /// <p>车架号</p>
         /// </summary>
-        [JsonProperty("VinNo")]
+        [Newtonsoft.Json.JsonProperty("VinNo")]
         public string VinNo{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterPasswordRequest : AbstractModel
+    public class ModifyClusterPasswordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要修改密码的集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 集群旧密码
         /// </summary>
-        [JsonProperty("OldPassword")]
+        [Newtonsoft.Json.JsonProperty("OldPassword")]
         public string OldPassword{ get; set; }
 
         /// <summary>
         /// 集群旧密码预期失效时间
         /// </summary>
-        [JsonProperty("OldPasswordExpireTime")]
+        [Newtonsoft.Json.JsonProperty("OldPasswordExpireTime")]
         public string OldPasswordExpireTime{ get; set; }
 
         /// <summary>
         /// 集群新密码，密码必须是a-zA-Z0-9的字符,且必须包含数字和大小写字母
         /// </summary>
-        [JsonProperty("NewPassword")]
+        [Newtonsoft.Json.JsonProperty("NewPassword")]
         public string NewPassword{ get; set; }
 
         /// <summary>
         /// 更新模式： `1` 更新密码；`2` 更新旧密码失效时间，默认为`1` 模式
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
 

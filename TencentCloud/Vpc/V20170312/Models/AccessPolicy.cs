@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessPolicy : AbstractModel
+    public class AccessPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目的CIDR
         /// </summary>
-        [JsonProperty("TargetCidr")]
+        [Newtonsoft.Json.JsonProperty("TargetCidr")]
         public string TargetCidr{ get; set; }
 
         /// <summary>
         /// 策略ID
         /// </summary>
-        [JsonProperty("VpnGatewayIdSslAccessPolicyId")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayIdSslAccessPolicyId")]
         public string VpnGatewayIdSslAccessPolicyId{ get; set; }
 
         /// <summary>
         /// 是否对所有用户都生效。1 生效 0不生效
         /// </summary>
-        [JsonProperty("ForAllClient")]
+        [Newtonsoft.Json.JsonProperty("ForAllClient")]
         public ulong? ForAllClient{ get; set; }
 
         /// <summary>
         /// 用户组ID
         /// </summary>
-        [JsonProperty("UserGroupIds")]
+        [Newtonsoft.Json.JsonProperty("UserGroupIds")]
         public string[] UserGroupIds{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// Remark
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

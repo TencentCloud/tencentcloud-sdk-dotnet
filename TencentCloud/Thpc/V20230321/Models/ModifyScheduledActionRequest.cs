@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyScheduledActionRequest : AbstractModel
+    public class ModifyScheduledActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>定时伸缩任务 ID。</p>
         /// </summary>
-        [JsonProperty("ScheduledActionId")]
+        [Newtonsoft.Json.JsonProperty("ScheduledActionId")]
         public string ScheduledActionId{ get; set; }
 
         /// <summary>
         /// <p>定时伸缩任务名称。</p>
         /// </summary>
-        [JsonProperty("ScheduledActionName")]
+        [Newtonsoft.Json.JsonProperty("ScheduledActionName")]
         public string ScheduledActionName{ get; set; }
 
         /// <summary>
         /// <p>定时触发后队列期望节点数。</p>
         /// </summary>
-        [JsonProperty("DesiredCapacity")]
+        [Newtonsoft.Json.JsonProperty("DesiredCapacity")]
         public long? DesiredCapacity{ get; set; }
 
         /// <summary>
         /// <p>任务状态。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

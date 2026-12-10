@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DbURL : AbstractModel
+    public class DbURL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGOS_READ_PRIMARY_AND_SECONDARY：指通过该URI 连接 Mongos 的主节点与从节点。
         /// - MONGOS_READ_SECONDARY_AND_READONLY：指通过该URI 连接 Mongos 的从节点与只读节点。
         /// </summary>
-        [JsonProperty("URLType")]
+        [Newtonsoft.Json.JsonProperty("URLType")]
         public string URLType{ get; set; }
 
         /// <summary>
         /// 实例 URI 形式的连接串访问地址示例。
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
 

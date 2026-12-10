@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupEncryptConfigResponse : AbstractModel
+    public class DescribeBackupEncryptConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>备份是否加密</p><p>枚举值：</p><ul><li>true： 加密</li><li>false： 不加密</li></ul>
         /// </summary>
-        [JsonProperty("BackupEncrypt")]
+        [Newtonsoft.Json.JsonProperty("BackupEncrypt")]
         public bool? BackupEncrypt{ get; set; }
 
         /// <summary>
         /// <p>加密密钥类型。</p><p>枚举值：</p><ul><li>0： 腾讯云托管（默认）</li><li>1： 用户自定义 KMS 密钥</li></ul>
         /// </summary>
-        [JsonProperty("EncryptKeyType")]
+        [Newtonsoft.Json.JsonProperty("EncryptKeyType")]
         public long? EncryptKeyType{ get; set; }
 
         /// <summary>
         /// <p>KMS的密钥ID。</p><p>参数格式：xxxxxxx-xxxx-xxxx-xxxx-xxxxxxx</p>
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// <p>KMS地域信息。</p><p>参数格式：ap-xxxx</p>
         /// </summary>
-        [JsonProperty("KmsRegion")]
+        [Newtonsoft.Json.JsonProperty("KmsRegion")]
         public string KmsRegion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

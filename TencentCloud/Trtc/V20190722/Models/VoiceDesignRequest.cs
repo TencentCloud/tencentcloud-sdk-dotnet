@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceDesignRequest : AbstractModel
+    public class VoiceDesignRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>TRTC的SdkAppId</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>音色名字</p>
         /// </summary>
-        [JsonProperty("VoiceName")]
+        [Newtonsoft.Json.JsonProperty("VoiceName")]
         public string VoiceName{ get; set; }
 
         /// <summary>
         /// <p>音色描述</p>
         /// </summary>
-        [JsonProperty("Prompt")]
+        [Newtonsoft.Json.JsonProperty("Prompt")]
         public string Prompt{ get; set; }
 
         /// <summary>
         /// <p>试听文本</p>
         /// </summary>
-        [JsonProperty("PreviewText")]
+        [Newtonsoft.Json.JsonProperty("PreviewText")]
         public string PreviewText{ get; set; }
 
         /// <summary>
         /// <p>音色设计模型，目前仅支持flow_01_ex，请传入flow_01_ex</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>拓展参数</p>
         /// </summary>
-        [JsonProperty("ExtraParams")]
+        [Newtonsoft.Json.JsonProperty("ExtraParams")]
         public string ExtraParams{ get; set; }
 
 

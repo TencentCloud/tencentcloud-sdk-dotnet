@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadActiveDeviceCountRequest : AbstractModel
+    public class DownloadActiveDeviceCountRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>查询粒度。0:day, 1:week, 2:month, 不传默认为day</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// <p>开始时间。单位秒</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间。单位秒</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>设备组, 不传查询全部</p>
         /// </summary>
-        [JsonProperty("DevGroup")]
+        [Newtonsoft.Json.JsonProperty("DevGroup")]
         public string DevGroup{ get; set; }
 
         /// <summary>
         /// <p>应用ID，指控制台上设备管理中的动态设备应用ID，不传查询全部。</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>license类型, 不传查询全部, 1: 租户月付，2：厂商月付，3：永久授权</p>
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public long? LicenseType{ get; set; }
 
 

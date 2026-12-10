@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDevicesRequest : AbstractModel
+    public class DescribeDevicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产ID集合</p>
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
         /// <summary>
         /// <p>资产名或资产IP，模糊查询</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>暂未使用</p>
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// <p>地域码集合</p>
         /// </summary>
-        [JsonProperty("ApCodeSet")]
+        [Newtonsoft.Json.JsonProperty("ApCodeSet")]
         public string[] ApCodeSet{ get; set; }
 
         /// <summary>
         /// <p>操作系统类型, 1 - Linux, 2 - Windows, 3 - MySQL, 4 - SQLServer</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public ulong? Kind{ get; set; }
 
         /// <summary>
         /// <p>分页偏移位置，默认值为0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// <p>每页条目数量</p><p>取值范围：[0, 500]</p><p>默认值：20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// <p>有该资产访问权限的用户ID集合</p>
         /// </summary>
-        [JsonProperty("AuthorizedUserIdSet")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedUserIdSet")]
         public ulong?[] AuthorizedUserIdSet{ get; set; }
 
         /// <summary>
         /// <p>过滤条件，资产绑定的堡垒机服务ID集合</p>
         /// </summary>
-        [JsonProperty("ResourceIdSet")]
+        [Newtonsoft.Json.JsonProperty("ResourceIdSet")]
         public string[] ResourceIdSet{ get; set; }
 
         /// <summary>
         /// <p>可提供按照多种类型过滤, 1 - Linux, 2 - Windows, 3 - MySQL, 4 - SQLServer</p>
         /// </summary>
-        [JsonProperty("KindSet")]
+        [Newtonsoft.Json.JsonProperty("KindSet")]
         public ulong?[] KindSet{ get; set; }
 
         /// <summary>
         /// <p>资产是否包含托管账号。1，包含；0，不包含</p>
         /// </summary>
-        [JsonProperty("ManagedAccount")]
+        [Newtonsoft.Json.JsonProperty("ManagedAccount")]
         public string ManagedAccount{ get; set; }
 
         /// <summary>
         /// <p>过滤条件，可按照部门ID进行过滤</p>
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// <p>资产所属云账号id</p>
         /// </summary>
-        [JsonProperty("AccountIdSet")]
+        [Newtonsoft.Json.JsonProperty("AccountIdSet")]
         public ulong?[] AccountIdSet{ get; set; }
 
         /// <summary>
         /// <p>云厂商类型，1-腾讯云，2-阿里云</p>
         /// </summary>
-        [JsonProperty("ProviderTypeSet")]
+        [Newtonsoft.Json.JsonProperty("ProviderTypeSet")]
         public ulong?[] ProviderTypeSet{ get; set; }
 
         /// <summary>
         /// <p>同步的云资产状态，标记同步的资产的状态情况，0-已删除,1-正常,2-已隔离,3-已过期</p>
         /// </summary>
-        [JsonProperty("CloudDeviceStatusSet")]
+        [Newtonsoft.Json.JsonProperty("CloudDeviceStatusSet")]
         public ulong?[] CloudDeviceStatusSet{ get; set; }
 
         /// <summary>
         /// <p>过滤条件，可按照标签键、标签进行过滤。如果同时指定标签键和标签过滤条件，它们之间为“AND”的关系</p>
         /// </summary>
-        [JsonProperty("TagFilters")]
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagFilter[] TagFilters{ get; set; }
 
         /// <summary>
         /// <p>过滤数组。支持的Name：<br>BindingStatus 绑定状态</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>所属成员 AppId</p>
         /// </summary>
-        [JsonProperty("OwnerAppIds")]
+        [Newtonsoft.Json.JsonProperty("OwnerAppIds")]
         public ulong?[] OwnerAppIds{ get; set; }
 
 

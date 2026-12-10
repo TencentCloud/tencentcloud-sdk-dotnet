@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNotebookSessionsResponse : AbstractModel
+    public class DescribeNotebookSessionsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// session总数量
         /// </summary>
-        [JsonProperty("TotalElements")]
+        [Newtonsoft.Json.JsonProperty("TotalElements")]
         public long? TotalElements{ get; set; }
 
         /// <summary>
         /// 总页数
         /// </summary>
-        [JsonProperty("TotalPages")]
+        [Newtonsoft.Json.JsonProperty("TotalPages")]
         public long? TotalPages{ get; set; }
 
         /// <summary>
         /// 当前页码
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// 当前页数量
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }
 
         /// <summary>
         /// session列表信息
         /// </summary>
-        [JsonProperty("Sessions")]
+        [Newtonsoft.Json.JsonProperty("Sessions")]
         public NotebookSessions[] Sessions{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

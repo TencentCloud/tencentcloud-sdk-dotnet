@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetClusterSummaryResponse : AbstractModel
+    public class GetClusterSummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络通道总数量
         /// </summary>
-        [JsonProperty("TotalChannelCount")]
+        [Newtonsoft.Json.JsonProperty("TotalChannelCount")]
         public ulong? TotalChannelCount{ get; set; }
 
         /// <summary>
         /// 当前组织创建的通道数量
         /// </summary>
-        [JsonProperty("MyChannelCount")]
+        [Newtonsoft.Json.JsonProperty("MyChannelCount")]
         public ulong? MyChannelCount{ get; set; }
 
         /// <summary>
         /// 当前组织加入的通道数量
         /// </summary>
-        [JsonProperty("JoinChannelCount")]
+        [Newtonsoft.Json.JsonProperty("JoinChannelCount")]
         public ulong? JoinChannelCount{ get; set; }
 
         /// <summary>
         /// 网络节点总数量
         /// </summary>
-        [JsonProperty("TotalPeerCount")]
+        [Newtonsoft.Json.JsonProperty("TotalPeerCount")]
         public ulong? TotalPeerCount{ get; set; }
 
         /// <summary>
         /// 当前组织创建的节点数量
         /// </summary>
-        [JsonProperty("MyPeerCount")]
+        [Newtonsoft.Json.JsonProperty("MyPeerCount")]
         public ulong? MyPeerCount{ get; set; }
 
         /// <summary>
         /// 其他组织创建的节点数量
         /// </summary>
-        [JsonProperty("OrderCount")]
+        [Newtonsoft.Json.JsonProperty("OrderCount")]
         public ulong? OrderCount{ get; set; }
 
         /// <summary>
         /// 网络组织总数量
         /// </summary>
-        [JsonProperty("TotalGroupCount")]
+        [Newtonsoft.Json.JsonProperty("TotalGroupCount")]
         public ulong? TotalGroupCount{ get; set; }
 
         /// <summary>
         /// 当前组织创建的组织数量
         /// </summary>
-        [JsonProperty("MyGroupCount")]
+        [Newtonsoft.Json.JsonProperty("MyGroupCount")]
         public ulong? MyGroupCount{ get; set; }
 
         /// <summary>
         /// 网络智能合约总数量
         /// </summary>
-        [JsonProperty("TotalChaincodeCount")]
+        [Newtonsoft.Json.JsonProperty("TotalChaincodeCount")]
         public ulong? TotalChaincodeCount{ get; set; }
 
         /// <summary>
         /// 最近7天发起的智能合约数量
         /// </summary>
-        [JsonProperty("RecentChaincodeCount")]
+        [Newtonsoft.Json.JsonProperty("RecentChaincodeCount")]
         public ulong? RecentChaincodeCount{ get; set; }
 
         /// <summary>
         /// 当前组织发起的智能合约数量
         /// </summary>
-        [JsonProperty("MyChaincodeCount")]
+        [Newtonsoft.Json.JsonProperty("MyChaincodeCount")]
         public ulong? MyChaincodeCount{ get; set; }
 
         /// <summary>
         /// 当前组织的证书总数量
         /// </summary>
-        [JsonProperty("TotalCertCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCertCount")]
         public ulong? TotalCertCount{ get; set; }
 
         /// <summary>
         /// 颁发给当前组织的证书数量
         /// </summary>
-        [JsonProperty("TlsCertCount")]
+        [Newtonsoft.Json.JsonProperty("TlsCertCount")]
         public ulong? TlsCertCount{ get; set; }
 
         /// <summary>
         /// 网络背书节点证书数量
         /// </summary>
-        [JsonProperty("PeerCertCount")]
+        [Newtonsoft.Json.JsonProperty("PeerCertCount")]
         public ulong? PeerCertCount{ get; set; }
 
         /// <summary>
         /// 当前组织业务证书数量
         /// </summary>
-        [JsonProperty("ClientCertCount")]
+        [Newtonsoft.Json.JsonProperty("ClientCertCount")]
         public ulong? ClientCertCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

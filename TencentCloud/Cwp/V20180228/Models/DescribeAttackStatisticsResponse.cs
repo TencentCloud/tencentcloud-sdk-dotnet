@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAttackStatisticsResponse : AbstractModel
+    public class DescribeAttackStatisticsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总攻击次数
         /// </summary>
-        [JsonProperty("PendingAttackCount")]
+        [Newtonsoft.Json.JsonProperty("PendingAttackCount")]
         public ulong? PendingAttackCount{ get; set; }
 
         /// <summary>
         /// 总尝试攻击次数
         /// </summary>
-        [JsonProperty("PendingTryAttackCount")]
+        [Newtonsoft.Json.JsonProperty("PendingTryAttackCount")]
         public ulong? PendingTryAttackCount{ get; set; }
 
         /// <summary>
         /// 总攻击成功次数
         /// </summary>
-        [JsonProperty("PendingSuccAttackCount")]
+        [Newtonsoft.Json.JsonProperty("PendingSuccAttackCount")]
         public ulong? PendingSuccAttackCount{ get; set; }
 
         /// <summary>
         /// 今日新增攻击次数
         /// </summary>
-        [JsonProperty("PendingNewAttackCount")]
+        [Newtonsoft.Json.JsonProperty("PendingNewAttackCount")]
         public ulong? PendingNewAttackCount{ get; set; }
 
         /// <summary>
         /// 总受攻击资产数量
         /// </summary>
-        [JsonProperty("AttackedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("AttackedAssetCount")]
         public ulong? AttackedAssetCount{ get; set; }
 
         /// <summary>
         /// 今日新增受攻击资产数量
         /// </summary>
-        [JsonProperty("NewAttackedAssetCount")]
+        [Newtonsoft.Json.JsonProperty("NewAttackedAssetCount")]
         public ulong? NewAttackedAssetCount{ get; set; }
 
         /// <summary>
         /// 总受攻击端口数量
         /// </summary>
-        [JsonProperty("AttackedPortCount")]
+        [Newtonsoft.Json.JsonProperty("AttackedPortCount")]
         public ulong? AttackedPortCount{ get; set; }
 
         /// <summary>
         /// 今日新增受攻击端口数量
         /// </summary>
-        [JsonProperty("NewAttackedPortCount")]
+        [Newtonsoft.Json.JsonProperty("NewAttackedPortCount")]
         public ulong? NewAttackedPortCount{ get; set; }
 
         /// <summary>
         /// 总攻击来源ip数量
         /// </summary>
-        [JsonProperty("AttackSrcIpCount")]
+        [Newtonsoft.Json.JsonProperty("AttackSrcIpCount")]
         public ulong? AttackSrcIpCount{ get; set; }
 
         /// <summary>
         /// 今日新增攻击来源ip数量
         /// </summary>
-        [JsonProperty("NewAttackSrcIpCount")]
+        [Newtonsoft.Json.JsonProperty("NewAttackSrcIpCount")]
         public ulong? NewAttackSrcIpCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

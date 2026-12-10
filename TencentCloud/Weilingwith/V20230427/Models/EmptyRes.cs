@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmptyRes : AbstractModel
+    public class EmptyRes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回请求状态,成功ok，失败error
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Action : AbstractModel
+    public class Action : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发至topic
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public TopicAction Topic{ get; set; }
 
         /// <summary>
         /// 转发至第三发
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public ServiceAction Service{ get; set; }
 
         /// <summary>
         /// 转发至第三发Ckafka
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ckafka")]
+        [Newtonsoft.Json.JsonProperty("Ckafka")]
         public CkafkaAction Ckafka{ get; set; }
 
 

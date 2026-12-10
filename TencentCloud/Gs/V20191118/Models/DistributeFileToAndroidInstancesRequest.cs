@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DistributeFileToAndroidInstancesRequest : AbstractModel
+    public class DistributeFileToAndroidInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例 ID 列表
         /// </summary>
-        [JsonProperty("AndroidInstanceIds")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceIds")]
         public string[] AndroidInstanceIds{ get; set; }
 
         /// <summary>
         /// 文件下载 URL
         /// </summary>
-        [JsonProperty("FileURL")]
+        [Newtonsoft.Json.JsonProperty("FileURL")]
         public string FileURL{ get; set; }
 
         /// <summary>
         /// 上传目标目录，只能上传到 /sdcard/ 目录或其子目录下
         /// </summary>
-        [JsonProperty("DestinationDirectory")]
+        [Newtonsoft.Json.JsonProperty("DestinationDirectory")]
         public string DestinationDirectory{ get; set; }
 
         /// <summary>
         /// 目标文件名
         /// </summary>
-        [JsonProperty("DestinationFileName")]
+        [Newtonsoft.Json.JsonProperty("DestinationFileName")]
         public string DestinationFileName{ get; set; }
 
 

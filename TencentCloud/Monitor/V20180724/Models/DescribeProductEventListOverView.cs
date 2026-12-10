@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProductEventListOverView : AbstractModel
+    public class DescribeProductEventListOverView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>状态变更的事件数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StatusChangeAmount")]
+        [Newtonsoft.Json.JsonProperty("StatusChangeAmount")]
         public long? StatusChangeAmount{ get; set; }
 
         /// <summary>
         /// <p>告警状态未配置的事件数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnConfigAlarmAmount")]
+        [Newtonsoft.Json.JsonProperty("UnConfigAlarmAmount")]
         public long? UnConfigAlarmAmount{ get; set; }
 
         /// <summary>
         /// <p>异常事件数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnNormalEventAmount")]
+        [Newtonsoft.Json.JsonProperty("UnNormalEventAmount")]
         public long? UnNormalEventAmount{ get; set; }
 
         /// <summary>
         /// <p>未恢复的事件数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnRecoverAmount")]
+        [Newtonsoft.Json.JsonProperty("UnRecoverAmount")]
         public long? UnRecoverAmount{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoRotationMode : AbstractModel
+    public class VideoRotationMode : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生成的视频是否需要横屏转竖屏。
         /// </summary>
-        [JsonProperty("ActiveVideoRotation")]
+        [Newtonsoft.Json.JsonProperty("ActiveVideoRotation")]
         public bool? ActiveVideoRotation{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KillMySqlThreadsRequest : AbstractModel
+    public class KillMySqlThreadsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDiagDBInstances](https://cloud.tencent.com/document/api/1130/57798) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// kill会话任务的阶段，取值包括："Prepare"-准备阶段，"Commit"-提交阶段。
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
         /// <summary>
         /// 需要kill的sql会话ID列表，通过接口[查询实时线程列表](https://cloud.tencent.com/document/product/1130/57824)
         /// 此参数用于Prepare阶段。
         /// </summary>
-        [JsonProperty("Threads")]
+        [Newtonsoft.Json.JsonProperty("Threads")]
         public long?[] Threads{ get; set; }
 
         /// <summary>
         /// 执行ID，此参数用于Commit阶段。
         /// </summary>
-        [JsonProperty("SqlExecId")]
+        [Newtonsoft.Json.JsonProperty("SqlExecId")]
         public string SqlExecId{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值包括： "mysql" - 云数据库 MySQL， "cynosdb" - 云数据库 CynosDB  for MySQL，默认为"mysql"。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 默认是true，会记录下kill的记录；该参数为true, 则在kill操作前校验目标会话是否存在，存在则继续kill，否则取消kill。为了加快kill速度，可设置为false。
         /// </summary>
-        [JsonProperty("RecordHistory")]
+        [Newtonsoft.Json.JsonProperty("RecordHistory")]
         public bool? RecordHistory{ get; set; }
 
 

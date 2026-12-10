@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteStandardEngineResourceGroupRequest : AbstractModel
+    public class DeleteStandardEngineResourceGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标准引擎资源组名称
         /// </summary>
-        [JsonProperty("EngineResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("EngineResourceGroupName")]
         public string EngineResourceGroupName{ get; set; }
 
 

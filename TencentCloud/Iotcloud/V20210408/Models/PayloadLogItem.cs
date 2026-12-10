@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PayloadLogItem : AbstractModel
+    public class PayloadLogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号id
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 产品id
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 来源类型
         /// </summary>
-        [JsonProperty("SrcType")]
+        [Newtonsoft.Json.JsonProperty("SrcType")]
         public string SrcType{ get; set; }
 
         /// <summary>
         /// 来源名称
         /// </summary>
-        [JsonProperty("SrcName")]
+        [Newtonsoft.Json.JsonProperty("SrcName")]
         public string SrcName{ get; set; }
 
         /// <summary>
         /// 消息topic
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// 内容格式类型
         /// </summary>
-        [JsonProperty("PayloadFormatType")]
+        [Newtonsoft.Json.JsonProperty("PayloadFormatType")]
         public string PayloadFormatType{ get; set; }
 
         /// <summary>
         /// 内容信息
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
         /// <summary>
         /// 请求ID
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// 日期时间
         /// </summary>
-        [JsonProperty("DateTime")]
+        [Newtonsoft.Json.JsonProperty("DateTime")]
         public string DateTime{ get; set; }
 
 

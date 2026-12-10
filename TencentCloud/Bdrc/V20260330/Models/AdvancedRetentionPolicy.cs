@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AdvancedRetentionPolicy : AbstractModel
+    public class AdvancedRetentionPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 保留设定天数中的每天最新的一个备份
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public ulong? Days{ get; set; }
 
         /// <summary>
         /// 保留设置周中的每周最新的一个备份
         /// </summary>
-        [JsonProperty("Weeks")]
+        [Newtonsoft.Json.JsonProperty("Weeks")]
         public ulong? Weeks{ get; set; }
 
         /// <summary>
         /// 保留设置月内的每月最新的一个备份
         /// </summary>
-        [JsonProperty("Months")]
+        [Newtonsoft.Json.JsonProperty("Months")]
         public ulong? Months{ get; set; }
 
         /// <summary>
         /// 保留设置年内的每年最新的一个备份
         /// </summary>
-        [JsonProperty("Years")]
+        [Newtonsoft.Json.JsonProperty("Years")]
         public ulong? Years{ get; set; }
 
 

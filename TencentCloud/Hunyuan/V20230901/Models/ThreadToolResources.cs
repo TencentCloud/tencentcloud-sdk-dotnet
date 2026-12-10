@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThreadToolResources : AbstractModel
+    public class ThreadToolResources : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件 ID 列表
         /// </summary>
-        [JsonProperty("CodeInterpreter")]
+        [Newtonsoft.Json.JsonProperty("CodeInterpreter")]
         public string[] CodeInterpreter{ get; set; }
 
         /// <summary>
         /// 向量存储 ID 列表
         /// </summary>
-        [JsonProperty("VectorStoreIDs")]
+        [Newtonsoft.Json.JsonProperty("VectorStoreIDs")]
         public string[] VectorStoreIDs{ get; set; }
 
 

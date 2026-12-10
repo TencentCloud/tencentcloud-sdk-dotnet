@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTrafficMirrorListenersRequest : AbstractModel
+    public class DescribeTrafficMirrorListenersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流量镜像实例ID。
         /// </summary>
-        [JsonProperty("TrafficMirrorId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMirrorId")]
         public string TrafficMirrorId{ get; set; }
 
         /// <summary>
         /// 分页的偏移量，也即从第几条记录开始查询
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 单次查询返回的条目数，默认值：500。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 待搜索的负载均衡Id。
         /// </summary>
-        [JsonProperty("SearchLoadBalancerIds")]
+        [Newtonsoft.Json.JsonProperty("SearchLoadBalancerIds")]
         public string[] SearchLoadBalancerIds{ get; set; }
 
         /// <summary>
         /// 待搜索的负载均衡名称。
         /// </summary>
-        [JsonProperty("SearchLoadBalancerNames")]
+        [Newtonsoft.Json.JsonProperty("SearchLoadBalancerNames")]
         public string[] SearchLoadBalancerNames{ get; set; }
 
         /// <summary>
         /// 待搜索的Vip。
         /// </summary>
-        [JsonProperty("SearchVips")]
+        [Newtonsoft.Json.JsonProperty("SearchVips")]
         public string[] SearchVips{ get; set; }
 
         /// <summary>
         /// 待搜索的监听器ID。
         /// </summary>
-        [JsonProperty("SearchListenerIds")]
+        [Newtonsoft.Json.JsonProperty("SearchListenerIds")]
         public string[] SearchListenerIds{ get; set; }
 
         /// <summary>
         /// 待搜索的监听器名称。
         /// </summary>
-        [JsonProperty("SearchListenerNames")]
+        [Newtonsoft.Json.JsonProperty("SearchListenerNames")]
         public string[] SearchListenerNames{ get; set; }
 
         /// <summary>
         /// 待搜索的协议名称。
         /// </summary>
-        [JsonProperty("SearchProtocols")]
+        [Newtonsoft.Json.JsonProperty("SearchProtocols")]
         public string[] SearchProtocols{ get; set; }
 
         /// <summary>
         /// 待搜索的端口。
         /// </summary>
-        [JsonProperty("SearchLoadBalancerPorts")]
+        [Newtonsoft.Json.JsonProperty("SearchLoadBalancerPorts")]
         public ulong?[] SearchLoadBalancerPorts{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfs.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PGroupRuleInfo : AbstractModel
+    public class PGroupRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// 允许访问的客户端IP
         /// </summary>
-        [JsonProperty("AuthClientIp")]
+        [Newtonsoft.Json.JsonProperty("AuthClientIp")]
         public string AuthClientIp{ get; set; }
 
         /// <summary>
         /// 读写权限, ro为只读，rw为读写
         /// </summary>
-        [JsonProperty("RWPermission")]
+        [Newtonsoft.Json.JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Cfs.V20190719.Models
         /// root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
         /// no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
         /// </summary>
-        [JsonProperty("UserPermission")]
+        [Newtonsoft.Json.JsonProperty("UserPermission")]
         public string UserPermission{ get; set; }
 
         /// <summary>
         /// 规则优先级，1-100。 其中 1 为最高，100为最低
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
 
 

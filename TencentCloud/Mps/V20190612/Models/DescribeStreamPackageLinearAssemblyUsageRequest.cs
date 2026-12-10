@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamPackageLinearAssemblyUsageRequest : AbstractModel
+    public class DescribeStreamPackageLinearAssemblyUsageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 维度，可选值：summary对应false；detail 对应true
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public bool? Dimension{ get; set; }
 
         /// <summary>
         /// 要查询的频道ID列表
         /// </summary>
-        [JsonProperty("ChannelIds")]
+        [Newtonsoft.Json.JsonProperty("ChannelIds")]
         public string[] ChannelIds{ get; set; }
 
         /// <summary>
         /// 要查询的频道类型，可选Basic/Standard；若为空，默认查询所有类型
         /// </summary>
-        [JsonProperty("ChannelTiers")]
+        [Newtonsoft.Json.JsonProperty("ChannelTiers")]
         public string[] ChannelTiers{ get; set; }
 
 

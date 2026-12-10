@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MoveResourceRequest : AbstractModel
+    public class MoveResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台 Id，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 待移动的原始资源信息，包含原始媒体或分类资源，以及资源归属。
         /// </summary>
-        [JsonProperty("SourceResource")]
+        [Newtonsoft.Json.JsonProperty("SourceResource")]
         public ResourceInfo SourceResource{ get; set; }
 
         /// <summary>
         /// 目标信息，包含分类及归属，仅支持移动资源到分类。
         /// </summary>
-        [JsonProperty("DestinationResource")]
+        [Newtonsoft.Json.JsonProperty("DestinationResource")]
         public ResourceInfo DestinationResource{ get; set; }
 
         /// <summary>
         /// 操作者。如不填，默认为 `cmeid_system`，表示平台管理员操作，可以移动任务资源。如果指定操作者，则操作者必须对源及目标资源有写权限。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClientConnection : AbstractModel
+    public class ClientConnection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户端与服务器连接时每秒允许的最大查询数
         /// </summary>
-        [JsonProperty("QPS")]
+        [Newtonsoft.Json.JsonProperty("QPS")]
         public float? QPS{ get; set; }
 
         /// <summary>
         /// 客户端在短时间内超过QPS限制的突发请求数量
         /// </summary>
-        [JsonProperty("Burst")]
+        [Newtonsoft.Json.JsonProperty("Burst")]
         public ulong? Burst{ get; set; }
 
 

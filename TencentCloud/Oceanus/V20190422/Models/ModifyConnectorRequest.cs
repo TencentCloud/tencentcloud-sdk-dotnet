@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyConnectorRequest : AbstractModel
+    public class ModifyConnectorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
         /// connector ID
         /// </summary>
-        [JsonProperty("ConnectorResourceId")]
+        [Newtonsoft.Json.JsonProperty("ConnectorResourceId")]
         public string ConnectorResourceId{ get; set; }
 
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源版本
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public long? VersionId{ get; set; }
 
         /// <summary>
         /// 连接器名称
         /// </summary>
-        [JsonProperty("Connector")]
+        [Newtonsoft.Json.JsonProperty("Connector")]
         public string Connector{ get; set; }
 
         /// <summary>
         /// 连接方式
         /// </summary>
-        [JsonProperty("ConnectionMethod")]
+        [Newtonsoft.Json.JsonProperty("ConnectionMethod")]
         public string ConnectionMethod{ get; set; }
 
 

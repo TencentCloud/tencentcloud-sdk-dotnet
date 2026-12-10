@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AutoDenyDetail : AbstractModel
+    public class AutoDenyDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 攻击封禁类型标签
         /// </summary>
-        [JsonProperty("AttackTags")]
+        [Newtonsoft.Json.JsonProperty("AttackTags")]
         public string[] AttackTags{ get; set; }
 
         /// <summary>
         /// 攻击次数阈值
         /// </summary>
-        [JsonProperty("AttackThreshold")]
+        [Newtonsoft.Json.JsonProperty("AttackThreshold")]
         public long? AttackThreshold{ get; set; }
 
         /// <summary>
         /// 自动封禁状态
         /// </summary>
-        [JsonProperty("DefenseStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenseStatus")]
         public long? DefenseStatus{ get; set; }
 
         /// <summary>
         /// 攻击时间阈值
         /// </summary>
-        [JsonProperty("TimeThreshold")]
+        [Newtonsoft.Json.JsonProperty("TimeThreshold")]
         public long? TimeThreshold{ get; set; }
 
         /// <summary>
         /// 自动封禁时间
         /// </summary>
-        [JsonProperty("DenyTimeThreshold")]
+        [Newtonsoft.Json.JsonProperty("DenyTimeThreshold")]
         public long? DenyTimeThreshold{ get; set; }
 
         /// <summary>
         /// 最后更新时间
         /// </summary>
-        [JsonProperty("LastUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTime")]
         public string LastUpdateTime{ get; set; }
 
 

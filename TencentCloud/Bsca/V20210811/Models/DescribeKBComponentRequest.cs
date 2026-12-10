@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bsca.V20210811.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKBComponentRequest : AbstractModel
+    public class DescribeKBComponentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组件的PURL
         /// </summary>
-        [JsonProperty("PURL")]
+        [Newtonsoft.Json.JsonProperty("PURL")]
         public PURL PURL{ get; set; }
 
 

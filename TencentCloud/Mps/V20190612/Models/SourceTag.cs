@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceTag : AbstractModel
+    public class SourceTag : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// sourcetag的key，支持1-50位的大写字母、数字、下划线、中划线
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// sourcetag的value，支持1-200位的字母、数字下划线、中划线、英文句号、百分号（%）
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
 

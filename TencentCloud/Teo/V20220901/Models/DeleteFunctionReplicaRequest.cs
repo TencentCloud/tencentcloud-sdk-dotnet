@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFunctionReplicaRequest : AbstractModel
+    public class DeleteFunctionReplicaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 函数 ID。
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// 需要删除的函数的副本名称。支持以列表的形式传入。
         /// </summary>
-        [JsonProperty("ReplicaNames")]
+        [Newtonsoft.Json.JsonProperty("ReplicaNames")]
         public string[] ReplicaNames{ get; set; }
 
 

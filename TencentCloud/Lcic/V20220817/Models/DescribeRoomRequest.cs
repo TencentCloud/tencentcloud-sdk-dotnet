@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoomRequest : AbstractModel
+    public class DescribeRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>课堂Id。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// <p>请求RTMP推流链接，0：否，1：是，默认为0。</p>
         /// </summary>
-        [JsonProperty("RTMPStreamingURL")]
+        [Newtonsoft.Json.JsonProperty("RTMPStreamingURL")]
         public ulong? RTMPStreamingURL{ get; set; }
 
 

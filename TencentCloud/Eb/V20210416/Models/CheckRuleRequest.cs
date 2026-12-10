@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckRuleRequest : AbstractModel
+    public class CheckRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Event信息
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public string Event{ get; set; }
 
         /// <summary>
         /// EventPattern信息
         /// </summary>
-        [JsonProperty("EventPattern")]
+        [Newtonsoft.Json.JsonProperty("EventPattern")]
         public string EventPattern{ get; set; }
 
 

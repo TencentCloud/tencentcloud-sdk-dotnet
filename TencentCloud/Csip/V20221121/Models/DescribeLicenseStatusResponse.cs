@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLicenseStatusResponse : AbstractModel
+    public class DescribeLicenseStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>授权状态列表（旗舰版→专业版→RASP）</p>
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public LicenseStatusItem[] List{ get; set; }
 
         /// <summary>
         /// <p>自动加购开关 0-关 1-开</p>
         /// </summary>
-        [JsonProperty("AutoRepurchaseSwitch")]
+        [Newtonsoft.Json.JsonProperty("AutoRepurchaseSwitch")]
         public long? AutoRepurchaseSwitch{ get; set; }
 
         /// <summary>
         /// <p>合并剩余解绑次数 = (旗舰版total + 专业版total) × 2 - 当月已解绑次数</p>
         /// </summary>
-        [JsonProperty("UnbindCountLeft")]
+        [Newtonsoft.Json.JsonProperty("UnbindCountLeft")]
         public long? UnbindCountLeft{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

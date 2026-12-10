@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindStorageSourceRequest : AbstractModel
+    public class BindStorageSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境ID
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 存储源
         /// </summary>
-        [JsonProperty("StorageConfig")]
+        [Newtonsoft.Json.JsonProperty("StorageConfig")]
         public ExternalStorage StorageConfig{ get; set; }
 
 

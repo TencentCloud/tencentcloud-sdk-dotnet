@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBanStatusRequest : AbstractModel
+    public class ModifyBanStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 阻断开关状态: 0 -- 关闭 1 -- 高级阻断 2 -- 基础阻断(只阻断情报库黑ip)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 是否开启智能过白模式
         /// </summary>
-        [JsonProperty("OpenSmartMode")]
+        [Newtonsoft.Json.JsonProperty("OpenSmartMode")]
         public bool? OpenSmartMode{ get; set; }
 
 

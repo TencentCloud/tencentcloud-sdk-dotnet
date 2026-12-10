@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServicesCallInfoRequest : AbstractModel
+    public class DescribeServicesCallInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 推理服务ID列表
         /// </summary>
-        [JsonProperty("ServiceIds")]
+        [Newtonsoft.Json.JsonProperty("ServiceIds")]
         public string[] ServiceIds{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

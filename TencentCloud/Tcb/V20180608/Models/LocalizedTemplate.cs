@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocalizedTemplate : AbstractModel
+    public class LocalizedTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>中文</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ZhCN")]
+        [Newtonsoft.Json.JsonProperty("ZhCN")]
         public string ZhCN{ get; set; }
 
         /// <summary>
         /// <p>英文</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnUS")]
+        [Newtonsoft.Json.JsonProperty("EnUS")]
         public string EnUS{ get; set; }
 
         /// <summary>
         /// <p>中文主题</p><p>入参限制：长度限制100字符以内，仅允许：{{.VerificationCode}}、{{.Usage}}、{{.Email}}、{{.ExpireMinutes}}、{{.ConfirmationURL}}，未知变量拒绝</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubjectZhCN")]
+        [Newtonsoft.Json.JsonProperty("SubjectZhCN")]
         public string SubjectZhCN{ get; set; }
 
         /// <summary>
         /// <p>英文主题</p><p>入参限制：长度限制100字符以内，仅允许：{{.VerificationCode}}、{{.Usage}}、{{.Email}}、{{.ExpireMinutes}}、{{.ConfirmationURL}}，未知变量拒绝</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubjectEnUS")]
+        [Newtonsoft.Json.JsonProperty("SubjectEnUS")]
         public string SubjectEnUS{ get; set; }
 
         /// <summary>
         /// <p>中文发件人</p><p>入参限制：长度限制50字符以内，静态纯文本，不支持变量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SenderNameZhCN")]
+        [Newtonsoft.Json.JsonProperty("SenderNameZhCN")]
         public string SenderNameZhCN{ get; set; }
 
         /// <summary>
         /// <p>英文发件人</p><p>默认值：长度限制50字符以内，静态纯文本，不支持变量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SenderNameEnUS")]
+        [Newtonsoft.Json.JsonProperty("SenderNameEnUS")]
         public string SenderNameEnUS{ get; set; }
 
 

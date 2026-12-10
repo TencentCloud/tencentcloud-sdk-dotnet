@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEipAclRequest : AbstractModel
+    public class CreateEipAclRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACL 名称
         /// </summary>
-        [JsonProperty("AclName")]
+        [Newtonsoft.Json.JsonProperty("AclName")]
         public string AclName{ get; set; }
 
         /// <summary>
         /// ACL 状态 0：无状态，1：有状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
 

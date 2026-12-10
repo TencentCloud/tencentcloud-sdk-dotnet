@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryEnterpriseBasicInfoRequest : AbstractModel
+    public class QueryEnterpriseBasicInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>统一社会信用代码。CreditCode、EntName 必须提供一个，如果都提供，只使用 CreditCode。</p>
         /// </summary>
-        [JsonProperty("CreditCode")]
+        [Newtonsoft.Json.JsonProperty("CreditCode")]
         public string CreditCode{ get; set; }
 
         /// <summary>
         /// <p>企业名称。CreditCode、EntName 必须提供一个，如果都提供，只使用 CreditCode。</p>
         /// </summary>
-        [JsonProperty("EntName")]
+        [Newtonsoft.Json.JsonProperty("EntName")]
         public string EntName{ get; set; }
 
 

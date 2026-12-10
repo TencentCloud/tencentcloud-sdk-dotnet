@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupStatisticsModel : AbstractModel
+    public class BackupStatisticsModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>总备份每天平均大小,单位Byte</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AverageSizePerDay")]
+        [Newtonsoft.Json.JsonProperty("AverageSizePerDay")]
         public long? AverageSizePerDay{ get; set; }
 
         /// <summary>
         /// <p>数据备份大小，单位Byte</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataBackupSize")]
+        [Newtonsoft.Json.JsonProperty("DataBackupSize")]
         public long? DataBackupSize{ get; set; }
 
         /// <summary>
         /// <p>日志备份大小，单位Byte</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogBackupSize")]
+        [Newtonsoft.Json.JsonProperty("LogBackupSize")]
         public long? LogBackupSize{ get; set; }
 
         /// <summary>
         /// <p>总备份集个数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>总备份大小，单位Byte</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalSize")]
+        [Newtonsoft.Json.JsonProperty("TotalSize")]
         public long? TotalSize{ get; set; }
 
 

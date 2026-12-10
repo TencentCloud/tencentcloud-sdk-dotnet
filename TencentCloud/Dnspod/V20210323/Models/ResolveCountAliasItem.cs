@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResolveCountAliasItem : AbstractModel
+    public class ResolveCountAliasItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名解析量统计信息
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public ResolveCountInfo Info{ get; set; }
 
         /// <summary>
         /// 解析量明细
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public ResolveCountDataItem[] Data{ get; set; }
 
 

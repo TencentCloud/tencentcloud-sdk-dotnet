@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdid.V20210519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryCPTRequest : AbstractModel
+    public class QueryCPTRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DID应用id
         /// </summary>
-        [JsonProperty("DAPId")]
+        [Newtonsoft.Json.JsonProperty("DAPId")]
         public ulong? DAPId{ get; set; }
 
         /// <summary>
         /// 凭证模板id
         /// </summary>
-        [JsonProperty("CPTId")]
+        [Newtonsoft.Json.JsonProperty("CPTId")]
         public long? CPTId{ get; set; }
 
 

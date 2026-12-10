@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePushBandwidthAndFluxListRequest : AbstractModel
+    public class DescribePushBandwidthAndFluxListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）YYYY-MM-DD hh:mm:ss：使用此格式时，默认代表北京时间。
         /// 支持最近两个月的查询，查询开始和结束时间跨度不支持超过31天。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -39,13 +37,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 2）YYYY-MM-DD hh:mm:ss：使用此格式时，默认代表北京时间。
         /// 支持最近两个月的查询，查询开始和结束时间跨度不支持超过31天。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 域名，可以填多个，若不填，表示总体数据。
         /// </summary>
-        [JsonProperty("PushDomains")]
+        [Newtonsoft.Json.JsonProperty("PushDomains")]
         public string[] PushDomains{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// Oversea：则查询国际/港澳台（境外）数据，
         /// 不填则默认查询全球地区（境内+境外）的数据。
         /// </summary>
-        [JsonProperty("MainlandOrOversea")]
+        [Newtonsoft.Json.JsonProperty("MainlandOrOversea")]
         public string MainlandOrOversea{ get; set; }
 
         /// <summary>
@@ -64,7 +62,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 1440：天粒度（跨度不支持超过一个月）。
         /// 默认值：5。
         /// </summary>
-        [JsonProperty("Granularity")]
+        [Newtonsoft.Json.JsonProperty("Granularity")]
         public ulong? Granularity{ get; set; }
 
         /// <summary>
@@ -79,14 +77,14 @@ namespace TencentCloud.Live.V20180801.Models
         /// Middle East 中东
         /// Africa 非洲。
         /// </summary>
-        [JsonProperty("RegionNames")]
+        [Newtonsoft.Json.JsonProperty("RegionNames")]
         public string[] RegionNames{ get; set; }
 
         /// <summary>
         /// 国家，映射表参照如下文档：
         /// https://cloud.tencent.com/document/product/267/34019。
         /// </summary>
-        [JsonProperty("CountryNames")]
+        [Newtonsoft.Json.JsonProperty("CountryNames")]
         public string[] CountryNames{ get; set; }
 
 

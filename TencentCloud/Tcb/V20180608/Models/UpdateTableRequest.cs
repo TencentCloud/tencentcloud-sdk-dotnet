@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTableRequest : AbstractModel
+    public class UpdateTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表名</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>FlexDB实例ID</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>待删除索引信息</p>
         /// </summary>
-        [JsonProperty("DropIndexes")]
+        [Newtonsoft.Json.JsonProperty("DropIndexes")]
         public DropIndex[] DropIndexes{ get; set; }
 
         /// <summary>
         /// <p>待创建索引信息</p>
         /// </summary>
-        [JsonProperty("CreateIndexes")]
+        [Newtonsoft.Json.JsonProperty("CreateIndexes")]
         public CreateIndex[] CreateIndexes{ get; set; }
 
         /// <summary>
         /// <p>云开发环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>MongoDB连接器配置</p>
         /// </summary>
-        [JsonProperty("MongoConnector")]
+        [Newtonsoft.Json.JsonProperty("MongoConnector")]
         public MongoConnector MongoConnector{ get; set; }
 
 

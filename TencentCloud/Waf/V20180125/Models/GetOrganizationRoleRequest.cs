@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetOrganizationRoleRequest : AbstractModel
+    public class GetOrganizationRoleRequest : TencentCloud.Common.AbstractModel
     {
         
 

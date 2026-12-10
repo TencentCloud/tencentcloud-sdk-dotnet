@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DecribeSuggestRiskLevelMatrixRequest : AbstractModel
+    public class DecribeSuggestRiskLevelMatrixRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dspaId
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 分类分级等级列表
         /// </summary>
-        [JsonProperty("SensitiveLevelList")]
+        [Newtonsoft.Json.JsonProperty("SensitiveLevelList")]
         public RiskMatrixLevel[] SensitiveLevelList{ get; set; }
 
         /// <summary>
         /// 脆弱项等级列表
         /// </summary>
-        [JsonProperty("VulnerabilityLevelList")]
+        [Newtonsoft.Json.JsonProperty("VulnerabilityLevelList")]
         public RiskMatrixLevel[] VulnerabilityLevelList{ get; set; }
 
 

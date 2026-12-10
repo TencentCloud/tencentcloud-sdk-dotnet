@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserGroupTreeNodeDTO : AbstractModel
+    public class UserGroupTreeNodeDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户组id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public long? GroupId{ get; set; }
 
         /// <summary>
         /// 是否查询子节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueryChildNodes")]
+        [Newtonsoft.Json.JsonProperty("QueryChildNodes")]
         public bool? QueryChildNodes{ get; set; }
 
 

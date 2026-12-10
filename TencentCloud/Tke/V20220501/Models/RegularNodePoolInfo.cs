@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegularNodePoolInfo : AbstractModel
+    public class RegularNodePoolInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// LaunchConfigurationId 配置
         /// </summary>
-        [JsonProperty("LaunchConfigurationId")]
+        [Newtonsoft.Json.JsonProperty("LaunchConfigurationId")]
         public string LaunchConfigurationId{ get; set; }
 
         /// <summary>
         /// AutoscalingGroupId 分组id
         /// </summary>
-        [JsonProperty("AutoscalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingGroupId")]
         public string AutoscalingGroupId{ get; set; }
 
         /// <summary>
         /// NodeCountSummary 节点列表
         /// </summary>
-        [JsonProperty("NodeCountSummary")]
+        [Newtonsoft.Json.JsonProperty("NodeCountSummary")]
         public NodeCountSummary NodeCountSummary{ get; set; }
 
         /// <summary>
         /// 状态信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutoscalingGroupStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoscalingGroupStatus")]
         public string AutoscalingGroupStatus{ get; set; }
 
         /// <summary>
         /// 最大节点数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxNodesNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodesNum")]
         public long? MaxNodesNum{ get; set; }
 
         /// <summary>
         /// 最小节点数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinNodesNum")]
+        [Newtonsoft.Json.JsonProperty("MinNodesNum")]
         public long? MinNodesNum{ get; set; }
 
         /// <summary>
         /// 期望的节点数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DesiredNodesNum")]
+        [Newtonsoft.Json.JsonProperty("DesiredNodesNum")]
         public long? DesiredNodesNum{ get; set; }
 
         /// <summary>
         /// 节点池osName
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodePoolOs")]
+        [Newtonsoft.Json.JsonProperty("NodePoolOs")]
         public string NodePoolOs{ get; set; }
 
         /// <summary>
         /// 节点配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceAdvancedSettings")]
+        [Newtonsoft.Json.JsonProperty("InstanceAdvancedSettings")]
         public InstanceAdvancedSettings InstanceAdvancedSettings{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BalanceTransaction : AbstractModel
+    public class BalanceTransaction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账户类型：1-设备接入 2-云存。
         /// </summary>
-        [JsonProperty("AccountType")]
+        [Newtonsoft.Json.JsonProperty("AccountType")]
         public ulong? AccountType{ get; set; }
 
         /// <summary>
         /// 账户变更类型：Rechareg-充值；CreateOrder-新购。
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 流水ID。
         /// </summary>
-        [JsonProperty("DealId")]
+        [Newtonsoft.Json.JsonProperty("DealId")]
         public string DealId{ get; set; }
 
         /// <summary>
         /// 变更金额，单位：分（人民币）。
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public ulong? Amount{ get; set; }
 
         /// <summary>
         /// 变更后账户余额，单位：分（人民币）。
         /// </summary>
-        [JsonProperty("Balance")]
+        [Newtonsoft.Json.JsonProperty("Balance")]
         public ulong? Balance{ get; set; }
 
         /// <summary>
         /// 变更时间。
         /// </summary>
-        [JsonProperty("OperationTime")]
+        [Newtonsoft.Json.JsonProperty("OperationTime")]
         public long? OperationTime{ get; set; }
 
 

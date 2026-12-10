@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HiddenMarkInfo : AbstractModel
+    public class HiddenMarkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字水印路径,，如果不从Cos拉取水印，则必填
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 数字水印频率，可选值：[1,256]，默认值为30
         /// </summary>
-        [JsonProperty("Frequency")]
+        [Newtonsoft.Json.JsonProperty("Frequency")]
         public long? Frequency{ get; set; }
 
         /// <summary>
         /// 数字水印强度，可选值：[32,128]，默认值为64
         /// </summary>
-        [JsonProperty("Strength")]
+        [Newtonsoft.Json.JsonProperty("Strength")]
         public long? Strength{ get; set; }
 
         /// <summary>
         /// 数字水印的Cos 信息，从Cos上拉取图片水印时必填。
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public CosInfo CosInfo{ get; set; }
 
 

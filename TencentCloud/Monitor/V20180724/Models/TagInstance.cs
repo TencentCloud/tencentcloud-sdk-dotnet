@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TagInstance : AbstractModel
+    public class TagInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签Key
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 标签Value
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 实例个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceSum")]
+        [Newtonsoft.Json.JsonProperty("InstanceSum")]
         public long? InstanceSum{ get; set; }
 
         /// <summary>
         /// 产品类型，如：cvm
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 地域ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
         /// 绑定状态，2：绑定成功，1：绑定中
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BindingStatus")]
+        [Newtonsoft.Json.JsonProperty("BindingStatus")]
         public long? BindingStatus{ get; set; }
 
         /// <summary>
         /// 标签状态，2：标签存在，1：标签不存在
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagStatus")]
+        [Newtonsoft.Json.JsonProperty("TagStatus")]
         public long? TagStatus{ get; set; }
 
 

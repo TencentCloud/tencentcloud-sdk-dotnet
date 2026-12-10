@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateFirmwareRequest : AbstractModel
+    public class UpdateFirmwareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 固件新的版本号
         /// </summary>
-        [JsonProperty("FirmwareVersion")]
+        [Newtonsoft.Json.JsonProperty("FirmwareVersion")]
         public string FirmwareVersion{ get; set; }
 
         /// <summary>
         /// 固件原版本号
         /// </summary>
-        [JsonProperty("FirmwareOriVersion")]
+        [Newtonsoft.Json.JsonProperty("FirmwareOriVersion")]
         public string FirmwareOriVersion{ get; set; }
 
         /// <summary>
         /// 固件升级方式；0 静默升级 1 用户确认升级   不填默认静默升级
         /// </summary>
-        [JsonProperty("UpgradeMethod")]
+        [Newtonsoft.Json.JsonProperty("UpgradeMethod")]
         public ulong? UpgradeMethod{ get; set; }
 
 

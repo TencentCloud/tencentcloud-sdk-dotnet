@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransitionOperation : AbstractModel
+    public class TransitionOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// </li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

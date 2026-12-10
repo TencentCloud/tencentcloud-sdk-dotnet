@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceListResponse : AbstractModel
+    public class DescribeResourceListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总记录数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
@@ -63,19 +61,19 @@ namespace TencentCloud.Dayu.V20180709.Models
         /// "Key": "GFBandwidth" 表示资源实例的保底业务带宽，只针对高防IP
         /// "Key": "ServiceBandwidth" 表示资源实例的保底业务带宽，只针对高防IP专业版
         /// </summary>
-        [JsonProperty("ServicePacks")]
+        [Newtonsoft.Json.JsonProperty("ServicePacks")]
         public KeyValueRecord[] ServicePacks{ get; set; }
 
         /// <summary>
         /// 大禹子产品代号（bgp表示独享包；bgp-multip表示共享包；bgpip表示高防IP；net表示高防IP专业版）
         /// </summary>
-        [JsonProperty("Business")]
+        [Newtonsoft.Json.JsonProperty("Business")]
         public string Business{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

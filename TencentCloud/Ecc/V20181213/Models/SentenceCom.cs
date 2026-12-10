@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ecc.V20181213.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SentenceCom : AbstractModel
+    public class SentenceCom : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 句子错误纠正信息
         /// </summary>
-        [JsonProperty("Suggestions")]
+        [Newtonsoft.Json.JsonProperty("Suggestions")]
         public SentenceSuggest[] Suggestions{ get; set; }
 
         /// <summary>
         /// 句子信息
         /// </summary>
-        [JsonProperty("Sentence")]
+        [Newtonsoft.Json.JsonProperty("Sentence")]
         public SentenceItem Sentence{ get; set; }
 
 

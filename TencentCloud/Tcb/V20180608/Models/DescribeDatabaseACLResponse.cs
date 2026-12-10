@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDatabaseACLResponse : AbstractModel
+    public class DescribeDatabaseACLResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,13 +29,13 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// <li> ADMINWRITE：所有用户可读，仅管理员可写</li>
         /// <li> ADMINONLY：仅管理员可读写</li>
         /// </summary>
-        [JsonProperty("AclTag")]
+        [Newtonsoft.Json.JsonProperty("AclTag")]
         public string AclTag{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

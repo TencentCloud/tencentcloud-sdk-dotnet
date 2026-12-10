@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CharacterSize : AbstractModel
+    public class CharacterSize : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最大字符数</p>
         /// </summary>
-        [JsonProperty("MaxCharSize")]
+        [Newtonsoft.Json.JsonProperty("MaxCharSize")]
         public string MaxCharSize{ get; set; }
 
         /// <summary>
         /// <p>超量字符数</p>
         /// </summary>
-        [JsonProperty("OverCharSize")]
+        [Newtonsoft.Json.JsonProperty("OverCharSize")]
         public string OverCharSize{ get; set; }
 
         /// <summary>
         /// <p>已用字符数</p>
         /// </summary>
-        [JsonProperty("UsedCharSize")]
+        [Newtonsoft.Json.JsonProperty("UsedCharSize")]
         public string UsedCharSize{ get; set; }
 
 

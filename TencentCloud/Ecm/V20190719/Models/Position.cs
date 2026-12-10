@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Position : AbstractModel
+    public class Position : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例所在的Zone的信息。
         /// </summary>
-        [JsonProperty("ZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("ZoneInfo")]
         public ZoneInfo ZoneInfo{ get; set; }
 
         /// <summary>
         /// 实例所在的国家的信息。
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public Country Country{ get; set; }
 
         /// <summary>
         /// 实例所在的Area的信息。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public Area Area{ get; set; }
 
         /// <summary>
         /// 实例所在的省份的信息。
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public Province Province{ get; set; }
 
         /// <summary>
         /// 实例所在的城市的信息。
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public City City{ get; set; }
 
         /// <summary>
         /// 实例所在的Region的信息。
         /// </summary>
-        [JsonProperty("RegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RegionInfo")]
         public RegionInfo RegionInfo{ get; set; }
 
         /// <summary>
         /// 实例是否支持ipv6
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ipv6Supported")]
+        [Newtonsoft.Json.JsonProperty("Ipv6Supported")]
         public bool? Ipv6Supported{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PushLogInfo : AbstractModel
+    public class PushLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志名称。
         /// </summary>
-        [JsonProperty("LogName")]
+        [Newtonsoft.Json.JsonProperty("LogName")]
         public string LogName{ get; set; }
 
         /// <summary>
         /// 日志下载地址。
         /// </summary>
-        [JsonProperty("LogUrl")]
+        [Newtonsoft.Json.JsonProperty("LogUrl")]
         public string LogUrl{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 注意：
         /// 1. 北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("LogTime")]
+        [Newtonsoft.Json.JsonProperty("LogTime")]
         public string LogTime{ get; set; }
 
         /// <summary>
         /// 文件大小，单位字节。
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
 

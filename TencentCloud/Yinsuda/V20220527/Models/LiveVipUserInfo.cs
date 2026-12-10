@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveVipUserInfo : AbstractModel
+    public class LiveVipUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 房间标识。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 直播会员结束时间。
         /// </summary>
-        [JsonProperty("LiveVipEndTime")]
+        [Newtonsoft.Json.JsonProperty("LiveVipEndTime")]
         public string LiveVipEndTime{ get; set; }
 
         /// <summary>
         /// 会员生效状态
         /// <li>Valid：生效</li><li>Invalid：无效</li>
         /// </summary>
-        [JsonProperty("LiveVipStatus")]
+        [Newtonsoft.Json.JsonProperty("LiveVipStatus")]
         public string LiveVipStatus{ get; set; }
 
 

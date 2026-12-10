@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSGeoIPBlockConfigRelation : AbstractModel
+    public class DDoSGeoIPBlockConfigRelation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DDoS区域封禁配置
         /// </summary>
-        [JsonProperty("GeoIPBlockConfig")]
+        [Newtonsoft.Json.JsonProperty("GeoIPBlockConfig")]
         public DDoSGeoIPBlockConfig GeoIPBlockConfig{ get; set; }
 
         /// <summary>
         /// 配置所属的资源实例
         /// </summary>
-        [JsonProperty("InstanceDetailList")]
+        [Newtonsoft.Json.JsonProperty("InstanceDetailList")]
         public InstanceRelation[] InstanceDetailList{ get; set; }
 
 

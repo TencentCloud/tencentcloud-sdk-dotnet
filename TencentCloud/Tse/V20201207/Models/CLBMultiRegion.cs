@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CLBMultiRegion : AbstractModel
+    public class CLBMultiRegion : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用多可用区
         /// </summary>
-        [JsonProperty("CLBMultiZoneFlag")]
+        [Newtonsoft.Json.JsonProperty("CLBMultiZoneFlag")]
         public bool? CLBMultiZoneFlag{ get; set; }
 
         /// <summary>
         /// 主可用区信息
         /// </summary>
-        [JsonProperty("CLBMasterZone")]
+        [Newtonsoft.Json.JsonProperty("CLBMasterZone")]
         public string CLBMasterZone{ get; set; }
 
         /// <summary>
         /// 备可用区信息
         /// </summary>
-        [JsonProperty("CLBSlaveZone")]
+        [Newtonsoft.Json.JsonProperty("CLBSlaveZone")]
         public string CLBSlaveZone{ get; set; }
 
 

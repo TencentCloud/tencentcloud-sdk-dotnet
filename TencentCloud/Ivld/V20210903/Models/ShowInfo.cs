@@ -17,130 +17,128 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ShowInfo : AbstractModel
+    public class ShowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节目日期(只在新闻有效)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 台标
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Logo")]
+        [Newtonsoft.Json.JsonProperty("Logo")]
         public string Logo{ get; set; }
 
         /// <summary>
         /// 节目名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Column")]
+        [Newtonsoft.Json.JsonProperty("Column")]
         public string Column{ get; set; }
 
         /// <summary>
         /// 来源信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 节目封面
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CoverImageURL")]
+        [Newtonsoft.Json.JsonProperty("CoverImageURL")]
         public string CoverImageURL{ get; set; }
 
         /// <summary>
         /// 节目内容概要列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SummarySet")]
+        [Newtonsoft.Json.JsonProperty("SummarySet")]
         public string[] SummarySet{ get; set; }
 
         /// <summary>
         /// 节目片段标题列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TitleSet")]
+        [Newtonsoft.Json.JsonProperty("TitleSet")]
         public string[] TitleSet{ get; set; }
 
         /// <summary>
         /// 音频识别结果列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioInfoSet")]
+        [Newtonsoft.Json.JsonProperty("AudioInfoSet")]
         public AudioInfo[] AudioInfoSet{ get; set; }
 
         /// <summary>
         /// 可视文字识别结果列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextInfoSet")]
+        [Newtonsoft.Json.JsonProperty("TextInfoSet")]
         public TextInfo[] TextInfoSet{ get; set; }
 
         /// <summary>
         /// 已分类人物信息列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClassifiedPersonInfoSet")]
+        [Newtonsoft.Json.JsonProperty("ClassifiedPersonInfoSet")]
         public ClassifiedPersonInfo[] ClassifiedPersonInfoSet{ get; set; }
 
         /// <summary>
         /// 文本标签列表，包含标签内容和出现信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TextTagSet")]
+        [Newtonsoft.Json.JsonProperty("TextTagSet")]
         public MultiLevelTag TextTagSet{ get; set; }
 
         /// <summary>
         /// 帧标签列表，包括人物信息，场景信息等
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrameTagSet")]
+        [Newtonsoft.Json.JsonProperty("FrameTagSet")]
         public MultiLevelTag FrameTagSet{ get; set; }
 
         /// <summary>
         /// 视频下载地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebMediaURL")]
+        [Newtonsoft.Json.JsonProperty("WebMediaURL")]
         public string WebMediaURL{ get; set; }
 
         /// <summary>
         /// 媒资分类信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MediaClassifierSet")]
+        [Newtonsoft.Json.JsonProperty("MediaClassifierSet")]
         public string[] MediaClassifierSet{ get; set; }
 
         /// <summary>
         /// 概要标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SummaryTagSet")]
+        [Newtonsoft.Json.JsonProperty("SummaryTagSet")]
         public string[] SummaryTagSet{ get; set; }
 
         /// <summary>
         /// 未知人物信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnknownPersonSet")]
+        [Newtonsoft.Json.JsonProperty("UnknownPersonSet")]
         public UnknownPerson[] UnknownPersonSet{ get; set; }
 
         /// <summary>
         /// 树状已分类人物信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MultiLevelPersonInfoSet")]
+        [Newtonsoft.Json.JsonProperty("MultiLevelPersonInfoSet")]
         public MultiLevelPersonInfo[] MultiLevelPersonInfoSet{ get; set; }
 
 

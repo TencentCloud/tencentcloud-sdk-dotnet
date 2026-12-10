@@ -17,51 +17,49 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GooseFS : AbstractModel
+    public class GooseFS : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>goosefs实例id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>GooseFS类型，包括GooseFS和GooseFSx</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>GooseFSx实例需要挂载的路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>GooseFS命名空间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NameSpace")]
+        [Newtonsoft.Json.JsonProperty("NameSpace")]
         public string NameSpace{ get; set; }
 
         /// <summary>
         /// <p>客户端的挂载参数，逗号分隔的参数名</p>
         /// </summary>
-        [JsonProperty("MountOptions")]
+        [Newtonsoft.Json.JsonProperty("MountOptions")]
         public string MountOptions{ get; set; }
 
         /// <summary>
         /// <p>GooseFS FUSE，支持用户自定义配置，输入格式为“空格”分隔的参数名</p>
         /// </summary>
-        [JsonProperty("FuseOptions")]
+        [Newtonsoft.Json.JsonProperty("FuseOptions")]
         public string FuseOptions{ get; set; }
 
 

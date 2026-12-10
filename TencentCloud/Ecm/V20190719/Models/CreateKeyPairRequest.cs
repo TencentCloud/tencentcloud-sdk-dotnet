@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateKeyPairRequest : AbstractModel
+    public class CreateKeyPairRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密钥对名称，可由数字，字母和下划线组成，长度不超过25个字符。
         /// </summary>
-        [JsonProperty("KeyName")]
+        [Newtonsoft.Json.JsonProperty("KeyName")]
         public string KeyName{ get; set; }
 
 

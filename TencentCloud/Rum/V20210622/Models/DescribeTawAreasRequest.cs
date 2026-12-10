@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTawAreasRequest : AbstractModel
+    public class DescribeTawAreasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>片区Id</p>
         /// </summary>
-        [JsonProperty("AreaIds")]
+        [Newtonsoft.Json.JsonProperty("AreaIds")]
         public long?[] AreaIds{ get; set; }
 
         /// <summary>
         /// <p>片区Key</p>
         /// </summary>
-        [JsonProperty("AreaKeys")]
+        [Newtonsoft.Json.JsonProperty("AreaKeys")]
         public string[] AreaKeys{ get; set; }
 
         /// <summary>
         /// <p>分页Limit，默认根据AreaKeys和AreaStatuses参数查询所有。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>片区状态(1=有效，2=无效)</p>
         /// </summary>
-        [JsonProperty("AreaStatuses")]
+        [Newtonsoft.Json.JsonProperty("AreaStatuses")]
         public long?[] AreaStatuses{ get; set; }
 
         /// <summary>
         /// <p>分页Offset，默认根据AreaKeys和AreaStatuses参数查询所有。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

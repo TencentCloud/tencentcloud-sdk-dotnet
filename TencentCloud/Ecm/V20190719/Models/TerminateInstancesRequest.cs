@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TerminateInstancesRequest : AbstractModel
+    public class TerminateInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待销毁的实例ID列表。
         /// </summary>
-        [JsonProperty("InstanceIdSet")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
 
         /// <summary>
         /// 是否定时销毁，默认为否。
         /// </summary>
-        [JsonProperty("TerminateDelay")]
+        [Newtonsoft.Json.JsonProperty("TerminateDelay")]
         public bool? TerminateDelay{ get; set; }
 
         /// <summary>
         /// 定时销毁的时间，格式形如："2019-08-05 12:01:30"，若非定时销毁，则此参数被忽略。
         /// </summary>
-        [JsonProperty("TerminateTime")]
+        [Newtonsoft.Json.JsonProperty("TerminateTime")]
         public string TerminateTime{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Ecm.V20190719.Models
         /// 当为true时，一并删除弹性网卡和弹性IP；
         /// 当为false时，只销毁主机，保留弹性网卡和弹性IP。
         /// </summary>
-        [JsonProperty("AssociatedResourceDestroy")]
+        [Newtonsoft.Json.JsonProperty("AssociatedResourceDestroy")]
         public bool? AssociatedResourceDestroy{ get; set; }
 
 

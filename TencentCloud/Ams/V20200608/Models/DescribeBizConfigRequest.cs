@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ams.V20200608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBizConfigRequest : AbstractModel
+    public class DescribeBizConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 审核业务类类型
         /// </summary>
-        [JsonProperty("BizType")]
+        [Newtonsoft.Json.JsonProperty("BizType")]
         public string BizType{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tccatalog.V20241024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcceptTccVpcEndPointConnectRequest : AbstractModel
+    public class AcceptTccVpcEndPointConnectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 终端节点服务Id
         /// </summary>
-        [JsonProperty("EndPointServiceId")]
+        [Newtonsoft.Json.JsonProperty("EndPointServiceId")]
         public string EndPointServiceId{ get; set; }
 
         /// <summary>
         /// 终端节点id
         /// </summary>
-        [JsonProperty("EndPointId")]
+        [Newtonsoft.Json.JsonProperty("EndPointId")]
         public string[] EndPointId{ get; set; }
 
         /// <summary>
         /// 是否接受连接
         /// </summary>
-        [JsonProperty("AcceptFlag")]
+        [Newtonsoft.Json.JsonProperty("AcceptFlag")]
         public bool? AcceptFlag{ get; set; }
 
 

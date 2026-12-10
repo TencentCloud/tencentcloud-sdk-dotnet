@@ -17,473 +17,471 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VmGroup : AbstractModel
+    public class VmGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>部署组ID</p>
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// <p>部署组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>部署组状态</p>
         /// </summary>
-        [JsonProperty("GroupStatus")]
+        [Newtonsoft.Json.JsonProperty("GroupStatus")]
         public string GroupStatus{ get; set; }
 
         /// <summary>
         /// <p>程序包ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// <p>程序包名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// <p>程序包版本号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>集群名称</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>命名空间ID</p>
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// <p>命名空间名称</p>
         /// </summary>
-        [JsonProperty("NamespaceName")]
+        [Newtonsoft.Json.JsonProperty("NamespaceName")]
         public string NamespaceName{ get; set; }
 
         /// <summary>
         /// <p>应用ID</p>
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// <p>应用名称</p>
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// <p>部署组机器数目</p>
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// <p>部署组运行中机器数目</p>
         /// </summary>
-        [JsonProperty("RunInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("RunInstanceCount")]
         public long? RunInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>部署组启动参数信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartupParameters")]
+        [Newtonsoft.Json.JsonProperty("StartupParameters")]
         public string StartupParameters{ get; set; }
 
         /// <summary>
         /// <p>部署组创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>部署组更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>部署组停止机器数目</p>
         /// </summary>
-        [JsonProperty("OffInstanceCount")]
+        [Newtonsoft.Json.JsonProperty("OffInstanceCount")]
         public long? OffInstanceCount{ get; set; }
 
         /// <summary>
         /// <p>部署组描述信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupDesc")]
+        [Newtonsoft.Json.JsonProperty("GroupDesc")]
         public string GroupDesc{ get; set; }
 
         /// <summary>
         /// <p>微服务类型</p>
         /// </summary>
-        [JsonProperty("MicroserviceType")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceType")]
         public string MicroserviceType{ get; set; }
 
         /// <summary>
         /// <p>应用类型</p>
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// <p>部署组资源类型</p><p>枚举值：</p><ul><li>GW： 网关</li><li>DEF： 普通业务部署组</li><li>SVL： Serverless</li></ul>
         /// </summary>
-        [JsonProperty("GroupResourceType")]
+        [Newtonsoft.Json.JsonProperty("GroupResourceType")]
         public string GroupResourceType{ get; set; }
 
         /// <summary>
         /// <p>部署组更新时间戳</p>
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public long? UpdatedTime{ get; set; }
 
         /// <summary>
         /// <p>部署应用描述信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DeployDesc")]
+        [Newtonsoft.Json.JsonProperty("DeployDesc")]
         public string DeployDesc{ get; set; }
 
         /// <summary>
         /// <p>滚动发布的更新方式</p>
         /// </summary>
-        [JsonProperty("UpdateType")]
+        [Newtonsoft.Json.JsonProperty("UpdateType")]
         public ulong? UpdateType{ get; set; }
 
         /// <summary>
         /// <p>发布是否启用beta批次</p>
         /// </summary>
-        [JsonProperty("DeployBetaEnable")]
+        [Newtonsoft.Json.JsonProperty("DeployBetaEnable")]
         public bool? DeployBetaEnable{ get; set; }
 
         /// <summary>
         /// <p>滚动发布的批次比例列表</p>
         /// </summary>
-        [JsonProperty("DeployBatch")]
+        [Newtonsoft.Json.JsonProperty("DeployBatch")]
         public float?[] DeployBatch{ get; set; }
 
         /// <summary>
         /// <p>滚动发布的批次执行方式</p>
         /// </summary>
-        [JsonProperty("DeployExeMode")]
+        [Newtonsoft.Json.JsonProperty("DeployExeMode")]
         public string DeployExeMode{ get; set; }
 
         /// <summary>
         /// <p>滚动发布的每个批次的等待时间</p>
         /// </summary>
-        [JsonProperty("DeployWaitTime")]
+        [Newtonsoft.Json.JsonProperty("DeployWaitTime")]
         public ulong? DeployWaitTime{ get; set; }
 
         /// <summary>
         /// <p>是否开启了健康检查</p>
         /// </summary>
-        [JsonProperty("EnableHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableHealthCheck")]
         public bool? EnableHealthCheck{ get; set; }
 
         /// <summary>
         /// <p>健康检查配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthCheckSettings")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckSettings")]
         public HealthCheckSettings HealthCheckSettings{ get; set; }
 
         /// <summary>
         /// <p>程序包类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
         /// <p>启动脚本 base64编码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartScript")]
+        [Newtonsoft.Json.JsonProperty("StartScript")]
         public string StartScript{ get; set; }
 
         /// <summary>
         /// <p>停止脚本 base64编码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StopScript")]
+        [Newtonsoft.Json.JsonProperty("StopScript")]
         public string StopScript{ get; set; }
 
         /// <summary>
         /// <p>部署组备注</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>javaagent信息</p>
         /// </summary>
-        [JsonProperty("AgentProfileList")]
+        [Newtonsoft.Json.JsonProperty("AgentProfileList")]
         public AgentProfile[] AgentProfileList{ get; set; }
 
         /// <summary>
         /// <p>预热属性配置</p>
         /// </summary>
-        [JsonProperty("WarmupSetting")]
+        [Newtonsoft.Json.JsonProperty("WarmupSetting")]
         public WarmupSetting WarmupSetting{ get; set; }
 
         /// <summary>
         /// <p>Envoy网关配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GatewayConfig")]
+        [Newtonsoft.Json.JsonProperty("GatewayConfig")]
         public GatewayConfig GatewayConfig{ get; set; }
 
         /// <summary>
         /// <p>批次是否开启健康检查</p>
         /// </summary>
-        [JsonProperty("EnableBatchHealthCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableBatchHealthCheck")]
         public bool? EnableBatchHealthCheck{ get; set; }
 
         /// <summary>
         /// <p>是否开启cgroup控制内存cpu</p>
         /// </summary>
-        [JsonProperty("FilebeatCgroupEnable")]
+        [Newtonsoft.Json.JsonProperty("FilebeatCgroupEnable")]
         public bool? FilebeatCgroupEnable{ get; set; }
 
         /// <summary>
         /// <p>filebeat使用cpu上限</p>
         /// </summary>
-        [JsonProperty("FilebeatMaxCpu")]
+        [Newtonsoft.Json.JsonProperty("FilebeatMaxCpu")]
         public float? FilebeatMaxCpu{ get; set; }
 
         /// <summary>
         /// <p>filebeat使用内存上限</p>
         /// </summary>
-        [JsonProperty("FilebeatMaxMem")]
+        [Newtonsoft.Json.JsonProperty("FilebeatMaxMem")]
         public long? FilebeatMaxMem{ get; set; }
 
         /// <summary>
         /// <p>仓库ID</p>
         /// </summary>
-        [JsonProperty("RepositoryId")]
+        [Newtonsoft.Json.JsonProperty("RepositoryId")]
         public string RepositoryId{ get; set; }
 
         /// <summary>
         /// <p>仓库名称</p>
         /// </summary>
-        [JsonProperty("RepositoryName")]
+        [Newtonsoft.Json.JsonProperty("RepositoryName")]
         public string RepositoryName{ get; set; }
 
         /// <summary>
         /// <p>仓库类型</p>
         /// </summary>
-        [JsonProperty("RepositoryType")]
+        [Newtonsoft.Json.JsonProperty("RepositoryType")]
         public string RepositoryType{ get; set; }
 
         /// <summary>
         /// <p>是否自动重启</p>
         /// </summary>
-        [JsonProperty("LivenessAutoRestart")]
+        [Newtonsoft.Json.JsonProperty("LivenessAutoRestart")]
         public bool? LivenessAutoRestart{ get; set; }
 
         /// <summary>
         /// <p>Mesh Sidecar 数据面版本通道</p><p>枚举值：</p><ul><li>stable： 稳定版</li><li>release： 最新版</li></ul>
         /// </summary>
-        [JsonProperty("MeshSidecarVersion")]
+        [Newtonsoft.Json.JsonProperty("MeshSidecarVersion")]
         public string MeshSidecarVersion{ get; set; }
 
         /// <summary>
         /// <p>业务日志配置 ID 列表</p>
         /// </summary>
-        [JsonProperty("BusinessLogConfigIdList")]
+        [Newtonsoft.Json.JsonProperty("BusinessLogConfigIdList")]
         public string BusinessLogConfigIdList{ get; set; }
 
         /// <summary>
         /// <p>业务系统 ID</p>
         /// </summary>
-        [JsonProperty("BusinessLogDeliveryConfigIdList")]
+        [Newtonsoft.Json.JsonProperty("BusinessLogDeliveryConfigIdList")]
         public string BusinessLogDeliveryConfigIdList{ get; set; }
 
         /// <summary>
         /// <p>String型普通说明场景</p>
         /// </summary>
-        [JsonProperty("BusinessSystemId")]
+        [Newtonsoft.Json.JsonProperty("BusinessSystemId")]
         public string BusinessSystemId{ get; set; }
 
         /// <summary>
         /// <p>业务系统名称</p>
         /// </summary>
-        [JsonProperty("BusinessSystemName")]
+        [Newtonsoft.Json.JsonProperty("BusinessSystemName")]
         public string BusinessSystemName{ get; set; }
 
         /// <summary>
         /// <p>CLS 机器组 ID</p>
         /// </summary>
-        [JsonProperty("ClsMachineGroupId")]
+        [Newtonsoft.Json.JsonProperty("ClsMachineGroupId")]
         public string ClsMachineGroupId{ get; set; }
 
         /// <summary>
         /// <p>是否开启服务治理</p>
         /// </summary>
-        [JsonProperty("EnableGovernance")]
+        [Newtonsoft.Json.JsonProperty("EnableGovernance")]
         public bool? EnableGovernance{ get; set; }
 
         /// <summary>
         /// <p>是否开启可观测</p>
         /// </summary>
-        [JsonProperty("EnableTelemetry")]
+        [Newtonsoft.Json.JsonProperty("EnableTelemetry")]
         public bool? EnableTelemetry{ get; set; }
 
         /// <summary>
         /// <p>是否开启 OT Agent</p>
         /// </summary>
-        [JsonProperty("EnableTelemetryAgent")]
+        [Newtonsoft.Json.JsonProperty("EnableTelemetryAgent")]
         public bool? EnableTelemetryAgent{ get; set; }
 
         /// <summary>
         /// <p>是否开启单元化</p>
         /// </summary>
-        [JsonProperty("EnabledUnit")]
+        [Newtonsoft.Json.JsonProperty("EnabledUnit")]
         public bool? EnabledUnit{ get; set; }
 
         /// <summary>
         /// <p>独享注册中心/配置中心实例列表</p>
         /// </summary>
-        [JsonProperty("ExclusiveInstances")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveInstances")]
         public ExclusiveInstance[] ExclusiveInstances{ get; set; }
 
         /// <summary>
         /// <p>框架接入类型</p>
         /// </summary>
-        [JsonProperty("FrameworkType")]
+        [Newtonsoft.Json.JsonProperty("FrameworkType")]
         public string FrameworkType{ get; set; }
 
         /// <summary>
         /// <p>服务治理实例模式</p>
         /// </summary>
-        [JsonProperty("GovernanceType")]
+        [Newtonsoft.Json.JsonProperty("GovernanceType")]
         public string GovernanceType{ get; set; }
 
         /// <summary>
         /// <p>部署组关联实例 ID 列表</p>
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
         /// <p>部署组是否处于停止状态</p>
         /// </summary>
-        [JsonProperty("IsStop")]
+        [Newtonsoft.Json.JsonProperty("IsStop")]
         public string IsStop{ get; set; }
 
         /// <summary>
         /// <p>K8s 命名空间名称</p>
         /// </summary>
-        [JsonProperty("K8sNamespaceName")]
+        [Newtonsoft.Json.JsonProperty("K8sNamespaceName")]
         public string K8sNamespaceName{ get; set; }
 
         /// <summary>
         /// <p>请求语言</p>
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// <p>微服务子类型</p>
         /// </summary>
-        [JsonProperty("MicroserviceSubType")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceSubType")]
         public string MicroserviceSubType{ get; set; }
 
         /// <summary>
         /// <p>非侵入接入子类型</p>
         /// </summary>
-        [JsonProperty("NonInvasiveType")]
+        [Newtonsoft.Json.JsonProperty("NonInvasiveType")]
         public string NonInvasiveType{ get; set; }
 
         /// <summary>
         /// <p>预停止脚本内容</p>
         /// </summary>
-        [JsonProperty("PreStopScript")]
+        [Newtonsoft.Json.JsonProperty("PreStopScript")]
         public string PreStopScript{ get; set; }
 
         /// <summary>
         /// <p>实际使用的 K8s 命名空间名称</p>
         /// </summary>
-        [JsonProperty("RealNamespaceName")]
+        [Newtonsoft.Json.JsonProperty("RealNamespaceName")]
         public string RealNamespaceName{ get; set; }
 
         /// <summary>
         /// <p>Mesh 服务端口与健康检查配置列表</p>
         /// </summary>
-        [JsonProperty("ServiceConfigList")]
+        [Newtonsoft.Json.JsonProperty("ServiceConfigList")]
         public ServiceConfig[] ServiceConfigList{ get; set; }
 
         /// <summary>
         /// <p>服务治理配置聚合对象</p>
         /// </summary>
-        [JsonProperty("ServiceGovernanceConfig")]
+        [Newtonsoft.Json.JsonProperty("ServiceGovernanceConfig")]
         public ServiceGovernanceConfig ServiceGovernanceConfig{ get; set; }
 
         /// <summary>
         /// <p>部署组标签列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>Tapm OT Agent 版本</p>
         /// </summary>
-        [JsonProperty("TapmOtAgentVersion")]
+        [Newtonsoft.Json.JsonProperty("TapmOtAgentVersion")]
         public string TapmOtAgentVersion{ get; set; }
 
         /// <summary>
         /// <p>单元环境类型</p>
         /// </summary>
-        [JsonProperty("UnitEnvType")]
+        [Newtonsoft.Json.JsonProperty("UnitEnvType")]
         public string UnitEnvType{ get; set; }
 
         /// <summary>
         /// <p>单元 ID</p>
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
         /// <summary>
         /// <p>单元类型</p>
         /// </summary>
-        [JsonProperty("UnitName")]
+        [Newtonsoft.Json.JsonProperty("UnitName")]
         public string UnitName{ get; set; }
 
         /// <summary>
         /// <p>部署组资源类型</p>
         /// </summary>
-        [JsonProperty("UnitType")]
+        [Newtonsoft.Json.JsonProperty("UnitType")]
         public string UnitType{ get; set; }
 
 

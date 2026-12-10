@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DDoSPolicyPortLimit : AbstractModel
+    public class DDoSPolicyPortLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 协议，取值范围[tcp,udp,all]
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 开始目的端口，取值范围[0,65535]
         /// </summary>
-        [JsonProperty("DPortStart")]
+        [Newtonsoft.Json.JsonProperty("DPortStart")]
         public ulong? DPortStart{ get; set; }
 
         /// <summary>
         /// 结束目的端口，取值范围[0,65535]，要求大于等于开始目的端口
         /// </summary>
-        [JsonProperty("DPortEnd")]
+        [Newtonsoft.Json.JsonProperty("DPortEnd")]
         public ulong? DPortEnd{ get; set; }
 
         /// <summary>
         /// 开始源端口，取值范围[0,65535]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SPortStart")]
+        [Newtonsoft.Json.JsonProperty("SPortStart")]
         public ulong? SPortStart{ get; set; }
 
         /// <summary>
         /// 结束源端口，取值范围[0,65535]，要求大于等于开始源端口
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SPortEnd")]
+        [Newtonsoft.Json.JsonProperty("SPortEnd")]
         public ulong? SPortEnd{ get; set; }
 
         /// <summary>
         /// 执行动作，取值[drop(丢弃) ，transmit(转发)]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 禁用端口类型，取值[0（目的端口范围禁用）， 1（源端口范围禁用）， 2（目的和源端口范围同时禁用）]
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public ulong? Kind{ get; set; }
 
 

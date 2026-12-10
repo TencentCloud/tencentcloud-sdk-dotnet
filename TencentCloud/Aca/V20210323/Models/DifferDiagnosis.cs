@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DifferDiagnosis : AbstractModel
+    public class DifferDiagnosis : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 鉴别名称
         /// </summary>
-        [JsonProperty("DifferName")]
+        [Newtonsoft.Json.JsonProperty("DifferName")]
         public string DifferName{ get; set; }
 
         /// <summary>
         /// 鉴别提示
         /// </summary>
-        [JsonProperty("DifferTips")]
+        [Newtonsoft.Json.JsonProperty("DifferTips")]
         public string DifferTips{ get; set; }
 
         /// <summary>
         /// 疾病指南信息
         /// </summary>
-        [JsonProperty("DiseaseGuideInfo")]
+        [Newtonsoft.Json.JsonProperty("DiseaseGuideInfo")]
         public string DiseaseGuideInfo{ get; set; }
 
 

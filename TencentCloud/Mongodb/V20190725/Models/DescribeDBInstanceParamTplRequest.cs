@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBInstanceParamTplRequest : AbstractModel
+    public class DescribeDBInstanceParamTplRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数模板 ID。请通过接口 [DescribeDBInstanceParamTpl](https://cloud.tencent.com/document/product/240/109155) 获取模板 ID。
         /// </summary>
-        [JsonProperty("TplIds")]
+        [Newtonsoft.Json.JsonProperty("TplIds")]
         public string[] TplIds{ get; set; }
 
         /// <summary>
         /// 指定查询的模板名称。
         /// </summary>
-        [JsonProperty("TplNames")]
+        [Newtonsoft.Json.JsonProperty("TplNames")]
         public string[] TplNames{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - MONGO_70_WT：MongoDB 7.0 WiredTiger存储引擎版本。
         /// - MONGO_80_WT：MongoDB 8.0 WiredTiger存储引擎版本。
         /// </summary>
-        [JsonProperty("MongoVersion")]
+        [Newtonsoft.Json.JsonProperty("MongoVersion")]
         public string[] MongoVersion{ get; set; }
 
         /// <summary>
@@ -55,7 +53,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
         /// - DEFAULT：系统默认模板。
         /// - CUSTOMIZE：自定义模板。
         /// </summary>
-        [JsonProperty("TplType")]
+        [Newtonsoft.Json.JsonProperty("TplType")]
         public string TplType{ get; set; }
 
 

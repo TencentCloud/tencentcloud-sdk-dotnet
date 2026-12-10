@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDataKeyPlaintextRequest : AbstractModel
+    public class GetDataKeyPlaintextRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 数据密钥的唯一标志符
+        /// <p>数据密钥的唯一标志符</p>
         /// </summary>
-        [JsonProperty("DataKeyId")]
+        [Newtonsoft.Json.JsonProperty("DataKeyId")]
         public string DataKeyId{ get; set; }
 
         /// <summary>
-        /// PEM 格式公钥字符串，支持 RSA2048 和 SM2 公钥，用于对返回数据中的 Plaintext 值进行加密。若为空，则不对 Plaintext 值加密。
+        /// <p>PEM 格式公钥字符串，支持 RSA2048 和 SM2 公钥，用于对返回数据中的 Plaintext 值进行加密。若为空，则不对 Plaintext 值加密。</p>
         /// </summary>
-        [JsonProperty("EncryptionPublicKey")]
+        [Newtonsoft.Json.JsonProperty("EncryptionPublicKey")]
         public string EncryptionPublicKey{ get; set; }
 
         /// <summary>
-        /// 非对称加密算法，配合 EncryptionPublicKey 对返回数据进行加密。目前支持：SM2（以 C1C3C2 格式返回密文），SM2_C1C3C2_ASN1 （以 C1C3C2 ASN1 格式返回密文），RSAES_PKCS1_V1_5，RSAES_OAEP_SHA_1，RSAES_OAEP_SHA_256。若为空，则默认为 SM2。
+        /// <p>非对称加密算法，配合 EncryptionPublicKey 对返回数据进行加密。目前支持：SM2（以 C1C3C2 格式返回密文），SM2_C1C3C2_ASN1 （以 C1C3C2 ASN1 格式返回密文），RSAES_PKCS1_V1_5，RSAES_OAEP_SHA_1，RSAES_OAEP_SHA_256。若为空，则默认为 SM2。</p>
         /// </summary>
-        [JsonProperty("EncryptionAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptionAlgorithm")]
         public string EncryptionAlgorithm{ get; set; }
 
 

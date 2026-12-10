@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EventLog : AbstractModel
+    public class EventLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - System 系统日志
         /// - ALL 所有日志
         /// </summary>
-        [JsonProperty("EventChannel")]
+        [Newtonsoft.Json.JsonProperty("EventChannel")]
         public string EventChannel{ get; set; }
 
         /// <summary>
@@ -40,14 +38,14 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 1（用户自定义时间）
         /// - 2（当前时间）
         /// </summary>
-        [JsonProperty("TimeType")]
+        [Newtonsoft.Json.JsonProperty("TimeType")]
         public ulong? TimeType{ get; set; }
 
         /// <summary>
         /// 时间，用户选择自定义时间类型时，需要指定时间，单位秒
         /// 格式：时间戳，1754897446
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 支持正向过滤单个值（例：20）或范围（例：0-20），也支持反向过滤单个值(例：-20)
         /// 多个过滤项之间可由逗号隔开，例：1-200,-100表示采集1-200范围内除了100以外的事件日志
         /// </summary>
-        [JsonProperty("EventIDs")]
+        [Newtonsoft.Json.JsonProperty("EventIDs")]
         public string[] EventIDs{ get; set; }
 
 

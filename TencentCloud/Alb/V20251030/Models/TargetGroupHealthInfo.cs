@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupHealthInfo : AbstractModel
+    public class TargetGroupHealthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启健康检查。
         /// </summary>
-        [JsonProperty("HealthCheckEnabled")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckEnabled")]
         public bool? HealthCheckEnabled{ get; set; }
 
         /// <summary>
         /// 目标组 ID，格式为 lbtg- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// 服务健康检查状态列表。
         /// </summary>
-        [JsonProperty("TargetHealthStatusInfos")]
+        [Newtonsoft.Json.JsonProperty("TargetHealthStatusInfos")]
         public TargetHealthStatusInfo[] TargetHealthStatusInfos{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// RemoveHeader：删除HTTP Header。
         /// 转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

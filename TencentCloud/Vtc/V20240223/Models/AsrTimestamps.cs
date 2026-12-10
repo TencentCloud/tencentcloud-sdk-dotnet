@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Vtc.V20240223.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrTimestamps : AbstractModel
+    public class AsrTimestamps : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文本片段
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartMs")]
+        [Newtonsoft.Json.JsonProperty("StartMs")]
         public long? StartMs{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndMs")]
+        [Newtonsoft.Json.JsonProperty("EndMs")]
         public long? EndMs{ get; set; }
 
 

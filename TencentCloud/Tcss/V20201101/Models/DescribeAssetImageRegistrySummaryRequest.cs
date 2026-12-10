@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageRegistrySummaryRequest : AbstractModel
+    public class DescribeAssetImageRegistrySummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤字段
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AssetFilters[] Filters{ get; set; }
 
 

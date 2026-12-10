@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MainlandTravelPermitBackInfos : AbstractModel
+    public class MainlandTravelPermitBackInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// String	证件类别， 如：台湾居民来往大陆通行证、港澳居民来往内地通行证。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 卡证背面的中文姓名	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 卡证背面的身份证号码	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IDNumber")]
+        [Newtonsoft.Json.JsonProperty("IDNumber")]
         public string IDNumber{ get; set; }
 
         /// <summary>
         /// 历史通行证号码	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HistoryNumber")]
+        [Newtonsoft.Json.JsonProperty("HistoryNumber")]
         public string HistoryNumber{ get; set; }
 
 

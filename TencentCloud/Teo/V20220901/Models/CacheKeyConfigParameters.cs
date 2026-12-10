@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CacheKeyConfigParameters : AbstractModel
+    public class CacheKeyConfigParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启全路径缓存（即关闭参数忽略）；</li>
         /// <li>off：关闭全路径缓存（即开启参数忽略）。</li>
         /// </summary>
-        [JsonProperty("FullURLCache")]
+        [Newtonsoft.Json.JsonProperty("FullURLCache")]
         public string FullURLCache{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：忽略；</li>
         /// <li>off：不忽略。</li>
         /// </summary>
-        [JsonProperty("IgnoreCase")]
+        [Newtonsoft.Json.JsonProperty("IgnoreCase")]
         public string IgnoreCase{ get; set; }
 
         /// <summary>
         /// 查询字符串保留配置参数。此字段和 FullURLCache 必须同时设置，但不能同为 on。
         /// </summary>
-        [JsonProperty("QueryString")]
+        [Newtonsoft.Json.JsonProperty("QueryString")]
         public CacheKeyQueryString QueryString{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDetailInfo : AbstractModel
+    public class VulDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>漏洞ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>漏洞名字</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>CveID</p>
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
@@ -51,20 +49,20 @@ namespace TencentCloud.Csip.V20221121.Models
         /// APPLICATION：应用漏洞
         /// EMERGENCY：应急漏洞
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 漏洞披露时间
         /// 参数格式：YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// <p>检测方式</p><p>枚举值：</p><ul><li>VersionCompare： 版本对比</li><li>POC： POC检测</li></ul>
         /// </summary>
-        [JsonProperty("CheckMethod")]
+        [Newtonsoft.Json.JsonProperty("CheckMethod")]
         public string CheckMethod{ get; set; }
 
         /// <summary>
@@ -74,7 +72,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// NOT_SUPPORTED：不支持
         /// NOT_ENABLED：未开启
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
@@ -83,57 +81,57 @@ namespace TencentCloud.Csip.V20221121.Models
         /// true：支持
         /// false：不支持
         /// </summary>
-        [JsonProperty("SupportFix")]
+        [Newtonsoft.Json.JsonProperty("SupportFix")]
         public bool? SupportFix{ get; set; }
 
         /// <summary>
         /// VPR 评级信息（包含评级结果、说明和分阶段评分）
         /// </summary>
-        [JsonProperty("VRPRatingInfo")]
+        [Newtonsoft.Json.JsonProperty("VRPRatingInfo")]
         public VPRRatingInfo VRPRatingInfo{ get; set; }
 
         /// <summary>
         /// CVSS 评分
         /// 取值范围：[0.0, 10.0]
         /// </summary>
-        [JsonProperty("CvssScore")]
+        [Newtonsoft.Json.JsonProperty("CvssScore")]
         public float? CvssScore{ get; set; }
 
         /// <summary>
         /// VPR 风险标签列表（如在野利用、有 EXP、有 POC、外网暴露、无需重启等）
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public VPRLabel[] Label{ get; set; }
 
         /// <summary>
         /// 漏洞备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 漏洞概述说明
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public string Summary{ get; set; }
 
         /// <summary>
         /// 已开启漏洞防御的主机数
         /// </summary>
-        [JsonProperty("DefendHostCount")]
+        [Newtonsoft.Json.JsonProperty("DefendHostCount")]
         public ulong? DefendHostCount{ get; set; }
 
         /// <summary>
         /// 未开启漏洞防御的主机数
         /// </summary>
-        [JsonProperty("NotDefendHostCount")]
+        [Newtonsoft.Json.JsonProperty("NotDefendHostCount")]
         public ulong? NotDefendHostCount{ get; set; }
 
         /// <summary>
         /// 最近扫描时间
         /// 参数格式：YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
@@ -146,13 +144,13 @@ namespace TencentCloud.Csip.V20221121.Models
         /// HIGH：高危
         /// CRITICAL：严重
         /// </summary>
-        [JsonProperty("CVSSLevel")]
+        [Newtonsoft.Json.JsonProperty("CVSSLevel")]
         public string CVSSLevel{ get; set; }
 
         /// <summary>
         /// 受影响软件描述列表（每项形如 openssl < 1.1.1k）
         /// </summary>
-        [JsonProperty("VulAffect")]
+        [Newtonsoft.Json.JsonProperty("VulAffect")]
         public string[] VulAffect{ get; set; }
 
         /// <summary>
@@ -161,93 +159,93 @@ namespace TencentCloud.Csip.V20221121.Models
         /// true：已收录
         /// false：未收录
         /// </summary>
-        [JsonProperty("KVERecord")]
+        [Newtonsoft.Json.JsonProperty("KVERecord")]
         public bool? KVERecord{ get; set; }
 
         /// <summary>
         /// KVE 收录时间
         /// 参数格式：YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("KVERecordTime")]
+        [Newtonsoft.Json.JsonProperty("KVERecordTime")]
         public string KVERecordTime{ get; set; }
 
         /// <summary>
         /// EPSS 评分（漏洞利用概率预测）
         /// 取值范围：[0.0, 1.0]
         /// </summary>
-        [JsonProperty("EPSSScore")]
+        [Newtonsoft.Json.JsonProperty("EPSSScore")]
         public float? EPSSScore{ get; set; }
 
         /// <summary>
         /// 受影响厂商列表
         /// </summary>
-        [JsonProperty("AffectVendor")]
+        [Newtonsoft.Json.JsonProperty("AffectVendor")]
         public string[] AffectVendor{ get; set; }
 
         /// <summary>
         /// 受影响产品列表
         /// </summary>
-        [JsonProperty("AffectProduct")]
+        [Newtonsoft.Json.JsonProperty("AffectProduct")]
         public string[] AffectProduct{ get; set; }
 
         /// <summary>
         /// 漏洞利用机制说明
         /// </summary>
-        [JsonProperty("Mechanism")]
+        [Newtonsoft.Json.JsonProperty("Mechanism")]
         public string Mechanism{ get; set; }
 
         /// <summary>
         /// 漏洞利用前置条件说明
         /// </summary>
-        [JsonProperty("Precondition")]
+        [Newtonsoft.Json.JsonProperty("Precondition")]
         public string Precondition{ get; set; }
 
         /// <summary>
         /// 漏洞最新传播趋势数据列表（按日期）
         /// </summary>
-        [JsonProperty("LatestTrend")]
+        [Newtonsoft.Json.JsonProperty("LatestTrend")]
         public VulSpreadTrend[] LatestTrend{ get; set; }
 
         /// <summary>
         /// <p>修复方案</p>
         /// </summary>
-        [JsonProperty("FixSolution")]
+        [Newtonsoft.Json.JsonProperty("FixSolution")]
         public string FixSolution{ get; set; }
 
         /// <summary>
         /// <p>参考链接</p>
         /// </summary>
-        [JsonProperty("RefLink")]
+        [Newtonsoft.Json.JsonProperty("RefLink")]
         public string RefLink{ get; set; }
 
         /// <summary>
         /// <p>漏洞危害描述</p>
         /// </summary>
-        [JsonProperty("HarmDescription")]
+        [Newtonsoft.Json.JsonProperty("HarmDescription")]
         public string HarmDescription{ get; set; }
 
         /// <summary>
         /// <p>漏洞影响产品</p>
         /// </summary>
-        [JsonProperty("AffectVendorProduct")]
+        [Newtonsoft.Json.JsonProperty("AffectVendorProduct")]
         public VulVendorProduct[] AffectVendorProduct{ get; set; }
 
         /// <summary>
         /// <p>VPR暴露面信息</p>
         /// </summary>
-        [JsonProperty("VPRExplainInfo")]
+        [Newtonsoft.Json.JsonProperty("VPRExplainInfo")]
         public VPRExplainInfo VPRExplainInfo{ get; set; }
 
         /// <summary>
         /// <p>最近扫描任务id(应急漏洞)</p>
         /// </summary>
-        [JsonProperty("ScanTaskId")]
+        [Newtonsoft.Json.JsonProperty("ScanTaskId")]
         public ulong? ScanTaskId{ get; set; }
 
         /// <summary>
         /// <p>影响资产数(应急漏洞)</p>
         /// </summary>
-        [JsonProperty("AffectAsset")]
+        [Newtonsoft.Json.JsonProperty("AffectAsset")]
         public ulong? AffectAsset{ get; set; }
 
 

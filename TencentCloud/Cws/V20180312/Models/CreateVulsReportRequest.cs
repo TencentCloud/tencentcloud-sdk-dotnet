@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVulsReportRequest : AbstractModel
+    public class CreateVulsReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID
         /// </summary>
-        [JsonProperty("SiteId")]
+        [Newtonsoft.Json.JsonProperty("SiteId")]
         public ulong? SiteId{ get; set; }
 
         /// <summary>
         /// 监控任务ID
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public ulong? MonitorId{ get; set; }
 
 

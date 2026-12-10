@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathologyReport : AbstractModel
+    public class PathologyReport : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 癌症部位
         /// </summary>
-        [JsonProperty("CancerPart")]
+        [Newtonsoft.Json.JsonProperty("CancerPart")]
         public Part CancerPart{ get; set; }
 
         /// <summary>
         /// 癌症部位大小
         /// </summary>
-        [JsonProperty("CancerSize")]
+        [Newtonsoft.Json.JsonProperty("CancerSize")]
         public Size[] CancerSize{ get; set; }
 
         /// <summary>
         /// 描述文本
         /// </summary>
-        [JsonProperty("DescText")]
+        [Newtonsoft.Json.JsonProperty("DescText")]
         public string DescText{ get; set; }
 
         /// <summary>
         /// 组织学等级
         /// </summary>
-        [JsonProperty("HistologyLevel")]
+        [Newtonsoft.Json.JsonProperty("HistologyLevel")]
         public HistologyLevel HistologyLevel{ get; set; }
 
         /// <summary>
         /// 组织学类型
         /// </summary>
-        [JsonProperty("HistologyType")]
+        [Newtonsoft.Json.JsonProperty("HistologyType")]
         public HistologyType HistologyType{ get; set; }
 
         /// <summary>
         /// IHC信息
         /// </summary>
-        [JsonProperty("IHC")]
+        [Newtonsoft.Json.JsonProperty("IHC")]
         public IHCInfo[] IHC{ get; set; }
 
         /// <summary>
         /// 浸润深度
         /// </summary>
-        [JsonProperty("InfiltrationDepth")]
+        [Newtonsoft.Json.JsonProperty("InfiltrationDepth")]
         public BlockInfo InfiltrationDepth{ get; set; }
 
         /// <summary>
         /// 肿瘤扩散
         /// </summary>
-        [JsonProperty("Invasive")]
+        [Newtonsoft.Json.JsonProperty("Invasive")]
         public Invas[] Invasive{ get; set; }
 
         /// <summary>
         /// 淋巴结
         /// </summary>
-        [JsonProperty("LymphNodes")]
+        [Newtonsoft.Json.JsonProperty("LymphNodes")]
         public Lymph[] LymphNodes{ get; set; }
 
         /// <summary>
         /// PTNM信息
         /// </summary>
-        [JsonProperty("PTNM")]
+        [Newtonsoft.Json.JsonProperty("PTNM")]
         public BlockInfo PTNM{ get; set; }
 
         /// <summary>
         /// 病理报告类型
         /// </summary>
-        [JsonProperty("PathologicalReportType")]
+        [Newtonsoft.Json.JsonProperty("PathologicalReportType")]
         public BlockInfo PathologicalReportType{ get; set; }
 
         /// <summary>
         /// 报告原文
         /// </summary>
-        [JsonProperty("ReportText")]
+        [Newtonsoft.Json.JsonProperty("ReportText")]
         public string ReportText{ get; set; }
 
         /// <summary>
         /// 标本类型
         /// </summary>
-        [JsonProperty("SampleType")]
+        [Newtonsoft.Json.JsonProperty("SampleType")]
         public BlockInfo SampleType{ get; set; }
 
         /// <summary>
         /// 结论文本
         /// </summary>
-        [JsonProperty("SummaryText")]
+        [Newtonsoft.Json.JsonProperty("SummaryText")]
         public string SummaryText{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateTimeTemplateRequest : AbstractModel
+    public class UpdateTimeTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间模板ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 时间模板名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 是否全时录制，即7*24小时录制。
         /// 0：非全时录制；1：全时录制。默认1
         /// </summary>
-        [JsonProperty("IsAllWeek")]
+        [Newtonsoft.Json.JsonProperty("IsAllWeek")]
         public long? IsAllWeek{ get; set; }
 
         /// <summary>
         /// 录制时间片段
         /// </summary>
-        [JsonProperty("TimeTemplateSpecs")]
+        [Newtonsoft.Json.JsonProperty("TimeTemplateSpecs")]
         public TimeTemplateSpec[] TimeTemplateSpecs{ get; set; }
 
 

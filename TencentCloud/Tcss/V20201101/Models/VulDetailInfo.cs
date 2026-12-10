@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VulDetailInfo : AbstractModel
+    public class VulDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CVE编号
         /// </summary>
-        [JsonProperty("CVEID")]
+        [Newtonsoft.Json.JsonProperty("CVEID")]
         public string CVEID{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 漏洞标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 漏洞类型
         /// </summary>
-        [JsonProperty("CategoryType")]
+        [Newtonsoft.Json.JsonProperty("CategoryType")]
         public string CategoryType{ get; set; }
 
         /// <summary>
         /// 漏洞威胁等级
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 漏洞披露时间
         /// </summary>
-        [JsonProperty("SubmitTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitTime")]
         public string SubmitTime{ get; set; }
 
         /// <summary>
         /// 漏洞描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// CVSS V3描述
         /// </summary>
-        [JsonProperty("CVSSV3Desc")]
+        [Newtonsoft.Json.JsonProperty("CVSSV3Desc")]
         public string CVSSV3Desc{ get; set; }
 
         /// <summary>
         /// 漏洞修复建议
         /// </summary>
-        [JsonProperty("OfficialSolution")]
+        [Newtonsoft.Json.JsonProperty("OfficialSolution")]
         public string OfficialSolution{ get; set; }
 
         /// <summary>
         /// 缓解措施
         /// </summary>
-        [JsonProperty("DefenseSolution")]
+        [Newtonsoft.Json.JsonProperty("DefenseSolution")]
         public string DefenseSolution{ get; set; }
 
         /// <summary>
         /// 参考链接
         /// </summary>
-        [JsonProperty("Reference")]
+        [Newtonsoft.Json.JsonProperty("Reference")]
         public string[] Reference{ get; set; }
 
         /// <summary>
         /// CVSS V3分数
         /// </summary>
-        [JsonProperty("CVSSV3Score")]
+        [Newtonsoft.Json.JsonProperty("CVSSV3Score")]
         public float? CVSSV3Score{ get; set; }
 
         /// <summary>
         /// 受漏洞影响的组件列表
         /// </summary>
-        [JsonProperty("ComponentList")]
+        [Newtonsoft.Json.JsonProperty("ComponentList")]
         public VulAffectedComponentInfo[] ComponentList{ get; set; }
 
         /// <summary>
         /// 影响本地镜像数
         /// </summary>
-        [JsonProperty("LocalImageCount")]
+        [Newtonsoft.Json.JsonProperty("LocalImageCount")]
         public long? LocalImageCount{ get; set; }
 
         /// <summary>
         /// 影响容器数
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public long? ContainerCount{ get; set; }
 
         /// <summary>
         /// 影响仓库镜像数
         /// </summary>
-        [JsonProperty("RegistryImageCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryImageCount")]
         public long? RegistryImageCount{ get; set; }
 
         /// <summary>
         /// 漏洞子类型
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 影响最新本地镜像数
         /// </summary>
-        [JsonProperty("LocalNewestImageCount")]
+        [Newtonsoft.Json.JsonProperty("LocalNewestImageCount")]
         public long? LocalNewestImageCount{ get; set; }
 
         /// <summary>
         /// 影响最新仓库镜像数
         /// </summary>
-        [JsonProperty("RegistryNewestImageCount")]
+        [Newtonsoft.Json.JsonProperty("RegistryNewestImageCount")]
         public long? RegistryNewestImageCount{ get; set; }
 
         /// <summary>
         /// 漏洞PocID
         /// </summary>
-        [JsonProperty("PocID")]
+        [Newtonsoft.Json.JsonProperty("PocID")]
         public string PocID{ get; set; }
 
         /// <summary>
         /// 防御状态，NO_DEFENDED:未防御，DEFENDED:已防御
         /// </summary>
-        [JsonProperty("DefenceStatus")]
+        [Newtonsoft.Json.JsonProperty("DefenceStatus")]
         public string DefenceStatus{ get; set; }
 
         /// <summary>
         /// 漏洞防御主机范围: MANUAL:自选主机节点，ALL:全部
         /// </summary>
-        [JsonProperty("DefenceScope")]
+        [Newtonsoft.Json.JsonProperty("DefenceScope")]
         public string DefenceScope{ get; set; }
 
         /// <summary>
         /// 漏洞防御主机数量
         /// </summary>
-        [JsonProperty("DefenceHostCount")]
+        [Newtonsoft.Json.JsonProperty("DefenceHostCount")]
         public long? DefenceHostCount{ get; set; }
 
         /// <summary>
         /// 已防御攻击次数
         /// </summary>
-        [JsonProperty("DefendedCount")]
+        [Newtonsoft.Json.JsonProperty("DefendedCount")]
         public long? DefendedCount{ get; set; }
 
         /// <summary>
         /// 是否已扫描，NOT_SCAN:未扫描,SCANNED:已扫描
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public string ScanStatus{ get; set; }
 
 

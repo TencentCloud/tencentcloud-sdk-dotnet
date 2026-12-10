@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmbeddingData : AbstractModel
+    public class EmbeddingData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// embedding 内容
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Embedding")]
+        [Newtonsoft.Json.JsonProperty("Embedding")]
         public float?[] Embedding{ get; set; }
 
         /// <summary>
         /// 索引序号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

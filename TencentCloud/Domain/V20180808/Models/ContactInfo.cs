@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContactInfo : AbstractModel
+    public class ContactInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 注册人（中文）
         /// </summary>
-        [JsonProperty("OrganizationNameCN")]
+        [Newtonsoft.Json.JsonProperty("OrganizationNameCN")]
         public string OrganizationNameCN{ get; set; }
 
         /// <summary>
         /// 注册人（英文）
         /// </summary>
-        [JsonProperty("OrganizationName")]
+        [Newtonsoft.Json.JsonProperty("OrganizationName")]
         public string OrganizationName{ get; set; }
 
         /// <summary>
         /// 联系人（中文）
         /// </summary>
-        [JsonProperty("RegistrantNameCN")]
+        [Newtonsoft.Json.JsonProperty("RegistrantNameCN")]
         public string RegistrantNameCN{ get; set; }
 
         /// <summary>
         /// 联系人（英文）
         /// </summary>
-        [JsonProperty("RegistrantName")]
+        [Newtonsoft.Json.JsonProperty("RegistrantName")]
         public string RegistrantName{ get; set; }
 
         /// <summary>
         /// 省份（中文）
         /// </summary>
-        [JsonProperty("ProvinceCN")]
+        [Newtonsoft.Json.JsonProperty("ProvinceCN")]
         public string ProvinceCN{ get; set; }
 
         /// <summary>
         /// 城市（中文）
         /// </summary>
-        [JsonProperty("CityCN")]
+        [Newtonsoft.Json.JsonProperty("CityCN")]
         public string CityCN{ get; set; }
 
         /// <summary>
         /// 街道（中文）
         /// </summary>
-        [JsonProperty("StreetCN")]
+        [Newtonsoft.Json.JsonProperty("StreetCN")]
         public string StreetCN{ get; set; }
 
         /// <summary>
         /// 街道（英文）
         /// </summary>
-        [JsonProperty("Street")]
+        [Newtonsoft.Json.JsonProperty("Street")]
         public string Street{ get; set; }
 
         /// <summary>
         /// 国家（中文）
         /// </summary>
-        [JsonProperty("CountryCN")]
+        [Newtonsoft.Json.JsonProperty("CountryCN")]
         public string CountryCN{ get; set; }
 
         /// <summary>
         /// 联系人手机号
         /// </summary>
-        [JsonProperty("Telephone")]
+        [Newtonsoft.Json.JsonProperty("Telephone")]
         public string Telephone{ get; set; }
 
         /// <summary>
         /// 联系人邮箱
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 邮编
         /// </summary>
-        [JsonProperty("ZipCode")]
+        [Newtonsoft.Json.JsonProperty("ZipCode")]
         public string ZipCode{ get; set; }
 
         /// <summary>
         /// 用户类型 E:组织， I:个人
         /// </summary>
-        [JsonProperty("RegistrantType")]
+        [Newtonsoft.Json.JsonProperty("RegistrantType")]
         public string RegistrantType{ get; set; }
 
         /// <summary>
         /// 省份（英文）。作为入参时可以不填
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 城市（英文）。作为入参时可以不填
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 国家（英文）。作为入参时可以不填
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
 

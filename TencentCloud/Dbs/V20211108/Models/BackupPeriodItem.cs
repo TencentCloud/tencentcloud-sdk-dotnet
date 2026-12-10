@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupPeriodItem : AbstractModel
+    public class BackupPeriodItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全量备份频率。目前仅支持"Weekly" - 每星期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeriodType")]
+        [Newtonsoft.Json.JsonProperty("PeriodType")]
         public string PeriodType{ get; set; }
 
         /// <summary>
         /// 全量备份周期。取值范围为：["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Day")]
+        [Newtonsoft.Json.JsonProperty("Day")]
         public string[] Day{ get; set; }
 
 

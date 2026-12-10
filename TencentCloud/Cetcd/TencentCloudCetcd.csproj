@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{D933AA85-E7D3-3DE8-9FCE-E5A1DFE73BAD}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1381</VersionPrefix>
+    <VersionPrefix>3.0.1551</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -103,6 +103,7 @@
     <Compile Include="V20220325\Models\RegionInstance.cs" />
     <Compile Include="V20220325\Models\ResizeEtcdInstanceRequest.cs" />
     <Compile Include="V20220325\Models\ResizeEtcdInstanceResponse.cs" />
+    <Compile Include="V20220325\Models\Tag.cs" />
     <Compile Include="V20220325\Models\TaskStepInfo.cs" />
     <Compile Include="V20220325\Models\UpgradeEtcdInstanceRequest.cs" />
     <Compile Include="V20220325\Models\UpgradeEtcdInstanceResponse.cs" />

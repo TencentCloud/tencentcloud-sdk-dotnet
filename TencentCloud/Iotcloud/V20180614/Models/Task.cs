@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Task : AbstractModel
+    public class Task : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量更新影子任务的描述细节，当 taskType 取值为 “UpdateShadow” 时，此字段必填。描述见下 BatchUpdateShadow
         /// </summary>
-        [JsonProperty("UpdateShadowTask")]
+        [Newtonsoft.Json.JsonProperty("UpdateShadowTask")]
         public BatchUpdateShadow UpdateShadowTask{ get; set; }
 
         /// <summary>
         /// 批量下发消息任务的描述细节，当 taskType 取值为 “PublishMessage” 时，此字段必填。描述见下 BatchPublishMessage
         /// </summary>
-        [JsonProperty("PublishMessageTask")]
+        [Newtonsoft.Json.JsonProperty("PublishMessageTask")]
         public BatchPublishMessage PublishMessageTask{ get; set; }
 
 

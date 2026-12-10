@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Trigger : AbstractModel
+    public class Trigger : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 触发器最后修改时间
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
         /// <summary>
         /// 触发器类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 触发器详细配置
         /// </summary>
-        [JsonProperty("TriggerDesc")]
+        [Newtonsoft.Json.JsonProperty("TriggerDesc")]
         public string TriggerDesc{ get; set; }
 
         /// <summary>
         /// 触发器名称
         /// </summary>
-        [JsonProperty("TriggerName")]
+        [Newtonsoft.Json.JsonProperty("TriggerName")]
         public string TriggerName{ get; set; }
 
         /// <summary>
         /// 触发器创建时间
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// 使能开关
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 客户自定义参数
         /// </summary>
-        [JsonProperty("CustomArgument")]
+        [Newtonsoft.Json.JsonProperty("CustomArgument")]
         public string CustomArgument{ get; set; }
 
         /// <summary>
         /// 触发器状态
         /// </summary>
-        [JsonProperty("AvailableStatus")]
+        [Newtonsoft.Json.JsonProperty("AvailableStatus")]
         public string AvailableStatus{ get; set; }
 
         /// <summary>
         /// 触发器最小资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         [System.Obsolete]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 触发器和云函数绑定状态
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         [System.Obsolete]
         public string BindStatus{ get; set; }
 
         /// <summary>
         /// 触发器类型，双向表示两侧控制台均可操作，单向表示SCF控制台单向创建
         /// </summary>
-        [JsonProperty("TriggerAttribute")]
+        [Newtonsoft.Json.JsonProperty("TriggerAttribute")]
         [System.Obsolete]
         public string TriggerAttribute{ get; set; }
 
         /// <summary>
         /// 触发器绑定的别名或版本
         /// </summary>
-        [JsonProperty("Qualifier")]
+        [Newtonsoft.Json.JsonProperty("Qualifier")]
         public string Qualifier{ get; set; }
 
         /// <summary>
         /// 触发器描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

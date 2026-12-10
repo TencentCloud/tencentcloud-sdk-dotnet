@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SupportRegionInfo : AbstractModel
+    public class SupportRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生产地域。
         /// </summary>
-        [JsonProperty("SourceRegion")]
+        [Newtonsoft.Json.JsonProperty("SourceRegion")]
         public string SourceRegion{ get; set; }
 
         /// <summary>
         /// 支持类型：REGION（地域级，整个生产地域均支持容灾）；ZONE（可用区级，按 SupportZoneRules 控制粒度）。
         /// </summary>
-        [JsonProperty("SupportType")]
+        [Newtonsoft.Json.JsonProperty("SupportType")]
         public string SupportType{ get; set; }
 
         /// <summary>
         /// 配置状态：valid（生效）/ invalid（停用）。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 可用区级容灾规则列表。仅当 SupportType=ZONE 时有效；REGION 类型时该字段返回空数组。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportZoneRules")]
+        [Newtonsoft.Json.JsonProperty("SupportZoneRules")]
         public SupportZoneRule[] SupportZoneRules{ get; set; }
 
 

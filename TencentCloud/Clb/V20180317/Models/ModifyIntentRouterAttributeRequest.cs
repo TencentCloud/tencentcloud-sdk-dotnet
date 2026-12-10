@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIntentRouterAttributeRequest : AbstractModel
+    public class ModifyIntentRouterAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>意图路由ID（ir-xxx格式）。</p>
         /// </summary>
-        [JsonProperty("IntentRouterId")]
+        [Newtonsoft.Json.JsonProperty("IntentRouterId")]
         public string IntentRouterId{ get; set; }
 
         /// <summary>
         /// <p>模型路由实例ID。</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>新的路由名称。</p><p>选填；必须以"IntentRouter/"为前缀，后缀仅支持字母、数字、连字符和下划线，后缀长度1-128个字符。不传则不修改。</p>
         /// </summary>
-        [JsonProperty("RouteName")]
+        [Newtonsoft.Json.JsonProperty("RouteName")]
         public string RouteName{ get; set; }
 
         /// <summary>
         /// <p>意图路由描述。</p>
         /// </summary>
-        [JsonProperty("RouterDescribe")]
+        [Newtonsoft.Json.JsonProperty("RouterDescribe")]
         public string RouterDescribe{ get; set; }
 
         /// <summary>
         /// <p>新的分层配置列表（全量替换）。</p><p>选填；传入时必须包含全部4个分层：SIMPLE、MEDIUM、COMPLEX、REASONING。每个分层至少包含一个模型，模型名称必须是已关联到该实例的模型。不传则不修改。</p>
         /// </summary>
-        [JsonProperty("Tiers")]
+        [Newtonsoft.Json.JsonProperty("Tiers")]
         public TierItem[] Tiers{ get; set; }
 
         /// <summary>
         /// <p>意图路由使用决策模型配置</p>
         /// </summary>
-        [JsonProperty("DecisionModelConfig")]
+        [Newtonsoft.Json.JsonProperty("DecisionModelConfig")]
         public IntentRouterDecisionModelConfig DecisionModelConfig{ get; set; }
 
 

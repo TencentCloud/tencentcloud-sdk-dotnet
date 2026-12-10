@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JoinSourceTable : AbstractModel
+    public class JoinSourceTable : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 1:数据源原表,2:本地表,3:Excel表,4:API表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableNodeType")]
+        [Newtonsoft.Json.JsonProperty("TableNodeType")]
         public ulong? TableNodeType{ get; set; }
 
         /// <summary>
         /// 原始表节点Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableNodeId")]
+        [Newtonsoft.Json.JsonProperty("TableNodeId")]
         public string TableNodeId{ get; set; }
 
         /// <summary>
         /// 父节点id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ParentId")]
+        [Newtonsoft.Json.JsonProperty("ParentId")]
         public string ParentId{ get; set; }
 
         /// <summary>
         /// 非必填, 数据源原表没有ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 必填,数据源原表用原始表名, 其他类型用BI的逻辑表名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 原始表需要展示的字段列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Fields")]
+        [Newtonsoft.Json.JsonProperty("Fields")]
         public TableField[] Fields{ get; set; }
 
         /// <summary>
         /// 数据源id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public ulong? DatasourceId{ get; set; }
 
         /// <summary>
         /// 非必填,前端展示的数据源别名,excel建表需要
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableAlias")]
+        [Newtonsoft.Json.JsonProperty("TableAlias")]
         public string TableAlias{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainShareUserInfo : AbstractModel
+    public class DomainShareUserInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享记录ID
         /// </summary>
-        [JsonProperty("DomainShareId")]
+        [Newtonsoft.Json.JsonProperty("DomainShareId")]
         public ulong? DomainShareId{ get; set; }
 
         /// <summary>
         /// 共享模式。r-只读；rw-可读写。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 共享到的用户昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 共享到的用户UIN
         /// </summary>
-        [JsonProperty("QCloudUIN")]
+        [Newtonsoft.Json.JsonProperty("QCloudUIN")]
         public string QCloudUIN{ get; set; }
 
         /// <summary>
         /// 共享状态。enabled-有效；pause-无效。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 共享的子域名
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
 

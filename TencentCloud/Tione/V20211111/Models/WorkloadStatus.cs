@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkloadStatus : AbstractModel
+    public class WorkloadStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前实例数
         /// </summary>
-        [JsonProperty("Replicas")]
+        [Newtonsoft.Json.JsonProperty("Replicas")]
         public long? Replicas{ get; set; }
 
         /// <summary>
         /// 更新的实例数
         /// </summary>
-        [JsonProperty("UpdatedReplicas")]
+        [Newtonsoft.Json.JsonProperty("UpdatedReplicas")]
         public long? UpdatedReplicas{ get; set; }
 
         /// <summary>
         /// 就绪的实例数
         /// </summary>
-        [JsonProperty("ReadyReplicas")]
+        [Newtonsoft.Json.JsonProperty("ReadyReplicas")]
         public long? ReadyReplicas{ get; set; }
 
         /// <summary>
         /// 可用的实例数
         /// </summary>
-        [JsonProperty("AvailableReplicas")]
+        [Newtonsoft.Json.JsonProperty("AvailableReplicas")]
         public long? AvailableReplicas{ get; set; }
 
         /// <summary>
         /// 不可用的实例数
         /// </summary>
-        [JsonProperty("UnavailableReplicas")]
+        [Newtonsoft.Json.JsonProperty("UnavailableReplicas")]
         public long? UnavailableReplicas{ get; set; }
 
         /// <summary>
@@ -62,27 +60,27 @@ namespace TencentCloud.Tione.V20211111.Models
         /// Pending 启动中
         /// Stopping 停止中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 工作负载的状况信息
         /// </summary>
-        [JsonProperty("StatefulSetCondition")]
+        [Newtonsoft.Json.JsonProperty("StatefulSetCondition")]
         [System.Obsolete]
         public StatefulSetCondition[] StatefulSetCondition{ get; set; }
 
         /// <summary>
         /// 工作负载历史的状况信息
         /// </summary>
-        [JsonProperty("Conditions")]
+        [Newtonsoft.Json.JsonProperty("Conditions")]
         public StatefulSetCondition[] Conditions{ get; set; }
 
         /// <summary>
         /// 状态异常时，展示原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Snapshot : AbstractModel
+    public class Snapshot : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 快照 ID。
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// 创建此快照的磁盘类型。取值：<li>SYSTEM_DISK：系统盘</li>
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public string DiskUsage{ get; set; }
 
         /// <summary>
         /// 创建此快照的磁盘 ID。
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// 创建此快照的磁盘大小，单位 GB。
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 快照名称，用户自定义的快照别名。
         /// </summary>
-        [JsonProperty("SnapshotName")]
+        [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
 
         /// <summary>
@@ -60,20 +58,20 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>CREATING：创建中</li>
         /// <li>ROLLBACKING：回滚中。</li>
         /// </summary>
-        [JsonProperty("SnapshotState")]
+        [Newtonsoft.Json.JsonProperty("SnapshotState")]
         public string SnapshotState{ get; set; }
 
         /// <summary>
         /// 创建或回滚快照进度百分比，成功后此字段取值为 100。
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public long? Percent{ get; set; }
 
         /// <summary>
         /// 快照的最新操作，只有创建、回滚快照时记录。
         /// 取值如 CreateInstanceSnapshot，RollbackInstanceSnapshot。
         /// </summary>
-        [JsonProperty("LatestOperation")]
+        [Newtonsoft.Json.JsonProperty("LatestOperation")]
         public string LatestOperation{ get; set; }
 
         /// <summary>
@@ -83,25 +81,25 @@ namespace TencentCloud.Lighthouse.V20200324.Models
         /// <li>OPERATING：表示操作执行中</li>
         /// <li>FAILED：表示操作失败</li>
         /// </summary>
-        [JsonProperty("LatestOperationState")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationState")]
         public string LatestOperationState{ get; set; }
 
         /// <summary>
         /// 快照最新操作的唯一请求 ID，只有创建、回滚快照时记录。
         /// </summary>
-        [JsonProperty("LatestOperationRequestId")]
+        [Newtonsoft.Json.JsonProperty("LatestOperationRequestId")]
         public string LatestOperationRequestId{ get; set; }
 
         /// <summary>
         /// 快照的创建时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 快照绑定的标签列表。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

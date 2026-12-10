@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BizTaskModifyInstanceParam : AbstractModel
+    public class BizTaskModifyInstanceParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例参数修改任务详情
         /// </summary>
-        [JsonProperty("ModifyInstanceParamList")]
+        [Newtonsoft.Json.JsonProperty("ModifyInstanceParamList")]
         public ModifyParamItem[] ModifyInstanceParamList{ get; set; }
 
 

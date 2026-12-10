@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintDeleteRequest : AbstractModel
+    public class VoicePrintDeleteRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 说话人id，说话人唯一标识
         /// </summary>
-        [JsonProperty("VoicePrintId")]
+        [Newtonsoft.Json.JsonProperty("VoicePrintId")]
         public string VoicePrintId{ get; set; }
 
         /// <summary>
         /// 说话人分组ID,仅支持大小写字母和下划线的组合，不超过128个字符
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Asr.V20190614.Models
         /// 1.从分组中删除该条声纹，声纹本身不删除
         /// 2.从声纹库中删除分组，仅删除分组信息，不会真正删除分组中的声纹
         /// </summary>
-        [JsonProperty("DelMod")]
+        [Newtonsoft.Json.JsonProperty("DelMod")]
         public long? DelMod{ get; set; }
 
 

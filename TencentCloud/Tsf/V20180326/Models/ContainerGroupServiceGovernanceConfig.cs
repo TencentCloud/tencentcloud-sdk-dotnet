@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerGroupServiceGovernanceConfig : AbstractModel
+    public class ContainerGroupServiceGovernanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启服务治理
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableGovernance")]
+        [Newtonsoft.Json.JsonProperty("EnableGovernance")]
         public bool? EnableGovernance{ get; set; }
 
         /// <summary>
         /// 控制台场景使用 mesh服务配置信息列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceConfigList")]
+        [Newtonsoft.Json.JsonProperty("ServiceConfigList")]
         public ServiceConfig[] ServiceConfigList{ get; set; }
 
         /// <summary>
         /// 注册服务治理实例
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExclusiveInstances")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveInstances")]
         public ExclusiveInstance[] ExclusiveInstances{ get; set; }
 
         /// <summary>
         /// 服务治理类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GovernanceType")]
+        [Newtonsoft.Json.JsonProperty("GovernanceType")]
         public string GovernanceType{ get; set; }
 
 

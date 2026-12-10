@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupDownloadRestrictionResponse : AbstractModel
+    public class DescribeBackupDownloadRestrictionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份文件下载限制类型，NONE 无限制，内外网都可以下载；INTRANET 只允许内网下载；CUSTOMIZE 自定义限制下载的vpc或ip。
         /// </summary>
-        [JsonProperty("RestrictionType")]
+        [Newtonsoft.Json.JsonProperty("RestrictionType")]
         public string RestrictionType{ get; set; }
 
         /// <summary>
         /// vpc限制效力，ALLOW 允许；DENY 拒绝。
         /// </summary>
-        [JsonProperty("VpcRestrictionEffect")]
+        [Newtonsoft.Json.JsonProperty("VpcRestrictionEffect")]
         public string VpcRestrictionEffect{ get; set; }
 
         /// <summary>
         /// 允许或拒绝下载备份文件的vpcId列表。
         /// </summary>
-        [JsonProperty("VpcIdSet")]
+        [Newtonsoft.Json.JsonProperty("VpcIdSet")]
         public string[] VpcIdSet{ get; set; }
 
         /// <summary>
         /// ip限制效力，ALLOW 允许；DENY 拒绝。
         /// </summary>
-        [JsonProperty("IpRestrictionEffect")]
+        [Newtonsoft.Json.JsonProperty("IpRestrictionEffect")]
         public string IpRestrictionEffect{ get; set; }
 
         /// <summary>
         /// 允许或拒绝下载备份文件的ip列表。
         /// </summary>
-        [JsonProperty("IpSet")]
+        [Newtonsoft.Json.JsonProperty("IpSet")]
         public string[] IpSet{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntelligenceDesc : AbstractModel
+    public class IntelligenceDesc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>情报ID</p>
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public string VulId{ get; set; }
 
         /// <summary>
         /// <p>情报名称</p>
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// <p>情报概述</p>
         /// </summary>
-        [JsonProperty("VulOverview")]
+        [Newtonsoft.Json.JsonProperty("VulOverview")]
         public string VulOverview{ get; set; }
 
         /// <summary>
         /// <p>录入时间</p>
         /// </summary>
-        [JsonProperty("InsertTime")]
+        [Newtonsoft.Json.JsonProperty("InsertTime")]
         public string InsertTime{ get; set; }
 
         /// <summary>
         /// <p>漏洞风险等级 1：低风险，2：中风险，3：高风险</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public long? RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
 
         /// <summary>
         /// <p>关联组件</p>
         /// </summary>
-        [JsonProperty("VulComponents")]
+        [Newtonsoft.Json.JsonProperty("VulComponents")]
         public string VulComponents{ get; set; }
 
         /// <summary>
         /// <p>相关指纹数量</p>
         /// </summary>
-        [JsonProperty("BannerCount")]
+        [Newtonsoft.Json.JsonProperty("BannerCount")]
         public long? BannerCount{ get; set; }
 
         /// <summary>
         /// <p>漏洞资产数量</p>
         /// </summary>
-        [JsonProperty("VulAssetCount")]
+        [Newtonsoft.Json.JsonProperty("VulAssetCount")]
         public long? VulAssetCount{ get; set; }
 
         /// <summary>
         /// <p>最新任务状态:todo/doing/done，如果为空表示没有任务</p>
         /// </summary>
-        [JsonProperty("LastTaskStatus")]
+        [Newtonsoft.Json.JsonProperty("LastTaskStatus")]
         public string LastTaskStatus{ get; set; }
 
         /// <summary>
         /// <p>任务id</p>
         /// </summary>
-        [JsonProperty("LastTaskInstanceId")]
+        [Newtonsoft.Json.JsonProperty("LastTaskInstanceId")]
         public string LastTaskInstanceId{ get; set; }
 
         /// <summary>
         /// <p>xscan指纹插件id</p>
         /// </summary>
-        [JsonProperty("XscanBannerPluginId")]
+        [Newtonsoft.Json.JsonProperty("XscanBannerPluginId")]
         public string XscanBannerPluginId{ get; set; }
 
         /// <summary>
         /// <p>xscan poc插件id</p>
         /// </summary>
-        [JsonProperty("XscanPocPluginId")]
+        [Newtonsoft.Json.JsonProperty("XscanPocPluginId")]
         public string XscanPocPluginId{ get; set; }
 
         /// <summary>
         /// <p>上一次扫描时间</p>
         /// </summary>
-        [JsonProperty("LastScanTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanTime")]
         public string LastScanTime{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamValueConfig : AbstractModel
+    public class ParamValueConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参数配置来源</p><p>取值范围：[0, 2]</p><p>默认值：1</p><p>用户指定数据来源</p>
         /// </summary>
-        [JsonProperty("ParamValueSource")]
+        [Newtonsoft.Json.JsonProperty("ParamValueSource")]
         public long? ParamValueSource{ get; set; }
 
         /// <summary>
         /// <p>用户指定数据</p>
         /// </summary>
-        [JsonProperty("FixedValue")]
+        [Newtonsoft.Json.JsonProperty("FixedValue")]
         public FixedValue FixedValue{ get; set; }
 
         /// <summary>
         /// <p>系统参数来源</p>
         /// </summary>
-        [JsonProperty("SystemVariable")]
+        [Newtonsoft.Json.JsonProperty("SystemVariable")]
         public SystemVariable SystemVariable{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IOAUserGroup : AbstractModel
+    public class IOAUserGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ioa用户组织id</p>
         /// </summary>
-        [JsonProperty("OrgId")]
+        [Newtonsoft.Json.JsonProperty("OrgId")]
         public ulong? OrgId{ get; set; }
 
         /// <summary>
         /// <p>ioa用户组织名称</p>
         /// </summary>
-        [JsonProperty("OrgName")]
+        [Newtonsoft.Json.JsonProperty("OrgName")]
         public string OrgName{ get; set; }
 
         /// <summary>
         /// <p>ioa用户组织id路径</p>
         /// </summary>
-        [JsonProperty("OrgIdPath")]
+        [Newtonsoft.Json.JsonProperty("OrgIdPath")]
         public string OrgIdPath{ get; set; }
 
         /// <summary>
         /// <p>ioa用户组织名称路径</p>
         /// </summary>
-        [JsonProperty("OrgNamePath")]
+        [Newtonsoft.Json.JsonProperty("OrgNamePath")]
         public string OrgNamePath{ get; set; }
 
         /// <summary>
         /// <p>ioa关联用户源类型</p>
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public ulong? Source{ get; set; }
 
         /// <summary>
         /// <p>用户所属目录</p>
         /// </summary>
-        [JsonProperty("UserDirName")]
+        [Newtonsoft.Json.JsonProperty("UserDirName")]
         public string UserDirName{ get; set; }
 
 

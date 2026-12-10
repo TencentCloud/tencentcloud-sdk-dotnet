@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ig.V20210518.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrugCardInfo : AbstractModel
+    public class DrugCardInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 药品id
         /// </summary>
-        [JsonProperty("DrugId")]
+        [Newtonsoft.Json.JsonProperty("DrugId")]
         public string DrugId{ get; set; }
 
         /// <summary>
         /// 药品名称
         /// </summary>
-        [JsonProperty("DrugName")]
+        [Newtonsoft.Json.JsonProperty("DrugName")]
         public string DrugName{ get; set; }
 
         /// <summary>
         /// 商品名称
         /// </summary>
-        [JsonProperty("TradeName")]
+        [Newtonsoft.Json.JsonProperty("TradeName")]
         public string TradeName{ get; set; }
 
         /// <summary>
         /// 规格
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// 生产厂商
         /// </summary>
-        [JsonProperty("Manufacturer")]
+        [Newtonsoft.Json.JsonProperty("Manufacturer")]
         public string Manufacturer{ get; set; }
 
         /// <summary>
         /// 是否处方药，0:非处方药，1:处方药
         /// </summary>
-        [JsonProperty("DrugRxType")]
+        [Newtonsoft.Json.JsonProperty("DrugRxType")]
         public long? DrugRxType{ get; set; }
 
         /// <summary>
         /// 药品说明书URL
         /// </summary>
-        [JsonProperty("DocUrl")]
+        [Newtonsoft.Json.JsonProperty("DocUrl")]
         public string DocUrl{ get; set; }
 
         /// <summary>
         /// 识别来源，1:药品图片，2:用户输入
         /// </summary>
-        [JsonProperty("IdentifySource")]
+        [Newtonsoft.Json.JsonProperty("IdentifySource")]
         public long? IdentifySource{ get; set; }
 
 

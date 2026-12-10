@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateHiveTableRequest : AbstractModel
+    public class CreateHiveTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据源id
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public string DatasourceId{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// base64转码之后的建表语句
         /// </summary>
-        [JsonProperty("DDLSql")]
+        [Newtonsoft.Json.JsonProperty("DDLSql")]
         public string DDLSql{ get; set; }
 
         /// <summary>
         /// 表权限 ，默认为0:项目共享;1:仅个人与管理员
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public long? Privilege{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 数据库类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 责任人
         /// </summary>
-        [JsonProperty("Incharge")]
+        [Newtonsoft.Json.JsonProperty("Incharge")]
         public string Incharge{ get; set; }
 
         /// <summary>
         /// 数据优化引擎
         /// </summary>
-        [JsonProperty("DataOptimizationResource")]
+        [Newtonsoft.Json.JsonProperty("DataOptimizationResource")]
         public string DataOptimizationResource{ get; set; }
 
         /// <summary>
         /// 是否开启数据优化
         /// </summary>
-        [JsonProperty("SmartOptimizerWritten")]
+        [Newtonsoft.Json.JsonProperty("SmartOptimizerWritten")]
         public string SmartOptimizerWritten{ get; set; }
 
         /// <summary>
         /// 数据优化针对的表
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 数据优化资源组
         /// </summary>
-        [JsonProperty("ResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("ResourceGroupName")]
         public string ResourceGroupName{ get; set; }
 
 

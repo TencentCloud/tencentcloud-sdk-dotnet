@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmRiskStrategyGroup : AbstractModel
+    public class DspmRiskStrategyGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略类型</p>
         /// </summary>
-        [JsonProperty("StrategyType")]
+        [Newtonsoft.Json.JsonProperty("StrategyType")]
         public string StrategyType{ get; set; }
 
         /// <summary>
         /// <p>策略名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>策略类型</p>
         /// </summary>
-        [JsonProperty("StrategyCategory")]
+        [Newtonsoft.Json.JsonProperty("StrategyCategory")]
         public string StrategyCategory{ get; set; }
 
         /// <summary>
         /// <p>是否启用。0-禁用 1-启用</p>
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public long? IsEnabled{ get; set; }
 
         /// <summary>
         /// <p>命中次数</p>
         /// </summary>
-        [JsonProperty("HitCount")]
+        [Newtonsoft.Json.JsonProperty("HitCount")]
         public long? HitCount{ get; set; }
 
         /// <summary>
         /// <p>风险类型。risk-风险；alarm-告警。</p>
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public string RiskType{ get; set; }
 
         /// <summary>
         /// <p>策略列表</p>
         /// </summary>
-        [JsonProperty("StrategyList")]
+        [Newtonsoft.Json.JsonProperty("StrategyList")]
         public DspmRiskStrategy[] StrategyList{ get; set; }
 
         /// <summary>
         /// <p>规则来源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleSource")]
+        [Newtonsoft.Json.JsonProperty("RuleSource")]
         public string RuleSource{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProjectRequest : AbstractModel
+    public class CreateProjectRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目名称，长度不超过24个字符
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 项目描述，长度不超过120个字符，不填默认为空
         /// </summary>
-        [JsonProperty("ProjectDescription")]
+        [Newtonsoft.Json.JsonProperty("ProjectDescription")]
         public string ProjectDescription{ get; set; }
 
         /// <summary>
         /// 权限模式，black为黑名单，white为白名单，不填默认为black
         /// </summary>
-        [JsonProperty("PolicyMode")]
+        [Newtonsoft.Json.JsonProperty("PolicyMode")]
         public string PolicyMode{ get; set; }
 
 

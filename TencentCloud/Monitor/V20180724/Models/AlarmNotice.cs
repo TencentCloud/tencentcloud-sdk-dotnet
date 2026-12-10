@@ -17,114 +17,112 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AlarmNotice : AbstractModel
+    public class AlarmNotice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警通知模板 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>告警通知模板名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>上次修改时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>上次修改人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdatedBy")]
+        [Newtonsoft.Json.JsonProperty("UpdatedBy")]
         public string UpdatedBy{ get; set; }
 
         /// <summary>
         /// <p>告警通知类型 ALARM=未恢复通知 OK=已恢复通知 ALL=全部通知</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoticeType")]
+        [Newtonsoft.Json.JsonProperty("NoticeType")]
         public string NoticeType{ get; set; }
 
         /// <summary>
         /// <p>用户通知列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserNotices")]
+        [Newtonsoft.Json.JsonProperty("UserNotices")]
         public UserNotice[] UserNotices{ get; set; }
 
         /// <summary>
         /// <p>回调通知列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("URLNotices")]
+        [Newtonsoft.Json.JsonProperty("URLNotices")]
         public URLNotice[] URLNotices{ get; set; }
 
         /// <summary>
         /// <p>是否是系统预设通知模板 0=否 1=是</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsPreset")]
+        [Newtonsoft.Json.JsonProperty("IsPreset")]
         public long? IsPreset{ get; set; }
 
         /// <summary>
         /// <p>通知语言 zh-CN=中文 en-US=英文</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoticeLanguage")]
+        [Newtonsoft.Json.JsonProperty("NoticeLanguage")]
         public string NoticeLanguage{ get; set; }
 
         /// <summary>
         /// <p>告警通知模板绑定的告警策略ID列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicyIds")]
+        [Newtonsoft.Json.JsonProperty("PolicyIds")]
         public string[] PolicyIds{ get; set; }
 
         /// <summary>
         /// <p>后台 amp consumer id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AMPConsumerId")]
+        [Newtonsoft.Json.JsonProperty("AMPConsumerId")]
         public string AMPConsumerId{ get; set; }
 
         /// <summary>
         /// <p>推送cls渠道</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CLSNotices")]
+        [Newtonsoft.Json.JsonProperty("CLSNotices")]
         public CLSNotice[] CLSNotices{ get; set; }
 
         /// <summary>
         /// <p>通知模板绑定的标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否免登录，0-否，1-是</p>
         /// </summary>
-        [JsonProperty("IsLoginFree")]
+        [Newtonsoft.Json.JsonProperty("IsLoginFree")]
         public long? IsLoginFree{ get; set; }
 
         /// <summary>
         /// <p>IANA 时区名</p>
         /// </summary>
-        [JsonProperty("TimeZoneName")]
+        [Newtonsoft.Json.JsonProperty("TimeZoneName")]
         public string TimeZoneName{ get; set; }
 
 

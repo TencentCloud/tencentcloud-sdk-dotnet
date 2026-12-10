@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVOtherSegments : AbstractModel
+    public class KTVOtherSegments : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 片段开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SegmentBegin")]
+        [Newtonsoft.Json.JsonProperty("SegmentBegin")]
         public long? SegmentBegin{ get; set; }
 
         /// <summary>
         /// 片段结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SegmentEnd")]
+        [Newtonsoft.Json.JsonProperty("SegmentEnd")]
         public long? SegmentEnd{ get; set; }
 
 

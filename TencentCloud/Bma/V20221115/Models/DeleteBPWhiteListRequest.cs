@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteBPWhiteListRequest : AbstractModel
+    public class DeleteBPWhiteListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白名单id
         /// </summary>
-        [JsonProperty("WhiteListId")]
+        [Newtonsoft.Json.JsonProperty("WhiteListId")]
         public long? WhiteListId{ get; set; }
 
 

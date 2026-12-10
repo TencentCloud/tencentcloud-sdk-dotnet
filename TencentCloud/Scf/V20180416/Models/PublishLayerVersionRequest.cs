@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishLayerVersionRequest : AbstractModel
+    public class PublishLayerVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度1-64
+        /// <p>层名称，支持26个英文字母大小写、数字、连接符和下划线，第一个字符只能以字母开头，最后一个字符不能为连接符或者下划线，名称长度为 2–60 个字符</p>
         /// </summary>
-        [JsonProperty("LayerName")]
+        [Newtonsoft.Json.JsonProperty("LayerName")]
         public string LayerName{ get; set; }
 
         /// <summary>
-        /// 层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。
+        /// <p>层适用的运行时，可多选，可选的值对应函数的 Runtime 可选值。</p>
         /// </summary>
-        [JsonProperty("CompatibleRuntimes")]
+        [Newtonsoft.Json.JsonProperty("CompatibleRuntimes")]
         public string[] CompatibleRuntimes{ get; set; }
 
         /// <summary>
-        /// 层的文件来源或文件内容
+        /// <p>层的文件来源或文件内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public Code Content{ get; set; }
 
         /// <summary>
-        /// 层的版本的描述
+        /// <p>层的版本的描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 层的软件许可证
+        /// <p>层的软件许可证</p>
         /// </summary>
-        [JsonProperty("LicenseInfo")]
+        [Newtonsoft.Json.JsonProperty("LicenseInfo")]
         public string LicenseInfo{ get; set; }
 
         /// <summary>
-        /// 层Tag 参数，以键值对数组形式传入
+        /// <p>层Tag 参数，以键值对数组形式传入</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

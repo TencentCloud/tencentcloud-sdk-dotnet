@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Af.V20200226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OtherModelScoresDetail : AbstractModel
+    public class OtherModelScoresDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型版本号；默认顺序为 0、1、2、3、…其中：0=主模型，跟 RiskScore 保持一致；
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Af.V20200226.Models
         /// 区间；Found=-1（未查到）时：全部模型结果返回-1
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelScore")]
+        [Newtonsoft.Json.JsonProperty("ModelScore")]
         public string ModelScore{ get; set; }
 
 

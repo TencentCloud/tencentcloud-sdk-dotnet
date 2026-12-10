@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyTypeInfo : AbstractModel
+    public class ProxyTypeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 转发监听端口列表，端口取值1~65535
         /// </summary>
-        [JsonProperty("ProxyPorts")]
+        [Newtonsoft.Json.JsonProperty("ProxyPorts")]
         public long?[] ProxyPorts{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Antiddos.V20200309.Models
         /// https(HTTPS协议)
         /// ]
         /// </summary>
-        [JsonProperty("ProxyType")]
+        [Newtonsoft.Json.JsonProperty("ProxyType")]
         public string ProxyType{ get; set; }
 
 

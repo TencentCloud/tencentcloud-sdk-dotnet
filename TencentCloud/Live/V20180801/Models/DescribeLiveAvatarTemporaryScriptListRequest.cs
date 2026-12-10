@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveAvatarTemporaryScriptListRequest : AbstractModel
+    public class DescribeLiveAvatarTemporaryScriptListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字人直播间 ID。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
 

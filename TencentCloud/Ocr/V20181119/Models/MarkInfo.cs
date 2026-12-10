@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MarkInfo : AbstractModel
+    public class MarkInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>题目的题干信息</p>
         /// </summary>
-        [JsonProperty("MarkItemTitle")]
+        [Newtonsoft.Json.JsonProperty("MarkItemTitle")]
         public string MarkItemTitle{ get; set; }
 
         /// <summary>
         /// <p>批改答案列表（每个小题存在多个答案，比如多个填空区域答案，循序按照从左到右，从上到下排列）</p>
         /// </summary>
-        [JsonProperty("AnswerInfos")]
+        [Newtonsoft.Json.JsonProperty("AnswerInfos")]
         public AnswerInfo[] AnswerInfos{ get; set; }
 
         /// <summary>
         /// <p>嵌套题目结构（如果有多层嵌套则会返回子题信息，如果没有嵌套题目则返回空）</p>
         /// </summary>
-        [JsonProperty("MarkInfos")]
+        [Newtonsoft.Json.JsonProperty("MarkInfos")]
         public MarkInfo[] MarkInfos{ get; set; }
 
         /// <summary>
         /// <p>题干坐标</p><p>单位：px</p>
         /// </summary>
-        [JsonProperty("QuestionPositions")]
+        [Newtonsoft.Json.JsonProperty("QuestionPositions")]
         public long?[] QuestionPositions{ get; set; }
 
         /// <summary>
         /// <p>题干插图坐标列表，每个元素包含一张插图的4个角点坐标</p>
         /// </summary>
-        [JsonProperty("QuestionImagePositions")]
+        [Newtonsoft.Json.JsonProperty("QuestionImagePositions")]
         public Positions[] QuestionImagePositions{ get; set; }
 
         /// <summary>
         /// <p>题目级正确答案（步骤批改时使用，包含完整解题步骤）</p>
         /// </summary>
-        [JsonProperty("RightAnswer")]
+        [Newtonsoft.Json.JsonProperty("RightAnswer")]
         public string RightAnswer{ get; set; }
 
         /// <summary>
         /// <p>学科（如语文、数学、英语）</p>
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
         /// <summary>
         /// <p>题型（如选择题、填空题、计算题、应用题、判断题、作文题）</p>
         /// </summary>
-        [JsonProperty("QuestionType")]
+        [Newtonsoft.Json.JsonProperty("QuestionType")]
         public string QuestionType{ get; set; }
 
 

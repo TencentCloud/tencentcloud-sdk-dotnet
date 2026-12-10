@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetParametersForImportRequest : AbstractModel
+    public class GetParametersForImportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。
+        /// <p>CMK的唯一标识，获取密钥参数的CMK必须是EXTERNAL类型，即在CreateKey时指定Type=2 类型的CMK。</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// 指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256
+        /// <p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
         /// </summary>
-        [JsonProperty("WrappingAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("WrappingAlgorithm")]
         public string WrappingAlgorithm{ get; set; }
 
         /// <summary>
-        /// 指定加密密钥材料的类型，目前只支持RSA_2048
+        /// <p>指定加密密钥材料的类型，目前只支持RSA_2048</p>
         /// </summary>
-        [JsonProperty("WrappingKeySpec")]
+        [Newtonsoft.Json.JsonProperty("WrappingKeySpec")]
         public string WrappingKeySpec{ get; set; }
 
 

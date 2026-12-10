@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifySceneRequest : AbstractModel
+    public class ModifySceneRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("IntId")]
+        [Newtonsoft.Json.JsonProperty("IntId")]
         public long? IntId{ get; set; }
 
         /// <summary>
         /// 场景名称
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
         /// <summary>
         /// 触发条件
         /// </summary>
-        [JsonProperty("SceneTrigger")]
+        [Newtonsoft.Json.JsonProperty("SceneTrigger")]
         public string SceneTrigger{ get; set; }
 
         /// <summary>
         /// 录制时长(秒)
         /// </summary>
-        [JsonProperty("RecordDuration")]
+        [Newtonsoft.Json.JsonProperty("RecordDuration")]
         public long? RecordDuration{ get; set; }
 
 

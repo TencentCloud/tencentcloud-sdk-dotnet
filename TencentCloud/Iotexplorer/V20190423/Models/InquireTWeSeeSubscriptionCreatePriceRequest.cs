@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquireTWeSeeSubscriptionCreatePriceRequest : AbstractModel
+    public class InquireTWeSeeSubscriptionCreatePriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// 
         /// - `VID_COMP`：视频理解
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         /// 
         /// - `BASIC`：包年包月基础版（适用于视频理解）
         /// </summary>
-        [JsonProperty("ServiceTier")]
+        [Newtonsoft.Json.JsonProperty("ServiceTier")]
         public string ServiceTier{ get; set; }
 
         /// <summary>
         /// 订阅购买时长，单位：月，支持 1-60
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
 

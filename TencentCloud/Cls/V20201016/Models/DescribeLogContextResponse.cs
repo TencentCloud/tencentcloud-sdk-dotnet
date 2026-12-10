@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogContextResponse : AbstractModel
+    public class DescribeLogContextResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志上下文信息集合</p>
         /// </summary>
-        [JsonProperty("LogContextInfos")]
+        [Newtonsoft.Json.JsonProperty("LogContextInfos")]
         public LogContextInfo[] LogContextInfos{ get; set; }
 
         /// <summary>
         /// <p>上文日志是否已经返回完成（当PrevOver为false，表示有上文日志还未全部返回）。</p>
         /// </summary>
-        [JsonProperty("PrevOver")]
+        [Newtonsoft.Json.JsonProperty("PrevOver")]
         public bool? PrevOver{ get; set; }
 
         /// <summary>
         /// <p>下文日志是否已经返回完成（当NextOver为false，表示有下文日志还未全部返回）。</p>
         /// </summary>
-        [JsonProperty("NextOver")]
+        [Newtonsoft.Json.JsonProperty("NextOver")]
         public bool? NextOver{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

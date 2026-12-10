@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditLogAggregationResult : AbstractModel
+    public class AuditLogAggregationResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 聚合维度
         /// </summary>
-        [JsonProperty("AggregationField")]
+        [Newtonsoft.Json.JsonProperty("AggregationField")]
         public string AggregationField{ get; set; }
 
         /// <summary>
         /// 聚合桶的结果集
         /// </summary>
-        [JsonProperty("Buckets")]
+        [Newtonsoft.Json.JsonProperty("Buckets")]
         public Bucket[] Buckets{ get; set; }
 
 

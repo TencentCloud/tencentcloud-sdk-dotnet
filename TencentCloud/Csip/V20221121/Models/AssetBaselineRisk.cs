@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetBaselineRisk : AbstractModel
+    public class AssetBaselineRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险记录唯一标识。</p>
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public string RiskID{ get; set; }
 
         /// <summary>
         /// <p>检测项详细信息。</p>
         /// </summary>
-        [JsonProperty("Item")]
+        [Newtonsoft.Json.JsonProperty("Item")]
         public BaselineItem Item{ get; set; }
 
         /// <summary>
         /// <p>最近一次检测时间（ISO 8601 格式）。</p>
         /// </summary>
-        [JsonProperty("LatestCheckTime")]
+        [Newtonsoft.Json.JsonProperty("LatestCheckTime")]
         public string LatestCheckTime{ get; set; }
 
         /// <summary>
         /// <p>检测结果状态。取值：</p><ul><li>NOT_PASS：未通过</li><li>PASS：通过</li><li>CHECKING：检测中</li></ul><p></p>
         /// </summary>
-        [JsonProperty("ResultStatus")]
+        [Newtonsoft.Json.JsonProperty("ResultStatus")]
         public string ResultStatus{ get; set; }
 
         /// <summary>
         /// <p>所属基线策略简要信息。</p>
         /// </summary>
-        [JsonProperty("PolicyInfo")]
+        [Newtonsoft.Json.JsonProperty("PolicyInfo")]
         public BaselinePolicyBrief PolicyInfo{ get; set; }
 
 

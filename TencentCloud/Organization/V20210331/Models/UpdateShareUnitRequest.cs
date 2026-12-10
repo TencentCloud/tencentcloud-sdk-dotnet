@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateShareUnitRequest : AbstractModel
+    public class UpdateShareUnitRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享单元ID。
         /// </summary>
-        [JsonProperty("UnitId")]
+        [Newtonsoft.Json.JsonProperty("UnitId")]
         public string UnitId{ get; set; }
 
         /// <summary>
         /// 共享单元名称。仅支持大小写字母、数字、-、以及_的组合，3-128个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 共享单元描述。最大128个字符。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 共享范围。取值：1-仅允许集团组织内共享 2-允许共享给任意账号，默认值：1
         /// </summary>
-        [JsonProperty("ShareScope")]
+        [Newtonsoft.Json.JsonProperty("ShareScope")]
         public ulong? ShareScope{ get; set; }
 
 

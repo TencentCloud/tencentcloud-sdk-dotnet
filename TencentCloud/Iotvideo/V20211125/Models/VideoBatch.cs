@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoBatch : AbstractModel
+    public class VideoBatch : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批次ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 状态：1：待创建设备 2：创建中 3：已完成
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 设备前缀
         /// </summary>
-        [JsonProperty("DevPre")]
+        [Newtonsoft.Json.JsonProperty("DevPre")]
         public string DevPre{ get; set; }
 
         /// <summary>
         /// 设备数量
         /// </summary>
-        [JsonProperty("DevNum")]
+        [Newtonsoft.Json.JsonProperty("DevNum")]
         public ulong? DevNum{ get; set; }
 
         /// <summary>
         /// 已创建设备数量
         /// </summary>
-        [JsonProperty("DevNumCreated")]
+        [Newtonsoft.Json.JsonProperty("DevNumCreated")]
         public ulong? DevNumCreated{ get; set; }
 
         /// <summary>
         /// 批次下载地址
         /// </summary>
-        [JsonProperty("BatchURL")]
+        [Newtonsoft.Json.JsonProperty("BatchURL")]
         public string BatchURL{ get; set; }
 
         /// <summary>
         /// 创建时间。unix时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间。unix时间戳
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
 

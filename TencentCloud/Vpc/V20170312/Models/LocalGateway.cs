@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LocalGateway : AbstractModel
+    public class LocalGateway : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// CDC实例ID
         /// </summary>
-        [JsonProperty("CdcId")]
+        [Newtonsoft.Json.JsonProperty("CdcId")]
         public string CdcId{ get; set; }
 
         /// <summary>
         /// VPC实例ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 本地网关实例ID（计划弃用）
         /// </summary>
-        [JsonProperty("UniqLocalGwId")]
+        [Newtonsoft.Json.JsonProperty("UniqLocalGwId")]
         public string UniqLocalGwId{ get; set; }
 
         /// <summary>
         /// 本地网关名称
         /// </summary>
-        [JsonProperty("LocalGatewayName")]
+        [Newtonsoft.Json.JsonProperty("LocalGatewayName")]
         public string LocalGatewayName{ get; set; }
 
         /// <summary>
         /// 本地网关IP地址
         /// </summary>
-        [JsonProperty("LocalGwIp")]
+        [Newtonsoft.Json.JsonProperty("LocalGwIp")]
         public string LocalGwIp{ get; set; }
 
         /// <summary>
         /// 本地网关创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 标签键值对。	
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
         /// 本地网关实例ID（计划起用）
         /// </summary>
-        [JsonProperty("LocalGatewayId")]
+        [Newtonsoft.Json.JsonProperty("LocalGatewayId")]
         public string LocalGatewayId{ get; set; }
 
 

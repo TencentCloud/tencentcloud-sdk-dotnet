@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachRemoteDisksRequest : AbstractModel
+    public class AttachRemoteDisksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定待挂载单副本SSD硬盘的CVM实例。</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>一个或多个待挂载的单副本SSD硬盘ID。</p>
         /// </summary>
-        [JsonProperty("RemoteDiskIds")]
+        [Newtonsoft.Json.JsonProperty("RemoteDiskIds")]
         public string[] RemoteDiskIds{ get; set; }
 
 

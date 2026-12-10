@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListLocationsRequest : AbstractModel
+    public class ListLocationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>调用时所在workspace唯一id，必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>存储位置名匹配模式，支持SQL LIKE语法</p>
         /// </summary>
-        [JsonProperty("LocationNamePattern")]
+        [Newtonsoft.Json.JsonProperty("LocationNamePattern")]
         public string LocationNamePattern{ get; set; }
 
         /// <summary>
         /// <p>是否基于快照分页</p>
         /// </summary>
-        [JsonProperty("SnapshotBased")]
+        [Newtonsoft.Json.JsonProperty("SnapshotBased")]
         public bool? SnapshotBased{ get; set; }
 
         /// <summary>
         /// <p>快照ID，首次查询时不传，后续传入上一次 ListLocations 响应返回的 SnapshotId</p>
         /// </summary>
-        [JsonProperty("SnapshotId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
         /// <p>页码，从1开始，可选，默认1</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>每页大小，默认10，取值范围 1~500</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

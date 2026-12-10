@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDataTransformRequest : AbstractModel
+    public class ModifyDataTransformRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数据加工任务ID
         /// - 通过[获取数据加工任务列表基本信息](https://cloud.tencent.com/document/product/614/72182)获取数据加工任务Id。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 不能包含字符'|'
         /// - 最长 255 个字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -51,55 +49,55 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - [创建加工任务](https://cloud.tencent.com/document/product/614/63940) 
         /// -  [函数总览](https://cloud.tencent.com/document/product/614/70395)
         /// </summary>
-        [JsonProperty("EtlContent")]
+        [Newtonsoft.Json.JsonProperty("EtlContent")]
         public string EtlContent{ get; set; }
 
         /// <summary>
         /// 任务启动状态. 默认为1，开启,  2关闭
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// 加工任务目的topic_id以及别名
         /// </summary>
-        [JsonProperty("DstResources")]
+        [Newtonsoft.Json.JsonProperty("DstResources")]
         public DataTransformResouceInfo[] DstResources{ get; set; }
 
         /// <summary>
         /// 超限之后是否丢弃日志数据
         /// </summary>
-        [JsonProperty("BackupGiveUpData")]
+        [Newtonsoft.Json.JsonProperty("BackupGiveUpData")]
         public bool? BackupGiveUpData{ get; set; }
 
         /// <summary>
         /// 是否开启投递服务日志。1关闭，2开启
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// 保留失败日志状态。 1:不保留，2:保留
         /// </summary>
-        [JsonProperty("KeepFailureLog")]
+        [Newtonsoft.Json.JsonProperty("KeepFailureLog")]
         public ulong? KeepFailureLog{ get; set; }
 
         /// <summary>
         /// 失败日志的字段名称
         /// </summary>
-        [JsonProperty("FailureLogKey")]
+        [Newtonsoft.Json.JsonProperty("FailureLogKey")]
         public string FailureLogKey{ get; set; }
 
         /// <summary>
         /// 外部数据源信息
         /// </summary>
-        [JsonProperty("DataTransformSqlDataSources")]
+        [Newtonsoft.Json.JsonProperty("DataTransformSqlDataSources")]
         public DataTransformSqlDataSource[] DataTransformSqlDataSources{ get; set; }
 
         /// <summary>
         /// 设置的环境变量
         /// </summary>
-        [JsonProperty("EnvInfos")]
+        [Newtonsoft.Json.JsonProperty("EnvInfos")]
         public EnvInfo[] EnvInfos{ get; set; }
 
 

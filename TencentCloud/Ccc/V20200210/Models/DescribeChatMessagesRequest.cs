@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeChatMessagesRequest : AbstractModel
+    public class DescribeChatMessagesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID，可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 实例 ID（废弃）
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         [System.Obsolete]
         public long? InstanceId{ get; set; }
 
         /// <summary>
         /// 服务记录ID（废弃）
         /// </summary>
-        [JsonProperty("CdrId")]
+        [Newtonsoft.Json.JsonProperty("CdrId")]
         [System.Obsolete]
         public string CdrId{ get; set; }
 
         /// <summary>
         /// 返回记录条数，最大为100 默认20
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 返回记录偏移，默认为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 1为从早到晚，2为从晚到早，默认为2
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// 服务记录 SessionID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
 

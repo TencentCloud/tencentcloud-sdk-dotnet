@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiAttackStageItem : AbstractModel
+    public class MultiAttackStageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表id</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// <p>APPID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public ulong? AppId{ get; set; }
 
         /// <summary>
         /// <p>告警ID</p>
         /// </summary>
-        [JsonProperty("AlertId")]
+        [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
         /// <summary>
         /// <p>攻击阶段列表</p>
         /// </summary>
-        [JsonProperty("AttackStages")]
+        [Newtonsoft.Json.JsonProperty("AttackStages")]
         public string[] AttackStages{ get; set; }
 
 

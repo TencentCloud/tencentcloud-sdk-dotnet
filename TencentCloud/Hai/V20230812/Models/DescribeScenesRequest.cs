@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScenesRequest : AbstractModel
+    public class DescribeScenesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 场景id列表，单次能查询100个场景id
         /// </summary>
-        [JsonProperty("SceneIds")]
+        [Newtonsoft.Json.JsonProperty("SceneIds")]
         public string[] SceneIds{ get; set; }
 
 

@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectionDescription : AbstractModel
+    public class ConnectionDescription : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源qcs六段式，更多参考 [资源六段式](https://cloud.tencent.com/document/product/598/10606)
         /// </summary>
-        [JsonProperty("ResourceDescription")]
+        [Newtonsoft.Json.JsonProperty("ResourceDescription")]
         public string ResourceDescription{ get; set; }
 
         /// <summary>
         /// apigw参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("APIGWParams")]
+        [Newtonsoft.Json.JsonProperty("APIGWParams")]
         public APIGWParams APIGWParams{ get; set; }
 
         /// <summary>
         /// ckafka参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CkafkaParams")]
+        [Newtonsoft.Json.JsonProperty("CkafkaParams")]
         public CkafkaParams CkafkaParams{ get; set; }
 
         /// <summary>
         /// data transfer service (DTS)参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DTSParams")]
+        [Newtonsoft.Json.JsonProperty("DTSParams")]
         public DTSParams DTSParams{ get; set; }
 
         /// <summary>
         /// tdmq参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TDMQParams")]
+        [Newtonsoft.Json.JsonProperty("TDMQParams")]
         public TDMQParams TDMQParams{ get; set; }
 
 

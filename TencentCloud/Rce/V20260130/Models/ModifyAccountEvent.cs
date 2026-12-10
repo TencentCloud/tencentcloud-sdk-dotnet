@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAccountEvent : AbstractModel
+    public class ModifyAccountEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户基础信息</p>
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public User UserInfo{ get; set; }
 
         /// <summary>
         /// <p>用户填写的个人信息</p>
         /// </summary>
-        [JsonProperty("Person")]
+        [Newtonsoft.Json.JsonProperty("Person")]
         public Person Person{ get; set; }
 
         /// <summary>
         /// <p>用户填写的账单地址</p>
         /// </summary>
-        [JsonProperty("BillingAddress")]
+        [Newtonsoft.Json.JsonProperty("BillingAddress")]
         public Address BillingAddress{ get; set; }
 
         /// <summary>
         /// <p>用户填写的收货地址</p>
         /// </summary>
-        [JsonProperty("DeliveryAddress")]
+        [Newtonsoft.Json.JsonProperty("DeliveryAddress")]
         public Address DeliveryAddress{ get; set; }
 
         /// <summary>
         /// <p>与RCE约定的定制化信息，为K:V 格式的对象数组，示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteNetworkAclRequest : AbstractModel
+    public class DeleteNetworkAclRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网络ACL实例ID。例如：acl-12345678。
         /// </summary>
-        [JsonProperty("NetworkAclId")]
+        [Newtonsoft.Json.JsonProperty("NetworkAclId")]
         public string NetworkAclId{ get; set; }
 
 

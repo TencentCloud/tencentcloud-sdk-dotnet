@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ecm.V20190719.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNodeRequest : AbstractModel
+    public class DescribeNodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 过滤条件，name取值为： InstanceFamily-实例系列
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

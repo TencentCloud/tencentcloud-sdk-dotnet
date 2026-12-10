@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserWhiteRule : AbstractModel
+    public class UserWhiteRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 白名单的id
         /// </summary>
-        [JsonProperty("WhiteRuleId")]
+        [Newtonsoft.Json.JsonProperty("WhiteRuleId")]
         public ulong? WhiteRuleId{ get; set; }
 
         /// <summary>
         /// 规则id
         /// </summary>
-        [JsonProperty("SignatureId")]
+        [Newtonsoft.Json.JsonProperty("SignatureId")]
         public string SignatureId{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 匹配域
         /// </summary>
-        [JsonProperty("MatchField")]
+        [Newtonsoft.Json.JsonProperty("MatchField")]
         public string MatchField{ get; set; }
 
         /// <summary>
         /// 匹配参数
         /// </summary>
-        [JsonProperty("MatchParams")]
+        [Newtonsoft.Json.JsonProperty("MatchParams")]
         public string MatchParams{ get; set; }
 
         /// <summary>
         /// 匹配方法
         /// </summary>
-        [JsonProperty("MatchMethod")]
+        [Newtonsoft.Json.JsonProperty("MatchMethod")]
         public string MatchMethod{ get; set; }
 
         /// <summary>
         /// 匹配内容
         /// </summary>
-        [JsonProperty("MatchContent")]
+        [Newtonsoft.Json.JsonProperty("MatchContent")]
         public string MatchContent{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 规则ID列表
         /// </summary>
-        [JsonProperty("SignatureIds")]
+        [Newtonsoft.Json.JsonProperty("SignatureIds")]
         public string[] SignatureIds{ get; set; }
 
         /// <summary>
         /// 大类规则ID列表
         /// </summary>
-        [JsonProperty("TypeIds")]
+        [Newtonsoft.Json.JsonProperty("TypeIds")]
         public string[] TypeIds{ get; set; }
 
         /// <summary>
         /// 大类规则ID
         /// </summary>
-        [JsonProperty("TypeId")]
+        [Newtonsoft.Json.JsonProperty("TypeId")]
         public string TypeId{ get; set; }
 
         /// <summary>
         /// 0:按照特定规则ID加白, 1:按照规则类型加白
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
         /// 规则名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 匹配规则列表
         /// </summary>
-        [JsonProperty("MatchInfo")]
+        [Newtonsoft.Json.JsonProperty("MatchInfo")]
         public UserWhiteRuleItem[] MatchInfo{ get; set; }
 
         /// <summary>
         /// MatchInfo字符串
         /// </summary>
-        [JsonProperty("MatchInfoStr")]
+        [Newtonsoft.Json.JsonProperty("MatchInfoStr")]
         public string MatchInfoStr{ get; set; }
 
 

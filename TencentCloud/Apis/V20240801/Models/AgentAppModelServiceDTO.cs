@@ -17,46 +17,56 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentAppModelServiceDTO : AbstractModel
+    public class AgentAppModelServiceDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 模型服务ID
+        /// <p>模型服务ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
-        /// 是否开启流量控制
+        /// <p>是否开启流量控制</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfigStatus")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfigStatus")]
         [System.Obsolete]
         public bool? InvokeLimitConfigStatus{ get; set; }
 
         /// <summary>
-        /// 流量控制
+        /// <p>流量控制</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfig")]
         [System.Obsolete]
         public InvokeLimitConfigDTO InvokeLimitConfig{ get; set; }
 
         /// <summary>
-        /// 是否开启token控制
+        /// <p>是否开启token控制</p>
         /// </summary>
-        [JsonProperty("TokenLimitStatus")]
+        [Newtonsoft.Json.JsonProperty("TokenLimitStatus")]
         [System.Obsolete]
         public bool? TokenLimitStatus{ get; set; }
 
         /// <summary>
-        /// token控制
+        /// <p>token控制</p>
         /// </summary>
-        [JsonProperty("TokenLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("TokenLimitConfig")]
         [System.Obsolete]
         public TokenLimitConfigDTO TokenLimitConfig{ get; set; }
+
+        /// <summary>
+        /// <p>允许访问的模型列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AllowedModels")]
+        public string[] AllowedModels{ get; set; }
+
+        /// <summary>
+        /// <p>凭据ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AgentCredentialID")]
+        public string AgentCredentialID{ get; set; }
 
 
         /// <summary>
@@ -69,6 +79,8 @@ namespace TencentCloud.Apis.V20240801.Models
             this.SetParamObj(map, prefix + "InvokeLimitConfig.", this.InvokeLimitConfig);
             this.SetParamSimple(map, prefix + "TokenLimitStatus", this.TokenLimitStatus);
             this.SetParamObj(map, prefix + "TokenLimitConfig.", this.TokenLimitConfig);
+            this.SetParamArraySimple(map, prefix + "AllowedModels.", this.AllowedModels);
+            this.SetParamSimple(map, prefix + "AgentCredentialID", this.AgentCredentialID);
         }
     }
 }

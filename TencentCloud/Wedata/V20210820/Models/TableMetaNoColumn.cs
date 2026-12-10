@@ -17,578 +17,576 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TableMetaNoColumn : AbstractModel
+    public class TableMetaNoColumn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>表的全局唯一ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// <p>表名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>责任人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableOwnerName")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerName")]
         public string TableOwnerName{ get; set; }
 
         /// <summary>
         /// <p>数据源全局唯一ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public long? DatasourceId{ get; set; }
 
         /// <summary>
         /// <p>所属集群名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>数据源名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// <p>数据库名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// <p>表路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TablePath")]
+        [Newtonsoft.Json.JsonProperty("TablePath")]
         public string TablePath{ get; set; }
 
         /// <summary>
         /// <p>表中文名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableNameCn")]
+        [Newtonsoft.Json.JsonProperty("TableNameCn")]
         public string TableNameCn{ get; set; }
 
         /// <summary>
         /// <p>元数据租户ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetastoreId")]
+        [Newtonsoft.Json.JsonProperty("MetastoreId")]
         public long? MetastoreId{ get; set; }
 
         /// <summary>
         /// <p>技术类型，可用值:HIVE,MYSQL,KAFKA, HBASE</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetastoreType")]
+        [Newtonsoft.Json.JsonProperty("MetastoreType")]
         public string MetastoreType{ get; set; }
 
         /// <summary>
         /// <p>表描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>列分隔符</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnSeparator")]
+        [Newtonsoft.Json.JsonProperty("ColumnSeparator")]
         public string ColumnSeparator{ get; set; }
 
         /// <summary>
         /// <p>存储格式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageFormat")]
+        [Newtonsoft.Json.JsonProperty("StorageFormat")]
         public string StorageFormat{ get; set; }
 
         /// <summary>
         /// <p>存储量，字节数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// <p>表类型，如hive MANAGED_TABLE;EXTERNAL_TABLE</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableType")]
+        [Newtonsoft.Json.JsonProperty("TableType")]
         public string TableType{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最近数据变更时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>最近DDL变更时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DdlModifyTime")]
+        [Newtonsoft.Json.JsonProperty("DdlModifyTime")]
         public string DdlModifyTime{ get; set; }
 
         /// <summary>
         /// <p>数据最后访问时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
         /// <summary>
         /// <p>所属项目英文名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// <p>所属数据目录id（可能多个）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizCatalogIds")]
+        [Newtonsoft.Json.JsonProperty("BizCatalogIds")]
         public string[] BizCatalogIds{ get; set; }
 
         /// <summary>
         /// <p>所属数据目录（可能多个）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BizCatalogNames")]
+        [Newtonsoft.Json.JsonProperty("BizCatalogNames")]
         public string[] BizCatalogNames{ get; set; }
 
         /// <summary>
         /// <p>true已收藏/false表示未收藏状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasFavorite")]
+        [Newtonsoft.Json.JsonProperty("HasFavorite")]
         public bool? HasFavorite{ get; set; }
 
         /// <summary>
         /// <p>存储量，已转为适合的单位展示</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageSizeWithUnit")]
+        [Newtonsoft.Json.JsonProperty("StorageSizeWithUnit")]
         public string StorageSizeWithUnit{ get; set; }
 
         /// <summary>
         /// <p>数据源引擎的实例ID：如EMR集群实例ID/数据源实例ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>数据来源技术类型：HIVE/MYSQL/HBASE/KAFKA等</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TechnologyType")]
+        [Newtonsoft.Json.JsonProperty("TechnologyType")]
         public string TechnologyType{ get; set; }
 
         /// <summary>
         /// <p>表英文名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableNameEn")]
+        [Newtonsoft.Json.JsonProperty("TableNameEn")]
         public string TableNameEn{ get; set; }
 
         /// <summary>
         /// <p>项目Id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>Kafka Topic 分区数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public string Partitions{ get; set; }
 
         /// <summary>
         /// <p>Kafka Topic 副本数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplicationFactor")]
+        [Newtonsoft.Json.JsonProperty("ReplicationFactor")]
         public string ReplicationFactor{ get; set; }
 
         /// <summary>
         /// <p>所属项目英中文名</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectDisplayName")]
+        [Newtonsoft.Json.JsonProperty("ProjectDisplayName")]
         public string ProjectDisplayName{ get; set; }
 
         /// <summary>
         /// <p>数据最后修改时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataModifyTime")]
+        [Newtonsoft.Json.JsonProperty("DataModifyTime")]
         public string DataModifyTime{ get; set; }
 
         /// <summary>
         /// <p>集群ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>当前用户是否有管理员权限</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasAdminAuthority")]
+        [Newtonsoft.Json.JsonProperty("HasAdminAuthority")]
         public bool? HasAdminAuthority{ get; set; }
 
         /// <summary>
         /// <p>数据源展示名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceDisplayName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceDisplayName")]
         public string DatasourceDisplayName{ get; set; }
 
         /// <summary>
         /// <p>数据库ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// <p>租户下对表的收藏总次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FavoriteCount")]
+        [Newtonsoft.Json.JsonProperty("FavoriteCount")]
         public long? FavoriteCount{ get; set; }
 
         /// <summary>
         /// <p>租户下对表的点赞总次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LikeCount")]
+        [Newtonsoft.Json.JsonProperty("LikeCount")]
         public long? LikeCount{ get; set; }
 
         /// <summary>
         /// <p>true已点赞/false表示未点赞状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasLike")]
+        [Newtonsoft.Json.JsonProperty("HasLike")]
         public bool? HasLike{ get; set; }
 
         /// <summary>
         /// <p>表的资产评分</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TablePropertyScore")]
+        [Newtonsoft.Json.JsonProperty("TablePropertyScore")]
         public TablePropertyScore TablePropertyScore{ get; set; }
 
         /// <summary>
         /// <p>表的热度值</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableHeat")]
+        [Newtonsoft.Json.JsonProperty("TableHeat")]
         public TableHeat TableHeat{ get; set; }
 
         /// <summary>
         /// <p>数据源ownerProjectId</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerProjectId")]
+        [Newtonsoft.Json.JsonProperty("OwnerProjectId")]
         public string OwnerProjectId{ get; set; }
 
         /// <summary>
         /// <p>表负责人ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableOwnerId")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerId")]
         public string TableOwnerId{ get; set; }
 
         /// <summary>
         /// <p>系统源-CLUSTER, DB-自定义源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataSourceCategory")]
+        [Newtonsoft.Json.JsonProperty("DataSourceCategory")]
         public string DataSourceCategory{ get; set; }
 
         /// <summary>
         /// <p>表采集类型<br>TABLE, VIEW, MANAGED_TABLE(Hive管理表), EXTERNAL_TABLE(Hive外部表), VIRTUAL_VIEW(虚拟视图), MATERIALIZED_VIEW(物化视图), LATERAL_VIEW, INDEX_TABLE(索引表), END_SELECT(查询结构), INSTANCE(中间临时表类型(数据血缘)), CDW(CDW表类型)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaCrawlType")]
+        [Newtonsoft.Json.JsonProperty("MetaCrawlType")]
         public string MetaCrawlType{ get; set; }
 
         /// <summary>
         /// <p>是否视图</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsView")]
+        [Newtonsoft.Json.JsonProperty("IsView")]
         public bool? IsView{ get; set; }
 
         /// <summary>
         /// <p>存储位置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// <p>生命周期</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LifeCycleTime")]
+        [Newtonsoft.Json.JsonProperty("LifeCycleTime")]
         public long? LifeCycleTime{ get; set; }
 
         /// <summary>
         /// <p>判断是否是分区表1 是 0否</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsPartitionTable")]
+        [Newtonsoft.Json.JsonProperty("IsPartitionTable")]
         public long? IsPartitionTable{ get; set; }
 
         /// <summary>
         /// <p>分区字段 key</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PartitionColumns")]
+        [Newtonsoft.Json.JsonProperty("PartitionColumns")]
         public string[] PartitionColumns{ get; set; }
 
         /// <summary>
         /// <p>分区时间格式：yyyy-MM-dd</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DateFormat")]
+        [Newtonsoft.Json.JsonProperty("DateFormat")]
         public string DateFormat{ get; set; }
 
         /// <summary>
         /// <p>生命周期-分区保留天数【分区保留策略时有效】</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PartitionExpireDays")]
+        [Newtonsoft.Json.JsonProperty("PartitionExpireDays")]
         public long? PartitionExpireDays{ get; set; }
 
         /// <summary>
         /// <p>表附属信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableProperties")]
+        [Newtonsoft.Json.JsonProperty("TableProperties")]
         public TableMetaProperty[] TableProperties{ get; set; }
 
         /// <summary>
         /// <p>环境，取值 prod或者 dev</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Environment")]
+        [Newtonsoft.Json.JsonProperty("Environment")]
         public string Environment{ get; set; }
 
         /// <summary>
         /// <p>数据库模式</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Schema")]
+        [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
         /// <p>关联数据眼信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CollectDatasourceList")]
+        [Newtonsoft.Json.JsonProperty("CollectDatasourceList")]
         public GovDatasourceInfo[] CollectDatasourceList{ get; set; }
 
         /// <summary>
         /// <p>采集任务id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CollectJobId")]
+        [Newtonsoft.Json.JsonProperty("CollectJobId")]
         public string CollectJobId{ get; set; }
 
         /// <summary>
         /// <p>采集任务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CollectJobName")]
+        [Newtonsoft.Json.JsonProperty("CollectJobName")]
         public string CollectJobName{ get; set; }
 
         /// <summary>
         /// <p>数据源urn</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Urn")]
+        [Newtonsoft.Json.JsonProperty("Urn")]
         public string Urn{ get; set; }
 
         /// <summary>
         /// <p>是否有修改业务权限</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasBizPermission")]
+        [Newtonsoft.Json.JsonProperty("HasBizPermission")]
         public bool? HasBizPermission{ get; set; }
 
         /// <summary>
         /// <p>引擎侧创建人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OwnerByEngine")]
+        [Newtonsoft.Json.JsonProperty("OwnerByEngine")]
         public string OwnerByEngine{ get; set; }
 
         /// <summary>
         /// <p>用户无映射账户，请先完成账户映射后再来申请。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorTips")]
+        [Newtonsoft.Json.JsonProperty("ErrorTips")]
         public string ErrorTips{ get; set; }
 
         /// <summary>
         /// <p>是否支持select or ddl</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IfSupportCreateAndDDL")]
+        [Newtonsoft.Json.JsonProperty("IfSupportCreateAndDDL")]
         public CreateAndDDLSupport IfSupportCreateAndDDL{ get; set; }
 
         /// <summary>
         /// <p>资产来源 历史默认值都是CRAWLER</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataFromType")]
+        [Newtonsoft.Json.JsonProperty("DataFromType")]
         public string DataFromType{ get; set; }
 
         /// <summary>
         /// <p>引擎侧责任人</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineOwner")]
+        [Newtonsoft.Json.JsonProperty("EngineOwner")]
         public string EngineOwner{ get; set; }
 
         /// <summary>
         /// <p>数据分层UUID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataLayerUuid")]
+        [Newtonsoft.Json.JsonProperty("DataLayerUuid")]
         public string DataLayerUuid{ get; set; }
 
         /// <summary>
         /// <p>数据分层名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataLayerName")]
+        [Newtonsoft.Json.JsonProperty("DataLayerName")]
         public string DataLayerName{ get; set; }
 
         /// <summary>
         /// <p>字段数量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColumnCount")]
+        [Newtonsoft.Json.JsonProperty("ColumnCount")]
         public long? ColumnCount{ get; set; }
 
         /// <summary>
         /// <p>权限标记</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TablePermissionFlag")]
+        [Newtonsoft.Json.JsonProperty("TablePermissionFlag")]
         public bool? TablePermissionFlag{ get; set; }
 
         /// <summary>
         /// <p>资产状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetStatus")]
+        [Newtonsoft.Json.JsonProperty("AssetStatus")]
         public long? AssetStatus{ get; set; }
 
         /// <summary>
         /// <p>资产等级</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetLevel")]
+        [Newtonsoft.Json.JsonProperty("AssetLevel")]
         public long? AssetLevel{ get; set; }
 
         /// <summary>
         /// <p>资产code</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetCode")]
+        [Newtonsoft.Json.JsonProperty("AssetCode")]
         public string AssetCode{ get; set; }
 
         /// <summary>
         /// <p>审批状态</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AssetAuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AssetAuditStatus")]
         public string AssetAuditStatus{ get; set; }
 
         /// <summary>
         /// <p>发布时间</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublishedTime")]
+        [Newtonsoft.Json.JsonProperty("PublishedTime")]
         public string PublishedTime{ get; set; }
 
         /// <summary>
         /// <p>标签列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagInfoList")]
+        [Newtonsoft.Json.JsonProperty("TagInfoList")]
         public LabelTag[] TagInfoList{ get; set; }
 
         /// <summary>
         /// <p>标签值选择列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelValueSelections")]
+        [Newtonsoft.Json.JsonProperty("LabelValueSelections")]
         public LabelValueSelection[] LabelValueSelections{ get; set; }
 
         /// <summary>
         /// <p>命名空间 - 对应TC-Catalog</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>Catalog来源</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetaFrom")]
+        [Newtonsoft.Json.JsonProperty("MetaFrom")]
         public string MetaFrom{ get; set; }
 
         /// <summary>
         /// <p>引擎侧创建者</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EngineCreator")]
+        [Newtonsoft.Json.JsonProperty("EngineCreator")]
         public string EngineCreator{ get; set; }
 
         /// <summary>
         /// <p>项目状态：0：禁用，1：启用，-3:禁用中，2：启用中</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProjectStatus")]
         public long? ProjectStatus{ get; set; }
 
 

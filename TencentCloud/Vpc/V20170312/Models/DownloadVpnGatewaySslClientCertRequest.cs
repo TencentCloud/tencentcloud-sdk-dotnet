@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DownloadVpnGatewaySslClientCertRequest : AbstractModel
+    public class DownloadVpnGatewaySslClientCertRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SSL-VPN-CLIENT 实例ID。不可以和SslVpnClientIds同时使用。
         /// </summary>
-        [JsonProperty("SslVpnClientId")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientId")]
         public string SslVpnClientId{ get; set; }
 
         /// <summary>
         /// SAML Token（SAML令牌）。
         /// </summary>
-        [JsonProperty("SamlToken")]
+        [Newtonsoft.Json.JsonProperty("SamlToken")]
         public string SamlToken{ get; set; }
 
         /// <summary>
         /// VPN门户网站使用。默认False
         /// </summary>
-        [JsonProperty("IsVpnPortal")]
+        [Newtonsoft.Json.JsonProperty("IsVpnPortal")]
         public bool? IsVpnPortal{ get; set; }
 
         /// <summary>
         /// SSL-VPN-CLIENT 实例ID列表。批量下载时使用。不可以和SslVpnClientId同时使用。
         /// </summary>
-        [JsonProperty("SslVpnClientIds")]
+        [Newtonsoft.Json.JsonProperty("SslVpnClientIds")]
         public string[] SslVpnClientIds{ get; set; }
 
 

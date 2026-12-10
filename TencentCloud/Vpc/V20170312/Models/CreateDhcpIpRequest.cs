@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDhcpIpRequest : AbstractModel
+    public class CreateDhcpIpRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络`ID`。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网`ID`。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// `DhcpIp`名称。
         /// </summary>
-        [JsonProperty("DhcpIpName")]
+        [Newtonsoft.Json.JsonProperty("DhcpIpName")]
         public string DhcpIpName{ get; set; }
 
         /// <summary>
         /// 新申请的内网IP地址个数。总数不能超过64个，为了兼容性，当前参数必填。
         /// </summary>
-        [JsonProperty("SecondaryPrivateIpAddressCount")]
+        [Newtonsoft.Json.JsonProperty("SecondaryPrivateIpAddressCount")]
         public ulong? SecondaryPrivateIpAddressCount{ get; set; }
 
         /// <summary>
         /// 指定绑定的标签列表，例如：[{"Key": "city", "Value": "shanghai"}]。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
 

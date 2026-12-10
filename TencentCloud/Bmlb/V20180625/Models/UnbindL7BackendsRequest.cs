@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UnbindL7BackendsRequest : AbstractModel
+    public class UnbindL7BackendsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例ID，可通过接口DescribeLoadBalancers查询。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 七层监听器实例ID，可通过接口DescribeL7Listeners查询。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 转发域名实例ID，可通过接口DescribeL7Rules查询。
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
         /// 转发路径实例ID，可通过接口DescribeL7Rules查询。
         /// </summary>
-        [JsonProperty("LocationId")]
+        [Newtonsoft.Json.JsonProperty("LocationId")]
         public string LocationId{ get; set; }
 
         /// <summary>
         /// 待绑定的主机信息。
         /// </summary>
-        [JsonProperty("BackendSet")]
+        [Newtonsoft.Json.JsonProperty("BackendSet")]
         public UnbindL7Backend[] BackendSet{ get; set; }
 
         /// <summary>
         /// 绑定类型。0：物理机  1：虚拟机 2：半托管机器
         /// </summary>
-        [JsonProperty("BindType")]
+        [Newtonsoft.Json.JsonProperty("BindType")]
         public ulong? BindType{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChannelCreateFlowGroupByFilesRequest : AbstractModel
+    public class ChannelCreateFlowGroupByFilesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合同组中每个合同签署流程的信息，合同组中最少包含2个合同，不能超过50个合同。
         /// </summary>
-        [JsonProperty("FlowFileInfos")]
+        [Newtonsoft.Json.JsonProperty("FlowFileInfos")]
         public FlowFileInfo[] FlowFileInfos{ get; set; }
 
         /// <summary>
         /// 合同组的名称（可自定义此名称），长度不能超过200，只能由中文、字母、数字和下划线组成。
         /// </summary>
-        [JsonProperty("FlowGroupName")]
+        [Newtonsoft.Json.JsonProperty("FlowGroupName")]
         public string FlowGroupName{ get; set; }
 
         /// <summary>
@@ -48,7 +46,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// 
         /// 合同的发起企业和发起人必需已经完成实名，并加入企业
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -59,19 +57,19 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// `1. MobileCheck 方式，未实名的个人/自然人签署方无需进行人脸识别实名认证即可查看合同（但签署合同时仍然需要人脸实名），企业签署方需经过人脸认证。`
         /// `2. 合同组的校验和认证的方式会优先使用，会覆盖合同组中单个合同和合同签署方认证方式的限制配置。`
         /// </summary>
-        [JsonProperty("ApproverVerifyType")]
+        [Newtonsoft.Json.JsonProperty("ApproverVerifyType")]
         public string ApproverVerifyType{ get; set; }
 
         /// <summary>
         /// 合同组的签署配置项信息，例如在合同组签署过程中，是否需要对每个子合同进行独立的意愿确认。
         /// </summary>
-        [JsonProperty("FlowGroupOptions")]
+        [Newtonsoft.Json.JsonProperty("FlowGroupOptions")]
         public FlowGroupOptions FlowGroupOptions{ get; set; }
 
         /// <summary>
         /// 操作者的信息，此参数不用传
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         [System.Obsolete]
         public UserInfo Operator{ get; set; }
 

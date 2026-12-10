@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterLevelChangeRecord : AbstractModel
+    public class ClusterLevelChangeRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// 变配状态：trading 发货中,upgrading 变配中,success 变配成功,failed 变配失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 状态描述
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 变配前规模
         /// </summary>
-        [JsonProperty("OldLevel")]
+        [Newtonsoft.Json.JsonProperty("OldLevel")]
         public string OldLevel{ get; set; }
 
         /// <summary>
         /// 变配后规模
         /// </summary>
-        [JsonProperty("NewLevel")]
+        [Newtonsoft.Json.JsonProperty("NewLevel")]
         public string NewLevel{ get; set; }
 
         /// <summary>
         /// 变配触发类型：manual 手动,auto 自动
         /// </summary>
-        [JsonProperty("TriggerType")]
+        [Newtonsoft.Json.JsonProperty("TriggerType")]
         public string TriggerType{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 开始时间
         /// </summary>
-        [JsonProperty("StartedAt")]
+        [Newtonsoft.Json.JsonProperty("StartedAt")]
         public string StartedAt{ get; set; }
 
         /// <summary>
         /// 结束时间
         /// </summary>
-        [JsonProperty("EndedAt")]
+        [Newtonsoft.Json.JsonProperty("EndedAt")]
         public string EndedAt{ get; set; }
 
 

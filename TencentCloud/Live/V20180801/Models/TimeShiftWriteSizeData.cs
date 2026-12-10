@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimeShiftWriteSizeData : AbstractModel
+    public class TimeShiftWriteSizeData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区域。
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 时间，格式为：yyyy-mm-ddTHH:MM:SSZ。
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
         /// 写入量（单位：字节）
         /// </summary>
-        [JsonProperty("WriteSize")]
+        [Newtonsoft.Json.JsonProperty("WriteSize")]
         public float? WriteSize{ get; set; }
 
         /// <summary>
         /// 域名。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 时移天数。
         /// </summary>
-        [JsonProperty("StorageDays")]
+        [Newtonsoft.Json.JsonProperty("StorageDays")]
         public long? StorageDays{ get; set; }
 
 

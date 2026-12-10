@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparsePeriodTime : AbstractModel
+    public class SparsePeriodTime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 按周：星期几列表，1-7，1=周一，7=周日（仅 weekly 周期使用，最多7个）
         /// </summary>
-        [JsonProperty("WeekDays")]
+        [Newtonsoft.Json.JsonProperty("WeekDays")]
         public long?[] WeekDays{ get; set; }
 
         /// <summary>
         /// 按月：日期列表，1-31（仅 monthly 周期使用，最多7个）
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public long?[] Days{ get; set; }
 
         /// <summary>
         /// 按年：月日组合列表（仅 yearly 周期使用，最多7个）
         /// </summary>
-        [JsonProperty("MonthDays")]
+        [Newtonsoft.Json.JsonProperty("MonthDays")]
         public MonthDay[] MonthDays{ get; set; }
 
 

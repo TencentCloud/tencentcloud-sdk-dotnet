@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudMachineInfo : AbstractModel
+    public class CloudMachineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云服务商枚举</p>
         /// </summary>
-        [JsonProperty("CloudFromEnum")]
+        [Newtonsoft.Json.JsonProperty("CloudFromEnum")]
         public string CloudFromEnum{ get; set; }
 
         /// <summary>
         /// <p>主机数量</p>
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
 

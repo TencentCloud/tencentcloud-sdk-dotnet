@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegenerateKeysRequest : AbstractModel
+    public class RegenerateKeysRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>Key的ID列表</p>
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
+
+        /// <summary>
+        /// <p>旧Key到期时间</p><p>取值范围：[0, 720]</p><p>单位：小时</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OldKeyRetentionPeriod")]
+        public ulong? OldKeyRetentionPeriod{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Clb.V20180317.Models
         {
             this.SetParamSimple(map, prefix + "ModelRouterId", this.ModelRouterId);
             this.SetParamArraySimple(map, prefix + "KeyIds.", this.KeyIds);
+            this.SetParamSimple(map, prefix + "OldKeyRetentionPeriod", this.OldKeyRetentionPeriod);
         }
     }
 }

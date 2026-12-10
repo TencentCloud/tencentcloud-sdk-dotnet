@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterAssetsResponse : AbstractModel
+    public class DescribeClusterAssetsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 列表
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public AssetCluster[] Data{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 集群类型枚举
         /// </summary>
-        [JsonProperty("ClusterTypeList")]
+        [Newtonsoft.Json.JsonProperty("ClusterTypeList")]
         public FilterDataObject[] ClusterTypeList{ get; set; }
 
         /// <summary>
         /// 集群状态枚举
         /// </summary>
-        [JsonProperty("ClusterStatusList")]
+        [Newtonsoft.Json.JsonProperty("ClusterStatusList")]
         public FilterDataObject[] ClusterStatusList{ get; set; }
 
         /// <summary>
         /// 组件状态枚举
         /// </summary>
-        [JsonProperty("ComponentStatusList")]
+        [Newtonsoft.Json.JsonProperty("ComponentStatusList")]
         public FilterDataObject[] ComponentStatusList{ get; set; }
 
         /// <summary>
         /// 私有网络枚举
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public FilterDataObject[] VpcList{ get; set; }
 
         /// <summary>
         /// 地域枚举
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public FilterDataObject[] RegionList{ get; set; }
 
         /// <summary>
         /// 租户枚举
         /// </summary>
-        [JsonProperty("AppIdList")]
+        [Newtonsoft.Json.JsonProperty("AppIdList")]
         public FilterDataObject[] AppIdList{ get; set; }
 
         /// <summary>
         /// 集群防护状态枚举
         /// </summary>
-        [JsonProperty("ProtectStatusList")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatusList")]
         public FilterDataObject[] ProtectStatusList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

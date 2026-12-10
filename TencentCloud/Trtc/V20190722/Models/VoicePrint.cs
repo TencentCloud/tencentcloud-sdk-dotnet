@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrint : AbstractModel
+    public class VoicePrint : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 默认为0，表示不启用声纹。1表示启用声纹，此时需要填写voiceprint id。
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public ulong? Mode{ get; set; }
 
         /// <summary>
         /// VoicePrint Mode为1时需要填写，目前仅支持填写一个声纹id
         /// </summary>
-        [JsonProperty("IdList")]
+        [Newtonsoft.Json.JsonProperty("IdList")]
         public string[] IdList{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageCacheEvent : AbstractModel
+    public class ImageCacheEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像缓存Id
         /// </summary>
-        [JsonProperty("ImageCacheId")]
+        [Newtonsoft.Json.JsonProperty("ImageCacheId")]
         public string ImageCacheId{ get; set; }
 
         /// <summary>
         /// 事件类型, Normal或者Warning
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 事件原因简述
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 事件原因详述
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 事件第一次出现时间
         /// </summary>
-        [JsonProperty("FirstTimestamp")]
+        [Newtonsoft.Json.JsonProperty("FirstTimestamp")]
         public string FirstTimestamp{ get; set; }
 
         /// <summary>
         /// 事件最后一次出现时间
         /// </summary>
-        [JsonProperty("LastTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastTimestamp")]
         public string LastTimestamp{ get; set; }
 
 

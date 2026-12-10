@@ -17,204 +17,202 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerBaseConfig : AbstractModel
+    public class ServerBaseConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>环境 Id</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>服务名</p>
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// <p>是否开启公网访问</p>
         /// </summary>
-        [JsonProperty("OpenAccessTypes")]
+        [Newtonsoft.Json.JsonProperty("OpenAccessTypes")]
         public string[] OpenAccessTypes{ get; set; }
 
         /// <summary>
         /// <p>Cpu 规格</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public float? Cpu{ get; set; }
 
         /// <summary>
         /// <p>Mem 规格</p>
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public float? Mem{ get; set; }
 
         /// <summary>
         /// <p>最小副本数</p>
         /// </summary>
-        [JsonProperty("MinNum")]
+        [Newtonsoft.Json.JsonProperty("MinNum")]
         public ulong? MinNum{ get; set; }
 
         /// <summary>
         /// <p>最大副本数</p>
         /// </summary>
-        [JsonProperty("MaxNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNum")]
         public ulong? MaxNum{ get; set; }
 
         /// <summary>
         /// <p>扩缩容配置</p>
         /// </summary>
-        [JsonProperty("PolicyDetails")]
+        [Newtonsoft.Json.JsonProperty("PolicyDetails")]
         public HpaPolicy[] PolicyDetails{ get; set; }
 
         /// <summary>
         /// <p>日志采集路径</p>
         /// </summary>
-        [JsonProperty("CustomLogs")]
+        [Newtonsoft.Json.JsonProperty("CustomLogs")]
         public string CustomLogs{ get; set; }
 
         /// <summary>
         /// <p>环境变量</p>
         /// </summary>
-        [JsonProperty("EnvParams")]
+        [Newtonsoft.Json.JsonProperty("EnvParams")]
         public string EnvParams{ get; set; }
 
         /// <summary>
         /// <p>延迟检测时间</p>
         /// </summary>
-        [JsonProperty("InitialDelaySeconds")]
+        [Newtonsoft.Json.JsonProperty("InitialDelaySeconds")]
         public ulong? InitialDelaySeconds{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>服务端口</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>是否有Dockerfile</p>
         /// </summary>
-        [JsonProperty("HasDockerfile")]
+        [Newtonsoft.Json.JsonProperty("HasDockerfile")]
         public bool? HasDockerfile{ get; set; }
 
         /// <summary>
         /// <p>Dockerfile 文件名</p>
         /// </summary>
-        [JsonProperty("Dockerfile")]
+        [Newtonsoft.Json.JsonProperty("Dockerfile")]
         public string Dockerfile{ get; set; }
 
         /// <summary>
         /// <p>构建目录</p>
         /// </summary>
-        [JsonProperty("BuildDir")]
+        [Newtonsoft.Json.JsonProperty("BuildDir")]
         public string BuildDir{ get; set; }
 
         /// <summary>
         /// <p>日志类型: none | default | custom</p>
         /// </summary>
-        [JsonProperty("LogType")]
+        [Newtonsoft.Json.JsonProperty("LogType")]
         public string LogType{ get; set; }
 
         /// <summary>
         /// <p>cls setId</p>
         /// </summary>
-        [JsonProperty("LogSetId")]
+        [Newtonsoft.Json.JsonProperty("LogSetId")]
         public string LogSetId{ get; set; }
 
         /// <summary>
         /// <p>cls 主题id</p>
         /// </summary>
-        [JsonProperty("LogTopicId")]
+        [Newtonsoft.Json.JsonProperty("LogTopicId")]
         public string LogTopicId{ get; set; }
 
         /// <summary>
         /// <p>解析类型：json ｜ line</p>
         /// </summary>
-        [JsonProperty("LogParseType")]
+        [Newtonsoft.Json.JsonProperty("LogParseType")]
         public string LogParseType{ get; set; }
 
         /// <summary>
         /// <p>服务标签, function: 函数托管</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// <p>内网访问开关 close | open</p>
         /// </summary>
-        [JsonProperty("InternalAccess")]
+        [Newtonsoft.Json.JsonProperty("InternalAccess")]
         public string InternalAccess{ get; set; }
 
         /// <summary>
         /// <p>内网域名</p>
         /// </summary>
-        [JsonProperty("InternalDomain")]
+        [Newtonsoft.Json.JsonProperty("InternalDomain")]
         public string InternalDomain{ get; set; }
 
         /// <summary>
         /// <p>运行模式</p>
         /// </summary>
-        [JsonProperty("OperationMode")]
+        [Newtonsoft.Json.JsonProperty("OperationMode")]
         public string OperationMode{ get; set; }
 
         /// <summary>
         /// <p>定时扩缩容配置</p>
         /// </summary>
-        [JsonProperty("TimerScale")]
+        [Newtonsoft.Json.JsonProperty("TimerScale")]
         public TimerScale[] TimerScale{ get; set; }
 
         /// <summary>
         /// <p>Dockerfile EntryPoint 参数</p>
         /// </summary>
-        [JsonProperty("EntryPoint")]
+        [Newtonsoft.Json.JsonProperty("EntryPoint")]
         public string[] EntryPoint{ get; set; }
 
         /// <summary>
         /// <p>Dockerfile Cmd 参数</p>
         /// </summary>
-        [JsonProperty("Cmd")]
+        [Newtonsoft.Json.JsonProperty("Cmd")]
         public string[] Cmd{ get; set; }
 
         /// <summary>
         /// <p>会话亲和性开关</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SessionAffinity")]
+        [Newtonsoft.Json.JsonProperty("SessionAffinity")]
         public string SessionAffinity{ get; set; }
 
         /// <summary>
         /// <p>Vpc 配置参数</p>
         /// </summary>
-        [JsonProperty("VpcConf")]
+        [Newtonsoft.Json.JsonProperty("VpcConf")]
         public VpcConf VpcConf{ get; set; }
 
         /// <summary>
         /// <p>存储配置信息</p>
         /// </summary>
-        [JsonProperty("VolumesConf")]
+        [Newtonsoft.Json.JsonProperty("VolumesConf")]
         public VolumeConf[] VolumesConf{ get; set; }
 
         /// <summary>
         /// <p>关联镜像密钥</p>
         /// </summary>
-        [JsonProperty("LinkImageRegistry")]
+        [Newtonsoft.Json.JsonProperty("LinkImageRegistry")]
         public string LinkImageRegistry{ get; set; }
 
         /// <summary>
         /// <p>公网访问配置</p>
         /// </summary>
-        [JsonProperty("PublicNetConf")]
+        [Newtonsoft.Json.JsonProperty("PublicNetConf")]
         public PublicNetConf PublicNetConf{ get; set; }
 
 

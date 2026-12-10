@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelPerfConfig : AbstractModel
+    public class ModelPerfConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 压测配置名称，对应 PerformanceEvaluationConfig.Name
         /// </summary>
-        [JsonProperty("ConfigName")]
+        [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
         /// 各指标选定的并发
         /// </summary>
-        [JsonProperty("MetricConcurrencyConfigList")]
+        [Newtonsoft.Json.JsonProperty("MetricConcurrencyConfigList")]
         public MetricConcurrencyConfig[] MetricConcurrencyConfigList{ get; set; }
 
 

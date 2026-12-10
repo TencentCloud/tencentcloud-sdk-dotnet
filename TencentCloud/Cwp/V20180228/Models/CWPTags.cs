@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CWPTags : AbstractModel
+    public class CWPTags : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>记录ID</p>
         /// </summary>
-        [JsonProperty("Rid")]
+        [Newtonsoft.Json.JsonProperty("Rid")]
         public long? Rid{ get; set; }
 
         /// <summary>
         /// <p>标签名</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>标签ID</p>
         /// </summary>
-        [JsonProperty("TagId")]
+        [Newtonsoft.Json.JsonProperty("TagId")]
         public long? TagId{ get; set; }
 
 

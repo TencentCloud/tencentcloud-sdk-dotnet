@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLagANRProblemAccountDetailRequest : AbstractModel
+    public class DescribeLagANRProblemAccountDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品Id</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>消息唯一标识</p>
         /// </summary>
-        [JsonProperty("ClientIdentify")]
+        [Newtonsoft.Json.JsonProperty("ClientIdentify")]
         public string ClientIdentify{ get; set; }
 
         /// <summary>
         /// <p>特征</p>
         /// </summary>
-        [JsonProperty("Feature")]
+        [Newtonsoft.Json.JsonProperty("Feature")]
         public string Feature{ get; set; }
 
         /// <summary>
         /// <p>事件开始时间</p>
         /// </summary>
-        [JsonProperty("StartEventTime")]
+        [Newtonsoft.Json.JsonProperty("StartEventTime")]
         public long? StartEventTime{ get; set; }
 
         /// <summary>
         /// <p>事件结束时间</p>
         /// </summary>
-        [JsonProperty("EndEventTime")]
+        [Newtonsoft.Json.JsonProperty("EndEventTime")]
         public long? EndEventTime{ get; set; }
 
         /// <summary>
         /// <p>拓展数据</p>
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
         /// <summary>
         /// <p>请求头</p>
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public string RequestHeader{ get; set; }
 
 

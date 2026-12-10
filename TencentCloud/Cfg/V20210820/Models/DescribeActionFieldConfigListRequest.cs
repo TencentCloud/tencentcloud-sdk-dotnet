@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfg.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeActionFieldConfigListRequest : AbstractModel
+    public class DescribeActionFieldConfigListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作ID列表
         /// </summary>
-        [JsonProperty("ActionIds")]
+        [Newtonsoft.Json.JsonProperty("ActionIds")]
         public ulong?[] ActionIds{ get; set; }
 
         /// <summary>
         /// 对象类型ID
         /// </summary>
-        [JsonProperty("ObjectTypeId")]
+        [Newtonsoft.Json.JsonProperty("ObjectTypeId")]
         public ulong? ObjectTypeId{ get; set; }
 
 

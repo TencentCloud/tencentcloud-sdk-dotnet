@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckEidTokenStatusRequest : AbstractModel
+    public class CheckEidTokenStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// E证通流程的唯一标识，调用[GetEidToken](https://cloud.tencent.com/document/product/1007/54089)接口时生成。
         /// </summary>
-        [JsonProperty("EidToken")]
+        [Newtonsoft.Json.JsonProperty("EidToken")]
         public string EidToken{ get; set; }
 
 

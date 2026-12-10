@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyWebshellStatusRequest : AbstractModel
+    public class ModifyWebshellStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名webshell状态
         /// </summary>
-        [JsonProperty("Webshell")]
+        [Newtonsoft.Json.JsonProperty("Webshell")]
         public WebshellStatus Webshell{ get; set; }
 
 

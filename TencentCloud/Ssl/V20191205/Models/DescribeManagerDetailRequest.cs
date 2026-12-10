@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeManagerDetailRequest : AbstractModel
+    public class DescribeManagerDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 管理人ID,可以从describeManagers接口获得
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public long? ManagerId{ get; set; }
 
         /// <summary>
         /// 分页每页数量
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         [System.Obsolete]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页偏移量
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         [System.Obsolete]
         public long? Offset{ get; set; }
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomGuardrailCapabilityLimits : AbstractModel
+    public class CustomGuardrailCapabilityLimits : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Header 白名单最大条数。</p>
         /// </summary>
-        [JsonProperty("MaxHeaderAllowList")]
+        [Newtonsoft.Json.JsonProperty("MaxHeaderAllowList")]
         public long? MaxHeaderAllowList{ get; set; }
 
         /// <summary>
         /// <p>单方向关键词最大条数。</p>
         /// </summary>
-        [JsonProperty("MaxKeywordsPerDirection")]
+        [Newtonsoft.Json.JsonProperty("MaxKeywordsPerDirection")]
         public long? MaxKeywordsPerDirection{ get; set; }
 
         /// <summary>
         /// <p>直接内联送审的 Body 上限，单位字节。</p>
         /// </summary>
-        [JsonProperty("InlineBodyBytes")]
+        [Newtonsoft.Json.JsonProperty("InlineBodyBytes")]
         public long? InlineBodyBytes{ get; set; }
 
         /// <summary>
         /// <p>可接受的请求 Body 上限，单位字节。</p>
         /// </summary>
-        [JsonProperty("MaxAcceptedBodyBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxAcceptedBodyBytes")]
         public long? MaxAcceptedBodyBytes{ get; set; }
 
         /// <summary>
         /// <p>超大请求 Body 默认分片大小，单位字节。</p>
         /// </summary>
-        [JsonProperty("TransferChunkBytes")]
+        [Newtonsoft.Json.JsonProperty("TransferChunkBytes")]
         public long? TransferChunkBytes{ get; set; }
 
         /// <summary>
         /// <p>超大请求 Body 最大分片大小，单位字节。</p>
         /// </summary>
-        [JsonProperty("MaxTransferChunkBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxTransferChunkBytes")]
         public long? MaxTransferChunkBytes{ get; set; }
 
         /// <summary>
         /// <p>分片传输目标最大分片数。</p>
         /// </summary>
-        [JsonProperty("TransferTargetMaxChunks")]
+        [Newtonsoft.Json.JsonProperty("TransferTargetMaxChunks")]
         public long? TransferTargetMaxChunks{ get; set; }
 
         /// <summary>
         /// <p>普通响应审核最大 Body 大小，单位字节。</p>
         /// </summary>
-        [JsonProperty("MaxResponseBodyBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxResponseBodyBytes")]
         public long? MaxResponseBodyBytes{ get; set; }
 
         /// <summary>
         /// <p>单个流式事件最大字节数，单位字节。</p>
         /// </summary>
-        [JsonProperty("MaxStreamEventBytes")]
+        [Newtonsoft.Json.JsonProperty("MaxStreamEventBytes")]
         public long? MaxStreamEventBytes{ get; set; }
 
         /// <summary>
         /// <p>单数据面实例 Stream Relay 默认并发槽位。</p>
         /// </summary>
-        [JsonProperty("StreamRelayMaxConcurrentRequests")]
+        [Newtonsoft.Json.JsonProperty("StreamRelayMaxConcurrentRequests")]
         public long? StreamRelayMaxConcurrentRequests{ get; set; }
 
         /// <summary>
         /// <p>审核超时最小值，单位毫秒。</p>
         /// </summary>
-        [JsonProperty("MinTimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("MinTimeoutMs")]
         public long? MinTimeoutMs{ get; set; }
 
         /// <summary>
         /// <p>审核超时最大值，单位毫秒。</p>
         /// </summary>
-        [JsonProperty("MaxTimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("MaxTimeoutMs")]
         public long? MaxTimeoutMs{ get; set; }
 
         /// <summary>
         /// <p>审核超时默认值，单位毫秒。</p>
         /// </summary>
-        [JsonProperty("DefaultTimeoutMs")]
+        [Newtonsoft.Json.JsonProperty("DefaultTimeoutMs")]
         public long? DefaultTimeoutMs{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Chdfs.V20190718.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFileSystemRequest : AbstractModel
+    public class ModifyFileSystemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统ID
         /// </summary>
-        [JsonProperty("FileSystemId")]
+        [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
         /// 文件系统名称
         /// </summary>
-        [JsonProperty("FileSystemName")]
+        [Newtonsoft.Json.JsonProperty("FileSystemName")]
         public string FileSystemName{ get; set; }
 
         /// <summary>
         /// 文件系统描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 文件系统容量（byte），下限为1G，上限为1P，且必须是1G的整数倍
         /// 注意：修改的文件系统容量不能小于当前使用量
         /// </summary>
-        [JsonProperty("CapacityQuota")]
+        [Newtonsoft.Json.JsonProperty("CapacityQuota")]
         public ulong? CapacityQuota{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmCkafkaSaveRequest : AbstractModel
+    public class ModifyDspmCkafkaSaveRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接入类型，当前支持 1和7</p><p>枚举值：</p><ul><li>1： 外网TGW</li><li>2： 基础网络</li><li>3： VPC网络</li><li>4： idc环境-支撑网络</li><li>5： SSL外网访问方式访问</li><li>6： 黑石环境vpc</li><li>7： cvm环境-支撑网络</li></ul>
         /// </summary>
-        [JsonProperty("VipType")]
+        [Newtonsoft.Json.JsonProperty("VipType")]
         public long? VipType{ get; set; }
 
         /// <summary>
         /// <p>实例的地域</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
         /// <summary>
         /// <p>实例的id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>实例的接入信息</p>
         /// </summary>
-        [JsonProperty("RouteInfo")]
+        [Newtonsoft.Json.JsonProperty("RouteInfo")]
         public RouteInfo RouteInfo{ get; set; }
 
         /// <summary>
         /// <p>接入为域名的时候，有效</p>
         /// </summary>
-        [JsonProperty("Username")]
+        [Newtonsoft.Json.JsonProperty("Username")]
         public string Username{ get; set; }
 
         /// <summary>
         /// <p>接入为域名的时候，有效</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>日志投递的主题配置</p>
         /// </summary>
-        [JsonProperty("LogDeliveryInfo")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryInfo")]
         public LogDeliveryInfo[] LogDeliveryInfo{ get; set; }
 
         /// <summary>
         /// <p>已存在配置时是否覆盖，默认 false（不覆盖，保持兼容）</p>
         /// </summary>
-        [JsonProperty("IsOverwrite")]
+        [Newtonsoft.Json.JsonProperty("IsOverwrite")]
         public bool? IsOverwrite{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

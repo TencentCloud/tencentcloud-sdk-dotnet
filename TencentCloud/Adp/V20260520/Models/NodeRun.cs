@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeRun : AbstractModel
+    public class NodeRun : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点运行的ID
         /// </summary>
-        [JsonProperty("NodeRunId")]
+        [Newtonsoft.Json.JsonProperty("NodeRunId")]
         public string NodeRunId{ get; set; }
 
         /// <summary>
         /// 节点ID
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// 工作流运行实例的ID
         /// </summary>
-        [JsonProperty("WorkflowRunId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowRunId")]
         public string WorkflowRunId{ get; set; }
 
         /// <summary>
         /// 节点名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
@@ -78,43 +76,43 @@ namespace TencentCloud.Adp.V20260520.Models
         /// 26: 文本收集节点
         /// 27: Widget节点
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public ulong? NodeType{ get; set; }
 
         /// <summary>
         /// 运行状态。1: 初始状态；2: 运行中；3: 运行成功； 4: 运行失败； 5: 已取消
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
         /// <summary>
         /// 消耗的总时间（毫秒）
         /// </summary>
-        [JsonProperty("TotalCostMs")]
+        [Newtonsoft.Json.JsonProperty("TotalCostMs")]
         public long? TotalCostMs{ get; set; }
 
         /// <summary>
         /// 消耗的token总数
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
         /// <summary>
         /// 错误码
         /// </summary>
-        [JsonProperty("FailCode")]
+        [Newtonsoft.Json.JsonProperty("FailCode")]
         public string FailCode{ get; set; }
 
         /// <summary>
         /// 分支下标的列表
         /// </summary>
-        [JsonProperty("BranchIndexList")]
+        [Newtonsoft.Json.JsonProperty("BranchIndexList")]
         public long?[] BranchIndexList{ get; set; }
 
 

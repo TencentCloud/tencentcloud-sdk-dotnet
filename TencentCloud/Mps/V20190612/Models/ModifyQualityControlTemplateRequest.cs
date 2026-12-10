@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyQualityControlTemplateRequest : AbstractModel
+    public class ModifyQualityControlTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体质检模板唯一标识。
         /// </summary>
-        [JsonProperty("Definition")]
+        [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }
 
         /// <summary>
         /// 媒体质检模板名称，长度限制：64 个字符。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 模板描述信息，长度限制：256 个字符。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
         /// 媒体质检配置参数。
         /// </summary>
-        [JsonProperty("QualityControlItemSet")]
+        [Newtonsoft.Json.JsonProperty("QualityControlItemSet")]
         public QualityControlItemConfig[] QualityControlItemSet{ get; set; }
 
         /// <summary>
         /// 录制文件格式。可选值：
         /// <li>PNG: PNG图片</li>
         /// </summary>
-        [JsonProperty("RecordFormat")]
+        [Newtonsoft.Json.JsonProperty("RecordFormat")]
         public string RecordFormat{ get; set; }
 
         /// <summary>
         /// 媒体质检抽检策略。
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public QualityControlStrategy Strategy{ get; set; }
 
 

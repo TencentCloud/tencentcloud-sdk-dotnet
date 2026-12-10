@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusAlertmanagerConfigV2 : AbstractModel
+    public class PrometheusAlertmanagerConfigV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Prometheus Alertmanger 抑制规则组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InhibitRules")]
+        [Newtonsoft.Json.JsonProperty("InhibitRules")]
         public PrometheusAlertmanagerConfigInhibitRule[] InhibitRules{ get; set; }
 
 

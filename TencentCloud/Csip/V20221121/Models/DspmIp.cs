@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmIp : AbstractModel
+    public class DspmIp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// ip类型。public-公网 private-内网
         /// </summary>
-        [JsonProperty("IpType")]
+        [Newtonsoft.Json.JsonProperty("IpType")]
         public string IpType{ get; set; }
 
         /// <summary>
         /// ip标记信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否已经标记信息
         /// </summary>
-        [JsonProperty("IsRemarked")]
+        [Newtonsoft.Json.JsonProperty("IsRemarked")]
         public long? IsRemarked{ get; set; }
 
         /// <summary>
         /// ip归属实例id
         /// </summary>
-        [JsonProperty("ResourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceInstanceId")]
         public string ResourceInstanceId{ get; set; }
 
         /// <summary>
         /// ip所属产品
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// ip所属地域
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public DspmArea Area{ get; set; }
 
         /// <summary>
         /// 是否新ip地址
         /// </summary>
-        [JsonProperty("IsNewIp")]
+        [Newtonsoft.Json.JsonProperty("IsNewIp")]
         public long? IsNewIp{ get; set; }
 
 

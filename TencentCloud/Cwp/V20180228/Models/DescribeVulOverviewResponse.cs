@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVulOverviewResponse : AbstractModel
+    public class DescribeVulOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 重点关注漏洞统计
         /// </summary>
-        [JsonProperty("FollowVul")]
+        [Newtonsoft.Json.JsonProperty("FollowVul")]
         public VulOverview FollowVul{ get; set; }
 
         /// <summary>
         /// 全部漏洞统计
         /// </summary>
-        [JsonProperty("AllVul")]
+        [Newtonsoft.Json.JsonProperty("AllVul")]
         public VulOverview AllVul{ get; set; }
 
         /// <summary>
         /// 影响主机统计
         /// </summary>
-        [JsonProperty("EffectHost")]
+        [Newtonsoft.Json.JsonProperty("EffectHost")]
         public VulOverview EffectHost{ get; set; }
 
         /// <summary>
         /// 漏洞攻击事件（近1月）统计
         /// </summary>
-        [JsonProperty("VulAttackEvent")]
+        [Newtonsoft.Json.JsonProperty("VulAttackEvent")]
         public VulOverview VulAttackEvent{ get; set; }
 
         /// <summary>
         /// 已防御攻击（近1月）统计
         /// </summary>
-        [JsonProperty("VulDefenceEvent")]
+        [Newtonsoft.Json.JsonProperty("VulDefenceEvent")]
         public VulOverview VulDefenceEvent{ get; set; }
 
         /// <summary>
         /// 漏洞库统计
         /// </summary>
-        [JsonProperty("VulStore")]
+        [Newtonsoft.Json.JsonProperty("VulStore")]
         public VulOverview VulStore{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

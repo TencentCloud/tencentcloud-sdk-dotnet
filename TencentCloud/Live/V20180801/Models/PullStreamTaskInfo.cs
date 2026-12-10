@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PullStreamTaskInfo : AbstractModel
+    public class PullStreamTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 拉流任务Id。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// PullVodPushLive -点播，
         /// PullPicPushLive -图片。
         /// </summary>
-        [JsonProperty("SourceType")]
+        [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }
 
         /// <summary>
@@ -44,35 +42,35 @@ namespace TencentCloud.Live.V20180801.Models
         /// SourceType为直播（PullLiveToLive）只可以填1个，
         /// SourceType为点播（PullVodToLive）可以填多个，上限10个。
         /// </summary>
-        [JsonProperty("SourceUrls")]
+        [Newtonsoft.Json.JsonProperty("SourceUrls")]
         public string[] SourceUrls{ get; set; }
 
         /// <summary>
         /// 推流域名。
         /// 将拉到的源推到该域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 推流路径。
         /// 将拉到的源推到该路径。
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 流名称。
         /// 将拉到的源推到该流名称。
         /// </summary>
-        [JsonProperty("StreamName")]
+        [Newtonsoft.Json.JsonProperty("StreamName")]
         public string StreamName{ get; set; }
 
         /// <summary>
         /// 推流参数。
         /// 推流携带的自定义参数。
         /// </summary>
-        [JsonProperty("PushArgs")]
+        [Newtonsoft.Json.JsonProperty("PushArgs")]
         public string PushArgs{ get; set; }
 
         /// <summary>
@@ -81,7 +79,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
@@ -93,7 +91,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -111,7 +109,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// na-ashburn - 美东，
         /// ap-tokyo - 日本。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
@@ -121,7 +119,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// >0：具体循环次数。次数和时间以先结束的为准。
         /// 注意：拉流源为点播，该配置生效。
         /// </summary>
-        [JsonProperty("VodLoopTimes")]
+        [Newtonsoft.Json.JsonProperty("VodLoopTimes")]
         public long? VodLoopTimes{ get; set; }
 
         /// <summary>
@@ -131,7 +129,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 
         /// 注意：拉流源为点播，该配置生效。
         /// </summary>
-        [JsonProperty("VodRefreshType")]
+        [Newtonsoft.Json.JsonProperty("VodRefreshType")]
         public string VodRefreshType{ get; set; }
 
         /// <summary>
@@ -140,7 +138,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -149,25 +147,25 @@ namespace TencentCloud.Live.V20180801.Models
         /// 例如：2019-01-08T10:00:00Z。
         /// 注意：北京时间值为 UTC 时间值 + 8 小时，格式按照 ISO 8601 标准表示，详见 [ISO 日期格式说明](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建任务的操作者。
         /// </summary>
-        [JsonProperty("CreateBy")]
+        [Newtonsoft.Json.JsonProperty("CreateBy")]
         public string CreateBy{ get; set; }
 
         /// <summary>
         /// 最后更新任务的操作者。
         /// </summary>
-        [JsonProperty("UpdateBy")]
+        [Newtonsoft.Json.JsonProperty("UpdateBy")]
         public string UpdateBy{ get; set; }
 
         /// <summary>
         /// 回调地址。
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
         /// <summary>
@@ -178,21 +176,21 @@ namespace TencentCloud.Live.V20180801.Models
         /// VodSourceFileFinish：从点播源文件拉流结束回调，
         /// ResetTaskConfig：任务更新回调。
         /// </summary>
-        [JsonProperty("CallbackEvents")]
+        [Newtonsoft.Json.JsonProperty("CallbackEvents")]
         public string[] CallbackEvents{ get; set; }
 
         /// <summary>
         /// 注意：该信息暂不返回。
         /// 最后一次回调信息。
         /// </summary>
-        [JsonProperty("CallbackInfo")]
+        [Newtonsoft.Json.JsonProperty("CallbackInfo")]
         public string CallbackInfo{ get; set; }
 
         /// <summary>
         /// 注意：该信息暂不返回。
         /// 错误信息。
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
@@ -200,7 +198,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// enable：生效中。
         /// pause：暂停中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -208,13 +206,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 任务最新拉流信息。
         /// 包含：源 url，偏移时间，上报时间。
         /// </summary>
-        [JsonProperty("RecentPullInfo")]
+        [Newtonsoft.Json.JsonProperty("RecentPullInfo")]
         public RecentPullInfo RecentPullInfo{ get; set; }
 
         /// <summary>
         /// 任务备注信息。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
@@ -222,19 +220,19 @@ namespace TencentCloud.Live.V20180801.Models
         /// PullLivePushLive -直播，
         /// PullVodPushLive -点播。
         /// </summary>
-        [JsonProperty("BackupSourceType")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceType")]
         public string BackupSourceType{ get; set; }
 
         /// <summary>
         /// 备源URL。
         /// </summary>
-        [JsonProperty("BackupSourceUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupSourceUrl")]
         public string BackupSourceUrl{ get; set; }
 
         /// <summary>
         /// 水印信息列表。
         /// </summary>
-        [JsonProperty("WatermarkList")]
+        [Newtonsoft.Json.JsonProperty("WatermarkList")]
         public PullPushWatermarkInfo[] WatermarkList{ get; set; }
 
         /// <summary>
@@ -242,25 +240,25 @@ namespace TencentCloud.Live.V20180801.Models
         /// 0 - 不启用。
         /// 1 - 启用。
         /// </summary>
-        [JsonProperty("VodLocalMode")]
+        [Newtonsoft.Json.JsonProperty("VodLocalMode")]
         public long? VodLocalMode{ get; set; }
 
         /// <summary>
         /// 录制模板 ID。
         /// </summary>
-        [JsonProperty("RecordTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RecordTemplateId")]
         public string RecordTemplateId{ get; set; }
 
         /// <summary>
         /// 新增的推流地址。用于单任务推两路场景。
         /// </summary>
-        [JsonProperty("BackupToUrl")]
+        [Newtonsoft.Json.JsonProperty("BackupToUrl")]
         public string BackupToUrl{ get; set; }
 
         /// <summary>
         /// 直播转码模板。
         /// </summary>
-        [JsonProperty("TranscodeTemplateName")]
+        [Newtonsoft.Json.JsonProperty("TranscodeTemplateName")]
         public string TranscodeTemplateName{ get; set; }
 
 

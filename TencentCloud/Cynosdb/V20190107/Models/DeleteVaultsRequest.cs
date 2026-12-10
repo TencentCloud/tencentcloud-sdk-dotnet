@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVaultsRequest : AbstractModel
+    public class DeleteVaultsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的备份保险箱ID列表，不能为空，保险箱内必须已清空所有文件
         /// </summary>
-        [JsonProperty("VaultIds")]
+        [Newtonsoft.Json.JsonProperty("VaultIds")]
         public string[] VaultIds{ get; set; }
 
 

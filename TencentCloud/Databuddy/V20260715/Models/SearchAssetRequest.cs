@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchAssetRequest : AbstractModel
+    public class SearchAssetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>工作空间ID</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>最大结果条数，默认30，可选30～50</p>
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public long? MaxResults{ get; set; }
 
         /// <summary>
         /// <p>关键字</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>资产类型列表，类型参见ListEntityTypeMetas的返回</p>
         /// </summary>
-        [JsonProperty("AssetTypes")]
+        [Newtonsoft.Json.JsonProperty("AssetTypes")]
         public string[] AssetTypes{ get; set; }
 
         /// <summary>
         /// <p>分页token信息，取上一页返回NextPageToken</p>
         /// </summary>
-        [JsonProperty("PageToken")]
+        [Newtonsoft.Json.JsonProperty("PageToken")]
         public string PageToken{ get; set; }
 
         /// <summary>
         /// <p>按资产负责人检索</p><ul><li>my 我负责的(包含my时其他uin不生效)</li><li>uin 指定用户uin</li></ul>
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string[] Owner{ get; set; }
 
         /// <summary>
         /// <p>标签IDs，可通过 ListTags 获取</p>
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public long?[] TagIds{ get; set; }
 
         /// <summary>
         /// <p>标签值IDs，可通过 ListTags 获取</p>
         /// </summary>
-        [JsonProperty("TagValueIds")]
+        [Newtonsoft.Json.JsonProperty("TagValueIds")]
         public long?[] TagValueIds{ get; set; }
 
         /// <summary>
         /// <p>更新时间，13位时间戳</p>
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
         /// <summary>
         /// <p>数据目录列表</p>
         /// </summary>
-        [JsonProperty("CatalogNames")]
+        [Newtonsoft.Json.JsonProperty("CatalogNames")]
         public string[] CatalogNames{ get; set; }
 
         /// <summary>
         /// <p>工作空间路径筛选(非catalog类资产)</p>
         /// </summary>
-        [JsonProperty("WorkspacePaths")]
+        [Newtonsoft.Json.JsonProperty("WorkspacePaths")]
         public string[] WorkspacePaths{ get; set; }
 
         /// <summary>
         /// <p>是否开启混合搜索</p>
         /// </summary>
-        [JsonProperty("EnableHybridSearch")]
+        [Newtonsoft.Json.JsonProperty("EnableHybridSearch")]
         public bool? EnableHybridSearch{ get; set; }
 
         /// <summary>
         /// <p>字段标签ID列表（可选）。使用场景：根据字段上打的标签检索资产（表），返回包含该字段标签的资产。与 TagIds 的区别：TagIds 是表级标签过滤，FieldTagIds 是字段级标签过滤。规格要求：int64 数组，最多支持 20 个标签 ID 同时过滤。可通过 ListTags 获取</p>
         /// </summary>
-        [JsonProperty("FieldTagIds")]
+        [Newtonsoft.Json.JsonProperty("FieldTagIds")]
         public long?[] FieldTagIds{ get; set; }
 
         /// <summary>
         /// <p>排序，为空时默认按相关度倒排序</p><p>Name:<br>PopularityQuantity 热度</p><p>Direction:<br>Desc 降序<br>Asc 升序</p>
         /// </summary>
-        [JsonProperty("OrderBys")]
+        [Newtonsoft.Json.JsonProperty("OrderBys")]
         public OrderBy[] OrderBys{ get; set; }
 
 

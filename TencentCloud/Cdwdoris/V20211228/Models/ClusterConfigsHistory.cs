@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterConfigsHistory : AbstractModel
+    public class ClusterConfigsHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计算组id
         /// </summary>
-        [JsonProperty("ComputeGroupId")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroupId")]
         public string ComputeGroupId{ get; set; }
 
         /// <summary>
         /// 配置文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 修改后的配置文件内容，base64编码
         /// </summary>
-        [JsonProperty("NewConfValue")]
+        [Newtonsoft.Json.JsonProperty("NewConfValue")]
         public string NewConfValue{ get; set; }
 
         /// <summary>
         /// 修改前的配置文件内容，base64编码
         /// </summary>
-        [JsonProperty("OldConfValue")]
+        [Newtonsoft.Json.JsonProperty("OldConfValue")]
         public string OldConfValue{ get; set; }
 
         /// <summary>
         /// 修改原因
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 修改子账号id
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
 

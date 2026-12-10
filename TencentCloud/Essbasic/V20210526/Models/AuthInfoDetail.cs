@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuthInfoDetail : AbstractModel
+    public class AuthInfoDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>扩展服务类型，和入参一致</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>扩展服务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>授权员工列表</p>
         /// </summary>
-        [JsonProperty("HasAuthUserList")]
+        [Newtonsoft.Json.JsonProperty("HasAuthUserList")]
         public HasAuthUser[] HasAuthUserList{ get; set; }
 
         /// <summary>
         /// <p>授权企业列表（企业“授权签”时，该字段有值）</p>
         /// </summary>
-        [JsonProperty("HasAuthOrganizationList")]
+        [Newtonsoft.Json.JsonProperty("HasAuthOrganizationList")]
         public HasAuthOrganization[] HasAuthOrganizationList{ get; set; }
 
         /// <summary>
         /// <p>授权员工列表总数</p>
         /// </summary>
-        [JsonProperty("AuthUserTotal")]
+        [Newtonsoft.Json.JsonProperty("AuthUserTotal")]
         public long? AuthUserTotal{ get; set; }
 
         /// <summary>
         /// <p>授权企业列表总数</p>
         /// </summary>
-        [JsonProperty("AuthOrganizationTotal")]
+        [Newtonsoft.Json.JsonProperty("AuthOrganizationTotal")]
         public long? AuthOrganizationTotal{ get; set; }
 
 

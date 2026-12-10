@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gs.V20191118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncAndroidInstanceImageRequest : AbstractModel
+    public class SyncAndroidInstanceImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安卓实例镜像 ID
         /// </summary>
-        [JsonProperty("AndroidInstanceImageId")]
+        [Newtonsoft.Json.JsonProperty("AndroidInstanceImageId")]
         public string AndroidInstanceImageId{ get; set; }
 
         /// <summary>
         /// 目的同步可用区列表
         /// </summary>
-        [JsonProperty("DestinationZones")]
+        [Newtonsoft.Json.JsonProperty("DestinationZones")]
         public string[] DestinationZones{ get; set; }
 
 

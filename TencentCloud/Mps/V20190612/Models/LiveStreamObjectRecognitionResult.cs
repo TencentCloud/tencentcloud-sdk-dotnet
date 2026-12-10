@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LiveStreamObjectRecognitionResult : AbstractModel
+    public class LiveStreamObjectRecognitionResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 识别的物体名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 识别片段起始的 PTS 时间，单位：秒。
         /// </summary>
-        [JsonProperty("StartPtsOffset")]
+        [Newtonsoft.Json.JsonProperty("StartPtsOffset")]
         public float? StartPtsOffset{ get; set; }
 
         /// <summary>
         /// 识别片段终止的 PTS 时间，单位：秒。
         /// </summary>
-        [JsonProperty("EndPtsOffset")]
+        [Newtonsoft.Json.JsonProperty("EndPtsOffset")]
         public float? EndPtsOffset{ get; set; }
 
         /// <summary>
         /// 识别片段置信度。取值：0~100。
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
         /// <summary>
         /// 识别结果的区域坐标。数组包含 4 个元素 [x1,y1,x2,y2]，依次表示区域左上点、右下点的横纵坐标。
         /// </summary>
-        [JsonProperty("AreaCoordSet")]
+        [Newtonsoft.Json.JsonProperty("AreaCoordSet")]
         public long?[] AreaCoordSet{ get; set; }
 
         /// <summary>
         /// 截图链接。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
 

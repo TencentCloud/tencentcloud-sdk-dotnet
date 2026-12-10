@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlashSMSListRequest : AbstractModel
+    public class DescribeFlashSMSListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc</p>
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// <p>起始时间戳，Unix 秒级时间戳，最大支持近180天。</p>
         /// </summary>
-        [JsonProperty("StartTimestamp")]
+        [Newtonsoft.Json.JsonProperty("StartTimestamp")]
         public long? StartTimestamp{ get; set; }
 
         /// <summary>
         /// <p>结束时间戳，Unix 秒级时间戳，结束时间与开始时间的区间范围小于90天。</p>
         /// </summary>
-        [JsonProperty("EndTimestamp")]
+        [Newtonsoft.Json.JsonProperty("EndTimestamp")]
         public long? EndTimestamp{ get; set; }
 
         /// <summary>
         /// <p>闪信投递号码（被叫号码）</p>
         /// </summary>
-        [JsonProperty("DeliveryNumber")]
+        [Newtonsoft.Json.JsonProperty("DeliveryNumber")]
         public string DeliveryNumber{ get; set; }
 
         /// <summary>
         /// <p>呼叫关联的系统号码</p>
         /// </summary>
-        [JsonProperty("ServingNumber")]
+        [Newtonsoft.Json.JsonProperty("ServingNumber")]
         public string ServingNumber{ get; set; }
 
         /// <summary>
         /// <p>会话 ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>投递结果 1 为成功，其他为失败</p>
         /// </summary>
-        [JsonProperty("DeliveryStatus")]
+        [Newtonsoft.Json.JsonProperty("DeliveryStatus")]
         public long? DeliveryStatus{ get; set; }
 
         /// <summary>
         /// <p>分页大小，默认 20，最大 1000</p><p>取值范围：[20, 1000]</p><p>单位：条</p><p>默认值：20</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>分页页码，从 0 开始</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
 

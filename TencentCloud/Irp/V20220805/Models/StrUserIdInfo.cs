@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Irp.V20220805.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StrUserIdInfo : AbstractModel
+    public class StrUserIdInfo : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDSPACosMetaResourcesRequest : AbstractModel
+    public class CreateDSPACosMetaResourcesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 必填，COS资源列表
         /// </summary>
-        [JsonProperty("CosBucketItems")]
+        [Newtonsoft.Json.JsonProperty("CosBucketItems")]
         public CosBucketItem[] CosBucketItems{ get; set; }
 
         /// <summary>
         /// 资源所处地域。
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         [System.Obsolete]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// COS桶列表
         /// </summary>
-        [JsonProperty("Buckets")]
+        [Newtonsoft.Json.JsonProperty("Buckets")]
         [System.Obsolete]
         public string[] Buckets{ get; set; }
 

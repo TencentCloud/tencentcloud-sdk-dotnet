@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBusinessLogConfigsRequest : AbstractModel
+    public class DescribeBusinessLogConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移量，取值范围大于等于0，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 单页请求配置数量，取值范围[1, 50]，默认值为10
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 模糊匹配关键词，可搜索配置项ID或配置项名称
         /// </summary>
-        [JsonProperty("SearchWord")]
+        [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }
 
         /// <summary>
         /// 是否禁用数据集鉴权
         /// </summary>
-        [JsonProperty("DisableProgramAuthCheck")]
+        [Newtonsoft.Json.JsonProperty("DisableProgramAuthCheck")]
         public bool? DisableProgramAuthCheck{ get; set; }
 
         /// <summary>
         /// 日志配置项ID
         /// 可通过调用[DescribeBusinessLogConfigs](https://cloud.tencent.com/document/product/649/75777)查询已创建的日志配置项列表或登录[控制台](https://console.cloud.tencent.com/tsf/observable/log?rid=1)进行查看
         /// </summary>
-        [JsonProperty("ConfigIdList")]
+        [Newtonsoft.Json.JsonProperty("ConfigIdList")]
         public string[] ConfigIdList{ get; set; }
 
 

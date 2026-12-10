@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyNameOrDescByDpIdRequest : AbstractModel
+    public class ModifyNameOrDescByDpIdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 置放群组 ID。
         /// </summary>
-        [JsonProperty("DeployGroupId")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupId")]
         public string DeployGroupId{ get; set; }
 
         /// <summary>
         /// 置放群组名称，最长不能超过60个字符。置放群组名和置放群组描述不能都为空。
         /// </summary>
-        [JsonProperty("DeployGroupName")]
+        [Newtonsoft.Json.JsonProperty("DeployGroupName")]
         public string DeployGroupName{ get; set; }
 
         /// <summary>
         /// 置放群组描述，最长不能超过200个字符。置放群组名和置放群组描述不能都为空。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

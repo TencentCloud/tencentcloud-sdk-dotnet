@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutboundPublicAcl : AbstractModel
+    public class OutboundPublicAcl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 允许节点出站访问的节点类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 允许节点出站访问的白名单
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WhiteHostList")]
+        [Newtonsoft.Json.JsonProperty("WhiteHostList")]
         public string[] WhiteHostList{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Aiart.V20221229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogoParam : AbstractModel
+    public class LogoParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 水印 Url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogoUrl")]
+        [Newtonsoft.Json.JsonProperty("LogoUrl")]
         public string LogoUrl{ get; set; }
 
         /// <summary>
         /// 水印 Base64，Url 和 Base64 二选一传入，如果都提供以 Url 为准
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogoImage")]
+        [Newtonsoft.Json.JsonProperty("LogoImage")]
         public string LogoImage{ get; set; }
 
         /// <summary>
         /// 水印图片位于生成结果图中的坐标，将按照坐标对标识图片进行位置和大小的拉伸匹配
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogoRect")]
+        [Newtonsoft.Json.JsonProperty("LogoRect")]
         public LogoRect LogoRect{ get; set; }
 
 

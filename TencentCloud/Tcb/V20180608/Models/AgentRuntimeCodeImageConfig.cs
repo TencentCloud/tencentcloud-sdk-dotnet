@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentRuntimeCodeImageConfig : AbstractModel
+    public class AgentRuntimeCodeImageConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 镜像仓库类型，个人版或者企业版：personal/enterprise
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// {domain}/{namespace}/{imageName}:{tag}@{digest}
         /// </summary>
-        [JsonProperty("ImageUri")]
+        [Newtonsoft.Json.JsonProperty("ImageUri")]
         public string ImageUri{ get; set; }
 
         /// <summary>
         /// 用于企业版TCR获取镜像拉取临时凭证，ImageType为"enterprise"时必填
         /// </summary>
-        [JsonProperty("RegistryId")]
+        [Newtonsoft.Json.JsonProperty("RegistryId")]
         public string RegistryId{ get; set; }
 
         /// <summary>
         /// 容器的启动命令。该参数为可选参数，如果不填写，则默认使用 Dockerfile 中的 Entrypoint。传入规范，填写可运行的指令，例如 python
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 容器的启动参数。该参数为可选参数，如果不填写，则默认使用 Dockerfile 中的 CMD。传入规范，以“空格”作为参数的分割标识，例如 -u app.py
         /// </summary>
-        [JsonProperty("Args")]
+        [Newtonsoft.Json.JsonProperty("Args")]
         public string Args{ get; set; }
 
         /// <summary>
         /// 镜像加速开关，默认False
         /// </summary>
-        [JsonProperty("ContainerImageAccelerate")]
+        [Newtonsoft.Json.JsonProperty("ContainerImageAccelerate")]
         public bool? ContainerImageAccelerate{ get; set; }
 
 

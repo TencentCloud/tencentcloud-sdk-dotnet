@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleContentFileOperation : AbstractModel
+    public class RuleContentFileOperation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前进程命令行信息（可选，未配置时该维度不参与匹配）</p>
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public RuleContentProcessInfo Process{ get; set; }
 
         /// <summary>
         /// <p>父进程命令行信息（可选，未配置时该维度不参与匹配）</p>
         /// </summary>
-        [JsonProperty("ParentProcess")]
+        [Newtonsoft.Json.JsonProperty("ParentProcess")]
         public RuleContentProcessInfo ParentProcess{ get; set; }
 
         /// <summary>
         /// <p>目标文件路径（正则）</p>
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// <p>动作列表（多选为或关系）：read-读 write-写 rename-重命名 delete-删除 truncate-清空内容</p>
         /// </summary>
-        [JsonProperty("FileActions")]
+        [Newtonsoft.Json.JsonProperty("FileActions")]
         public string[] FileActions{ get; set; }
 
 

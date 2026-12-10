@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiStoryboardConfig : AbstractModel
+    public class AiStoryboardConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>能力配置开关，可选值：  ON：开启； OFF：关闭。 默认值：ON。</p>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// <p>指定提取的分镜图的序号，从0开始计数，不填写则返回所有分镜图。</p>
         /// </summary>
-        [JsonProperty("ProcessIndex")]
+        [Newtonsoft.Json.JsonProperty("ProcessIndex")]
         public long? ProcessIndex{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RequestBodyTransferTimeout : AbstractModel
+    public class RequestBodyTransferTimeout : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 正文传输超时时长，取值 5 ~ 120，单位仅支持秒（s）。
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public string IdleTimeout{ get; set; }
 
         /// <summary>
         /// 正文传输超时时长是否开启。取值有：<li>on：开启；</li><li>off：关闭。</li>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public string Enabled{ get; set; }
 
 

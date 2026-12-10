@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeContractComparisonTaskRequest : AbstractModel
+    public class DescribeContractComparisonTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行合同审查任务的员工信息。
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 合同对比任务ID，该参数通过调用接口CreateContractComparisonTask获取。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 是否返回详细的对比结果。为 true时，响应中将包含详细的对比信息，如相似度、文本差异具体内容等；为 false时，仅返回任务基本状态信息。
         /// 注：`详细结果数据量可能较大，请按需开启。`
         /// </summary>
-        [JsonProperty("ShowDetail")]
+        [Newtonsoft.Json.JsonProperty("ShowDetail")]
         public bool? ShowDetail{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li> **7**：下划线内容（填写区）</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
 

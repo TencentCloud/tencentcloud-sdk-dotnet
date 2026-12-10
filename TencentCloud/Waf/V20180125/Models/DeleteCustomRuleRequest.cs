@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCustomRuleRequest : AbstractModel
+    public class DeleteCustomRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除的域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
@@ -35,20 +33,20 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 说明：支持批量删除，多个规则ID用英文逗号分隔
         /// 与DomainRuleIdList二选一，优先使用DomainRuleIdList
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// WAF的版本，clb-waf代表负载均衡WAF、sparta-waf代表SaaS WAF，默认是sparta-waf。
         /// </summary>
-        [JsonProperty("Edition")]
+        [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }
 
         /// <summary>
         /// 批量删除的规则列表
         /// 说明：支持跨域名批量删除，每个元素指定域名和规则ID。如果不为空则忽略Domain和RuleId字段
         /// </summary>
-        [JsonProperty("DomainRuleIdList")]
+        [Newtonsoft.Json.JsonProperty("DomainRuleIdList")]
         public DomainRuleId[] DomainRuleIdList{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddCustomerGatewayClusterRequest : AbstractModel
+    public class AddCustomerGatewayClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群名称。最大 64 字符，支持字母、数字、中划线、下划线、点及中文。</p>
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// <p>部署大区标识。最大 32 字符。例如 CN 表示中国大陆。</p>
         /// </summary>
-        [JsonProperty("BigArea")]
+        [Newtonsoft.Json.JsonProperty("BigArea")]
         public string BigArea{ get; set; }
 
         /// <summary>
         /// <p>地域标识。最大 32 字符，例如 ap-guangzhou，具体取值可联系产品同学获取。</p>
         /// </summary>
-        [JsonProperty("RegionId")]
+        [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }
 
 

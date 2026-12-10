@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PodLimitsInstance : AbstractModel
+    public class PodLimitsInstance : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机型所在可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 机型所属机型族
         /// </summary>
-        [JsonProperty("InstanceFamily")]
+        [Newtonsoft.Json.JsonProperty("InstanceFamily")]
         public string InstanceFamily{ get; set; }
 
         /// <summary>
         /// 实例机型名称
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 机型可支持的最大VPC-CNI模式Pod数量信息
         /// </summary>
-        [JsonProperty("PodLimits")]
+        [Newtonsoft.Json.JsonProperty("PodLimits")]
         public PodLimitsByType PodLimits{ get; set; }
 
 

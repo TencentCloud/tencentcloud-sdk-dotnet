@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowRemarkItem : AbstractModel
+    public class FlowRemarkItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>合同备注下标，对应最多5个备注位</p><p>取值范围：[0, 4]</p>
         /// </summary>
-        [JsonProperty("RemarkId")]
+        [Newtonsoft.Json.JsonProperty("RemarkId")]
         public long? RemarkId{ get; set; }
 
         /// <summary>
         /// <p>合同备注内容，不超过 50 个字符，DELETE 时无需传入</p>
         /// </summary>
-        [JsonProperty("RemarkValue")]
+        [Newtonsoft.Json.JsonProperty("RemarkValue")]
         public string RemarkValue{ get; set; }
 
 

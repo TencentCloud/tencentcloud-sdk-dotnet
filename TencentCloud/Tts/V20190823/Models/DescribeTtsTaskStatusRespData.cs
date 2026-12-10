@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tts.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTtsTaskStatusRespData : AbstractModel
+    public class DescribeTtsTaskStatusRespData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务标识。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 任务状态码，0：任务等待，1：任务执行中，2：任务成功，3：任务失败。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务状态，waiting：任务等待，doing：任务执行中，success：任务成功，failed：任务失败。
         /// </summary>
-        [JsonProperty("StatusStr")]
+        [Newtonsoft.Json.JsonProperty("StatusStr")]
         public string StatusStr{ get; set; }
 
         /// <summary>
         /// 合成音频COS地址（链接有效期1天）。
         /// </summary>
-        [JsonProperty("ResultUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultUrl")]
         public string ResultUrl{ get; set; }
 
         /// <summary>
         /// 时间戳信息，若未开启时间戳，则返回空数组。
         /// </summary>
-        [JsonProperty("Subtitles")]
+        [Newtonsoft.Json.JsonProperty("Subtitles")]
         public Subtitle[] Subtitles{ get; set; }
 
         /// <summary>
         /// 失败原因说明。
         /// </summary>
-        [JsonProperty("ErrorMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrorMsg")]
         public string ErrorMsg{ get; set; }
 
 

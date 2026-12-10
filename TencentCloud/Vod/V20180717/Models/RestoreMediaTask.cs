@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestoreMediaTask : AbstractModel
+    public class RestoreMediaTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件ID。
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 文件原始存储类型。
         /// </summary>
-        [JsonProperty("OriginalStorageClass")]
+        [Newtonsoft.Json.JsonProperty("OriginalStorageClass")]
         public string OriginalStorageClass{ get; set; }
 
         /// <summary>
         /// 文件目标存储类型。对于临时取回，目标存储类型与原始存储类型相同。
         /// </summary>
-        [JsonProperty("TargetStorageClass")]
+        [Newtonsoft.Json.JsonProperty("TargetStorageClass")]
         public string TargetStorageClass{ get; set; }
 
         /// <summary>
@@ -48,26 +46,26 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Standard：标准模式</li>
         /// <li>Bulk：批量模式</li>
         /// </summary>
-        [JsonProperty("RestoreTier")]
+        [Newtonsoft.Json.JsonProperty("RestoreTier")]
         public string RestoreTier{ get; set; }
 
         /// <summary>
         /// 临时取回副本有效期，单位：天。对于永久取回，取值为0。
         /// </summary>
-        [JsonProperty("RestoreDay")]
+        [Newtonsoft.Json.JsonProperty("RestoreDay")]
         public long? RestoreDay{ get; set; }
 
         /// <summary>
         /// 该字段已废弃。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         [System.Obsolete]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 该字段已废弃。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         [System.Obsolete]
         public string Message{ get; set; }
 

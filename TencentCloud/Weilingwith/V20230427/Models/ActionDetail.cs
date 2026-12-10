@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ActionDetail : AbstractModel
+    public class ActionDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动作id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 动作名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 动作类型
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// 动作说明
         /// </summary>
-        [JsonProperty("ActionDesc")]
+        [Newtonsoft.Json.JsonProperty("ActionDesc")]
         public string ActionDesc{ get; set; }
 
         /// <summary>
         /// 消息类型，orgin/custom/model
         /// </summary>
-        [JsonProperty("MsgType")]
+        [Newtonsoft.Json.JsonProperty("MsgType")]
         public string MsgType{ get; set; }
 
         /// <summary>
         /// 消息内容,有效值为x-json:后的字段
         /// </summary>
-        [JsonProperty("MsgContent")]
+        [Newtonsoft.Json.JsonProperty("MsgContent")]
         public string MsgContent{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 设备唯一标识
         /// </summary>
-        [JsonProperty("WID")]
+        [Newtonsoft.Json.JsonProperty("WID")]
         public string WID{ get; set; }
 
         /// <summary>
         /// 关联故障列表
         /// </summary>
-        [JsonProperty("LinkRuleSet")]
+        [Newtonsoft.Json.JsonProperty("LinkRuleSet")]
         public LinkRule[] LinkRuleSet{ get; set; }
 
         /// <summary>
         /// 动作下沉配置,有效值为x-json:后的字段
         /// </summary>
-        [JsonProperty("SinkConfig")]
+        [Newtonsoft.Json.JsonProperty("SinkConfig")]
         public string SinkConfig{ get; set; }
 
 

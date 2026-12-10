@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePGUserMigrationRequest : AbstractModel
+    public class DescribePGUserMigrationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云开发环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>版本号</p><p>参数格式：14位时间格式</p><p>入参限制：纯数字</p>
         /// </summary>
-        [JsonProperty("MigrationVersion")]
+        [Newtonsoft.Json.JsonProperty("MigrationVersion")]
         public string MigrationVersion{ get; set; }
 
 

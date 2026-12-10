@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntentContent : AbstractModel
+    public class IntentContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>agent的轨迹内容，参考用例</p>
         /// </summary>
-        [JsonProperty("AgentTrace")]
+        [Newtonsoft.Json.JsonProperty("AgentTrace")]
         public string AgentTrace{ get; set; }
 
 

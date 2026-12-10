@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDockerSubnetWithVlanRequest : AbstractModel
+    public class CreateDockerSubnetWithVlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 系统分配的私有网络ID，例如：vpc-kd7d06of
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网信息
         /// </summary>
-        [JsonProperty("SubnetSet")]
+        [Newtonsoft.Json.JsonProperty("SubnetSet")]
         public SubnetCreateInputInfo[] SubnetSet{ get; set; }
 
 

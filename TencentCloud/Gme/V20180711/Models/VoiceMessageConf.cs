@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceMessageConf : AbstractModel
+    public class VoiceMessageConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 离线语音服务开关，取值：open/close
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 离线语音支持语种，取值： all-全部，cnen-中英文。默认为中英文
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiDataSourceCvm : AbstractModel
+    public class DiDataSourceCvm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// vpc id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 采集路径列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LogPaths")]
+        [Newtonsoft.Json.JsonProperty("LogPaths")]
         public string[] LogPaths{ get; set; }
 
         /// <summary>
         /// cvm实例信息列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CvmInstances")]
+        [Newtonsoft.Json.JsonProperty("CvmInstances")]
         public DiDataSourceCvmInstance[] CvmInstances{ get; set; }
 
         /// <summary>
         /// 采集器id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CollectorId")]
+        [Newtonsoft.Json.JsonProperty("CollectorId")]
         public string CollectorId{ get; set; }
 
 

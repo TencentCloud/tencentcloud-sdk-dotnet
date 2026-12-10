@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAlarmNoticeRequest : AbstractModel
+    public class CreateAlarmNoticeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模块名，这里填“monitor”</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>通知模板名称 60字符以内</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>通知类型 ALARM=未恢复通知 OK=已恢复通知 ALL=都通知</p>
         /// </summary>
-        [JsonProperty("NoticeType")]
+        [Newtonsoft.Json.JsonProperty("NoticeType")]
         public string NoticeType{ get; set; }
 
         /// <summary>
         /// <p>通知语言 zh-CN=中文 en-US=英文</p>
         /// </summary>
-        [JsonProperty("NoticeLanguage")]
+        [Newtonsoft.Json.JsonProperty("NoticeLanguage")]
         public string NoticeLanguage{ get; set; }
 
         /// <summary>
         /// <p>用户通知 最多5个</p>
         /// </summary>
-        [JsonProperty("UserNotices")]
+        [Newtonsoft.Json.JsonProperty("UserNotices")]
         public UserNotice[] UserNotices{ get; set; }
 
         /// <summary>
         /// <p>回调通知 最多6个</p>
         /// </summary>
-        [JsonProperty("URLNotices")]
+        [Newtonsoft.Json.JsonProperty("URLNotices")]
         public URLNotice[] URLNotices{ get; set; }
 
         /// <summary>
         /// <p>推送CLS日志服务的操作 最多1个</p>
         /// </summary>
-        [JsonProperty("CLSNotices")]
+        [Newtonsoft.Json.JsonProperty("CLSNotices")]
         public CLSNotice[] CLSNotices{ get; set; }
 
         /// <summary>
         /// <p>模板绑定的标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>是否免登录，0-否，1-是</p>
         /// </summary>
-        [JsonProperty("IsLoginFree")]
+        [Newtonsoft.Json.JsonProperty("IsLoginFree")]
         public long? IsLoginFree{ get; set; }
 
         /// <summary>
         /// <p>IANA 时区名</p>
         /// </summary>
-        [JsonProperty("TimeZoneName")]
+        [Newtonsoft.Json.JsonProperty("TimeZoneName")]
         public string TimeZoneName{ get; set; }
 
 

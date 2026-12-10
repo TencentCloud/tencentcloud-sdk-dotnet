@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Es.V20250101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParseDocument : AbstractModel
+    public class ParseDocument : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,13 +38,13 @@ namespace TencentCloud.Es.V20250101.Models
         /// -TXT、MD最大10M
         /// -其他最大20M
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// 文件存储于腾讯云的 URL 可保障更高的下载速度和稳定性，使用腾讯云COS 文件地址。
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
@@ -55,25 +53,25 @@ namespace TencentCloud.Es.V20250101.Models
         /// 支持的图片像素：单边介于20-10000px之间。
         /// 文件的 FileUrl、FileContent必须提供一个，如果都提供只使用 FileUrl。
         /// </summary>
-        [JsonProperty("FileContent")]
+        [Newtonsoft.Json.JsonProperty("FileContent")]
         public string FileContent{ get; set; }
 
         /// <summary>
         /// 文档解析配置
         /// </summary>
-        [JsonProperty("DocumentParseConfig")]
+        [Newtonsoft.Json.JsonProperty("DocumentParseConfig")]
         public DocumentParseConfig DocumentParseConfig{ get; set; }
 
         /// <summary>
         /// 文档的起始页码
         /// </summary>
-        [JsonProperty("FileStartPageNumber")]
+        [Newtonsoft.Json.JsonProperty("FileStartPageNumber")]
         public long? FileStartPageNumber{ get; set; }
 
         /// <summary>
         /// 文档的结束页码
         /// </summary>
-        [JsonProperty("FileEndPageNumber")]
+        [Newtonsoft.Json.JsonProperty("FileEndPageNumber")]
         public long? FileEndPageNumber{ get; set; }
 
 

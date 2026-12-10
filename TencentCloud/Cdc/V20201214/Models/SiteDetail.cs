@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SiteDetail : AbstractModel
+    public class SiteDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点id
         /// </summary>
-        [JsonProperty("SiteId")]
+        [Newtonsoft.Json.JsonProperty("SiteId")]
         public string SiteId{ get; set; }
 
         /// <summary>
         /// 站点名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 站点描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 站点创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 光纤类型
         /// </summary>
-        [JsonProperty("FiberType")]
+        [Newtonsoft.Json.JsonProperty("FiberType")]
         public string FiberType{ get; set; }
 
         /// <summary>
         /// 网络到腾讯云Region区域的上行链路速度
         /// </summary>
-        [JsonProperty("UplinkSpeedGbps")]
+        [Newtonsoft.Json.JsonProperty("UplinkSpeedGbps")]
         public long? UplinkSpeedGbps{ get; set; }
 
         /// <summary>
         /// 将CDC连接到网络时，每台CDC网络设备(每个机架 2 台设备)使用的上行链路数量。
         /// </summary>
-        [JsonProperty("UplinkCount")]
+        [Newtonsoft.Json.JsonProperty("UplinkCount")]
         public long? UplinkCount{ get; set; }
 
         /// <summary>
         /// 将CDC连接到网络时采用的光学标准
         /// </summary>
-        [JsonProperty("OpticalStandard")]
+        [Newtonsoft.Json.JsonProperty("OpticalStandard")]
         public string OpticalStandard{ get; set; }
 
         /// <summary>
         /// 是否提供冗余的上游设备(交换机或路由器)，以便两台  网络设备都能连接到网络设备。
         /// </summary>
-        [JsonProperty("RedundantNetworking")]
+        [Newtonsoft.Json.JsonProperty("RedundantNetworking")]
         public bool? RedundantNetworking{ get; set; }
 
         /// <summary>
         /// 电源连接器类型
         /// </summary>
-        [JsonProperty("PowerConnectors")]
+        [Newtonsoft.Json.JsonProperty("PowerConnectors")]
         public string PowerConnectors{ get; set; }
 
         /// <summary>
         /// 从机架上方还是下方供电。
         /// </summary>
-        [JsonProperty("PowerFeedDrop")]
+        [Newtonsoft.Json.JsonProperty("PowerFeedDrop")]
         public string PowerFeedDrop{ get; set; }
 
         /// <summary>
         /// 功耗(KW)
         /// </summary>
-        [JsonProperty("PowerDrawKva")]
+        [Newtonsoft.Json.JsonProperty("PowerDrawKva")]
         public float? PowerDrawKva{ get; set; }
 
         /// <summary>
@@ -104,7 +102,7 @@ namespace TencentCloud.Cdc.V20201214.Models
         /// 湿度范围为 10°F (-12°C)和 8% RH (相对湿度)到 70°F(21°C)和 80% RH。
         /// 机架位置的气流方向为从前向后，且应具有足够的 CFM (每分钟立方英尺)。CFM 必须是 CDC 配置的 kVA 功耗值的 145.8 倍。
         /// </summary>
-        [JsonProperty("ConditionRequirement")]
+        [Newtonsoft.Json.JsonProperty("ConditionRequirement")]
         public bool? ConditionRequirement{ get; set; }
 
         /// <summary>
@@ -113,67 +111,67 @@ namespace TencentCloud.Cdc.V20201214.Models
         /// 您可以提供从机架(高 x 宽 x 深 = 80" x 24" x 48")交货地点到机架最终安置位置的明确通道。测量深度时，应包括站台、走廊通道、门、转弯、坡道、货梯，并将其他通道限制考虑在内。
         /// 在最终的 CDC安置位置，前部间隙可以为 48" 或更大，后部间隙可以为 24" 或更大。
         /// </summary>
-        [JsonProperty("DimensionRequirement")]
+        [Newtonsoft.Json.JsonProperty("DimensionRequirement")]
         public bool? DimensionRequirement{ get; set; }
 
         /// <summary>
         /// 最大承重(KG)
         /// </summary>
-        [JsonProperty("MaxWeight")]
+        [Newtonsoft.Json.JsonProperty("MaxWeight")]
         public long? MaxWeight{ get; set; }
 
         /// <summary>
         /// 站点地址
         /// </summary>
-        [JsonProperty("AddressLine")]
+        [Newtonsoft.Json.JsonProperty("AddressLine")]
         public string AddressLine{ get; set; }
 
         /// <summary>
         /// 站点所在地区的详细地址信息（补充）
         /// </summary>
-        [JsonProperty("OptionalAddressLine")]
+        [Newtonsoft.Json.JsonProperty("OptionalAddressLine")]
         public string OptionalAddressLine{ get; set; }
 
         /// <summary>
         /// 是否需要腾讯云团队协助完成机架支撑工作
         /// </summary>
-        [JsonProperty("NeedHelp")]
+        [Newtonsoft.Json.JsonProperty("NeedHelp")]
         public bool? NeedHelp{ get; set; }
 
         /// <summary>
         /// 上游断路器是否具备
         /// </summary>
-        [JsonProperty("BreakerRequirement")]
+        [Newtonsoft.Json.JsonProperty("BreakerRequirement")]
         public bool? BreakerRequirement{ get; set; }
 
         /// <summary>
         /// 是否电源冗余
         /// </summary>
-        [JsonProperty("RedundantPower")]
+        [Newtonsoft.Json.JsonProperty("RedundantPower")]
         public bool? RedundantPower{ get; set; }
 
         /// <summary>
         /// 站点所在国家
         /// </summary>
-        [JsonProperty("Country")]
+        [Newtonsoft.Json.JsonProperty("Country")]
         public string Country{ get; set; }
 
         /// <summary>
         /// 站点所在省份
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 站点所在城市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 站点所在地区的邮编
         /// </summary>
-        [JsonProperty("PostalCode")]
+        [Newtonsoft.Json.JsonProperty("PostalCode")]
         public long? PostalCode{ get; set; }
 
 

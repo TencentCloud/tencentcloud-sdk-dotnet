@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Lowcode.V20210108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDataSourceListRequest : AbstractModel
+    public class DescribeDataSourceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每页条数
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// 环境 id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 应用id数组
         /// </summary>
-        [JsonProperty("Appids")]
+        [Newtonsoft.Json.JsonProperty("Appids")]
         public string[] Appids{ get; set; }
 
         /// <summary>
         /// 数据源id数组
         /// </summary>
-        [JsonProperty("DataSourceIds")]
+        [Newtonsoft.Json.JsonProperty("DataSourceIds")]
         public string[] DataSourceIds{ get; set; }
 
         /// <summary>
         /// 数据源名称数组
         /// </summary>
-        [JsonProperty("DataSourceNames")]
+        [Newtonsoft.Json.JsonProperty("DataSourceNames")]
         public string[] DataSourceNames{ get; set; }
 
         /// <summary>
         /// 数据源类型 database-自建数据源；cloud-integration-自定义数据源
         /// </summary>
-        [JsonProperty("DataSourceType")]
+        [Newtonsoft.Json.JsonProperty("DataSourceType")]
         public string DataSourceType{ get; set; }
 
         /// <summary>
         /// 数据源模糊查询参数
         /// </summary>
-        [JsonProperty("QueryOption")]
+        [Newtonsoft.Json.JsonProperty("QueryOption")]
         public DataSourceQueryOption QueryOption{ get; set; }
 
         /// <summary>
         /// 数据源视图Id数组
         /// </summary>
-        [JsonProperty("ViewIds")]
+        [Newtonsoft.Json.JsonProperty("ViewIds")]
         public string[] ViewIds{ get; set; }
 
         /// <summary>
         /// 查询未关联应用的数据源，0:未关联，该参数配合 AppIds 参数一块使用
         /// </summary>
-        [JsonProperty("AppLinkStatus")]
+        [Newtonsoft.Json.JsonProperty("AppLinkStatus")]
         public long? AppLinkStatus{ get; set; }
 
         /// <summary>
         /// 查询应用绑定数据源: 0: 否,1: 是
         /// </summary>
-        [JsonProperty("QueryBindToApp")]
+        [Newtonsoft.Json.JsonProperty("QueryBindToApp")]
         public long? QueryBindToApp{ get; set; }
 
         /// <summary>
         /// 查询连接器 0 数据模型 1 连接器 2 自定义连接器
         /// </summary>
-        [JsonProperty("QueryConnector")]
+        [Newtonsoft.Json.JsonProperty("QueryConnector")]
         public long? QueryConnector{ get; set; }
 
         /// <summary>
         /// 废弃中
         /// </summary>
-        [JsonProperty("NotQuerySubTypeList")]
+        [Newtonsoft.Json.JsonProperty("NotQuerySubTypeList")]
         public string[] NotQuerySubTypeList{ get; set; }
 
         /// <summary>
         /// 查询channelList
         /// </summary>
-        [JsonProperty("ChannelList")]
+        [Newtonsoft.Json.JsonProperty("ChannelList")]
         public string[] ChannelList{ get; set; }
 
         /// <summary>
         /// 是否查询数据源关联关系
         /// </summary>
-        [JsonProperty("QueryDataSourceRelationList")]
+        [Newtonsoft.Json.JsonProperty("QueryDataSourceRelationList")]
         public bool? QueryDataSourceRelationList{ get; set; }
 
         /// <summary>
         /// db实例类型
         /// </summary>
-        [JsonProperty("DbInstanceType")]
+        [Newtonsoft.Json.JsonProperty("DbInstanceType")]
         public string DbInstanceType{ get; set; }
 
         /// <summary>
         /// 数据库表名列表
         /// </summary>
-        [JsonProperty("DatabaseTableNames")]
+        [Newtonsoft.Json.JsonProperty("DatabaseTableNames")]
         public string[] DatabaseTableNames{ get; set; }
 
         /// <summary>
         /// 是否查询系统模型，默认为true，需要显示设置为False才能过滤系统模型
         /// </summary>
-        [JsonProperty("QuerySystemModel")]
+        [Newtonsoft.Json.JsonProperty("QuerySystemModel")]
         public bool? QuerySystemModel{ get; set; }
 
 

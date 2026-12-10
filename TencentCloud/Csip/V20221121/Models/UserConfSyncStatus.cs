@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserConfSyncStatus : AbstractModel
+    public class UserConfSyncStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>用户AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public ulong? AppID{ get; set; }
 
         /// <summary>
         /// <p>是否允许管理员同步</p>
         /// </summary>
-        [JsonProperty("AllowSync")]
+        [Newtonsoft.Json.JsonProperty("AllowSync")]
         public bool? AllowSync{ get; set; }
 
         /// <summary>
         /// <p>是否在配置中</p>
         /// </summary>
-        [JsonProperty("InConf")]
+        [Newtonsoft.Json.JsonProperty("InConf")]
         public bool? InConf{ get; set; }
 
         /// <summary>
         /// <p>是否被其他管理员同步</p>
         /// </summary>
-        [JsonProperty("ManagedByOther")]
+        [Newtonsoft.Json.JsonProperty("ManagedByOther")]
         public bool? ManagedByOther{ get; set; }
 
 

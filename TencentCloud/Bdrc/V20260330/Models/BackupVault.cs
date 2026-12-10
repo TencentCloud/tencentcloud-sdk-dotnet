@@ -17,92 +17,90 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupVault : AbstractModel
+    public class BackupVault : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份库ID
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
         /// <summary>
         /// 备份库名称
         /// </summary>
-        [JsonProperty("VaultName")]
+        [Newtonsoft.Json.JsonProperty("VaultName")]
         public string VaultName{ get; set; }
 
         /// <summary>
         /// 备份库描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 备份库状态：READ_WRITE / READ_ONLY / UNAVAILABLE / DELETING
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 加密方式：NONE / SSE-COS / SSE-KMS
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EncryptType")]
+        [Newtonsoft.Json.JsonProperty("EncryptType")]
         public string EncryptType{ get; set; }
 
         /// <summary>
         /// KMS密钥ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KmsKeyId")]
+        [Newtonsoft.Json.JsonProperty("KmsKeyId")]
         public string KmsKeyId{ get; set; }
 
         /// <summary>
         /// 备份库类型：COMMON
         /// </summary>
-        [JsonProperty("VaultType")]
+        [Newtonsoft.Json.JsonProperty("VaultType")]
         public string VaultType{ get; set; }
 
         /// <summary>
         /// 关联的备份策略按类型统计
         /// </summary>
-        [JsonProperty("BackupPolicySet")]
+        [Newtonsoft.Json.JsonProperty("BackupPolicySet")]
         public TypeCount[] BackupPolicySet{ get; set; }
 
         /// <summary>
         /// 备份点按类型统计（不含已删除）
         /// </summary>
-        [JsonProperty("BackupSet")]
+        [Newtonsoft.Json.JsonProperty("BackupSet")]
         public TypeCount[] BackupSet{ get; set; }
 
         /// <summary>
         /// 地域信息
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 源端数据量
         /// </summary>
-        [JsonProperty("SourceDataSize")]
+        [Newtonsoft.Json.JsonProperty("SourceDataSize")]
         public ulong? SourceDataSize{ get; set; }
 
         /// <summary>
         /// 存储库数据量
         /// </summary>
-        [JsonProperty("VaultDataSize")]
+        [Newtonsoft.Json.JsonProperty("VaultDataSize")]
         public ulong? VaultDataSize{ get; set; }
 
 

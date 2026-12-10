@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceConfig : AbstractModel
+    public class DescribeResourceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规格管理类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 规格管理数据
         /// </summary>
-        [JsonProperty("ResourceData")]
+        [Newtonsoft.Json.JsonProperty("ResourceData")]
         public NodeResource[] ResourceData{ get; set; }
 
 

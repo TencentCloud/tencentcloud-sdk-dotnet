@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTldListRequest : AbstractModel
+    public class DescribeTldListRequest : TencentCloud.Common.AbstractModel
     {
         
 

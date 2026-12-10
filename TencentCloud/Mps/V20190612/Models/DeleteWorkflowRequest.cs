@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkflowRequest : AbstractModel
+    public class DeleteWorkflowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作流 ID。
         /// </summary>
-        [JsonProperty("WorkflowId")]
+        [Newtonsoft.Json.JsonProperty("WorkflowId")]
         public long? WorkflowId{ get; set; }
 
 

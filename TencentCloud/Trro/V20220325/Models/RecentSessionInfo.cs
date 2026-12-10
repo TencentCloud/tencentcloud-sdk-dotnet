@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecentSessionInfo : AbstractModel
+    public class RecentSessionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话ID
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// 远端设备ID
         /// </summary>
-        [JsonProperty("RemoteDeviceId")]
+        [Newtonsoft.Json.JsonProperty("RemoteDeviceId")]
         public string RemoteDeviceId{ get; set; }
 
         /// <summary>
         /// 现场设备ID
         /// </summary>
-        [JsonProperty("FieldDeviceId")]
+        [Newtonsoft.Json.JsonProperty("FieldDeviceId")]
         public string FieldDeviceId{ get; set; }
 
         /// <summary>
         /// 分辨率
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// 会话开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 最后更新时间
         /// </summary>
-        [JsonProperty("LatestUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("LatestUpdateTime")]
         public ulong? LatestUpdateTime{ get; set; }
 
 

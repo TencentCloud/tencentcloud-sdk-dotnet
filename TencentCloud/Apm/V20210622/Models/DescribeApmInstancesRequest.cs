@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApmInstancesRequest : AbstractModel
+    public class DescribeApmInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Tag 列表</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>按业务系统名过滤，支持模糊检索</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>按业务系统 ID 过滤，支持模糊检索</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>按业务系统 ID 过滤</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>是否查询官方 Demo 业务系统（0=非 Demo 业务系统，1=Demo 业务系统，默认为0）</p>
         /// </summary>
-        [JsonProperty("DemoInstanceFlag")]
+        [Newtonsoft.Json.JsonProperty("DemoInstanceFlag")]
         public long? DemoInstanceFlag{ get; set; }
 
         /// <summary>
         /// <p>是否查询全地域业务系统（0=不查询全地域，1=查询全地域，默认为0）</p>
         /// </summary>
-        [JsonProperty("AllRegionsFlag")]
+        [Newtonsoft.Json.JsonProperty("AllRegionsFlag")]
         public long? AllRegionsFlag{ get; set; }
 
         /// <summary>
         /// <p>页码，从1开始</p><p>单位：页</p>
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// <p>每页数量，默认20，最大100</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>搜索参数（OR 匹配 Name / InstanceKey）</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
         /// <summary>
         /// <p>排序类型：ASC | DESC</p>
         /// </summary>
-        [JsonProperty("OrderDirection")]
+        [Newtonsoft.Json.JsonProperty("OrderDirection")]
         public string OrderDirection{ get; set; }
 
         /// <summary>
         /// <p>排序字段：ServiceCount / TotalCount</p>
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
 

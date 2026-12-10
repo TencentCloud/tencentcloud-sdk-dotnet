@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppGreetingConfig : AbstractModel
+    public class AppGreetingConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>欢迎语内容</p>
         /// </summary>
-        [JsonProperty("Greeting")]
+        [Newtonsoft.Json.JsonProperty("Greeting")]
         public string Greeting{ get; set; }
 
         /// <summary>
         /// <p>开场问题列表</p>
         /// </summary>
-        [JsonProperty("OpeningQuestionList")]
+        [Newtonsoft.Json.JsonProperty("OpeningQuestionList")]
         public string[] OpeningQuestionList{ get; set; }
 
 

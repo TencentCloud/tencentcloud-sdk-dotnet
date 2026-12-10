@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTraceCodesResponse : AbstractModel
+    public class CreateTraceCodesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批次ID
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 导入成功码数量
         /// </summary>
-        [JsonProperty("ActiveCnt")]
+        [Newtonsoft.Json.JsonProperty("ActiveCnt")]
         public ulong? ActiveCnt{ get; set; }
 
         /// <summary>
         /// 批次码数量
         /// </summary>
-        [JsonProperty("CodeCnt")]
+        [Newtonsoft.Json.JsonProperty("CodeCnt")]
         public ulong? CodeCnt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

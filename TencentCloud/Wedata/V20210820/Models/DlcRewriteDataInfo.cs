@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcRewriteDataInfo : AbstractModel
+    public class DlcRewriteDataInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用数据重排布治理项：enable（启动）、disable（不启用，默认）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RewriteDataEnable")]
+        [Newtonsoft.Json.JsonProperty("RewriteDataEnable")]
         public string RewriteDataEnable{ get; set; }
 
         /// <summary>
         /// 用于运行数据重排布治理项的引擎名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// 重排布任务执行的文件个数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinInputFiles")]
+        [Newtonsoft.Json.JsonProperty("MinInputFiles")]
         public ulong? MinInputFiles{ get; set; }
 
         /// <summary>
         /// 数据重排布写后的数据文件大小，单位为字节
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetFileSizeBytes")]
+        [Newtonsoft.Json.JsonProperty("TargetFileSizeBytes")]
         public ulong? TargetFileSizeBytes{ get; set; }
 
         /// <summary>
         /// 数据重排布治理运行周期，单位为分钟
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntervalMin")]
+        [Newtonsoft.Json.JsonProperty("IntervalMin")]
         public ulong? IntervalMin{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoefficientTierCondition : AbstractModel
+    public class CoefficientTierCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>仅 chat；单位 K Token（1K=1000 Token）；非负整数，最大 2147483647；非空数组首条必须为 0，数组内严格递增、无重复；输入总 Token 严格超过阈值×1000，取满足条件的最大阈值，整单选价</p>
         /// </summary>
-        [JsonProperty("InputTokensAbove")]
+        [Newtonsoft.Json.JsonProperty("InputTokensAbove")]
         public ulong? InputTokensAbove{ get; set; }
 
         /// <summary>
         /// <p>video 仅 480p／720p／768p／1024p／1080p／2k／4k，统一小写；只校验全局枚举，不校验模型支持子集；列表内不重复</p>
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
         /// <summary>
         /// <p>是否有视频输入</p>
         /// </summary>
-        [JsonProperty("HasInputVideo")]
+        [Newtonsoft.Json.JsonProperty("HasInputVideo")]
         public bool? HasInputVideo{ get; set; }
 
 

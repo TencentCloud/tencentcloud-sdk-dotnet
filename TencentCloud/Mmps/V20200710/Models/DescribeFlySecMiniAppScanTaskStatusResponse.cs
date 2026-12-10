@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mmps.V20200710.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlySecMiniAppScanTaskStatusResponse : AbstractModel
+    public class DescribeFlySecMiniAppScanTaskStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回值, 0:成功, 其他值请查看“返回值”定义
         /// </summary>
-        [JsonProperty("Ret")]
+        [Newtonsoft.Json.JsonProperty("Ret")]
         public long? Ret{ get; set; }
 
         /// <summary>
         /// 诊断状态, 0:排队中, 1:成功, 2:失败, 3:进行中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 诊断失败错误码
         /// </summary>
-        [JsonProperty("Errno")]
+        [Newtonsoft.Json.JsonProperty("Errno")]
         public long? Errno{ get; set; }
 
         /// <summary>
         /// 小程序名称
         /// </summary>
-        [JsonProperty("MiniAppName")]
+        [Newtonsoft.Json.JsonProperty("MiniAppName")]
         public string MiniAppName{ get; set; }
 
         /// <summary>
         /// 小程序版本
         /// </summary>
-        [JsonProperty("MiniAppVersion")]
+        [Newtonsoft.Json.JsonProperty("MiniAppVersion")]
         public string MiniAppVersion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

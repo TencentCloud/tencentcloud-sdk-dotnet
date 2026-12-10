@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCasInput : AbstractModel
+    public class CreateCasInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>敏捷上云名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>需要接入敏捷上云的IDC的地址</p>
         /// </summary>
-        [JsonProperty("IdcAddress")]
+        [Newtonsoft.Json.JsonProperty("IdcAddress")]
         public string IdcAddress{ get; set; }
 
         /// <summary>
         /// <p>需要接入敏捷上云的IDC的互联网服务提供商类型</p>
         /// </summary>
-        [JsonProperty("IdcType")]
+        [Newtonsoft.Json.JsonProperty("IdcType")]
         public string IdcType{ get; set; }
 
         /// <summary>
         /// <p>敏捷上云的带宽，单位为MB</p>
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// <p>联系电话</p>
         /// </summary>
-        [JsonProperty("Telephone")]
+        [Newtonsoft.Json.JsonProperty("Telephone")]
         public string Telephone{ get; set; }
 
         /// <summary>
         /// <p>备注信息</p>
         /// </summary>
-        [JsonProperty("Remarks")]
+        [Newtonsoft.Json.JsonProperty("Remarks")]
         public string Remarks{ get; set; }
 
         /// <summary>
         /// <p>接入地域</p>
         /// </summary>
-        [JsonProperty("ArRegion")]
+        [Newtonsoft.Json.JsonProperty("ArRegion")]
         public string ArRegion{ get; set; }
 
         /// <summary>
         /// <p>IDC侧类型，默认为OTHER。枚举值：CLOUD-云，ISP-运营商，OTHER-第三方</p>
         /// </summary>
-        [JsonProperty("IdcPointType")]
+        [Newtonsoft.Json.JsonProperty("IdcPointType")]
         public string IdcPointType{ get; set; }
 
         /// <summary>
         /// <p>运营商链路是否有保护</p>
         /// </summary>
-        [JsonProperty("BIapLinkProtected")]
+        [Newtonsoft.Json.JsonProperty("BIapLinkProtected")]
         public bool? BIapLinkProtected{ get; set; }
 
         /// <summary>
         /// <p>服务类型，SHARE-共享型，EXCLUSIVE-独占型</p>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>接入点ID</p>
         /// </summary>
-        [JsonProperty("AccessPointId")]
+        [Newtonsoft.Json.JsonProperty("AccessPointId")]
         public string AccessPointId{ get; set; }
 
 

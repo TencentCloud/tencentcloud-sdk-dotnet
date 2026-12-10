@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBudgetRequest : AbstractModel
+    public class CreateBudgetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预算名称
         /// </summary>
-        [JsonProperty("BudgetName")]
+        [Newtonsoft.Json.JsonProperty("BudgetName")]
         public string BudgetName{ get; set; }
 
         /// <summary>
         /// DAY 天，MONTH 月度，QUARTER 季度 ，YEAR 年度
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// 有效期起始时间 2025-01-01(周期: 天) / 2025-01（周期: 月）
         /// </summary>
-        [JsonProperty("PeriodBegin")]
+        [Newtonsoft.Json.JsonProperty("PeriodBegin")]
         public string PeriodBegin{ get; set; }
 
         /// <summary>
         /// 有效期结束时间  2025-12-01(周期：天)  / 2025-12（周期：月）
         /// </summary>
-        [JsonProperty("PeriodEnd")]
+        [Newtonsoft.Json.JsonProperty("PeriodEnd")]
         public string PeriodEnd{ get; set; }
 
         /// <summary>
         /// FIX 固定预算，CYCLE 计划预算
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
@@ -59,43 +57,43 @@ namespace TencentCloud.Billing.V20180709.Models
         /// 预算计划类型为FIX(固定预算)时传定值；
         /// 预算计划类型为CYCLE(计划预算)时传[{"dateDesc":"2025-07","quota":"1000"},{"dateDesc":"2025-08","quota":"2000"}]；
         /// </summary>
-        [JsonProperty("BudgetQuota")]
+        [Newtonsoft.Json.JsonProperty("BudgetQuota")]
         public string BudgetQuota{ get; set; }
 
         /// <summary>
         /// BILL  系统账单，CONSUMPTION  消耗账单
         /// </summary>
-        [JsonProperty("BillType")]
+        [Newtonsoft.Json.JsonProperty("BillType")]
         public string BillType{ get; set; }
 
         /// <summary>
         /// COST 原价，REAL_COST 实际费用，CASH 现金，INCENTIVE 赠送金，VOUCHER 代金券，TRANSFER 分成金，TAX 税，AMOUNT_BEFORE_TAX 现金支付(税前)
         /// </summary>
-        [JsonProperty("FeeType")]
+        [Newtonsoft.Json.JsonProperty("FeeType")]
         public string FeeType{ get; set; }
 
         /// <summary>
         /// 阈值提醒
         /// </summary>
-        [JsonProperty("WarnJson")]
+        [Newtonsoft.Json.JsonProperty("WarnJson")]
         public BudgetWarn[] WarnJson{ get; set; }
 
         /// <summary>
         /// 预算备注
         /// </summary>
-        [JsonProperty("BudgetNote")]
+        [Newtonsoft.Json.JsonProperty("BudgetNote")]
         public string BudgetNote{ get; set; }
 
         /// <summary>
         /// 预算维度范围条件
         /// </summary>
-        [JsonProperty("DimensionsRange")]
+        [Newtonsoft.Json.JsonProperty("DimensionsRange")]
         public BudgetConditionsForm DimensionsRange{ get; set; }
 
         /// <summary>
         /// 波动提醒
         /// </summary>
-        [JsonProperty("WaveThresholdJson")]
+        [Newtonsoft.Json.JsonProperty("WaveThresholdJson")]
         public WaveThresholdForm[] WaveThresholdJson{ get; set; }
 
 

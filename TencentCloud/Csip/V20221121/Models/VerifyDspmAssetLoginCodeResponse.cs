@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VerifyDspmAssetLoginCodeResponse : AbstractModel
+    public class VerifyDspmAssetLoginCodeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 账号
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
         /// 密码信息
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 有效期开始时间
         /// </summary>
-        [JsonProperty("ValidateStart")]
+        [Newtonsoft.Json.JsonProperty("ValidateStart")]
         public string ValidateStart{ get; set; }
 
         /// <summary>
         /// 有效期结束时间
         /// </summary>
-        [JsonProperty("ValidateEnd")]
+        [Newtonsoft.Json.JsonProperty("ValidateEnd")]
         public string ValidateEnd{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

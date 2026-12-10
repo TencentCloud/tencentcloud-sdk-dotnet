@@ -17,36 +17,40 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSecretRequest : AbstractModel
+    public class DeleteSecretRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定需要删除的凭据名称。</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>指定计划删除日期，单位（天），0（默认）表示立即删除， 1-30 表示预留的天数，超出该日期之后彻底删除。<br>当凭据类型为SSH密钥对凭据时，此字段只能取值只能为0。</p>
         /// </summary>
-        [JsonProperty("RecoveryWindowInDays")]
+        [Newtonsoft.Json.JsonProperty("RecoveryWindowInDays")]
         public ulong? RecoveryWindowInDays{ get; set; }
 
         /// <summary>
         /// <p>当凭据类型为SSH密钥对凭据时，此字段有效，取值：<br>True -- 表示不仅仅清理此凭据中存储的SSH密钥信息，还会将SSH密钥对从CVM侧进行清理。注意，如果SSH密钥此时绑定了CVM实例，那么会清理失败。<br>False --  表示仅仅清理此凭据中存储的SSH密钥信息，不在CVM进侧进行清理。</p>
         /// </summary>
-        [JsonProperty("CleanSSHKey")]
+        [Newtonsoft.Json.JsonProperty("CleanSSHKey")]
         public bool? CleanSSHKey{ get; set; }
 
         /// <summary>
-        /// <p>删除模式</p><p>枚举值：</p><ul><li>0： 仅删除凭据</li><li>1： 删除凭据和账号</li></ul>
+        /// <p>删除模式</p><p>枚举值：</p><ul><li>0： 仅删除凭据</li><li>1： 删除凭据和账号</li></ul><p>默认值为 0。值为 1 仅支持部分云产品凭据（SecretType 为 1 或 4）；PostgreSQL 和 MongoDB 不支持。对拟删除且非受保护的云账号，若被其他凭据引用会拒绝删除。</p>
         /// </summary>
-        [JsonProperty("DeleteMode")]
+        [Newtonsoft.Json.JsonProperty("DeleteMode")]
         public ulong? DeleteMode{ get; set; }
+
+        /// <summary>
+        /// <p>凭据所属腾讯云主账号 UIN。指定其他账号时，删除该账号下的凭据。</p><p>参数格式：规范的十进制主账号 UIN 字符串。</p><p>不传或传入当前账号 UIN 时，操作当前账号的凭据；指定其他账号时，需满足集团账号关系、管理角色及权限校验。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
+        public string OwnerUin{ get; set; }
 
 
         /// <summary>
@@ -58,6 +62,7 @@ namespace TencentCloud.Ssm.V20190923.Models
             this.SetParamSimple(map, prefix + "RecoveryWindowInDays", this.RecoveryWindowInDays);
             this.SetParamSimple(map, prefix + "CleanSSHKey", this.CleanSSHKey);
             this.SetParamSimple(map, prefix + "DeleteMode", this.DeleteMode);
+            this.SetParamSimple(map, prefix + "OwnerUin", this.OwnerUin);
         }
     }
 }

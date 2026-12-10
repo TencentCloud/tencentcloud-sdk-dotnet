@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateBatchInitOrganizationUrlResponse : AbstractModel
+    public class CreateBatchInitOrganizationUrlResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>小程序路径，有效时间为7天</p>
         /// </summary>
-        [JsonProperty("MiniAppPath")]
+        [Newtonsoft.Json.JsonProperty("MiniAppPath")]
         public string MiniAppPath{ get; set; }
 
         /// <summary>
         /// <p>操作长链，有效时间为7天</p>
         /// </summary>
-        [JsonProperty("OperateLongUrl")]
+        [Newtonsoft.Json.JsonProperty("OperateLongUrl")]
         public string OperateLongUrl{ get; set; }
 
         /// <summary>
         /// <p>操作短链，有效时间为7天</p>
         /// </summary>
-        [JsonProperty("OperateShortUrl")]
+        [Newtonsoft.Json.JsonProperty("OperateShortUrl")]
         public string OperateShortUrl{ get; set; }
 
         /// <summary>
         /// <p>操作二维码，有效时间为7天</p>
         /// </summary>
-        [JsonProperty("QRCodeUrl")]
+        [Newtonsoft.Json.JsonProperty("QRCodeUrl")]
         public string QRCodeUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

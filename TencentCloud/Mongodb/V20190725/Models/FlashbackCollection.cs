@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlashbackCollection : AbstractModel
+    public class FlashbackCollection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定按 Key 闪回源数据库集合名。
         /// </summary>
-        [JsonProperty("CollectionName")]
+        [Newtonsoft.Json.JsonProperty("CollectionName")]
         public string CollectionName{ get; set; }
 
         /// <summary>
         /// 指定按 Key 闪回目标数据库集合名。
         /// </summary>
-        [JsonProperty("TargetResultCollectionName")]
+        [Newtonsoft.Json.JsonProperty("TargetResultCollectionName")]
         public string TargetResultCollectionName{ get; set; }
 
         /// <summary>
         /// 指定用于过滤按 Key 闪回的 Key（键）。
         /// </summary>
-        [JsonProperty("FilterKey")]
+        [Newtonsoft.Json.JsonProperty("FilterKey")]
         public string FilterKey{ get; set; }
 
         /// <summary>
         /// 指定用于按 Key 闪回的键值对。数组元素最大限制为 50000。
         /// </summary>
-        [JsonProperty("KeyValues")]
+        [Newtonsoft.Json.JsonProperty("KeyValues")]
         public FBKeyValue[] KeyValues{ get; set; }
 
 

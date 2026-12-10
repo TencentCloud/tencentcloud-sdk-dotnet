@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DSPAMetaType : AbstractModel
+    public class DSPAMetaType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 元数据类型
         /// </summary>
-        [JsonProperty("MetaType")]
+        [Newtonsoft.Json.JsonProperty("MetaType")]
         public string MetaType{ get; set; }
 
         /// <summary>
         /// 支持的此元数据类型的地域列表
         /// </summary>
-        [JsonProperty("Regions")]
+        [Newtonsoft.Json.JsonProperty("Regions")]
         public string[] Regions{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Dsgc.V20190723.Models
         /// automatic -- 一键授权，由DSPA自动生成账户名密码并自动在实例中给账户名赋予最高只读权限；
         /// 如果此列表为空，表明此类资源不支持以上的授权机制，无法通过后台进行授权。
         /// </summary>
-        [JsonProperty("SupportedAuthTypes")]
+        [Newtonsoft.Json.JsonProperty("SupportedAuthTypes")]
         public string[] SupportedAuthTypes{ get; set; }
 
 

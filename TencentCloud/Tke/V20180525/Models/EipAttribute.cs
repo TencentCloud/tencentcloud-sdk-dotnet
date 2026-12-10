@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EipAttribute : AbstractModel
+    public class EipAttribute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器实例删除后，EIP是否释放。
         /// Never表示不释放，其他任意值（包括空字符串）表示释放。
         /// </summary>
-        [JsonProperty("DeletePolicy")]
+        [Newtonsoft.Json.JsonProperty("DeletePolicy")]
         public string DeletePolicy{ get; set; }
 
         /// <summary>
@@ -40,14 +38,14 @@ namespace TencentCloud.Tke.V20180525.Models
         /// 注意：仅部分地域支持静态单线IP。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternetServiceProvider")]
+        [Newtonsoft.Json.JsonProperty("InternetServiceProvider")]
         public string InternetServiceProvider{ get; set; }
 
         /// <summary>
         /// EIP出带宽上限，单位：Mbps。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
 

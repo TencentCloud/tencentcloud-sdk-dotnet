@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIGWCustomGuardrailBindableResourcesResult : AbstractModel
+    public class DescribeAIGWCustomGuardrailBindableResourcesResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>符合条件的资源总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>可绑定资源列表</p>
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public CustomGuardrailBindableResource[] DataList{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeKTVRobotsRequest : AbstractModel
+    public class DescribeKTVRobotsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器人Id列表。
         /// </summary>
-        [JsonProperty("RobotIds")]
+        [Newtonsoft.Json.JsonProperty("RobotIds")]
         public string[] RobotIds{ get; set; }
 
         /// <summary>
@@ -36,26 +34,26 @@ namespace TencentCloud.Ame.V20190916.Models
         /// <li>Pause：暂停</li>
         /// <li>Destroy：销毁</li>
         /// </summary>
-        [JsonProperty("Statuses")]
+        [Newtonsoft.Json.JsonProperty("Statuses")]
         public string[] Statuses{ get; set; }
 
         /// <summary>
         /// 匹配创建时间在此时间段内的机器人。
         /// <li>包含所指定的头尾时间点。</li>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public TimeRange CreateTime{ get; set; }
 
         /// <summary>
         /// 分页返回的起始偏移量，默认值：0。将返回第 Offset 到第 Offset+Limit-1 条。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页返回的起始偏移量，默认值：10。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

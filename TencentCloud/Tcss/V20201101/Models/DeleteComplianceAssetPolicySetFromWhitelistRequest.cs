@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteComplianceAssetPolicySetFromWhitelistRequest : AbstractModel
+    public class DeleteComplianceAssetPolicySetFromWhitelistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产ID
         /// </summary>
-        [JsonProperty("AssetItemId")]
+        [Newtonsoft.Json.JsonProperty("AssetItemId")]
         public ulong? AssetItemId{ get; set; }
 
         /// <summary>
         /// 需要忽略指定资产内的检查项ID列表
         /// </summary>
-        [JsonProperty("CustomerPolicyItemIdSet")]
+        [Newtonsoft.Json.JsonProperty("CustomerPolicyItemIdSet")]
         public ulong?[] CustomerPolicyItemIdSet{ get; set; }
 
         /// <summary>
         /// 扫描资产类型 <li>ASSET_CONTAINER Docker容器</li> <li>ASSET_IMAGE Docker镜像</li> <li>ASSET_HOST Docker主机</li> <li>ASSET_K8S Kubernetes</li> <li>ASSET_CONTAINERD Containerd主机</li> <li>ASSET_CONTAINERD_CONTAINER Containerd容器</li>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
 

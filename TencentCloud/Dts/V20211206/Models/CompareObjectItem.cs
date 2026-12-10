@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareObjectItem : AbstractModel
+    public class CompareObjectItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据库名</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>数据库选择模式: all 为当前对象下的所有对象,partial 为部分对象</p>
         /// </summary>
-        [JsonProperty("DbMode")]
+        [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
         /// <p>schema名称</p>
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>表选择模式: all 为当前对象下的所有表对象,partial 为部分表对象</p>
         /// </summary>
-        [JsonProperty("TableMode")]
+        [Newtonsoft.Json.JsonProperty("TableMode")]
         public string TableMode{ get; set; }
 
         /// <summary>
         /// <p>用于一致性校验的表配置，当 TableMode 为 partial 时，需要填写</p>
         /// </summary>
-        [JsonProperty("Tables")]
+        [Newtonsoft.Json.JsonProperty("Tables")]
         public CompareTableItem[] Tables{ get; set; }
 
         /// <summary>
         /// <p>视图选择模式: all 为当前对象下的所有视图对象,partial 为部分视图对象(一致性校验不校验视图，当前参数未启作用)</p>
         /// </summary>
-        [JsonProperty("ViewMode")]
+        [Newtonsoft.Json.JsonProperty("ViewMode")]
         public string ViewMode{ get; set; }
 
         /// <summary>
         /// <p>用于一致性校验的视图配置，当 ViewMode 为 partial 时， 需要填写(一致性校验不校验视图，当前参数未启作用)</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Views")]
+        [Newtonsoft.Json.JsonProperty("Views")]
         public CompareViewItem[] Views{ get; set; }
 
 

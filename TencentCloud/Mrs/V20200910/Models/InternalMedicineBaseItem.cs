@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InternalMedicineBaseItem : AbstractModel
+    public class InternalMedicineBaseItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 体检报告-内科-腹部
         /// </summary>
-        [JsonProperty("Abdomen")]
+        [Newtonsoft.Json.JsonProperty("Abdomen")]
         public InternalMedicineAbdomen Abdomen{ get; set; }
 
         /// <summary>
         /// 体检报告-内科-心脏
         /// </summary>
-        [JsonProperty("Heart")]
+        [Newtonsoft.Json.JsonProperty("Heart")]
         public InternalMedicineHeart Heart{ get; set; }
 
         /// <summary>
         /// 体检报告-内科-血管
         /// </summary>
-        [JsonProperty("Vessel")]
+        [Newtonsoft.Json.JsonProperty("Vessel")]
         public InternalMedicineVessel Vessel{ get; set; }
 
         /// <summary>
         /// 体检报告-内科-呼吸系统
         /// </summary>
-        [JsonProperty("RespiratorySystem")]
+        [Newtonsoft.Json.JsonProperty("RespiratorySystem")]
         public InternalMedicineRespiratorySystem RespiratorySystem{ get; set; }
 
         /// <summary>
         /// 体检报告-内科-内科其他
         /// </summary>
-        [JsonProperty("Others")]
+        [Newtonsoft.Json.JsonProperty("Others")]
         public KeyValueItem[] Others{ get; set; }
 
         /// <summary>
         /// 体检报告-内科-小结
         /// </summary>
-        [JsonProperty("BriefSummary")]
+        [Newtonsoft.Json.JsonProperty("BriefSummary")]
         public InternalMedicineBriefSummary BriefSummary{ get; set; }
 
 

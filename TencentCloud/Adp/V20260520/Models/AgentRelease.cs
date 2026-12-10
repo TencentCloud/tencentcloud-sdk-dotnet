@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentRelease : AbstractModel
+    public class AgentRelease : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// <p>更新时间, unix 秒时间戳 (s)</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>动作描述</p>
         /// </summary>
-        [JsonProperty("ActionDescription")]
+        [Newtonsoft.Json.JsonProperty("ActionDescription")]
         public string ActionDescription{ get; set; }
 
         /// <summary>
         /// <p>变更为 测试</p>
         /// </summary>
-        [JsonProperty("ReleaseMessage")]
+        [Newtonsoft.Json.JsonProperty("ReleaseMessage")]
         public string ReleaseMessage{ get; set; }
 
 

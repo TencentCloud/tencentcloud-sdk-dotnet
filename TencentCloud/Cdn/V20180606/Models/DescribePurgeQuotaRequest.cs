@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePurgeQuotaRequest : AbstractModel
+    public class DescribePurgeQuotaRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserWorkloadGroup : AbstractModel
+    public class UserWorkloadGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// test
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// normal
         /// </summary>
-        [JsonProperty("WorkloadGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadGroupName")]
         public string WorkloadGroupName{ get; set; }
 
 

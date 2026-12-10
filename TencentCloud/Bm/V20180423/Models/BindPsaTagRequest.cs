@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindPsaTagRequest : AbstractModel
+    public class BindPsaTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预授权规则ID
         /// </summary>
-        [JsonProperty("PsaId")]
+        [Newtonsoft.Json.JsonProperty("PsaId")]
         public string PsaId{ get; set; }
 
         /// <summary>
         /// 需要绑定的标签key
         /// </summary>
-        [JsonProperty("TagKey")]
+        [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
         /// 需要绑定的标签value
         /// </summary>
-        [JsonProperty("TagValue")]
+        [Newtonsoft.Json.JsonProperty("TagValue")]
         public string TagValue{ get; set; }
 
 

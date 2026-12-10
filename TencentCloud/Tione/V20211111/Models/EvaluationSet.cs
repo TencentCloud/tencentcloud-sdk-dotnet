@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationSet : AbstractModel
+    public class EvaluationSet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 评测集ID
         /// </summary>
-        [JsonProperty("EvaluationSetId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSetId")]
         public string EvaluationSetId{ get; set; }
 
         /// <summary>
         /// 评测模式
         /// </summary>
-        [JsonProperty("Mode")]
+        [Newtonsoft.Json.JsonProperty("Mode")]
         public string Mode{ get; set; }
 
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 评测集
         /// </summary>
-        [JsonProperty("Dataset")]
+        [Newtonsoft.Json.JsonProperty("Dataset")]
         public SimpleCFSConfig Dataset{ get; set; }
 
         /// <summary>
         /// 创建者
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public UserBriefInfo Creator{ get; set; }
 
         /// <summary>
         /// 负责人
         /// </summary>
-        [JsonProperty("AdministratorList")]
+        [Newtonsoft.Json.JsonProperty("AdministratorList")]
         public UserBriefInfo[] AdministratorList{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 评测集标签
         /// </summary>
-        [JsonProperty("KeywordList")]
+        [Newtonsoft.Json.JsonProperty("KeywordList")]
         public string[] KeywordList{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 来源
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 资源说明，示例：推荐 CPU 4核、内存 8G
         /// </summary>
-        [JsonProperty("ResourceRemark")]
+        [Newtonsoft.Json.JsonProperty("ResourceRemark")]
         public string ResourceRemark{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 用于记录性能评测的评测项中用户关注的指标
         /// </summary>
-        [JsonProperty("PerformanceEvaluationMetricNameList")]
+        [Newtonsoft.Json.JsonProperty("PerformanceEvaluationMetricNameList")]
         public MetricIntro[] PerformanceEvaluationMetricNameList{ get; set; }
 
         /// <summary>
         /// 数据集就绪状态；CLS 日志数据回放评测项创建后，日志数据在后台异步拉取，本字段反映拉取进度 "PULLING": 数据集拉取中（尚未就绪） "READY":   数据集已就绪 "FAILED":  数据集拉取失败
         /// </summary>
-        [JsonProperty("DatasetStatus")]
+        [Newtonsoft.Json.JsonProperty("DatasetStatus")]
         public string DatasetStatus{ get; set; }
 
         /// <summary>
         /// DatasetStatus 为 `FAILED` 时的失败原因
         /// </summary>
-        [JsonProperty("DatasetFailureReason")]
+        [Newtonsoft.Json.JsonProperty("DatasetFailureReason")]
         public string DatasetFailureReason{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Duty : AbstractModel
+    public class Duty : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 值班Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DutyScheduleId")]
+        [Newtonsoft.Json.JsonProperty("DutyScheduleId")]
         public long? DutyScheduleId{ get; set; }
 
         /// <summary>
         /// 值班开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 值班结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 值班人员
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DutyPersons")]
+        [Newtonsoft.Json.JsonProperty("DutyPersons")]
         public DutyPerson[] DutyPersons{ get; set; }
 
 

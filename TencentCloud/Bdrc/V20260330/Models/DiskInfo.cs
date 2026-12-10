@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiskInfo : AbstractModel
+    public class DiskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云硬盘ID
         /// </summary>
-        [JsonProperty("DiskId")]
+        [Newtonsoft.Json.JsonProperty("DiskId")]
         public string DiskId{ get; set; }
 
         /// <summary>
         /// 云盘的镜像格式。QCOW2:  qcow2格式，这种格式的云盘不能用于容灾；RAW：raw格式，可以用于容灾。
         /// </summary>
-        [JsonProperty("ImageFormat")]
+        [Newtonsoft.Json.JsonProperty("ImageFormat")]
         public string ImageFormat{ get; set; }
 
 

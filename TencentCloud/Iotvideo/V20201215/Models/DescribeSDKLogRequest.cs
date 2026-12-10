@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20201215.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSDKLogRequest : AbstractModel
+    public class DescribeSDKLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志开始时间
         /// </summary>
-        [JsonProperty("MinTime")]
+        [Newtonsoft.Json.JsonProperty("MinTime")]
         public ulong? MinTime{ get; set; }
 
         /// <summary>
         /// 日志结束时间
         /// </summary>
-        [JsonProperty("MaxTime")]
+        [Newtonsoft.Json.JsonProperty("MaxTime")]
         public ulong? MaxTime{ get; set; }
 
         /// <summary>
@@ -43,19 +41,19 @@ namespace TencentCloud.Iotvideo.V20201215.Models
         /// 其中可以索引的key包括：productid、devicename、loglevel
         /// 一个典型的查询示例：productid:7JK1G72JNE devicename:name publish loglevel:WARN一个典型的查询示例：productid:ABCDE12345 devicename:test scene:SHADOW publish
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string Keywords{ get; set; }
 
         /// <summary>
         /// 日志检索上下文
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 查询条数
         /// </summary>
-        [JsonProperty("MaxNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNum")]
         public ulong? MaxNum{ get; set; }
 
 

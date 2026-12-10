@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbdc.V20201029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityGroup : AbstractModel
+    public class SecurityGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>安全组ID</p>
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// <p>所属项目 ID</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>安全组创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>安全组入方向规则列表</p>
         /// </summary>
-        [JsonProperty("Inbound")]
+        [Newtonsoft.Json.JsonProperty("Inbound")]
         public PolicyRule[] Inbound{ get; set; }
 
         /// <summary>
         /// <p>安全组出方向规则列表</p>
         /// </summary>
-        [JsonProperty("Outbound")]
+        [Newtonsoft.Json.JsonProperty("Outbound")]
         public PolicyRule[] Outbound{ get; set; }
 
         /// <summary>
         /// <p>安全组名称</p>
         /// </summary>
-        [JsonProperty("SecurityGroupName")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupName")]
         public string SecurityGroupName{ get; set; }
 
         /// <summary>
         /// <p>安全组备注说明</p>
         /// </summary>
-        [JsonProperty("SecurityGroupRemark")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupRemark")]
         public string SecurityGroupRemark{ get; set; }
 
 

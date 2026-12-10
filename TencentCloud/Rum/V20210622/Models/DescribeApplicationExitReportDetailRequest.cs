@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApplicationExitReportDetailRequest : AbstractModel
+    public class DescribeApplicationExitReportDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品Id</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>提供给前端使用，当填写本字段时，会覆盖 formlist 的值</p>
         /// </summary>
-        [JsonProperty("ParamToken")]
+        [Newtonsoft.Json.JsonProperty("ParamToken")]
         public string ParamToken{ get; set; }
 
         /// <summary>
         /// <p>问题Id</p>
         /// </summary>
-        [JsonProperty("ClientIdentify")]
+        [Newtonsoft.Json.JsonProperty("ClientIdentify")]
         public string ClientIdentify{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartEventTime")]
+        [Newtonsoft.Json.JsonProperty("StartEventTime")]
         public long? StartEventTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndEventTime")]
+        [Newtonsoft.Json.JsonProperty("EndEventTime")]
         public long? EndEventTime{ get; set; }
 
         /// <summary>
         /// <p>拓展数据</p>
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
         /// <summary>
         /// <p>请求头</p>
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public string RequestHeader{ get; set; }
 
 

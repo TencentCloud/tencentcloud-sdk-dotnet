@@ -17,78 +17,76 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeployRecord : AbstractModel
+    public class DeployRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署Id
         /// </summary>
-        [JsonProperty("DeployId")]
+        [Newtonsoft.Json.JsonProperty("DeployId")]
         public string DeployId{ get; set; }
 
         /// <summary>
         /// 部署开始时间
         /// </summary>
-        [JsonProperty("DeployTime")]
+        [Newtonsoft.Json.JsonProperty("DeployTime")]
         public string DeployTime{ get; set; }
 
         /// <summary>
         /// 状态：running/deploying/deploy_failed
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 部署运行Id 用户查询部署日志
         /// </summary>
-        [JsonProperty("RunId")]
+        [Newtonsoft.Json.JsonProperty("RunId")]
         public string RunId{ get; set; }
 
         /// <summary>
         /// 构建Id
         /// </summary>
-        [JsonProperty("BuildId")]
+        [Newtonsoft.Json.JsonProperty("BuildId")]
         public long? BuildId{ get; set; }
 
         /// <summary>
         /// 流量比例
         /// </summary>
-        [JsonProperty("FlowRatio")]
+        [Newtonsoft.Json.JsonProperty("FlowRatio")]
         public long? FlowRatio{ get; set; }
 
         /// <summary>
         /// 镜像url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 缩容状态 缩容为 zero 否则为空
         /// </summary>
-        [JsonProperty("ScaleStatus")]
+        [Newtonsoft.Json.JsonProperty("ScaleStatus")]
         public string ScaleStatus{ get; set; }
 
         /// <summary>
         /// 是否分配流量
         /// </summary>
-        [JsonProperty("HasTraffic")]
+        [Newtonsoft.Json.JsonProperty("HasTraffic")]
         public bool? HasTraffic{ get; set; }
 
         /// <summary>
         /// 流量分配方式, FLOW: 百分比分配; URL_PARAMS: 匹配 query 参数; HEADERS: 匹配请求 Header
         /// </summary>
-        [JsonProperty("TrafficType")]
+        [Newtonsoft.Json.JsonProperty("TrafficType")]
         public string TrafficType{ get; set; }
 
         /// <summary>
         /// 当前版本是否在发布中
         /// </summary>
-        [JsonProperty("IsReleasing")]
+        [Newtonsoft.Json.JsonProperty("IsReleasing")]
         public bool? IsReleasing{ get; set; }
 
 

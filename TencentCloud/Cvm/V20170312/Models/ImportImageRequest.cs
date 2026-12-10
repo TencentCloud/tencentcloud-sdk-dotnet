@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportImageRequest : AbstractModel
+    public class ImportImageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导入镜像的操作系统架构。
         /// 取值范围包括：`x86_64` 、`i386`、`arm_64`
         /// </summary>
-        [JsonProperty("Architecture")]
+        [Newtonsoft.Json.JsonProperty("Architecture")]
         public string Architecture{ get; set; }
 
         /// <summary>
         /// 导入镜像的操作系统类型 。
         /// 可通过 [DescribeImportImageOs](https://cloud.tencent.com/document/api/213/15718) 接口返回值中的`ImportImageOsListSupported`获取。
         /// </summary>
-        [JsonProperty("OsType")]
+        [Newtonsoft.Json.JsonProperty("OsType")]
         public string OsType{ get; set; }
 
         /// <summary>
         /// 导入镜像的操作系统版本。
         /// 可通过 [DescribeImportImageOs](https://cloud.tencent.com/document/api/213/15718) 接口返回值中的`ImportImageOsVersionSet`获取。
         /// </summary>
-        [JsonProperty("OsVersion")]
+        [Newtonsoft.Json.JsonProperty("OsVersion")]
         public string OsVersion{ get; set; }
 
         /// <summary>
         /// 导入镜像存放的cos地址
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 镜像名称。
         /// 最多支持 60 个字符。
         /// </summary>
-        [JsonProperty("ImageName")]
+        [Newtonsoft.Json.JsonProperty("ImageName")]
         public string ImageName{ get; set; }
 
         /// <summary>
         /// 镜像描述。
         /// 最多支持 256 个字符。
         /// </summary>
-        [JsonProperty("ImageDescription")]
+        [Newtonsoft.Json.JsonProperty("ImageDescription")]
         public string ImageDescription{ get; set; }
 
         /// <summary>
         /// 只检查参数，不执行任务。
         /// 默认值：false
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
         /// 是否强制导入，参考[强制导入镜像](https://cloud.tencent.com/document/product/213/12849)
         /// 默认值：false
         /// </summary>
-        [JsonProperty("Force")]
+        [Newtonsoft.Json.JsonProperty("Force")]
         public bool? Force{ get; set; }
 
         /// <summary>
         /// 标签描述列表。通过指定该参数可以同时绑定标签到自定义镜像。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// TencentCloud: 腾讯云官方许可
         /// BYOL: 自带许可（Bring Your Own License）
         /// </summary>
-        [JsonProperty("LicenseType")]
+        [Newtonsoft.Json.JsonProperty("LicenseType")]
         public string LicenseType{ get; set; }
 
         /// <summary>
@@ -100,19 +98,19 @@ namespace TencentCloud.Cvm.V20170312.Models
         /// 取值范围：`Legacy BIOS`、`UEFI`
         /// 默认值：Legacy BIOS
         /// </summary>
-        [JsonProperty("BootMode")]
+        [Newtonsoft.Json.JsonProperty("BootMode")]
         public string BootMode{ get; set; }
 
         /// <summary>
         ///  镜像族
         /// </summary>
-        [JsonProperty("ImageFamily")]
+        [Newtonsoft.Json.JsonProperty("ImageFamily")]
         public string ImageFamily{ get; set; }
 
         /// <summary>
         /// 导入的数据盘列表
         /// </summary>
-        [JsonProperty("ImportImageDataDiskList")]
+        [Newtonsoft.Json.JsonProperty("ImportImageDataDiskList")]
         public ImportImageDataDisk[] ImportImageDataDiskList{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SmartEraseWatermarkConfig : AbstractModel
+    public class SmartEraseWatermarkConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,7 +32,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - auto 自动擦除
         /// - custom 指定区域擦除
         /// </summary>
-        [JsonProperty("WatermarkEraseMethod")]
+        [Newtonsoft.Json.JsonProperty("WatermarkEraseMethod")]
         public string WatermarkEraseMethod{ get; set; }
 
         /// <summary>
@@ -44,7 +42,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// - basic 基础版
         /// - advanced 高级版
         /// </summary>
-        [JsonProperty("WatermarkModel")]
+        [Newtonsoft.Json.JsonProperty("WatermarkModel")]
         public string WatermarkModel{ get; set; }
 
         /// <summary>
@@ -52,7 +50,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 对选定区域，利用AI模型自动检测其中存在的擦除目标并擦除。
         /// 注意，当擦除方式为custom时，此参数将不会生效。修改模板时，清除区域请传入[]，不传时将保持模板区域信息不变。
         /// </summary>
-        [JsonProperty("AutoAreas")]
+        [Newtonsoft.Json.JsonProperty("AutoAreas")]
         public EraseArea[] AutoAreas{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// 对选定区域，在选定时间段内不进行检测识别直接进行擦除。
         /// 注意：修改模板时，清除区域请传入[]，不传时将保持模板区域信息不变。
         /// </summary>
-        [JsonProperty("CustomAreas")]
+        [Newtonsoft.Json.JsonProperty("CustomAreas")]
         public EraseTimeArea[] CustomAreas{ get; set; }
 
 

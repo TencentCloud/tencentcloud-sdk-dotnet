@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubTaskFeedback : AbstractModel
+    public class SubTaskFeedback : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 信息提取子任务ID
         /// </summary>
-        [JsonProperty("SubTaskId")]
+        [Newtonsoft.Json.JsonProperty("SubTaskId")]
         public string SubTaskId{ get; set; }
 
         /// <summary>
         /// 提取结果反馈信息
         /// </summary>
-        [JsonProperty("FeedbackList")]
+        [Newtonsoft.Json.JsonProperty("FeedbackList")]
         public FeedbackList[] FeedbackList{ get; set; }
 
 

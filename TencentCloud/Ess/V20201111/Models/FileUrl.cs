@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FileUrl : AbstractModel
+    public class FileUrl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下载文件的URL，有效期为输入的UrlTtl，默认5分钟
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 下载文件的附加信息。如果是pdf文件，会返回pdf文件每页的有效高宽
         /// </summary>
-        [JsonProperty("Option")]
+        [Newtonsoft.Json.JsonProperty("Option")]
         public string Option{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLineageInfoRequest : AbstractModel
+    public class DescribeLineageInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实体原始唯一ID
         /// </summary>
-        [JsonProperty("ResourceOriId")]
+        [Newtonsoft.Json.JsonProperty("ResourceOriId")]
         public string ResourceOriId{ get; set; }
 
         /// <summary>
         /// 实体类型
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 血缘唯一ID
         /// </summary>
-        [JsonProperty("QualifiedId")]
+        [Newtonsoft.Json.JsonProperty("QualifiedId")]
         public string QualifiedId{ get; set; }
 
         /// <summary>
         /// 查询方向
         /// </summary>
-        [JsonProperty("Direction")]
+        [Newtonsoft.Json.JsonProperty("Direction")]
         public string Direction{ get; set; }
 
         /// <summary>
         /// 查询入度
         /// </summary>
-        [JsonProperty("InputDepth")]
+        [Newtonsoft.Json.JsonProperty("InputDepth")]
         public long? InputDepth{ get; set; }
 
         /// <summary>
         /// 查询出度
         /// </summary>
-        [JsonProperty("OutputDepth")]
+        [Newtonsoft.Json.JsonProperty("OutputDepth")]
         public long? OutputDepth{ get; set; }
 
         /// <summary>
         /// 数据来源
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 血缘类型（分页使用）
         /// </summary>
-        [JsonProperty("LineageType")]
+        [Newtonsoft.Json.JsonProperty("LineageType")]
         public string LineageType{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 分页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
 

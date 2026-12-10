@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AirflowDagSourceInput : AbstractModel
+    public class AirflowDagSourceInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否支持dag共享源</p>
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// <p>dag源类型</p><p>枚举值：</p><ul><li>CFS： CFS</li><li>GIT： Git</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>cfs实例DAG源配置</p>
         /// </summary>
-        [JsonProperty("Cfs")]
+        [Newtonsoft.Json.JsonProperty("Cfs")]
         public AirflowCfsSource Cfs{ get; set; }
 
         /// <summary>
         /// <p>Git型DAG源配置</p>
         /// </summary>
-        [JsonProperty("Git")]
+        [Newtonsoft.Json.JsonProperty("Git")]
         public AirflowGitSource Git{ get; set; }
 
 

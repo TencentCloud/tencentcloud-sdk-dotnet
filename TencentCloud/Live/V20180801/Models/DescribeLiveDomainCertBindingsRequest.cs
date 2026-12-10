@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveDomainCertBindingsRequest : AbstractModel
+    public class DescribeLiveDomainCertBindingsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要搜索的域名字符串。
         /// </summary>
-        [JsonProperty("DomainSearch")]
+        [Newtonsoft.Json.JsonProperty("DomainSearch")]
         public string DomainSearch{ get; set; }
 
         /// <summary>
         /// 记录行的位置，从0开始。默认0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 记录行的最大数目。默认50。
         /// 若不传，则最多返回50条数据。
         /// </summary>
-        [JsonProperty("Length")]
+        [Newtonsoft.Json.JsonProperty("Length")]
         public long? Length{ get; set; }
 
         /// <summary>
         /// 要查询的单个域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// ExpireTimeAsc：证书过期时间升序。
         /// ExpireTimeDesc：证书过期时间降序。
         /// </summary>
-        [JsonProperty("OrderBy")]
+        [Newtonsoft.Json.JsonProperty("OrderBy")]
         public string OrderBy{ get; set; }
 
 

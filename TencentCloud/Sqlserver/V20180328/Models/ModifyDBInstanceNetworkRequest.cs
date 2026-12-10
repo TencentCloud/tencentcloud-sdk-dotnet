@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDBInstanceNetworkRequest : AbstractModel
+    public class ModifyDBInstanceNetworkRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 新VPC网络Id
         /// </summary>
-        [JsonProperty("NewVpcId")]
+        [Newtonsoft.Json.JsonProperty("NewVpcId")]
         public string NewVpcId{ get; set; }
 
         /// <summary>
         /// 新子网Id
         /// </summary>
-        [JsonProperty("NewSubnetId")]
+        [Newtonsoft.Json.JsonProperty("NewSubnetId")]
         public string NewSubnetId{ get; set; }
 
         /// <summary>
         /// 原vip保留时长，单位小时，默认为0，代表立即回收，最大为168小时
         /// </summary>
-        [JsonProperty("OldIpRetainTime")]
+        [Newtonsoft.Json.JsonProperty("OldIpRetainTime")]
         public long? OldIpRetainTime{ get; set; }
 
         /// <summary>
         /// 指定VIP地址
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 目标节点，0-修改主节点网络，1-修改备节点网络，默认取值0
         /// </summary>
-        [JsonProperty("DRNetwork")]
+        [Newtonsoft.Json.JsonProperty("DRNetwork")]
         public ulong? DRNetwork{ get; set; }
 
         /// <summary>
         /// 备机资源ID。当DRNetwork = 1时必填
         /// </summary>
-        [JsonProperty("DrInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DrInstanceId")]
         public string DrInstanceId{ get; set; }
 
 

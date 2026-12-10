@@ -17,215 +17,213 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Site : AbstractModel
+    public class Site : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 监控任务ID，为0时表示未加入监控任务。
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public ulong? MonitorId{ get; set; }
 
         /// <summary>
         /// 站点url。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 站点名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 验证状态：0-未验证；1-已验证；2-验证失效，待重新验证。
         /// </summary>
-        [JsonProperty("VerifyStatus")]
+        [Newtonsoft.Json.JsonProperty("VerifyStatus")]
         public ulong? VerifyStatus{ get; set; }
 
         /// <summary>
         /// 监测状态：0-未监测；1-监测中；2-暂停监测。
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public ulong? MonitorStatus{ get; set; }
 
         /// <summary>
         /// 扫描状态：0-待扫描（无任何扫描结果）；1-扫描中（正在进行扫描）；2-已扫描（有扫描结果且不正在扫描）；3-扫描完成待同步结果。
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public ulong? ScanStatus{ get; set; }
 
         /// <summary>
         /// 最近一次的AIScanner的扫描任务id，注意取消的情况。
         /// </summary>
-        [JsonProperty("LastScanTaskId")]
+        [Newtonsoft.Json.JsonProperty("LastScanTaskId")]
         public ulong? LastScanTaskId{ get; set; }
 
         /// <summary>
         /// 最近一次扫描开始时间。
         /// </summary>
-        [JsonProperty("LastScanStartTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanStartTime")]
         public string LastScanStartTime{ get; set; }
 
         /// <summary>
         /// 最近一次扫描完成时间。
         /// </summary>
-        [JsonProperty("LastScanFinishTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanFinishTime")]
         public string LastScanFinishTime{ get; set; }
 
         /// <summary>
         /// 最近一次取消时间，取消即使用上一次扫描结果。
         /// </summary>
-        [JsonProperty("LastScanCancelTime")]
+        [Newtonsoft.Json.JsonProperty("LastScanCancelTime")]
         public string LastScanCancelTime{ get; set; }
 
         /// <summary>
         /// 最近一次扫描扫描的页面数。
         /// </summary>
-        [JsonProperty("LastScanPageCount")]
+        [Newtonsoft.Json.JsonProperty("LastScanPageCount")]
         public ulong? LastScanPageCount{ get; set; }
 
         /// <summary>
         /// normal-正常扫描；deep-深度扫描。
         /// </summary>
-        [JsonProperty("LastScanScannerType")]
+        [Newtonsoft.Json.JsonProperty("LastScanScannerType")]
         public string LastScanScannerType{ get; set; }
 
         /// <summary>
         /// 最近一次扫描高风险漏洞数量。
         /// </summary>
-        [JsonProperty("LastScanVulsHighNum")]
+        [Newtonsoft.Json.JsonProperty("LastScanVulsHighNum")]
         public ulong? LastScanVulsHighNum{ get; set; }
 
         /// <summary>
         /// 最近一次扫描中风险漏洞数量。
         /// </summary>
-        [JsonProperty("LastScanVulsMiddleNum")]
+        [Newtonsoft.Json.JsonProperty("LastScanVulsMiddleNum")]
         public ulong? LastScanVulsMiddleNum{ get; set; }
 
         /// <summary>
         /// 最近一次扫描低风险漏洞数量。
         /// </summary>
-        [JsonProperty("LastScanVulsLowNum")]
+        [Newtonsoft.Json.JsonProperty("LastScanVulsLowNum")]
         public ulong? LastScanVulsLowNum{ get; set; }
 
         /// <summary>
         /// 最近一次扫描提示信息数量。
         /// </summary>
-        [JsonProperty("LastScanVulsNoticeNum")]
+        [Newtonsoft.Json.JsonProperty("LastScanVulsNoticeNum")]
         public ulong? LastScanVulsNoticeNum{ get; set; }
 
         /// <summary>
         /// 记录添加时间。
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 记录最近修改时间。
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// 速率限制，每秒发送X个HTTP请求。
         /// </summary>
-        [JsonProperty("LastScanRateLimit")]
+        [Newtonsoft.Json.JsonProperty("LastScanRateLimit")]
         public ulong? LastScanRateLimit{ get; set; }
 
         /// <summary>
         /// 最近一次扫描漏洞总数量。
         /// </summary>
-        [JsonProperty("LastScanVulsNum")]
+        [Newtonsoft.Json.JsonProperty("LastScanVulsNum")]
         public ulong? LastScanVulsNum{ get; set; }
 
         /// <summary>
         /// 最近一次扫描提示总数量
         /// </summary>
-        [JsonProperty("LastScanNoticeNum")]
+        [Newtonsoft.Json.JsonProperty("LastScanNoticeNum")]
         public ulong? LastScanNoticeNum{ get; set; }
 
         /// <summary>
         /// 扫描进度，百分比整数
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public ulong? Progress{ get; set; }
 
         /// <summary>
         /// 云用户appid。
         /// </summary>
-        [JsonProperty("Appid")]
+        [Newtonsoft.Json.JsonProperty("Appid")]
         public ulong? Appid{ get; set; }
 
         /// <summary>
         /// 云用户标识。
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 网站是否需要登录扫描：0-未知；-1-不需要；1-需要。
         /// </summary>
-        [JsonProperty("NeedLogin")]
+        [Newtonsoft.Json.JsonProperty("NeedLogin")]
         public long? NeedLogin{ get; set; }
 
         /// <summary>
         /// 登录后的cookie。
         /// </summary>
-        [JsonProperty("LoginCookie")]
+        [Newtonsoft.Json.JsonProperty("LoginCookie")]
         public string LoginCookie{ get; set; }
 
         /// <summary>
         /// 登录后的cookie是否有效：0-无效；1-有效。
         /// </summary>
-        [JsonProperty("LoginCookieValid")]
+        [Newtonsoft.Json.JsonProperty("LoginCookieValid")]
         public ulong? LoginCookieValid{ get; set; }
 
         /// <summary>
         /// 用于测试cookie是否有效的URL。
         /// </summary>
-        [JsonProperty("LoginCheckUrl")]
+        [Newtonsoft.Json.JsonProperty("LoginCheckUrl")]
         public string LoginCheckUrl{ get; set; }
 
         /// <summary>
         /// 用于测试cookie是否有效的关键字。
         /// </summary>
-        [JsonProperty("LoginCheckKw")]
+        [Newtonsoft.Json.JsonProperty("LoginCheckKw")]
         public string LoginCheckKw{ get; set; }
 
         /// <summary>
         /// 禁止扫描器扫描的目录关键字。
         /// </summary>
-        [JsonProperty("ScanDisallow")]
+        [Newtonsoft.Json.JsonProperty("ScanDisallow")]
         public string ScanDisallow{ get; set; }
 
         /// <summary>
         /// 访问网站的客户端标识。
         /// </summary>
-        [JsonProperty("UserAgent")]
+        [Newtonsoft.Json.JsonProperty("UserAgent")]
         public string UserAgent{ get; set; }
 
         /// <summary>
         /// 内容检测状态：0-未检测；1-已检测；
         /// </summary>
-        [JsonProperty("ContentStatus")]
+        [Newtonsoft.Json.JsonProperty("ContentStatus")]
         public ulong? ContentStatus{ get; set; }
 
         /// <summary>
         /// 最近一次扫描内容检测数量
         /// </summary>
-        [JsonProperty("LastScanContentNum")]
+        [Newtonsoft.Json.JsonProperty("LastScanContentNum")]
         public ulong? LastScanContentNum{ get; set; }
 
 

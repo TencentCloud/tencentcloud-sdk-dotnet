@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDisasterRecoverySitePairsRequest : AbstractModel
+    public class DeleteDisasterRecoverySitePairsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除容灾策略ID列表
         /// </summary>
-        [JsonProperty("SitePairIds")]
+        [Newtonsoft.Json.JsonProperty("SitePairIds")]
         public string[] SitePairIds{ get; set; }
 
 

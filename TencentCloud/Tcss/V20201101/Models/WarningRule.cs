@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WarningRule : AbstractModel
+    public class WarningRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -40,7 +38,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 运行时安全-反弹Shell：RUNTIME_REVERSE_SHELL
         /// 运行时安全-木马：RUNTIME_VIRUS
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 打开：ON
         /// 关闭：OFF
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 告警开始时间，格式: HH:mm
         /// </summary>
-        [JsonProperty("BeginTime")]
+        [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
         /// 告警结束时间，格式: HH:mm
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 如：高危和中危打开告警，低危关闭告警，则二进制值为：110
         /// 告警类型不区分等级控制，则传1。
         /// </summary>
-        [JsonProperty("ControlBits")]
+        [Newtonsoft.Json.JsonProperty("ControlBits")]
         public string ControlBits{ get; set; }
 
 

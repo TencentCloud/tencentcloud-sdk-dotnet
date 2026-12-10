@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceDetailAttributesInfo : AbstractModel
+    public class FaceDetailAttributesInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - 取值范围：[0,65]，其中65代表“65岁及以上”。 
         /// - FaceAttributesType 不含Age 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Age")]
+        [Newtonsoft.Json.JsonProperty("Age")]
         public long? Age{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - 取值范围：[0,100]。 
         /// - FaceAttributesType不含 Beauty或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Beauty")]
+        [Newtonsoft.Json.JsonProperty("Beauty")]
         public long? Beauty{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - AttributeItem对应的Type为 —— 0：自然，1：高兴，2：惊讶，3：生气，4：悲伤，5：厌恶，6：害怕。
         /// - FaceAttributesType 不含Emotion 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Emotion")]
+        [Newtonsoft.Json.JsonProperty("Emotion")]
         public AttributeItem Emotion{ get; set; }
 
         /// <summary>
@@ -53,7 +51,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - 可识别是否戴眼镜、是否闭眼、是否双眼皮和眼睛大小。
         /// - FaceAttributesType 不含Eye 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Eye")]
+        [Newtonsoft.Json.JsonProperty("Eye")]
         public Eye Eye{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - 可识别眉毛浓密、弯曲、长短信息。
         /// - FaceAttributesType 不含Eyebrow 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Eyebrow")]
+        [Newtonsoft.Json.JsonProperty("Eyebrow")]
         public Eyebrow Eyebrow{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - AttributeItem对应的Type为 —— 0：男性，1：女性。
         /// - FaceAttributesType 不含Gender 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public AttributeItem Gender{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - 包含头发长度、有无刘海、头发颜色。 
         /// - FaceAttributesType 不含Hair 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Hair")]
+        [Newtonsoft.Json.JsonProperty("Hair")]
         public Hair Hair{ get; set; }
 
         /// <summary>
@@ -86,7 +84,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - 可识别是否佩戴帽子、帽子款式、帽子颜色。
         /// - FaceAttributesType 不含Hat 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Hat")]
+        [Newtonsoft.Json.JsonProperty("Hat")]
         public Hat Hat{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - 包含人脸的上下偏移、左右偏移、平面旋转信息。 
         /// - FaceAttributesType 不含Headpose 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("HeadPose")]
+        [Newtonsoft.Json.JsonProperty("HeadPose")]
         public HeadPose HeadPose{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - AttributeItem对应的Type为 —— 0: 无口罩， 1: 有口罩不遮脸，2: 有口罩遮下巴，3: 有口罩遮嘴，4: 正确佩戴口罩。
         /// - FaceAttributesType 不含Mask 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Mask")]
+        [Newtonsoft.Json.JsonProperty("Mask")]
         public AttributeItem Mask{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - 可识别是否张嘴、嘴唇厚度。
         /// - FaceAttributesType 不含 Mouth 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Mouth")]
+        [Newtonsoft.Json.JsonProperty("Mouth")]
         public Mouth Mouth{ get; set; }
 
         /// <summary>
@@ -118,7 +116,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - AttributeItem对应的Type为 —— 0：无胡子，1：有胡子。 
         /// - FaceAttributesType 不含 Moustache 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Moustache")]
+        [Newtonsoft.Json.JsonProperty("Moustache")]
         public AttributeItem Moustache{ get; set; }
 
         /// <summary>
@@ -126,7 +124,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - AttributeItem对应的Type为 —— 0：朝天鼻，1：鹰钩鼻，2：普通，3：圆鼻头。
         /// - FaceAttributesType 不含 Nose 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Nose")]
+        [Newtonsoft.Json.JsonProperty("Nose")]
         public AttributeItem Nose{ get; set; }
 
         /// <summary>
@@ -134,7 +132,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - AttributeItem对应的Type为 —— 0：方脸，1：三角脸，2：鹅蛋脸，3：心形脸，4：圆脸。
         /// - FaceAttributesType 不含 Shape 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Shape")]
+        [Newtonsoft.Json.JsonProperty("Shape")]
         public AttributeItem Shape{ get; set; }
 
         /// <summary>
@@ -142,7 +140,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - AttributeItem对应的Type为 ——  0：黄色皮肤，1：棕色皮肤，2：黑色皮肤，3：白色皮肤。
         /// - FaceAttributesType 不含 Skin 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Skin")]
+        [Newtonsoft.Json.JsonProperty("Skin")]
         public AttributeItem Skin{ get; set; }
 
         /// <summary>
@@ -150,7 +148,7 @@ namespace TencentCloud.Iai.V20180301.Models
         /// - 取值范围：[0,100]。 
         /// - FaceAttributesType 不含 Smile 或检测超过 5 张人脸时，此参数仍返回，但不具备参考意义。
         /// </summary>
-        [JsonProperty("Smile")]
+        [Newtonsoft.Json.JsonProperty("Smile")]
         public long? Smile{ get; set; }
 
 

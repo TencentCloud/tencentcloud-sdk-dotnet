@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlowTypesRequest : AbstractModel
+    public class DescribeFlowTypesRequest : TencentCloud.Common.AbstractModel
     {
         
 

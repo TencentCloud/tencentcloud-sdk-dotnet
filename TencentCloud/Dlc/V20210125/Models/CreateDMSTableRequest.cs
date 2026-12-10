@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDMSTableRequest : AbstractModel
+    public class CreateDMSTableRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基础对象
         /// </summary>
-        [JsonProperty("Asset")]
+        [Newtonsoft.Json.JsonProperty("Asset")]
         public Asset Asset{ get; set; }
 
         /// <summary>
         /// 表类型：EXTERNAL_TABLE, VIRTUAL_VIEW, MATERIALIZED_VIEW
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数据库名称
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 存储大小
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// 记录数量
         /// </summary>
-        [JsonProperty("RecordCount")]
+        [Newtonsoft.Json.JsonProperty("RecordCount")]
         public long? RecordCount{ get; set; }
 
         /// <summary>
         /// 生命周期
         /// </summary>
-        [JsonProperty("LifeTime")]
+        [Newtonsoft.Json.JsonProperty("LifeTime")]
         public long? LifeTime{ get; set; }
 
         /// <summary>
         /// 数据更新时间
         /// </summary>
-        [JsonProperty("DataUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("DataUpdateTime")]
         public string DataUpdateTime{ get; set; }
 
         /// <summary>
         /// 结构更新时间
         /// </summary>
-        [JsonProperty("StructUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("StructUpdateTime")]
         public string StructUpdateTime{ get; set; }
 
         /// <summary>
         /// 最后访问时间
         /// </summary>
-        [JsonProperty("LastAccessTime")]
+        [Newtonsoft.Json.JsonProperty("LastAccessTime")]
         public string LastAccessTime{ get; set; }
 
         /// <summary>
         /// 存储对象
         /// </summary>
-        [JsonProperty("Sds")]
+        [Newtonsoft.Json.JsonProperty("Sds")]
         public DMSSds Sds{ get; set; }
 
         /// <summary>
         /// 列
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public DMSColumn[] Columns{ get; set; }
 
         /// <summary>
         /// 分区键值
         /// </summary>
-        [JsonProperty("PartitionKeys")]
+        [Newtonsoft.Json.JsonProperty("PartitionKeys")]
         public DMSColumn[] PartitionKeys{ get; set; }
 
         /// <summary>
         /// 视图文本
         /// </summary>
-        [JsonProperty("ViewOriginalText")]
+        [Newtonsoft.Json.JsonProperty("ViewOriginalText")]
         public string ViewOriginalText{ get; set; }
 
         /// <summary>
         /// 视图文本
         /// </summary>
-        [JsonProperty("ViewExpandedText")]
+        [Newtonsoft.Json.JsonProperty("ViewExpandedText")]
         public string ViewExpandedText{ get; set; }
 
         /// <summary>
         /// 分区
         /// </summary>
-        [JsonProperty("Partitions")]
+        [Newtonsoft.Json.JsonProperty("Partitions")]
         public DMSPartition[] Partitions{ get; set; }
 
         /// <summary>
         /// 表名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 数据源连接名
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
 

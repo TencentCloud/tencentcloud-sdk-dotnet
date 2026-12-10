@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginDataResp : AbstractModel
+    public class LoginDataResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// token
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpiresIn")]
+        [Newtonsoft.Json.JsonProperty("ExpiresIn")]
         public long? ExpiresIn{ get; set; }
 
         /// <summary>
         /// 服务端时间戳，时间戳校验失败时返回
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
 

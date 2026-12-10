@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrafficQosPolicySet : AbstractModel
+    public class TrafficQosPolicySet : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CCN实例ID。形如：ccn-f49l6u0z。</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// <p>qos id。</p>
         /// </summary>
-        [JsonProperty("QosId")]
+        [Newtonsoft.Json.JsonProperty("QosId")]
         public ulong? QosId{ get; set; }
 
         /// <summary>
         /// <p>描述。</p>
         /// </summary>
-        [JsonProperty("QosPolicyDescription")]
+        [Newtonsoft.Json.JsonProperty("QosPolicyDescription")]
         public string QosPolicyDescription{ get; set; }
 
         /// <summary>
         /// <p>名称。</p>
         /// </summary>
-        [JsonProperty("QosPolicyName")]
+        [Newtonsoft.Json.JsonProperty("QosPolicyName")]
         public string QosPolicyName{ get; set; }
 
         /// <summary>
         /// <p>带宽。</p>
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// <p>流量调度策略ID。</p>
         /// </summary>
-        [JsonProperty("QosPolicyId")]
+        [Newtonsoft.Json.JsonProperty("QosPolicyId")]
         public string QosPolicyId{ get; set; }
 
         /// <summary>
         /// <p>服务等级信息</p>
         /// </summary>
-        [JsonProperty("QosLevel")]
+        [Newtonsoft.Json.JsonProperty("QosLevel")]
         public string QosLevel{ get; set; }
 
         /// <summary>
         /// <p>服务等级信息</p>
         /// </summary>
-        [JsonProperty("ServiceLevel")]
+        [Newtonsoft.Json.JsonProperty("ServiceLevel")]
         public string ServiceLevel{ get; set; }
 
         /// <summary>
         /// <p>带宽ID</p><p>参数格式：fcr-xxx</p>
         /// </summary>
-        [JsonProperty("RegionFlowControlId")]
+        [Newtonsoft.Json.JsonProperty("RegionFlowControlId")]
         public string RegionFlowControlId{ get; set; }
 
         /// <summary>
         /// <p>源地域</p><p>参数格式：ap-xxx</p>
         /// </summary>
-        [JsonProperty("LocalRegion")]
+        [Newtonsoft.Json.JsonProperty("LocalRegion")]
         public string LocalRegion{ get; set; }
 
         /// <summary>
         /// <p>目的地域</p><p>参数格式：ap-xxx</p>
         /// </summary>
-        [JsonProperty("RemoteRegion")]
+        [Newtonsoft.Json.JsonProperty("RemoteRegion")]
         public string RemoteRegion{ get; set; }
 
         /// <summary>
         /// <p>流量匹配策略ID</p>
         /// </summary>
-        [JsonProperty("TrafficMatchPolicyId")]
+        [Newtonsoft.Json.JsonProperty("TrafficMatchPolicyId")]
         public string TrafficMatchPolicyId{ get; set; }
 
 

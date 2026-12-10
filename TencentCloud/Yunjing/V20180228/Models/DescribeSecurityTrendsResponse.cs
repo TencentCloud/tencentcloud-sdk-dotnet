@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSecurityTrendsResponse : AbstractModel
+    public class DescribeSecurityTrendsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 木马事件统计数据数组。
         /// </summary>
-        [JsonProperty("Malwares")]
+        [Newtonsoft.Json.JsonProperty("Malwares")]
         public SecurityTrend[] Malwares{ get; set; }
 
         /// <summary>
         /// 异地登录事件统计数据数组。
         /// </summary>
-        [JsonProperty("NonLocalLoginPlaces")]
+        [Newtonsoft.Json.JsonProperty("NonLocalLoginPlaces")]
         public SecurityTrend[] NonLocalLoginPlaces{ get; set; }
 
         /// <summary>
         /// 密码破解事件统计数据数组。
         /// </summary>
-        [JsonProperty("BruteAttacks")]
+        [Newtonsoft.Json.JsonProperty("BruteAttacks")]
         public SecurityTrend[] BruteAttacks{ get; set; }
 
         /// <summary>
         /// 漏洞统计数据数组。
         /// </summary>
-        [JsonProperty("Vuls")]
+        [Newtonsoft.Json.JsonProperty("Vuls")]
         public SecurityTrend[] Vuls{ get; set; }
 
         /// <summary>
         /// 基线统计数据数组。
         /// </summary>
-        [JsonProperty("BaseLines")]
+        [Newtonsoft.Json.JsonProperty("BaseLines")]
         public SecurityTrend[] BaseLines{ get; set; }
 
         /// <summary>
         /// 恶意请求统计数据数组。
         /// </summary>
-        [JsonProperty("MaliciousRequests")]
+        [Newtonsoft.Json.JsonProperty("MaliciousRequests")]
         public SecurityTrend[] MaliciousRequests{ get; set; }
 
         /// <summary>
         /// 高危命令统计数据数组。
         /// </summary>
-        [JsonProperty("HighRiskBashs")]
+        [Newtonsoft.Json.JsonProperty("HighRiskBashs")]
         public SecurityTrend[] HighRiskBashs{ get; set; }
 
         /// <summary>
         /// 反弹shell统计数据数组。
         /// </summary>
-        [JsonProperty("ReverseShells")]
+        [Newtonsoft.Json.JsonProperty("ReverseShells")]
         public SecurityTrend[] ReverseShells{ get; set; }
 
         /// <summary>
         /// 本地提权统计数据数组。
         /// </summary>
-        [JsonProperty("PrivilegeEscalations")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeEscalations")]
         public SecurityTrend[] PrivilegeEscalations{ get; set; }
 
         /// <summary>
         /// 网络攻击统计数据数组。
         /// </summary>
-        [JsonProperty("CyberAttacks")]
+        [Newtonsoft.Json.JsonProperty("CyberAttacks")]
         public SecurityTrend[] CyberAttacks{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

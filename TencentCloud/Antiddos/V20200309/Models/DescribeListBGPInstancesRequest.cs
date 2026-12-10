@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListBGPInstancesRequest : AbstractModel
+    public class DescribeListBGPInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 一页条数，当Limit=0时，默认一页条数为20;最大取值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// IP搜索
         /// </summary>
-        [JsonProperty("FilterIp")]
+        [Newtonsoft.Json.JsonProperty("FilterIp")]
         public string FilterIp{ get; set; }
 
         /// <summary>
         /// 资产实例ID搜索，例如，bgp-00000001
         /// </summary>
-        [JsonProperty("FilterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceId")]
         public string FilterInstanceId{ get; set; }
 
         /// <summary>
         /// 地域搜索，例如，ap-guangzhou
         /// </summary>
-        [JsonProperty("FilterRegion")]
+        [Newtonsoft.Json.JsonProperty("FilterRegion")]
         public string FilterRegion{ get; set; }
 
         /// <summary>
         /// 名称搜索
         /// </summary>
-        [JsonProperty("FilterName")]
+        [Newtonsoft.Json.JsonProperty("FilterName")]
         public string FilterName{ get; set; }
 
         /// <summary>
         /// 按照线路搜索, 1: BGP; 2: 三网
         /// </summary>
-        [JsonProperty("FilterLine")]
+        [Newtonsoft.Json.JsonProperty("FilterLine")]
         public ulong? FilterLine{ get; set; }
 
         /// <summary>
         /// 状态搜索，idle：运行中；attacking：攻击中；blocking：封堵中
         /// </summary>
-        [JsonProperty("FilterStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterStatus")]
         public string FilterStatus{ get; set; }
 
         /// <summary>
         /// 高防包绑定状态搜索，bounding：绑定中； failed：绑定失败
         /// </summary>
-        [JsonProperty("FilterBoundStatus")]
+        [Newtonsoft.Json.JsonProperty("FilterBoundStatus")]
         public string FilterBoundStatus{ get; set; }
 
         /// <summary>
         /// 实例id数组
         /// </summary>
-        [JsonProperty("FilterInstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceIdList")]
         public string[] FilterInstanceIdList{ get; set; }
 
         /// <summary>
         /// 企业版搜索,  1：包含重保护航套餐下的企业版列表, 2: 不包含重保护航套餐的企业版列表
         /// </summary>
-        [JsonProperty("FilterEnterpriseFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterEnterpriseFlag")]
         public ulong? FilterEnterpriseFlag{ get; set; }
 
         /// <summary>
         /// 轻量版搜索
         /// </summary>
-        [JsonProperty("FilterLightFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterLightFlag")]
         public ulong? FilterLightFlag{ get; set; }
 
         /// <summary>
         /// 定制版搜索
         /// </summary>
-        [JsonProperty("FilterChannelFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterChannelFlag")]
         public ulong? FilterChannelFlag{ get; set; }
 
         /// <summary>
         /// 标签搜索
         /// </summary>
-        [JsonProperty("FilterTag")]
+        [Newtonsoft.Json.JsonProperty("FilterTag")]
         public TagFilter FilterTag{ get; set; }
 
         /// <summary>
         /// 试用资源搜索，1: 应急防护资源；2：PLG试用资源
         /// </summary>
-        [JsonProperty("FilterTrialFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterTrialFlag")]
         public ulong? FilterTrialFlag{ get; set; }
 
         /// <summary>
         /// 重保护航搜索
         /// </summary>
-        [JsonProperty("FilterConvoy")]
+        [Newtonsoft.Json.JsonProperty("FilterConvoy")]
         public ulong? FilterConvoy{ get; set; }
 
         /// <summary>
         /// 默认false；接口传true，返回数据中不包含高级信息，高级信息包含：InstanceList[0].Usage。
         /// </summary>
-        [JsonProperty("ExcludeAdvancedInfo")]
+        [Newtonsoft.Json.JsonProperty("ExcludeAdvancedInfo")]
         public bool? ExcludeAdvancedInfo{ get; set; }
 
         /// <summary>
         /// 资产IP数组
         /// </summary>
-        [JsonProperty("FilterAssetIpList")]
+        [Newtonsoft.Json.JsonProperty("FilterAssetIpList")]
         public string[] FilterAssetIpList{ get; set; }
 
         /// <summary>
         /// 是否包含基础防护增强版 0: 不包含 1: 包含
         /// </summary>
-        [JsonProperty("FilterBasicPlusFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterBasicPlusFlag")]
         public ulong? FilterBasicPlusFlag{ get; set; }
 
         /// <summary>
         /// 是否标准版2.0 0: 包含标准版2.0 0 1: 只查询标准版2.0 0 2: 不查标准版2.0
         /// </summary>
-        [JsonProperty("FilterPlanCntFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterPlanCntFlag")]
         public ulong? FilterPlanCntFlag{ get; set; }
 
         /// <summary>
         /// 是否跨区域产品 0: 不包含跨区域产品 1: 中国大陆跨区域产品 2: 非中国大陆跨区域产品 3: 包含全部
         /// </summary>
-        [JsonProperty("FilterTransRegionFlag")]
+        [Newtonsoft.Json.JsonProperty("FilterTransRegionFlag")]
         public ulong? FilterTransRegionFlag{ get; set; }
 
         /// <summary>
         /// ZoneID列表
         /// </summary>
-        [JsonProperty("FilterZoneIdList")]
+        [Newtonsoft.Json.JsonProperty("FilterZoneIdList")]
         public long?[] FilterZoneIdList{ get; set; }
 
 

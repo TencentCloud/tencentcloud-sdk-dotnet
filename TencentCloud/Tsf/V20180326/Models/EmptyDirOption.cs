@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EmptyDirOption : AbstractModel
+    public class EmptyDirOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("EnableMemory")]
+        [Newtonsoft.Json.JsonProperty("EnableMemory")]
         public bool? EnableMemory{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("StorageCapacity")]
+        [Newtonsoft.Json.JsonProperty("StorageCapacity")]
         public long? StorageCapacity{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("StorageUnit")]
+        [Newtonsoft.Json.JsonProperty("StorageUnit")]
         public string StorageUnit{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("SizeLimit")]
+        [Newtonsoft.Json.JsonProperty("SizeLimit")]
         public string SizeLimit{ get; set; }
 
 

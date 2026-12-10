@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceMonitorDataRequest : AbstractModel
+    public class DescribeDeviceMonitorDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间戳
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间戳
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 类型 支持 OnlineChannels/OnlineDevices/RecordingChannels
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 时间粒度 目前只支持 1h
         /// </summary>
-        [JsonProperty("TimesSpec")]
+        [Newtonsoft.Json.JsonProperty("TimesSpec")]
         public string TimesSpec{ get; set; }
 
 

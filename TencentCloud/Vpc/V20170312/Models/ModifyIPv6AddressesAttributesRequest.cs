@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyIPv6AddressesAttributesRequest : AbstractModel
+    public class ModifyIPv6AddressesAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>弹性公网IPv6唯一ID列表。可以使用<a href="https://cloud.tencent.com/document/api/215/113677">DescribeIPv6Addresses</a>接口获取IPv6AddressIds。</p>
         /// </summary>
-        [JsonProperty("IPv6AddressIds")]
+        [Newtonsoft.Json.JsonProperty("IPv6AddressIds")]
         public string[] IPv6AddressIds{ get; set; }
 
         /// <summary>
         /// <p>弹性公网IPv6地址名称，长度上限为128个字符，允许使用大小写字母、汉字、数字、连字符&quot;-&quot;和下划线&quot;_&quot;，不能包含空格。</p>
         /// </summary>
-        [JsonProperty("IPv6AddressName")]
+        [Newtonsoft.Json.JsonProperty("IPv6AddressName")]
         public string IPv6AddressName{ get; set; }
 
         /// <summary>
         /// <p>是否开启弹性公网IPv6地址网卡可见</p>
         /// </summary>
-        [JsonProperty("EipVisibleOnEni")]
+        [Newtonsoft.Json.JsonProperty("EipVisibleOnEni")]
         public bool? EipVisibleOnEni{ get; set; }
 
 

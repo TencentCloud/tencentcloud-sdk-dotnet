@@ -17,120 +17,118 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DialExecution : AbstractModel
+    public class DialExecution : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称。任务已删除时仍返回当时名称，找不到则为空。</p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>拨测批次 ID</p>
         /// </summary>
-        [JsonProperty("TaskSessionId")]
+        [Newtonsoft.Json.JsonProperty("TaskSessionId")]
         public string TaskSessionId{ get; set; }
 
         /// <summary>
         /// <p>批次开始时间，毫秒时间戳</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>客户端平台</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>应用版本</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>设备机型</p>
         /// </summary>
-        [JsonProperty("Device")]
+        [Newtonsoft.Json.JsonProperty("Device")]
         public string Device{ get; set; }
 
         /// <summary>
         /// <p>网络类型</p>
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// <p>客户端运营商。不是目标 IP 运营商。</p>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// <p>客户端地区。不是目标 IP 地区。</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>本批次探测到的目标 IP，顺序与 TargetIpGeo 一致</p>
         /// </summary>
-        [JsonProperty("TargetIps")]
+        [Newtonsoft.Json.JsonProperty("TargetIps")]
         public string[] TargetIps{ get; set; }
 
         /// <summary>
         /// <p>每个目标 IP 的地区和运营商</p>
         /// </summary>
-        [JsonProperty("TargetIpGeo")]
+        [Newtonsoft.Json.JsonProperty("TargetIpGeo")]
         public DialTargetIpGeo[] TargetIpGeo{ get; set; }
 
         /// <summary>
         /// <p>本批次是否全部探测成功</p>
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
         /// <summary>
         /// <p>本批次是否未实际探测</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotProbed")]
+        [Newtonsoft.Json.JsonProperty("NotProbed")]
         public bool? NotProbed{ get; set; }
 
         /// <summary>
         /// <p>本批次成功目标的平均时延，单位毫秒</p>
         /// </summary>
-        [JsonProperty("AvgDuration")]
+        [Newtonsoft.Json.JsonProperty("AvgDuration")]
         public float? AvgDuration{ get; set; }
 
         /// <summary>
         /// <p>本批次是否包含路由追踪</p>
         /// </summary>
-        [JsonProperty("HasMTR")]
+        [Newtonsoft.Json.JsonProperty("HasMTR")]
         public bool? HasMTR{ get; set; }
 
         /// <summary>
         /// <p>所属用户会话 ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>执行拨测的客户端操作系统，例如 Android、iOS 或 Mac OS X。</p>
         /// </summary>
-        [JsonProperty("Os")]
+        [Newtonsoft.Json.JsonProperty("Os")]
         public string Os{ get; set; }
 
 

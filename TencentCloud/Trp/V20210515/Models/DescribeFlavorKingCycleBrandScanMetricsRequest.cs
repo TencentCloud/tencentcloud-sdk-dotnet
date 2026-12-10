@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFlavorKingCycleBrandScanMetricsRequest : AbstractModel
+    public class DescribeFlavorKingCycleBrandScanMetricsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>CorpId</p>
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// <p>溯源ID</p>
         /// </summary>
-        [JsonProperty("QueryDate")]
+        [Newtonsoft.Json.JsonProperty("QueryDate")]
         public string QueryDate{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskCenterWeakPwdRiskInputParam : AbstractModel
+    public class TaskCenterWeakPwdRiskInputParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测项ID
         /// </summary>
-        [JsonProperty("CheckItemId")]
+        [Newtonsoft.Json.JsonProperty("CheckItemId")]
         public long? CheckItemId{ get; set; }
 
         /// <summary>
         /// 是否开启，0-不开启，1-开启
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
 

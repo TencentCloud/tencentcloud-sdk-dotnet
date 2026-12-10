@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayConfigResult : AbstractModel
+    public class DescribeCloudNativeAPIGatewayConfigResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网关实例ID。
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// 分组网络配置列表。
         /// </summary>
-        [JsonProperty("ConfigList")]
+        [Newtonsoft.Json.JsonProperty("ConfigList")]
         public CloudNativeAPIGatewayConfig[] ConfigList{ get; set; }
 
         /// <summary>
         /// 分组子网信息
         /// </summary>
-        [JsonProperty("GroupSubnetId")]
+        [Newtonsoft.Json.JsonProperty("GroupSubnetId")]
         public string GroupSubnetId{ get; set; }
 
         /// <summary>
         /// 分组VPC信息
         /// </summary>
-        [JsonProperty("GroupVpcId")]
+        [Newtonsoft.Json.JsonProperty("GroupVpcId")]
         public string GroupVpcId{ get; set; }
 
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

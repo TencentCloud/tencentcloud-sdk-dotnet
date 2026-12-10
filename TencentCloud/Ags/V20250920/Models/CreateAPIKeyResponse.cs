@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAPIKeyResponse : AbstractModel
+    public class CreateAPIKeyResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户传入的API密钥名称，方便用户记忆
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 生成的API密钥，仅返回此一次，后续无法获取
         /// </summary>
-        [JsonProperty("APIKey")]
+        [Newtonsoft.Json.JsonProperty("APIKey")]
         public string APIKey{ get; set; }
 
         /// <summary>
         /// API密钥ID
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdwpg.V20201230.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceStateInfo : AbstractModel
+    public class InstanceStateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群状态，例如：Serving
         /// </summary>
-        [JsonProperty("InstanceState")]
+        [Newtonsoft.Json.JsonProperty("InstanceState")]
         public string InstanceState{ get; set; }
 
         /// <summary>
         /// 集群操作创建时间
         /// </summary>
-        [JsonProperty("FlowCreateTime")]
+        [Newtonsoft.Json.JsonProperty("FlowCreateTime")]
         public string FlowCreateTime{ get; set; }
 
         /// <summary>
         /// 集群操作名称
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 集群操作进度
         /// </summary>
-        [JsonProperty("FlowProgress")]
+        [Newtonsoft.Json.JsonProperty("FlowProgress")]
         public long? FlowProgress{ get; set; }
 
         /// <summary>
         /// 集群状态描述，例如：运行中
         /// </summary>
-        [JsonProperty("InstanceStateDesc")]
+        [Newtonsoft.Json.JsonProperty("InstanceStateDesc")]
         public string InstanceStateDesc{ get; set; }
 
         /// <summary>
         /// 集群流程错误信息，例如：“创建失败，资源不足”
         /// </summary>
-        [JsonProperty("FlowMsg")]
+        [Newtonsoft.Json.JsonProperty("FlowMsg")]
         public string FlowMsg{ get; set; }
 
         /// <summary>
         /// 当前步骤的名称，例如：”购买资源中“
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 集群是否有备份中任务，有为1,无为0
         /// </summary>
-        [JsonProperty("BackupStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupStatus")]
         public long? BackupStatus{ get; set; }
 
         /// <summary>
         /// 请求id
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
         /// <summary>
         /// 集群是否有备份中任务，有为1,无为0
         /// </summary>
-        [JsonProperty("BackupOpenStatus")]
+        [Newtonsoft.Json.JsonProperty("BackupOpenStatus")]
         public long? BackupOpenStatus{ get; set; }
 
 

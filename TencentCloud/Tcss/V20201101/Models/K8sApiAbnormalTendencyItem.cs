@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class K8sApiAbnormalTendencyItem : AbstractModel
+    public class K8sApiAbnormalTendencyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日期</p>
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// <p>异常UA请求事件数</p>
         /// </summary>
-        [JsonProperty("ExceptionUARequestCount")]
+        [Newtonsoft.Json.JsonProperty("ExceptionUARequestCount")]
         public ulong? ExceptionUARequestCount{ get; set; }
 
         /// <summary>
         /// <p>匿名用户权限事件数</p>
         /// </summary>
-        [JsonProperty("AnonymousUserRightCount")]
+        [Newtonsoft.Json.JsonProperty("AnonymousUserRightCount")]
         public ulong? AnonymousUserRightCount{ get; set; }
 
         /// <summary>
         /// <p>凭据信息获取事件数</p>
         /// </summary>
-        [JsonProperty("CredentialInformationObtainCount")]
+        [Newtonsoft.Json.JsonProperty("CredentialInformationObtainCount")]
         public ulong? CredentialInformationObtainCount{ get; set; }
 
         /// <summary>
         /// <p>敏感数据挂载事件数</p>
         /// </summary>
-        [JsonProperty("SensitiveDataMountCount")]
+        [Newtonsoft.Json.JsonProperty("SensitiveDataMountCount")]
         public ulong? SensitiveDataMountCount{ get; set; }
 
         /// <summary>
         /// <p>命令执行事件数</p>
         /// </summary>
-        [JsonProperty("CmdExecCount")]
+        [Newtonsoft.Json.JsonProperty("CmdExecCount")]
         public ulong? CmdExecCount{ get; set; }
 
         /// <summary>
         /// <p>异常定时任务事件数</p>
         /// </summary>
-        [JsonProperty("AbnormalScheduledTaskCount")]
+        [Newtonsoft.Json.JsonProperty("AbnormalScheduledTaskCount")]
         public ulong? AbnormalScheduledTaskCount{ get; set; }
 
         /// <summary>
         /// <p>静态Pod创建数</p>
         /// </summary>
-        [JsonProperty("StaticsPodCreateCount")]
+        [Newtonsoft.Json.JsonProperty("StaticsPodCreateCount")]
         public ulong? StaticsPodCreateCount{ get; set; }
 
         /// <summary>
         /// <p>可疑容器创建数</p>
         /// </summary>
-        [JsonProperty("DoubtfulContainerCreateCount")]
+        [Newtonsoft.Json.JsonProperty("DoubtfulContainerCreateCount")]
         public ulong? DoubtfulContainerCreateCount{ get; set; }
 
         /// <summary>
         /// <p>自定义规则事件数</p>
         /// </summary>
-        [JsonProperty("UserDefinedRuleCount")]
+        [Newtonsoft.Json.JsonProperty("UserDefinedRuleCount")]
         public ulong? UserDefinedRuleCount{ get; set; }
 
         /// <summary>
         /// <p>匿名访问事件数</p>
         /// </summary>
-        [JsonProperty("AnonymousAccessCount")]
+        [Newtonsoft.Json.JsonProperty("AnonymousAccessCount")]
         public ulong? AnonymousAccessCount{ get; set; }
 
         /// <summary>
         /// <p>特权容器事件数</p>
         /// </summary>
-        [JsonProperty("PrivilegeContainerCount")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeContainerCount")]
         public ulong? PrivilegeContainerCount{ get; set; }
 
         /// <summary>
         /// <p>规则类型对应告警数量</p>
         /// </summary>
-        [JsonProperty("RuleTypeCountSet")]
+        [Newtonsoft.Json.JsonProperty("RuleTypeCountSet")]
         public K8SAPIRuleTypeCountItem[] RuleTypeCountSet{ get; set; }
 
 

@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCmdTemplateRequest : AbstractModel
+    public class ModifyCmdTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板名，最长32字符，不能包含空白字符
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 命令列表，\n分隔，最长32768字节
         /// </summary>
-        [JsonProperty("CmdList")]
+        [Newtonsoft.Json.JsonProperty("CmdList")]
         public string CmdList{ get; set; }
 
         /// <summary>
         /// 命令模板ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// CmdList字段前端是否base64传值。
         /// 0：否，1：是
         /// </summary>
-        [JsonProperty("Encoding")]
+        [Newtonsoft.Json.JsonProperty("Encoding")]
         public ulong? Encoding{ get; set; }
 
         /// <summary>
         /// 命令模板类型 1-内置模板 2-自定义模板
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCastDestinationStatus : AbstractModel
+    public class MediaCastDestinationStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输出源 Id，由系统分配。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 输出源直播地址。
         /// </summary>
-        [JsonProperty("PushUrl")]
+        [Newtonsoft.Json.JsonProperty("PushUrl")]
         public string PushUrl{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Cme.V20191029.Models
         /// <li> Stopped：停止输出；</li>
         /// <li> Failed：输出失败。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

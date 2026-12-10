@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmRiskTendency : AbstractModel
+    public class DspmRiskTendency : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 未管控账号个数
         /// </summary>
-        [JsonProperty("UncontrolledAccount")]
+        [Newtonsoft.Json.JsonProperty("UncontrolledAccount")]
         public long? UncontrolledAccount{ get; set; }
 
         /// <summary>
         /// 配置风险个数
         /// </summary>
-        [JsonProperty("ConfigurationRisk")]
+        [Newtonsoft.Json.JsonProperty("ConfigurationRisk")]
         [System.Obsolete]
         public long? ConfigurationRisk{ get; set; }
 
         /// <summary>
         /// 基线风险个数
         /// </summary>
-        [JsonProperty("BaselineRisk")]
+        [Newtonsoft.Json.JsonProperty("BaselineRisk")]
         [System.Obsolete]
         public long? BaselineRisk{ get; set; }
 
         /// <summary>
         /// 泄露风险个数
         /// </summary>
-        [JsonProperty("LeakDetectionRisk")]
+        [Newtonsoft.Json.JsonProperty("LeakDetectionRisk")]
         [System.Obsolete]
         public long? LeakDetectionRisk{ get; set; }
 
         /// <summary>
         /// SQL行为异常风险个数
         /// </summary>
-        [JsonProperty("SQLBehaviorAnomaly")]
+        [Newtonsoft.Json.JsonProperty("SQLBehaviorAnomaly")]
         public long? SQLBehaviorAnomaly{ get; set; }
 
         /// <summary>
         /// 权限异常风险个数
         /// </summary>
-        [JsonProperty("PermissionAnomaly")]
+        [Newtonsoft.Json.JsonProperty("PermissionAnomaly")]
         public long? PermissionAnomaly{ get; set; }
 
         /// <summary>
         /// 登录行为异常风险个数
         /// </summary>
-        [JsonProperty("LoginBehaviorAnomaly")]
+        [Newtonsoft.Json.JsonProperty("LoginBehaviorAnomaly")]
         public long? LoginBehaviorAnomaly{ get; set; }
 
         /// <summary>
         /// 攻击面风险风险个数
         /// </summary>
-        [JsonProperty("AttackSurfaceRisk")]
+        [Newtonsoft.Json.JsonProperty("AttackSurfaceRisk")]
         public long? AttackSurfaceRisk{ get; set; }
 
         /// <summary>
         /// 账号敏感操作个数
         /// </summary>
-        [JsonProperty("AccountSensitiveOperation")]
+        [Newtonsoft.Json.JsonProperty("AccountSensitiveOperation")]
         public long? AccountSensitiveOperation{ get; set; }
 
 

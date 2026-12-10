@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteOrganizationAuthorizationsRequest : AbstractModel
+    public class DeleteOrganizationAuthorizationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息, userId 必填。
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
@@ -41,26 +39,26 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 注意：
         /// 如果传递了认证流Id，则下面的参数 超管二要素不会生效
         /// </summary>
-        [JsonProperty("AuthorizationIds")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationIds")]
         public string[] AuthorizationIds{ get; set; }
 
         /// <summary>
         /// 认证人姓名，组织机构超管姓名。 
         /// 在注册流程中，必须是超管本人进行操作。 
         /// </summary>
-        [JsonProperty("AdminName")]
+        [Newtonsoft.Json.JsonProperty("AdminName")]
         public string AdminName{ get; set; }
 
         /// <summary>
         /// 认证人手机号，组织机构超管手机号。 在注册流程中，必须是超管本人进行操作。 
         /// </summary>
-        [JsonProperty("AdminMobile")]
+        [Newtonsoft.Json.JsonProperty("AdminMobile")]
         public string AdminMobile{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
 

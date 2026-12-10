@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCuttingTimeInfo : AbstractModel
+    public class MediaCuttingTimeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,25 +28,25 @@ namespace TencentCloud.Ie.V20200304.Models
         /// IntervalPoint：周期采样点；
         /// SectionSet：时间片段集合。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 截取时间点集合，单位毫秒，Type=PointSet时必选。
         /// </summary>
-        [JsonProperty("PointSet")]
+        [Newtonsoft.Json.JsonProperty("PointSet")]
         public long?[] PointSet{ get; set; }
 
         /// <summary>
         /// 周期采样点信息，Type=IntervalPoint时必选。
         /// </summary>
-        [JsonProperty("IntervalPoint")]
+        [Newtonsoft.Json.JsonProperty("IntervalPoint")]
         public IntervalTime IntervalPoint{ get; set; }
 
         /// <summary>
         /// 时间区间集合信息，Type=SectionSet时必选。
         /// </summary>
-        [JsonProperty("SectionSet")]
+        [Newtonsoft.Json.JsonProperty("SectionSet")]
         public SectionTime[] SectionSet{ get; set; }
 
 

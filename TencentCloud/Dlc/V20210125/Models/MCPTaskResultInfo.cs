@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MCPTaskResultInfo : AbstractModel
+    public class MCPTaskResultInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务 ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// <p>结果集 Schema</p>
         /// </summary>
-        [JsonProperty("ResultSchema")]
+        [Newtonsoft.Json.JsonProperty("ResultSchema")]
         public Column[] ResultSchema{ get; set; }
 
         /// <summary>
         /// <p>结果集</p>
         /// </summary>
-        [JsonProperty("ResultSet")]
+        [Newtonsoft.Json.JsonProperty("ResultSet")]
         public string ResultSet{ get; set; }
 
         /// <summary>
         /// <p>是否还有其他结果</p>
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
         /// <p>影响行数</p>
         /// </summary>
-        [JsonProperty("RowAffectInfo")]
+        [Newtonsoft.Json.JsonProperty("RowAffectInfo")]
         public string RowAffectInfo{ get; set; }
 
         /// <summary>
         /// <p>输出信息</p>
         /// </summary>
-        [JsonProperty("OutputMessage")]
+        [Newtonsoft.Json.JsonProperty("OutputMessage")]
         public string OutputMessage{ get; set; }
 
         /// <summary>
         /// <p>展示 format</p>
         /// </summary>
-        [JsonProperty("DisplayFormat")]
+        [Newtonsoft.Json.JsonProperty("DisplayFormat")]
         public string DisplayFormat{ get; set; }
 
         /// <summary>
         /// <p>能否下载</p>
         /// </summary>
-        [JsonProperty("CanDownload")]
+        [Newtonsoft.Json.JsonProperty("CanDownload")]
         public bool? CanDownload{ get; set; }
 
         /// <summary>
         /// <p>结果花费时间</p><p>单位：毫秒</p>
         /// </summary>
-        [JsonProperty("QueryResultTime")]
+        [Newtonsoft.Json.JsonProperty("QueryResultTime")]
         public float? QueryResultTime{ get; set; }
 
         /// <summary>
         /// <p>是否超大</p>
         /// </summary>
-        [JsonProperty("IsResultOversize")]
+        [Newtonsoft.Json.JsonProperty("IsResultOversize")]
         public bool? IsResultOversize{ get; set; }
 
 

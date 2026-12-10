@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViewResponseInfo : AbstractModel
+    public class ViewResponseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视图基本信息。
         /// </summary>
-        [JsonProperty("ViewBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("ViewBaseInfo")]
         public ViewBaseInfo ViewBaseInfo{ get; set; }
 
         /// <summary>
         /// 视图列信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Columns")]
+        [Newtonsoft.Json.JsonProperty("Columns")]
         public Column[] Columns{ get; set; }
 
         /// <summary>
         /// 视图属性信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Properties")]
+        [Newtonsoft.Json.JsonProperty("Properties")]
         public Property[] Properties{ get; set; }
 
         /// <summary>
         /// 视图创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 视图更新时间。
         /// </summary>
-        [JsonProperty("ModifiedTime")]
+        [Newtonsoft.Json.JsonProperty("ModifiedTime")]
         public string ModifiedTime{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MongoDBSchemaSpaceItem : AbstractModel
+    public class MongoDBSchemaSpaceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据库名。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// <p>数据采集时间戳（毫秒）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// <p>磁盘占用大小（字节）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SizeOnDisk")]
+        [Newtonsoft.Json.JsonProperty("SizeOnDisk")]
         public long? SizeOnDisk{ get; set; }
 
         /// <summary>
         /// <p>库级数据大小（字节）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// <p>库级平均文档大小（字节）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AvgObjSize")]
+        [Newtonsoft.Json.JsonProperty("AvgObjSize")]
         public long? AvgObjSize{ get; set; }
 
         /// <summary>
         /// <p>库级文档数量。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// <p>库级存储大小（字节）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StorageSize")]
+        [Newtonsoft.Json.JsonProperty("StorageSize")]
         public long? StorageSize{ get; set; }
 
         /// <summary>
         /// <p>库级索引总大小（字节）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalIndexSize")]
+        [Newtonsoft.Json.JsonProperty("TotalIndexSize")]
         public long? TotalIndexSize{ get; set; }
 
         /// <summary>
         /// <p>库级已分配未使用空间（字节）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataFree")]
+        [Newtonsoft.Json.JsonProperty("DataFree")]
         public long? DataFree{ get; set; }
 
         /// <summary>
         /// <p>库级碎片率（百分比字符串）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FragRatio")]
+        [Newtonsoft.Json.JsonProperty("FragRatio")]
         public string FragRatio{ get; set; }
 
         /// <summary>
         /// <p>库级可复用文件空间（字节）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileReuseBytes")]
+        [Newtonsoft.Json.JsonProperty("FileReuseBytes")]
         public long? FileReuseBytes{ get; set; }
 
         /// <summary>
         /// <p>库空间占比（百分比字符串）。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseRatio")]
+        [Newtonsoft.Json.JsonProperty("DatabaseRatio")]
         public string DatabaseRatio{ get; set; }
 
 

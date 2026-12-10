@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAigcAudioCloneInput : AbstractModel
+    public class CreateAigcAudioCloneInput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>原音频文件，模型将以此参数中传入的音频音色为示例对音色进行复刻。</p>
         /// </summary>
-        [JsonProperty("AudioFileInfo")]
+        [Newtonsoft.Json.JsonProperty("AudioFileInfo")]
         public AigcAudioCloneInputFileInfo AudioFileInfo{ get; set; }
 
         /// <summary>
         /// <p>自定义的声音ID。</p>
         /// </summary>
-        [JsonProperty("VoiceId")]
+        [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }
 
         /// <summary>
         /// <p>复刻试听参数。</p>
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>音色复刻示例音频。</p>
         /// </summary>
-        [JsonProperty("PromptAudioFileInfo")]
+        [Newtonsoft.Json.JsonProperty("PromptAudioFileInfo")]
         public AigcAudioCloneInputFileInfo PromptAudioFileInfo{ get; set; }
 
         /// <summary>
         /// <p>示例音频对应的文本内容。</p>
         /// </summary>
-        [JsonProperty("PromptText")]
+        [Newtonsoft.Json.JsonProperty("PromptText")]
         public string PromptText{ get; set; }
 
         /// <summary>
         /// <p>透传参数。</p>
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public string Payload{ get; set; }
 
 

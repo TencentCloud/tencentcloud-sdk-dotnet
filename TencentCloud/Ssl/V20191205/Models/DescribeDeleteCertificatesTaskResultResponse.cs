@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeleteCertificatesTaskResultResponse : AbstractModel
+    public class DescribeDeleteCertificatesTaskResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量删除证书异步任务结果
         /// </summary>
-        [JsonProperty("DeleteTaskResult")]
+        [Newtonsoft.Json.JsonProperty("DeleteTaskResult")]
         public DeleteTaskResult[] DeleteTaskResult{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

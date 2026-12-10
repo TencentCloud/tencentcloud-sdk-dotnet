@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpaceDataStats : AbstractModel
+    public class SpaceDataStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间ID
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// 工作空间名称
         /// </summary>
-        [JsonProperty("WorkspaceName")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceName")]
         public string WorkspaceName{ get; set; }
 
         /// <summary>
         /// 楼栋数量
         /// </summary>
-        [JsonProperty("BuildingCount")]
+        [Newtonsoft.Json.JsonProperty("BuildingCount")]
         public ulong? BuildingCount{ get; set; }
 
         /// <summary>
         /// 建筑面积
         /// </summary>
-        [JsonProperty("BuildingArea")]
+        [Newtonsoft.Json.JsonProperty("BuildingArea")]
         public float? BuildingArea{ get; set; }
 
 

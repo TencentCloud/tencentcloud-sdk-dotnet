@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lkeap.V20240522.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatCompletionsRequest : AbstractModel
+    public class ChatCompletionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
@@ -37,19 +35,19 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// 2. Message.Role 可选值：system、user、assistant。
         /// 其中，system 角色可选，如存在则必须位于列表的最开始。user 和 assistant 需交替出现，以 user 提问开始，user 提问结束，Content 不能为空。Role 的顺序示例：[system（可选） user assistant user assistant user ...]。
         /// </summary>
-        [JsonProperty("Messages")]
+        [Newtonsoft.Json.JsonProperty("Messages")]
         public Message[] Messages{ get; set; }
 
         /// <summary>
         /// 是否流式输出
         /// </summary>
-        [JsonProperty("Stream")]
+        [Newtonsoft.Json.JsonProperty("Stream")]
         public bool? Stream{ get; set; }
 
         /// <summary>
         /// 控制生成的随机性，较高的值会产生更多样化的输出。
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public float? Temperature{ get; set; }
 
         /// <summary>
@@ -57,19 +55,19 @@ namespace TencentCloud.Lkeap.V20240522.Models
         /// 默认为4096，取值范围：各个模型不同，参考各个模型最大输出长度（示例：4k，即4096）。
         /// 输出 token 的总长度受模型的上下文长度限制。
         /// </summary>
-        [JsonProperty("MaxTokens")]
+        [Newtonsoft.Json.JsonProperty("MaxTokens")]
         public long? MaxTokens{ get; set; }
 
         /// <summary>
         /// 是否启用联网搜索
         /// </summary>
-        [JsonProperty("EnableSearch")]
+        [Newtonsoft.Json.JsonProperty("EnableSearch")]
         public bool? EnableSearch{ get; set; }
 
         /// <summary>
         /// 思维链开关，本参数仅在deepseek v3.1时生效
         /// </summary>
-        [JsonProperty("Thinking")]
+        [Newtonsoft.Json.JsonProperty("Thinking")]
         public Thinking Thinking{ get; set; }
 
 

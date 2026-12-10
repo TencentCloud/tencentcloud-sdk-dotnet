@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZoneFullConfig : AbstractModel
+    public class ZoneFullConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>语法版本，当前默认为 1.0，输入其他值将会报错。</p>
         /// </summary>
-        [JsonProperty("FormatVersion")]
+        [Newtonsoft.Json.JsonProperty("FormatVersion")]
         public string FormatVersion{ get; set; }
 
         /// <summary>
         /// <p>站点级配置，包含「站点加速」中所有配置项，且所有项均为必选，否则配置无效。</p>
         /// </summary>
-        [JsonProperty("ZoneConfig")]
+        [Newtonsoft.Json.JsonProperty("ZoneConfig")]
         public ZoneConfig ZoneConfig{ get; set; }
 
         /// <summary>
         /// <p>站点级自定义变量配置，包括变量定义和变量运算。</p>
         /// </summary>
-        [JsonProperty("ZoneCustomVariables")]
+        [Newtonsoft.Json.JsonProperty("ZoneCustomVariables")]
         public ZoneCustomVariables ZoneCustomVariables{ get; set; }
 
         /// <summary>
         /// <p>规则级配置，包含「规则引擎」中所有规则，且数组可为空，表示不启用任何规则。</p>
         /// </summary>
-        [JsonProperty("Rules")]
+        [Newtonsoft.Json.JsonProperty("Rules")]
         public ConfigGroupRuleEngineItem[] Rules{ get; set; }
 
         /// <summary>
         /// <p>Web 安全防护配置，对应控制台中「安全防护 - Web 防护」里支持的功能。</p>
         /// </summary>
-        [JsonProperty("WebSecurity")]
+        [Newtonsoft.Json.JsonProperty("WebSecurity")]
         public WebSecurity WebSecurity{ get; set; }
 
         /// <summary>
         /// <p>边缘函数触发规则配置，包含触发「边缘函数」中所有规则，且数组可为空，表示不启用任何规则。</p>
         /// </summary>
-        [JsonProperty("FunctionTriggers")]
+        [Newtonsoft.Json.JsonProperty("FunctionTriggers")]
         public ConfigGroupFunctionTrigger[] FunctionTriggers{ get; set; }
 
 

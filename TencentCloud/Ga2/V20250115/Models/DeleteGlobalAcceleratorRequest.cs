@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGlobalAcceleratorRequest : AbstractModel
+    public class DeleteGlobalAcceleratorRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全球加速实例ID。
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
 

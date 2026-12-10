@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEdrExcludeNetworkSegmentsResponse : AbstractModel
+    public class DescribeEdrExcludeNetworkSegmentsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>例外网段列表，支持IP/IP段/CIDR格式</p>
         /// </summary>
-        [JsonProperty("NetworkSegments")]
+        [Newtonsoft.Json.JsonProperty("NetworkSegments")]
         public string[] NetworkSegments{ get; set; }
 
         /// <summary>
         /// <p>网段数量</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>默认网段配置</p>
         /// </summary>
-        [JsonProperty("DefaultNetworkSegments")]
+        [Newtonsoft.Json.JsonProperty("DefaultNetworkSegments")]
         public NetworkSegment[] DefaultNetworkSegments{ get; set; }
 
         /// <summary>
         /// <p>是否修改过</p>
         /// </summary>
-        [JsonProperty("IsModified")]
+        [Newtonsoft.Json.JsonProperty("IsModified")]
         public bool? IsModified{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NotebookSessionStatementInfo : AbstractModel
+    public class NotebookSessionStatementInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 完成时间戳
         /// </summary>
-        [JsonProperty("Completed")]
+        [Newtonsoft.Json.JsonProperty("Completed")]
         public long? Completed{ get; set; }
 
         /// <summary>
         /// 开始时间戳
         /// </summary>
-        [JsonProperty("Started")]
+        [Newtonsoft.Json.JsonProperty("Started")]
         public long? Started{ get; set; }
 
         /// <summary>
         /// 完成进度，百分制
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public float? Progress{ get; set; }
 
         /// <summary>
         /// Session Statement唯一标识
         /// </summary>
-        [JsonProperty("StatementId")]
+        [Newtonsoft.Json.JsonProperty("StatementId")]
         public string StatementId{ get; set; }
 
         /// <summary>
         /// Session Statement状态，包含：waiting（排队中）、running（运行中）、available（正常）、error（异常）、cancelling（取消中）、cancelled（已取消）
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// Statement输出信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutPut")]
+        [Newtonsoft.Json.JsonProperty("OutPut")]
         public StatementOutput OutPut{ get; set; }
 
         /// <summary>
         /// 批任务id
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 运行语句
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

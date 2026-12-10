@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Bma.V20221115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBPBrandsRequest : AbstractModel
+    public class DescribeBPBrandsRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSignUrlsResponse : AbstractModel
+    public class CreateSignUrlsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>生成的签署参与者的签署链接信息数组。</p>
         /// </summary>
-        [JsonProperty("SignUrlInfos")]
+        [Newtonsoft.Json.JsonProperty("SignUrlInfos")]
         public SignUrlInfo[] SignUrlInfos{ get; set; }
 
         /// <summary>
         /// <p>生成失败时的错误信息，成功返回”“，顺序和出参SignUrlInfos保持一致</p>
         /// </summary>
-        [JsonProperty("ErrorMessages")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessages")]
         public string[] ErrorMessages{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

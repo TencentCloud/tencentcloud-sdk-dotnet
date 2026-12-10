@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDeviceRequest : AbstractModel
+    public class ModifyDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产记录ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 管理端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 资产所属组ID集合
         /// </summary>
-        [JsonProperty("GroupIdSet")]
+        [Newtonsoft.Json.JsonProperty("GroupIdSet")]
         public ulong?[] GroupIdSet{ get; set; }
 
         /// <summary>
         /// 资产所属部门ID
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 网络域Id
         /// </summary>
-        [JsonProperty("DomainId")]
+        [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
 

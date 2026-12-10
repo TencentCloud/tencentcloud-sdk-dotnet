@@ -17,128 +17,126 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Content : AbstractModel
+    public class Content : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>消息内容类型<br>text：文本<br>image：图片<br>file：文件<br>option_cards：选项卡<br>custom_params：用户自定义业务参数<br>sandbox：云桌面<br>custom_variables：自定义输入参数<br>web_search: 网页搜索内容<br>file_collection：文件收集信息<br>widget：widget信息<br>widget_action：用户端widget动作信息</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>文本内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
         /// <summary>
         /// <p>引用信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QuoteInfos")]
+        [Newtonsoft.Json.JsonProperty("QuoteInfos")]
         public QuoteInfo[] QuoteInfos{ get; set; }
 
         /// <summary>
         /// <p>参考文献信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("References")]
+        [Newtonsoft.Json.JsonProperty("References")]
         public ContentReference[] References{ get; set; }
 
         /// <summary>
         /// <p>图片信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public ImageInfoContent Image{ get; set; }
 
         /// <summary>
         /// <p>文件信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("File")]
+        [Newtonsoft.Json.JsonProperty("File")]
         public FileInfoContent File{ get; set; }
 
         /// <summary>
         /// <p>选项卡信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OptionCards")]
+        [Newtonsoft.Json.JsonProperty("OptionCards")]
         public string[] OptionCards{ get; set; }
 
         /// <summary>
         /// <p>用户自定义业务参数信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomParams")]
+        [Newtonsoft.Json.JsonProperty("CustomParams")]
         public string[] CustomParams{ get; set; }
 
         /// <summary>
         /// <p>自定义变量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomVariables")]
+        [Newtonsoft.Json.JsonProperty("CustomVariables")]
         public string[] CustomVariables{ get; set; }
 
         /// <summary>
         /// <p>沙盒信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sandbox")]
+        [Newtonsoft.Json.JsonProperty("Sandbox")]
         public SandboxContent Sandbox{ get; set; }
 
         /// <summary>
         /// <p>网页搜索内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebSearch")]
+        [Newtonsoft.Json.JsonProperty("WebSearch")]
         public WebSearchContent WebSearch{ get; set; }
 
         /// <summary>
         /// <p>文件收集信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileCollection")]
+        [Newtonsoft.Json.JsonProperty("FileCollection")]
         public FileCollection FileCollection{ get; set; }
 
         /// <summary>
         /// <p>Widget信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Widget")]
+        [Newtonsoft.Json.JsonProperty("Widget")]
         public Widget Widget{ get; set; }
 
         /// <summary>
         /// <p>Widget动作信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WidgetAction")]
+        [Newtonsoft.Json.JsonProperty("WidgetAction")]
         public WidgetAction WidgetAction{ get; set; }
 
         /// <summary>
         /// <p>任务列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public AgentTask[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>问卷信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Questionnaire")]
+        [Newtonsoft.Json.JsonProperty("Questionnaire")]
         public Questionnaire Questionnaire{ get; set; }
 
         /// <summary>
         /// <p>选项卡模式</p>
         /// </summary>
-        [JsonProperty("OptionMode")]
+        [Newtonsoft.Json.JsonProperty("OptionMode")]
         public long? OptionMode{ get; set; }
 
 

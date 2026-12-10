@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInstanceMonitorDataRequest : AbstractModel
+    public class DescribeInstanceMonitorDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例维度组合数组</p>
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public Instance[] Instances{ get; set; }
 
         /// <summary>
         /// <p>命名空间。如QCE/CVM、QCE/BLOCK_STORAGE等</p>
         /// </summary>
-        [JsonProperty("NameSpace")]
+        [Newtonsoft.Json.JsonProperty("NameSpace")]
         public string NameSpace{ get; set; }
 
         /// <summary>
         /// <p>指标名</p>
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// <p>统计周期(时间粒度), 单位s。</p>
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>多种统计方式数据。avg, max, min (1,2,4)可以自由组合</p>
         /// </summary>
-        [JsonProperty("SpecifyStatistics")]
+        [Newtonsoft.Json.JsonProperty("SpecifyStatistics")]
         public long? SpecifyStatistics{ get; set; }
 
 

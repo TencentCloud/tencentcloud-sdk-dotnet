@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPServerAuthResult : AbstractModel
+    public class AIGWMCPServerAuthResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MCP服务认证类型</p><p>枚举值：</p><ul><li>None： 无认证</li><li>ApiKey： API Key认证</li></ul>
         /// </summary>
-        [JsonProperty("AuthType")]
+        [Newtonsoft.Json.JsonProperty("AuthType")]
         public string AuthType{ get; set; }
 
         /// <summary>
         /// <p>JWT认证配置</p>
         /// </summary>
-        [JsonProperty("JWTAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("JWTAuthConfig")]
         public AIGWJWTAuthPluginConfig JWTAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>OAuth2认证配置</p>
         /// </summary>
-        [JsonProperty("OAuthAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("OAuthAuthConfig")]
         public AIGWOAuthAuthPluginConfig OAuthAuthConfig{ get; set; }
 
         /// <summary>
         /// <p>OIDC认证配置</p>
         /// </summary>
-        [JsonProperty("OIDCAuthConfig")]
+        [Newtonsoft.Json.JsonProperty("OIDCAuthConfig")]
         public AIGWOIDCAuthPluginConfig OIDCAuthConfig{ get; set; }
 
 

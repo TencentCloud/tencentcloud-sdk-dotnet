@@ -17,143 +17,141 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EsParam : AbstractModel
+    public class EsParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Es实例资源Id</p>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// <p>Es的连接port</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>Es用户名</p>
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// <p>Es密码</p>
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// <p>是否为自建集群</p>
         /// </summary>
-        [JsonProperty("SelfBuilt")]
+        [Newtonsoft.Json.JsonProperty("SelfBuilt")]
         public bool? SelfBuilt{ get; set; }
 
         /// <summary>
         /// <p>实例vip</p>
         /// </summary>
-        [JsonProperty("ServiceVip")]
+        [Newtonsoft.Json.JsonProperty("ServiceVip")]
         public string ServiceVip{ get; set; }
 
         /// <summary>
         /// <p>实例的vpcId</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>Es是否抛弃解析失败的消息</p>
         /// </summary>
-        [JsonProperty("DropInvalidMessage")]
+        [Newtonsoft.Json.JsonProperty("DropInvalidMessage")]
         public bool? DropInvalidMessage{ get; set; }
 
         /// <summary>
         /// <p>Es自定义index名称</p>
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// <p>Es自定义日期后缀</p>
         /// </summary>
-        [JsonProperty("DateFormat")]
+        [Newtonsoft.Json.JsonProperty("DateFormat")]
         public string DateFormat{ get; set; }
 
         /// <summary>
         /// <p>非json格式数据的自定义key</p>
         /// </summary>
-        [JsonProperty("ContentKey")]
+        [Newtonsoft.Json.JsonProperty("ContentKey")]
         public string ContentKey{ get; set; }
 
         /// <summary>
         /// <p>Es是否抛弃非json格式的消息</p>
         /// </summary>
-        [JsonProperty("DropInvalidJsonMessage")]
+        [Newtonsoft.Json.JsonProperty("DropInvalidJsonMessage")]
         public bool? DropInvalidJsonMessage{ get; set; }
 
         /// <summary>
         /// <p>转储到Es中的文档ID取值字段名</p>
         /// </summary>
-        [JsonProperty("DocumentIdField")]
+        [Newtonsoft.Json.JsonProperty("DocumentIdField")]
         public string DocumentIdField{ get; set; }
 
         /// <summary>
         /// <p>Es自定义index名称的类型，STRING，JSONPATH，默认为STRING</p>
         /// </summary>
-        [JsonProperty("IndexType")]
+        [Newtonsoft.Json.JsonProperty("IndexType")]
         public string IndexType{ get; set; }
 
         /// <summary>
         /// <p>当设置成员参数DropInvalidMessageToCls设置为true时,DropInvalidMessage参数失效</p>
         /// </summary>
-        [JsonProperty("DropCls")]
+        [Newtonsoft.Json.JsonProperty("DropCls")]
         public DropCls DropCls{ get; set; }
 
         /// <summary>
         /// <p>转储到ES的消息为Database的binlog时，如果需要同步数据库操作，即增删改的操作到ES时填写数据库表主键</p>
         /// </summary>
-        [JsonProperty("DatabasePrimaryKey")]
+        [Newtonsoft.Json.JsonProperty("DatabasePrimaryKey")]
         public string DatabasePrimaryKey{ get; set; }
 
         /// <summary>
         /// <p>死信队列</p>
         /// </summary>
-        [JsonProperty("DropDlq")]
+        [Newtonsoft.Json.JsonProperty("DropDlq")]
         public FailureParam DropDlq{ get; set; }
 
         /// <summary>
         /// <p>使用数据订阅格式导入 es 时，消息与 es 索引字段映射关系。不填默认为默认字段匹配</p>
         /// </summary>
-        [JsonProperty("RecordMappingList")]
+        [Newtonsoft.Json.JsonProperty("RecordMappingList")]
         public EsRecordMapping[] RecordMappingList{ get; set; }
 
         /// <summary>
         /// <p>消息要映射为 es 索引中 @timestamp 的字段，如果当前配置为空，则使用消息的时间戳进行映射</p>
         /// </summary>
-        [JsonProperty("DateField")]
+        [Newtonsoft.Json.JsonProperty("DateField")]
         public string DateField{ get; set; }
 
         /// <summary>
         /// <p>用来区分当前索引映射，属于新建索引还是存量索引。&quot;EXIST_MAPPING&quot;：从存量索引中选择；&quot;NEW_MAPPING&quot;：新建索引</p>
         /// </summary>
-        [JsonProperty("RecordMappingMode")]
+        [Newtonsoft.Json.JsonProperty("RecordMappingMode")]
         public string RecordMappingMode{ get; set; }
 
         /// <summary>
         /// <p>集群版 ES 连接协议，默认http协议</p><p>枚举值：</p><ul><li>http： http协议</li><li>https： https协议</li></ul>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>用户选择数据订阅任务的数据（如DTS）时，源数据的格式</p><p>枚举值：</p><ul><li>Debezium： Debezium格式json</li><li>Canal： Canal格式json</li></ul>
         /// </summary>
-        [JsonProperty("SourceDataFormat")]
+        [Newtonsoft.Json.JsonProperty("SourceDataFormat")]
         public string SourceDataFormat{ get; set; }
 
 

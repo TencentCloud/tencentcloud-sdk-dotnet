@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationCOSCredential : AbstractModel
+    public class EvaluationCOSCredential : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 临时SecretId
         /// </summary>
-        [JsonProperty("TempSecretId")]
+        [Newtonsoft.Json.JsonProperty("TempSecretId")]
         public string TempSecretId{ get; set; }
 
         /// <summary>
         /// 临时SecretKey
         /// </summary>
-        [JsonProperty("TempSecretKey")]
+        [Newtonsoft.Json.JsonProperty("TempSecretKey")]
         public string TempSecretKey{ get; set; }
 
         /// <summary>
         /// 临时token
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// 有效期时长
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public long? ExpiredTime{ get; set; }
 
         /// <summary>
         /// 有效期开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("Expiration")]
+        [Newtonsoft.Json.JsonProperty("Expiration")]
         public string Expiration{ get; set; }
 
 

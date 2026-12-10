@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopMlflowServerRequest : AbstractModel
+    public class StopMlflowServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>MlFlowServer的ID</p>
         /// </summary>
-        [JsonProperty("ServerId")]
+        [Newtonsoft.Json.JsonProperty("ServerId")]
         public string ServerId{ get; set; }
 
 

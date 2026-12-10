@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyListenerAttributesRequest : AbstractModel
+    public class ModifyListenerAttributesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器 ID，格式为 lst- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 负载均衡实例 ID，格式为 alb- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 监听器配置的CA证书ID列表。目前仅支持添加1个CA证书。
         /// </summary>
-        [JsonProperty("CaCertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CaCertificateIds")]
         public string[] CaCertificateIds{ get; set; }
 
         /// <summary>
@@ -48,13 +46,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// true：开启。
         /// false（默认值）：不开启。
         /// </summary>
-        [JsonProperty("CaEnabled")]
+        [Newtonsoft.Json.JsonProperty("CaEnabled")]
         public bool? CaEnabled{ get; set; }
 
         /// <summary>
         /// 服务器证书 ID 列表。
         /// </summary>
-        [JsonProperty("CertificateIds")]
+        [Newtonsoft.Json.JsonProperty("CertificateIds")]
         public string[] CertificateIds{ get; set; }
 
         /// <summary>
@@ -62,25 +60,25 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// 从您的客户端生成一个参数值，确保不同请求间该参数值唯一。ClientToken只支持ASCII字符。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 默认转发规则动作列表。目前监听器仅支持添加 1 个默认转发规则动作。
         /// </summary>
-        [JsonProperty("DefaultActions")]
+        [Newtonsoft.Json.JsonProperty("DefaultActions")]
         public DefaultAction[] DefaultActions{ get; set; }
 
         /// <summary>
         /// 是否启用 Gzip 压缩。
         /// </summary>
-        [JsonProperty("GzipEnabled")]
+        [Newtonsoft.Json.JsonProperty("GzipEnabled")]
         public bool? GzipEnabled{ get; set; }
 
         /// <summary>
         /// 是否开启HTTP/2特性。只有 HTTPS 协议支持此参数。
         /// </summary>
-        [JsonProperty("Http2Enabled")]
+        [Newtonsoft.Json.JsonProperty("Http2Enabled")]
         public bool? Http2Enabled{ get; set; }
 
         /// <summary>
@@ -89,13 +87,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 默认值：15。
         /// 如果在设定时间内一直没有访问请求，负载均衡会暂时断开当前连接，下次请求来临时重新建立新的连接。
         /// </summary>
-        [JsonProperty("IdleTimeout")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeout")]
         public ulong? IdleTimeout{ get; set; }
 
         /// <summary>
         /// 自定义监听名称。  长度为 1~255 个字符，必须是中文和无害字符串中的字符，  可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）、下划线（_）。
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
@@ -104,19 +102,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 默认值：60。
         /// 如果在超时时间内后端服务器一直没有响应，负载均衡将放弃等待，并给客户端返回HTTP 504错误码。
         /// </summary>
-        [JsonProperty("RequestTimeout")]
+        [Newtonsoft.Json.JsonProperty("RequestTimeout")]
         public ulong? RequestTimeout{ get; set; }
 
         /// <summary>
         /// 安全策略 ID，格式为 tls- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("SecurityPolicyId")]
+        [Newtonsoft.Json.JsonProperty("SecurityPolicyId")]
         public string SecurityPolicyId{ get; set; }
 
         /// <summary>
         /// XForwardedFor配置。
         /// </summary>
-        [JsonProperty("XForwardedForConfig")]
+        [Newtonsoft.Json.JsonProperty("XForwardedForConfig")]
         public XForwardedForConfig XForwardedForConfig{ get; set; }
 
 

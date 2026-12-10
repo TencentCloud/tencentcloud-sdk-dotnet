@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScoreInfo : AbstractModel
+    public class ScoreInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// duration
         /// </summary>
-        [JsonProperty("StaticDuration")]
+        [Newtonsoft.Json.JsonProperty("StaticDuration")]
         public string StaticDuration{ get; set; }
 
         /// <summary>
         /// pv
         /// </summary>
-        [JsonProperty("PagePv")]
+        [Newtonsoft.Json.JsonProperty("PagePv")]
         public string PagePv{ get; set; }
 
         /// <summary>
         /// 失败
         /// </summary>
-        [JsonProperty("ApiFail")]
+        [Newtonsoft.Json.JsonProperty("ApiFail")]
         public string ApiFail{ get; set; }
 
         /// <summary>
         /// 请求
         /// </summary>
-        [JsonProperty("ApiNum")]
+        [Newtonsoft.Json.JsonProperty("ApiNum")]
         public string ApiNum{ get; set; }
 
         /// <summary>
         /// fail
         /// </summary>
-        [JsonProperty("StaticFail")]
+        [Newtonsoft.Json.JsonProperty("StaticFail")]
         public string StaticFail{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectID")]
+        [Newtonsoft.Json.JsonProperty("ProjectID")]
         public long? ProjectID{ get; set; }
 
         /// <summary>
         /// uv
         /// </summary>
-        [JsonProperty("PageUv")]
+        [Newtonsoft.Json.JsonProperty("PageUv")]
         public string PageUv{ get; set; }
 
         /// <summary>
         /// 请求次数
         /// </summary>
-        [JsonProperty("ApiDuration")]
+        [Newtonsoft.Json.JsonProperty("ApiDuration")]
         public string ApiDuration{ get; set; }
 
         /// <summary>
         /// 项目总分
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public string Score{ get; set; }
 
         /// <summary>
         /// error
         /// </summary>
-        [JsonProperty("PageError")]
+        [Newtonsoft.Json.JsonProperty("PageError")]
         public string PageError{ get; set; }
 
         /// <summary>
         /// num
         /// </summary>
-        [JsonProperty("StaticNum")]
+        [Newtonsoft.Json.JsonProperty("StaticNum")]
         public string StaticNum{ get; set; }
 
         /// <summary>
         /// num
         /// </summary>
-        [JsonProperty("RecordNum")]
+        [Newtonsoft.Json.JsonProperty("RecordNum")]
         public long? RecordNum{ get; set; }
 
         /// <summary>
         /// Duration
         /// </summary>
-        [JsonProperty("PageDuration")]
+        [Newtonsoft.Json.JsonProperty("PageDuration")]
         public string PageDuration{ get; set; }
 
         /// <summary>
         /// 时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 页面性能评分
         /// </summary>
-        [JsonProperty("PagePerformanceScore")]
+        [Newtonsoft.Json.JsonProperty("PagePerformanceScore")]
         public string PagePerformanceScore{ get; set; }
 
         /// <summary>
         /// js错误评分
         /// </summary>
-        [JsonProperty("JsErrorScore")]
+        [Newtonsoft.Json.JsonProperty("JsErrorScore")]
         public string JsErrorScore{ get; set; }
 
         /// <summary>
         /// API性能评分
         /// </summary>
-        [JsonProperty("ApiPerformanceScore")]
+        [Newtonsoft.Json.JsonProperty("ApiPerformanceScore")]
         public string ApiPerformanceScore{ get; set; }
 
         /// <summary>
         /// API可用性评分
         /// </summary>
-        [JsonProperty("ApiAvaliableScore")]
+        [Newtonsoft.Json.JsonProperty("ApiAvaliableScore")]
         public string ApiAvaliableScore{ get; set; }
 
         /// <summary>
         /// 静态资源性能评分
         /// </summary>
-        [JsonProperty("StaticPerformanceScore")]
+        [Newtonsoft.Json.JsonProperty("StaticPerformanceScore")]
         public string StaticPerformanceScore{ get; set; }
 
         /// <summary>
         /// 静态资源可用性评分
         /// </summary>
-        [JsonProperty("StaticAvaliableScore")]
+        [Newtonsoft.Json.JsonProperty("StaticAvaliableScore")]
         public string StaticAvaliableScore{ get; set; }
 
 

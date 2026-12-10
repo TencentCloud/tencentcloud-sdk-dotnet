@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SearchInfo : AbstractModel
+    public class SearchInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索引文信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SearchResults")]
+        [Newtonsoft.Json.JsonProperty("SearchResults")]
         public SearchResult[] SearchResults{ get; set; }
 
         /// <summary>
         /// 脑图（回复中不一定存在，流式协议中，仅在最后一条流式数据中返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Mindmap")]
+        [Newtonsoft.Json.JsonProperty("Mindmap")]
         public Mindmap Mindmap{ get; set; }
 
         /// <summary>
         /// 相关事件（回复中不一定存在，流式协议中，仅在最后一条流式数据中返回，深度模式下返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelevantEvents")]
+        [Newtonsoft.Json.JsonProperty("RelevantEvents")]
         public RelevantEvent[] RelevantEvents{ get; set; }
 
         /// <summary>
         /// 相关组织及人物（回复中不一定存在，流式协议中，仅在最后一条流式数据中返回，深度模式下返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelevantEntities")]
+        [Newtonsoft.Json.JsonProperty("RelevantEntities")]
         public RelevantEntity[] RelevantEntities{ get; set; }
 
         /// <summary>
         /// 时间线（回复中不一定存在，流式协议中，仅在最后一条流式数据中返回，深度模式下返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Timeline")]
+        [Newtonsoft.Json.JsonProperty("Timeline")]
         public Timeline[] Timeline{ get; set; }
 
         /// <summary>
         /// 是否命中搜索深度模式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportDeepSearch")]
+        [Newtonsoft.Json.JsonProperty("SupportDeepSearch")]
         public bool? SupportDeepSearch{ get; set; }
 
         /// <summary>
         /// 搜索回复大纲（深度模式下返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Outline")]
+        [Newtonsoft.Json.JsonProperty("Outline")]
         public string[] Outline{ get; set; }
 
 

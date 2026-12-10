@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificateBindResourceTaskDetailResponse : AbstractModel
+    public class DescribeCertificateBindResourceTaskDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>关联clb资源详情   </p>
         /// </summary>
-        [JsonProperty("CLB")]
+        [Newtonsoft.Json.JsonProperty("CLB")]
         public ClbInstanceList[] CLB{ get; set; }
 
         /// <summary>
         /// <p>关联cdn资源详情   </p>
         /// </summary>
-        [JsonProperty("CDN")]
+        [Newtonsoft.Json.JsonProperty("CDN")]
         public CdnInstanceList[] CDN{ get; set; }
 
         /// <summary>
         /// <p>关联waf资源详情   </p>
         /// </summary>
-        [JsonProperty("WAF")]
+        [Newtonsoft.Json.JsonProperty("WAF")]
         public WafInstanceList[] WAF{ get; set; }
 
         /// <summary>
         /// <p>关联ddos资源详情  </p>
         /// </summary>
-        [JsonProperty("DDOS")]
+        [Newtonsoft.Json.JsonProperty("DDOS")]
         public DdosInstanceList[] DDOS{ get; set; }
 
         /// <summary>
         /// <p>关联live资源详情  </p>
         /// </summary>
-        [JsonProperty("LIVE")]
+        [Newtonsoft.Json.JsonProperty("LIVE")]
         public LiveInstanceList[] LIVE{ get; set; }
 
         /// <summary>
         /// <p>关联vod资源详情   </p>
         /// </summary>
-        [JsonProperty("VOD")]
+        [Newtonsoft.Json.JsonProperty("VOD")]
         public VODInstanceList[] VOD{ get; set; }
 
         /// <summary>
         /// <p>关联tke资源详情   </p>
         /// </summary>
-        [JsonProperty("TKE")]
+        [Newtonsoft.Json.JsonProperty("TKE")]
         public TkeInstanceList[] TKE{ get; set; }
 
         /// <summary>
         /// <p>关联apigateway资源详情    </p>
         /// </summary>
-        [JsonProperty("APIGATEWAY")]
+        [Newtonsoft.Json.JsonProperty("APIGATEWAY")]
         public ApiGatewayInstanceList[] APIGATEWAY{ get; set; }
 
         /// <summary>
         /// <p>关联tcb资源详情   </p>
         /// </summary>
-        [JsonProperty("TCB")]
+        [Newtonsoft.Json.JsonProperty("TCB")]
         public TCBInstanceList[] TCB{ get; set; }
 
         /// <summary>
         /// <p>关联teo资源详情   </p>
         /// </summary>
-        [JsonProperty("TEO")]
+        [Newtonsoft.Json.JsonProperty("TEO")]
         public TeoInstanceList[] TEO{ get; set; }
 
         /// <summary>
         /// <p>关联云资源异步查询结果： 0表示查询中， 1表示查询成功。 2表示查询异常； 若状态为1，则查看BindResourceResult结果；若状态为2，则查看Error原因</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// <p>当前结果缓存时间</p>
         /// </summary>
-        [JsonProperty("CacheTime")]
+        [Newtonsoft.Json.JsonProperty("CacheTime")]
         public string CacheTime{ get; set; }
 
         /// <summary>
         /// <p>关联tse资源详情   </p>
         /// </summary>
-        [JsonProperty("TSE")]
+        [Newtonsoft.Json.JsonProperty("TSE")]
         public TSEInstanceList[] TSE{ get; set; }
 
         /// <summary>
         /// <p>关联的COS资源详情</p>
         /// </summary>
-        [JsonProperty("COS")]
+        [Newtonsoft.Json.JsonProperty("COS")]
         public COSInstanceList[] COS{ get; set; }
 
         /// <summary>
         /// <p>关联的TDMQ - Rabbit资源详情</p>
         /// </summary>
-        [JsonProperty("TDMQ")]
+        [Newtonsoft.Json.JsonProperty("TDMQ")]
         public TDMQInstanceList[] TDMQ{ get; set; }
 
         /// <summary>
         /// <p>关联的MQTT资源详情</p>
         /// </summary>
-        [JsonProperty("MQTT")]
+        [Newtonsoft.Json.JsonProperty("MQTT")]
         public MQTTInstanceList[] MQTT{ get; set; }
 
         /// <summary>
         /// <p>关联的GAAP资源详情</p>
         /// </summary>
-        [JsonProperty("GAAP")]
+        [Newtonsoft.Json.JsonProperty("GAAP")]
         public GAAPInstanceList[] GAAP{ get; set; }
 
         /// <summary>
         /// <p>关联的SCF资源详情</p>
         /// </summary>
-        [JsonProperty("SCF")]
+        [Newtonsoft.Json.JsonProperty("SCF")]
         public SCFInstanceList[] SCF{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

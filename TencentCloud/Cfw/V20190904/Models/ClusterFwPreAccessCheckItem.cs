@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterFwPreAccessCheckItem : AbstractModel
+    public class ClusterFwPreAccessCheckItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项 key，与查询接口 CheckResult.Stages[].Stage 一一对应
         /// </summary>
-        [JsonProperty("Stage")]
+        [Newtonsoft.Json.JsonProperty("Stage")]
         public string Stage{ get; set; }
 
         /// <summary>
         /// 该检查项的展示文案，已按请求的 Language 返回中文或英文
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

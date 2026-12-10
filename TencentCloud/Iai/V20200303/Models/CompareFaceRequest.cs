@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iai.V20200303.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CompareFaceRequest : AbstractModel
+    public class CompareFaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中置信度最高的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("ImageA")]
+        [Newtonsoft.Json.JsonProperty("ImageA")]
         public string ImageA{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中置信度最高的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("ImageB")]
+        [Newtonsoft.Json.JsonProperty("ImageB")]
         public string ImageB{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中人脸面积最大的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("UrlA")]
+        [Newtonsoft.Json.JsonProperty("UrlA")]
         public string UrlA{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 若图片中包含多张人脸，只选取其中人脸面积最大的人脸。
         /// - 支持PNG、JPG、JPEG、BMP，不支持 GIF 图片。
         /// </summary>
-        [JsonProperty("UrlB")]
+        [Newtonsoft.Json.JsonProperty("UrlB")]
         public string UrlB{ get; set; }
 
         /// <summary>
@@ -77,7 +75,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 2020年11月26日后开通服务的账号仅支持输入“3.0”。
         /// - 不同算法模型版本对应的人脸识别算法不同，新版本的整体效果会优于旧版本，建议使用“3.0”版本。
         /// </summary>
-        [JsonProperty("FaceModelVersion")]
+        [Newtonsoft.Json.JsonProperty("FaceModelVersion")]
         public string FaceModelVersion{ get; set; }
 
         /// <summary>
@@ -92,7 +90,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// 
         /// - 若图片质量不满足要求，则返回结果中会提示图片质量检测不符要求。
         /// </summary>
-        [JsonProperty("QualityControl")]
+        [Newtonsoft.Json.JsonProperty("QualityControl")]
         public ulong? QualityControl{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 本参数的作用为，当图片中的人脸被旋转且图片没有exif信息时，如果不开启图片旋转识别支持则无法正确检测、识别图片中的人脸。
         /// - 若您确认图片包含exif信息或者您确认输入图中人脸不会出现被旋转情况，请不要开启本参数。开启后，整体耗时将可能增加数百毫秒。
         /// </summary>
-        [JsonProperty("NeedRotateDetection")]
+        [Newtonsoft.Json.JsonProperty("NeedRotateDetection")]
         public ulong? NeedRotateDetection{ get; set; }
 
         /// <summary>
@@ -110,7 +108,7 @@ namespace TencentCloud.Iai.V20200303.Models
         /// - 0：选取其中置信度最高的人脸
         /// - 1：选取其中面积最大的人脸。
         /// </summary>
-        [JsonProperty("FaceMatchingStrategy")]
+        [Newtonsoft.Json.JsonProperty("FaceMatchingStrategy")]
         public ulong? FaceMatchingStrategy{ get; set; }
 
 

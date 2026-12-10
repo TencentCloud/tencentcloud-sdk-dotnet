@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Organization.V20181225.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrganizationRequest : AbstractModel
+    public class CreateOrganizationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 组织类型（目前固定为1）
         /// </summary>
-        [JsonProperty("OrgType")]
+        [Newtonsoft.Json.JsonProperty("OrgType")]
         public ulong? OrgType{ get; set; }
 
 

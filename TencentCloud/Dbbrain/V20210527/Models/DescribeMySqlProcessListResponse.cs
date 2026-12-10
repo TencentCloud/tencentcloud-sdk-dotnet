@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMySqlProcessListResponse : AbstractModel
+    public class DescribeMySqlProcessListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实时线程列表。</p>
         /// </summary>
-        [JsonProperty("ProcessList")]
+        [Newtonsoft.Json.JsonProperty("ProcessList")]
         public MySqlProcess[] ProcessList{ get; set; }
 
         /// <summary>
         /// <p>sql会话统计信息。如果请求参数中包含StatDimensions，该参数则可能返回，否则不返回。</p>
         /// </summary>
-        [JsonProperty("Statistics")]
+        [Newtonsoft.Json.JsonProperty("Statistics")]
         public StatisticInfo[] Statistics{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

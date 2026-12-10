@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RepeatStrategy : AbstractModel
+    public class RepeatStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 取值范围"DAY","DOW","DOM","NONE"，分别表示按天重复、按周重复、按月重复和一次执行。必须填写
         /// </summary>
-        [JsonProperty("RepeatType")]
+        [Newtonsoft.Json.JsonProperty("RepeatType")]
         public string RepeatType{ get; set; }
 
         /// <summary>
         /// 按天重复规则，当RepeatType为"DAY"时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DayRepeat")]
+        [Newtonsoft.Json.JsonProperty("DayRepeat")]
         public DayRepeatStrategy DayRepeat{ get; set; }
 
         /// <summary>
         /// 按周重复规则，当RepeatType为"DOW"时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WeekRepeat")]
+        [Newtonsoft.Json.JsonProperty("WeekRepeat")]
         public WeekRepeatStrategy WeekRepeat{ get; set; }
 
         /// <summary>
         /// 按月重复规则，当RepeatType为"DOM"时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonthRepeat")]
+        [Newtonsoft.Json.JsonProperty("MonthRepeat")]
         public MonthRepeatStrategy MonthRepeat{ get; set; }
 
         /// <summary>
         /// 一次执行规则，当RepeatType为"NONE"时有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NotRepeat")]
+        [Newtonsoft.Json.JsonProperty("NotRepeat")]
         public NotRepeatStrategy NotRepeat{ get; set; }
 
         /// <summary>
         /// 规则过期时间，超过该时间后，规则将自动置为暂停状态，形式为"2020-07-23 00:00:00"。必须填写
         /// </summary>
-        [JsonProperty("Expire")]
+        [Newtonsoft.Json.JsonProperty("Expire")]
         public string Expire{ get; set; }
 
         /// <summary>
         /// 周期性规则开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
 

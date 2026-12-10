@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JWTConfig : AbstractModel
+    public class JWTConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 密钥信息
         /// </summary>
-        [JsonProperty("SecretInfo")]
+        [Newtonsoft.Json.JsonProperty("SecretInfo")]
         public SecretInfo SecretInfo{ get; set; }
 
         /// <summary>
         /// Payload校验规则集合
         /// </summary>
-        [JsonProperty("PayloadRule")]
+        [Newtonsoft.Json.JsonProperty("PayloadRule")]
         public TokenRuleEntry[] PayloadRule{ get; set; }
 
 

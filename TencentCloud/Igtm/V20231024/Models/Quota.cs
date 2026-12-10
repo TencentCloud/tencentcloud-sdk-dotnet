@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Quota : AbstractModel
+    public class Quota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 探测任务配额
         /// </summary>
-        [JsonProperty("TaskQuota")]
+        [Newtonsoft.Json.JsonProperty("TaskQuota")]
         public ulong? TaskQuota{ get; set; }
 
         /// <summary>
         /// 地址池配额
         /// </summary>
-        [JsonProperty("PoolQuota")]
+        [Newtonsoft.Json.JsonProperty("PoolQuota")]
         public ulong? PoolQuota{ get; set; }
 
         /// <summary>
         /// 地址配额
         /// </summary>
-        [JsonProperty("AddressQuota")]
+        [Newtonsoft.Json.JsonProperty("AddressQuota")]
         public ulong? AddressQuota{ get; set; }
 
         /// <summary>
         /// 探点资源数
         /// </summary>
-        [JsonProperty("MonitorQuota")]
+        [Newtonsoft.Json.JsonProperty("MonitorQuota")]
         public ulong? MonitorQuota{ get; set; }
 
         /// <summary>
         /// 消息资源数
         /// </summary>
-        [JsonProperty("MessageQuota")]
+        [Newtonsoft.Json.JsonProperty("MessageQuota")]
         public ulong? MessageQuota{ get; set; }
 
         /// <summary>
         /// 已使用探测任务数
         /// </summary>
-        [JsonProperty("UsedTaskQuota")]
+        [Newtonsoft.Json.JsonProperty("UsedTaskQuota")]
         public ulong? UsedTaskQuota{ get; set; }
 
         /// <summary>
         /// 已使用体验实例数
         /// </summary>
-        [JsonProperty("UsedFreeInstanceNum")]
+        [Newtonsoft.Json.JsonProperty("UsedFreeInstanceNum")]
         public ulong? UsedFreeInstanceNum{ get; set; }
 
         /// <summary>
         /// 已使用付费实例
         /// </summary>
-        [JsonProperty("UsedBillInstanceNum")]
+        [Newtonsoft.Json.JsonProperty("UsedBillInstanceNum")]
         public ulong? UsedBillInstanceNum{ get; set; }
 
         /// <summary>
         /// 体验套餐总数
         /// </summary>
-        [JsonProperty("FreePackageNum")]
+        [Newtonsoft.Json.JsonProperty("FreePackageNum")]
         public ulong? FreePackageNum{ get; set; }
 
         /// <summary>
         /// 已使用付费套餐数
         /// </summary>
-        [JsonProperty("UsedBillPackageNum")]
+        [Newtonsoft.Json.JsonProperty("UsedBillPackageNum")]
         public ulong? UsedBillPackageNum{ get; set; }
 
         /// <summary>
         /// 付费套餐总数
         /// </summary>
-        [JsonProperty("BillPackageNum")]
+        [Newtonsoft.Json.JsonProperty("BillPackageNum")]
         public ulong? BillPackageNum{ get; set; }
 
 

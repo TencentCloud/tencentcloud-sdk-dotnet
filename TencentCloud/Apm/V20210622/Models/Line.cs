@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Line : AbstractModel
+    public class Line : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 指标中文名
         /// </summary>
-        [JsonProperty("MetricNameCN")]
+        [Newtonsoft.Json.JsonProperty("MetricNameCN")]
         public string MetricNameCN{ get; set; }
 
         /// <summary>
         /// 时间序列
         /// </summary>
-        [JsonProperty("TimeSerial")]
+        [Newtonsoft.Json.JsonProperty("TimeSerial")]
         public long?[] TimeSerial{ get; set; }
 
         /// <summary>
         /// 数据序列
         /// </summary>
-        [JsonProperty("DataSerial")]
+        [Newtonsoft.Json.JsonProperty("DataSerial")]
         public float?[] DataSerial{ get; set; }
 
         /// <summary>
         /// 维度列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public ApmTag[] Tags{ get; set; }
 
         /// <summary>
         /// 指标数据单位
         /// </summary>
-        [JsonProperty("MetricUnit")]
+        [Newtonsoft.Json.JsonProperty("MetricUnit")]
         public string MetricUnit{ get; set; }
 
 

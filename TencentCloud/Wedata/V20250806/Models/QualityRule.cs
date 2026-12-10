@@ -17,417 +17,415 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QualityRule : AbstractModel
+    public class QualityRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }
 
         /// <summary>
         /// 规则组ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleGroupId")]
+        [Newtonsoft.Json.JsonProperty("RuleGroupId")]
         public ulong? RuleGroupId{ get; set; }
 
         /// <summary>
         /// 数据表Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 规则名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 规则类型 1.系统模版, 2.自定义模版, 3.自定义SQL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 规则模板Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleTemplateId")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public ulong? RuleTemplateId{ get; set; }
 
         /// <summary>
         /// 规则模板概述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RuleTemplateContent")]
+        [Newtonsoft.Json.JsonProperty("RuleTemplateContent")]
         public string RuleTemplateContent{ get; set; }
 
         /// <summary>
         /// 规则所属质量维度 1：准确性，2：唯一性，3：完整性，4：一致性，5：及时性，6：有效性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QualityDim")]
+        [Newtonsoft.Json.JsonProperty("QualityDim")]
         public ulong? QualityDim{ get; set; }
 
         /// <summary>
         /// 规则适用的源数据对象类型（1：常量，2：离线表级，3：离线字段级别）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceObjectType")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectType")]
         public ulong? SourceObjectType{ get; set; }
 
         /// <summary>
         /// 规则适用的源数据对象类型（1：数值，2：字符串）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceObjectDataType")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectDataType")]
         public ulong? SourceObjectDataType{ get; set; }
 
         /// <summary>
         /// 源字段详细类型，INT、STRING
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceObjectDataTypeName")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectDataTypeName")]
         public string SourceObjectDataTypeName{ get; set; }
 
         /// <summary>
         /// 源字段名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceObjectValue")]
+        [Newtonsoft.Json.JsonProperty("SourceObjectValue")]
         public string SourceObjectValue{ get; set; }
 
         /// <summary>
         /// 检测范围 1.全表, 2.条件扫描
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionType")]
+        [Newtonsoft.Json.JsonProperty("ConditionType")]
         public ulong? ConditionType{ get; set; }
 
         /// <summary>
         /// 条件扫描WHERE条件表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionExpression")]
+        [Newtonsoft.Json.JsonProperty("ConditionExpression")]
         public string ConditionExpression{ get; set; }
 
         /// <summary>
         /// 自定义SQL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomSql")]
+        [Newtonsoft.Json.JsonProperty("CustomSql")]
         public string CustomSql{ get; set; }
 
         /// <summary>
         /// 报警触发条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompareRule")]
+        [Newtonsoft.Json.JsonProperty("CompareRule")]
         public QualityCompareRule CompareRule{ get; set; }
 
         /// <summary>
         /// 报警触发级别 1.低, 2.中, 3.高
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlarmLevel")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 规则配置人
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 目标库Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetDatabaseId")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseId")]
         public string TargetDatabaseId{ get; set; }
 
         /// <summary>
         /// 目标库名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetDatabaseName")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabaseName")]
         public string TargetDatabaseName{ get; set; }
 
         /// <summary>
         /// 目标表Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTableId")]
+        [Newtonsoft.Json.JsonProperty("TargetTableId")]
         public string TargetTableId{ get; set; }
 
         /// <summary>
         /// 目标表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetTableName")]
+        [Newtonsoft.Json.JsonProperty("TargetTableName")]
         public string TargetTableName{ get; set; }
 
         /// <summary>
         /// 目标字段过滤条件表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("TargetConditionExpr")]
         public string TargetConditionExpr{ get; set; }
 
         /// <summary>
         /// 源字段与目标字段关联条件on表达式
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RelConditionExpr")]
+        [Newtonsoft.Json.JsonProperty("RelConditionExpr")]
         public string RelConditionExpr{ get; set; }
 
         /// <summary>
         /// 自定义模版sql表达式参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FieldConfig")]
+        [Newtonsoft.Json.JsonProperty("FieldConfig")]
         public QualityRuleFieldConfig FieldConfig{ get; set; }
 
         /// <summary>
         /// 是否关联多表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MultiSourceFlag")]
+        [Newtonsoft.Json.JsonProperty("MultiSourceFlag")]
         public bool? MultiSourceFlag{ get; set; }
 
         /// <summary>
         /// 是否where参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WhereFlag")]
+        [Newtonsoft.Json.JsonProperty("WhereFlag")]
         public bool? WhereFlag{ get; set; }
 
         /// <summary>
         /// 模版原始SQL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplateSql")]
+        [Newtonsoft.Json.JsonProperty("TemplateSql")]
         public string TemplateSql{ get; set; }
 
         /// <summary>
         /// 模版子维度：0.父维度类型,1.一致性: 枚举范围一致性,2.一致性：数值范围一致性,3.一致性：字段数据相关性
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubQualityDim")]
+        [Newtonsoft.Json.JsonProperty("SubQualityDim")]
         public ulong? SubQualityDim{ get; set; }
 
         /// <summary>
         /// 规则适用的目标数据对象类型（1：常量，2：离线表级，3：离线字段级别）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetObjectType")]
+        [Newtonsoft.Json.JsonProperty("TargetObjectType")]
         public ulong? TargetObjectType{ get; set; }
 
         /// <summary>
         /// 规则适用的目标数据对象类型（1：数值，2：字符串）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetObjectDataType")]
+        [Newtonsoft.Json.JsonProperty("TargetObjectDataType")]
         public ulong? TargetObjectDataType{ get; set; }
 
         /// <summary>
         /// 目标字段详细类型，INT、STRING
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetObjectDataTypeName")]
+        [Newtonsoft.Json.JsonProperty("TargetObjectDataTypeName")]
         public string TargetObjectDataTypeName{ get; set; }
 
         /// <summary>
         /// 目标字段名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetObjectValue")]
+        [Newtonsoft.Json.JsonProperty("TargetObjectValue")]
         public string TargetObjectValue{ get; set; }
 
         /// <summary>
         /// 源端对应的引擎类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceEngineTypes")]
+        [Newtonsoft.Json.JsonProperty("SourceEngineTypes")]
         public ulong?[] SourceEngineTypes{ get; set; }
 
         /// <summary>
         /// 表名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// 表负责人名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TableOwnerName")]
+        [Newtonsoft.Json.JsonProperty("TableOwnerName")]
         public string TableOwnerName{ get; set; }
 
         /// <summary>
         /// 执行策略信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecStrategy")]
+        [Newtonsoft.Json.JsonProperty("ExecStrategy")]
         public QualityRuleGroupExecStrategy ExecStrategy{ get; set; }
 
         /// <summary>
         /// 订阅信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Subscription")]
+        [Newtonsoft.Json.JsonProperty("Subscription")]
         public QualityRuleGroupSubscribe Subscription{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 数据源 id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceId")]
+        [Newtonsoft.Json.JsonProperty("DatasourceId")]
         public ulong? DatasourceId{ get; set; }
 
         /// <summary>
         /// 数据库 id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseId")]
+        [Newtonsoft.Json.JsonProperty("DatabaseId")]
         public string DatabaseId{ get; set; }
 
         /// <summary>
         /// 监控是否开启.0false,1true
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public long? MonitorStatus{ get; set; }
 
         /// <summary>
         /// 触发条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerCondition")]
+        [Newtonsoft.Json.JsonProperty("TriggerCondition")]
         public string TriggerCondition{ get; set; }
 
         /// <summary>
         /// 0或者未返回或者null：未定义，1：生产，2：开发
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DsEnvType")]
+        [Newtonsoft.Json.JsonProperty("DsEnvType")]
         public long? DsEnvType{ get; set; }
 
         /// <summary>
         /// 数据源类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public long? DatasourceType{ get; set; }
 
         /// <summary>
         /// 模式名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// 目标模式名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetSchemaName")]
+        [Newtonsoft.Json.JsonProperty("TargetSchemaName")]
         public string TargetSchemaName{ get; set; }
 
         /// <summary>
         /// 项目id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 项目名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatasourceName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceName")]
         public string DatasourceName{ get; set; }
 
         /// <summary>
         /// 数据库名称 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailMsg")]
+        [Newtonsoft.Json.JsonProperty("FailMsg")]
         public string FailMsg{ get; set; }
 
         /// <summary>
         /// 任务类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// 编排任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AspectTaskId")]
+        [Newtonsoft.Json.JsonProperty("AspectTaskId")]
         public string AspectTaskId{ get; set; }
 
         /// <summary>
         /// 数据目录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// 目标表的数据目录
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TargetCatalogName")]
+        [Newtonsoft.Json.JsonProperty("TargetCatalogName")]
         public string TargetCatalogName{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubItemGroup : AbstractModel
+    public class SubItemGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>子结构嵌套FieldsInfo结构</p>
         /// </summary>
-        [JsonProperty("Groups")]
+        [Newtonsoft.Json.JsonProperty("Groups")]
         public FieldsInfo[] Groups{ get; set; }
 
 

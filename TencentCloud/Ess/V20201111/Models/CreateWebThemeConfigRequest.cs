@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateWebThemeConfigRequest : AbstractModel
+    public class CreateWebThemeConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
@@ -35,20 +33,20 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li> **EMBED_WEB_THEME**：嵌入式主题（默认），web页面嵌入的主题风格配置</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("ThemeType")]
+        [Newtonsoft.Json.JsonProperty("ThemeType")]
         public string ThemeType{ get; set; }
 
         /// <summary>
         /// 电子签logo是否展示，主体颜色等配置项
         /// </summary>
-        [JsonProperty("WebThemeConfig")]
+        [Newtonsoft.Json.JsonProperty("WebThemeConfig")]
         public WebThemeConfig WebThemeConfig{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。
         /// 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
 

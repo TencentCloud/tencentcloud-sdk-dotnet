@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableEncryptionProtectionRequest : AbstractModel
+    public class EnableEncryptionProtectionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// kms加密配置
         /// </summary>
-        [JsonProperty("KMSConfiguration")]
+        [Newtonsoft.Json.JsonProperty("KMSConfiguration")]
         public KMSConfiguration KMSConfiguration{ get; set; }
 
 

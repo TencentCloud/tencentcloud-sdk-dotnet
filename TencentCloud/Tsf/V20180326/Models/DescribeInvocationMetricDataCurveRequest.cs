@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeInvocationMetricDataCurveRequest : AbstractModel
+    public class DescribeInvocationMetricDataCurveRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间，格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间，格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 查询时间粒度，单位秒。可选值：60、3600、86400
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 查询指标维度，不能为空
         /// </summary>
-        [JsonProperty("MetricDimensions")]
+        [Newtonsoft.Json.JsonProperty("MetricDimensions")]
         public MetricDimension[] MetricDimensions{ get; set; }
 
         /// <summary>
         /// 查询指标名，不能为空
         /// </summary>
-        [JsonProperty("Metrics")]
+        [Newtonsoft.Json.JsonProperty("Metrics")]
         public Metric[] Metrics{ get; set; }
 
         /// <summary>
         /// 视图视角。可选值：SERVER：服务端，CLIENT：客户端。默认为SERVER
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 类型。组件监控使用，可选值：SQL 或者 NoSQL
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

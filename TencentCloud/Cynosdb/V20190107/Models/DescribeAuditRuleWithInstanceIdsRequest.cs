@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditRuleWithInstanceIdsRequest : AbstractModel
+    public class DescribeAuditRuleWithInstanceIdsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。目前仅支持单个实例的查询。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
 

@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageBlur : AbstractModel
+    public class ImageBlur : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片模糊的操作类型。可选模式有：
         /// <li>Gaussian : 高斯模糊。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 模糊半径，取值范围为1 - 50。当 Type 取值为 Gaussian 时此字段有效。
         /// </summary>
-        [JsonProperty("Radius")]
+        [Newtonsoft.Json.JsonProperty("Radius")]
         public long? Radius{ get; set; }
 
         /// <summary>
         /// 正态分布的标准差，必须大于0。当 Type 取值为 Gaussian 时此字段有效。
         /// </summary>
-        [JsonProperty("Sigma")]
+        [Newtonsoft.Json.JsonProperty("Sigma")]
         public long? Sigma{ get; set; }
 
 

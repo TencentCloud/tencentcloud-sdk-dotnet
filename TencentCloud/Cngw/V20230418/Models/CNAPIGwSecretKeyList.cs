@@ -17,24 +17,28 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CNAPIGwSecretKeyList : AbstractModel
+    public class CNAPIGwSecretKeyList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 密钥列表
+        /// <p>密钥列表</p>
         /// </summary>
-        [JsonProperty("SecretKeys")]
+        [Newtonsoft.Json.JsonProperty("SecretKeys")]
         public CNAPIGwSecretKey[] SecretKeys{ get; set; }
 
         /// <summary>
-        /// 总数
+        /// <p>总数</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
+
+        /// <summary>
+        /// <p>当前可见且启用的、7 天内到期的消费者私有 API Key 数量；按基础筛选统计，不受分页及 ExpirationStatus 筛选影响。不适用时为 0。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExpiringSoonCount")]
+        public long? ExpiringSoonCount{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Cngw.V20230418.Models
         {
             this.SetParamArrayObj(map, prefix + "SecretKeys.", this.SecretKeys);
             this.SetParamSimple(map, prefix + "TotalCount", this.TotalCount);
+            this.SetParamSimple(map, prefix + "ExpiringSoonCount", this.ExpiringSoonCount);
         }
     }
 }

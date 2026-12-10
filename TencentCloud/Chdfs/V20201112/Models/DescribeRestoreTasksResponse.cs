@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRestoreTasksResponse : AbstractModel
+    public class DescribeRestoreTasksResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回热任务列表
         /// </summary>
-        [JsonProperty("RestoreTasks")]
+        [Newtonsoft.Json.JsonProperty("RestoreTasks")]
         public RestoreTask[] RestoreTasks{ get; set; }
 
         /// <summary>
         /// 标识是否已获取全量
         /// </summary>
-        [JsonProperty("IsOver")]
+        [Newtonsoft.Json.JsonProperty("IsOver")]
         public bool? IsOver{ get; set; }
 
         /// <summary>
         /// 下一次请求起始回热任务ID标记
         /// </summary>
-        [JsonProperty("NextRestoreTaskIdMarker")]
+        [Newtonsoft.Json.JsonProperty("NextRestoreTaskIdMarker")]
         public ulong? NextRestoreTaskIdMarker{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

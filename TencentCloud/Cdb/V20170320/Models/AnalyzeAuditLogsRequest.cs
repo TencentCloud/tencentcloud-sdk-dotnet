@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalyzeAuditLogsRequest : AbstractModel
+    public class AnalyzeAuditLogsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。可通过 [DescribeDBInstances](https://cloud.tencent.com/document/product/236/15872) 接口获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 要分析的日志开始时间，格式为："2023-02-16 00:00:20"。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 要分析的日志结束时间，格式为："2023-02-16 00:10:20"。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 聚合维度的排序条件。
         /// </summary>
-        [JsonProperty("AggregationConditions")]
+        [Newtonsoft.Json.JsonProperty("AggregationConditions")]
         public AggregationCondition[] AggregationConditions{ get; set; }
 
         /// <summary>
         /// 已废弃。
         /// </summary>
-        [JsonProperty("AuditLogFilter")]
+        [Newtonsoft.Json.JsonProperty("AuditLogFilter")]
         [System.Obsolete]
         public AuditLogFilter AuditLogFilter{ get; set; }
 
         /// <summary>
         /// 该过滤条件下的审计日志结果集作为分析日志。
         /// </summary>
-        [JsonProperty("LogFilter")]
+        [Newtonsoft.Json.JsonProperty("LogFilter")]
         public InstanceAuditLogFilters[] LogFilter{ get; set; }
 
 

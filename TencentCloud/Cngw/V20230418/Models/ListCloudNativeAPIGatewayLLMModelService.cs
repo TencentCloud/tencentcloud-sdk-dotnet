@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListCloudNativeAPIGatewayLLMModelService : AbstractModel
+    public class ListCloudNativeAPIGatewayLLMModelService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型服务数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 模型服务列表。
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public CloudNativeAPIGatewayLLMModelService[] DataList{ get; set; }
 
 

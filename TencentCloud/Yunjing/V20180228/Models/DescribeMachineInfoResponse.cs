@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMachineInfoResponse : AbstractModel
+    public class DescribeMachineInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器ip。
         /// </summary>
-        [JsonProperty("MachineIp")]
+        [Newtonsoft.Json.JsonProperty("MachineIp")]
         public string MachineIp{ get; set; }
 
         /// <summary>
         /// 受云镜保护天数。
         /// </summary>
-        [JsonProperty("ProtectDays")]
+        [Newtonsoft.Json.JsonProperty("ProtectDays")]
         public ulong? ProtectDays{ get; set; }
 
         /// <summary>
         /// 操作系统。
         /// </summary>
-        [JsonProperty("MachineOs")]
+        [Newtonsoft.Json.JsonProperty("MachineOs")]
         public string MachineOs{ get; set; }
 
         /// <summary>
         /// 主机名称。
         /// </summary>
-        [JsonProperty("MachineName")]
+        [Newtonsoft.Json.JsonProperty("MachineName")]
         public string MachineName{ get; set; }
 
         /// <summary>
@@ -53,31 +51,31 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>ONLINE： 在线</li>
         /// <li>OFFLINE：离线</li>
         /// </summary>
-        [JsonProperty("MachineStatus")]
+        [Newtonsoft.Json.JsonProperty("MachineStatus")]
         public string MachineStatus{ get; set; }
 
         /// <summary>
         /// CVM或BM主机唯一标识。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 主机外网IP。
         /// </summary>
-        [JsonProperty("MachineWanIp")]
+        [Newtonsoft.Json.JsonProperty("MachineWanIp")]
         public string MachineWanIp{ get; set; }
 
         /// <summary>
         /// CVM或BM主机唯一Uuid。
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 云镜客户端唯一Uuid。
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
@@ -85,13 +83,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>true：是</li>
         /// <li>false：否</li>
         /// </summary>
-        [JsonProperty("IsProVersion")]
+        [Newtonsoft.Json.JsonProperty("IsProVersion")]
         public bool? IsProVersion{ get; set; }
 
         /// <summary>
         /// 专业版开通时间。
         /// </summary>
-        [JsonProperty("ProVersionOpenDate")]
+        [Newtonsoft.Json.JsonProperty("ProVersionOpenDate")]
         public string ProVersionOpenDate{ get; set; }
 
         /// <summary>
@@ -99,13 +97,13 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>CVM: 虚拟主机</li>
         /// <li>BM: 黑石物理机</li>
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 机器所属地域。如：ap-guangzhou，ap-shanghai
         /// </summary>
-        [JsonProperty("MachineRegion")]
+        [Newtonsoft.Json.JsonProperty("MachineRegion")]
         public string MachineRegion{ get; set; }
 
         /// <summary>
@@ -113,25 +111,25 @@ namespace TencentCloud.Yunjing.V20180228.Models
         /// <li>POSTPAY: 表示后付费，即按量计费  </li>
         /// <li>PREPAY: 表示预付费，即包年包月</li>
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// 免费木马剩余检测数量。
         /// </summary>
-        [JsonProperty("FreeMalwaresLeft")]
+        [Newtonsoft.Json.JsonProperty("FreeMalwaresLeft")]
         public ulong? FreeMalwaresLeft{ get; set; }
 
         /// <summary>
         /// 免费漏洞剩余检测数量。
         /// </summary>
-        [JsonProperty("FreeVulsLeft")]
+        [Newtonsoft.Json.JsonProperty("FreeVulsLeft")]
         public ulong? FreeVulsLeft{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

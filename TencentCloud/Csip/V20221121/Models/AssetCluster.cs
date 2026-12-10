@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetCluster : AbstractModel
+    public class AssetCluster : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 租户id
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 租户uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 租户昵称
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("AssetName")]
+        [Newtonsoft.Json.JsonProperty("AssetName")]
         public string AssetName{ get; set; }
 
         /// <summary>
         /// 集群类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 集群创建时间
         /// </summary>
-        [JsonProperty("InstanceCreateTime")]
+        [Newtonsoft.Json.JsonProperty("InstanceCreateTime")]
         public string InstanceCreateTime{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -90,109 +88,109 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 6:卸载中 
         /// 7:卸载异常
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public long? ProtectStatus{ get; set; }
 
         /// <summary>
         /// 接入信息，不为空表示有接入异常信息
         /// </summary>
-        [JsonProperty("ProtectInfo")]
+        [Newtonsoft.Json.JsonProperty("ProtectInfo")]
         public string ProtectInfo{ get; set; }
 
         /// <summary>
         /// 私有网络id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 私有网络名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// kubernetes版本
         /// </summary>
-        [JsonProperty("KubernetesVersion")]
+        [Newtonsoft.Json.JsonProperty("KubernetesVersion")]
         public string KubernetesVersion{ get; set; }
 
         /// <summary>
         /// 运行时组件
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// 运行时组件版本
         /// </summary>
-        [JsonProperty("ComponentVersion")]
+        [Newtonsoft.Json.JsonProperty("ComponentVersion")]
         public string ComponentVersion{ get; set; }
 
         /// <summary>
         /// 组件状态
         /// </summary>
-        [JsonProperty("ComponentStatus")]
+        [Newtonsoft.Json.JsonProperty("ComponentStatus")]
         public string ComponentStatus{ get; set; }
 
         /// <summary>
         /// 体检时间
         /// </summary>
-        [JsonProperty("CheckTime")]
+        [Newtonsoft.Json.JsonProperty("CheckTime")]
         public string CheckTime{ get; set; }
 
         /// <summary>
         /// 关联主机数
         /// </summary>
-        [JsonProperty("MachineCount")]
+        [Newtonsoft.Json.JsonProperty("MachineCount")]
         public long? MachineCount{ get; set; }
 
         /// <summary>
         /// 关联pod数
         /// </summary>
-        [JsonProperty("PodCount")]
+        [Newtonsoft.Json.JsonProperty("PodCount")]
         public long? PodCount{ get; set; }
 
         /// <summary>
         /// 关联service数
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public long? ServiceCount{ get; set; }
 
         /// <summary>
         /// 漏洞风险
         /// </summary>
-        [JsonProperty("VulRisk")]
+        [Newtonsoft.Json.JsonProperty("VulRisk")]
         public long? VulRisk{ get; set; }
 
         /// <summary>
         /// 配置风险
         /// </summary>
-        [JsonProperty("CFGRisk")]
+        [Newtonsoft.Json.JsonProperty("CFGRisk")]
         public long? CFGRisk{ get; set; }
 
         /// <summary>
         /// 体检数
         /// </summary>
-        [JsonProperty("CheckCount")]
+        [Newtonsoft.Json.JsonProperty("CheckCount")]
         public long? CheckCount{ get; set; }
 
         /// <summary>
         /// 是否核心：1:核心，2:非核心
         /// </summary>
-        [JsonProperty("IsCore")]
+        [Newtonsoft.Json.JsonProperty("IsCore")]
         public long? IsCore{ get; set; }
 
         /// <summary>
         /// 是否新资产 1新
         /// </summary>
-        [JsonProperty("IsNewAsset")]
+        [Newtonsoft.Json.JsonProperty("IsNewAsset")]
         public ulong? IsNewAsset{ get; set; }
 
         /// <summary>
         /// 云资产类型：0：腾讯云，1：aws，2：azure
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
 

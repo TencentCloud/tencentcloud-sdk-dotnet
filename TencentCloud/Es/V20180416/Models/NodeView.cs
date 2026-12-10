@@ -17,139 +17,137 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeView : AbstractModel
+    public class NodeView : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点ID
         /// </summary>
-        [JsonProperty("NodeId")]
+        [Newtonsoft.Json.JsonProperty("NodeId")]
         public string NodeId{ get; set; }
 
         /// <summary>
         /// 节点IP
         /// </summary>
-        [JsonProperty("NodeIp")]
+        [Newtonsoft.Json.JsonProperty("NodeIp")]
         public string NodeIp{ get; set; }
 
         /// <summary>
         /// 节点是否可见
         /// </summary>
-        [JsonProperty("Visible")]
+        [Newtonsoft.Json.JsonProperty("Visible")]
         public float? Visible{ get; set; }
 
         /// <summary>
         /// 是否熔断
         /// </summary>
-        [JsonProperty("Break")]
+        [Newtonsoft.Json.JsonProperty("Break")]
         public float? Break{ get; set; }
 
         /// <summary>
         /// 节点总磁盘大小
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
         /// 磁盘使用率
         /// </summary>
-        [JsonProperty("DiskUsage")]
+        [Newtonsoft.Json.JsonProperty("DiskUsage")]
         public float? DiskUsage{ get; set; }
 
         /// <summary>
         /// 节点内存大小，单位GB
         /// </summary>
-        [JsonProperty("MemSize")]
+        [Newtonsoft.Json.JsonProperty("MemSize")]
         public long? MemSize{ get; set; }
 
         /// <summary>
         /// 内存使用率
         /// </summary>
-        [JsonProperty("MemUsage")]
+        [Newtonsoft.Json.JsonProperty("MemUsage")]
         public float? MemUsage{ get; set; }
 
         /// <summary>
         /// 节点cpu个数
         /// </summary>
-        [JsonProperty("CpuNum")]
+        [Newtonsoft.Json.JsonProperty("CpuNum")]
         public long? CpuNum{ get; set; }
 
         /// <summary>
         /// cpu使用率
         /// </summary>
-        [JsonProperty("CpuUsage")]
+        [Newtonsoft.Json.JsonProperty("CpuUsage")]
         public float? CpuUsage{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 节点角色
         /// </summary>
-        [JsonProperty("NodeRole")]
+        [Newtonsoft.Json.JsonProperty("NodeRole")]
         public string NodeRole{ get; set; }
 
         /// <summary>
         /// 节点HTTP IP
         /// </summary>
-        [JsonProperty("NodeHttpIp")]
+        [Newtonsoft.Json.JsonProperty("NodeHttpIp")]
         public string NodeHttpIp{ get; set; }
 
         /// <summary>
         /// JVM内存使用率
         /// </summary>
-        [JsonProperty("JvmMemUsage")]
+        [Newtonsoft.Json.JsonProperty("JvmMemUsage")]
         public float? JvmMemUsage{ get; set; }
 
         /// <summary>
         /// 节点分片数
         /// </summary>
-        [JsonProperty("ShardNum")]
+        [Newtonsoft.Json.JsonProperty("ShardNum")]
         public long? ShardNum{ get; set; }
 
         /// <summary>
         /// 节点上磁盘ID列表
         /// </summary>
-        [JsonProperty("DiskIds")]
+        [Newtonsoft.Json.JsonProperty("DiskIds")]
         public string[] DiskIds{ get; set; }
 
         /// <summary>
         /// 是否为隐藏可用区
         /// </summary>
-        [JsonProperty("Hidden")]
+        [Newtonsoft.Json.JsonProperty("Hidden")]
         public bool? Hidden{ get; set; }
 
         /// <summary>
         /// 是否充当协调节点的角色
         /// </summary>
-        [JsonProperty("IsCoordinationNode")]
+        [Newtonsoft.Json.JsonProperty("IsCoordinationNode")]
         public bool? IsCoordinationNode{ get; set; }
 
         /// <summary>
         /// CVM运行状态
         /// </summary>
-        [JsonProperty("CVMStatus")]
+        [Newtonsoft.Json.JsonProperty("CVMStatus")]
         public string CVMStatus{ get; set; }
 
         /// <summary>
         /// cvm绑定的置放群组的id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CVMDisasterRecoverGroupId")]
+        [Newtonsoft.Json.JsonProperty("CVMDisasterRecoverGroupId")]
         public string CVMDisasterRecoverGroupId{ get; set; }
 
         /// <summary>
         /// cvm绑定置放群组的状态。2: 已绑定；1: 绑定中；0: 未开启
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CVMDisasterRecoverGroupStatus")]
+        [Newtonsoft.Json.JsonProperty("CVMDisasterRecoverGroupStatus")]
         public long? CVMDisasterRecoverGroupStatus{ get; set; }
 
 

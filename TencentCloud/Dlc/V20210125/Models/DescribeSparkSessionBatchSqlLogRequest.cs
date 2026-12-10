@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSparkSessionBatchSqlLogRequest : AbstractModel
+    public class DescribeSparkSessionBatchSqlLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SparkSQL唯一标识
         /// </summary>
-        [JsonProperty("BatchId")]
+        [Newtonsoft.Json.JsonProperty("BatchId")]
         public string BatchId{ get; set; }
 
         /// <summary>
         /// 用户自定义主键，若不为空，则按照该值进行查询
         /// </summary>
-        [JsonProperty("CustomKey")]
+        [Newtonsoft.Json.JsonProperty("CustomKey")]
         public string CustomKey{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceCondition : AbstractModel
+    public class InstanceCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行类型
         /// </summary>
-        [JsonProperty("ExecutionSpace")]
+        [Newtonsoft.Json.JsonProperty("ExecutionSpace")]
         public string ExecutionSpace{ get; set; }
 
         /// <summary>
         /// 任务产品类型
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
 

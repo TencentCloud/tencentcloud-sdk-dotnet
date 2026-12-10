@@ -17,139 +17,137 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BudgetExtend : AbstractModel
+    public class BudgetExtend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 预算名称
         /// </summary>
-        [JsonProperty("BudgetName")]
+        [Newtonsoft.Json.JsonProperty("BudgetName")]
         public string BudgetName{ get; set; }
 
         /// <summary>
         /// 预算额度
         /// </summary>
-        [JsonProperty("BudgetQuota")]
+        [Newtonsoft.Json.JsonProperty("BudgetQuota")]
         public string BudgetQuota{ get; set; }
 
         /// <summary>
         /// DAY 天，MONTH 月度，QUARTER 季度 ，YEAR 年度
         /// </summary>
-        [JsonProperty("CycleType")]
+        [Newtonsoft.Json.JsonProperty("CycleType")]
         public string CycleType{ get; set; }
 
         /// <summary>
         /// BILL  系统账单，CONSUMPTION  消耗账单
         /// </summary>
-        [JsonProperty("BillType")]
+        [Newtonsoft.Json.JsonProperty("BillType")]
         public string BillType{ get; set; }
 
         /// <summary>
         /// COST 原价，REAL_COST 实际费用，CASH 现金，INCENTIVE 赠送金，VOUCHER 代金券，TRANSFER 分成金，TAX 税，AMOUNT_BEFORE_TAX 现金支付(税前)
         /// </summary>
-        [JsonProperty("FeeType")]
+        [Newtonsoft.Json.JsonProperty("FeeType")]
         public string FeeType{ get; set; }
 
         /// <summary>
         /// 有效期起始时间 2025-01-01
         /// </summary>
-        [JsonProperty("PeriodBegin")]
+        [Newtonsoft.Json.JsonProperty("PeriodBegin")]
         public string PeriodBegin{ get; set; }
 
         /// <summary>
         /// 有效期结束时间  2025-12-01
         /// </summary>
-        [JsonProperty("PeriodEnd")]
+        [Newtonsoft.Json.JsonProperty("PeriodEnd")]
         public string PeriodEnd{ get; set; }
 
         /// <summary>
         /// COST，USAGE，RI，SP
         /// </summary>
-        [JsonProperty("Dimensions")]
+        [Newtonsoft.Json.JsonProperty("Dimensions")]
         public string Dimensions{ get; set; }
 
         /// <summary>
         /// FIX 固定值，CYCLE 不同值
         /// </summary>
-        [JsonProperty("PlanType")]
+        [Newtonsoft.Json.JsonProperty("PlanType")]
         public string PlanType{ get; set; }
 
         /// <summary>
         /// 阈值提醒
         /// </summary>
-        [JsonProperty("WarnJson")]
+        [Newtonsoft.Json.JsonProperty("WarnJson")]
         public BudgetWarn[] WarnJson{ get; set; }
 
         /// <summary>
         /// 用户Uin
         /// </summary>
-        [JsonProperty("PayerUin")]
+        [Newtonsoft.Json.JsonProperty("PayerUin")]
         public ulong? PayerUin{ get; set; }
 
         /// <summary>
         /// 波动提醒
         /// </summary>
-        [JsonProperty("WaveThresholdJson")]
+        [Newtonsoft.Json.JsonProperty("WaveThresholdJson")]
         public WaveThresholdForm[] WaveThresholdJson{ get; set; }
 
         /// <summary>
         /// 预算备注
         /// </summary>
-        [JsonProperty("BudgetNote")]
+        [Newtonsoft.Json.JsonProperty("BudgetNote")]
         public string BudgetNote{ get; set; }
 
         /// <summary>
         /// 自定义发送对象信息
         /// </summary>
-        [JsonProperty("SendDetail")]
+        [Newtonsoft.Json.JsonProperty("SendDetail")]
         public string SendDetail{ get; set; }
 
         /// <summary>
         /// 0:默认uin发送
         /// </summary>
-        [JsonProperty("DefaultMode")]
+        [Newtonsoft.Json.JsonProperty("DefaultMode")]
         public long? DefaultMode{ get; set; }
 
         /// <summary>
         /// CUS 自定义预算，ZERO_COST 零支出预算模板，BY_MONTH 按月费用预算模板
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TemplateType")]
+        [Newtonsoft.Json.JsonProperty("TemplateType")]
         public string TemplateType{ get; set; }
 
         /// <summary>
         /// (1, "未超支"),
         /// (2, "超支")
         /// </summary>
-        [JsonProperty("MoneyStatus")]
+        [Newtonsoft.Json.JsonProperty("MoneyStatus")]
         public long? MoneyStatus{ get; set; }
 
         /// <summary>
         /// 提醒次数
         /// </summary>
-        [JsonProperty("RemindTimes")]
+        [Newtonsoft.Json.JsonProperty("RemindTimes")]
         public long? RemindTimes{ get; set; }
 
         /// <summary>
         /// 创建预算时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新预算时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 预算关联Id
         /// </summary>
-        [JsonProperty("BudgetId")]
+        [Newtonsoft.Json.JsonProperty("BudgetId")]
         public string BudgetId{ get; set; }
 
         /// <summary>
@@ -158,39 +156,39 @@ namespace TencentCloud.Billing.V20180709.Models
         /// FORECAST_HAS_DATA(设置了预测,且有预测数据)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HasForecast")]
+        [Newtonsoft.Json.JsonProperty("HasForecast")]
         public string HasForecast{ get; set; }
 
         /// <summary>
         /// 预测费用
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForecastCost")]
+        [Newtonsoft.Json.JsonProperty("ForecastCost")]
         public string ForecastCost{ get; set; }
 
         /// <summary>
         /// 预测进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ForecastProgress")]
+        [Newtonsoft.Json.JsonProperty("ForecastProgress")]
         public string ForecastProgress{ get; set; }
 
         /// <summary>
         /// 实际费用
         /// </summary>
-        [JsonProperty("RealCost")]
+        [Newtonsoft.Json.JsonProperty("RealCost")]
         public string RealCost{ get; set; }
 
         /// <summary>
         /// 自定义发送
         /// </summary>
-        [JsonProperty("BudgetSendInfoForm")]
+        [Newtonsoft.Json.JsonProperty("BudgetSendInfoForm")]
         public BudgetSendInfoDto[] BudgetSendInfoForm{ get; set; }
 
         /// <summary>
         /// 当前周期
         /// </summary>
-        [JsonProperty("CurDateDesc")]
+        [Newtonsoft.Json.JsonProperty("CurDateDesc")]
         public string CurDateDesc{ get; set; }
 
         /// <summary>
@@ -199,28 +197,28 @@ namespace TencentCloud.Billing.V20180709.Models
         /// UNACTIVATED 已失效
         /// ACTIVATED 待生效
         /// </summary>
-        [JsonProperty("BudgetStatus")]
+        [Newtonsoft.Json.JsonProperty("BudgetStatus")]
         public string BudgetStatus{ get; set; }
 
         /// <summary>
         /// 预算维度范围条件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DimensionsRange")]
+        [Newtonsoft.Json.JsonProperty("DimensionsRange")]
         public BudgetConditionsForm DimensionsRange{ get; set; }
 
         /// <summary>
         /// 预算进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BudgetProgress")]
+        [Newtonsoft.Json.JsonProperty("BudgetProgress")]
         public string BudgetProgress{ get; set; }
 
         /// <summary>
         /// 预算类型设置为计划预算时返回预算额度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BudgetQuotaJson")]
+        [Newtonsoft.Json.JsonProperty("BudgetQuotaJson")]
         public BudgetPlan[] BudgetQuotaJson{ get; set; }
 
 

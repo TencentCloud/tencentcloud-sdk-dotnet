@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExtMetricRequest : AbstractModel
+    public class DescribeExtMetricRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对外命名空间
         /// </summary>
-        [JsonProperty("ExtNamespace")]
+        [Newtonsoft.Json.JsonProperty("ExtNamespace")]
         public string ExtNamespace{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Charge : AbstractModel
+    public class Charge : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费类型，“PREPAID” 预付费，“POSTPAID_BY_HOUR” 后付费
         /// </summary>
-        [JsonProperty("ChargeType")]
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
         public string ChargeType{ get; set; }
 
         /// <summary>
         /// ChargeType为PREPAID时，必传，表示是否自动续费，1表示自动续费开启
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
         /// ChargeType为PREPAID时，必传，表示计费时间长度，多少个月
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GPUResourceStateCount : AbstractModel
+    public class GPUResourceStateCount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>准备中的资源数量，单位台。</p>
         /// </summary>
-        [JsonProperty("Delivering")]
+        [Newtonsoft.Json.JsonProperty("Delivering")]
         public long? Delivering{ get; set; }
 
         /// <summary>
         /// <p>已生效的资源数量，单位台；不等于当前可领取数量。</p>
         /// </summary>
-        [JsonProperty("Active")]
+        [Newtonsoft.Json.JsonProperty("Active")]
         public long? Active{ get; set; }
 
         /// <summary>
         /// <p>已隔离的资源数量，单位台。</p>
         /// </summary>
-        [JsonProperty("Isolated")]
+        [Newtonsoft.Json.JsonProperty("Isolated")]
         public long? Isolated{ get; set; }
 
         /// <summary>
         /// <p>正在释放的资源数量，单位台。</p>
         /// </summary>
-        [JsonProperty("Destroying")]
+        [Newtonsoft.Json.JsonProperty("Destroying")]
         public long? Destroying{ get; set; }
 
 

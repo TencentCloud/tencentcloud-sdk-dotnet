@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CommonTimeWindow : AbstractModel
+    public class CommonTimeWindow : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 周一的时间窗，格式如： 02:00-06:00
         /// </summary>
-        [JsonProperty("Monday")]
+        [Newtonsoft.Json.JsonProperty("Monday")]
         public string Monday{ get; set; }
 
         /// <summary>
         /// 周二的时间窗，格式如： 02:00-06:00
         /// </summary>
-        [JsonProperty("Tuesday")]
+        [Newtonsoft.Json.JsonProperty("Tuesday")]
         public string Tuesday{ get; set; }
 
         /// <summary>
         /// 周三的时间窗，格式如： 02:00-06:00
         /// </summary>
-        [JsonProperty("Wednesday")]
+        [Newtonsoft.Json.JsonProperty("Wednesday")]
         public string Wednesday{ get; set; }
 
         /// <summary>
         /// 周四的时间窗，格式如： 02:00-06:00
         /// </summary>
-        [JsonProperty("Thursday")]
+        [Newtonsoft.Json.JsonProperty("Thursday")]
         public string Thursday{ get; set; }
 
         /// <summary>
         /// 周五的时间窗，格式如： 02:00-06:00
         /// </summary>
-        [JsonProperty("Friday")]
+        [Newtonsoft.Json.JsonProperty("Friday")]
         public string Friday{ get; set; }
 
         /// <summary>
         /// 周六的时间窗，格式如： 02:00-06:00
         /// </summary>
-        [JsonProperty("Saturday")]
+        [Newtonsoft.Json.JsonProperty("Saturday")]
         public string Saturday{ get; set; }
 
         /// <summary>
         /// 周日的时间窗，格式如： 02:00-06:00
         /// </summary>
-        [JsonProperty("Sunday")]
+        [Newtonsoft.Json.JsonProperty("Sunday")]
         public string Sunday{ get; set; }
 
         /// <summary>
         /// 常规备份保留策略，weekly-按周备份，monthly-按月备份，默认为weekly
         /// </summary>
-        [JsonProperty("BackupPeriodStrategy")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodStrategy")]
         public string BackupPeriodStrategy{ get; set; }
 
         /// <summary>
         /// 如果设置为按月备份，需填入每月具体备份日期，相邻备份天数不得超过两天。例[1,4,7,9,11,14,17,19,22,25,28,30,31]
         /// </summary>
-        [JsonProperty("Days")]
+        [Newtonsoft.Json.JsonProperty("Days")]
         public long?[] Days{ get; set; }
 
         /// <summary>
         /// 月度备份时间窗，BackupPeriodStrategy为monthly时必填。格式如： 02:00-06:00
         /// </summary>
-        [JsonProperty("BackupPeriodTime")]
+        [Newtonsoft.Json.JsonProperty("BackupPeriodTime")]
         public string BackupPeriodTime{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnableSSOCamCheckRequest : AbstractModel
+    public class EnableSSOCamCheckRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Grafana 实例 ID，例如：grafana-abcdefgh
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 是否开启 cam 鉴权，true为开启，false 为不开启
         /// </summary>
-        [JsonProperty("EnableSSOCamCheck")]
+        [Newtonsoft.Json.JsonProperty("EnableSSOCamCheck")]
         public bool? EnableSSOCamCheck{ get; set; }
 
 

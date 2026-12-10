@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessValueInfo : AbstractModel
+    public class AccessValueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段类型，目前支持的类型有：long、text、double
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 字段的分词符，只有当字段类型为text时才有意义；输入字符串中的每个字符代表一个分词符
         /// </summary>
-        [JsonProperty("Tokenizer")]
+        [Newtonsoft.Json.JsonProperty("Tokenizer")]
         public string Tokenizer{ get; set; }
 
         /// <summary>
         /// 字段是否开启分析功能
         /// </summary>
-        [JsonProperty("SqlFlag")]
+        [Newtonsoft.Json.JsonProperty("SqlFlag")]
         public bool? SqlFlag{ get; set; }
 
         /// <summary>
         /// 是否包含中文
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ContainZH")]
+        [Newtonsoft.Json.JsonProperty("ContainZH")]
         public bool? ContainZH{ get; set; }
 
 

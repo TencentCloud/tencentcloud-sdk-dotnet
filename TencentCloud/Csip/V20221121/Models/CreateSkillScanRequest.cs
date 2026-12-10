@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSkillScanRequest : AbstractModel
+    public class CreateSkillScanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ZIP 文件内容的 Base64 编码
         /// 入参限制：文件大小上限 7MB（编码前），仅接受有效的 ZIP 格式
         /// </summary>
-        [JsonProperty("FileBase64")]
+        [Newtonsoft.Json.JsonProperty("FileBase64")]
         public string FileBase64{ get; set; }
 
         /// <summary>
         /// 文件名，用于服务端日志记录
         /// 参数格式：形如 my-skill.zip
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
 

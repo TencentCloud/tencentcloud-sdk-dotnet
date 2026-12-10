@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsyncRecognitionTasks : AbstractModel
+    public class AsyncRecognitionTasks : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public AsyncRecognitionTaskInfo[] Tasks{ get; set; }
 
 

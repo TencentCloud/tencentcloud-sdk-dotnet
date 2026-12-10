@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionListDetail : AbstractModel
+    public class RegionListDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -32,7 +30,7 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// BM 腾讯云黑石1.0 服务器
         /// Other  其他服务器(非腾讯云)
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
@@ -46,13 +44,13 @@ namespace TencentCloud.Cwp.V20180228.Models
         /// 7 Oracle
         /// 8 Digital Ocean
         /// </summary>
-        [JsonProperty("CloudFrom")]
+        [Newtonsoft.Json.JsonProperty("CloudFrom")]
         public ulong? CloudFrom{ get; set; }
 
         /// <summary>
         /// 地域列表
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public RegionInfo[] RegionList{ get; set; }
 
 

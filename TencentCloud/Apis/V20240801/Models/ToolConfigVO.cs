@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolConfigVO : AbstractModel
+    public class ToolConfigVO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工具名称
         /// </summary>
-        [JsonProperty("ToolName")]
+        [Newtonsoft.Json.JsonProperty("ToolName")]
         public string ToolName{ get; set; }
 
         /// <summary>
         /// 是否开启限流配置
         /// </summary>
-        [JsonProperty("InvokeLimitConfigStatus")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfigStatus")]
         public bool? InvokeLimitConfigStatus{ get; set; }
 
         /// <summary>
         /// 限流配置
         /// </summary>
-        [JsonProperty("InvokeLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfig")]
         public InvokeLimitConfigDTO InvokeLimitConfig{ get; set; }
 
         /// <summary>
         /// 绑定安全规则（响应）
         /// </summary>
-        [JsonProperty("McpSecurityRules")]
+        [Newtonsoft.Json.JsonProperty("McpSecurityRules")]
         public BindMcpSecurityRuleVO[] McpSecurityRules{ get; set; }
 
 

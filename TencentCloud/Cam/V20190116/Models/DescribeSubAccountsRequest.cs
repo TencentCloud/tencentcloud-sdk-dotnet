@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubAccountsRequest : AbstractModel
+    public class DescribeSubAccountsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 子用户UIN列表，最多支持50个UIN
         /// </summary>
-        [JsonProperty("FilterSubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("FilterSubAccountUin")]
         public ulong?[] FilterSubAccountUin{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDeviceVirtualGroupsPageRsp : AbstractModel
+    public class DescribeDeviceVirtualGroupsPageRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页公共对象
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public Paging Page{ get; set; }
 
         /// <summary>
         /// 终端自定义分组列表数据
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public DeviceVirtualDeviceGroupsDetail[] Items{ get; set; }
 
 

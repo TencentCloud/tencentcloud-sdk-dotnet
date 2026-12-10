@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpTableConfig : AbstractModel
+    public class IpTableConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>on：开启；</li>
         /// <li>off：关闭；</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 基础管控规则。如果为null，默认使用历史配置。
         /// </summary>
-        [JsonProperty("IpTableRules")]
+        [Newtonsoft.Json.JsonProperty("IpTableRules")]
         public IpTableRule[] IpTableRules{ get; set; }
 
 

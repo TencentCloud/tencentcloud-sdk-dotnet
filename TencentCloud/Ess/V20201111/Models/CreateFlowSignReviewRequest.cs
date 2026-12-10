@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFlowSignReviewRequest : AbstractModel
+    public class CreateFlowSignReviewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li>建议开发者妥善保存此流程ID，以便于顺利进行后续操作。</li>
         /// <li>可登录腾讯电子签控制台，在 "合同"->"合同中心" 中查看某个合同的FlowId(在页面中展示为合同ID)。</li></ul>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
@@ -45,20 +43,20 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>REJECT: 审核拒绝</li>
         /// <li>SIGN_REJECT:拒签(流程结束)</li></ul>
         /// </summary>
-        [JsonProperty("ReviewType")]
+        [Newtonsoft.Json.JsonProperty("ReviewType")]
         public string ReviewType{ get; set; }
 
         /// <summary>
         /// 代理相关应用信息，如集团主企业代子企业操作的场景中ProxyOrganizationId必填
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 审核节点的签署人标志，用于指定当前审核的签署方
         /// <ul><li>**如果签署审核节点是个人， 此参数必填**。</li></ul>
         /// </summary>
-        [JsonProperty("RecipientId")]
+        [Newtonsoft.Json.JsonProperty("RecipientId")]
         public string RecipientId{ get; set; }
 
         /// <summary>
@@ -69,7 +67,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 如果审核节点是个人，则操作类型只能为SignReview。
         /// </summary>
-        [JsonProperty("OperateType")]
+        [Newtonsoft.Json.JsonProperty("OperateType")]
         public string OperateType{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li>当ReviewType 是拒绝（SIGN_REJECT） 时此字段必填。</li></ul>
         /// 
         /// </summary>
-        [JsonProperty("ReviewMessage")]
+        [Newtonsoft.Json.JsonProperty("ReviewMessage")]
         public string ReviewMessage{ get; set; }
 
 

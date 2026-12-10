@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceMergeInfo : AbstractModel
+    public class FaceMergeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 融合图片
         /// </summary>
-        [JsonProperty("MergeFaceImage")]
+        [Newtonsoft.Json.JsonProperty("MergeFaceImage")]
         public Image MergeFaceImage{ get; set; }
 
         /// <summary>
         /// 上传的图片人脸位置信息（人脸框）
         /// Width、Height >= 30。
         /// </summary>
-        [JsonProperty("MergeFaceRect")]
+        [Newtonsoft.Json.JsonProperty("MergeFaceRect")]
         public FaceRect MergeFaceRect{ get; set; }
 
         /// <summary>
         /// 素材人脸ID，不填默认取上传图片中最大人脸。
         /// </summary>
-        [JsonProperty("TemplateFaceID")]
+        [Newtonsoft.Json.JsonProperty("TemplateFaceID")]
         public string TemplateFaceID{ get; set; }
 
 

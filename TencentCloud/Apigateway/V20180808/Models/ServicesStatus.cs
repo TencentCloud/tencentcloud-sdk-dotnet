@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apigateway.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServicesStatus : AbstractModel
+    public class ServicesStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务列表总数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 服务列表详情。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceSet")]
+        [Newtonsoft.Json.JsonProperty("ServiceSet")]
         public Service[] ServiceSet{ get; set; }
 
 

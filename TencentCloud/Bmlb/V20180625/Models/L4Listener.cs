@@ -17,137 +17,135 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class L4Listener : AbstractModel
+    public class L4Listener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID。
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 用户自定义的监听器名称。
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 负载均衡实例监听器协议类型，可选值tcp，udp。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 负载均衡监听器的监听接口，可选值1~65535。
         /// </summary>
-        [JsonProperty("LoadBalancerPort")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerPort")]
         public long? LoadBalancerPort{ get; set; }
 
         /// <summary>
         /// 用于计费模式为固定带宽计费，指定监听器最大带宽值，可选值：0-1000，单位：Mbps。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public long? Bandwidth{ get; set; }
 
         /// <summary>
         /// 监听器的类别：L4Listener（四层监听器），L7Listener（七层监听器）。
         /// </summary>
-        [JsonProperty("ListenerType")]
+        [Newtonsoft.Json.JsonProperty("ListenerType")]
         public string ListenerType{ get; set; }
 
         /// <summary>
         /// 会话保持时间。单位：秒
         /// </summary>
-        [JsonProperty("SessionExpire")]
+        [Newtonsoft.Json.JsonProperty("SessionExpire")]
         public long? SessionExpire{ get; set; }
 
         /// <summary>
         /// 是否开启了检查：1（开启）、0（关闭）。
         /// </summary>
-        [JsonProperty("HealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("HealthSwitch")]
         public long? HealthSwitch{ get; set; }
 
         /// <summary>
         /// 响应超时时间，单位：秒。
         /// </summary>
-        [JsonProperty("TimeOut")]
+        [Newtonsoft.Json.JsonProperty("TimeOut")]
         public long? TimeOut{ get; set; }
 
         /// <summary>
         /// 检查间隔，单位：秒。
         /// </summary>
-        [JsonProperty("IntervalTime")]
+        [Newtonsoft.Json.JsonProperty("IntervalTime")]
         public long? IntervalTime{ get; set; }
 
         /// <summary>
         /// 负载均衡监听器健康阈值，默认值：3，表示当连续探测三次健康则表示该转发正常，可选值：2-10，单位：次。
         /// </summary>
-        [JsonProperty("HealthNum")]
+        [Newtonsoft.Json.JsonProperty("HealthNum")]
         public long? HealthNum{ get; set; }
 
         /// <summary>
         /// 负载均衡监听器不健康阈值，默认值：3，表示当连续探测三次不健康则表示该转发不正常，可选值：2-10，单位：次。
         /// </summary>
-        [JsonProperty("UnhealthNum")]
+        [Newtonsoft.Json.JsonProperty("UnhealthNum")]
         public long? UnhealthNum{ get; set; }
 
         /// <summary>
         /// 是否开启自定义健康检查：1（开启）、0（关闭）。默认值0，表示关闭。（该字段在健康检查开启的情况下才生效）
         /// </summary>
-        [JsonProperty("CustomHealthSwitch")]
+        [Newtonsoft.Json.JsonProperty("CustomHealthSwitch")]
         public long? CustomHealthSwitch{ get; set; }
 
         /// <summary>
         /// 自定义健康探测内容类型，可选值：text（文本）、hexadecimal（十六进制）。
         /// </summary>
-        [JsonProperty("InputType")]
+        [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
         /// 探测内容类型为文本方式时，针对请求文本中换行替换方式。可选值：1（替换为LF）、2（替换为CR）、3（替换为LF+CR）。
         /// </summary>
-        [JsonProperty("LineSeparatorType")]
+        [Newtonsoft.Json.JsonProperty("LineSeparatorType")]
         public long? LineSeparatorType{ get; set; }
 
         /// <summary>
         /// 自定义探测请求内容。
         /// </summary>
-        [JsonProperty("HealthRequest")]
+        [Newtonsoft.Json.JsonProperty("HealthRequest")]
         public string HealthRequest{ get; set; }
 
         /// <summary>
         /// 自定义探测返回内容。
         /// </summary>
-        [JsonProperty("HealthResponse")]
+        [Newtonsoft.Json.JsonProperty("HealthResponse")]
         public string HealthResponse{ get; set; }
 
         /// <summary>
         /// 是否开启toa：1（开启）、0（关闭）。
         /// </summary>
-        [JsonProperty("ToaFlag")]
+        [Newtonsoft.Json.JsonProperty("ToaFlag")]
         public long? ToaFlag{ get; set; }
 
         /// <summary>
         /// 监听器当前状态（0代表创建中，1代表正常运行，2代表创建失败，3代表删除中，4代表删除失败）。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 创建时间戳。
         /// </summary>
-        [JsonProperty("AddTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AddTimestamp")]
         public string AddTimestamp{ get; set; }
 
         /// <summary>
         /// 转发后端服务器调度类型。
         /// </summary>
-        [JsonProperty("BalanceMode")]
+        [Newtonsoft.Json.JsonProperty("BalanceMode")]
         public string BalanceMode{ get; set; }
 
 

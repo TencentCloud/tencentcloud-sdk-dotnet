@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleCacheConfig : AbstractModel
+    public class RuleCacheConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缓存配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cache")]
+        [Newtonsoft.Json.JsonProperty("Cache")]
         public CacheConfigCache Cache{ get; set; }
 
         /// <summary>
         /// 不缓存配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NoCache")]
+        [Newtonsoft.Json.JsonProperty("NoCache")]
         public CacheConfigNoCache NoCache{ get; set; }
 
         /// <summary>
         /// 遵循源站配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FollowOrigin")]
+        [Newtonsoft.Json.JsonProperty("FollowOrigin")]
         public CacheConfigFollowOrigin FollowOrigin{ get; set; }
 
 

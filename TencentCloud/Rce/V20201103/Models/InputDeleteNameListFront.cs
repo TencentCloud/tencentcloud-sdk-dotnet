@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputDeleteNameListFront : AbstractModel
+    public class InputDeleteNameListFront : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名单ID
         /// </summary>
-        [JsonProperty("NameListId")]
+        [Newtonsoft.Json.JsonProperty("NameListId")]
         public long? NameListId{ get; set; }
 
 

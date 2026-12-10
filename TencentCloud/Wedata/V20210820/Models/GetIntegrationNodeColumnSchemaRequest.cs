@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetIntegrationNodeColumnSchemaRequest : AbstractModel
+    public class GetIntegrationNodeColumnSchemaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 字段示例（json格式）
         /// </summary>
-        [JsonProperty("ColumnContent")]
+        [Newtonsoft.Json.JsonProperty("ColumnContent")]
         public string ColumnContent{ get; set; }
 
         /// <summary>
         /// 数据源类型 MYSQL|HIVE|KAFKA|ES|MONGODB|REST_API|SYBASE|TIDB|DORIS|DM|
         /// </summary>
-        [JsonProperty("DatasourceType")]
+        [Newtonsoft.Json.JsonProperty("DatasourceType")]
         public string DatasourceType{ get; set; }
 
 

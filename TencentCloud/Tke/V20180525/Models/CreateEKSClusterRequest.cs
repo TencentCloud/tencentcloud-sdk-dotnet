@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEKSClusterRequest : AbstractModel
+    public class CreateEKSClusterRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// k8s版本号。可为1.18.4 1.20.6。
         /// </summary>
-        [JsonProperty("K8SVersion")]
+        [Newtonsoft.Json.JsonProperty("K8SVersion")]
         public string K8SVersion{ get; set; }
 
         /// <summary>
         /// vpc 的Id
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 集群名称
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 子网Id 列表
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
         /// 集群描述信息
         /// </summary>
-        [JsonProperty("ClusterDesc")]
+        [Newtonsoft.Json.JsonProperty("ClusterDesc")]
         public string ClusterDesc{ get; set; }
 
         /// <summary>
         /// Service CIDR 或 Serivce 所在子网Id
         /// </summary>
-        [JsonProperty("ServiceSubnetId")]
+        [Newtonsoft.Json.JsonProperty("ServiceSubnetId")]
         public string ServiceSubnetId{ get; set; }
 
         /// <summary>
         /// 集群自定义的Dns服务器信息
         /// </summary>
-        [JsonProperty("DnsServers")]
+        [Newtonsoft.Json.JsonProperty("DnsServers")]
         public DnsServerConf[] DnsServers{ get; set; }
 
         /// <summary>
         /// 扩展参数。须是map[string]string 的json 格式。
         /// </summary>
-        [JsonProperty("ExtraParam")]
+        [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
         /// 是否在用户集群内开启Dns。默认为true
         /// </summary>
-        [JsonProperty("EnableVpcCoreDNS")]
+        [Newtonsoft.Json.JsonProperty("EnableVpcCoreDNS")]
         public bool? EnableVpcCoreDNS{ get; set; }
 
         /// <summary>
         /// 标签描述列表。通过指定该参数可以同时绑定标签到相应的资源实例，当前仅支持绑定标签到集群实例。
         /// </summary>
-        [JsonProperty("TagSpecification")]
+        [Newtonsoft.Json.JsonProperty("TagSpecification")]
         public TagSpecification[] TagSpecification{ get; set; }
 
         /// <summary>
         /// 子网信息列表
         /// </summary>
-        [JsonProperty("SubnetInfos")]
+        [Newtonsoft.Json.JsonProperty("SubnetInfos")]
         public SubnetInfos[] SubnetInfos{ get; set; }
 
 

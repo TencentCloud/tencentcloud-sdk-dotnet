@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayBalancedService : AbstractModel
+    public class CloudNativeAPIGatewayBalancedService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务 ID，作为入参时，必填
         /// </summary>
-        [JsonProperty("ServiceID")]
+        [Newtonsoft.Json.JsonProperty("ServiceID")]
         public string ServiceID{ get; set; }
 
         /// <summary>
         /// 服务名称，作为入参时，无意义
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// Upstream 名称，作为入参时，无意义
         /// </summary>
-        [JsonProperty("UpstreamName")]
+        [Newtonsoft.Json.JsonProperty("UpstreamName")]
         public string UpstreamName{ get; set; }
 
         /// <summary>
         /// 百分比，10 即 10%，范围0-100
         /// </summary>
-        [JsonProperty("Percent")]
+        [Newtonsoft.Json.JsonProperty("Percent")]
         public float? Percent{ get; set; }
 
 

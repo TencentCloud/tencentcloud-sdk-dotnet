@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetModelVersionRsp : AbstractModel
+    public class GetModelVersionRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型详情
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public ModelVersionInfo ModelVersion{ get; set; }
 
 

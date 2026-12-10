@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliverSummary : AbstractModel
+    public class DeliverSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 投递类型，store（存储类），mq（消息通道）
         /// </summary>
-        [JsonProperty("DeliverType")]
+        [Newtonsoft.Json.JsonProperty("DeliverType")]
         public string DeliverType{ get; set; }
 
         /// <summary>
         /// 投递子类型：cls，ckafka。
         /// </summary>
-        [JsonProperty("DeliverSubType")]
+        [Newtonsoft.Json.JsonProperty("DeliverSubType")]
         public string DeliverSubType{ get; set; }
 
         /// <summary>
         /// 投递者
         /// </summary>
-        [JsonProperty("DeliverConsumer")]
+        [Newtonsoft.Json.JsonProperty("DeliverConsumer")]
         public string DeliverConsumer{ get; set; }
 
         /// <summary>
         /// 投递者名称
         /// </summary>
-        [JsonProperty("DeliverConsumerName")]
+        [Newtonsoft.Json.JsonProperty("DeliverConsumerName")]
         public string DeliverConsumerName{ get; set; }
 
         /// <summary>
         /// 投递异常错误
         /// </summary>
-        [JsonProperty("DeliverError")]
+        [Newtonsoft.Json.JsonProperty("DeliverError")]
         public string DeliverError{ get; set; }
 
 

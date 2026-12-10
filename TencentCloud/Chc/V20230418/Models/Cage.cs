@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Cage : AbstractModel
+    public class Cage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 围笼名称
         /// </summary>
-        [JsonProperty("CageName")]
+        [Newtonsoft.Json.JsonProperty("CageName")]
         public string CageName{ get; set; }
 
         /// <summary>
         /// 围笼审核人账号ID
         /// </summary>
-        [JsonProperty("CheckerSet")]
+        [Newtonsoft.Json.JsonProperty("CheckerSet")]
         public string[] CheckerSet{ get; set; }
 
 

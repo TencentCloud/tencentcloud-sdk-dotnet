@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubmitAuditManagerRequest : AbstractModel
+    public class SubmitAuditManagerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 管理人ID
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public long? ManagerId{ get; set; }
 
 

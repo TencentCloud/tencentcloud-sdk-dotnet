@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSkillShareRequest : AbstractModel
+    public class CreateSkillShareRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>必填，申请备注（弹窗&quot;申请备注&quot;）</p>
         /// </summary>
-        [JsonProperty("ApplyRemark")]
+        [Newtonsoft.Json.JsonProperty("ApplyRemark")]
         public string ApplyRemark{ get; set; }
 
         /// <summary>
         /// <p>必填，原skill_id</p>
         /// </summary>
-        [JsonProperty("SkillId")]
+        [Newtonsoft.Json.JsonProperty("SkillId")]
         public string SkillId{ get; set; }
 
         /// <summary>
         /// <p>空间ID，必填</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>必填，被共享的版本id（必须高于已共享版本）</p>
         /// </summary>
-        [JsonProperty("VersionId")]
+        [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }
 
         /// <summary>
         /// <p>共享配置</p>
         /// </summary>
-        [JsonProperty("CorpShareConfig")]
+        [Newtonsoft.Json.JsonProperty("CorpShareConfig")]
         public SkillCorpShareConfig CorpShareConfig{ get; set; }
 
 

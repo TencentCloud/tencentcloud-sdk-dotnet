@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDspmCkafkaStopRequest : AbstractModel
+    public class ModifyDspmCkafkaStopRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志投递类型的配置
         /// </summary>
-        [JsonProperty("LogDeliveryInfo")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryInfo")]
         public LogDeliveryInfo[] LogDeliveryInfo{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

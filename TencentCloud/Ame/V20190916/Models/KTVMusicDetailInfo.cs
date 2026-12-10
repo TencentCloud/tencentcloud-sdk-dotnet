@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVMusicDetailInfo : AbstractModel
+    public class KTVMusicDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 即使广播曲库歌曲基础信息
         /// </summary>
-        [JsonProperty("KTVMusicBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("KTVMusicBaseInfo")]
         public KTVMusicBaseInfo KTVMusicBaseInfo{ get; set; }
 
         /// <summary>
         /// 播放凭证
         /// </summary>
-        [JsonProperty("PlayToken")]
+        [Newtonsoft.Json.JsonProperty("PlayToken")]
         public string PlayToken{ get; set; }
 
         /// <summary>
         /// 歌词下载地址
         /// </summary>
-        [JsonProperty("LyricsUrl")]
+        [Newtonsoft.Json.JsonProperty("LyricsUrl")]
         public string LyricsUrl{ get; set; }
 
         /// <summary>
         /// 歌曲规格信息列表
         /// </summary>
-        [JsonProperty("DefinitionInfoSet")]
+        [Newtonsoft.Json.JsonProperty("DefinitionInfoSet")]
         public KTVMusicDefinitionInfo[] DefinitionInfoSet{ get; set; }
 
         /// <summary>
         /// 音高数据文件下载地址
         /// </summary>
-        [JsonProperty("MidiJsonUrl")]
+        [Newtonsoft.Json.JsonProperty("MidiJsonUrl")]
         public string MidiJsonUrl{ get; set; }
 
         /// <summary>
         /// 副歌片段数据列表
         /// </summary>
-        [JsonProperty("ChorusClipSet")]
+        [Newtonsoft.Json.JsonProperty("ChorusClipSet")]
         public ChorusClip[] ChorusClipSet{ get; set; }
 
         /// <summary>
         /// 前奏间隔，单位：毫秒；注：若参数返回为0则无人声部分
         /// </summary>
-        [JsonProperty("PreludeInterval")]
+        [Newtonsoft.Json.JsonProperty("PreludeInterval")]
         public long? PreludeInterval{ get; set; }
 
 

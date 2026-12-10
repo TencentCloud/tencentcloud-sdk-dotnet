@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KongUpstreamList : AbstractModel
+    public class KongUpstreamList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("UpstreamList")]
+        [Newtonsoft.Json.JsonProperty("UpstreamList")]
         public KongUpstreamPreview[] UpstreamList{ get; set; }
 
 

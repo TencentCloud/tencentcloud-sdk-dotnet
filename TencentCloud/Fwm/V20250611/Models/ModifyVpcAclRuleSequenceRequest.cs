@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyVpcAclRuleSequenceRequest : AbstractModel
+    public class ModifyVpcAclRuleSequenceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 序号调整列表
         /// </summary>
-        [JsonProperty("Sequences")]
+        [Newtonsoft.Json.JsonProperty("Sequences")]
         public SequenceIndex[] Sequences{ get; set; }
 
 

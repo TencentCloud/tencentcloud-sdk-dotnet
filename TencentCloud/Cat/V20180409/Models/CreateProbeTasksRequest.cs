@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cat.V20180409.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateProbeTasksRequest : AbstractModel
+    public class CreateProbeTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>批量任务名-地址</p>
         /// </summary>
-        [JsonProperty("BatchTasks")]
+        [Newtonsoft.Json.JsonProperty("BatchTasks")]
         public ProbeTaskBasicConfiguration[] BatchTasks{ get; set; }
 
         /// <summary>
         /// <p>任务类型，如1、2、3、4、5、6、7；1-页面性能、2-文件上传、3-文件下载、4-端口性能、5-网络质量、6-音视频体验、7-域名whois</p>
         /// </summary>
-        [JsonProperty("TaskType")]
+        [Newtonsoft.Json.JsonProperty("TaskType")]
         public long? TaskType{ get; set; }
 
         /// <summary>
         /// <p>拨测节点，如10001，具体拨测地域运营商对应的拨测点编号可联系云拨测确认。</p>
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public string[] Nodes{ get; set; }
 
         /// <summary>
         /// <p>拨测间隔，单位为分钟</p>
         /// </summary>
-        [JsonProperty("Interval")]
+        [Newtonsoft.Json.JsonProperty("Interval")]
         public long? Interval{ get; set; }
 
         /// <summary>
         /// <p>拨测参数，详细可参考云拨测官方文档,链接:https://cloud.tencent.com/document/product/248/87308#createprobetasks。</p>
         /// </summary>
-        [JsonProperty("Parameters")]
+        [Newtonsoft.Json.JsonProperty("Parameters")]
         public string Parameters{ get; set; }
 
         /// <summary>
         /// <p>任务分类</p><li>1 = PC</li><li> 2 = Mobile </li>
         /// </summary>
-        [JsonProperty("TaskCategory")]
+        [Newtonsoft.Json.JsonProperty("TaskCategory")]
         public long? TaskCategory{ get; set; }
 
         /// <summary>
         /// <p>定时任务cron表达式</p>
         /// </summary>
-        [JsonProperty("Cron")]
+        [Newtonsoft.Json.JsonProperty("Cron")]
         public string Cron{ get; set; }
 
         /// <summary>
         /// <p>资源标签值</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// <p>测试类型，包含定时测试与即时测试。0-定时拨测，其它表示即时拨测。</p>
         /// </summary>
-        [JsonProperty("ProbeType")]
+        [Newtonsoft.Json.JsonProperty("ProbeType")]
         public ulong? ProbeType{ get; set; }
 
         /// <summary>
         /// <p>插件类型，如CDN，详情参考云拨测官方文档。</p>
         /// </summary>
-        [JsonProperty("PluginSource")]
+        [Newtonsoft.Json.JsonProperty("PluginSource")]
         public string PluginSource{ get; set; }
 
         /// <summary>
         /// <p>客户端ID</p>
         /// </summary>
-        [JsonProperty("ClientNum")]
+        [Newtonsoft.Json.JsonProperty("ClientNum")]
         public string ClientNum{ get; set; }
 
         /// <summary>
         /// <p>拨测点IP类型：0-不限制IP类型，1-IPv4，2-IPv6</p>
         /// </summary>
-        [JsonProperty("NodeIpType")]
+        [Newtonsoft.Json.JsonProperty("NodeIpType")]
         public long? NodeIpType{ get; set; }
 
         /// <summary>
         /// <p>供应商子账户同步标志</p>
         /// </summary>
-        [JsonProperty("SubSyncFlag")]
+        [Newtonsoft.Json.JsonProperty("SubSyncFlag")]
         public long? SubSyncFlag{ get; set; }
 
         /// <summary>
         /// <p>创建者名称</p>
         /// </summary>
-        [JsonProperty("RtxName")]
+        [Newtonsoft.Json.JsonProperty("RtxName")]
         public string RtxName{ get; set; }
 
 

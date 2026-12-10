@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDLPFileDetectionTaskRequest : AbstractModel
+    public class CreateDLPFileDetectionTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件下载链接，要求公网可访问，GET方式访问后为文件
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 文件名，带后缀
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Ioa.V20220601.Models
         /// 
         /// > 请注意：不同文件使用相同md5送检，会命中缓存得到旧的检测结果
         /// </summary>
-        [JsonProperty("FileMd5")]
+        [Newtonsoft.Json.JsonProperty("FileMd5")]
         public string FileMd5{ get; set; }
 
         /// <summary>
         /// 管理域实例ID，用于CAM管理域权限分配
         /// </summary>
-        [JsonProperty("DomainInstanceId")]
+        [Newtonsoft.Json.JsonProperty("DomainInstanceId")]
         public string DomainInstanceId{ get; set; }
 
         /// <summary>
         /// 回调地址，暂时未使用
         /// </summary>
-        [JsonProperty("CallBackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallBackUrl")]
         public string CallBackUrl{ get; set; }
 
 

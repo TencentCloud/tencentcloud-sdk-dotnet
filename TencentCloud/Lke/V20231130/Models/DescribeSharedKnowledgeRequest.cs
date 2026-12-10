@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSharedKnowledgeRequest : AbstractModel
+    public class DescribeSharedKnowledgeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 共享知识库业务ID
         /// </summary>
-        [JsonProperty("KnowledgeBizId")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeBizId")]
         public string KnowledgeBizId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PatientFamilyHistory : AbstractModel
+    public class PatientFamilyHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 家族病史 如家族病史不能分开，可传入此字段
         /// </summary>
-        [JsonProperty("FamilyDiseaseHistory")]
+        [Newtonsoft.Json.JsonProperty("FamilyDiseaseHistory")]
         public string FamilyDiseaseHistory{ get; set; }
 
         /// <summary>
         /// 关系
         /// </summary>
-        [JsonProperty("Relation")]
+        [Newtonsoft.Json.JsonProperty("Relation")]
         public string Relation{ get; set; }
 
         /// <summary>
         /// 当前情况
         /// </summary>
-        [JsonProperty("CurrentSituation")]
+        [Newtonsoft.Json.JsonProperty("CurrentSituation")]
         public string CurrentSituation{ get; set; }
 
 

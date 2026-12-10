@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TimelineInformation : AbstractModel
+    public class TimelineInformation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时间轴
         /// </summary>
-        [JsonProperty("Timeline")]
+        [Newtonsoft.Json.JsonProperty("Timeline")]
         public TimelineEvent[] Timeline{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

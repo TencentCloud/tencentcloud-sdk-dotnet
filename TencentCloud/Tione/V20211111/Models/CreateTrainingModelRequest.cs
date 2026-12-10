@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTrainingModelRequest : AbstractModel
+    public class CreateTrainingModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,121 +28,121 @@ namespace TencentCloud.Tione.V20211111.Models
         /// VERSION：导入新版本
         /// EXIST：导入现有版本
         /// </summary>
-        [JsonProperty("ImportMethod")]
+        [Newtonsoft.Json.JsonProperty("ImportMethod")]
         public string ImportMethod{ get; set; }
 
         /// <summary>
         /// 推理环境来源（SYSTEM/CUSTOM）
         /// </summary>
-        [JsonProperty("ReasoningEnvironmentSource")]
+        [Newtonsoft.Json.JsonProperty("ReasoningEnvironmentSource")]
         public string ReasoningEnvironmentSource{ get; set; }
 
         /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
-        [JsonProperty("TiProjectId")]
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
         /// <summary>
         /// 模型名称，不超过60个字符，仅支持中英文、数字、下划线"_"、短横"-"，只能以中英文、数字开头
         /// </summary>
-        [JsonProperty("TrainingModelName")]
+        [Newtonsoft.Json.JsonProperty("TrainingModelName")]
         public string TrainingModelName{ get; set; }
 
         /// <summary>
         /// 标签配置
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 训练任务名称
         /// </summary>
-        [JsonProperty("TrainingJobName")]
+        [Newtonsoft.Json.JsonProperty("TrainingJobName")]
         public string TrainingJobName{ get; set; }
 
         /// <summary>
         /// 模型来源cos目录，以/结尾
         /// </summary>
-        [JsonProperty("TrainingModelCosPath")]
+        [Newtonsoft.Json.JsonProperty("TrainingModelCosPath")]
         public CosPathInfo TrainingModelCosPath{ get; set; }
 
         /// <summary>
         /// 算法框架 （PYTORCH/TENSORFLOW/DETECTRON2/PMML/MMDETECTION/ONNX)
         /// </summary>
-        [JsonProperty("AlgorithmFramework")]
+        [Newtonsoft.Json.JsonProperty("AlgorithmFramework")]
         public string AlgorithmFramework{ get; set; }
 
         /// <summary>
         /// 推理环境
         /// </summary>
-        [JsonProperty("ReasoningEnvironment")]
+        [Newtonsoft.Json.JsonProperty("ReasoningEnvironment")]
         public string ReasoningEnvironment{ get; set; }
 
         /// <summary>
         /// 训练指标，最多支持1000字符
         /// </summary>
-        [JsonProperty("TrainingModelIndex")]
+        [Newtonsoft.Json.JsonProperty("TrainingModelIndex")]
         public string TrainingModelIndex{ get; set; }
 
         /// <summary>
         /// 模型版本
         /// </summary>
-        [JsonProperty("TrainingModelVersion")]
+        [Newtonsoft.Json.JsonProperty("TrainingModelVersion")]
         public string TrainingModelVersion{ get; set; }
 
         /// <summary>
         /// 自定义推理环境
         /// </summary>
-        [JsonProperty("ReasoningImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ReasoningImageInfo")]
         public ImageInfo ReasoningImageInfo{ get; set; }
 
         /// <summary>
         /// 模型移动方式（CUT/COPY）
         /// </summary>
-        [JsonProperty("ModelMoveMode")]
+        [Newtonsoft.Json.JsonProperty("ModelMoveMode")]
         public string ModelMoveMode{ get; set; }
 
         /// <summary>
         /// 训练任务ID
         /// </summary>
-        [JsonProperty("TrainingJobId")]
+        [Newtonsoft.Json.JsonProperty("TrainingJobId")]
         public string TrainingJobId{ get; set; }
 
         /// <summary>
         /// 模型ID（导入新模型不需要，导入新版本需要）
         /// </summary>
-        [JsonProperty("TrainingModelId")]
+        [Newtonsoft.Json.JsonProperty("TrainingModelId")]
         public string TrainingModelId{ get; set; }
 
         /// <summary>
         /// 模型存储cos目录
         /// </summary>
-        [JsonProperty("ModelOutputPath")]
+        [Newtonsoft.Json.JsonProperty("ModelOutputPath")]
         public CosPathInfo ModelOutputPath{ get; set; }
 
         /// <summary>
         /// 模型来源 （JOB/COS）
         /// </summary>
-        [JsonProperty("TrainingModelSource")]
+        [Newtonsoft.Json.JsonProperty("TrainingModelSource")]
         public string TrainingModelSource{ get; set; }
 
         /// <summary>
         /// 模型偏好
         /// </summary>
-        [JsonProperty("TrainingPreference")]
+        [Newtonsoft.Json.JsonProperty("TrainingPreference")]
         public string TrainingPreference{ get; set; }
 
         /// <summary>
         /// 自动学习任务ID（已废弃）
         /// </summary>
-        [JsonProperty("AutoMLTaskId")]
+        [Newtonsoft.Json.JsonProperty("AutoMLTaskId")]
         public string AutoMLTaskId{ get; set; }
 
         /// <summary>
         /// 任务版本
         /// </summary>
-        [JsonProperty("TrainingJobVersion")]
+        [Newtonsoft.Json.JsonProperty("TrainingJobVersion")]
         public string TrainingJobVersion{ get; set; }
 
         /// <summary>
@@ -152,43 +150,43 @@ namespace TencentCloud.Tione.V20211111.Models
         /// 枚举值：NORMAL(通用)  ACCELERATE(加速)
         /// 注意:  默认为NORMAL
         /// </summary>
-        [JsonProperty("ModelVersionType")]
+        [Newtonsoft.Json.JsonProperty("ModelVersionType")]
         public string ModelVersionType{ get; set; }
 
         /// <summary>
         /// 模型格式 （PYTORCH/TORCH_SCRIPT/DETECTRON2/SAVED_MODEL/FROZEN_GRAPH/PMML/MMDETECTION/ONNX/HUGGING_FACE_BERT/HUGGING_FACE_STABLE_DIFFUSION/HUGGING_FACE_STABLE_DIFFUSION_LORA/WEB_UI_STABLE_DIFFUSION）
         /// </summary>
-        [JsonProperty("ModelFormat")]
+        [Newtonsoft.Json.JsonProperty("ModelFormat")]
         public string ModelFormat{ get; set; }
 
         /// <summary>
         /// 推理镜像ID
         /// </summary>
-        [JsonProperty("ReasoningEnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("ReasoningEnvironmentId")]
         public string ReasoningEnvironmentId{ get; set; }
 
         /// <summary>
         /// 模型自动清理开关(true/false)，当前版本仅支持SAVED_MODEL格式模型
         /// </summary>
-        [JsonProperty("AutoClean")]
+        [Newtonsoft.Json.JsonProperty("AutoClean")]
         public string AutoClean{ get; set; }
 
         /// <summary>
         /// 模型数量保留上限(默认值为24个，上限为24，下限为1，步长为1)
         /// </summary>
-        [JsonProperty("MaxReservedModels")]
+        [Newtonsoft.Json.JsonProperty("MaxReservedModels")]
         public ulong? MaxReservedModels{ get; set; }
 
         /// <summary>
         /// 模型清理周期(默认值为1分钟，上限为1440，下限为1分钟，步长为1)
         /// </summary>
-        [JsonProperty("ModelCleanPeriod")]
+        [Newtonsoft.Json.JsonProperty("ModelCleanPeriod")]
         public ulong? ModelCleanPeriod{ get; set; }
 
         /// <summary>
         /// 是否QAT模型
         /// </summary>
-        [JsonProperty("IsQAT")]
+        [Newtonsoft.Json.JsonProperty("IsQAT")]
         public bool? IsQAT{ get; set; }
 
 

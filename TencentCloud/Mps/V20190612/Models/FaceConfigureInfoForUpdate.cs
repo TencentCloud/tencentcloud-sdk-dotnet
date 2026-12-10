@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FaceConfigureInfoForUpdate : AbstractModel
+    public class FaceConfigureInfoForUpdate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,13 +27,13 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>ON：开启智能人脸识别任务；</li>
         /// <li>OFF：关闭智能人脸识别任务。</li>
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
         /// 人脸识别过滤分数，当识别结果达到该分数以上，返回识别结果。取值范围：0-100。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public float? Score{ get; set; }
 
         /// <summary>
@@ -44,14 +42,14 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>sport：体育明星；</li>
         /// <li>politician：敏感人物。</li>
         /// </summary>
-        [JsonProperty("DefaultLibraryLabelSet")]
+        [Newtonsoft.Json.JsonProperty("DefaultLibraryLabelSet")]
         public string[] DefaultLibraryLabelSet{ get; set; }
 
         /// <summary>
         /// 用户自定义人物过滤标签，指定需要返回的用户自定义人物的标签。如果未填或者为空，则全部自定义人物结果都返回。
         /// 标签个数最多 100 个，每个标签长度最多 16 个字符。
         /// </summary>
-        [JsonProperty("UserDefineLibraryLabelSet")]
+        [Newtonsoft.Json.JsonProperty("UserDefineLibraryLabelSet")]
         public string[] UserDefineLibraryLabelSet{ get; set; }
 
         /// <summary>
@@ -60,7 +58,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>UserDefine：使用用户自定义人物库。</li>
         /// <li>All：同时使用默认人物库和用户自定义人物库。</li>
         /// </summary>
-        [JsonProperty("FaceLibrary")]
+        [Newtonsoft.Json.JsonProperty("FaceLibrary")]
         public string FaceLibrary{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcInfo : AbstractModel
+    public class CcInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 被抄送方手机号码， 支持国内手机号11位数字(无需加+86前缀或其他字符)。
         /// 请确认手机号所有方为此业务通知方。
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
         /// <summary>
         /// 被抄送方姓名。
         /// 抄送方的姓名将用于身份认证，请确保填写的姓名为抄送方的真实姓名，而非昵称等代名。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li> **0** :个人抄送方</li>
         /// <li> **1** :企业员工抄送方</li></ul>
         /// </summary>
-        [JsonProperty("CcType")]
+        [Newtonsoft.Json.JsonProperty("CcType")]
         public long? CcType{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         /// <ul><li> **0** :可查看合同内容</li>
         /// <li> **1** :可查看合同内容也可下载原文</li></ul>
         /// </summary>
-        [JsonProperty("CcPermission")]
+        [Newtonsoft.Json.JsonProperty("CcPermission")]
         public long? CcPermission{ get; set; }
 
 

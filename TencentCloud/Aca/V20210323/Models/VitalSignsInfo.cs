@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VitalSignsInfo : AbstractModel
+    public class VitalSignsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否包含风险
         /// </summary>
-        [JsonProperty("Hit")]
+        [Newtonsoft.Json.JsonProperty("Hit")]
         public bool? Hit{ get; set; }
 
         /// <summary>
         /// 提示
         /// </summary>
-        [JsonProperty("Tips")]
+        [Newtonsoft.Json.JsonProperty("Tips")]
         public string Tips{ get; set; }
 
 

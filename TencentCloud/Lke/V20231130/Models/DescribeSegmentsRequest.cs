@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSegmentsRequest : AbstractModel
+    public class DescribeSegmentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// 文档片段ID
         /// </summary>
-        [JsonProperty("SegBizId")]
+        [Newtonsoft.Json.JsonProperty("SegBizId")]
         public string[] SegBizId{ get; set; }
 
 

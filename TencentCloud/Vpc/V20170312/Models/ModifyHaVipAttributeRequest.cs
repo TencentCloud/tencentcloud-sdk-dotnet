@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyHaVipAttributeRequest : AbstractModel
+    public class ModifyHaVipAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p><code>HAVIP</code>唯一<code>ID</code>，形如：<code>havip-9o233uri</code>。</p>
         /// </summary>
-        [JsonProperty("HaVipId")]
+        [Newtonsoft.Json.JsonProperty("HaVipId")]
         public string HaVipId{ get; set; }
 
         /// <summary>
         /// <p><code>HAVIP</code>名称，可任意命名，但不得超过60个字符。</p>
         /// </summary>
-        [JsonProperty("HaVipName")]
+        [Newtonsoft.Json.JsonProperty("HaVipName")]
         public string HaVipName{ get; set; }
 
         /// <summary>
         /// <p>删除保护。</p>
         /// </summary>
-        [JsonProperty("TerminationProtection")]
+        [Newtonsoft.Json.JsonProperty("TerminationProtection")]
         public bool? TerminationProtection{ get; set; }
 
         /// <summary>
         /// <p>流量保护。</p>
         /// </summary>
-        [JsonProperty("TrafficProtection")]
+        [Newtonsoft.Json.JsonProperty("TrafficProtection")]
         public bool? TrafficProtection{ get; set; }
 
 

@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchSubTaskResult : AbstractModel
+    public class BatchSubTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 批量任务输入信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InputInfos")]
+        [Newtonsoft.Json.JsonProperty("InputInfos")]
         public MediaInputInfo[] InputInfos{ get; set; }
 
         /// <summary>
         /// 原始视频的元信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metadatas")]
+        [Newtonsoft.Json.JsonProperty("Metadatas")]
         public MediaMetaData[] Metadatas{ get; set; }
 
         /// <summary>
         /// 智能字幕任务的执行结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SmartSubtitlesTaskResult")]
+        [Newtonsoft.Json.JsonProperty("SmartSubtitlesTaskResult")]
         public BatchSmartSubtitlesResult SmartSubtitlesTaskResult{ get; set; }
 
 

@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GPUInfo : AbstractModel
+    public class GPUInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费项
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
         /// <summary>
         /// 机型
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// cu
         /// </summary>
-        [JsonProperty("CU")]
+        [Newtonsoft.Json.JsonProperty("CU")]
         public long? CU{ get; set; }
 
         /// <summary>
         /// gpu 机型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 数量
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public long? Num{ get; set; }
 
         /// <summary>
         /// 显存
         /// </summary>
-        [JsonProperty("GPUMemory")]
+        [Newtonsoft.Json.JsonProperty("GPUMemory")]
         public long? GPUMemory{ get; set; }
 
         /// <summary>
         /// 机型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 售卖情况（1-缺货，2-低库存，3-充足）
         /// </summary>
-        [JsonProperty("SaleStatus")]
+        [Newtonsoft.Json.JsonProperty("SaleStatus")]
         public long? SaleStatus{ get; set; }
 
 

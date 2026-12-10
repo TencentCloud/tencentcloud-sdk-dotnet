@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddExternalSAMLIdPCertificateRequest : AbstractModel
+    public class AddExternalSAMLIdPCertificateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// PEM 格式的 X509 证书。  由 SAML 身份提供商提供。
         /// </summary>
-        [JsonProperty("X509Certificate")]
+        [Newtonsoft.Json.JsonProperty("X509Certificate")]
         public string X509Certificate{ get; set; }
 
 

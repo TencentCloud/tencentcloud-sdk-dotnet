@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelSource : AbstractModel
+    public class ModelSource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 来源
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 来源任务名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 来源任务版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobVersion")]
+        [Newtonsoft.Json.JsonProperty("JobVersion")]
         public string JobVersion{ get; set; }
 
         /// <summary>
         /// 来源任务id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 模型名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 算法框架
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlgorithmFramework")]
+        [Newtonsoft.Json.JsonProperty("AlgorithmFramework")]
         public string AlgorithmFramework{ get; set; }
 
         /// <summary>
         /// 训练偏好
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TrainingPreference")]
+        [Newtonsoft.Json.JsonProperty("TrainingPreference")]
         public string TrainingPreference{ get; set; }
 
         /// <summary>
         /// 推理环境来源，SYSTEM/CUSTOM
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReasoningEnvironmentSource")]
+        [Newtonsoft.Json.JsonProperty("ReasoningEnvironmentSource")]
         public string ReasoningEnvironmentSource{ get; set; }
 
         /// <summary>
         /// 推理环境
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReasoningEnvironment")]
+        [Newtonsoft.Json.JsonProperty("ReasoningEnvironment")]
         public string ReasoningEnvironment{ get; set; }
 
         /// <summary>
         /// 推理环境id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReasoningEnvironmentId")]
+        [Newtonsoft.Json.JsonProperty("ReasoningEnvironmentId")]
         public string ReasoningEnvironmentId{ get; set; }
 
         /// <summary>
         /// 自定义推理环境
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReasoningImageInfo")]
+        [Newtonsoft.Json.JsonProperty("ReasoningImageInfo")]
         public ImageInfo ReasoningImageInfo{ get; set; }
 
 

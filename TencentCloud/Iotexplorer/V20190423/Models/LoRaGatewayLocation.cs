@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoRaGatewayLocation : AbstractModel
+    public class LoRaGatewayLocation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 纬度
         /// </summary>
-        [JsonProperty("Latitude")]
+        [Newtonsoft.Json.JsonProperty("Latitude")]
         public float? Latitude{ get; set; }
 
         /// <summary>
         /// 精度
         /// </summary>
-        [JsonProperty("Longitude")]
+        [Newtonsoft.Json.JsonProperty("Longitude")]
         public float? Longitude{ get; set; }
 
         /// <summary>
         /// 准确度
         /// </summary>
-        [JsonProperty("Accuracy")]
+        [Newtonsoft.Json.JsonProperty("Accuracy")]
         public float? Accuracy{ get; set; }
 
         /// <summary>
         /// 海拔
         /// </summary>
-        [JsonProperty("Altitude")]
+        [Newtonsoft.Json.JsonProperty("Altitude")]
         public float? Altitude{ get; set; }
 
 

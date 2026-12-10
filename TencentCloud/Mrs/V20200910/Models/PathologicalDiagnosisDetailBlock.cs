@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PathologicalDiagnosisDetailBlock : AbstractModel
+    public class PathologicalDiagnosisDetailBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部位
         /// </summary>
-        [JsonProperty("Part")]
+        [Newtonsoft.Json.JsonProperty("Part")]
         public string Part{ get; set; }
 
         /// <summary>
         /// 类型
         /// </summary>
-        [JsonProperty("HistologicalType")]
+        [Newtonsoft.Json.JsonProperty("HistologicalType")]
         public string HistologicalType{ get; set; }
 
         /// <summary>
         /// 等级
         /// </summary>
-        [JsonProperty("HistologicalGrade")]
+        [Newtonsoft.Json.JsonProperty("HistologicalGrade")]
         public string HistologicalGrade{ get; set; }
 
 

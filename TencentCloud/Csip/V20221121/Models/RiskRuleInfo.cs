@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskRuleInfo : AbstractModel
+    public class RiskRuleInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 风险检查项ID
+        /// <p>风险检查项ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
-        /// 云厂商名称
+        /// <p>云厂商名称</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
-        /// 实例类型
+        /// <p>实例类型</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
-        /// 风险名称
+        /// <p>风险名称</p>
         /// </summary>
-        [JsonProperty("RiskTitle")]
+        [Newtonsoft.Json.JsonProperty("RiskTitle")]
         public string RiskTitle{ get; set; }
 
         /// <summary>
-        /// 检查类型
+        /// <p>检查类型</p><p>枚举值：</p><ul><li>network_security： 网络安全</li><li>data_security： 数据安全</li><li>account_security： 账号安全</li><li>basic_security： 基础安全</li><li>security_audit： 安全审计</li><li>config_security： 配置安全</li><li>auth_control： 鉴权管控</li><li>permission_control： 权限管控</li></ul>
         /// </summary>
-        [JsonProperty("CheckType")]
+        [Newtonsoft.Json.JsonProperty("CheckType")]
         public string CheckType{ get; set; }
 
         /// <summary>
-        /// 风险等级
+        /// <p>风险等级</p><p>枚举值：</p><ul><li>critical： 严重</li><li>high： 高</li><li>medium： 中</li><li>low： 低</li></ul>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
-        /// 风险危害
+        /// <p>风险危害</p>
         /// </summary>
-        [JsonProperty("RiskInfluence")]
+        [Newtonsoft.Json.JsonProperty("RiskInfluence")]
         public string RiskInfluence{ get; set; }
 
         /// <summary>
-        /// 风险修复指引报告链接
+        /// <p>风险修复指引报告链接</p>
         /// </summary>
-        [JsonProperty("RiskFixAdvance")]
+        [Newtonsoft.Json.JsonProperty("RiskFixAdvance")]
         public string RiskFixAdvance{ get; set; }
 
         /// <summary>
-        /// 边界管控
+        /// <p>边界管控</p><p>枚举值：</p><ul><li>emergency： 紧急风险治理</li><li>expose： 边界管控</li><li>asset_weakness： 云资产加固</li><li>safety_protection： 安全防护提升</li><li>optimize： 深度优化</li></ul>
         /// </summary>
-        [JsonProperty("DispositionType")]
+        [Newtonsoft.Json.JsonProperty("DispositionType")]
         public string DispositionType{ get; set; }
 
 

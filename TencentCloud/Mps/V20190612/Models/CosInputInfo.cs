@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CosInputInfo : AbstractModel
+    public class CosInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 媒体处理对象文件所在的 COS Bucket 名，如 TopRankVideo-125xxx88。
         /// </summary>
-        [JsonProperty("Bucket")]
+        [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
         /// 媒体处理对象文件所在的 COS Bucket 所属园区，如 ap-chongqing。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 媒体处理对象文件的输入路径，如`/movie/201907/WildAnimal.mov`。
         /// </summary>
-        [JsonProperty("Object")]
+        [Newtonsoft.Json.JsonProperty("Object")]
         public string Object{ get; set; }
 
 

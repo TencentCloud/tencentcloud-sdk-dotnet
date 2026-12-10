@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDspmApplyOrderRequest : AbstractModel
+    public class CreateDspmApplyOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 申请类型。0-子账号授权 1-访客授权。
         /// </summary>
-        [JsonProperty("ApplyType")]
+        [Newtonsoft.Json.JsonProperty("ApplyType")]
         public long? ApplyType{ get; set; }
 
         /// <summary>
         /// 权限信息。
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public DspmDbAccountPrivilege Privilege{ get; set; }
 
         /// <summary>
         /// 主机地址。当前仅支持'%'。默认'%'。
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 从审批完成后开始计算的访问权限失效时间，临时账号有效。单位毫秒。
         /// </summary>
-        [JsonProperty("ValidatePeriod")]
+        [Newtonsoft.Json.JsonProperty("ValidatePeriod")]
         public long? ValidatePeriod{ get; set; }
 
         /// <summary>
         /// 审批人列表。为空使用资产全部管理员。
         /// </summary>
-        [JsonProperty("ApproverUin")]
+        [Newtonsoft.Json.JsonProperty("ApproverUin")]
         public string[] ApproverUin{ get; set; }
 
         /// <summary>
         /// 申请原因
         /// </summary>
-        [JsonProperty("Reason")]
+        [Newtonsoft.Json.JsonProperty("Reason")]
         public string Reason{ get; set; }
 
         /// <summary>
         /// 管理类型。0-普通成员 1-管理员
         /// </summary>
-        [JsonProperty("ManagerType")]
+        [Newtonsoft.Json.JsonProperty("ManagerType")]
         public long? ManagerType{ get; set; }
 
         /// <summary>
         /// 被授权者。子账号授权时，传目标uin，为空时默认使用当前uin；访客授权时传访客身份id。
         /// </summary>
-        [JsonProperty("Subject")]
+        [Newtonsoft.Json.JsonProperty("Subject")]
         public string Subject{ get; set; }
 
 

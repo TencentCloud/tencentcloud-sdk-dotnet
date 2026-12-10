@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTraceIdsRequest : AbstractModel
+    public class DescribeTraceIdsRequest : TencentCloud.Common.AbstractModel
     {
         
 

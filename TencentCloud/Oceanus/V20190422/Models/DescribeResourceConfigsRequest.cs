@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceConfigsRequest : AbstractModel
+    public class DescribeResourceConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 偏移量，仅当设置 Limit 时该参数有效
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回值大小，不填则返回全量数据
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 资源配置Versions集合
         /// </summary>
-        [JsonProperty("ResourceConfigVersions")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfigVersions")]
         public long?[] ResourceConfigVersions{ get; set; }
 
         /// <summary>
         /// 作业配置版本
         /// </summary>
-        [JsonProperty("JobConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("JobConfigVersion")]
         public long? JobConfigVersion{ get; set; }
 
         /// <summary>
         /// 作业ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

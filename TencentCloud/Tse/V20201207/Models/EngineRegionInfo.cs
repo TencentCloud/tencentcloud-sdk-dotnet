@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EngineRegionInfo : AbstractModel
+    public class EngineRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎节点所在地域
         /// </summary>
-        [JsonProperty("EngineRegion")]
+        [Newtonsoft.Json.JsonProperty("EngineRegion")]
         public string EngineRegion{ get; set; }
 
         /// <summary>
         /// 此地域节点分配数量
         /// </summary>
-        [JsonProperty("Replica")]
+        [Newtonsoft.Json.JsonProperty("Replica")]
         public long? Replica{ get; set; }
 
         /// <summary>
         /// 集群网络信息
         /// </summary>
-        [JsonProperty("VpcInfos")]
+        [Newtonsoft.Json.JsonProperty("VpcInfos")]
         public VpcInfo[] VpcInfos{ get; set; }
 
         /// <summary>
         /// Polaris: 是否为主地域
         /// Zookeeper: 是否为Leader固定地域
         /// </summary>
-        [JsonProperty("MainRegion")]
+        [Newtonsoft.Json.JsonProperty("MainRegion")]
         public bool? MainRegion{ get; set; }
 
         /// <summary>
         /// 引擎规格ID
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
 

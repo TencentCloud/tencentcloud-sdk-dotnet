@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VASStatisticItem : AbstractModel
+    public class VASStatisticItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 增值服务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 增值服务标识
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 增值服务最大用量
         /// </summary>
-        [JsonProperty("LimitCount")]
+        [Newtonsoft.Json.JsonProperty("LimitCount")]
         public ulong? LimitCount{ get; set; }
 
         /// <summary>
         /// 增值服务已使用的用量
         /// </summary>
-        [JsonProperty("UseCount")]
+        [Newtonsoft.Json.JsonProperty("UseCount")]
         public ulong? UseCount{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ZookeeperServerInterface : AbstractModel
+    public class ZookeeperServerInterface : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接口名
         /// </summary>
-        [JsonProperty("Interface")]
+        [Newtonsoft.Json.JsonProperty("Interface")]
         public string Interface{ get; set; }
 
 

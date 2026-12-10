@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateNoticeContentTmplRequest : AbstractModel
+    public class CreateNoticeContentTmplRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板名称</p>
         /// </summary>
-        [JsonProperty("TmplName")]
+        [Newtonsoft.Json.JsonProperty("TmplName")]
         public string TmplName{ get; set; }
 
         /// <summary>
         /// <p>监控类型</p>
         /// </summary>
-        [JsonProperty("MonitorType")]
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
         public string MonitorType{ get; set; }
 
         /// <summary>
         /// <p>模板内容</p>
         /// </summary>
-        [JsonProperty("TmplContents")]
+        [Newtonsoft.Json.JsonProperty("TmplContents")]
         public NoticeContentTmplItem TmplContents{ get; set; }
 
         /// <summary>
         /// <p>模板语言 en/zh</p>
         /// </summary>
-        [JsonProperty("TmplLanguage")]
+        [Newtonsoft.Json.JsonProperty("TmplLanguage")]
         public string TmplLanguage{ get; set; }
 
 

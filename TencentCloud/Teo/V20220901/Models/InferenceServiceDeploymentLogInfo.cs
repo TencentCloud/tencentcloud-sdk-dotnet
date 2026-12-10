@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceServiceDeploymentLogInfo : AbstractModel
+    public class InferenceServiceDeploymentLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志消息内容。
         /// </summary>
-        [JsonProperty("LogMessage")]
+        [Newtonsoft.Json.JsonProperty("LogMessage")]
         public string LogMessage{ get; set; }
 
         /// <summary>
         /// 日志产生时间。
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
 

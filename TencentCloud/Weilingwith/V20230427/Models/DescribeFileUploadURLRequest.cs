@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFileUploadURLRequest : AbstractModel
+    public class DescribeFileUploadURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 工作空间Id
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public long? WorkspaceId{ get; set; }
 
         /// <summary>
         /// 文件名称
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件大小
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// 应用token
         /// </summary>
-        [JsonProperty("ApplicationToken")]
+        [Newtonsoft.Json.JsonProperty("ApplicationToken")]
         public string ApplicationToken{ get; set; }
 
         /// <summary>
         /// 文件MD5
         /// </summary>
-        [JsonProperty("FileMD5")]
+        [Newtonsoft.Json.JsonProperty("FileMD5")]
         public string FileMD5{ get; set; }
 
         /// <summary>
         /// 存储类型
         /// </summary>
-        [JsonProperty("SaveType")]
+        [Newtonsoft.Json.JsonProperty("SaveType")]
         public string SaveType{ get; set; }
 
         /// <summary>
         /// 过期时间，过期时间戳，精确到秒的时间戳，noExpireFlag为false时必填
         /// </summary>
-        [JsonProperty("FileExpireTime")]
+        [Newtonsoft.Json.JsonProperty("FileExpireTime")]
         public long? FileExpireTime{ get; set; }
 
         /// <summary>
         /// 永不过期标记
         /// </summary>
-        [JsonProperty("NoExpireFlag")]
+        [Newtonsoft.Json.JsonProperty("NoExpireFlag")]
         public bool? NoExpireFlag{ get; set; }
 
 

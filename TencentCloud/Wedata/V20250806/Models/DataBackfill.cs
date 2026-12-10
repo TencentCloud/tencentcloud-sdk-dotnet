@@ -17,136 +17,134 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataBackfill : AbstractModel
+    public class DataBackfill : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 数据补录计划id
         /// </summary>
-        [JsonProperty("DataBackfillPlanId")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillPlanId")]
         public string DataBackfillPlanId{ get; set; }
 
         /// <summary>
         /// 数据补录计划名称
         /// </summary>
-        [JsonProperty("DataBackfillPlanName")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillPlanName")]
         public string DataBackfillPlanName{ get; set; }
 
         /// <summary>
         /// 补录任务集合
         /// </summary>
-        [JsonProperty("TaskIds")]
+        [Newtonsoft.Json.JsonProperty("TaskIds")]
         public string[] TaskIds{ get; set; }
 
         /// <summary>
         /// 补录任务的数据配置列表
         /// </summary>
-        [JsonProperty("DataBackfillRangeList")]
+        [Newtonsoft.Json.JsonProperty("DataBackfillRangeList")]
         public DataBackfillRange[] DataBackfillRangeList{ get; set; }
 
         /// <summary>
         /// 检查父任务类型，取值范围：- NONE-全部不检查- ALL-检查全部上游父任务- MAKE_SCOPE-只在（当前补录计划）选中任务中检查
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CheckParentType")]
+        [Newtonsoft.Json.JsonProperty("CheckParentType")]
         public string CheckParentType{ get; set; }
 
         /// <summary>
         /// 补录是否忽略事件依赖	
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SkipEventListening")]
+        [Newtonsoft.Json.JsonProperty("SkipEventListening")]
         public bool? SkipEventListening{ get; set; }
 
         /// <summary>
         /// 自定义实例运行并发度, 返回为null或者不返回，则表示任务原有自依赖
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RedefineParallelNum")]
+        [Newtonsoft.Json.JsonProperty("RedefineParallelNum")]
         public ulong? RedefineParallelNum{ get; set; }
 
         /// <summary>
         /// 自定义的工作流自依赖，yes或者no；如果不配置，则使用工作流原有自依赖
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RedefineSelfWorkflowDependency")]
+        [Newtonsoft.Json.JsonProperty("RedefineSelfWorkflowDependency")]
         public string RedefineSelfWorkflowDependency{ get; set; }
 
         /// <summary>
         /// 调度资源组id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulerResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("SchedulerResourceGroupId")]
         public string SchedulerResourceGroupId{ get; set; }
 
         /// <summary>
         /// 集成资源组id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntegrationResourceGroupId")]
+        [Newtonsoft.Json.JsonProperty("IntegrationResourceGroupId")]
         public string IntegrationResourceGroupId{ get; set; }
 
         /// <summary>
         /// 补录自定义的生成周期
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RedefineCycleType")]
+        [Newtonsoft.Json.JsonProperty("RedefineCycleType")]
         public string RedefineCycleType{ get; set; }
 
         /// <summary>
         /// 自定义参数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RedefineParamList")]
+        [Newtonsoft.Json.JsonProperty("RedefineParamList")]
         public KVPair[] RedefineParamList{ get; set; }
 
         /// <summary>
         /// 补录任务的执行开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 补录任务的执行结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 创建用户id
         /// </summary>
-        [JsonProperty("CreateUserUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUserUin")]
         public string CreateUserUin{ get; set; }
 
         /// <summary>
         /// 补录计划实例完成百分数
         /// </summary>
-        [JsonProperty("CompletePercent")]
+        [Newtonsoft.Json.JsonProperty("CompletePercent")]
         public ulong? CompletePercent{ get; set; }
 
         /// <summary>
         /// 补录计划实例成功百分数
         /// </summary>
-        [JsonProperty("SuccessPercent")]
+        [Newtonsoft.Json.JsonProperty("SuccessPercent")]
         public ulong? SuccessPercent{ get; set; }
 
         /// <summary>
         /// 补录是实例数据时间顺序，生效必须满足2个条件:1. 必须同周期任务2. 优先按依赖关系执行，无依赖关系影响的情况下按配置执行顺序执行 可选值- NORMAL: 不设置- ORDER: 顺序- REVERSE: 逆序不设置默认为NORMAL
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DataTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("DataTimeOrder")]
         public string DataTimeOrder{ get; set; }
 
 

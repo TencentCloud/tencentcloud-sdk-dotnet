@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeListProtectThresholdConfigNewRequest : AbstractModel
+    public class DescribeListProtectThresholdConfigNewRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页起始偏移，取值为(页码-1)*一页条数
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 一页条数，当Limit=0时，默认一页条数为100;最大取值为100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 资源实例ID搜索, 支持资源实例前缀通配搜索，例如bgp-*表示获取高防包类型的资源实例
         /// </summary>
-        [JsonProperty("FilterInstanceId")]
+        [Newtonsoft.Json.JsonProperty("FilterInstanceId")]
         public string FilterInstanceId{ get; set; }
 
         /// <summary>
         /// IP搜索
         /// </summary>
-        [JsonProperty("FilterIp")]
+        [Newtonsoft.Json.JsonProperty("FilterIp")]
         public string FilterIp{ get; set; }
 
         /// <summary>
         /// 域名搜索，查询域名与协议的CC防护阈值时使用
         /// </summary>
-        [JsonProperty("FilterDomain")]
+        [Newtonsoft.Json.JsonProperty("FilterDomain")]
         public string FilterDomain{ get; set; }
 
         /// <summary>
         /// 协议搜索，查询域名与协议的CC防护阈值时使用
         /// </summary>
-        [JsonProperty("FilterProtocol")]
+        [Newtonsoft.Json.JsonProperty("FilterProtocol")]
         public string FilterProtocol{ get; set; }
 
 

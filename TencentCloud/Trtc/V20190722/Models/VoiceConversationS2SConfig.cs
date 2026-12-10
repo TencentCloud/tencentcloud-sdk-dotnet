@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoiceConversationS2SConfig : AbstractModel
+    public class VoiceConversationS2SConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>S2S 厂商标识，例如&quot;tencent&quot;。</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>厂商专属参数，JSON 序列化后的字符串。</p>
         /// </summary>
-        [JsonProperty("Params")]
+        [Newtonsoft.Json.JsonProperty("Params")]
         public string Params{ get; set; }
 
         /// <summary>
         /// <p>主播首次进房主动播报的欢迎语，主播退房后再次进房也会播报。</p>
         /// </summary>
-        [JsonProperty("WelcomeMessage")]
+        [Newtonsoft.Json.JsonProperty("WelcomeMessage")]
         public string WelcomeMessage{ get; set; }
 
 

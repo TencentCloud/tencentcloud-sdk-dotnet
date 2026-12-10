@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyTargetTagRequest : AbstractModel
+    public class BatchModifyTargetTagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 负载均衡实例 ID。
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// 要批量修改标签的列表。
         /// </summary>
-        [JsonProperty("ModifyList")]
+        [Newtonsoft.Json.JsonProperty("ModifyList")]
         public RsTagRule[] ModifyList{ get; set; }
 
 

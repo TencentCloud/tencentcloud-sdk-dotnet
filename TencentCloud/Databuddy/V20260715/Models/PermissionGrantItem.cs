@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionGrantItem : AbstractModel
+    public class PermissionGrantItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 必填，用户UIN或用户组ID，max_len=64
         /// </summary>
-        [JsonProperty("PrincipalUin")]
+        [Newtonsoft.Json.JsonProperty("PrincipalUin")]
         public string PrincipalUin{ get; set; }
 
         /// <summary>
         /// 必填，参考 web_standard_enum.proto -> PrincipalType（User / Group / Owner）
         /// </summary>
-        [JsonProperty("PrincipalType")]
+        [Newtonsoft.Json.JsonProperty("PrincipalType")]
         public string PrincipalType{ get; set; }
 
         /// <summary>
         /// 必填，实体ID，max_len=128
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// 必填，实体类型，参考 ListEntityTypeMetas 返回值为准
         /// </summary>
-        [JsonProperty("EntityType")]
+        [Newtonsoft.Json.JsonProperty("EntityType")]
         public string EntityType{ get; set; }
 
         /// <summary>
         /// 必填，参考 web_standard_enum.proto -> PermissionType（MANAGE / EDIT / RUN / VIEW / USE）
         /// </summary>
-        [JsonProperty("Permission")]
+        [Newtonsoft.Json.JsonProperty("Permission")]
         public string Permission{ get; set; }
 
 

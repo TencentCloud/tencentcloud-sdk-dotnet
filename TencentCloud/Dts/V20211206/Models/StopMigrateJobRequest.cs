@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopMigrateJobRequest : AbstractModel
+    public class StopMigrateJobRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据迁移任务ID，可通过<a href="https://cloud.tencent.com/document/product/571/82084">DescribeMigrationJobs</a>接口获取。</p>
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// <p>任务结束时是否强制迁移高级对象，仅PG适用</p><p>枚举值：</p><ul><li>yes： 是</li><li>no： 否</li></ul>
         /// </summary>
-        [JsonProperty("MigrateAdvancedObject")]
+        [Newtonsoft.Json.JsonProperty("MigrateAdvancedObject")]
         public string MigrateAdvancedObject{ get; set; }
 
 

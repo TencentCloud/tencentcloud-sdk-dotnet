@@ -18,25 +18,22 @@
 namespace TencentCloud.Ctsdb.V20230202
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Ctsdb.V20230202.Models;
 
-   public class CtsdbClient : AbstractClient{
+   public class CtsdbClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "ctsdb.tencentcloudapi.com";
        private const string version = "2023-02-02";
-       private const string sdkVersion = "SDK_NET_3.0.1481";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public CtsdbClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public CtsdbClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Ctsdb.V20230202
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public CtsdbClient(Credential credential, string region, ClientProfile profile)
+        public CtsdbClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;

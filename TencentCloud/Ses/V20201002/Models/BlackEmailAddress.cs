@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BlackEmailAddress : AbstractModel
+    public class BlackEmailAddress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 邮箱被拉黑时间
         /// </summary>
-        [JsonProperty("BounceTime")]
+        [Newtonsoft.Json.JsonProperty("BounceTime")]
         public string BounceTime{ get; set; }
 
         /// <summary>
         /// 被拉黑的邮箱地址
         /// </summary>
-        [JsonProperty("EmailAddress")]
+        [Newtonsoft.Json.JsonProperty("EmailAddress")]
         public string EmailAddress{ get; set; }
 
         /// <summary>
         /// 被拉黑的理由
         /// </summary>
-        [JsonProperty("IspDesc")]
+        [Newtonsoft.Json.JsonProperty("IspDesc")]
         public string IspDesc{ get; set; }
 
 

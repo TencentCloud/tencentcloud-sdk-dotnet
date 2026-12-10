@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComparisonTaskResult : AbstractModel
+    public class ComparisonTaskResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行记录ID
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 该执行记录所属的逻辑任务ID
         /// </summary>
-        [JsonProperty("MainTaskId")]
+        [Newtonsoft.Json.JsonProperty("MainTaskId")]
         public string MainTaskId{ get; set; }
 
         /// <summary>
         /// 该执行记录中的模型下标，从 0 开始，与请求原样对应
         /// </summary>
-        [JsonProperty("ModelIndex")]
+        [Newtonsoft.Json.JsonProperty("ModelIndex")]
         public long? ModelIndex{ get; set; }
 
         /// <summary>
         /// 该下标对应的模型身份
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ComparisonModelIdentity Model{ get; set; }
 
         /// <summary>
         /// 按评测项组织的指标结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvaluationSetResults")]
+        [Newtonsoft.Json.JsonProperty("EvaluationSetResults")]
         public ComparisonEvaluationSetResult[] EvaluationSetResults{ get; set; }
 
 

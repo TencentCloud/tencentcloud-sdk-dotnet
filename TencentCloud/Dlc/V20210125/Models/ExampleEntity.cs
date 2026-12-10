@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExampleEntity : AbstractModel
+    public class ExampleEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// <p>案例ID</p>
         /// </summary>
-        [JsonProperty("ExampleId")]
+        [Newtonsoft.Json.JsonProperty("ExampleId")]
         public string ExampleId{ get; set; }
 
         /// <summary>
         /// <p>标题</p>
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// <p>描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>README</p>
         /// </summary>
-        [JsonProperty("Readme")]
+        [Newtonsoft.Json.JsonProperty("Readme")]
         public string Readme{ get; set; }
 
         /// <summary>
         /// <p>案例归档URL</p>
         /// </summary>
-        [JsonProperty("CodeArchiveUrl")]
+        [Newtonsoft.Json.JsonProperty("CodeArchiveUrl")]
         public string CodeArchiveUrl{ get; set; }
 
         /// <summary>
         /// <p>图片URL</p>
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public string Image{ get; set; }
 
         /// <summary>
         /// <p>实验室镜像地址</p>
         /// </summary>
-        [JsonProperty("LabImage")]
+        [Newtonsoft.Json.JsonProperty("LabImage")]
         public string LabImage{ get; set; }
 
         /// <summary>
         /// <p>资源配置</p>
         /// </summary>
-        [JsonProperty("ResourceConfig")]
+        [Newtonsoft.Json.JsonProperty("ResourceConfig")]
         public string ResourceConfig{ get; set; }
 
         /// <summary>
         /// <p>分类</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>案例热度</p>
         /// </summary>
-        [JsonProperty("Popularity")]
+        [Newtonsoft.Json.JsonProperty("Popularity")]
         public long? Popularity{ get; set; }
 
         /// <summary>
         /// <p>难度</p>
         /// </summary>
-        [JsonProperty("Difficulty")]
+        [Newtonsoft.Json.JsonProperty("Difficulty")]
         public string Difficulty{ get; set; }
 
         /// <summary>
         /// <p>预估时间（分钟）</p>
         /// </summary>
-        [JsonProperty("EstimatedTime")]
+        [Newtonsoft.Json.JsonProperty("EstimatedTime")]
         public long? EstimatedTime{ get; set; }
 
         /// <summary>
         /// <p>排序</p>
         /// </summary>
-        [JsonProperty("SortOrder")]
+        [Newtonsoft.Json.JsonProperty("SortOrder")]
         public long? SortOrder{ get; set; }
 
         /// <summary>
         /// <p>是否启用</p>
         /// </summary>
-        [JsonProperty("IsEnabled")]
+        [Newtonsoft.Json.JsonProperty("IsEnabled")]
         public bool? IsEnabled{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>是否删除</p>
         /// </summary>
-        [JsonProperty("Deleted")]
+        [Newtonsoft.Json.JsonProperty("Deleted")]
         public long? Deleted{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteSecurityAuditLogExportTasksRequest : AbstractModel
+    public class DeleteSecurityAuditLogExportTasksRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 安全审计组Id。
         /// </summary>
-        [JsonProperty("SecAuditGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecAuditGroupId")]
         public string SecAuditGroupId{ get; set; }
 
         /// <summary>
         /// 日志导出任务Id列表，接口会忽略不存在或已删除的任务Id。
         /// </summary>
-        [JsonProperty("AsyncRequestIds")]
+        [Newtonsoft.Json.JsonProperty("AsyncRequestIds")]
         public ulong?[] AsyncRequestIds{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值： "mysql" - 云数据库 MySQL。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

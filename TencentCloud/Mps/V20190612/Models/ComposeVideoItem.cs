@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComposeVideoItem : AbstractModel
+    public class ComposeVideoItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 元素对应媒体信息。
         /// </summary>
-        [JsonProperty("SourceMedia")]
+        [Newtonsoft.Json.JsonProperty("SourceMedia")]
         public ComposeSourceMedia SourceMedia{ get; set; }
 
         /// <summary>
         /// 元素在轨道时间轴上的时间信息，不填则紧跟上一个元素。
         /// </summary>
-        [JsonProperty("TrackTime")]
+        [Newtonsoft.Json.JsonProperty("TrackTime")]
         public ComposeTrackTime TrackTime{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示元素 XPos 单位为像素，如 100px 表示 XPos 为100像素。</li>
         /// 默认：50%。
         /// </summary>
-        [JsonProperty("XPos")]
+        [Newtonsoft.Json.JsonProperty("XPos")]
         public string XPos{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当字符串以 px 结尾，表示元素 YPos 单位为像素，如 100px 表示 YPos 为100像素。</li>
         /// 默认：50%。
         /// </summary>
-        [JsonProperty("YPos")]
+        [Newtonsoft.Json.JsonProperty("YPos")]
         public string YPos{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当 Width 为空，Height 非空，则 Width 按源素材比例缩放。</li>
         /// <li>当 Width 非空，Height 为空，则 Height 按源素材比例缩放。</li>
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public string Width{ get; set; }
 
         /// <summary>
@@ -75,19 +73,19 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <li>当 Width 为空，Height 非空，则 Width 按源素材比例缩放。</li>
         /// <li>当 Width 非空，Height 为空，则 Height 按源素材比例缩放。</li>
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
         /// 对图像画面进行的操作，如图像旋转等。
         /// </summary>
-        [JsonProperty("ImageOperations")]
+        [Newtonsoft.Json.JsonProperty("ImageOperations")]
         public ComposeImageOperation[] ImageOperations{ get; set; }
 
         /// <summary>
         /// 对音频进行操作，如静音等。
         /// </summary>
-        [JsonProperty("AudioOperations")]
+        [Newtonsoft.Json.JsonProperty("AudioOperations")]
         public ComposeAudioOperation[] AudioOperations{ get; set; }
 
 

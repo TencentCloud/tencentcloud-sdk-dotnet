@@ -17,148 +17,146 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScheduleInstancesRequest : AbstractModel
+    public class DescribeScheduleInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 请求来源，WEB 前端；CLIENT 客户端
         /// </summary>
-        [JsonProperty("RequestFromSource")]
+        [Newtonsoft.Json.JsonProperty("RequestFromSource")]
         public string RequestFromSource{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 实例列表过滤条件
         /// </summary>
-        [JsonProperty("Instances")]
+        [Newtonsoft.Json.JsonProperty("Instances")]
         public InstanceOpsDto[] Instances{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 检查父任务类型,  true: 检查父任务类型;  false: 不检查父任务类型
         /// </summary>
-        [JsonProperty("CheckFather")]
+        [Newtonsoft.Json.JsonProperty("CheckFather")]
         public bool? CheckFather{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 重跑类型, 1: 仅重跑当前实例; 2: 重跑当前实例及其子实例; 3: 仅重跑子实例
         /// </summary>
-        [JsonProperty("RerunType")]
+        [Newtonsoft.Json.JsonProperty("RerunType")]
         public string RerunType{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 实例依赖方式, 1: 任务自依赖; 2: 任务上游依赖; 3: 自依赖及其上游依赖 
         /// </summary>
-        [JsonProperty("DependentWay")]
+        [Newtonsoft.Json.JsonProperty("DependentWay")]
         public string DependentWay{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 重跑时是否忽略事件监听
         /// </summary>
-        [JsonProperty("SkipEventListening")]
+        [Newtonsoft.Json.JsonProperty("SkipEventListening")]
         public bool? SkipEventListening{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 下游实例范围 1: 所在工作流 2: 所在项目 3: 所有跨工作流依赖的项目
         /// </summary>
-        [JsonProperty("SonInstanceType")]
+        [Newtonsoft.Json.JsonProperty("SonInstanceType")]
         public string SonInstanceType{ get; set; }
 
         /// <summary>
         /// 查询条件
         /// </summary>
-        [JsonProperty("SearchCondition")]
+        [Newtonsoft.Json.JsonProperty("SearchCondition")]
         public InstanceApiOpsRequest SearchCondition{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 访问类型
         /// </summary>
-        [JsonProperty("OptType")]
+        [Newtonsoft.Json.JsonProperty("OptType")]
         public string OptType{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 操作者名称
         /// </summary>
-        [JsonProperty("OperatorName")]
+        [Newtonsoft.Json.JsonProperty("OperatorName")]
         public string OperatorName{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 操作者id
         /// </summary>
-        [JsonProperty("OperatorId")]
+        [Newtonsoft.Json.JsonProperty("OperatorId")]
         public string OperatorId{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 【必要参数】
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectIdent")]
+        [Newtonsoft.Json.JsonProperty("ProjectIdent")]
         public string ProjectIdent{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 项目名称
         /// </summary>
-        [JsonProperty("ProjectName")]
+        [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }
 
         /// <summary>
         /// 【必要参数】
         /// 分页查询开始页页码，默认值为 1
         /// </summary>
-        [JsonProperty("PageIndex")]
+        [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
         /// <summary>
         /// 【必要参数】
         /// 分页查询每页返回的结果行数，默认值为 10
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 数据总数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 基础请求信息
         /// </summary>
-        [JsonProperty("RequestBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("RequestBaseInfo")]
         public ProjectBaseInfoOpsRequest RequestBaseInfo{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 是否计算总数
         /// </summary>
-        [JsonProperty("IsCount")]
+        [Newtonsoft.Json.JsonProperty("IsCount")]
         public bool? IsCount{ get; set; }
 
         /// <summary>
         /// 【已废弃参数，新用户接入无需关注】
         /// 项目ID列表，用于多项目实例列表筛选，请注意，该字段传入时 ProjectId 字段也必须传，且传入的 ProjectIds 中的项目ID必须是当前用户有权限的项目ID，否则会由于权限校验失败报错
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public string[] ProjectIds{ get; set; }
 
 

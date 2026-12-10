@@ -17,102 +17,100 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeExternalNodeSupportConfigResponse : AbstractModel
+    public class DescribeExternalNodeSupportConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于分配集群容器和服务 IP 的 CIDR，不得与 VPC CIDR 冲突，也不得与同 VPC 内其他集群 CIDR 冲突。且网段范围必须在内网网段内，例如:10.1.0.0/14, 192.168.0.1/18,172.16.0.0/16。
         /// </summary>
-        [JsonProperty("ClusterCIDR")]
+        [Newtonsoft.Json.JsonProperty("ClusterCIDR")]
         public string ClusterCIDR{ get; set; }
 
         /// <summary>
         /// 集群网络插件类型，支持：CiliumOverlay、HostNetwork
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 是否开启注册节点专线连接支持
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
         /// 节点所属交换机的BGP AS 号
         /// </summary>
-        [JsonProperty("AS")]
+        [Newtonsoft.Json.JsonProperty("AS")]
         public string AS{ get; set; }
 
         /// <summary>
         /// 节点所属交换机的交换机 IP
         /// </summary>
-        [JsonProperty("SwitchIP")]
+        [Newtonsoft.Json.JsonProperty("SwitchIP")]
         public string SwitchIP{ get; set; }
 
         /// <summary>
         /// 开启注册节点池状态，支持 Initializing、InitFailed、Enabled、Disabled
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 如果开启失败原因
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// 内网访问地址
         /// </summary>
-        [JsonProperty("Master")]
+        [Newtonsoft.Json.JsonProperty("Master")]
         public string Master{ get; set; }
 
         /// <summary>
         /// 镜像仓库代理地址
         /// </summary>
-        [JsonProperty("Proxy")]
+        [Newtonsoft.Json.JsonProperty("Proxy")]
         public string Proxy{ get; set; }
 
         /// <summary>
         /// 开启注册节点能力的进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public Step[] Progress{ get; set; }
 
         /// <summary>
         /// 是否开启注册节点公网连接支持
         /// </summary>
-        [JsonProperty("EnabledPublicConnect")]
+        [Newtonsoft.Json.JsonProperty("EnabledPublicConnect")]
         public bool? EnabledPublicConnect{ get; set; }
 
         /// <summary>
         /// 注册节点公网版公网连接地址
         /// </summary>
-        [JsonProperty("PublicConnectUrl")]
+        [Newtonsoft.Json.JsonProperty("PublicConnectUrl")]
         public string PublicConnectUrl{ get; set; }
 
         /// <summary>
         /// 注册节点公网版自定义域名
         /// </summary>
-        [JsonProperty("PublicCustomDomain")]
+        [Newtonsoft.Json.JsonProperty("PublicCustomDomain")]
         public string PublicCustomDomain{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

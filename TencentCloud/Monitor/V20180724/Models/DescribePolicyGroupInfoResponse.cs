@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePolicyGroupInfoResponse : AbstractModel
+    public class DescribePolicyGroupInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略组名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>策略组所属的项目id</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// <p>是否为默认策略，0表示非默认策略，1表示默认策略</p>
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public long? IsDefault{ get; set; }
 
         /// <summary>
         /// <p>策略类型</p>
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// <p>策略说明</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>策略类型名称</p>
         /// </summary>
-        [JsonProperty("ShowName")]
+        [Newtonsoft.Json.JsonProperty("ShowName")]
         public string ShowName{ get; set; }
 
         /// <summary>
         /// <p>最近编辑的用户uin</p>
         /// </summary>
-        [JsonProperty("LastEditUin")]
+        [Newtonsoft.Json.JsonProperty("LastEditUin")]
         public string LastEditUin{ get; set; }
 
         /// <summary>
         /// <p>最近编辑时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>该策略支持的地域</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string[] Region{ get; set; }
 
         /// <summary>
         /// <p>策略类型的维度列表</p>
         /// </summary>
-        [JsonProperty("DimensionGroup")]
+        [Newtonsoft.Json.JsonProperty("DimensionGroup")]
         public string[] DimensionGroup{ get; set; }
 
         /// <summary>
         /// <p>阈值规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionsConfig")]
+        [Newtonsoft.Json.JsonProperty("ConditionsConfig")]
         public DescribePolicyGroupInfoCondition[] ConditionsConfig{ get; set; }
 
         /// <summary>
         /// <p>产品事件规则列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventConfig")]
+        [Newtonsoft.Json.JsonProperty("EventConfig")]
         public DescribePolicyGroupInfoEventCondition[] EventConfig{ get; set; }
 
         /// <summary>
         /// <p>用户接收人列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReceiverInfos")]
+        [Newtonsoft.Json.JsonProperty("ReceiverInfos")]
         public DescribePolicyGroupInfoReceiverInfo[] ReceiverInfos{ get; set; }
 
         /// <summary>
         /// <p>用户回调信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Callback")]
+        [Newtonsoft.Json.JsonProperty("Callback")]
         public DescribePolicyGroupInfoCallback Callback{ get; set; }
 
         /// <summary>
         /// <p>模板策略组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConditionsTemp")]
+        [Newtonsoft.Json.JsonProperty("ConditionsTemp")]
         public DescribePolicyGroupInfoConditionTpl ConditionsTemp{ get; set; }
 
         /// <summary>
         /// <p>是否可以设置成默认策略</p>
         /// </summary>
-        [JsonProperty("CanSetDefault")]
+        [Newtonsoft.Json.JsonProperty("CanSetDefault")]
         public bool? CanSetDefault{ get; set; }
 
         /// <summary>
         /// <p>是否且规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsUnionRule")]
+        [Newtonsoft.Json.JsonProperty("IsUnionRule")]
         public long? IsUnionRule{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

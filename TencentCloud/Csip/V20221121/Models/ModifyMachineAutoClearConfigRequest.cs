@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMachineAutoClearConfigRequest : AbstractModel
+    public class ModifyMachineAutoClearConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>清理规则时间, 0 表示关闭, 单位为天, 最大为 30天</p>
         /// </summary>
-        [JsonProperty("ClearRule")]
+        [Newtonsoft.Json.JsonProperty("ClearRule")]
         public ulong? ClearRule{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

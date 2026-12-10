@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlashBackDBInstanceRequest : AbstractModel
+    public class FlashBackDBInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开启按 Key 回档的实例 ID。请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)在实例列表复制需开启按 Key 回档的实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 指定数据回档的具体时间点，即将数据恢复到指定时间点的状态。
         /// </summary>
-        [JsonProperty("TargetFlashbackTime")]
+        [Newtonsoft.Json.JsonProperty("TargetFlashbackTime")]
         public string TargetFlashbackTime{ get; set; }
 
         /// <summary>
         /// 指定回档数据的目标库表。
         /// </summary>
-        [JsonProperty("TargetDatabases")]
+        [Newtonsoft.Json.JsonProperty("TargetDatabases")]
         public FlashbackDatabase[] TargetDatabases{ get; set; }
 
         /// <summary>
         /// 数据回档的目标实例 ID。请登录 [MongoDB 控制台](https://console.cloud.tencent.com/mongodb)在实例列表复制目标实例 ID。
         /// </summary>
-        [JsonProperty("TargetInstanceId")]
+        [Newtonsoft.Json.JsonProperty("TargetInstanceId")]
         public string TargetInstanceId{ get; set; }
 
 

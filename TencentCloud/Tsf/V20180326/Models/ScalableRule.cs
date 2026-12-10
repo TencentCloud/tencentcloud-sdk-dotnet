@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScalableRule : AbstractModel
+    public class ScalableRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RuleId值
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
         /// Name值
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// ExpandVmCountLimit值
         /// </summary>
-        [JsonProperty("ExpandVmCountLimit")]
+        [Newtonsoft.Json.JsonProperty("ExpandVmCountLimit")]
         public long? ExpandVmCountLimit{ get; set; }
 
         /// <summary>
         /// ShrinkVmCountLimit值
         /// </summary>
-        [JsonProperty("ShrinkVmCountLimit")]
+        [Newtonsoft.Json.JsonProperty("ShrinkVmCountLimit")]
         public long? ShrinkVmCountLimit{ get; set; }
 
         /// <summary>
         /// GroupCount值
         /// </summary>
-        [JsonProperty("GroupCount")]
+        [Newtonsoft.Json.JsonProperty("GroupCount")]
         public long? GroupCount{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 是否关闭指标伸缩, 默认0, 0:打开指标伸缩 1:关闭指标伸缩
         /// </summary>
-        [JsonProperty("DisableMetricAS")]
+        [Newtonsoft.Json.JsonProperty("DisableMetricAS")]
         public ulong? DisableMetricAS{ get; set; }
 
         /// <summary>
         /// 开启定时伸缩规则, 默认0, 0:关闭定时伸缩 1:开启定时伸缩
         /// </summary>
-        [JsonProperty("EnableCronAS")]
+        [Newtonsoft.Json.JsonProperty("EnableCronAS")]
         public ulong? EnableCronAS{ get; set; }
 
 

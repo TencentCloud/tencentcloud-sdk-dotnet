@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMEventSearchSummaryRequest : AbstractModel
+    public class DescribeTDEMEventSearchSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用 ID（必填）</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>开始时间 Unix 毫秒（必填）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间 Unix 毫秒（必填）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>事件分类（必填，可含 session）</p>
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// <p>筛选条件 JSON 字符串：[{Key,Op,Values}]</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string Filters{ get; set; }
 
         /// <summary>
         /// <p>分桶秒数，正整数；缺省由服务端按窗口选取</p>
         /// </summary>
-        [JsonProperty("IntervalSec")]
+        [Newtonsoft.Json.JsonProperty("IntervalSec")]
         public long? IntervalSec{ get; set; }
 
         /// <summary>
         /// <p>是否只看有错误的会话。可选。不传表示不过滤。Category 为 session 的汇总查询会使用该条件。</p>
         /// </summary>
-        [JsonProperty("HasError")]
+        [Newtonsoft.Json.JsonProperty("HasError")]
         public bool? HasError{ get; set; }
 
         /// <summary>
         /// <p>会话最短时长，单位毫秒。可选。0 或不传表示不限制。Category 为 session 的汇总查询会使用该条件。</p>
         /// </summary>
-        [JsonProperty("MinDuration")]
+        [Newtonsoft.Json.JsonProperty("MinDuration")]
         public long? MinDuration{ get; set; }
 
         /// <summary>
         /// <p>会话最长时长，单位毫秒。可选。0 或不传表示不限制。Category 为 session 的汇总查询会使用该条件。</p>
         /// </summary>
-        [JsonProperty("MaxDuration")]
+        [Newtonsoft.Json.JsonProperty("MaxDuration")]
         public long? MaxDuration{ get; set; }
 
 

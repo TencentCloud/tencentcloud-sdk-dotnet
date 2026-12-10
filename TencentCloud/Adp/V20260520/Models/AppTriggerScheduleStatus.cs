@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerScheduleStatus : AbstractModel
+    public class AppTriggerScheduleStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最近一次触发时间</p><p>参数格式：格式为YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("LastFireTime")]
+        [Newtonsoft.Json.JsonProperty("LastFireTime")]
         public string LastFireTime{ get; set; }
 
         /// <summary>
         /// <p>下一次触发时间</p><p>参数格式：格式为YYYY-MM-DD hh:mm:ss</p>
         /// </summary>
-        [JsonProperty("NextFireTime")]
+        [Newtonsoft.Json.JsonProperty("NextFireTime")]
         public string NextFireTime{ get; set; }
 
         /// <summary>
         /// <p>触发方式</p>
         /// </summary>
-        [JsonProperty("PolicySummary")]
+        [Newtonsoft.Json.JsonProperty("PolicySummary")]
         public string PolicySummary{ get; set; }
 
 

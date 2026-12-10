@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Data : AbstractModel
+    public class Data : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播协议
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 流媒体播放地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("URI")]
+        [Newtonsoft.Json.JsonProperty("URI")]
         public string URI{ get; set; }
 
         /// <summary>
         /// 流媒体地址过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
         /// <summary>
         /// 视频编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VideoCodec")]
+        [Newtonsoft.Json.JsonProperty("VideoCodec")]
         public string VideoCodec{ get; set; }
 
         /// <summary>
         /// 音频编码
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioCodec")]
+        [Newtonsoft.Json.JsonProperty("AudioCodec")]
         public string AudioCodec{ get; set; }
 
 

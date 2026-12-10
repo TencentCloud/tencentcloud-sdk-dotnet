@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Eis.V20210601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRuntimesMCResponse : AbstractModel
+    public class ListRuntimesMCResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 运行时列表
         /// </summary>
-        [JsonProperty("Runtimes")]
+        [Newtonsoft.Json.JsonProperty("Runtimes")]
         public RuntimeMC[] Runtimes{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

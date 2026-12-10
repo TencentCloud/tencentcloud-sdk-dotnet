@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WebCallback : AbstractModel
+    public class WebCallback : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,20 +29,20 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - DingTalk(钉钉)
         /// - Lark(飞书)
         /// </summary>
-        [JsonProperty("CallbackType")]
+        [Newtonsoft.Json.JsonProperty("CallbackType")]
         public string CallbackType{ get; set; }
 
         /// <summary>
         /// 回调地址，最大支持1024个字节。
         /// 也可使用WebCallbackId引用集成配置中的URL，此时该字段请填写为空字符串。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 集成配置ID。-通过[获取告警渠道回调配置列表](https://cloud.tencent.com/document/product/614/115229)获取集成配置ID
         /// </summary>
-        [JsonProperty("WebCallbackId")]
+        [Newtonsoft.Json.JsonProperty("WebCallbackId")]
         public string WebCallbackId{ get; set; }
 
         /// <summary>
@@ -55,13 +53,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 注意：
         /// - 参数CallbackType为Http时为必选，其它回调方式无需填写。
         /// </summary>
-        [JsonProperty("Method")]
+        [Newtonsoft.Json.JsonProperty("Method")]
         public string Method{ get; set; }
 
         /// <summary>
         /// 通知内容模板ID，使用Default-zh引用默认模板（中文），使用Default-en引用DefaultTemplate(English)。
         /// </summary>
-        [JsonProperty("NoticeContentId")]
+        [Newtonsoft.Json.JsonProperty("NoticeContentId")]
         public string NoticeContentId{ get; set; }
 
         /// <summary>
@@ -69,25 +67,25 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 0：不提醒；1：指定人；2：所有人
         /// </summary>
-        [JsonProperty("RemindType")]
+        [Newtonsoft.Json.JsonProperty("RemindType")]
         public ulong? RemindType{ get; set; }
 
         /// <summary>
         /// 电话列表。
         /// </summary>
-        [JsonProperty("Mobiles")]
+        [Newtonsoft.Json.JsonProperty("Mobiles")]
         public string[] Mobiles{ get; set; }
 
         /// <summary>
         /// 用户ID列表。
         /// </summary>
-        [JsonProperty("UserIds")]
+        [Newtonsoft.Json.JsonProperty("UserIds")]
         public string[] UserIds{ get; set; }
 
         /// <summary>
         /// 该参数已废弃，请使用NoticeContentId。
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         [System.Obsolete]
         public string[] Headers{ get; set; }
 
@@ -95,7 +93,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 该参数已废弃，请使用NoticeContentId。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         [System.Obsolete]
         public string Body{ get; set; }
 
@@ -104,7 +102,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - 入参无效。
         /// - 出参有效。
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long? Index{ get; set; }
 
 

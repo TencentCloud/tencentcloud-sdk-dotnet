@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BindPluginRequest : AbstractModel
+    public class BindPluginRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组/API绑定插件列表
         /// </summary>
-        [JsonProperty("PluginInstanceList")]
+        [Newtonsoft.Json.JsonProperty("PluginInstanceList")]
         public GatewayPluginBoundParam[] PluginInstanceList{ get; set; }
 
 

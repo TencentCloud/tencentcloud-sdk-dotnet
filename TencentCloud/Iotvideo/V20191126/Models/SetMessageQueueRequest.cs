@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetMessageQueueRequest : AbstractModel
+    public class SetMessageQueueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 消息队列类型 1-CMQ; 2-Ckafka
         /// </summary>
-        [JsonProperty("MsgQueueType")]
+        [Newtonsoft.Json.JsonProperty("MsgQueueType")]
         public ulong? MsgQueueType{ get; set; }
 
         /// <summary>
@@ -46,25 +44,25 @@ namespace TencentCloud.Iotvideo.V20191126.Models
         /// 5.设备事件(Event)
         /// 6.系统事件(System)
         /// </summary>
-        [JsonProperty("MsgType")]
+        [Newtonsoft.Json.JsonProperty("MsgType")]
         public string MsgType{ get; set; }
 
         /// <summary>
         /// 消息队列主题，不超过32字符
         /// </summary>
-        [JsonProperty("Topic")]
+        [Newtonsoft.Json.JsonProperty("Topic")]
         public string Topic{ get; set; }
 
         /// <summary>
         /// kafka消息队列的实例名，不超过64字符
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public string Instance{ get; set; }
 
         /// <summary>
         /// 消息地域，不超过32字符
         /// </summary>
-        [JsonProperty("MsgRegion")]
+        [Newtonsoft.Json.JsonProperty("MsgRegion")]
         public string MsgRegion{ get; set; }
 
 

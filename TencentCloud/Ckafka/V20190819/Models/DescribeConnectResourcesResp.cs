@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConnectResourcesResp : AbstractModel
+    public class DescribeConnectResourcesResp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接源个数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 连接源数据
         /// </summary>
-        [JsonProperty("ConnectResourceList")]
+        [Newtonsoft.Json.JsonProperty("ConnectResourceList")]
         public DescribeConnectResource[] ConnectResourceList{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVaultBackupClusterInfoRequest : AbstractModel
+    public class DescribeVaultBackupClusterInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份保险箱ID
         /// </summary>
-        [JsonProperty("VaultId")]
+        [Newtonsoft.Json.JsonProperty("VaultId")]
         public string VaultId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomerInfo : AbstractModel
+    public class CustomerInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公司全称
         /// </summary>
-        [JsonProperty("CustomerName")]
+        [Newtonsoft.Json.JsonProperty("CustomerName")]
         public string CustomerName{ get; set; }
 
         /// <summary>
         /// 公司简称
         /// </summary>
-        [JsonProperty("ShortCustomerName")]
+        [Newtonsoft.Json.JsonProperty("ShortCustomerName")]
         public string ShortCustomerName{ get; set; }
 
         /// <summary>
         /// 是否全托管用户
         /// </summary>
-        [JsonProperty("WholeFlag")]
+        [Newtonsoft.Json.JsonProperty("WholeFlag")]
         public bool? WholeFlag{ get; set; }
 
 

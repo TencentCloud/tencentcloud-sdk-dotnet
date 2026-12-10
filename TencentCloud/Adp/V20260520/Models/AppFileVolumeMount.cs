@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppFileVolumeMount : AbstractModel
+    public class AppFileVolumeMount : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用云盘配置</p>
         /// </summary>
-        [JsonProperty("FileVolumeMount")]
+        [Newtonsoft.Json.JsonProperty("FileVolumeMount")]
         public FileVolumeMount FileVolumeMount{ get; set; }
 
         /// <summary>
         /// <p>1：新增 2：修改 3：删除</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
 

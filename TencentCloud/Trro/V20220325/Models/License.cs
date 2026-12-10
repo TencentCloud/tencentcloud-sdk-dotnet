@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trro.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class License : AbstractModel
+    public class License : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 该类型的license个数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public long? Count{ get; set; }
 
         /// <summary>
         /// license状态：0:未绑定；1:已绑定；2:已停服；3:已退费
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 到期时间戳：s
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 服务时长：s
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// 剩余天数：天
         /// </summary>
-        [JsonProperty("RemainDay")]
+        [Newtonsoft.Json.JsonProperty("RemainDay")]
         public long? RemainDay{ get; set; }
 
         /// <summary>
         /// 该类型的licenseId列表
         /// </summary>
-        [JsonProperty("LicenseIds")]
+        [Newtonsoft.Json.JsonProperty("LicenseIds")]
         public string[] LicenseIds{ get; set; }
 
 

@@ -17,180 +17,178 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisasterRecoveryDrillGroup : AbstractModel
+    public class DisasterRecoveryDrillGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 账户uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountUin")]
+        [Newtonsoft.Json.JsonProperty("AccountUin")]
         public string AccountUin{ get; set; }
 
         /// <summary>
         /// 子账户uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// 容灾站点对ID
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
         /// <summary>
         /// 保护组ID
         /// </summary>
-        [JsonProperty("ProtectGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupId")]
         public string ProtectGroupId{ get; set; }
 
         /// <summary>
         /// 演练组ID
         /// </summary>
-        [JsonProperty("DrillGroupId")]
+        [Newtonsoft.Json.JsonProperty("DrillGroupId")]
         public string DrillGroupId{ get; set; }
 
         /// <summary>
         /// 演练组名称
         /// </summary>
-        [JsonProperty("DrillGroupName")]
+        [Newtonsoft.Json.JsonProperty("DrillGroupName")]
         public string DrillGroupName{ get; set; }
 
         /// <summary>
         /// 演练组类型。枚举值：DISK / INSTANCE / CFS。
         /// </summary>
-        [JsonProperty("DrillGroupType")]
+        [Newtonsoft.Json.JsonProperty("DrillGroupType")]
         public string DrillGroupType{ get; set; }
 
         /// <summary>
         /// 恢复时间点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RecoveryTime")]
+        [Newtonsoft.Json.JsonProperty("RecoveryTime")]
         public string RecoveryTime{ get; set; }
 
         /// <summary>
         /// 演练VPC
         /// </summary>
-        [JsonProperty("DrillVpc")]
+        [Newtonsoft.Json.JsonProperty("DrillVpc")]
         public string DrillVpc{ get; set; }
 
         /// <summary>
         /// 演练安全组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DrillSecurityGroup")]
+        [Newtonsoft.Json.JsonProperty("DrillSecurityGroup")]
         public string DrillSecurityGroup{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 生命周期状态。枚举值：NORMAL / DELETED。
         /// </summary>
-        [JsonProperty("LifeState")]
+        [Newtonsoft.Json.JsonProperty("LifeState")]
         public string LifeState{ get; set; }
 
         /// <summary>
         /// 容灾类型。枚举值：CROSS_ZONE / CROSS_REGION 等。
         /// </summary>
-        [JsonProperty("DisasterRecoveryType")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoveryType")]
         public string DisasterRecoveryType{ get; set; }
 
         /// <summary>
         /// 复制技术。枚举值：SYN（同步）/ ASYN（异步）。
         /// </summary>
-        [JsonProperty("CopyType")]
+        [Newtonsoft.Json.JsonProperty("CopyType")]
         public string CopyType{ get; set; }
 
         /// <summary>
         /// 对端云名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeerCloudName")]
+        [Newtonsoft.Json.JsonProperty("PeerCloudName")]
         public string PeerCloudName{ get; set; }
 
         /// <summary>
         /// 本地云名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LocalCloudName")]
+        [Newtonsoft.Json.JsonProperty("LocalCloudName")]
         public string LocalCloudName{ get; set; }
 
         /// <summary>
         /// 生产地域
         /// </summary>
-        [JsonProperty("SourceRegion")]
+        [Newtonsoft.Json.JsonProperty("SourceRegion")]
         public string SourceRegion{ get; set; }
 
         /// <summary>
         /// 生产可用区
         /// </summary>
-        [JsonProperty("SourceZone")]
+        [Newtonsoft.Json.JsonProperty("SourceZone")]
         public string SourceZone{ get; set; }
 
         /// <summary>
         /// 生产端VPC
         /// </summary>
-        [JsonProperty("SourceVpc")]
+        [Newtonsoft.Json.JsonProperty("SourceVpc")]
         public string SourceVpc{ get; set; }
 
         /// <summary>
         /// 演练地域
         /// </summary>
-        [JsonProperty("DrillRegion")]
+        [Newtonsoft.Json.JsonProperty("DrillRegion")]
         public string DrillRegion{ get; set; }
 
         /// <summary>
         /// 演练可用区
         /// </summary>
-        [JsonProperty("DrillZone")]
+        [Newtonsoft.Json.JsonProperty("DrillZone")]
         public string DrillZone{ get; set; }
 
         /// <summary>
         /// 数据方向。枚举值：POSITIVE（正向）/ REVERSE（反向）。
         /// </summary>
-        [JsonProperty("DataDirection")]
+        [Newtonsoft.Json.JsonProperty("DataDirection")]
         public string DataDirection{ get; set; }
 
         /// <summary>
         /// 绑定的演练资源数量。
         /// </summary>
-        [JsonProperty("BindDrilledResourceCount")]
+        [Newtonsoft.Json.JsonProperty("BindDrilledResourceCount")]
         public long? BindDrilledResourceCount{ get; set; }
 
         /// <summary>
         /// 演练资源状态分布（key 为状态名如 FAILED / SUCCESS，value 为该状态数量）。
         /// </summary>
-        [JsonProperty("DrilledResourceStatusSet")]
+        [Newtonsoft.Json.JsonProperty("DrilledResourceStatusSet")]
         public DrilledResourceStatus[] DrilledResourceStatusSet{ get; set; }
 
 

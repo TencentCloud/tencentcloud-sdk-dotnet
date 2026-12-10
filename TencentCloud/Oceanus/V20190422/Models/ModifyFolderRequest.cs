@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyFolderRequest : AbstractModel
+    public class ModifyFolderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 只有移动文件夹的场景必填，如果是批量移动作业的场景，非必填。
         /// </summary>
-        [JsonProperty("SourceFolderId")]
+        [Newtonsoft.Json.JsonProperty("SourceFolderId")]
         public string SourceFolderId{ get; set; }
 
         /// <summary>
         /// 如需拖拽文件夹，需传入目标文件夹ID
         /// </summary>
-        [JsonProperty("TargetFolderId")]
+        [Newtonsoft.Json.JsonProperty("TargetFolderId")]
         public string TargetFolderId{ get; set; }
 
         /// <summary>
         /// 如需修改文件夹名，需传入FolderName字段
         /// </summary>
-        [JsonProperty("FolderName")]
+        [Newtonsoft.Json.JsonProperty("FolderName")]
         public string FolderName{ get; set; }
 
         /// <summary>
         /// 文件夹类型，0是任务文件夹，1是依赖文件夹
         /// </summary>
-        [JsonProperty("FolderType")]
+        [Newtonsoft.Json.JsonProperty("FolderType")]
         public long? FolderType{ get; set; }
 
         /// <summary>
         /// 批量移动的作业serial id 列表
         /// </summary>
-        [JsonProperty("SourceJobIds")]
+        [Newtonsoft.Json.JsonProperty("SourceJobIds")]
         public string[] SourceJobIds{ get; set; }
 
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

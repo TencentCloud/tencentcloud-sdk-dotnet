@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDedicatedClusterTypesRequest : AbstractModel
+    public class DescribeDedicatedClusterTypesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模糊匹配专用集群配置名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>待查询的专用集群配置id列表</p>
         /// </summary>
-        [JsonProperty("DedicatedClusterTypeIds")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterTypeIds")]
         public string[] DedicatedClusterTypeIds{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为0。关于<code>Offset</code>的更进一步介绍请参考 API <a href="https://cloud.tencent.com/document/api/213/15688">简介</a>中的相关小节。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为20，最大值为100。关于<code>Limit</code>的更进一步介绍请参考 API <a href="https://cloud.tencent.com/document/api/213/15688">简介</a>中的相关小节。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>是否只查询计算规格类型</p>
         /// </summary>
-        [JsonProperty("IsCompute")]
+        [Newtonsoft.Json.JsonProperty("IsCompute")]
         public bool? IsCompute{ get; set; }
 
 

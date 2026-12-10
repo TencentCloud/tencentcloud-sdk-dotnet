@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cloudapp.V20220530.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IssueLicenseRequest : AbstractModel
+    public class IssueLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云应用实例 ID</p>
         /// </summary>
-        [JsonProperty("CloudappId")]
+        [Newtonsoft.Json.JsonProperty("CloudappId")]
         public string CloudappId{ get; set; }
 
         /// <summary>
         /// <p>云应用颁发的 License 授权 ID。系统中唯一，伙伴可通过 License 颁发的订阅接口中获取</p>
         /// </summary>
-        [JsonProperty("LicenseId")]
+        [Newtonsoft.Json.JsonProperty("LicenseId")]
         public string LicenseId{ get; set; }
 
         /// <summary>
         /// <p>License 的详细数据</p>
         /// </summary>
-        [JsonProperty("LicenseData")]
+        [Newtonsoft.Json.JsonProperty("LicenseData")]
         public PartnerLicenseData LicenseData{ get; set; }
 
         /// <summary>
         /// <p>License 的激活模式</p>枚举值：<ul><li> immediate ： 立即激活</li><li> scheduled： 指定时间激活</li></ul>
         /// </summary>
-        [JsonProperty("ActivateMode")]
+        [Newtonsoft.Json.JsonProperty("ActivateMode")]
         public string ActivateMode{ get; set; }
 
         /// <summary>
         /// <p>激活时间，指定时间激活时需要传该字段</p>
         /// </summary>
-        [JsonProperty("ActivateAt")]
+        [Newtonsoft.Json.JsonProperty("ActivateAt")]
         public string ActivateAt{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateClusterDatabaseRequest : AbstractModel
+    public class CreateClusterDatabaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 数据库名
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// 字符集类型
         /// </summary>
-        [JsonProperty("CharacterSet")]
+        [Newtonsoft.Json.JsonProperty("CharacterSet")]
         public string CharacterSet{ get; set; }
 
         /// <summary>
         /// 排序规则
         /// </summary>
-        [JsonProperty("CollateRule")]
+        [Newtonsoft.Json.JsonProperty("CollateRule")]
         public string CollateRule{ get; set; }
 
         /// <summary>
         /// 授权用户主机权限
         /// </summary>
-        [JsonProperty("UserHostPrivileges")]
+        [Newtonsoft.Json.JsonProperty("UserHostPrivileges")]
         public UserHostPrivilege[] UserHostPrivileges{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

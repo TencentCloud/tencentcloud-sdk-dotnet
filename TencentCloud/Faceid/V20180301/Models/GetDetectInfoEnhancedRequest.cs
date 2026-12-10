@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetDetectInfoEnhancedRequest : AbstractModel
+    public class GetDetectInfoEnhancedRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 人脸核身流程的标识，调用[DetectAuth](https://cloud.tencent.com/document/product/1007/31816)接口时生成。
         /// </summary>
-        [JsonProperty("BizToken")]
+        [Newtonsoft.Json.JsonProperty("BizToken")]
         public string BizToken{ get; set; }
 
         /// <summary>
         /// 用于细分客户使用场景，由腾讯侧在线下对接时分配。
         /// </summary>
-        [JsonProperty("RuleId")]
+        [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
@@ -42,7 +40,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 例如 13 表示拉取文本类、视频最佳截图信息。
         /// - 默认值：0
         /// </summary>
-        [JsonProperty("InfoType")]
+        [Newtonsoft.Json.JsonProperty("InfoType")]
         public string InfoType{ get; set; }
 
         /// <summary>
@@ -50,7 +48,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认值为0，最大值为10，超出10的最多只给10张。
         /// - InfoType需要包含3。
         /// </summary>
-        [JsonProperty("BestFramesCount")]
+        [Newtonsoft.Json.JsonProperty("BestFramesCount")]
         public ulong? BestFramesCount{ get; set; }
 
         /// <summary>
@@ -58,7 +56,7 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认为false。
         /// - InfoType需要包含2。
         /// </summary>
-        [JsonProperty("IsCutIdCardImage")]
+        [Newtonsoft.Json.JsonProperty("IsCutIdCardImage")]
         public bool? IsCutIdCardImage{ get; set; }
 
         /// <summary>
@@ -66,13 +64,13 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 默认为false。
         /// - InfoType需要包含2。
         /// </summary>
-        [JsonProperty("IsNeedIdCardAvatar")]
+        [Newtonsoft.Json.JsonProperty("IsNeedIdCardAvatar")]
         public bool? IsNeedIdCardAvatar{ get; set; }
 
         /// <summary>
         /// 已弃用。
         /// </summary>
-        [JsonProperty("IsEncrypt")]
+        [Newtonsoft.Json.JsonProperty("IsEncrypt")]
         public bool? IsEncrypt{ get; set; }
 
         /// <summary>
@@ -80,19 +78,19 @@ namespace TencentCloud.Faceid.V20180301.Models
         /// - 只需指定加密算法Algorithm即可，其余字段传入默认值。
         /// - 敏感信息包括：Response.Text.IdCard、Response.Text.Name、Response.Text.OcrIdCard、Response.Text.OcrName。
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public Encryption Encryption{ get; set; }
 
         /// <summary>
         /// 是否对回包整体进行加密。
         /// </summary>
-        [JsonProperty("IsEncryptResponse")]
+        [Newtonsoft.Json.JsonProperty("IsEncryptResponse")]
         public bool? IsEncryptResponse{ get; set; }
 
         /// <summary>
         /// 是否需要返回认证中间过程的刷脸重试视频，默认不开启，多段视频需要存储到COS空间中，因此开启后还需要额外开启数据存储服务才可生效。详见[数据存储指引](https://cloud.tencent.com/document/product/1007/104229)。
         /// </summary>
-        [JsonProperty("IsReturnAllVideo")]
+        [Newtonsoft.Json.JsonProperty("IsReturnAllVideo")]
         public bool? IsReturnAllVideo{ get; set; }
 
 

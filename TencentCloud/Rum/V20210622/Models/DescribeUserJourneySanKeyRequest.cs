@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserJourneySanKeyRequest : AbstractModel
+    public class DescribeUserJourneySanKeyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>应用id</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>平台</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>过滤条件</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public string Filters{ get; set; }
 
         /// <summary>
         /// <p>每一步骤的数量</p>
         /// </summary>
-        [JsonProperty("TopPagesPerStep")]
+        [Newtonsoft.Json.JsonProperty("TopPagesPerStep")]
         public long? TopPagesPerStep{ get; set; }
 
         /// <summary>
         /// <p>每一个节点最小的会话数量</p>
         /// </summary>
-        [JsonProperty("MinSessionThreshold")]
+        [Newtonsoft.Json.JsonProperty("MinSessionThreshold")]
         public long? MinSessionThreshold{ get; set; }
 
         /// <summary>
         /// <p>开始页面</p>
         /// </summary>
-        [JsonProperty("StartPage")]
+        [Newtonsoft.Json.JsonProperty("StartPage")]
         public string StartPage{ get; set; }
 
         /// <summary>
         /// <p>结束页面</p>
         /// </summary>
-        [JsonProperty("EndPage")]
+        [Newtonsoft.Json.JsonProperty("EndPage")]
         public string EndPage{ get; set; }
 
         /// <summary>
         /// <p>是否有挣扎事件</p>
         /// </summary>
-        [JsonProperty("HasStruggle")]
+        [Newtonsoft.Json.JsonProperty("HasStruggle")]
         public bool? HasStruggle{ get; set; }
 
 

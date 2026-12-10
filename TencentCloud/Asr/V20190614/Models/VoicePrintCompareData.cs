@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VoicePrintCompareData : AbstractModel
+    public class VoicePrintCompareData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 匹配度 取值范围(0.0 - 100.0)
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public string Score{ get; set; }
 
         /// <summary>
         /// 验证结果 0: 未通过 1: 通过
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Decision")]
+        [Newtonsoft.Json.JsonProperty("Decision")]
         public long? Decision{ get; set; }
 
 

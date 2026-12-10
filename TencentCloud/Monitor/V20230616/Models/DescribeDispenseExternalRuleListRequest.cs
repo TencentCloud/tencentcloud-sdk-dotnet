@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDispenseExternalRuleListRequest : AbstractModel
+    public class DescribeDispenseExternalRuleListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 页数
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public ulong? Page{ get; set; }
 
         /// <summary>
         /// 页面大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public ulong? PageSize{ get; set; }
 
         /// <summary>
         /// 转发部署地域
         /// </summary>
-        [JsonProperty("DispenseRegions")]
+        [Newtonsoft.Json.JsonProperty("DispenseRegions")]
         public string[] DispenseRegions{ get; set; }
 
         /// <summary>
         /// 关键字搜索规则名
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

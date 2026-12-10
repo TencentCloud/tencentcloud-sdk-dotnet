@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduleStrategy : AbstractModel
+    public class ScheduleStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 备份桶名称
         /// </summary>
-        [JsonProperty("CosBucketName")]
+        [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
         /// 备份保留天数
         /// </summary>
-        [JsonProperty("RetainDays")]
+        [Newtonsoft.Json.JsonProperty("RetainDays")]
         public long? RetainDays{ get; set; }
 
         /// <summary>
         /// 备份的天
         /// </summary>
-        [JsonProperty("WeekDays")]
+        [Newtonsoft.Json.JsonProperty("WeekDays")]
         public string WeekDays{ get; set; }
 
         /// <summary>
         /// 备份小时
         /// </summary>
-        [JsonProperty("ExecuteHour")]
+        [Newtonsoft.Json.JsonProperty("ExecuteHour")]
         public long? ExecuteHour{ get; set; }
 
         /// <summary>
         /// 策略id
         /// </summary>
-        [JsonProperty("ScheduleId")]
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
         public long? ScheduleId{ get; set; }
 
         /// <summary>
         /// 下次备份时间
         /// </summary>
-        [JsonProperty("NextBackupTime")]
+        [Newtonsoft.Json.JsonProperty("NextBackupTime")]
         public string NextBackupTime{ get; set; }
 
 

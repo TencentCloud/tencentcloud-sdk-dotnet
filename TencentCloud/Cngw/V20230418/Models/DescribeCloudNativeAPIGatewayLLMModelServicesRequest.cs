@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudNativeAPIGatewayLLMModelServicesRequest : AbstractModel
+    public class DescribeCloudNativeAPIGatewayLLMModelServicesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关 id。</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>返回数量，默认为 10，最大值为 1000。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>偏移量，默认为 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>过滤条件，多个过滤条件之间是“与”的关系，支持 Name</p>
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// <p>通过模型 API 筛选模型服务</p>
         /// </summary>
-        [JsonProperty("ModelAPIId")]
+        [Newtonsoft.Json.JsonProperty("ModelAPIId")]
         public string ModelAPIId{ get; set; }
 
         /// <summary>
         /// <p>通过密匙查询绑定的模型服务</p>
         /// </summary>
-        [JsonProperty("SecretKeyId")]
+        [Newtonsoft.Json.JsonProperty("SecretKeyId")]
         public string SecretKeyId{ get; set; }
 
         /// <summary>
         /// <p>搜索关键词，模糊匹配 name 和 description</p>
         /// </summary>
-        [JsonProperty("Keyword")]
+        [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }
 
 

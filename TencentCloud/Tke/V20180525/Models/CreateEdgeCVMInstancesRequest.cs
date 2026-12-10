@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEdgeCVMInstancesRequest : AbstractModel
+    public class CreateEdgeCVMInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id，边缘集群需要先开启公网访问才能添加cvm节点
         /// </summary>
-        [JsonProperty("ClusterID")]
+        [Newtonsoft.Json.JsonProperty("ClusterID")]
         public string ClusterID{ get; set; }
 
         /// <summary>
         /// CVM创建透传参数，json化字符串格式，如需要保证扩展集群节点请求幂等性需要在此参数添加ClientToken字段，详见[CVM创建实例](https://cloud.tencent.com/document/product/213/15730)接口。
         /// </summary>
-        [JsonProperty("RunInstancePara")]
+        [Newtonsoft.Json.JsonProperty("RunInstancePara")]
         public string RunInstancePara{ get; set; }
 
         /// <summary>
         /// CVM所属Region
         /// </summary>
-        [JsonProperty("CvmRegion")]
+        [Newtonsoft.Json.JsonProperty("CvmRegion")]
         public string CvmRegion{ get; set; }
 
         /// <summary>
         /// CVM数量
         /// </summary>
-        [JsonProperty("CvmCount")]
+        [Newtonsoft.Json.JsonProperty("CvmCount")]
         public long? CvmCount{ get; set; }
 
         /// <summary>
         /// 实例扩展信息
         /// </summary>
-        [JsonProperty("External")]
+        [Newtonsoft.Json.JsonProperty("External")]
         public string External{ get; set; }
 
         /// <summary>
         /// 用户自定义脚本
         /// </summary>
-        [JsonProperty("UserScript")]
+        [Newtonsoft.Json.JsonProperty("UserScript")]
         public string UserScript{ get; set; }
 
         /// <summary>
         /// 是否开启弹性网卡功能
         /// </summary>
-        [JsonProperty("EnableEni")]
+        [Newtonsoft.Json.JsonProperty("EnableEni")]
         public bool? EnableEni{ get; set; }
 
 

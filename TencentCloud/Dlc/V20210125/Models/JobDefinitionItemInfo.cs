@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobDefinitionItemInfo : AbstractModel
+    public class JobDefinitionItemInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业定义唯一标识符（ID）。</p>
         /// </summary>
-        [JsonProperty("JobDefinitionId")]
+        [Newtonsoft.Json.JsonProperty("JobDefinitionId")]
         public string JobDefinitionId{ get; set; }
 
         /// <summary>
         /// <p>作业定义名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>作业定义描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>作业主类型。</p>
         /// </summary>
-        [JsonProperty("MajorType")]
+        [Newtonsoft.Json.JsonProperty("MajorType")]
         public string MajorType{ get; set; }
 
         /// <summary>
         /// <p>作业子类型。</p>
         /// </summary>
-        [JsonProperty("MinorType")]
+        [Newtonsoft.Json.JsonProperty("MinorType")]
         public string MinorType{ get; set; }
 
         /// <summary>
         /// <p>流作业 checkpoint 路径（MinorType=SPARK_STREAM 时非空）。同一流作业的多次运行必须复用同一路径，变更等于重置消费进度。</p>
         /// </summary>
-        [JsonProperty("CheckpointLocation")]
+        [Newtonsoft.Json.JsonProperty("CheckpointLocation")]
         public string CheckpointLocation{ get; set; }
 
         /// <summary>
         /// <p>创建者（子账号 UIN）。</p>
         /// </summary>
-        [JsonProperty("CreatorSubUin")]
+        [Newtonsoft.Json.JsonProperty("CreatorSubUin")]
         public string CreatorSubUin{ get; set; }
 
         /// <summary>
         /// <p>创建时间（Unix 毫秒时间戳）。</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间（Unix 毫秒时间戳）。</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>分区编码。</p>
         /// </summary>
-        [JsonProperty("PartitionCode")]
+        [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
         /// <p>分区展示名（解析不到时为空）。</p>
         /// </summary>
-        [JsonProperty("PartitionName")]
+        [Newtonsoft.Json.JsonProperty("PartitionName")]
         public string PartitionName{ get; set; }
 
         /// <summary>
         /// <p>队列名称。</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>运行模式: JOB | WAREHOUSE.</p>
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public string RunMode{ get; set; }
 
         /// <summary>
         /// <p>计算仓库 ID, RunMode=WAREHOUSE 时非空.</p>
         /// </summary>
-        [JsonProperty("WarehouseId")]
+        [Newtonsoft.Json.JsonProperty("WarehouseId")]
         public string WarehouseId{ get; set; }
 
         /// <summary>
         /// <p>请求时间窗口（InstanceTimeRange，默认 7 天）内的作业实例数。</p>
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// <p>运行时/镜像编码（可选值见 DescribeSparkRuntimes）。JOB 模式取定义自身配置，WAREHOUSE 模式取所属计算仓库运行时；解析不到时为空。</p>
         /// </summary>
-        [JsonProperty("RuntimeCode")]
+        [Newtonsoft.Json.JsonProperty("RuntimeCode")]
         public string RuntimeCode{ get; set; }
 
         /// <summary>
         /// <p>运行时展示名（如 Spark 3.5.5），与 RuntimeCode 配套；解析不到时为空。</p>
         /// </summary>
-        [JsonProperty("RuntimeName")]
+        [Newtonsoft.Json.JsonProperty("RuntimeName")]
         public string RuntimeName{ get; set; }
 
         /// <summary>
         /// <p>计算仓库名称（列表整页按去重后的仓库反查填充；warehouse 模式下非空，仓库已销毁时仍回填历史名称）。</p>
         /// </summary>
-        [JsonProperty("WarehouseName")]
+        [Newtonsoft.Json.JsonProperty("WarehouseName")]
         public string WarehouseName{ get; set; }
 
 

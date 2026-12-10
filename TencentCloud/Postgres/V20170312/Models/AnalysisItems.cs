@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AnalysisItems : AbstractModel
+    public class AnalysisItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 慢SQL查询的数据库名
         /// </summary>
-        [JsonProperty("DatabaseName")]
+        [Newtonsoft.Json.JsonProperty("DatabaseName")]
         public string DatabaseName{ get; set; }
 
         /// <summary>
         /// 慢SQL执行的用户名
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 抽象参数之后的慢SQL
         /// </summary>
-        [JsonProperty("NormalQuery")]
+        [Newtonsoft.Json.JsonProperty("NormalQuery")]
         public string NormalQuery{ get; set; }
 
         /// <summary>
         /// 慢SQL执行的客户端地址
         /// </summary>
-        [JsonProperty("ClientAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientAddr")]
         public string ClientAddr{ get; set; }
 
         /// <summary>
         /// 在选定时间范围内慢SQL语句执行的次数
         /// </summary>
-        [JsonProperty("CallNum")]
+        [Newtonsoft.Json.JsonProperty("CallNum")]
         public ulong? CallNum{ get; set; }
 
         /// <summary>
         /// 在选定时间范围内，慢SQL语句执行的次数占所有慢SQL的百分比。
         /// </summary>
-        [JsonProperty("CallPercent")]
+        [Newtonsoft.Json.JsonProperty("CallPercent")]
         public float? CallPercent{ get; set; }
 
         /// <summary>
         /// 在选定时间范围内，慢SQL执行的总时间
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public float? CostTime{ get; set; }
 
         /// <summary>
         /// 在选定时间范围内，慢SQL语句执行的总时间占所有慢SQL的比例（小数返回）
         /// </summary>
-        [JsonProperty("CostPercent")]
+        [Newtonsoft.Json.JsonProperty("CostPercent")]
         public float? CostPercent{ get; set; }
 
         /// <summary>
         /// 在选定时间范围内，慢SQL语句执行的耗时最短的时间（单位：ms）
         /// </summary>
-        [JsonProperty("MinCostTime")]
+        [Newtonsoft.Json.JsonProperty("MinCostTime")]
         public float? MinCostTime{ get; set; }
 
         /// <summary>
         /// 在选定时间范围内，慢SQL语句执行的耗时最长的时间（单位：ms）
         /// </summary>
-        [JsonProperty("MaxCostTime")]
+        [Newtonsoft.Json.JsonProperty("MaxCostTime")]
         public float? MaxCostTime{ get; set; }
 
         /// <summary>
         /// 在选定时间范围内，慢SQL语句执行的耗时平均时间（单位：ms）
         /// </summary>
-        [JsonProperty("AvgCostTime")]
+        [Newtonsoft.Json.JsonProperty("AvgCostTime")]
         public float? AvgCostTime{ get; set; }
 
         /// <summary>
         /// 在选定时间范围内，慢SQL第一条开始执行的时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 在选定时间范围内，慢SQL最后一条开始执行的时间
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
 

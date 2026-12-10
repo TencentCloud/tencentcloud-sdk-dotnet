@@ -17,193 +17,191 @@
 
 namespace TencentCloud.Mariadb.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DcnDetailItem : AbstractModel
+    public class DcnDetailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 实例可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 实例IP地址
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 实例IPv6地址
         /// </summary>
-        [JsonProperty("Vipv6")]
+        [Newtonsoft.Json.JsonProperty("Vipv6")]
         public string Vipv6{ get; set; }
 
         /// <summary>
         /// 实例端口
         /// </summary>
-        [JsonProperty("Vport")]
+        [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
         /// 实例状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 实例状态描述
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 实例DCN标志，1-主，2-备
         /// </summary>
-        [JsonProperty("DcnFlag")]
+        [Newtonsoft.Json.JsonProperty("DcnFlag")]
         public long? DcnFlag{ get; set; }
 
         /// <summary>
         /// 实例DCN状态，0-无，1-创建中，2-同步中，3-已断开
         /// </summary>
-        [JsonProperty("DcnStatus")]
+        [Newtonsoft.Json.JsonProperty("DcnStatus")]
         public long? DcnStatus{ get; set; }
 
         /// <summary>
         /// 实例CPU核数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 实例内存大小，单位 GB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 实例存储大小，单位 GB
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public long? Storage{ get; set; }
 
         /// <summary>
         /// 付费模式
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
         /// 实例创建时间，格式为 2006-01-02 15:04:05
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 实例到期时间，格式为 2006-01-02 15:04:05
         /// </summary>
-        [JsonProperty("PeriodEndTime")]
+        [Newtonsoft.Json.JsonProperty("PeriodEndTime")]
         public string PeriodEndTime{ get; set; }
 
         /// <summary>
         /// 1： 主实例（独享型）, 2: 主实例, 3： 灾备实例, 4： 灾备实例（独享型）
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
         /// DCN复制的配置信息；对于主实例，此字段为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplicaConfig")]
+        [Newtonsoft.Json.JsonProperty("ReplicaConfig")]
         public DCNReplicaConfig ReplicaConfig{ get; set; }
 
         /// <summary>
         /// DCN复制的状态；对于主实例，此字段为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReplicaStatus")]
+        [Newtonsoft.Json.JsonProperty("ReplicaStatus")]
         public DCNReplicaStatus ReplicaStatus{ get; set; }
 
         /// <summary>
         /// 是否开启了 kms
         /// </summary>
-        [JsonProperty("EncryptStatus")]
+        [Newtonsoft.Json.JsonProperty("EncryptStatus")]
         public long? EncryptStatus{ get; set; }
 
         /// <summary>
         /// 实例DCN状态描述信息
         /// </summary>
-        [JsonProperty("DcnStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("DcnStatusDesc")]
         public string DcnStatusDesc{ get; set; }
 
         /// <summary>
         /// DCN实例绑定的北极星服务所属的北极星实例Id，若未绑定则为空
         /// </summary>
-        [JsonProperty("PolarisInstanceId")]
+        [Newtonsoft.Json.JsonProperty("PolarisInstanceId")]
         public string PolarisInstanceId{ get; set; }
 
         /// <summary>
         /// DCN实例绑定的北极星服务所属的北极星实例名，若未绑定则为空
         /// </summary>
-        [JsonProperty("PolarisInstanceName")]
+        [Newtonsoft.Json.JsonProperty("PolarisInstanceName")]
         public string PolarisInstanceName{ get; set; }
 
         /// <summary>
         /// DCN实例绑定的北极星服务所属的北极星命名空间，若未绑定则为空
         /// </summary>
-        [JsonProperty("PolarisNamespace")]
+        [Newtonsoft.Json.JsonProperty("PolarisNamespace")]
         public string PolarisNamespace{ get; set; }
 
         /// <summary>
         /// DCN实例绑定的北极星服务，若未绑定则为空
         /// </summary>
-        [JsonProperty("PolarisService")]
+        [Newtonsoft.Json.JsonProperty("PolarisService")]
         public string PolarisService{ get; set; }
 
         /// <summary>
         /// DCN实例在北极星服务中的状态 0:未开启; 1:已开启; 2:已隔离; 3:切换中
         /// </summary>
-        [JsonProperty("PolarisServiceStatus")]
+        [Newtonsoft.Json.JsonProperty("PolarisServiceStatus")]
         public long? PolarisServiceStatus{ get; set; }
 
         /// <summary>
         /// DCN实例在北极星服务中的状态的描述信息
         /// </summary>
-        [JsonProperty("PolarisServiceStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("PolarisServiceStatusDesc")]
         public string PolarisServiceStatusDesc{ get; set; }
 
         /// <summary>
         /// 北极星管控地址
         /// </summary>
-        [JsonProperty("PolarisRegion")]
+        [Newtonsoft.Json.JsonProperty("PolarisRegion")]
         public string PolarisRegion{ get; set; }
 
         /// <summary>
         /// 是否支持DCN切换
         /// </summary>
-        [JsonProperty("IsDcnSwitchSupported")]
+        [Newtonsoft.Json.JsonProperty("IsDcnSwitchSupported")]
         public long? IsDcnSwitchSupported{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViolationUrl : AbstractModel
+    public class ViolationUrl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 违规资源原始访问 URL
         /// </summary>
-        [JsonProperty("RealUrl")]
+        [Newtonsoft.Json.JsonProperty("RealUrl")]
         public string RealUrl{ get; set; }
 
         /// <summary>
         /// 快照路径，用于控制台展示违规内容快照
         /// </summary>
-        [JsonProperty("DownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("DownloadUrl")]
         public string DownloadUrl{ get; set; }
 
         /// <summary>
@@ -50,19 +48,19 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// reject ：申诉驳回，状态仍为封禁状态
         /// complain：申诉进行中
         /// </summary>
-        [JsonProperty("UrlStatus")]
+        [Newtonsoft.Json.JsonProperty("UrlStatus")]
         public string UrlStatus{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

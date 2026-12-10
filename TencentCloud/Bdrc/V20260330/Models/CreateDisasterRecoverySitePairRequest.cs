@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDisasterRecoverySitePairRequest : AbstractModel
+    public class CreateDisasterRecoverySitePairRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容灾策略的容灾类型，跨地域：CROSS_REGION，或跨可用区：CROSS_ZONE
         /// </summary>
-        [JsonProperty("DisasterRecoveryType")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoveryType")]
         public string DisasterRecoveryType{ get; set; }
 
         /// <summary>
         /// 生产站点地域
         /// </summary>
-        [JsonProperty("SourceRegion")]
+        [Newtonsoft.Json.JsonProperty("SourceRegion")]
         public string SourceRegion{ get; set; }
 
         /// <summary>
         /// 容灾策略生产站点可用区
         /// </summary>
-        [JsonProperty("SourceZone")]
+        [Newtonsoft.Json.JsonProperty("SourceZone")]
         public string SourceZone{ get; set; }
 
         /// <summary>
         /// 容灾站点地域
         /// </summary>
-        [JsonProperty("TargetRegion")]
+        [Newtonsoft.Json.JsonProperty("TargetRegion")]
         public string TargetRegion{ get; set; }
 
         /// <summary>
         /// 容灾策略容灾站点可用区
         /// </summary>
-        [JsonProperty("TargetZone")]
+        [Newtonsoft.Json.JsonProperty("TargetZone")]
         public string TargetZone{ get; set; }
 
         /// <summary>
         /// 容灾策略生产vpc
         /// </summary>
-        [JsonProperty("SourceVpc")]
+        [Newtonsoft.Json.JsonProperty("SourceVpc")]
         public string SourceVpc{ get; set; }
 
         /// <summary>
         /// 容灾策略容灾vpc
         /// </summary>
-        [JsonProperty("TargetVpc")]
+        [Newtonsoft.Json.JsonProperty("TargetVpc")]
         public string TargetVpc{ get; set; }
 
         /// <summary>
         /// 容灾策略所属产品类型，包括DISK、CFS、INSTANCE
         /// </summary>
-        [JsonProperty("SitePairProductType")]
+        [Newtonsoft.Json.JsonProperty("SitePairProductType")]
         public string SitePairProductType{ get; set; }
 
         /// <summary>
         /// 容灾策略的名称，最大长度为60个字符。
         /// </summary>
-        [JsonProperty("SitePairName")]
+        [Newtonsoft.Json.JsonProperty("SitePairName")]
         public string SitePairName{ get; set; }
 
         /// <summary>
         /// 容灾策略复制技术SYN/ASY
         /// </summary>
-        [JsonProperty("CopyType")]
+        [Newtonsoft.Json.JsonProperty("CopyType")]
         public string CopyType{ get; set; }
 
 

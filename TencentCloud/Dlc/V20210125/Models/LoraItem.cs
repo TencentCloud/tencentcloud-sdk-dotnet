@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoraItem : AbstractModel
+    public class LoraItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型版本 UID</p>
         /// </summary>
-        [JsonProperty("ModelVersionUid")]
+        [Newtonsoft.Json.JsonProperty("ModelVersionUid")]
         public string ModelVersionUid{ get; set; }
 
         /// <summary>
         /// <p>模型 UID</p>
         /// </summary>
-        [JsonProperty("ModelUid")]
+        [Newtonsoft.Json.JsonProperty("ModelUid")]
         public string ModelUid{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>模型版本</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>别名</p>
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// <p>Lora Rank</p>
         /// </summary>
-        [JsonProperty("AdapterRank")]
+        [Newtonsoft.Json.JsonProperty("AdapterRank")]
         public long? AdapterRank{ get; set; }
 
 

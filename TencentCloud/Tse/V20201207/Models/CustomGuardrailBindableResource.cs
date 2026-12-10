@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomGuardrailBindableResource : AbstractModel
+    public class CustomGuardrailBindableResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>业务资源类型</p>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// <p>业务资源 ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>业务资源名称</p>
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// <p>业务资源访问路径</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>数据面解析协议</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>该业务资源对应的全部 Kong Route ID，仅用于关联/排查；创建 Scope.Resources 时仍填业务 ResourceId。</p>
         /// </summary>
-        [JsonProperty("RouteIds")]
+        [Newtonsoft.Json.JsonProperty("RouteIds")]
         public string[] RouteIds{ get; set; }
 
         /// <summary>
         /// <p>对应任一 Route 是否被其他自定义护栏策略占用；查询时传 PolicyId 可排除自身占用。</p>
         /// </summary>
-        [JsonProperty("Occupied")]
+        [Newtonsoft.Json.JsonProperty("Occupied")]
         public bool? Occupied{ get; set; }
 
         /// <summary>
         /// <p>占用策略的可读名称及 ID，格式为 策略名称 (策略ID)，多个以逗号分隔；名称不可用时回退 ID，不应按此展示字段解析策略主键。</p>
         /// </summary>
-        [JsonProperty("OccupiedBy")]
+        [Newtonsoft.Json.JsonProperty("OccupiedBy")]
         public string OccupiedBy{ get; set; }
 
         /// <summary>
         /// <p>资源当前是否可解析为受支持的绑定目标；与 Occupied 独立，选择时同时检查 Supported=true 且 Occupied=false。</p>
         /// </summary>
-        [JsonProperty("Supported")]
+        [Newtonsoft.Json.JsonProperty("Supported")]
         public bool? Supported{ get; set; }
 
         /// <summary>
         /// <p>不支持绑定的原因</p>
         /// </summary>
-        [JsonProperty("UnsupportedReason")]
+        [Newtonsoft.Json.JsonProperty("UnsupportedReason")]
         public string UnsupportedReason{ get; set; }
 
 

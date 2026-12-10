@@ -17,161 +17,159 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetAttackEventInfo : AbstractModel
+    public class NetAttackEventInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 处理状态，0 待处理 1 已处理 2 已加白  3 已忽略 4 已删除 5: 已开启防御
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 攻击源ip
         /// </summary>
-        [JsonProperty("SrcIP")]
+        [Newtonsoft.Json.JsonProperty("SrcIP")]
         public string SrcIP{ get; set; }
 
         /// <summary>
         /// 攻击源地
         /// </summary>
-        [JsonProperty("Location")]
+        [Newtonsoft.Json.JsonProperty("Location")]
         public string Location{ get; set; }
 
         /// <summary>
         /// 漏洞名称
         /// </summary>
-        [JsonProperty("VulName")]
+        [Newtonsoft.Json.JsonProperty("VulName")]
         public string VulName{ get; set; }
 
         /// <summary>
         /// 漏洞id
         /// </summary>
-        [JsonProperty("VulId")]
+        [Newtonsoft.Json.JsonProperty("VulId")]
         public ulong? VulId{ get; set; }
 
         /// <summary>
         /// 漏洞CVE编号
         /// </summary>
-        [JsonProperty("CVEId")]
+        [Newtonsoft.Json.JsonProperty("CVEId")]
         public string CVEId{ get; set; }
 
         /// <summary>
         /// 漏洞攻击热度
         /// </summary>
-        [JsonProperty("AttackLevel")]
+        [Newtonsoft.Json.JsonProperty("AttackLevel")]
         public ulong? AttackLevel{ get; set; }
 
         /// <summary>
         /// 漏洞防御状态，0关闭，1开启
         /// </summary>
-        [JsonProperty("VulDefenceStatus")]
+        [Newtonsoft.Json.JsonProperty("VulDefenceStatus")]
         public ulong? VulDefenceStatus{ get; set; }
 
         /// <summary>
         /// 漏洞是否支持防御，0:不支持 1:支持
         /// </summary>
-        [JsonProperty("VulSupportDefense")]
+        [Newtonsoft.Json.JsonProperty("VulSupportDefense")]
         public ulong? VulSupportDefense{ get; set; }
 
         /// <summary>
         /// 服务进程 base64 
         /// </summary>
-        [JsonProperty("SvcPs")]
+        [Newtonsoft.Json.JsonProperty("SvcPs")]
         public string SvcPs{ get; set; }
 
         /// <summary>
         /// 攻击数据包
         /// </summary>
-        [JsonProperty("NetPayload")]
+        [Newtonsoft.Json.JsonProperty("NetPayload")]
         public string NetPayload{ get; set; }
 
         /// <summary>
         /// 异常行为
         /// </summary>
-        [JsonProperty("AbnormalAction")]
+        [Newtonsoft.Json.JsonProperty("AbnormalAction")]
         public string AbnormalAction{ get; set; }
 
         /// <summary>
         /// 主机uuid
         /// </summary>
-        [JsonProperty("Uuid")]
+        [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
 
         /// <summary>
         /// 事件id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 主机额外信息
         /// </summary>
-        [JsonProperty("MachineExtraInfo")]
+        [Newtonsoft.Json.JsonProperty("MachineExtraInfo")]
         public MachineExtraInfo MachineExtraInfo{ get; set; }
 
         /// <summary>
         /// 目标端口
         /// </summary>
-        [JsonProperty("DstPort")]
+        [Newtonsoft.Json.JsonProperty("DstPort")]
         public ulong? DstPort{ get; set; }
 
         /// <summary>
         /// 攻击次数
         /// </summary>
-        [JsonProperty("Count")]
+        [Newtonsoft.Json.JsonProperty("Count")]
         public ulong? Count{ get; set; }
 
         /// <summary>
         /// 机器付费版本，0 基础版，1专业版，2旗舰版，3轻量版
         /// </summary>
-        [JsonProperty("PayVersion")]
+        [Newtonsoft.Json.JsonProperty("PayVersion")]
         public ulong? PayVersion{ get; set; }
 
         /// <summary>
         /// cvm uuid
         /// </summary>
-        [JsonProperty("Quuid")]
+        [Newtonsoft.Json.JsonProperty("Quuid")]
         public string Quuid{ get; set; }
 
         /// <summary>
         /// 攻击发生时间
         /// </summary>
-        [JsonProperty("MergeTime")]
+        [Newtonsoft.Json.JsonProperty("MergeTime")]
         public string MergeTime{ get; set; }
 
         /// <summary>
         /// 0: 尝试攻击 1:攻击成功
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 0:无失陷行为 1: rce(命令执行) 2: dnslog 3: writefile
         /// </summary>
-        [JsonProperty("HostOpType")]
+        [Newtonsoft.Json.JsonProperty("HostOpType")]
         public ulong? HostOpType{ get; set; }
 
         /// <summary>
         /// 进程树,需要用base64 解码
         /// </summary>
-        [JsonProperty("HostOpProcessTree")]
+        [Newtonsoft.Json.JsonProperty("HostOpProcessTree")]
         public string HostOpProcessTree{ get; set; }
 
         /// <summary>
         /// IP分析
         /// </summary>
-        [JsonProperty("IPAnalyse")]
+        [Newtonsoft.Json.JsonProperty("IPAnalyse")]
         public IPAnalyse IPAnalyse{ get; set; }
 
         /// <summary>
         /// 响应数据包 base64编码
         /// </summary>
-        [JsonProperty("NetResponsePayload")]
+        [Newtonsoft.Json.JsonProperty("NetResponsePayload")]
         public string NetResponsePayload{ get; set; }
 
 

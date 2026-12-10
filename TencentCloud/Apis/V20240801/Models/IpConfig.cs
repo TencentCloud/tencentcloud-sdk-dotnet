@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IpConfig : AbstractModel
+    public class IpConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ip数组
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ips")]
+        [Newtonsoft.Json.JsonProperty("Ips")]
         public string[] Ips{ get; set; }
 
         /// <summary>
         /// 生效类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EffectType")]
+        [Newtonsoft.Json.JsonProperty("EffectType")]
         public string EffectType{ get; set; }
 
         /// <summary>
         /// 生效时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EffectTimes")]
+        [Newtonsoft.Json.JsonProperty("EffectTimes")]
         public StartEndTime[] EffectTimes{ get; set; }
 
         /// <summary>
         /// 备注
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Comment")]
+        [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
 

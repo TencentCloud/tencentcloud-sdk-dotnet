@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenRuleEntryValue : AbstractModel
+    public class TokenRuleEntryValue : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 布尔类型值
         /// </summary>
-        [JsonProperty("LogicValue")]
+        [Newtonsoft.Json.JsonProperty("LogicValue")]
         public bool? LogicValue{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Waf.V20180125.Models
         /// 可以存储字符串/数值
         /// 如果只有一个元素，则为长度为1的数组
         /// </summary>
-        [JsonProperty("MultiValue")]
+        [Newtonsoft.Json.JsonProperty("MultiValue")]
         public string[] MultiValue{ get; set; }
 
         /// <summary>
         /// 指示有效的字段
         /// </summary>
-        [JsonProperty("ValidKey")]
+        [Newtonsoft.Json.JsonProperty("ValidKey")]
         public string ValidKey{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTopicRuleResponse : AbstractModel
+    public class DescribeTopicRuleResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则描述。
         /// </summary>
-        [JsonProperty("Rule")]
+        [Newtonsoft.Json.JsonProperty("Rule")]
         public TopicRule Rule{ get; set; }
 
         /// <summary>
         /// 规则绑定的标签
         /// </summary>
-        [JsonProperty("CamTag")]
+        [Newtonsoft.Json.JsonProperty("CamTag")]
         public CamTag[] CamTag{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

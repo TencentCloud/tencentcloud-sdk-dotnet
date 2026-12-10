@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceContainerConfig : AbstractModel
+    public class InferenceContainerConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像类型。取值有：<li>TCR：腾讯云容器镜像服务的镜像。</li></p>
         /// </summary>
-        [JsonProperty("ImageType")]
+        [Newtonsoft.Json.JsonProperty("ImageType")]
         public string ImageType{ get; set; }
 
         /// <summary>
         /// <p>TCR 镜像仓库信息。当 ImageType 为 TCR 时必填。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TcrRepositoryConfig")]
+        [Newtonsoft.Json.JsonProperty("TcrRepositoryConfig")]
         public InferenceTCRRepositoryConfig TcrRepositoryConfig{ get; set; }
 
         /// <summary>
         /// <p>容器启动时执行的命令，未填写时默认使用镜像的 Entrypoint/CMD。最长支持 1024 字符。</p>
         /// </summary>
-        [JsonProperty("StartupCommand")]
+        [Newtonsoft.Json.JsonProperty("StartupCommand")]
         public string StartupCommand{ get; set; }
 
         /// <summary>
         /// <p>容器运行时的环境变量。最多支持 50 个变量。</p>
         /// </summary>
-        [JsonProperty("EnvironmentVariables")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentVariables")]
         public InferenceEnvironmentVariable[] EnvironmentVariables{ get; set; }
 
         /// <summary>
         /// <p>容器健康检查配置。</p>
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public InferenceHealthCheckConfig HealthCheckConfig{ get; set; }
 
 

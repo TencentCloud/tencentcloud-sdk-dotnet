@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceKeyValConfigsRequest : AbstractModel
+    public class ModifyInstanceKeyValConfigsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 新增配置列表
         /// </summary>
-        [JsonProperty("AddItems")]
+        [Newtonsoft.Json.JsonProperty("AddItems")]
         public InstanceConfigItem[] AddItems{ get; set; }
 
         /// <summary>
         /// 更新配置列表
         /// </summary>
-        [JsonProperty("UpdateItems")]
+        [Newtonsoft.Json.JsonProperty("UpdateItems")]
         public InstanceConfigItem[] UpdateItems{ get; set; }
 
         /// <summary>
         /// 删除配置列表
         /// </summary>
-        [JsonProperty("DeleteItems")]
+        [Newtonsoft.Json.JsonProperty("DeleteItems")]
         public InstanceConfigItem DeleteItems{ get; set; }
 
         /// <summary>
         /// 删除配置列表
         /// </summary>
-        [JsonProperty("DelItems")]
+        [Newtonsoft.Json.JsonProperty("DelItems")]
         public InstanceConfigItem[] DelItems{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRemoteDisksDeniedActionsRequest : AbstractModel
+    public class DescribeRemoteDisksDeniedActionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>单副本SSD硬盘ID列表。每次批量请求单副本SSD硬盘的上限为 100。</p>
         /// </summary>
-        [JsonProperty("RemoteDiskIds")]
+        [Newtonsoft.Json.JsonProperty("RemoteDiskIds")]
         public string[] RemoteDiskIds{ get; set; }
 
 

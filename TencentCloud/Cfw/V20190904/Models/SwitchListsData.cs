@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SwitchListsData : AbstractModel
+    public class SwitchListsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 公网IP
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 内网IP
         /// </summary>
-        [JsonProperty("IntranetIp")]
+        [Newtonsoft.Json.JsonProperty("IntranetIp")]
         public string IntranetIp{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// 地域
         /// </summary>
-        [JsonProperty("Area")]
+        [Newtonsoft.Json.JsonProperty("Area")]
         public string Area{ get; set; }
 
         /// <summary>
         /// 防火墙开关
         /// </summary>
-        [JsonProperty("Switch")]
+        [Newtonsoft.Json.JsonProperty("Switch")]
         public long? Switch{ get; set; }
 
         /// <summary>
         /// id值
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 公网 IP 类型
         /// </summary>
-        [JsonProperty("PublicIpType")]
+        [Newtonsoft.Json.JsonProperty("PublicIpType")]
         public ulong? PublicIpType{ get; set; }
 
         /// <summary>
         /// 风险端口数
         /// </summary>
-        [JsonProperty("PortTimes")]
+        [Newtonsoft.Json.JsonProperty("PortTimes")]
         public ulong? PortTimes{ get; set; }
 
         /// <summary>
         /// 最近扫描时间
         /// </summary>
-        [JsonProperty("LastTime")]
+        [Newtonsoft.Json.JsonProperty("LastTime")]
         public string LastTime{ get; set; }
 
         /// <summary>
         /// 扫描深度
         /// </summary>
-        [JsonProperty("ScanMode")]
+        [Newtonsoft.Json.JsonProperty("ScanMode")]
         public string ScanMode{ get; set; }
 
         /// <summary>
         /// 扫描状态
         /// </summary>
-        [JsonProperty("ScanStatus")]
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public ulong? ScanStatus{ get; set; }
 
 

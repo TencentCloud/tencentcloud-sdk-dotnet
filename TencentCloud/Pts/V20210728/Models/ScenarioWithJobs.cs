@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScenarioWithJobs : AbstractModel
+    public class ScenarioWithJobs : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Scenario结果</p>
         /// </summary>
-        [JsonProperty("Scenario")]
+        [Newtonsoft.Json.JsonProperty("Scenario")]
         public Scenario Scenario{ get; set; }
 
         /// <summary>
         /// <p>job结果</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Jobs")]
+        [Newtonsoft.Json.JsonProperty("Jobs")]
         public Job[] Jobs{ get; set; }
 
 

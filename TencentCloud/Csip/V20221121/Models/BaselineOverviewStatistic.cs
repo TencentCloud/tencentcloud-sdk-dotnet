@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselineOverviewStatistic : AbstractModel
+    public class BaselineOverviewStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前未通过的检测项总数（含主机和容器集群）。</p>
         /// </summary>
-        [JsonProperty("NotPassItemCount")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemCount")]
         public ulong? NotPassItemCount{ get; set; }
 
         /// <summary>
         /// <p>未通过检测项按策略分组的统计列表。</p>
         /// </summary>
-        [JsonProperty("NotPassItemStatistic")]
+        [Newtonsoft.Json.JsonProperty("NotPassItemStatistic")]
         public NotPassItemStatistic[] NotPassItemStatistic{ get; set; }
 
         /// <summary>
         /// <p>近一年累计已修复的基线风险数量。</p>
         /// </summary>
-        [JsonProperty("LastYearFixCount")]
+        [Newtonsoft.Json.JsonProperty("LastYearFixCount")]
         public ulong? LastYearFixCount{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ssl.V20191205.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PreAuditInfo : AbstractModel
+    public class PreAuditInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书总年限
         /// </summary>
-        [JsonProperty("TotalPeriod")]
+        [Newtonsoft.Json.JsonProperty("TotalPeriod")]
         public long? TotalPeriod{ get; set; }
 
         /// <summary>
         /// 证书当前年限
         /// </summary>
-        [JsonProperty("NowPeriod")]
+        [Newtonsoft.Json.JsonProperty("NowPeriod")]
         public long? NowPeriod{ get; set; }
 
         /// <summary>
         /// 证书预审核管理人ID
         /// </summary>
-        [JsonProperty("ManagerId")]
+        [Newtonsoft.Json.JsonProperty("ManagerId")]
         public string ManagerId{ get; set; }
 
 

@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaxiTicket : AbstractModel
+    public class TaxiTicket : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发票名称
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 是否存在二维码（1：有，0：无）
         /// </summary>
-        [JsonProperty("QRCodeMark")]
+        [Newtonsoft.Json.JsonProperty("QRCodeMark")]
         public long? QRCodeMark{ get; set; }
 
         /// <summary>
         /// 发票代码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 发票号码
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public string Number{ get; set; }
 
         /// <summary>
         /// 开票日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 上车时间
         /// </summary>
-        [JsonProperty("TimeGetOn")]
+        [Newtonsoft.Json.JsonProperty("TimeGetOn")]
         public string TimeGetOn{ get; set; }
 
         /// <summary>
         /// 下车时间
         /// </summary>
-        [JsonProperty("TimeGetOff")]
+        [Newtonsoft.Json.JsonProperty("TimeGetOff")]
         public string TimeGetOff{ get; set; }
 
         /// <summary>
         /// 单价
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public string Price{ get; set; }
 
         /// <summary>
         /// 里程
         /// </summary>
-        [JsonProperty("Mileage")]
+        [Newtonsoft.Json.JsonProperty("Mileage")]
         public string Mileage{ get; set; }
 
         /// <summary>
         /// 总金额
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public string Total{ get; set; }
 
         /// <summary>
         /// 发票所在地
         /// </summary>
-        [JsonProperty("Place")]
+        [Newtonsoft.Json.JsonProperty("Place")]
         public string Place{ get; set; }
 
         /// <summary>
         /// 省
         /// </summary>
-        [JsonProperty("Province")]
+        [Newtonsoft.Json.JsonProperty("Province")]
         public string Province{ get; set; }
 
         /// <summary>
         /// 市
         /// </summary>
-        [JsonProperty("City")]
+        [Newtonsoft.Json.JsonProperty("City")]
         public string City{ get; set; }
 
         /// <summary>
         /// 发票消费类型
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 车牌号
         /// </summary>
-        [JsonProperty("LicensePlate")]
+        [Newtonsoft.Json.JsonProperty("LicensePlate")]
         public string LicensePlate{ get; set; }
 
         /// <summary>
         /// 燃油附加费
         /// </summary>
-        [JsonProperty("FuelFee")]
+        [Newtonsoft.Json.JsonProperty("FuelFee")]
         public string FuelFee{ get; set; }
 
         /// <summary>
         /// 预约叫车服务费
         /// </summary>
-        [JsonProperty("BookingCallFee")]
+        [Newtonsoft.Json.JsonProperty("BookingCallFee")]
         public string BookingCallFee{ get; set; }
 
         /// <summary>
         /// 是否有公司印章（0：没有，1：有）
         /// </summary>
-        [JsonProperty("CompanySealMark")]
+        [Newtonsoft.Json.JsonProperty("CompanySealMark")]
         public long? CompanySealMark{ get; set; }
 
 

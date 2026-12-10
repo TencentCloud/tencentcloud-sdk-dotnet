@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelChargingItem : AbstractModel
+    public class ModelChargingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>价格维度标识。取值：Input（输入）、Output（输出）、Cache（缓存命中）、Thinking（思考）、BatchInput（批量输入）、BatchOutput（批量输出）、BatchCache（批量缓存命中）、ImageInput（输入图片）、ImageOutput（输出图片）、Search（搜索调用）。</p>
         /// </summary>
-        [JsonProperty("PriceName")]
+        [Newtonsoft.Json.JsonProperty("PriceName")]
         public string PriceName{ get; set; }
 
         /// <summary>
         /// <p>价格维度展示名，后端直接提供当前语言文本（如 输入、Input），前端无需翻译。</p>
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// <p>价格数值。</p>
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public string Price{ get; set; }
 
         /// <summary>
         /// <p>价格单位，后端直接提供当前语言文本（如 元/百万tokens、元/张、积分/次）。</p>
         /// </summary>
-        [JsonProperty("PriceUnit")]
+        [Newtonsoft.Json.JsonProperty("PriceUnit")]
         public string PriceUnit{ get; set; }
 
         /// <summary>
         /// <p>高峰价格，为空表示无高峰定价</p>
         /// </summary>
-        [JsonProperty("PeakPrice")]
+        [Newtonsoft.Json.JsonProperty("PeakPrice")]
         public string PeakPrice{ get; set; }
 
         /// <summary>
         /// <p>规格描述，例如视觉/语音类模型有值（如 有参考视频 540P、图生视频 首帧 720P、动作控制 1080P、有声-未指定音色），其他模型为空。</p>
         /// </summary>
-        [JsonProperty("Specification")]
+        [Newtonsoft.Json.JsonProperty("Specification")]
         public string Specification{ get; set; }
 
         /// <summary>
         /// <p>Token 用量描述，例如视觉/语音类模型有值（如 第1秒 62,500 Tokens，后续每秒 15,625 Tokens），其他模型为空。</p>
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public string Usage{ get; set; }
 
         /// <summary>
         /// <p>参考费用/预估费用描述，例如视觉/语音类模型有值（如 第1秒 0.625 元，后续每秒 0.15625 元），其他模型为空。</p>
         /// </summary>
-        [JsonProperty("ReferencePrice")]
+        [Newtonsoft.Json.JsonProperty("ReferencePrice")]
         public string ReferencePrice{ get; set; }
 
 

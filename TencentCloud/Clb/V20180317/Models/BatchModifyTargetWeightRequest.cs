@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BatchModifyTargetWeightRequest : AbstractModel
+    public class BatchModifyTargetWeightRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>负载均衡实例 ID。</p>
         /// </summary>
-        [JsonProperty("LoadBalancerId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerId")]
         public string LoadBalancerId{ get; set; }
 
         /// <summary>
         /// <p>要批量修改权重的列表。ModifyList数组最多100个元素，ModifyList[i].Targets最多50个，全部Targets累加不超过500。</p>
         /// </summary>
-        [JsonProperty("ModifyList")]
+        [Newtonsoft.Json.JsonProperty("ModifyList")]
         public RsWeightRule[] ModifyList{ get; set; }
 
 

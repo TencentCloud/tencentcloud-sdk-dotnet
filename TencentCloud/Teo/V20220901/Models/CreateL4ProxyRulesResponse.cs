@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateL4ProxyRulesResponse : AbstractModel
+    public class CreateL4ProxyRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新增转发规则的 ID，以数组的形式返回。
         /// </summary>
-        [JsonProperty("L4ProxyRuleIds")]
+        [Newtonsoft.Json.JsonProperty("L4ProxyRuleIds")]
         public string[] L4ProxyRuleIds{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

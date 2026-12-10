@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishQueryRsp : AbstractModel
+    public class PublishQueryRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发布结果：true(成功) 或 false(失败)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

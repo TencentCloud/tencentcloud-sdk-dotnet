@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WafRuleLimit : AbstractModel
+    public class WafRuleLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义CC的规格
         /// </summary>
-        [JsonProperty("CC")]
+        [Newtonsoft.Json.JsonProperty("CC")]
         public ulong? CC{ get; set; }
 
         /// <summary>
         /// 自定义策略的规格
         /// </summary>
-        [JsonProperty("CustomRule")]
+        [Newtonsoft.Json.JsonProperty("CustomRule")]
         public ulong? CustomRule{ get; set; }
 
         /// <summary>
         /// 黑白名单的规格
         /// </summary>
-        [JsonProperty("IPControl")]
+        [Newtonsoft.Json.JsonProperty("IPControl")]
         public ulong? IPControl{ get; set; }
 
         /// <summary>
         /// 信息防泄漏的规格
         /// </summary>
-        [JsonProperty("AntiLeak")]
+        [Newtonsoft.Json.JsonProperty("AntiLeak")]
         public ulong? AntiLeak{ get; set; }
 
         /// <summary>
         /// 防篡改的规格
         /// </summary>
-        [JsonProperty("AntiTamper")]
+        [Newtonsoft.Json.JsonProperty("AntiTamper")]
         public ulong? AntiTamper{ get; set; }
 
         /// <summary>
         /// 紧急CC的规格
         /// </summary>
-        [JsonProperty("AutoCC")]
+        [Newtonsoft.Json.JsonProperty("AutoCC")]
         public ulong? AutoCC{ get; set; }
 
         /// <summary>
         /// 地域封禁的规格
         /// </summary>
-        [JsonProperty("AreaBan")]
+        [Newtonsoft.Json.JsonProperty("AreaBan")]
         public ulong? AreaBan{ get; set; }
 
         /// <summary>
         /// 自定义CC中配置session
         /// </summary>
-        [JsonProperty("CCSession")]
+        [Newtonsoft.Json.JsonProperty("CCSession")]
         public ulong? CCSession{ get; set; }
 
         /// <summary>
         /// AI的规格
         /// </summary>
-        [JsonProperty("AI")]
+        [Newtonsoft.Json.JsonProperty("AI")]
         public ulong? AI{ get; set; }
 
         /// <summary>
         /// 精准白名单的规格
         /// </summary>
-        [JsonProperty("CustomWhite")]
+        [Newtonsoft.Json.JsonProperty("CustomWhite")]
         public ulong? CustomWhite{ get; set; }
 
         /// <summary>
         /// api安全的规格
         /// </summary>
-        [JsonProperty("ApiSecurity")]
+        [Newtonsoft.Json.JsonProperty("ApiSecurity")]
         public ulong? ApiSecurity{ get; set; }
 
         /// <summary>
         /// 客户端流量标记的规格
         /// </summary>
-        [JsonProperty("ClientMsg")]
+        [Newtonsoft.Json.JsonProperty("ClientMsg")]
         public ulong? ClientMsg{ get; set; }
 
         /// <summary>
         /// 流量标记的规格
         /// </summary>
-        [JsonProperty("TrafficMarking")]
+        [Newtonsoft.Json.JsonProperty("TrafficMarking")]
         public ulong? TrafficMarking{ get; set; }
 
         /// <summary>
         /// 批量cc
         /// </summary>
-        [JsonProperty("BatchCC")]
+        [Newtonsoft.Json.JsonProperty("BatchCC")]
         public ulong? BatchCC{ get; set; }
 
         /// <summary>
         /// 批量session
         /// </summary>
-        [JsonProperty("BatchSession")]
+        [Newtonsoft.Json.JsonProperty("BatchSession")]
         public ulong? BatchSession{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CfsInsInfo : AbstractModel
+    public class CfsInsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 用户组id
         /// </summary>
-        [JsonProperty("UserGroupId")]
+        [Newtonsoft.Json.JsonProperty("UserGroupId")]
         public string UserGroupId{ get; set; }
 
         /// <summary>
         /// 文件系统实例id
         /// </summary>
-        [JsonProperty("CfsId")]
+        [Newtonsoft.Json.JsonProperty("CfsId")]
         public string CfsId{ get; set; }
 
         /// <summary>
         /// 文件系统挂载点id
         /// </summary>
-        [JsonProperty("MountInsId")]
+        [Newtonsoft.Json.JsonProperty("MountInsId")]
         public string MountInsId{ get; set; }
 
         /// <summary>
         /// 本地挂载点
         /// </summary>
-        [JsonProperty("LocalMountDir")]
+        [Newtonsoft.Json.JsonProperty("LocalMountDir")]
         public string LocalMountDir{ get; set; }
 
         /// <summary>
         /// 远程挂载点
         /// </summary>
-        [JsonProperty("RemoteMountDir")]
+        [Newtonsoft.Json.JsonProperty("RemoteMountDir")]
         public string RemoteMountDir{ get; set; }
 
         /// <summary>
@@ -65,7 +63,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
 
         /// <summary>
@@ -73,7 +71,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MountVpcId")]
+        [Newtonsoft.Json.JsonProperty("MountVpcId")]
         public string MountVpcId{ get; set; }
 
         /// <summary>
@@ -81,7 +79,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MountSubnetId")]
+        [Newtonsoft.Json.JsonProperty("MountSubnetId")]
         public string MountSubnetId{ get; set; }
 
 

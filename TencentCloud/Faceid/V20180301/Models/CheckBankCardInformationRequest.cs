@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Faceid.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckBankCardInformationRequest : AbstractModel
+    public class CheckBankCardInformationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 银行卡号。
         /// </summary>
-        [JsonProperty("BankCard")]
+        [Newtonsoft.Json.JsonProperty("BankCard")]
         public string BankCard{ get; set; }
 
         /// <summary>
         /// 敏感数据加密信息。
         /// - 对传入信息（银行卡号）有加密需求的用户可使用此参数，详情请点击左侧链接。
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public Encryption Encryption{ get; set; }
 
 

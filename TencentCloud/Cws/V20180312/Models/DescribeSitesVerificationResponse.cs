@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSitesVerificationResponse : AbstractModel
+    public class DescribeSitesVerificationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 验证信息数量。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 验证信息列表。
         /// </summary>
-        [JsonProperty("SitesVerification")]
+        [Newtonsoft.Json.JsonProperty("SitesVerification")]
         public SitesVerification[] SitesVerification{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

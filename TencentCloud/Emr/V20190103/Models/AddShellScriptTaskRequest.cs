@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AddShellScriptTaskRequest : AbstractModel
+    public class AddShellScriptTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>执行脚本的节点UUID列表</p>
         /// </summary>
-        [JsonProperty("HostUUIDList")]
+        [Newtonsoft.Json.JsonProperty("HostUUIDList")]
         public string[] HostUUIDList{ get; set; }
 
         /// <summary>
         /// <p>任务名</p>
         /// </summary>
-        [JsonProperty("CustomTaskName")]
+        [Newtonsoft.Json.JsonProperty("CustomTaskName")]
         public string CustomTaskName{ get; set; }
 
         /// <summary>
         /// <p>脚本描述信息</p>
         /// </summary>
-        [JsonProperty("ShellFileList")]
+        [Newtonsoft.Json.JsonProperty("ShellFileList")]
         public PreExecuteFileSettings[] ShellFileList{ get; set; }
 
         /// <summary>
         /// <p>单节点的任务超时时间</p>
         /// </summary>
-        [JsonProperty("TimeOut")]
+        [Newtonsoft.Json.JsonProperty("TimeOut")]
         public long? TimeOut{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupOrganization : AbstractModel
+    public class GroupOrganization : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 成员企业名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 成员企业别名
         /// </summary>
-        [JsonProperty("Alias")]
+        [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
         /// 成员企业id，为 32 位字符串，可在电子签PC 控制台，企业设置->企业电子签账号 获取
         /// </summary>
-        [JsonProperty("OrganizationId")]
+        [Newtonsoft.Json.JsonProperty("OrganizationId")]
         public string OrganizationId{ get; set; }
 
         /// <summary>
         /// 记录更新时间， unix时间戳，单位秒
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
         /// <summary>
@@ -57,43 +55,43 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <li> **5**：已加入</li>
         /// </ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 是否为集团主企业
         /// </summary>
-        [JsonProperty("IsMainOrganization")]
+        [Newtonsoft.Json.JsonProperty("IsMainOrganization")]
         public bool? IsMainOrganization{ get; set; }
 
         /// <summary>
         /// 企业社会信用代码
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
         /// 企业超管信息
         /// </summary>
-        [JsonProperty("AdminInfo")]
+        [Newtonsoft.Json.JsonProperty("AdminInfo")]
         public Admin AdminInfo{ get; set; }
 
         /// <summary>
         /// 企业许可证Id，此字段暂时不需要关注
         /// </summary>
-        [JsonProperty("License")]
+        [Newtonsoft.Json.JsonProperty("License")]
         public string License{ get; set; }
 
         /// <summary>
         /// 企业许可证过期时间，unix时间戳，单位秒
         /// </summary>
-        [JsonProperty("LicenseExpireTime")]
+        [Newtonsoft.Json.JsonProperty("LicenseExpireTime")]
         public ulong? LicenseExpireTime{ get; set; }
 
         /// <summary>
         /// 成员企业加入集团时间，unix时间戳，单位秒
         /// </summary>
-        [JsonProperty("JoinTime")]
+        [Newtonsoft.Json.JsonProperty("JoinTime")]
         public ulong? JoinTime{ get; set; }
 
         /// <summary>
@@ -101,7 +99,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li> **true**：是</li>
         /// <li> **false**：否</li></ul>
         /// </summary>
-        [JsonProperty("FlowEngineEnable")]
+        [Newtonsoft.Json.JsonProperty("FlowEngineEnable")]
         public bool? FlowEngineEnable{ get; set; }
 
 

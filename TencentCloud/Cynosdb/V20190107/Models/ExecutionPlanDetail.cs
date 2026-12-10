@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutionPlanDetail : AbstractModel
+    public class ExecutionPlanDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模板ID</p>
         /// </summary>
-        [JsonProperty("TemplateID")]
+        [Newtonsoft.Json.JsonProperty("TemplateID")]
         public string TemplateID{ get; set; }
 
         /// <summary>
         /// <p>数据库名</p>
         /// </summary>
-        [JsonProperty("Db")]
+        [Newtonsoft.Json.JsonProperty("Db")]
         public string Db{ get; set; }
 
         /// <summary>
         /// <p>原始SQL样例</p>
         /// </summary>
-        [JsonProperty("SQLSample")]
+        [Newtonsoft.Json.JsonProperty("SQLSample")]
         public string SQLSample{ get; set; }
 
         /// <summary>
         /// <p>改写后SQL样例</p>
         /// </summary>
-        [JsonProperty("SQLSampleRewritten")]
+        [Newtonsoft.Json.JsonProperty("SQLSampleRewritten")]
         public string SQLSampleRewritten{ get; set; }
 
         /// <summary>
         /// <p>优化前执行计划- 列表</p>
         /// </summary>
-        [JsonProperty("TablePlanBefore")]
+        [Newtonsoft.Json.JsonProperty("TablePlanBefore")]
         public ExplainRow[] TablePlanBefore{ get; set; }
 
         /// <summary>
         /// <p>优化后执行计划 - 列表</p>
         /// </summary>
-        [JsonProperty("TablePlanAfter")]
+        [Newtonsoft.Json.JsonProperty("TablePlanAfter")]
         public ExplainRow[] TablePlanAfter{ get; set; }
 
         /// <summary>
         /// <p>优化前树形执行计划</p>
         /// </summary>
-        [JsonProperty("TreePlanBefore")]
+        [Newtonsoft.Json.JsonProperty("TreePlanBefore")]
         public string TreePlanBefore{ get; set; }
 
         /// <summary>
         /// <p>优化后树形执行计划</p>
         /// </summary>
-        [JsonProperty("TreePlanAfter")]
+        [Newtonsoft.Json.JsonProperty("TreePlanAfter")]
         public string TreePlanAfter{ get; set; }
 
         /// <summary>
         /// <p>优化前查询时间</p>
         /// </summary>
-        [JsonProperty("QueryTimeBefore")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeBefore")]
         public float? QueryTimeBefore{ get; set; }
 
         /// <summary>
         /// <p>优化后查询时间</p>
         /// </summary>
-        [JsonProperty("QueryTimeAfter")]
+        [Newtonsoft.Json.JsonProperty("QueryTimeAfter")]
         public float? QueryTimeAfter{ get; set; }
 
         /// <summary>
         /// <p>优化前扫描行数</p>
         /// </summary>
-        [JsonProperty("SQLScanRowsBefore")]
+        [Newtonsoft.Json.JsonProperty("SQLScanRowsBefore")]
         public long? SQLScanRowsBefore{ get; set; }
 
         /// <summary>
         /// <p>优化后扫描行数</p>
         /// </summary>
-        [JsonProperty("SQLScanRowsAfter")]
+        [Newtonsoft.Json.JsonProperty("SQLScanRowsAfter")]
         public long? SQLScanRowsAfter{ get; set; }
 
 

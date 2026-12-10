@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteK8sApiAbnormalRuleRequest : AbstractModel
+    public class DeleteK8sApiAbnormalRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID集合
         /// </summary>
-        [JsonProperty("RuleIDSet")]
+        [Newtonsoft.Json.JsonProperty("RuleIDSet")]
         public string[] RuleIDSet{ get; set; }
 
 

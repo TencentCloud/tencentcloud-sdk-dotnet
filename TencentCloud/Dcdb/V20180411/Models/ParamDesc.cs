@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParamDesc : AbstractModel
+    public class ParamDesc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 参数名字
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public string Param{ get; set; }
 
         /// <summary>
         /// 当前参数值
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// 设置过的值，参数生效后，该值和value一样。未设置过就不返回该字段。
         /// </summary>
-        [JsonProperty("SetValue")]
+        [Newtonsoft.Json.JsonProperty("SetValue")]
         public string SetValue{ get; set; }
 
         /// <summary>
         /// 系统默认值
         /// </summary>
-        [JsonProperty("Default")]
+        [Newtonsoft.Json.JsonProperty("Default")]
         public string Default{ get; set; }
 
         /// <summary>
         /// 参数限制
         /// </summary>
-        [JsonProperty("Constraint")]
+        [Newtonsoft.Json.JsonProperty("Constraint")]
         public ParamConstraint Constraint{ get; set; }
 
         /// <summary>
         /// 是否有设置过值，false:没有设置过值，true:有设置过值。
         /// </summary>
-        [JsonProperty("HaveSetValue")]
+        [Newtonsoft.Json.JsonProperty("HaveSetValue")]
         public bool? HaveSetValue{ get; set; }
 
         /// <summary>
         /// 是否需要重启生效，false:不需要重启，
         /// true:需要重启
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
 

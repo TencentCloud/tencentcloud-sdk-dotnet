@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicRetentionTime : AbstractModel
+    public class DynamicRetentionTime : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动态消息保留时间配置开关（0: 关闭，1: 开启）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 磁盘配额百分比触发条件，即消息达到此值触发消息保留时间变更事件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskQuotaPercentage")]
+        [Newtonsoft.Json.JsonProperty("DiskQuotaPercentage")]
         public long? DiskQuotaPercentage{ get; set; }
 
         /// <summary>
         /// 每次向前调整消息保留时间百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StepForwardPercentage")]
+        [Newtonsoft.Json.JsonProperty("StepForwardPercentage")]
         public long? StepForwardPercentage{ get; set; }
 
         /// <summary>
         /// 保底时长，单位分钟
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BottomRetention")]
+        [Newtonsoft.Json.JsonProperty("BottomRetention")]
         public long? BottomRetention{ get; set; }
 
 

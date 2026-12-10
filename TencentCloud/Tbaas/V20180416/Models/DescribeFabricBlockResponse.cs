@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeFabricBlockResponse : AbstractModel
+    public class DescribeFabricBlockResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 区块高度
         /// </summary>
-        [JsonProperty("BlockHeight")]
+        [Newtonsoft.Json.JsonProperty("BlockHeight")]
         public long? BlockHeight{ get; set; }
 
         /// <summary>
         /// 区块Hash
         /// </summary>
-        [JsonProperty("BlockHash")]
+        [Newtonsoft.Json.JsonProperty("BlockHash")]
         public string BlockHash{ get; set; }
 
         /// <summary>
         /// 前置区块Hash
         /// </summary>
-        [JsonProperty("PreBlockHash")]
+        [Newtonsoft.Json.JsonProperty("PreBlockHash")]
         public string PreBlockHash{ get; set; }
 
         /// <summary>
         /// 区块中交易数量
         /// </summary>
-        [JsonProperty("TxCount")]
+        [Newtonsoft.Json.JsonProperty("TxCount")]
         public long? TxCount{ get; set; }
 
         /// <summary>
         /// 区块中交易列表
         /// </summary>
-        [JsonProperty("TransactionList")]
+        [Newtonsoft.Json.JsonProperty("TransactionList")]
         public Transaction[] TransactionList{ get; set; }
 
         /// <summary>
         /// 创建时间戳
         /// </summary>
-        [JsonProperty("CreateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("CreateTimestamp")]
         public string CreateTimestamp{ get; set; }
 
         /// <summary>
         /// 提案组织
         /// </summary>
-        [JsonProperty("ProposerOrg")]
+        [Newtonsoft.Json.JsonProperty("ProposerOrg")]
         public string ProposerOrg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

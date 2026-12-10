@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Privatedns.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDashboardRequest : AbstractModel
+    public class DescribeDashboardRequest : TencentCloud.Common.AbstractModel
     {
         
 

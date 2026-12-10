@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeOrganizationFinancialByMonthRequest : AbstractModel
+    public class DescribeOrganizationFinancialByMonthRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询月数。取值范围：1~6，默认值：6
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 查询结束月份。格式：yyyy-mm，例如：2021-01
         /// </summary>
-        [JsonProperty("EndMonth")]
+        [Newtonsoft.Json.JsonProperty("EndMonth")]
         public string EndMonth{ get; set; }
 
         /// <summary>
         /// 查询成员列表。 最大100个
         /// </summary>
-        [JsonProperty("MemberUins")]
+        [Newtonsoft.Json.JsonProperty("MemberUins")]
         public long?[] MemberUins{ get; set; }
 
         /// <summary>
         /// 查询产品列表。 最大100个
         /// </summary>
-        [JsonProperty("ProductCodes")]
+        [Newtonsoft.Json.JsonProperty("ProductCodes")]
         public string[] ProductCodes{ get; set; }
 
 

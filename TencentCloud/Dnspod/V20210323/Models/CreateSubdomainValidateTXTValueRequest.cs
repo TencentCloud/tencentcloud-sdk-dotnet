@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSubdomainValidateTXTValueRequest : AbstractModel
+    public class CreateSubdomainValidateTXTValueRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>要添加的子域名 Zone 域。</p>
         /// </summary>
-        [JsonProperty("DomainZone")]
+        [Newtonsoft.Json.JsonProperty("DomainZone")]
         public string DomainZone{ get; set; }
 
 

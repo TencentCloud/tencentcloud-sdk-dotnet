@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Check : AbstractModel
+    public class Check : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public Desc Desc{ get; set; }
 
         /// <summary>
         /// 结论
         /// </summary>
-        [JsonProperty("Summary")]
+        [Newtonsoft.Json.JsonProperty("Summary")]
         public Summary Summary{ get; set; }
 
         /// <summary>
         /// 检查报告块标题
         /// </summary>
-        [JsonProperty("BlockTitle")]
+        [Newtonsoft.Json.JsonProperty("BlockTitle")]
         public BlockTitle[] BlockTitle{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

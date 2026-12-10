@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoLicenseEntity : AbstractModel
+    public class VideoLicenseEntity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 激活码类型，取值范围如下：0_5_mbps、1_mbps、1_5_mbps、2_mbps
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 有效激活码总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 待使用的激活码数量
         /// </summary>
-        [JsonProperty("UsedCount")]
+        [Newtonsoft.Json.JsonProperty("UsedCount")]
         public long? UsedCount{ get; set; }
 
         /// <summary>
         /// 即将过期的激活码数量
         /// </summary>
-        [JsonProperty("ExpiresSoonCount")]
+        [Newtonsoft.Json.JsonProperty("ExpiresSoonCount")]
         public long? ExpiresSoonCount{ get; set; }
 
 

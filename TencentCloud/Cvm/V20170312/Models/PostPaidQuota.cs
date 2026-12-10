@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PostPaidQuota : AbstractModel
+    public class PostPaidQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 累计已使用配额
         /// </summary>
-        [JsonProperty("UsedQuota")]
+        [Newtonsoft.Json.JsonProperty("UsedQuota")]
         public ulong? UsedQuota{ get; set; }
 
         /// <summary>
         /// 剩余配额
         /// </summary>
-        [JsonProperty("RemainingQuota")]
+        [Newtonsoft.Json.JsonProperty("RemainingQuota")]
         public ulong? RemainingQuota{ get; set; }
 
         /// <summary>
         /// 总配额
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public ulong? TotalQuota{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
 

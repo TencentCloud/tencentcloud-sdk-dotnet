@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyClusterPasswordComplexityRequest : AbstractModel
+    public class ModifyClusterPasswordComplexityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 密码长度
         /// </summary>
-        [JsonProperty("ValidatePasswordLength")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordLength")]
         public long? ValidatePasswordLength{ get; set; }
 
         /// <summary>
         /// 大小写字符个数
         /// </summary>
-        [JsonProperty("ValidatePasswordMixedCaseCount")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordMixedCaseCount")]
         public long? ValidatePasswordMixedCaseCount{ get; set; }
 
         /// <summary>
         /// 特殊字符个数
         /// </summary>
-        [JsonProperty("ValidatePasswordSpecialCharCount")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordSpecialCharCount")]
         public long? ValidatePasswordSpecialCharCount{ get; set; }
 
         /// <summary>
         /// 数字个数
         /// </summary>
-        [JsonProperty("ValidatePasswordNumberCount")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordNumberCount")]
         public long? ValidatePasswordNumberCount{ get; set; }
 
         /// <summary>
         /// 密码强度（"MEDIUM", "STRONG"）
         /// </summary>
-        [JsonProperty("ValidatePasswordPolicy")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordPolicy")]
         public string ValidatePasswordPolicy{ get; set; }
 
         /// <summary>
         /// 数据字典
         /// </summary>
-        [JsonProperty("ValidatePasswordDictionary")]
+        [Newtonsoft.Json.JsonProperty("ValidatePasswordDictionary")]
         public string[] ValidatePasswordDictionary{ get; set; }
 
 

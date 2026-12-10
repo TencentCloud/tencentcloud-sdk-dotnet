@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceRequest : AbstractModel
+    public class ModifyInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - modifyAutoRenew：修改实例续费标记。
         /// - modifyDeleteProtectionSwitch：修改实例删除保护。
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
         /// 实例 ID，请登录[Redis控制台](https://console.cloud.tencent.com/redis/instance/list)在实例列表复制实例 ID。每次请求的实例数量的上限为10。
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 实例的新名称。名称只支持长度为60个字符的中文、英文、数字、下划线_、分隔符-。
         /// </summary>
-        [JsonProperty("InstanceNames")]
+        [Newtonsoft.Json.JsonProperty("InstanceNames")]
         public string[] InstanceNames{ get; set; }
 
         /// <summary>
         /// 项目 ID，请登录[Redis控制台的项目管理](https://console.cloud.tencent.com/project)页面，在**项目名称**中复制项目 ID。
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
@@ -58,33 +56,33 @@ namespace TencentCloud.Redis.V20180412.Models
         /// - 1：自动续费。
         /// - 2：明确不自动续费。
         /// </summary>
-        [JsonProperty("AutoRenews")]
+        [Newtonsoft.Json.JsonProperty("AutoRenews")]
         public long?[] AutoRenews{ get; set; }
 
         /// <summary>
         /// 删除保护开关。- 0：默认状态，指关闭。- 1：开关打开。
         /// </summary>
-        [JsonProperty("DeleteProtectionSwitches")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtectionSwitches")]
         public long?[] DeleteProtectionSwitches{ get; set; }
 
         /// <summary>
         /// 目前在废弃中，存量用户还可以使用，建议新用户使用 InstanceIds。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         [System.Obsolete]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 已经废弃
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         [System.Obsolete]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 已经废弃。
         /// </summary>
-        [JsonProperty("AutoRenew")]
+        [Newtonsoft.Json.JsonProperty("AutoRenew")]
         [System.Obsolete]
         public long? AutoRenew{ get; set; }
 

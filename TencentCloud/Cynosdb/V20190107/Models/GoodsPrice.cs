@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GoodsPrice : AbstractModel
+    public class GoodsPrice : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstancePrice")]
+        [Newtonsoft.Json.JsonProperty("InstancePrice")]
         public TradePrice InstancePrice{ get; set; }
 
         /// <summary>
         /// 存储价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StoragePrice")]
+        [Newtonsoft.Json.JsonProperty("StoragePrice")]
         public TradePrice StoragePrice{ get; set; }
 
         /// <summary>
         /// 商品规格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GoodsSpec")]
+        [Newtonsoft.Json.JsonProperty("GoodsSpec")]
         public GoodsSpec GoodsSpec{ get; set; }
 
 

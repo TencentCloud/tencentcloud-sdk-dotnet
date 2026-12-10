@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAdminURLRequest : AbstractModel
+    public class CreateAdminURLRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用 ID（必填），可以查看 https://console.cloud.tencent.com/ccc
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 管理员账号
         /// </summary>
-        [JsonProperty("SeatUserId")]
+        [Newtonsoft.Json.JsonProperty("SeatUserId")]
         public string SeatUserId{ get; set; }
 
 

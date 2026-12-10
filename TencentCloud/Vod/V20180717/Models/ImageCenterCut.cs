@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageCenterCut : AbstractModel
+    public class ImageCenterCut : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,25 +27,25 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Circle ： 内切圆裁剪，输出图片半径为 Radius。</li>
         /// <li>Rectangle ： 矩形裁剪，输出图片宽为 Width ， 高为 Height。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 输出图片的宽度，单位为像素，当 Type 取值为 Rectangle 时有效。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 输出图片的高度，单位为像素，当 Type 取值为 Rectangle 时有效。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
         /// 输出图片的半径，单位为像素，当 Type 取值为 Circle 时有效。
         /// </summary>
-        [JsonProperty("Radius")]
+        [Newtonsoft.Json.JsonProperty("Radius")]
         public long? Radius{ get; set; }
 
 

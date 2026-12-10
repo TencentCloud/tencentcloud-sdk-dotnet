@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bmlb.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertDetailRequest : AbstractModel
+    public class DescribeCertDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 证书ID。
         /// </summary>
-        [JsonProperty("CertId")]
+        [Newtonsoft.Json.JsonProperty("CertId")]
         public string CertId{ get; set; }
 
 

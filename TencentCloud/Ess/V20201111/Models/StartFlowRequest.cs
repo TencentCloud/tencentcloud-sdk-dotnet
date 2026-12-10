@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StartFlowRequest : AbstractModel
+    public class StartFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本合同的发起人，<a href="https://qcloudimg.tencent-cloud.cn/raw/f850cfbe163a1cb38439a9f551c2505c.png" target="_blank">点击查看合同发起人展示的位置</a>
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 合同流程ID，为32位字符串。
         /// 此处需要传入[创建签署流程接口](https://qian.tencent.com/developers/companyApis/startFlows/CreateFlow)得到的FlowId。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 客户端Token，保持接口幂等性,最大长度64个字符
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         [System.Obsolete]
         public string ClientToken{ get; set; }
 
@@ -48,7 +46,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 代理企业和员工的信息。
         /// 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
@@ -56,7 +54,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li> **0** :合同发起时通知通知对方来查看合同（默认）</li>
         /// <li> **1** : 签署完成后通知对方来查看合同</li></ul>
         /// </summary>
-        [JsonProperty("CcNotifyType")]
+        [Newtonsoft.Json.JsonProperty("CcNotifyType")]
         public long? CcNotifyType{ get; set; }
 
 

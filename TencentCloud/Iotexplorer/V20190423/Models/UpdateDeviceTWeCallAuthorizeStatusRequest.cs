@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDeviceTWeCallAuthorizeStatusRequest : AbstractModel
+    public class UpdateDeviceTWeCallAuthorizeStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// TweCall授权状态：0未授权，1已授权
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 设备名
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 微信用户的openId
         /// </summary>
-        [JsonProperty("WechatOpenId")]
+        [Newtonsoft.Json.JsonProperty("WechatOpenId")]
         public string WechatOpenId{ get; set; }
 
 

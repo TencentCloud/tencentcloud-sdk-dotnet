@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCLSLogListV3Request : AbstractModel
+    public class DescribeCLSLogListV3Request : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("From")]
+        [Newtonsoft.Json.JsonProperty("From")]
         public long? From{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("To")]
+        [Newtonsoft.Json.JsonProperty("To")]
         public long? To{ get; set; }
 
         /// <summary>
         /// <p>查询条件</p>
         /// </summary>
-        [JsonProperty("Query")]
+        [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
         /// <p>语法</p>
         /// </summary>
-        [JsonProperty("SyntaxRule")]
+        [Newtonsoft.Json.JsonProperty("SyntaxRule")]
         public long? SyntaxRule{ get; set; }
 
         /// <summary>
         /// <p>主题</p>
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public LogContextInfo[] Topics{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>排序</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public string Sort{ get; set; }
 
         /// <summary>
         /// <p>limit</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>offset</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>采样</p>
         /// </summary>
-        [JsonProperty("SamplingRate")]
+        [Newtonsoft.Json.JsonProperty("SamplingRate")]
         public float? SamplingRate{ get; set; }
 
         /// <summary>
         /// <p>是否高亮</p>
         /// </summary>
-        [JsonProperty("HighLight")]
+        [Newtonsoft.Json.JsonProperty("HighLight")]
         public bool? HighLight{ get; set; }
 
         /// <summary>
         /// <p>是否采用新分析</p>
         /// </summary>
-        [JsonProperty("UseNewAnalysis")]
+        [Newtonsoft.Json.JsonProperty("UseNewAnalysis")]
         public bool? UseNewAnalysis{ get; set; }
 
         /// <summary>
         /// <p>查询优化</p>
         /// </summary>
-        [JsonProperty("QueryOptimize")]
+        [Newtonsoft.Json.JsonProperty("QueryOptimize")]
         public long? QueryOptimize{ get; set; }
 
         /// <summary>
         /// <p>主题id</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>上下文信息</p>
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// <p>查询类型</p>
         /// </summary>
-        [JsonProperty("SubQueryTypes")]
+        [Newtonsoft.Json.JsonProperty("SubQueryTypes")]
         public string[] SubQueryTypes{ get; set; }
 
 

@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UploadLogRequest : AbstractModel, IOctetRequest
+    public class UploadLogRequest : TencentCloud.Common.AbstractModel, TencentCloud.Common.IOctetRequest
     {
         
         /// <summary>
         /// 日志主题id
         /// - 通过[获取日志主题列表](https://cloud.tencent.com/document/product/614/56454)获取日志主题Id。
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 该参数已废弃，请勿使用
         /// </summary>
-        [JsonProperty("HashKey")]
+        [Newtonsoft.Json.JsonProperty("HashKey")]
         [System.Obsolete]
         public string HashKey{ get; set; }
 
@@ -43,7 +41,7 @@ namespace TencentCloud.Cls.V20201016.Models
         /// - lz4
         /// - zstd
         /// </summary>
-        [JsonProperty("CompressType")]
+        [Newtonsoft.Json.JsonProperty("CompressType")]
         public string CompressType{ get; set; }
 
         public byte[] OctetBody { get; set; }

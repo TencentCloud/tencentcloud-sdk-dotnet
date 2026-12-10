@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentCruiseDialingCampaignResponse : AbstractModel
+    public class DescribeAgentCruiseDialingCampaignResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 座席账号
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public string Agent{ get; set; }
 
         /// <summary>
         /// 单轮并发呼叫量 1-20
         /// </summary>
-        [JsonProperty("ConcurrencyNumber")]
+        [Newtonsoft.Json.JsonProperty("ConcurrencyNumber")]
         public long? ConcurrencyNumber{ get; set; }
 
         /// <summary>
         /// 任务启动时间，Unix 时间戳，到此时间后会自动启动任务
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 任务结束时间，Unix 时间戳，到此时间后会自动终止任务
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 被叫呼叫顺序 0 随机 1 顺序
         /// </summary>
-        [JsonProperty("CallOrder")]
+        [Newtonsoft.Json.JsonProperty("CallOrder")]
         public long? CallOrder{ get; set; }
 
         /// <summary>
         /// 调用方自定义数据，最大长度 1024
         /// </summary>
-        [JsonProperty("UUI")]
+        [Newtonsoft.Json.JsonProperty("UUI")]
         public string UUI{ get; set; }
 
         /// <summary>
         /// 任务状态 0 未启动 1 运行中 2 已完成 3 已终止
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
         /// 被叫总数
         /// </summary>
-        [JsonProperty("TotalCalleeCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCalleeCount")]
         public long? TotalCalleeCount{ get; set; }
 
         /// <summary>
         /// 已呼被叫数
         /// </summary>
-        [JsonProperty("CalledCalleeCount")]
+        [Newtonsoft.Json.JsonProperty("CalledCalleeCount")]
         public long? CalledCalleeCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

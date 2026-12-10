@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupChatCompletionsRequest : AbstractModel
+    public class GroupChatCompletionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型名称，可选值包括 hunyuan-large-role-group。各模型介绍请阅读 [产品概述](https://cloud.tencent.com/document/product/1729/104753) 中的说明。注意：不同的模型计费不同，请根据 [购买指南](https://cloud.tencent.com/document/product/1729/97731) 按需调用。
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// 聊天上下文信息。
         /// </summary>
-        [JsonProperty("Messages")]
+        [Newtonsoft.Json.JsonProperty("Messages")]
         public GroupMessage[] Messages{ get; set; }
 
         /// <summary>
@@ -49,31 +47,31 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 注意：
         /// 通过 SDK 调用时，流式和非流式调用需用**不同的方式**获取返回值，具体参考 SDK 中的注释或示例（在各语言 SDK 代码仓库的 examples/hunyuan/v20230901/ 目录中）。
         /// </summary>
-        [JsonProperty("Stream")]
+        [Newtonsoft.Json.JsonProperty("Stream")]
         public bool? Stream{ get; set; }
 
         /// <summary>
         /// 目标人物名称
         /// </summary>
-        [JsonProperty("TargetCharacterName")]
+        [Newtonsoft.Json.JsonProperty("TargetCharacterName")]
         public string TargetCharacterName{ get; set; }
 
         /// <summary>
         /// 角色描述
         /// </summary>
-        [JsonProperty("GroupChatConfig")]
+        [Newtonsoft.Json.JsonProperty("GroupChatConfig")]
         public GroupChatConfig GroupChatConfig{ get; set; }
 
         /// <summary>
         /// 用户ID
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 对话接口
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
 

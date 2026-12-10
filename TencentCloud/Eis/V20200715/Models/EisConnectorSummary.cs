@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Eis.V20200715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EisConnectorSummary : AbstractModel
+    public class EisConnectorSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 连接器名称
         /// </summary>
-        [JsonProperty("ConnectorName")]
+        [Newtonsoft.Json.JsonProperty("ConnectorName")]
         public string ConnectorName{ get; set; }
 
         /// <summary>
         /// 连接器展示名称
         /// </summary>
-        [JsonProperty("DisplayName")]
+        [Newtonsoft.Json.JsonProperty("DisplayName")]
         public string DisplayName{ get; set; }
 
         /// <summary>
         /// 连接器对应企业
         /// </summary>
-        [JsonProperty("Company")]
+        [Newtonsoft.Json.JsonProperty("Company")]
         public string Company{ get; set; }
 
         /// <summary>
         /// 连接器对应产品
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
         /// <summary>
         /// 连接器版本
         /// </summary>
-        [JsonProperty("ConnectorVersion")]
+        [Newtonsoft.Json.JsonProperty("ConnectorVersion")]
         public string ConnectorVersion{ get; set; }
 
         /// <summary>
         /// 连接器创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
 

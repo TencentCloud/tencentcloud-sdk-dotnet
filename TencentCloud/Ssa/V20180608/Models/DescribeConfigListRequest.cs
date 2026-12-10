@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeConfigListRequest : AbstractModel
+    public class DescribeConfigListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 搜索过滤条件
         /// </summary>
-        [JsonProperty("Filter")]
+        [Newtonsoft.Json.JsonProperty("Filter")]
         public string Filter{ get; set; }
 
 

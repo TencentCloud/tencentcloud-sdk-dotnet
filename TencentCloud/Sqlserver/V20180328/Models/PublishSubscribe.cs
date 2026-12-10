@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishSubscribe : AbstractModel
+    public class PublishSubscribe : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 发布订阅ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 发布订阅名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 发布实例ID
         /// </summary>
-        [JsonProperty("PublishInstanceId")]
+        [Newtonsoft.Json.JsonProperty("PublishInstanceId")]
         public string PublishInstanceId{ get; set; }
 
         /// <summary>
         /// 发布实例名称
         /// </summary>
-        [JsonProperty("PublishInstanceName")]
+        [Newtonsoft.Json.JsonProperty("PublishInstanceName")]
         public string PublishInstanceName{ get; set; }
 
         /// <summary>
         /// 发布实例IP
         /// </summary>
-        [JsonProperty("PublishInstanceIp")]
+        [Newtonsoft.Json.JsonProperty("PublishInstanceIp")]
         public string PublishInstanceIp{ get; set; }
 
         /// <summary>
         /// 订阅实例ID
         /// </summary>
-        [JsonProperty("SubscribeInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SubscribeInstanceId")]
         public string SubscribeInstanceId{ get; set; }
 
         /// <summary>
         /// 订阅实例名称
         /// </summary>
-        [JsonProperty("SubscribeInstanceName")]
+        [Newtonsoft.Json.JsonProperty("SubscribeInstanceName")]
         public string SubscribeInstanceName{ get; set; }
 
         /// <summary>
         /// 订阅实例IP
         /// </summary>
-        [JsonProperty("SubscribeInstanceIp")]
+        [Newtonsoft.Json.JsonProperty("SubscribeInstanceIp")]
         public string SubscribeInstanceIp{ get; set; }
 
         /// <summary>
         /// 数据库的订阅发布关系集合
         /// </summary>
-        [JsonProperty("DatabaseTupleSet")]
+        [Newtonsoft.Json.JsonProperty("DatabaseTupleSet")]
         public DatabaseTupleStatus[] DatabaseTupleSet{ get; set; }
 
 

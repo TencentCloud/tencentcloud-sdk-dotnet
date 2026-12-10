@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRansomDefenseStateResponse : AbstractModel
+    public class DescribeRansomDefenseStateResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 已开启防御策略数量
         /// </summary>
-        [JsonProperty("StrategyCount")]
+        [Newtonsoft.Json.JsonProperty("StrategyCount")]
         public ulong? StrategyCount{ get; set; }
 
         /// <summary>
         /// 已开启防御机器数
         /// </summary>
-        [JsonProperty("MachineCount")]
+        [Newtonsoft.Json.JsonProperty("MachineCount")]
         public ulong? MachineCount{ get; set; }
 
         /// <summary>
         /// 快照总容量
         /// </summary>
-        [JsonProperty("SnapshotSize")]
+        [Newtonsoft.Json.JsonProperty("SnapshotSize")]
         public ulong? SnapshotSize{ get; set; }
 
         /// <summary>
         /// 恢复备份任务数量
         /// </summary>
-        [JsonProperty("RollBackTaskCount")]
+        [Newtonsoft.Json.JsonProperty("RollBackTaskCount")]
         public ulong? RollBackTaskCount{ get; set; }
 
         /// <summary>
         /// 进行中的创建快照任务数
         /// </summary>
-        [JsonProperty("ProgressingSnapshotTaskCount")]
+        [Newtonsoft.Json.JsonProperty("ProgressingSnapshotTaskCount")]
         public ulong? ProgressingSnapshotTaskCount{ get; set; }
 
         /// <summary>
         /// 进行中的恢复备份任务数
         /// </summary>
-        [JsonProperty("ProgressingRollBackTaskCount")]
+        [Newtonsoft.Json.JsonProperty("ProgressingRollBackTaskCount")]
         public ulong? ProgressingRollBackTaskCount{ get; set; }
 
         /// <summary>
         /// 机器总数
         /// </summary>
-        [JsonProperty("MachineTotal")]
+        [Newtonsoft.Json.JsonProperty("MachineTotal")]
         public ulong? MachineTotal{ get; set; }
 
         /// <summary>
         /// 策略总数
         /// </summary>
-        [JsonProperty("StrategyTotal")]
+        [Newtonsoft.Json.JsonProperty("StrategyTotal")]
         public ulong? StrategyTotal{ get; set; }
 
         /// <summary>
         /// 账户状态：0未欠费，1已欠费
         /// </summary>
-        [JsonProperty("BalanceStatus")]
+        [Newtonsoft.Json.JsonProperty("BalanceStatus")]
         public ulong? BalanceStatus{ get; set; }
 
         /// <summary>
         /// 已备份主机数
         /// </summary>
-        [JsonProperty("BackupMachineCount")]
+        [Newtonsoft.Json.JsonProperty("BackupMachineCount")]
         public ulong? BackupMachineCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

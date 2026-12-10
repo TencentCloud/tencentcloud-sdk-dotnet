@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tdai.V20250717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyMemoryPlusSpaceRequest : AbstractModel
+    public class ModifyMemoryPlusSpaceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指定需要修改的 Memory 实例 ID。</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>指定修改后的实例名称。支持 60 个字符内 的中英文、数字、中划线（-）及下划线（_）。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>指定修改后的实例描述。最多支持 200 个字符。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>是否开启压缩</p>
         /// </summary>
-        [JsonProperty("Compressed")]
+        [Newtonsoft.Json.JsonProperty("Compressed")]
         public bool? Compressed{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteVpnGatewaySslServerRequest : AbstractModel
+    public class DeleteVpnGatewaySslServerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SSL-VPN-SERVER 实例ID。
         /// </summary>
-        [JsonProperty("SslVpnServerId")]
+        [Newtonsoft.Json.JsonProperty("SslVpnServerId")]
         public string SslVpnServerId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NDRAssetCategoryStats : AbstractModel
+    public class NDRAssetCategoryStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务类型
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 服务统计结果
         /// </summary>
-        [JsonProperty("Services")]
+        [Newtonsoft.Json.JsonProperty("Services")]
         public NDRAssetServiceStats[] Services{ get; set; }
 
 

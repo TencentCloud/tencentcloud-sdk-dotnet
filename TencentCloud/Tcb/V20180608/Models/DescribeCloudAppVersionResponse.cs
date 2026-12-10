@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudAppVersionResponse : AbstractModel
+    public class DescribeCloudAppVersionResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>构建类型</p>
         /// </summary>
-        [JsonProperty("BuildType")]
+        [Newtonsoft.Json.JsonProperty("BuildType")]
         public string BuildType{ get; set; }
 
         /// <summary>
         /// <p>构建Id</p>
         /// </summary>
-        [JsonProperty("BuildId")]
+        [Newtonsoft.Json.JsonProperty("BuildId")]
         public string BuildId{ get; set; }
 
         /// <summary>
         /// <p>构建状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>框架</p>
         /// </summary>
-        [JsonProperty("Framework")]
+        [Newtonsoft.Json.JsonProperty("Framework")]
         public string Framework{ get; set; }
 
         /// <summary>
         /// <p>静态托管配置信息</p>
         /// </summary>
-        [JsonProperty("StaticConfig")]
+        [Newtonsoft.Json.JsonProperty("StaticConfig")]
         public StaticConfig StaticConfig{ get; set; }
 
         /// <summary>
         /// <p>构建时间</p>
         /// </summary>
-        [JsonProperty("BuildTime")]
+        [Newtonsoft.Json.JsonProperty("BuildTime")]
         public string BuildTime{ get; set; }
 
         /// <summary>
         /// <p>[]BuildStepStatus 的 JSON 序列化</p>
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public BuildStepStatus[] Steps{ get; set; }
 
         /// <summary>
         /// <p>服务版本快照</p>
         /// </summary>
-        [JsonProperty("Snapshot")]
+        [Newtonsoft.Json.JsonProperty("Snapshot")]
         public string Snapshot{ get; set; }
 
         /// <summary>
         /// <p>服务版本流量比例</p>
         /// </summary>
-        [JsonProperty("TrafficPercent")]
+        [Newtonsoft.Json.JsonProperty("TrafficPercent")]
         public ulong? TrafficPercent{ get; set; }
 
         /// <summary>
         /// <p>服务版本域名</p>
         /// </summary>
-        [JsonProperty("VersionDomain")]
+        [Newtonsoft.Json.JsonProperty("VersionDomain")]
         public string VersionDomain{ get; set; }
 
         /// <summary>
         /// <p>服务管理资源列表</p>
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public CloudAppResourceItem[] Resources{ get; set; }
 
         /// <summary>
         /// <p>[]ArtifactInfo 的 JSON 序列化</p>
         /// </summary>
-        [JsonProperty("Artifacts")]
+        [Newtonsoft.Json.JsonProperty("Artifacts")]
         public BuildArtifactInfo[] Artifacts{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

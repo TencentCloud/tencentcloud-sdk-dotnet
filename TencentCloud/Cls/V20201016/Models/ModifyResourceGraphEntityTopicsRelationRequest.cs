@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourceGraphEntityTopicsRelationRequest : AbstractModel
+    public class ModifyResourceGraphEntityTopicsRelationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源图谱id</p>
         /// </summary>
-        [JsonProperty("ResourceGraphId")]
+        [Newtonsoft.Json.JsonProperty("ResourceGraphId")]
         public string ResourceGraphId{ get; set; }
 
         /// <summary>
         /// <p>实体id</p><p>仅支持手动关联tke以下实体：node、pod、deployment、statefulset、daemonset</p>
         /// </summary>
-        [JsonProperty("EntityId")]
+        [Newtonsoft.Json.JsonProperty("EntityId")]
         public string EntityId{ get; set; }
 
         /// <summary>
         /// <p>资源图谱实体关联的topic</p>
         /// </summary>
-        [JsonProperty("TopicInfos")]
+        [Newtonsoft.Json.JsonProperty("TopicInfos")]
         public ResourceGraphEntityRelatedTopic[] TopicInfos{ get; set; }
 
 

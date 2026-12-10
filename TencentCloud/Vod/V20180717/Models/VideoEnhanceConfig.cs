@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VideoEnhanceConfig : AbstractModel
+    public class VideoEnhanceConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -36,77 +34,77 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>lecture（秀场/电商/大会/讲座），美化提升面部效果，针对秀场/电商/大会/讲座等存在人物进行讲解的场景，进行人脸区域、噪声消除、毛刺处理的专门优化。</li>
         /// <li>填空字符串代表不使用增强场景</li>
         /// </summary>
-        [JsonProperty("EnhanceScenarioType")]
+        [Newtonsoft.Json.JsonProperty("EnhanceScenarioType")]
         public string EnhanceScenarioType{ get; set; }
 
         /// <summary>
         /// 超分配置。源分辨率高于目标分辨率时不对视频做处理。注意与大模型增强不可同时开启。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuperResolution")]
+        [Newtonsoft.Json.JsonProperty("SuperResolution")]
         public SuperResolutionInfo SuperResolution{ get; set; }
 
         /// <summary>
         /// HDR配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Hdr")]
+        [Newtonsoft.Json.JsonProperty("Hdr")]
         public HDRInfo Hdr{ get; set; }
 
         /// <summary>
         /// 视频降噪配置。注意与大模型增强不可同时开启。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Denoise")]
+        [Newtonsoft.Json.JsonProperty("Denoise")]
         public VideoDenoiseInfo Denoise{ get; set; }
 
         /// <summary>
         /// 综合增强配置。注意大模型、综合增强、去毛刺三项里最多配置一项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageQualityEnhance")]
+        [Newtonsoft.Json.JsonProperty("ImageQualityEnhance")]
         public ImageQualityEnhanceInfo ImageQualityEnhance{ get; set; }
 
         /// <summary>
         /// 色彩增强配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ColorEnhance")]
+        [Newtonsoft.Json.JsonProperty("ColorEnhance")]
         public ColorEnhanceInfo ColorEnhance{ get; set; }
 
         /// <summary>
         /// 低光照增强配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LowLightEnhance")]
+        [Newtonsoft.Json.JsonProperty("LowLightEnhance")]
         public LowLightEnhanceInfo LowLightEnhance{ get; set; }
 
         /// <summary>
         /// 去划痕配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScratchRepair")]
+        [Newtonsoft.Json.JsonProperty("ScratchRepair")]
         public ScratchRepairInfo ScratchRepair{ get; set; }
 
         /// <summary>
         /// 去伪影（毛刺）配置。注意大模型、综合增强、去毛刺三项里最多配置一项。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ArtifactRepair")]
+        [Newtonsoft.Json.JsonProperty("ArtifactRepair")]
         public ArtifactRepairInfo ArtifactRepair{ get; set; }
 
         /// <summary>
         /// 大模型增强配置。注意大模型、综合增强、去毛刺三项里最多配置一项。且不可与超分、降噪同时开启。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiffusionEnhance")]
+        [Newtonsoft.Json.JsonProperty("DiffusionEnhance")]
         public DiffusionEnhanceInfo DiffusionEnhance{ get; set; }
 
         /// <summary>
         /// 插帧帧率配置，支持分数。注意与FrameRate二选一。源帧率大于等于目标帧率时能力不会生效。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FrameRateWithDen")]
+        [Newtonsoft.Json.JsonProperty("FrameRateWithDen")]
         public FrameRateWithDenInfo FrameRateWithDen{ get; set; }
 
 

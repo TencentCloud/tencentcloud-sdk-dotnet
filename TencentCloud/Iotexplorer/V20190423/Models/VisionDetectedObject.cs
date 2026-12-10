@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VisionDetectedObject : AbstractModel
+    public class VisionDetectedObject : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 目标出现的媒体时间戳（以图片为输入时始终取值 0）
         /// </summary>
-        [JsonProperty("Time")]
+        [Newtonsoft.Json.JsonProperty("Time")]
         public float? Time{ get; set; }
 
         /// <summary>
         /// 目标类别名
         /// </summary>
-        [JsonProperty("ClassName")]
+        [Newtonsoft.Json.JsonProperty("ClassName")]
         public string ClassName{ get; set; }
 
         /// <summary>
         /// 目标边界框（坐标顺序为 x1, y1, x2, y2）
         /// </summary>
-        [JsonProperty("BoundingBox")]
+        [Newtonsoft.Json.JsonProperty("BoundingBox")]
         public float?[] BoundingBox{ get; set; }
 
         /// <summary>
         /// 置信度（取值范围 0.0 至 1.0）
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public float? Confidence{ get; set; }
 
 

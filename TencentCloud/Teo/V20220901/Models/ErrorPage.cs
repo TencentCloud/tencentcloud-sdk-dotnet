@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ErrorPage : AbstractModel
+    public class ErrorPage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态码。支持范围为 400、403、404、405、414、416、451、500、501、502、503、504。
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public long? StatusCode{ get; set; }
 
         /// <summary>
         /// 重定向 URL，需要为完整跳转路径，如 https://www.test.com/error.html。
         /// </summary>
-        [JsonProperty("RedirectURL")]
+        [Newtonsoft.Json.JsonProperty("RedirectURL")]
         public string RedirectURL{ get; set; }
 
 

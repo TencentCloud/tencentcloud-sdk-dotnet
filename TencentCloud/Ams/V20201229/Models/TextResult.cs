@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ams.V20201229.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TextResult : AbstractModel
+    public class TextResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,39 +28,39 @@ namespace TencentCloud.Ams.V20201229.Models
         /// 
         /// 如音频中无复杂类型「TextResults」的返回则代表该音频中无相关违规内容；
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// 命中的关键词，为空则代表该违规内容出自于模型的判断；
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
         /// 命中关键词库的库标识；
         /// </summary>
-        [JsonProperty("LibId")]
+        [Newtonsoft.Json.JsonProperty("LibId")]
         public string LibId{ get; set; }
 
         /// <summary>
         /// 命中关键词库的名字；
         /// </summary>
-        [JsonProperty("LibName")]
+        [Newtonsoft.Json.JsonProperty("LibName")]
         public string LibName{ get; set; }
 
         /// <summary>
         /// 机器判断当前分类的置信度，取值范围：0~100。分数越高，表示越有可能属于当前分类。
         /// （如：Porn 99，则该样本属于色情的置信度非常高。）
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// 建议您拿到判断结果后的执行操作。
         /// 建议值，Block：建议屏蔽，Review：建议复审，Pass：建议通过
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
@@ -70,19 +68,19 @@ namespace TencentCloud.Ams.V20201229.Models
         /// 1：自定义黑白库；
         /// 2：公库；
         /// </summary>
-        [JsonProperty("LibType")]
+        [Newtonsoft.Json.JsonProperty("LibType")]
         public long? LibType{ get; set; }
 
         /// <summary>
         /// 该字段用于返回当前标签（Lable）下的二级标签。
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
         /// 该字段用于返回违规文本命中信息
         /// </summary>
-        [JsonProperty("HitInfos")]
+        [Newtonsoft.Json.JsonProperty("HitInfos")]
         public HitInfo[] HitInfos{ get; set; }
 
 

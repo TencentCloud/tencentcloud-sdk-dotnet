@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IsolateInstanceRequest : AbstractModel
+    public class IsolateInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群ID</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>实例ID数组，例如[&quot;cynosdbbmysql-ins-asd&quot;,&quot;cynosdbmysql-ins-zxc&quot;]</p>
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
         /// <p>该参数已废弃</p>
         /// </summary>
-        [JsonProperty("DbType")]
+        [Newtonsoft.Json.JsonProperty("DbType")]
         public string DbType{ get; set; }
 
         /// <summary>
         /// <p>实例退还原因类型</p>
         /// </summary>
-        [JsonProperty("IsolateReasonTypes")]
+        [Newtonsoft.Json.JsonProperty("IsolateReasonTypes")]
         public long?[] IsolateReasonTypes{ get; set; }
 
         /// <summary>
         /// <p>实例退还原因补充</p>
         /// </summary>
-        [JsonProperty("IsolateReason")]
+        [Newtonsoft.Json.JsonProperty("IsolateReason")]
         public string IsolateReason{ get; set; }
 
         /// <summary>
         /// <p>保留备份</p>
         /// </summary>
-        [JsonProperty("SaveBackup")]
+        [Newtonsoft.Json.JsonProperty("SaveBackup")]
         public bool? SaveBackup{ get; set; }
 
         /// <summary>
         /// <p>立即彻底删除RO实例</p>
         /// </summary>
-        [JsonProperty("ImmediateRecycleRo")]
+        [Newtonsoft.Json.JsonProperty("ImmediateRecycleRo")]
         public bool? ImmediateRecycleRo{ get; set; }
 
 

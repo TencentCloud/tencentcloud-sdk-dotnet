@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunJobSpecRequest : AbstractModel
+    public class RunJobSpecRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配置ID</p>
         /// </summary>
-        [JsonProperty("SpecId")]
+        [Newtonsoft.Json.JsonProperty("SpecId")]
         public string SpecId{ get; set; }
 
         /// <summary>
         /// <p>外部工作流引擎业务键 flowId</p>
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// <p>外部工作流引擎业务键 executionId</p>
         /// </summary>
-        [JsonProperty("ExecutionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionId")]
         public string ExecutionId{ get; set; }
 
         /// <summary>
         /// <p>业务来源标识（调用上下文，长度上限 64，禁止控制字符）</p>
         /// </summary>
-        [JsonProperty("JobSource")]
+        [Newtonsoft.Json.JsonProperty("JobSource")]
         public string JobSource{ get; set; }
 
 

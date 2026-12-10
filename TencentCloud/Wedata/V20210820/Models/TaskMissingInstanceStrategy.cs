@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskMissingInstanceStrategy : AbstractModel
+    public class TaskMissingInstanceStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务ID</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>缺失实例处理策略</p>
         /// </summary>
-        [JsonProperty("MissingInstanceStrategy")]
+        [Newtonsoft.Json.JsonProperty("MissingInstanceStrategy")]
         public string MissingInstanceStrategy{ get; set; }
 
 

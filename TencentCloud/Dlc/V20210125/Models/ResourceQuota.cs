@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceQuota : AbstractModel
+    public class ResourceQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>可售卖资源规格</p>
         /// </summary>
-        [JsonProperty("ResourceSpec")]
+        [Newtonsoft.Json.JsonProperty("ResourceSpec")]
         public ResourceSpec ResourceSpec{ get; set; }
 
         /// <summary>
         /// <p>配额数量</p><p>请注意，CPU类型计费项为32的整数倍，GPU类型计费项为1的整数倍。</p>
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public long? Quota{ get; set; }
 
 

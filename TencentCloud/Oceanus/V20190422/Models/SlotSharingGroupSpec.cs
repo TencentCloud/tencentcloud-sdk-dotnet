@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlotSharingGroupSpec : AbstractModel
+    public class SlotSharingGroupSpec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 适用的cpu
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CPU")]
+        [Newtonsoft.Json.JsonProperty("CPU")]
         public float? CPU{ get; set; }
 
         /// <summary>
         /// 默认为b, 支持单位有 b, kb, mb, gb
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HeapMemory")]
+        [Newtonsoft.Json.JsonProperty("HeapMemory")]
         public string HeapMemory{ get; set; }
 
         /// <summary>
         /// 默认为b, 支持单位有 b, kb, mb, gb
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OffHeapMemory")]
+        [Newtonsoft.Json.JsonProperty("OffHeapMemory")]
         public string OffHeapMemory{ get; set; }
 
         /// <summary>
         /// 默认为b, 支持单位有 b, kb, mb, gb
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ManagedMemory")]
+        [Newtonsoft.Json.JsonProperty("ManagedMemory")]
         public string ManagedMemory{ get; set; }
 
 

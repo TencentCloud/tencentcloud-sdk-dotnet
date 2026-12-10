@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LockMetaDataRequest : AbstractModel
+    public class LockMetaDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 加锁内容
         /// </summary>
-        [JsonProperty("LockComponentList")]
+        [Newtonsoft.Json.JsonProperty("LockComponentList")]
         public LockComponentInfo[] LockComponentList{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 事务id
         /// </summary>
-        [JsonProperty("TxnId")]
+        [Newtonsoft.Json.JsonProperty("TxnId")]
         public long? TxnId{ get; set; }
 
         /// <summary>
         /// 客户端信息
         /// </summary>
-        [JsonProperty("AgentInfo")]
+        [Newtonsoft.Json.JsonProperty("AgentInfo")]
         public string AgentInfo{ get; set; }
 
         /// <summary>
         /// 主机名
         /// </summary>
-        [JsonProperty("Hostname")]
+        [Newtonsoft.Json.JsonProperty("Hostname")]
         public string Hostname{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Multimedia : AbstractModel
+    public class Multimedia : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 1. image：图片；music：单曲，类型为单曲时，会返回详细歌手和歌曲信息；album：专辑；playlist：歌单。
         /// 2. 当 type 为 music、album、playlist 时，需要配合 [QQ音乐SDK](https://developer.y.qq.com/) 使用。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -38,19 +36,19 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 说明：
         /// 1. type 为 image 时，地址为图片的预览地址；其他类型时，地址为封面图地址。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 如果Url为图片地址，标识图片宽度。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// 如果Url为图片地址，标识图片高度。
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public long? Height{ get; set; }
 
         /// <summary>
@@ -59,25 +57,25 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 1. 仅 type 为 image 时，该字段有值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JumpUrl")]
+        [Newtonsoft.Json.JsonProperty("JumpUrl")]
         public string JumpUrl{ get; set; }
 
         /// <summary>
         /// 缩略图地址。
         /// </summary>
-        [JsonProperty("ThumbURL")]
+        [Newtonsoft.Json.JsonProperty("ThumbURL")]
         public string ThumbURL{ get; set; }
 
         /// <summary>
         /// 缩略图宽度
         /// </summary>
-        [JsonProperty("ThumbWidth")]
+        [Newtonsoft.Json.JsonProperty("ThumbWidth")]
         public long? ThumbWidth{ get; set; }
 
         /// <summary>
         /// 缩略图高度
         /// </summary>
-        [JsonProperty("ThumbHeight")]
+        [Newtonsoft.Json.JsonProperty("ThumbHeight")]
         public long? ThumbHeight{ get; set; }
 
         /// <summary>
@@ -86,14 +84,14 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 1. type 为 image 时，该字段为空。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Title")]
+        [Newtonsoft.Json.JsonProperty("Title")]
         public string Title{ get; set; }
 
         /// <summary>
         /// 描述。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
@@ -102,7 +100,7 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 1. 仅 type 为 music 时，该字段有值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Singer")]
+        [Newtonsoft.Json.JsonProperty("Singer")]
         public string Singer{ get; set; }
 
         /// <summary>
@@ -111,25 +109,25 @@ namespace TencentCloud.Hunyuan.V20230901.Models
         /// 1. 仅 type 为 music 时，该字段有值。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Ext")]
+        [Newtonsoft.Json.JsonProperty("Ext")]
         public SongExt Ext{ get; set; }
 
         /// <summary>
         /// 发布时间。
         /// </summary>
-        [JsonProperty("PublishTime")]
+        [Newtonsoft.Json.JsonProperty("PublishTime")]
         public string PublishTime{ get; set; }
 
         /// <summary>
         /// 站点名称
         /// </summary>
-        [JsonProperty("SiteName")]
+        [Newtonsoft.Json.JsonProperty("SiteName")]
         public string SiteName{ get; set; }
 
         /// <summary>
         /// 站点图标
         /// </summary>
-        [JsonProperty("SiteIcon")]
+        [Newtonsoft.Json.JsonProperty("SiteIcon")]
         public string SiteIcon{ get; set; }
 
 

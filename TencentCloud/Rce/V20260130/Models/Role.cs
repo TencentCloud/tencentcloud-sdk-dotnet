@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Role : AbstractModel
+    public class Role : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>角色ID</p>
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// <p>角色名称</p>
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// <p>个性签名</p>
         /// </summary>
-        [JsonProperty("RoleSignature")]
+        [Newtonsoft.Json.JsonProperty("RoleSignature")]
         public string RoleSignature{ get; set; }
 
         /// <summary>
         /// <p>角色等级</p>
         /// </summary>
-        [JsonProperty("RoleLevel")]
+        [Newtonsoft.Json.JsonProperty("RoleLevel")]
         public string RoleLevel{ get; set; }
 
         /// <summary>
         /// <p>角色总战力</p>
         /// </summary>
-        [JsonProperty("RoleCe")]
+        [Newtonsoft.Json.JsonProperty("RoleCe")]
         public float? RoleCe{ get; set; }
 
         /// <summary>
         /// <p>角色创建时间</p>
         /// </summary>
-        [JsonProperty("RoleCreateTime")]
+        [Newtonsoft.Json.JsonProperty("RoleCreateTime")]
         public string RoleCreateTime{ get; set; }
 
 

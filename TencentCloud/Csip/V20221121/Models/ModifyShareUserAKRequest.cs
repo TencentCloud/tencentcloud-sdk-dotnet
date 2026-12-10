@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyShareUserAKRequest : AbstractModel
+    public class ModifyShareUserAKRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 增加监测账号
         /// </summary>
-        [JsonProperty("SharedAppIDList")]
+        [Newtonsoft.Json.JsonProperty("SharedAppIDList")]
         public long?[] SharedAppIDList{ get; set; }
 
 

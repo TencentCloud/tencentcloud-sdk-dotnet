@@ -17,17 +17,15 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteScheduledActionRequest : AbstractModel
+    public class DeleteScheduledActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待删除的定时任务ID。可以通过调用接口 [DescribeScheduledActions](https://cloud.tencent.com/document/api/377/20450) ，取返回信息中的 ScheduledActionId 获取定时任务ID。
         /// </summary>
-        [JsonProperty("ScheduledActionId")]
+        [Newtonsoft.Json.JsonProperty("ScheduledActionId")]
         public string ScheduledActionId{ get; set; }
 
 

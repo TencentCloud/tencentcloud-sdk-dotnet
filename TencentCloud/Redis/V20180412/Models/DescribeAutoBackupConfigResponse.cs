@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAutoBackupConfigResponse : AbstractModel
+    public class DescribeAutoBackupConfigResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>该参数因兼容性问题暂时保留，请忽略。</p>
         /// </summary>
-        [JsonProperty("AutoBackupType")]
+        [Newtonsoft.Json.JsonProperty("AutoBackupType")]
         public long? AutoBackupType{ get; set; }
 
         /// <summary>
         /// <p>备份周期，默认为每天自动备份，Monday，Tuesday，Wednesday，Thursday，Friday，Saturday，Sunday。</p>
         /// </summary>
-        [JsonProperty("WeekDays")]
+        [Newtonsoft.Json.JsonProperty("WeekDays")]
         public string[] WeekDays{ get; set; }
 
         /// <summary>
         /// <p>备份任务发起时间段。</p>
         /// </summary>
-        [JsonProperty("TimePeriod")]
+        [Newtonsoft.Json.JsonProperty("TimePeriod")]
         public string TimePeriod{ get; set; }
 
         /// <summary>
         /// <p>全量备份文件保存天数。默认为7天。如需保存更多天数，请<a href="https://console.cloud.tencent.com/workorder/category">提交工单</a>申请。</p>
         /// </summary>
-        [JsonProperty("BackupStorageDays")]
+        [Newtonsoft.Json.JsonProperty("BackupStorageDays")]
         public long? BackupStorageDays{ get; set; }
 
         /// <summary>
         /// <p>该参数不再使用，请忽略。</p>
         /// </summary>
-        [JsonProperty("BinlogStorageDays")]
+        [Newtonsoft.Json.JsonProperty("BinlogStorageDays")]
         public long? BinlogStorageDays{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

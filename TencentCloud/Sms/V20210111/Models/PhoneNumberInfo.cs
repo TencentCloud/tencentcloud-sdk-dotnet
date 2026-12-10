@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PhoneNumberInfo : AbstractModel
+    public class PhoneNumberInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 号码信息查询错误码，查询成功返回 "Ok"。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
         /// 号码信息查询错误码描述。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 国家（或地区）码。
         /// </summary>
-        [JsonProperty("NationCode")]
+        [Newtonsoft.Json.JsonProperty("NationCode")]
         public string NationCode{ get; set; }
 
         /// <summary>
         /// 用户号码，去除国家或地区码前缀的普通格式，示例如：18501234444。
         /// </summary>
-        [JsonProperty("SubscriberNumber")]
+        [Newtonsoft.Json.JsonProperty("SubscriberNumber")]
         public string SubscriberNumber{ get; set; }
 
         /// <summary>
         /// 解析后的规范的 E.164 号码，与下发短信的号码解析结果一致。解析失败时会原样返回。
         /// </summary>
-        [JsonProperty("PhoneNumber")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumber")]
         public string PhoneNumber{ get; set; }
 
         /// <summary>
         /// 国家码或地区码，例如 CN、US 等，对于未识别出国家码或者地区码，默认返回 DEF。
         /// </summary>
-        [JsonProperty("IsoCode")]
+        [Newtonsoft.Json.JsonProperty("IsoCode")]
         public string IsoCode{ get; set; }
 
         /// <summary>
         /// 国家码或地区名，例如 China，可参考 [国际/港澳台短信价格总览](https://cloud.tencent.com/document/product/382/18051)
         /// </summary>
-        [JsonProperty("IsoName")]
+        [Newtonsoft.Json.JsonProperty("IsoName")]
         public string IsoName{ get; set; }
 
 

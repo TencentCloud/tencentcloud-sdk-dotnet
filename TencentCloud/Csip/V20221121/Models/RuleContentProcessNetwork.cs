@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleContentProcessNetwork : AbstractModel
+    public class RuleContentProcessNetwork : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前进程</p>
         /// </summary>
-        [JsonProperty("Process")]
+        [Newtonsoft.Json.JsonProperty("Process")]
         public RuleContentProcessInfo Process{ get; set; }
 
         /// <summary>
         /// <p>目标IP（必填）: 支持单个IP/IP范围/CIDR, 支持IPv4和IPv6</p>
         /// </summary>
-        [JsonProperty("DstIP")]
+        [Newtonsoft.Json.JsonProperty("DstIP")]
         public string DstIP{ get; set; }
 
         /// <summary>
         /// <p>父进程</p>
         /// </summary>
-        [JsonProperty("ParentProcess")]
+        [Newtonsoft.Json.JsonProperty("ParentProcess")]
         public RuleContentProcessInfo ParentProcess{ get; set; }
 
         /// <summary>
         /// <p>目标端口列表（可选）: 支持1-65535, 为空表示不限端口</p>
         /// </summary>
-        [JsonProperty("DstPorts")]
+        [Newtonsoft.Json.JsonProperty("DstPorts")]
         public ulong?[] DstPorts{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentHandoffAdvancedSetting : AbstractModel
+    public class AgentHandoffAdvancedSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 对话流转策略；0-由上一轮回复用户的 Agent 继续发起，1- 回到主Agent
         /// </summary>
-        [JsonProperty("ConversationPolicy")]
+        [Newtonsoft.Json.JsonProperty("ConversationPolicy")]
         public long? ConversationPolicy{ get; set; }
 
 

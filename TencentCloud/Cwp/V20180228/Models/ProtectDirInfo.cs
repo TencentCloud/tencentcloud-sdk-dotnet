@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectDirInfo : AbstractModel
+    public class ProtectDirInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 网站名称
         /// </summary>
-        [JsonProperty("DirName")]
+        [Newtonsoft.Json.JsonProperty("DirName")]
         public string DirName{ get; set; }
 
         /// <summary>
         /// 网站防护目录地址
         /// </summary>
-        [JsonProperty("DirPath")]
+        [Newtonsoft.Json.JsonProperty("DirPath")]
         public string DirPath{ get; set; }
 
         /// <summary>
         /// 关联服务器数
         /// </summary>
-        [JsonProperty("RelatedServerNum")]
+        [Newtonsoft.Json.JsonProperty("RelatedServerNum")]
         public ulong? RelatedServerNum{ get; set; }
 
         /// <summary>
         /// 防护服务器数
         /// </summary>
-        [JsonProperty("ProtectServerNum")]
+        [Newtonsoft.Json.JsonProperty("ProtectServerNum")]
         public ulong? ProtectServerNum{ get; set; }
 
         /// <summary>
         /// 未防护服务器数
         /// </summary>
-        [JsonProperty("NoProtectServerNum")]
+        [Newtonsoft.Json.JsonProperty("NoProtectServerNum")]
         public ulong? NoProtectServerNum{ get; set; }
 
         /// <summary>
         /// 唯一ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 防护状态
         /// </summary>
-        [JsonProperty("ProtectStatus")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatus")]
         public ulong? ProtectStatus{ get; set; }
 
         /// <summary>
         /// 防护异常
         /// </summary>
-        [JsonProperty("ProtectException")]
+        [Newtonsoft.Json.JsonProperty("ProtectException")]
         public ulong? ProtectException{ get; set; }
 
         /// <summary>
         /// 自动恢复开关 (Filters 过滤Quuid 时 返回) 默认0
         /// </summary>
-        [JsonProperty("AutoRestoreSwitchStatus")]
+        [Newtonsoft.Json.JsonProperty("AutoRestoreSwitchStatus")]
         public ulong? AutoRestoreSwitchStatus{ get; set; }
 
         /// <summary>
         /// 首次开启防护时间
         /// </summary>
-        [JsonProperty("FirstProtectTime")]
+        [Newtonsoft.Json.JsonProperty("FirstProtectTime")]
         public string FirstProtectTime{ get; set; }
 
         /// <summary>
         /// 最近开启防护时间
         /// </summary>
-        [JsonProperty("LatestProtectTime")]
+        [Newtonsoft.Json.JsonProperty("LatestProtectTime")]
         public string LatestProtectTime{ get; set; }
 
         /// <summary>
         /// 防护文件类型
         /// </summary>
-        [JsonProperty("ProtectFileType")]
+        [Newtonsoft.Json.JsonProperty("ProtectFileType")]
         public string ProtectFileType{ get; set; }
 
         /// <summary>
         /// 防护文件总数
         /// </summary>
-        [JsonProperty("ProtectFilesCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectFilesCount")]
         public long? ProtectFilesCount{ get; set; }
 
 

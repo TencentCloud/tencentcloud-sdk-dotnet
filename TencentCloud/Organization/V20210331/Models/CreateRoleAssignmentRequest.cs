@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateRoleAssignmentRequest : AbstractModel
+    public class CreateRoleAssignmentRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 授权成员账号信息，最多授权50条。
         /// </summary>
-        [JsonProperty("RoleAssignmentInfo")]
+        [Newtonsoft.Json.JsonProperty("RoleAssignmentInfo")]
         public RoleAssignmentInfo[] RoleAssignmentInfo{ get; set; }
 
 

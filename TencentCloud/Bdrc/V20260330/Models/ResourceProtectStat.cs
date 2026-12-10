@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceProtectStat : AbstractModel
+    public class ResourceProtectStat : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 受保护资源数
         /// </summary>
-        [JsonProperty("ProtectedCount")]
+        [Newtonsoft.Json.JsonProperty("ProtectedCount")]
         public long? ProtectedCount{ get; set; }
 
         /// <summary>
         /// 资源总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
 

@@ -17,251 +17,249 @@
 
 namespace TencentCloud.Dasb.V20191018.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Resource : AbstractModel
+    public class Resource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务实例ID，如bh-saas-s3ed4r5e
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 地域编码
         /// </summary>
-        [JsonProperty("ApCode")]
+        [Newtonsoft.Json.JsonProperty("ApCode")]
         public string ApCode{ get; set; }
 
         /// <summary>
         /// 服务实例规格信息
         /// </summary>
-        [JsonProperty("SvArgs")]
+        [Newtonsoft.Json.JsonProperty("SvArgs")]
         public string SvArgs{ get; set; }
 
         /// <summary>
         /// VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 服务规格对应的资产数
         /// </summary>
-        [JsonProperty("Nodes")]
+        [Newtonsoft.Json.JsonProperty("Nodes")]
         public ulong? Nodes{ get; set; }
 
         /// <summary>
         /// 自动续费标记，0 - 表示默认状态，1 - 表示自动续费，2 - 表示明确不自动续费
         /// </summary>
-        [JsonProperty("RenewFlag")]
+        [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public ulong? RenewFlag{ get; set; }
 
         /// <summary>
         /// 过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 资源状态，0 - 未初始化，1 - 正常，2 - 隔离，3 - 销毁，4 - 初始化失败，5 - 初始化中
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 服务实例名，如T-Sec-堡垒机（SaaS型）
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
         /// 定价模型ID
         /// </summary>
-        [JsonProperty("Pid")]
+        [Newtonsoft.Json.JsonProperty("Pid")]
         public ulong? Pid{ get; set; }
 
         /// <summary>
         /// 资源创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 商品码, p_cds_dasb
         /// </summary>
-        [JsonProperty("ProductCode")]
+        [Newtonsoft.Json.JsonProperty("ProductCode")]
         public string ProductCode{ get; set; }
 
         /// <summary>
         /// 子商品码, sp_cds_dasb_bh_saas
         /// </summary>
-        [JsonProperty("SubProductCode")]
+        [Newtonsoft.Json.JsonProperty("SubProductCode")]
         public string SubProductCode{ get; set; }
 
         /// <summary>
         /// 可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 是否过期，true-过期，false-未过期
         /// </summary>
-        [JsonProperty("Expired")]
+        [Newtonsoft.Json.JsonProperty("Expired")]
         public bool? Expired{ get; set; }
 
         /// <summary>
         /// 是否开通，true-开通，false-未开通
         /// </summary>
-        [JsonProperty("Deployed")]
+        [Newtonsoft.Json.JsonProperty("Deployed")]
         public bool? Deployed{ get; set; }
 
         /// <summary>
         /// 开通服务的 VPC 名称
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 开通服务的 VPC 对应的网段
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 开通服务的子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 开通服务的子网名称
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 开通服务的子网网段
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 外部IP
         /// </summary>
-        [JsonProperty("PublicIpSet")]
+        [Newtonsoft.Json.JsonProperty("PublicIpSet")]
         public string[] PublicIpSet{ get; set; }
 
         /// <summary>
         /// 内部IP
         /// </summary>
-        [JsonProperty("PrivateIpSet")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpSet")]
         public string[] PrivateIpSet{ get; set; }
 
         /// <summary>
         /// 服务开通的高级功能列表，如:[DB]
         /// </summary>
-        [JsonProperty("ModuleSet")]
+        [Newtonsoft.Json.JsonProperty("ModuleSet")]
         public string[] ModuleSet{ get; set; }
 
         /// <summary>
         /// 已使用的授权点数
         /// </summary>
-        [JsonProperty("UsedNodes")]
+        [Newtonsoft.Json.JsonProperty("UsedNodes")]
         public ulong? UsedNodes{ get; set; }
 
         /// <summary>
         /// 扩展点数
         /// </summary>
-        [JsonProperty("ExtendPoints")]
+        [Newtonsoft.Json.JsonProperty("ExtendPoints")]
         public ulong? ExtendPoints{ get; set; }
 
         /// <summary>
         /// 带宽扩展包个数(4M)
         /// </summary>
-        [JsonProperty("PackageBandwidth")]
+        [Newtonsoft.Json.JsonProperty("PackageBandwidth")]
         public ulong? PackageBandwidth{ get; set; }
 
         /// <summary>
         /// 授权点数扩展包个数(50点)
         /// </summary>
-        [JsonProperty("PackageNode")]
+        [Newtonsoft.Json.JsonProperty("PackageNode")]
         public ulong? PackageNode{ get; set; }
 
         /// <summary>
         /// 日志投递规格信息
         /// </summary>
-        [JsonProperty("LogDeliveryArgs")]
+        [Newtonsoft.Json.JsonProperty("LogDeliveryArgs")]
         public string LogDeliveryArgs{ get; set; }
 
         /// <summary>
         /// 堡垒机资源LB
         /// </summary>
-        [JsonProperty("ClbSet")]
+        [Newtonsoft.Json.JsonProperty("ClbSet")]
         public Clb[] ClbSet{ get; set; }
 
         /// <summary>
         /// 网络域个数
         /// </summary>
-        [JsonProperty("DomainCount")]
+        [Newtonsoft.Json.JsonProperty("DomainCount")]
         public long? DomainCount{ get; set; }
 
         /// <summary>
         /// 已使用网络域个数
         /// </summary>
-        [JsonProperty("UsedDomainCount")]
+        [Newtonsoft.Json.JsonProperty("UsedDomainCount")]
         public ulong? UsedDomainCount{ get; set; }
 
         /// <summary>
         /// 0 非试用版，1 试用版
         /// </summary>
-        [JsonProperty("Trial")]
+        [Newtonsoft.Json.JsonProperty("Trial")]
         public ulong? Trial{ get; set; }
 
         /// <summary>
         /// cdc集群id
         /// </summary>
-        [JsonProperty("CdcClusterId")]
+        [Newtonsoft.Json.JsonProperty("CdcClusterId")]
         public string CdcClusterId{ get; set; }
 
         /// <summary>
         /// 日志投递规格信息
         /// </summary>
-        [JsonProperty("LogDelivery")]
+        [Newtonsoft.Json.JsonProperty("LogDelivery")]
         public string LogDelivery{ get; set; }
 
         /// <summary>
         /// 部署模式
         /// </summary>
-        [JsonProperty("DeployModel")]
+        [Newtonsoft.Json.JsonProperty("DeployModel")]
         public long? DeployModel{ get; set; }
 
         /// <summary>
         /// 0 默认值，非内网访问，1 内网访问，2 内网访问开通中，3 内网访问关闭中
         /// </summary>
-        [JsonProperty("IntranetAccess")]
+        [Newtonsoft.Json.JsonProperty("IntranetAccess")]
         public ulong? IntranetAccess{ get; set; }
 
         /// <summary>
         /// 内网访问的ip
         /// </summary>
-        [JsonProperty("IntranetPrivateIpSet")]
+        [Newtonsoft.Json.JsonProperty("IntranetPrivateIpSet")]
         public string[] IntranetPrivateIpSet{ get; set; }
 
         /// <summary>
         /// 开通内网访问的vpc
         /// </summary>
-        [JsonProperty("IntranetVpcId")]
+        [Newtonsoft.Json.JsonProperty("IntranetVpcId")]
         public string IntranetVpcId{ get; set; }
 
         /// <summary>
         /// 开通内网访问vpc的网段
         /// </summary>
-        [JsonProperty("IntranetVpcCidr")]
+        [Newtonsoft.Json.JsonProperty("IntranetVpcCidr")]
         public string IntranetVpcCidr{ get; set; }
 
 

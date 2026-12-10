@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AudioTransform : AbstractModel
+    public class AudioTransform : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频操作类型，取值有：
         /// <li>Volume：音量调节。</li>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 音量调节参数， 当 Type = Volume 时有效。
         /// </summary>
-        [JsonProperty("VolumeParam")]
+        [Newtonsoft.Json.JsonProperty("VolumeParam")]
         public AudioVolumeParam VolumeParam{ get; set; }
 
 

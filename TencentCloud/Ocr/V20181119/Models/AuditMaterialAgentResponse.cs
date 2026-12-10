@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AuditMaterialAgentResponse : AbstractModel
+    public class AuditMaterialAgentResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>商户照片类型  支持该出参的资料审核Agent类型：StorePicAudit</p>
         /// </summary>
-        [JsonProperty("StoreLabel")]
+        [Newtonsoft.Json.JsonProperty("StoreLabel")]
         public string[] StoreLabel{ get; set; }
 
         /// <summary>
         /// <p>商户照片分类具体场景标签，输出3个最匹配的场景， 注：仅SceneType配置为true时支持。  支持该出参的资料审核Agent类型：StorePicAudit</p>
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// <p>商户门头名称  支持该出参的资料审核Agent类型：StorePicAudit</p>
         /// </summary>
-        [JsonProperty("StoreInfo")]
+        [Newtonsoft.Json.JsonProperty("StoreInfo")]
         public StoreInfo[] StoreInfo{ get; set; }
 
         /// <summary>
         /// <p>图片旋转角度（角度制），文本的水平方向为0°，顺时针为正，逆时针为负  支持该出参的资料审核Agent类型：StorePicAudit</p>
         /// </summary>
-        [JsonProperty("Angle")]
+        [Newtonsoft.Json.JsonProperty("Angle")]
         public float? Angle{ get; set; }
 
         /// <summary>
         /// <p>区域篡改提示</p>
         /// </summary>
-        [JsonProperty("Tamper")]
+        [Newtonsoft.Json.JsonProperty("Tamper")]
         public SceneWarnInfo Tamper{ get; set; }
 
         /// <summary>
         /// <p>AIGC合成提示</p>
         /// </summary>
-        [JsonProperty("Synthesis")]
+        [Newtonsoft.Json.JsonProperty("Synthesis")]
         public SceneWarnInfo Synthesis{ get; set; }
 
         /// <summary>
         /// <p>屏幕翻拍提示</p>
         /// </summary>
-        [JsonProperty("RemakeScreen")]
+        [Newtonsoft.Json.JsonProperty("RemakeScreen")]
         public SceneWarnInfo RemakeScreen{ get; set; }
 
         /// <summary>
         /// <p>截图提示</p>
         /// </summary>
-        [JsonProperty("Screenshot")]
+        [Newtonsoft.Json.JsonProperty("Screenshot")]
         public SceneWarnInfo Screenshot{ get; set; }
 
         /// <summary>
         /// <p>文字水印提示</p>
         /// </summary>
-        [JsonProperty("TextWatermark")]
+        [Newtonsoft.Json.JsonProperty("TextWatermark")]
         public SceneWarnInfo TextWatermark{ get; set; }
 
         /// <summary>
         /// <p>水印内容，当未检测到文字水印时不返回，返回多组水印时以 | 分隔。</p>
         /// </summary>
-        [JsonProperty("WatermarkContent")]
+        [Newtonsoft.Json.JsonProperty("WatermarkContent")]
         public string WatermarkContent{ get; set; }
 
         /// <summary>
         /// <p>模板图片提示</p>
         /// </summary>
-        [JsonProperty("Template")]
+        [Newtonsoft.Json.JsonProperty("Template")]
         public SceneWarnInfo Template{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

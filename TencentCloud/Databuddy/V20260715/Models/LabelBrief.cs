@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LabelBrief : AbstractModel
+    public class LabelBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标签名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelKey")]
+        [Newtonsoft.Json.JsonProperty("LabelKey")]
         public string LabelKey{ get; set; }
 
         /// <summary>
         /// 标签值
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelValue")]
+        [Newtonsoft.Json.JsonProperty("LabelValue")]
         public string LabelValue{ get; set; }
 
         /// <summary>
         /// 标签名称ID，可通过标签相关接口获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelKeyId")]
+        [Newtonsoft.Json.JsonProperty("LabelKeyId")]
         public string LabelKeyId{ get; set; }
 
         /// <summary>
         /// 标签值ID，可通过标签相关接口获取
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LabelValueId")]
+        [Newtonsoft.Json.JsonProperty("LabelValueId")]
         public string LabelValueId{ get; set; }
 
 

@@ -17,109 +17,107 @@
 
 namespace TencentCloud.Tdmysql.V20211122.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloneInstanceModel : AbstractModel
+    public class CloneInstanceModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 克隆任务结束时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneEndTime")]
+        [Newtonsoft.Json.JsonProperty("CloneEndTime")]
         public string CloneEndTime{ get; set; }
 
         /// <summary>
         /// 克隆记录ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneId")]
+        [Newtonsoft.Json.JsonProperty("CloneId")]
         public long? CloneId{ get; set; }
 
         /// <summary>
         /// 克隆实例类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneInsType")]
+        [Newtonsoft.Json.JsonProperty("CloneInsType")]
         public string CloneInsType{ get; set; }
 
         /// <summary>
         /// 克隆实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneInstanceId")]
+        [Newtonsoft.Json.JsonProperty("CloneInstanceId")]
         public string CloneInstanceId{ get; set; }
 
         /// <summary>
         /// 克隆实例是否已经删除
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneInstanceIsDeleted")]
+        [Newtonsoft.Json.JsonProperty("CloneInstanceIsDeleted")]
         public bool? CloneInstanceIsDeleted{ get; set; }
 
         /// <summary>
         /// 克隆任务进度
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneProgress")]
+        [Newtonsoft.Json.JsonProperty("CloneProgress")]
         public float? CloneProgress{ get; set; }
 
         /// <summary>
         /// 克隆任务开始时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneStartTime")]
+        [Newtonsoft.Json.JsonProperty("CloneStartTime")]
         public string CloneStartTime{ get; set; }
 
         /// <summary>
         /// 克隆任务状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneStatus")]
+        [Newtonsoft.Json.JsonProperty("CloneStatus")]
         public string CloneStatus{ get; set; }
 
         /// <summary>
         /// 克隆时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneTime")]
+        [Newtonsoft.Json.JsonProperty("CloneTime")]
         public string CloneTime{ get; set; }
 
         /// <summary>
         /// 克隆类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CloneType")]
+        [Newtonsoft.Json.JsonProperty("CloneType")]
         public string CloneType{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 引擎类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DBType")]
+        [Newtonsoft.Json.JsonProperty("DBType")]
         public string DBType{ get; set; }
 
         /// <summary>
         /// 地域
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 源实例ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceInstanceId")]
+        [Newtonsoft.Json.JsonProperty("SourceInstanceId")]
         public string SourceInstanceId{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReturnCustomPageActionParameters : AbstractModel
+    public class ReturnCustomPageActionParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 响应状态码。
         /// </summary>
-        [JsonProperty("ResponseCode")]
+        [Newtonsoft.Json.JsonProperty("ResponseCode")]
         public string ResponseCode{ get; set; }
 
         /// <summary>
         /// 响应的自定义页面ID。
         /// </summary>
-        [JsonProperty("ErrorPageId")]
+        [Newtonsoft.Json.JsonProperty("ErrorPageId")]
         public string ErrorPageId{ get; set; }
 
 

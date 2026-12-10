@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateJobFromDefinitionRequest : AbstractModel
+    public class CreateJobFromDefinitionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>作业定义 ID（由 CreateJobDefinition 返回）。必填。</p>
         /// </summary>
-        [JsonProperty("JobDefinitionId")]
+        [Newtonsoft.Json.JsonProperty("JobDefinitionId")]
         public string JobDefinitionId{ get; set; }
 
         /// <summary>
         /// <p>任务渠道标签：非空则覆盖定义上的渠道，否则继承定义值。</p>
         /// </summary>
-        [JsonProperty("JobSource")]
+        [Newtonsoft.Json.JsonProperty("JobSource")]
         public string JobSource{ get; set; }
 
         /// <summary>
         /// <p>任务子渠道标签：非空则覆盖定义上的子渠道，否则继承定义值。</p>
         /// </summary>
-        [JsonProperty("SourceExtra")]
+        [Newtonsoft.Json.JsonProperty("SourceExtra")]
         public string SourceExtra{ get; set; }
 
 

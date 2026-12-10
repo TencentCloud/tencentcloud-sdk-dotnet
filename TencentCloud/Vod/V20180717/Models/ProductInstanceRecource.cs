@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Vod.V20180717.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductInstanceRecource : AbstractModel
+    public class ProductInstanceRecource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,7 +31,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>Review：音视频审核转码资源包。</li>
         /// <li>MediaProcess：媒体处理时长资源包。</li>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
@@ -45,7 +43,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>音视频加速资源包，单位为字节。</li>
         /// <li>媒体处理时长资源包，单位为秒。</li>
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public long? Amount{ get; set; }
 
         /// <summary>
@@ -57,7 +55,7 @@ namespace TencentCloud.Vod.V20180717.Models
         /// <li>音视频加速资源包，单位为字节。</li>
         /// <li>媒体处理时长资源包，单位为秒。</li>
         /// </summary>
-        [JsonProperty("Left")]
+        [Newtonsoft.Json.JsonProperty("Left")]
         public long? Left{ get; set; }
 
 

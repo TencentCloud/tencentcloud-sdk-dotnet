@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FilterStatistics : AbstractModel
+    public class FilterStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>原始日志数</p>
         /// </summary>
-        [JsonProperty("OriginalCount")]
+        [Newtonsoft.Json.JsonProperty("OriginalCount")]
         public ulong? OriginalCount{ get; set; }
 
         /// <summary>
         /// <p>过滤后日志数</p>
         /// </summary>
-        [JsonProperty("FilteredCount")]
+        [Newtonsoft.Json.JsonProperty("FilteredCount")]
         public ulong? FilteredCount{ get; set; }
 
         /// <summary>
         /// <p>过滤后结果</p>
         /// </summary>
-        [JsonProperty("FilteredResult")]
+        [Newtonsoft.Json.JsonProperty("FilteredResult")]
         public string[] FilteredResult{ get; set; }
 
 

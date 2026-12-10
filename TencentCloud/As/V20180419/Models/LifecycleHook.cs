@@ -17,29 +17,27 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleHook : AbstractModel
+    public class LifecycleHook : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生命周期挂钩ID
         /// </summary>
-        [JsonProperty("LifecycleHookId")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookId")]
         public string LifecycleHookId{ get; set; }
 
         /// <summary>
         /// 生命周期挂钩名称
         /// </summary>
-        [JsonProperty("LifecycleHookName")]
+        [Newtonsoft.Json.JsonProperty("LifecycleHookName")]
         public string LifecycleHookName{ get; set; }
 
         /// <summary>
         /// 伸缩组ID
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.As.V20180419.Models
         /// - CONTINUE: 默认值，表示继续执行扩缩容活动
         /// - ABANDON: 针对扩容挂钩，挂钩超时或 LifecycleCommand 执行失败的 CVM 实例会直接释放或移出；而针对缩容挂钩，会继续执行缩容活动
         /// </summary>
-        [JsonProperty("DefaultResult")]
+        [Newtonsoft.Json.JsonProperty("DefaultResult")]
         public string DefaultResult{ get; set; }
 
         /// <summary>
         /// 生命周期挂钩超时等待时间（以秒为单位），范围从 30 到 7200 秒。
         /// </summary>
-        [JsonProperty("HeartbeatTimeout")]
+        [Newtonsoft.Json.JsonProperty("HeartbeatTimeout")]
         public long? HeartbeatTimeout{ get; set; }
 
         /// <summary>
@@ -61,38 +59,38 @@ namespace TencentCloud.As.V20180419.Models
         /// - INSTANCE_LAUNCHING: 扩容生命周期挂钩
         /// - INSTANCE_TERMINATING: 缩容生命周期挂钩
         /// </summary>
-        [JsonProperty("LifecycleTransition")]
+        [Newtonsoft.Json.JsonProperty("LifecycleTransition")]
         public string LifecycleTransition{ get; set; }
 
         /// <summary>
         /// 通知目标的附加信息
         /// </summary>
-        [JsonProperty("NotificationMetadata")]
+        [Newtonsoft.Json.JsonProperty("NotificationMetadata")]
         public string NotificationMetadata{ get; set; }
 
         /// <summary>
         /// 创建时间，采用 UTC 标准计时
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 通知目标
         /// </summary>
-        [JsonProperty("NotificationTarget")]
+        [Newtonsoft.Json.JsonProperty("NotificationTarget")]
         public NotificationTarget NotificationTarget{ get; set; }
 
         /// <summary>
         /// 进行生命周期挂钩的场景类型，取值范围包括 NORMAL 和 EXTENSION，默认值为 NORMAL。
         /// 说明：设置为EXTENSION值，在AttachInstances、DetachInstances、RemoveInstances 接口时会触发生命周期挂钩操作，值为NORMAL则不会在这些接口中触发生命周期挂钩。
         /// </summary>
-        [JsonProperty("LifecycleTransitionType")]
+        [Newtonsoft.Json.JsonProperty("LifecycleTransitionType")]
         public string LifecycleTransitionType{ get; set; }
 
         /// <summary>
         /// 远程命令执行对象
         /// </summary>
-        [JsonProperty("LifecycleCommand")]
+        [Newtonsoft.Json.JsonProperty("LifecycleCommand")]
         public LifecycleCommand LifecycleCommand{ get; set; }
 
 

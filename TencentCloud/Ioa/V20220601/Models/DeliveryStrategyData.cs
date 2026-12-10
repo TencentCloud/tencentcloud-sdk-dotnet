@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Ioa.V20220601.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliveryStrategyData : AbstractModel
+    public class DeliveryStrategyData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>数据</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public DeliveryStrategyItem Data{ get; set; }
 
 

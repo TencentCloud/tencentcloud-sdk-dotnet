@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateInfo : AbstractModel
+    public class TemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
@@ -38,69 +36,69 @@ namespace TencentCloud.Domain.V20180808.Models
         /// Reject: 实名审核失败
         /// NotVerified: 实名信息待修改
         /// </summary>
-        [JsonProperty("AuditStatus")]
+        [Newtonsoft.Json.JsonProperty("AuditStatus")]
         public string AuditStatus{ get; set; }
 
         /// <summary>
         /// 创建时间 
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// 更新时间 
         /// 格式:YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// 用户UIN
         /// </summary>
-        [JsonProperty("UserUin")]
+        [Newtonsoft.Json.JsonProperty("UserUin")]
         public string UserUin{ get; set; }
 
         /// <summary>
         /// 是否是默认模板: 是:yes，否:no
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public string IsDefault{ get; set; }
 
         /// <summary>
         /// 认证失败原因
         /// </summary>
-        [JsonProperty("AuditReason")]
+        [Newtonsoft.Json.JsonProperty("AuditReason")]
         public string AuditReason{ get; set; }
 
         /// <summary>
         /// 认证信息
         /// </summary>
-        [JsonProperty("CertificateInfo")]
+        [Newtonsoft.Json.JsonProperty("CertificateInfo")]
         public CertificateInfo CertificateInfo{ get; set; }
 
         /// <summary>
         /// 联系人信息
         /// </summary>
-        [JsonProperty("ContactInfo")]
+        [Newtonsoft.Json.JsonProperty("ContactInfo")]
         public ContactInfo ContactInfo{ get; set; }
 
         /// <summary>
         /// 模板是否符合规范， 1是 0 否
         /// </summary>
-        [JsonProperty("IsValidTemplate")]
+        [Newtonsoft.Json.JsonProperty("IsValidTemplate")]
         public long? IsValidTemplate{ get; set; }
 
         /// <summary>
         /// 不符合规范原因
         /// </summary>
-        [JsonProperty("InvalidReason")]
+        [Newtonsoft.Json.JsonProperty("InvalidReason")]
         public string InvalidReason{ get; set; }
 
         /// <summary>
         /// 是包含黑名单手机或邮箱
         /// </summary>
-        [JsonProperty("IsBlack")]
+        [Newtonsoft.Json.JsonProperty("IsBlack")]
         public bool? IsBlack{ get; set; }
 
 

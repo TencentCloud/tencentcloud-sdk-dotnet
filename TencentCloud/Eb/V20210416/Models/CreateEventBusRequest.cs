@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Eb.V20210416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateEventBusRequest : AbstractModel
+    public class CreateEventBusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>事件集名称，只能包含字母、中文、数字、下划线、连字符，以字母/中文开头，以数字、字母或中文结尾，2~60个字符</p>
         /// </summary>
-        [JsonProperty("EventBusName")]
+        [Newtonsoft.Json.JsonProperty("EventBusName")]
         public string EventBusName{ get; set; }
 
         /// <summary>
         /// <p>事件集描述，只能包含数字、中英文及常用标点符号，不超过200个字符</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>事件存储时长</p><p>单位：day</p>
         /// </summary>
-        [JsonProperty("SaveDays")]
+        [Newtonsoft.Json.JsonProperty("SaveDays")]
         public long? SaveDays{ get; set; }
 
         /// <summary>
         /// <p>是否开启事件存储</p>
         /// </summary>
-        [JsonProperty("EnableStore")]
+        [Newtonsoft.Json.JsonProperty("EnableStore")]
         public bool? EnableStore{ get; set; }
 
 

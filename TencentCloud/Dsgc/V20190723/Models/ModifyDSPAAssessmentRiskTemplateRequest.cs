@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyDSPAAssessmentRiskTemplateRequest : AbstractModel
+    public class ModifyDSPAAssessmentRiskTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// dspa实例id
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 模板id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 修改的风险等级id
         /// </summary>
-        [JsonProperty("RiskLevelId")]
+        [Newtonsoft.Json.JsonProperty("RiskLevelId")]
         public long? RiskLevelId{ get; set; }
 
         /// <summary>
         /// 模板的描述
         /// </summary>
-        [JsonProperty("TemplateDescription")]
+        [Newtonsoft.Json.JsonProperty("TemplateDescription")]
         public string TemplateDescription{ get; set; }
 
         /// <summary>
         /// 脆弱项列表
         /// </summary>
-        [JsonProperty("RiskIdList")]
+        [Newtonsoft.Json.JsonProperty("RiskIdList")]
         public long?[] RiskIdList{ get; set; }
 
 

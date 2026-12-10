@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SignCertCsr : AbstractModel
+    public class SignCertCsr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户签名证书的标识，会存在于用户申请的证书中
         /// </summary>
-        [JsonProperty("CertMark")]
+        [Newtonsoft.Json.JsonProperty("CertMark")]
         public string CertMark{ get; set; }
 
         /// <summary>
         /// 用户申请签名证书所需要的证书请求文件的base64编码
         /// </summary>
-        [JsonProperty("SignCsrContent")]
+        [Newtonsoft.Json.JsonProperty("SignCsrContent")]
         public string SignCsrContent{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeJobFlowRequest : AbstractModel
+    public class DescribeJobFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 流程任务Id，RunJobFlow接口返回的值。
         /// </summary>
-        [JsonProperty("JobFlowId")]
+        [Newtonsoft.Json.JsonProperty("JobFlowId")]
         public long? JobFlowId{ get; set; }
 
 

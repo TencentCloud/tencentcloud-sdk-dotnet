@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableRegisterCodesRequest : AbstractModel
+    public class DisableRegisterCodesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Tat.V20201028.Models
         /// 
         /// 可通过 [DescribeRegisterCodes(查询注册码)](https://cloud.tencent.com/document/api/1340/96925) 接口获取。
         /// </summary>
-        [JsonProperty("RegisterCodeIds")]
+        [Newtonsoft.Json.JsonProperty("RegisterCodeIds")]
         public string[] RegisterCodeIds{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDockerActivitiesRequest : AbstractModel
+    public class DescribeDockerActivitiesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID。可通过[DescribeInstances](https://cloud.tencent.com/document/product/1207/47573)接口返回值中的InstanceId获取。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// Docker活动ID列表。可通过[DescribeDockerActivities](https://cloud.tencent.com/document/product/1207/95476)接口返回值中的ActivityId获取。
         /// </summary>
-        [JsonProperty("ActivityIds")]
+        [Newtonsoft.Json.JsonProperty("ActivityIds")]
         public string[] ActivityIds{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为 0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为 20，最大值为 100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 活动创建时间的起始值，时间戳秒数。
         /// </summary>
-        [JsonProperty("CreatedTimeBegin")]
+        [Newtonsoft.Json.JsonProperty("CreatedTimeBegin")]
         public long? CreatedTimeBegin{ get; set; }
 
         /// <summary>
         /// 活动创建时间的结束值，时间戳秒数。
         /// </summary>
-        [JsonProperty("CreatedTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("CreatedTimeEnd")]
         public long? CreatedTimeEnd{ get; set; }
 
 

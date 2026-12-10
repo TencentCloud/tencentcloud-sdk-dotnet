@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeGlobalReplicationAreaRequest : AbstractModel
+    public class DescribeGlobalReplicationAreaRequest : TencentCloud.Common.AbstractModel
     {
         
 

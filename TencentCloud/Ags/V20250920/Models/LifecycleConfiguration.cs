@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LifecycleConfiguration : AbstractModel
+    public class LifecycleConfiguration : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Sandbox Instance 没有活跃 Deployment 请求或连接后进入 IdleAction 的秒数，必须大于等于 30。</p>
         /// </summary>
-        [JsonProperty("IdleTimeoutSeconds")]
+        [Newtonsoft.Json.JsonProperty("IdleTimeoutSeconds")]
         public long? IdleTimeoutSeconds{ get; set; }
 
         /// <summary>
         /// <p>空闲处理动作。</p><p>枚举值：</p><ul><li>STOP：停止并释放 Sandbox Instance。</li><li>PAUSE：暂停并保留 Sandbox Instance 状态。</li></ul>
         /// </summary>
-        [JsonProperty("IdleAction")]
+        [Newtonsoft.Json.JsonProperty("IdleAction")]
         public string IdleAction{ get; set; }
 
 

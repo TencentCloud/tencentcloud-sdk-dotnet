@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetImageRegistryAssetStatusResponse : AbstractModel
+    public class DescribeAssetImageRegistryAssetStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 更新进度状态,doing更新中，success更新成功，failed失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 错误信息
         /// </summary>
-        [JsonProperty("Err")]
+        [Newtonsoft.Json.JsonProperty("Err")]
         public string Err{ get; set; }
 
         /// <summary>
         /// 最后一次同步成功时间
         /// </summary>
-        [JsonProperty("LatestSyncSuccessTime")]
+        [Newtonsoft.Json.JsonProperty("LatestSyncSuccessTime")]
         public string LatestSyncSuccessTime{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

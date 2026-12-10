@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDeviceGroupRequest : AbstractModel
+    public class UpdateDeviceGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分组名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 分组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 分组描述
         /// </summary>
-        [JsonProperty("GroupDescribe")]
+        [Newtonsoft.Json.JsonProperty("GroupDescribe")]
         public string GroupDescribe{ get; set; }
 
         /// <summary>
         /// 新父分组ID，用于修改分组路径
         /// </summary>
-        [JsonProperty("NewParentId")]
+        [Newtonsoft.Json.JsonProperty("NewParentId")]
         public string NewParentId{ get; set; }
 
 

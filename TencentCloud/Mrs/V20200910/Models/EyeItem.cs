@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EyeItem : AbstractModel
+    public class EyeItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>左眼</p>
         /// </summary>
-        [JsonProperty("Left")]
+        [Newtonsoft.Json.JsonProperty("Left")]
         public EyeChildItem Left{ get; set; }
 
         /// <summary>
         /// <p>右眼</p>
         /// </summary>
-        [JsonProperty("Right")]
+        [Newtonsoft.Json.JsonProperty("Right")]
         public EyeChildItem Right{ get; set; }
 
         /// <summary>
         /// <p>瞳距</p>
         /// </summary>
-        [JsonProperty("Pd")]
+        [Newtonsoft.Json.JsonProperty("Pd")]
         public BaseItem2 Pd{ get; set; }
 
         /// <summary>
         /// <p>右眼平均后结果</p>
         /// </summary>
-        [JsonProperty("RightFinal")]
+        [Newtonsoft.Json.JsonProperty("RightFinal")]
         public EyeFinalItem RightFinal{ get; set; }
 
         /// <summary>
         /// <p>左眼平均后结果</p>
         /// </summary>
-        [JsonProperty("LeftFinal")]
+        [Newtonsoft.Json.JsonProperty("LeftFinal")]
         public EyeFinalItem LeftFinal{ get; set; }
 
 

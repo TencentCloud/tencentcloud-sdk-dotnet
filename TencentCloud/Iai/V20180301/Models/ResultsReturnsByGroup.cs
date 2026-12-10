@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Iai.V20180301.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResultsReturnsByGroup : AbstractModel
+    public class ResultsReturnsByGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检测出的人脸框位置。
         /// </summary>
-        [JsonProperty("FaceRect")]
+        [Newtonsoft.Json.JsonProperty("FaceRect")]
         public FaceRect FaceRect{ get; set; }
 
         /// <summary>
         /// 识别结果。
         /// </summary>
-        [JsonProperty("GroupCandidates")]
+        [Newtonsoft.Json.JsonProperty("GroupCandidates")]
         public GroupCandidate[] GroupCandidates{ get; set; }
 
         /// <summary>
         /// 检测出的人脸图片状态返回码。0 表示正常。 
         /// -1601代表不符合图片质量控制要求，此时Candidate内容为空。
         /// </summary>
-        [JsonProperty("RetCode")]
+        [Newtonsoft.Json.JsonProperty("RetCode")]
         public long? RetCode{ get; set; }
 
 

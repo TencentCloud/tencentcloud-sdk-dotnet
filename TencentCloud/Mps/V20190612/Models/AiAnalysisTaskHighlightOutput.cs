@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AiAnalysisTaskHighlightOutput : AbstractModel
+    public class AiAnalysisTaskHighlightOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频智能精彩片段列表。
         /// </summary>
-        [JsonProperty("HighlightSet")]
+        [Newtonsoft.Json.JsonProperty("HighlightSet")]
         public MediaAiAnalysisHighlightItem[] HighlightSet{ get; set; }
 
         /// <summary>
         /// 精彩片段的存储位置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OutputStorage")]
+        [Newtonsoft.Json.JsonProperty("OutputStorage")]
         public TaskOutputStorage OutputStorage{ get; set; }
 
 

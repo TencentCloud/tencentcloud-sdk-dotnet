@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Icr.V20211014.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetIndustryV1HomeMembersRequest : AbstractModel
+    public class GetIndustryV1HomeMembersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Payload")]
+        [Newtonsoft.Json.JsonProperty("Payload")]
         public GetIndustryV1HomeMembersReqPayload Payload{ get; set; }
 
         /// <summary>
         /// 无
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public ReqMetadata Metadata{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DubbingTranslateConfig : AbstractModel
+    public class DubbingTranslateConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>源语言。</p>
         /// </summary>
-        [JsonProperty("VideoSrcLanguage")]
+        [Newtonsoft.Json.JsonProperty("VideoSrcLanguage")]
         public string VideoSrcLanguage{ get; set; }
 
         /// <summary>
         /// <p>翻译目标语言。</p>
         /// </summary>
-        [JsonProperty("TranslateDstLanguage")]
+        [Newtonsoft.Json.JsonProperty("TranslateDstLanguage")]
         public string TranslateDstLanguage{ get; set; }
 
         /// <summary>
         /// <p>智能简化译文。</p><p>枚举值：</p><ul><li>ON： 开启智能简化译文。</li><li>OFF： 关闭智能简化译文。</li></ul><p>默认值：OFF</p>
         /// </summary>
-        [JsonProperty("SimplifyTranslation")]
+        [Newtonsoft.Json.JsonProperty("SimplifyTranslation")]
         public string SimplifyTranslation{ get; set; }
 
 

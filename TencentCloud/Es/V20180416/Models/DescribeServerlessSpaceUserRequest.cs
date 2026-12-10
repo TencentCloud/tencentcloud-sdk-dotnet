@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeServerlessSpaceUserRequest : AbstractModel
+    public class DescribeServerlessSpaceUserRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 空间的ID
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// 游标
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 页条数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 用户名列表过滤
         /// </summary>
-        [JsonProperty("UserNames")]
+        [Newtonsoft.Json.JsonProperty("UserNames")]
         public string[] UserNames{ get; set; }
 
         /// <summary>
         /// 用户类型
         /// </summary>
-        [JsonProperty("UserTypes")]
+        [Newtonsoft.Json.JsonProperty("UserTypes")]
         public long?[] UserTypes{ get; set; }
 
         /// <summary>
         /// 权限类型
         /// </summary>
-        [JsonProperty("PrivilegeTypes")]
+        [Newtonsoft.Json.JsonProperty("PrivilegeTypes")]
         public long?[] PrivilegeTypes{ get; set; }
 
 

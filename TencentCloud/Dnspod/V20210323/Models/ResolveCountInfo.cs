@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResolveCountInfo : AbstractModel
+    public class ResolveCountInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>当前统计周期解析量总计</p>
         /// </summary>
-        [JsonProperty("DnsTotal")]
+        [Newtonsoft.Json.JsonProperty("DnsTotal")]
         [System.Obsolete]
         public ulong? DnsTotal{ get; set; }
 
         /// <summary>
         /// <p>当前查询的域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>当前统计周期开始时间</p>
         /// </summary>
-        [JsonProperty("StartDate")]
+        [Newtonsoft.Json.JsonProperty("StartDate")]
         public string StartDate{ get; set; }
 
         /// <summary>
         /// <p>当前统计周期结束时间</p>
         /// </summary>
-        [JsonProperty("EndDate")]
+        [Newtonsoft.Json.JsonProperty("EndDate")]
         public string EndDate{ get; set; }
 
         /// <summary>
         /// <p>当前统计的子域名</p>
         /// </summary>
-        [JsonProperty("SubDomain")]
+        [Newtonsoft.Json.JsonProperty("SubDomain")]
         public string SubDomain{ get; set; }
 
         /// <summary>
         /// <p>数据统计格式，取值为minute、hour、day，分别表示按十分钟、小时、天统计数据</p>
         /// </summary>
-        [JsonProperty("DnsFormat")]
+        [Newtonsoft.Json.JsonProperty("DnsFormat")]
         [System.Obsolete]
         public string DnsFormat{ get; set; }
 
         /// <summary>
         /// <p>当前统计周期解析量总计</p>
         /// </summary>
-        [JsonProperty("DNSTotal")]
+        [Newtonsoft.Json.JsonProperty("DNSTotal")]
         public ulong? DNSTotal{ get; set; }
 
         /// <summary>
         /// <p>数据统计格式，取值为minute、hour、day，分别表示按十分钟、小时、天统计数据</p>
         /// </summary>
-        [JsonProperty("DNSFormat")]
+        [Newtonsoft.Json.JsonProperty("DNSFormat")]
         public string DNSFormat{ get; set; }
 
 

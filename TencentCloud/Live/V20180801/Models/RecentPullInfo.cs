@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecentPullInfo : AbstractModel
+    public class RecentPullInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当前正在拉的文件地址。
         /// </summary>
-        [JsonProperty("FileUrl")]
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
         /// 当前正在拉的文件偏移，单位：秒。
         /// </summary>
-        [JsonProperty("OffsetTime")]
+        [Newtonsoft.Json.JsonProperty("OffsetTime")]
         public ulong? OffsetTime{ get; set; }
 
         /// <summary>
@@ -41,13 +39,13 @@ namespace TencentCloud.Live.V20180801.Models
         /// 如：2020-07-23T03:20:39Z。
         /// 注意：与北京时间相差八小时。
         /// </summary>
-        [JsonProperty("ReportTime")]
+        [Newtonsoft.Json.JsonProperty("ReportTime")]
         public string ReportTime{ get; set; }
 
         /// <summary>
         /// 已经轮播的次数。
         /// </summary>
-        [JsonProperty("LoopedTimes")]
+        [Newtonsoft.Json.JsonProperty("LoopedTimes")]
         public long? LoopedTimes{ get; set; }
 
 

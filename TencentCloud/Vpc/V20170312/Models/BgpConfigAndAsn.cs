@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BgpConfigAndAsn : AbstractModel
+    public class BgpConfigAndAsn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// BGP通道CIDR
         /// </summary>
-        [JsonProperty("TunnelCidr")]
+        [Newtonsoft.Json.JsonProperty("TunnelCidr")]
         public string TunnelCidr{ get; set; }
 
         /// <summary>
         /// 本端BGP IP
         /// </summary>
-        [JsonProperty("LocalBgpIp")]
+        [Newtonsoft.Json.JsonProperty("LocalBgpIp")]
         public string LocalBgpIp{ get; set; }
 
         /// <summary>
         /// 对端BGP IP
         /// </summary>
-        [JsonProperty("RemoteBgpIp")]
+        [Newtonsoft.Json.JsonProperty("RemoteBgpIp")]
         public string RemoteBgpIp{ get; set; }
 
         /// <summary>
         /// 本端BGP ASN号
         /// </summary>
-        [JsonProperty("LocalBgpAsn")]
+        [Newtonsoft.Json.JsonProperty("LocalBgpAsn")]
         public string LocalBgpAsn{ get; set; }
 
         /// <summary>
         /// 对端BGP ASN号
         /// </summary>
-        [JsonProperty("RemoteBgpAsn")]
+        [Newtonsoft.Json.JsonProperty("RemoteBgpAsn")]
         public string RemoteBgpAsn{ get; set; }
 
 

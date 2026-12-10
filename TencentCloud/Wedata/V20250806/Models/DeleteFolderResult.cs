@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFolderResult : AbstractModel
+    public class DeleteFolderResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除状态,true表示成功，false表示失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

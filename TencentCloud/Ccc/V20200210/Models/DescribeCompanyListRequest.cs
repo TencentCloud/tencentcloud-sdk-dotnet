@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCompanyListRequest : AbstractModel
+    public class DescribeCompanyListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页尺寸，上限 100
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 分页页码，从 0 开始
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 公司名称
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string[] CompanyName{ get; set; }
 
         /// <summary>
         /// 审核状态，1-待审核，2-审核通过，3-驳回
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public long?[] State{ get; set; }
 
         /// <summary>
         /// 申请ID
         /// </summary>
-        [JsonProperty("ApplyID")]
+        [Newtonsoft.Json.JsonProperty("ApplyID")]
         public long?[] ApplyID{ get; set; }
 
 

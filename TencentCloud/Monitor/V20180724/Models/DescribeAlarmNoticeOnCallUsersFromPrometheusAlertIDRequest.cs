@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAlarmNoticeOnCallUsersFromPrometheusAlertIDRequest : AbstractModel
+    public class DescribeAlarmNoticeOnCallUsersFromPrometheusAlertIDRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>prometheus告警分组ID</p><p>参数格式：alert-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("AlertId")]
+        [Newtonsoft.Json.JsonProperty("AlertId")]
         public string AlertId{ get; set; }
 
 

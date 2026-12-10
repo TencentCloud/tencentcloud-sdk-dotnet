@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWMCPSessionConfig : AbstractModel
+    public class AIGWMCPSessionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话存储类型</p><p>枚举值：</p><ul><li>memory： 内存</li><li>redis： redis</li></ul>
         /// </summary>
-        [JsonProperty("SessionStorage")]
+        [Newtonsoft.Json.JsonProperty("SessionStorage")]
         public string SessionStorage{ get; set; }
 
         /// <summary>
         /// <p>Redis配置</p>
         /// </summary>
-        [JsonProperty("RedisConfig")]
+        [Newtonsoft.Json.JsonProperty("RedisConfig")]
         public AIGWRedisConfig RedisConfig{ get; set; }
 
 

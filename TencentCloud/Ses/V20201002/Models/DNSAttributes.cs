@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DNSAttributes : AbstractModel
+    public class DNSAttributes : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 记录类型 CNAME | A | TXT | MX
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("SendDomain")]
+        [Newtonsoft.Json.JsonProperty("SendDomain")]
         public string SendDomain{ get; set; }
 
         /// <summary>
         /// 需要配置的值
         /// </summary>
-        [JsonProperty("ExpectedValue")]
+        [Newtonsoft.Json.JsonProperty("ExpectedValue")]
         public string ExpectedValue{ get; set; }
 
         /// <summary>
         /// 腾讯云目前检测到的值
         /// </summary>
-        [JsonProperty("CurrentValue")]
+        [Newtonsoft.Json.JsonProperty("CurrentValue")]
         public string CurrentValue{ get; set; }
 
         /// <summary>
         /// 检测是否通过，创建时默认为false
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
 

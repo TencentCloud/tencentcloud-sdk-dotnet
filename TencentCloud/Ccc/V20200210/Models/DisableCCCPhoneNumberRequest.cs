@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisableCCCPhoneNumberRequest : AbstractModel
+    public class DisableCCCPhoneNumberRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 号码列表，0086开头
         /// </summary>
-        [JsonProperty("PhoneNumbers")]
+        [Newtonsoft.Json.JsonProperty("PhoneNumbers")]
         public string[] PhoneNumbers{ get; set; }
 
         /// <summary>
         /// 停用开关，0启用 1停用
         /// </summary>
-        [JsonProperty("Disabled")]
+        [Newtonsoft.Json.JsonProperty("Disabled")]
         public long? Disabled{ get; set; }
 
         /// <summary>
         /// TCCC 实例应用 ID
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
 

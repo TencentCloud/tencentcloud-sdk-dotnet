@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WhichModel : AbstractModel
+    public class WhichModel : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定选的这个模型是哪个任务评测的
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 指定选的这个模型是这个任务评测的第几个模型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelIndex")]
+        [Newtonsoft.Json.JsonProperty("ModelIndex")]
         public ulong? ModelIndex{ get; set; }
 
 

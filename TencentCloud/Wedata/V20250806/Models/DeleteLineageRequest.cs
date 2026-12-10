@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteLineageRequest : AbstractModel
+    public class DeleteLineageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要删除的血缘关系列表
         /// </summary>
-        [JsonProperty("Relations")]
+        [Newtonsoft.Json.JsonProperty("Relations")]
         public LineagePair[] Relations{ get; set; }
 
 

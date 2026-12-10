@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectorResource : AbstractModel
+    public class ConnectorResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源类型</p><p>枚举值：</p><ul><li>1： 空间（乐享知识库）</li><li>2： 文件夹</li><li>3： 文档或文件</li><li>4： 团队</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// <p>连接器侧资源 ID</p>
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// <p>资源名称快照</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>祖先链快照，自顶向下且不含自身，最多 100 项；顶层资源为空。</p>
         /// </summary>
-        [JsonProperty("AncestorList")]
+        [Newtonsoft.Json.JsonProperty("AncestorList")]
         public ConnectorResourceRef[] AncestorList{ get; set; }
 
 

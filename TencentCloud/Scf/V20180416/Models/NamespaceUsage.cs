@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NamespaceUsage : AbstractModel
+    public class NamespaceUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 函数数组
         /// </summary>
-        [JsonProperty("Functions")]
+        [Newtonsoft.Json.JsonProperty("Functions")]
         public string[] Functions{ get; set; }
 
         /// <summary>
         /// 命名空间名称
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 命名空间函数个数
         /// </summary>
-        [JsonProperty("FunctionsCount")]
+        [Newtonsoft.Json.JsonProperty("FunctionsCount")]
         public long? FunctionsCount{ get; set; }
 
         /// <summary>
         /// 命名空间配额总量
         /// </summary>
-        [JsonProperty("TotalConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalConcurrencyMem")]
         public long? TotalConcurrencyMem{ get; set; }
 
         /// <summary>
         /// 命名空间并发使用量
         /// </summary>
-        [JsonProperty("TotalAllocatedConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalAllocatedConcurrencyMem")]
         public long? TotalAllocatedConcurrencyMem{ get; set; }
 
         /// <summary>
         /// 命名空间预置使用量
         /// </summary>
-        [JsonProperty("TotalAllocatedProvisionedMem")]
+        [Newtonsoft.Json.JsonProperty("TotalAllocatedProvisionedMem")]
         public long? TotalAllocatedProvisionedMem{ get; set; }
 
 

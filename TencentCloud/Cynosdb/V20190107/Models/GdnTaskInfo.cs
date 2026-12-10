@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GdnTaskInfo : AbstractModel
+    public class GdnTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全球数据库唯一标识
         /// </summary>
-        [JsonProperty("GdnId")]
+        [Newtonsoft.Json.JsonProperty("GdnId")]
         public string GdnId{ get; set; }
 
         /// <summary>
         /// 全球数据库唯一别名
         /// </summary>
-        [JsonProperty("GdnName")]
+        [Newtonsoft.Json.JsonProperty("GdnName")]
         public string GdnName{ get; set; }
 
         /// <summary>
         /// 主集群ID
         /// </summary>
-        [JsonProperty("PrimaryClusterId")]
+        [Newtonsoft.Json.JsonProperty("PrimaryClusterId")]
         public string PrimaryClusterId{ get; set; }
 
         /// <summary>
         /// 主集群所在地域
         /// </summary>
-        [JsonProperty("PrimaryClusterRegion")]
+        [Newtonsoft.Json.JsonProperty("PrimaryClusterRegion")]
         public string PrimaryClusterRegion{ get; set; }
 
         /// <summary>
         /// 从集群所在地域
         /// </summary>
-        [JsonProperty("StandbyClusterRegion")]
+        [Newtonsoft.Json.JsonProperty("StandbyClusterRegion")]
         public string StandbyClusterRegion{ get; set; }
 
         /// <summary>
         /// 从集群ID
         /// </summary>
-        [JsonProperty("StandbyClusterId")]
+        [Newtonsoft.Json.JsonProperty("StandbyClusterId")]
         public string StandbyClusterId{ get; set; }
 
         /// <summary>
         /// 从集群名称
         /// </summary>
-        [JsonProperty("StandbyClusterName")]
+        [Newtonsoft.Json.JsonProperty("StandbyClusterName")]
         public string StandbyClusterName{ get; set; }
 
         /// <summary>
         /// 是否已强切
         /// </summary>
-        [JsonProperty("ForceSwitchGdn")]
+        [Newtonsoft.Json.JsonProperty("ForceSwitchGdn")]
         public string ForceSwitchGdn{ get; set; }
 
         /// <summary>
         /// 返回码
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 提示信息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 是否支持强切
         /// </summary>
-        [JsonProperty("IsSupportForce")]
+        [Newtonsoft.Json.JsonProperty("IsSupportForce")]
         public string IsSupportForce{ get; set; }
 
 

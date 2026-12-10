@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MultiPathGatewayNextOriginACL : AbstractModel
+    public class MultiPathGatewayNextOriginACL : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 版本号。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public long? Version{ get; set; }
 
         /// <summary>
         /// 回源 IP 网段详情。
         /// </summary>
-        [JsonProperty("EntireAddresses")]
+        [Newtonsoft.Json.JsonProperty("EntireAddresses")]
         public Addresses EntireAddresses{ get; set; }
 
         /// <summary>
         /// 最新回源 IP 网段相较于 MultiPathGatewayCurrentOrginACL 中回源 IP 网段新增的部分。
         /// </summary>
-        [JsonProperty("AddedAddresses")]
+        [Newtonsoft.Json.JsonProperty("AddedAddresses")]
         public Addresses AddedAddresses{ get; set; }
 
         /// <summary>
         /// 最新回源 IP 网段相较于 MultiPathGatewayCurrentOrginACL 中回源 IP 网段删减的部分。
         /// </summary>
-        [JsonProperty("RemovedAddresses")]
+        [Newtonsoft.Json.JsonProperty("RemovedAddresses")]
         public Addresses RemovedAddresses{ get; set; }
 
         /// <summary>
         /// 最新回源 IP 网段相较于 MultiPathGatewayCurrentOrginACL 中回源 IP 网段无变化的部分。
         /// </summary>
-        [JsonProperty("NoChangeAddresses")]
+        [Newtonsoft.Json.JsonProperty("NoChangeAddresses")]
         public Addresses NoChangeAddresses{ get; set; }
 
 

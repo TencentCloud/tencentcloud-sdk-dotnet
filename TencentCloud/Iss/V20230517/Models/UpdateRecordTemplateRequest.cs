@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRecordTemplateRequest : AbstractModel
+    public class UpdateRecordTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板ID
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 修改内容
         /// </summary>
-        [JsonProperty("Mod")]
+        [Newtonsoft.Json.JsonProperty("Mod")]
         public UpdateRecordTemplateData Mod{ get; set; }
 
 

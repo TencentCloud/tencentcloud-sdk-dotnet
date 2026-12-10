@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAddressPoolRequest : AbstractModel
+    public class ModifyAddressPoolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>地址池id</p>
         /// </summary>
-        [JsonProperty("PoolId")]
+        [Newtonsoft.Json.JsonProperty("PoolId")]
         public ulong? PoolId{ get; set; }
 
         /// <summary>
         /// <p>地址池名称，不允许重复</p>
         /// </summary>
-        [JsonProperty("PoolName")]
+        [Newtonsoft.Json.JsonProperty("PoolName")]
         public string PoolName{ get; set; }
 
         /// <summary>
         /// <p>流量策略: WEIGHT负载均衡，ALL解析全部</p>
         /// </summary>
-        [JsonProperty("TrafficStrategy")]
+        [Newtonsoft.Json.JsonProperty("TrafficStrategy")]
         public string TrafficStrategy{ get; set; }
 
         /// <summary>
         /// <p>监控器id，当监控器已关联策略时，此字段必传</p>
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public ulong? MonitorId{ get; set; }
 
         /// <summary>
         /// <p>地址列表，全量更新逻辑，对于存量不需要修改的地址信息也需要带上(其中参数里的AddressId需传入正确的值)，否则会被删除。</p>
         /// </summary>
-        [JsonProperty("AddressSet")]
+        [Newtonsoft.Json.JsonProperty("AddressSet")]
         public Address[] AddressSet{ get; set; }
 
         /// <summary>
         /// <p>是否保留资源</p><p>枚举值：</p><ul><li>false： 全量操作，会有删除逻辑</li><li>true： 不会删除原有资源</li></ul>
         /// </summary>
-        [JsonProperty("KeepResource")]
+        [Newtonsoft.Json.JsonProperty("KeepResource")]
         public bool? KeepResource{ get; set; }
 
 

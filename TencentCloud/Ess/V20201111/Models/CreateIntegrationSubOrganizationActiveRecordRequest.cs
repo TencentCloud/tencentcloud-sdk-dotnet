@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateIntegrationSubOrganizationActiveRecordRequest : AbstractModel
+    public class CreateIntegrationSubOrganizationActiveRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行本接口操作的员工信息。使用此接口时，必须填写userId。 支持填入集团子公司经办人 userId 代发合同。  注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
         /// 待激活成员企业ID集合
         /// </summary>
-        [JsonProperty("SubOrganizationIds")]
+        [Newtonsoft.Json.JsonProperty("SubOrganizationIds")]
         public string[] SubOrganizationIds{ get; set; }
 
 

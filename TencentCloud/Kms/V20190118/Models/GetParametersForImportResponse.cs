@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetParametersForImportResponse : AbstractModel
+    public class GetParametersForImportResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// CMK的唯一标识，用于指定目标导入密钥材料的CMK。
+        /// <p>CMK的唯一标识，用于指定目标导入密钥材料的CMK。</p>
         /// </summary>
-        [JsonProperty("KeyId")]
+        [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// 导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。
+        /// <p>导入密钥材料需要的token，用于作为 ImportKeyMaterial 的参数。</p>
         /// </summary>
-        [JsonProperty("ImportToken")]
+        [Newtonsoft.Json.JsonProperty("ImportToken")]
         public string ImportToken{ get; set; }
 
         /// <summary>
-        /// 用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。
+        /// <p>用于加密密钥材料的RSA公钥，base64编码。使用PublicKey base64解码后的公钥将导入密钥进行加密后作为 ImportKeyMaterial 的参数。</p>
         /// </summary>
-        [JsonProperty("PublicKey")]
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
         /// <summary>
-        /// 该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。
+        /// <p>该导出token和公钥的有效期，超过该时间后无法导入，需要重新调用GetParametersForImport获取。</p>
         /// </summary>
-        [JsonProperty("ParametersValidTo")]
+        [Newtonsoft.Json.JsonProperty("ParametersValidTo")]
         public ulong? ParametersValidTo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

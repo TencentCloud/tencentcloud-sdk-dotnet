@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KafkaRechargeInfo : AbstractModel
+    public class KafkaRechargeInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Kafka数据订阅配置的ID。</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>日志主题ID</p>
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// <p>Kafka导入任务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>导入Kafka类型，0: 腾讯云CKafka，1: 用户自建Kafka</p>
         /// </summary>
-        [JsonProperty("KafkaType")]
+        [Newtonsoft.Json.JsonProperty("KafkaType")]
         public ulong? KafkaType{ get; set; }
 
         /// <summary>
         /// <p>腾讯云CKafka实例ID，KafkaType为0时必填</p>
         /// </summary>
-        [JsonProperty("KafkaInstance")]
+        [Newtonsoft.Json.JsonProperty("KafkaInstance")]
         public string KafkaInstance{ get; set; }
 
         /// <summary>
         /// <p>服务地址</p>
         /// </summary>
-        [JsonProperty("ServerAddr")]
+        [Newtonsoft.Json.JsonProperty("ServerAddr")]
         public string ServerAddr{ get; set; }
 
         /// <summary>
         /// <p>ServerAddr是否为加密连接</p>
         /// </summary>
-        [JsonProperty("IsEncryptionAddr")]
+        [Newtonsoft.Json.JsonProperty("IsEncryptionAddr")]
         public bool? IsEncryptionAddr{ get; set; }
 
         /// <summary>
         /// <p>加密访问协议，IsEncryptionAddr参数为true时必填</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public KafkaProtocolInfo Protocol{ get; set; }
 
         /// <summary>
         /// <p>用户需要导入的Kafka相关topic列表，多个topic之间使用半角逗号隔开</p>
         /// </summary>
-        [JsonProperty("UserKafkaTopics")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaTopics")]
         public string UserKafkaTopics{ get; set; }
 
         /// <summary>
         /// <p>用户Kafka消费组名称</p>
         /// </summary>
-        [JsonProperty("ConsumerGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupName")]
         public string ConsumerGroupName{ get; set; }
 
         /// <summary>
         /// <p>状态 ，1：运行中；2：暂停。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>导入数据位置，-2:最早（默认），-1：最晚</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>创建时间。格式<code>YYYY-MM-DD HH:MM:SS</code></p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间。格式<code>YYYY-MM-DD HH:MM:SS</code></p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>日志导入规则</p>
         /// </summary>
-        [JsonProperty("LogRechargeRule")]
+        [Newtonsoft.Json.JsonProperty("LogRechargeRule")]
         public LogRechargeRuleInfo LogRechargeRule{ get; set; }
 
         /// <summary>
         /// <p>私有网络信息</p>
         /// </summary>
-        [JsonProperty("NetworkInfo")]
+        [Newtonsoft.Json.JsonProperty("NetworkInfo")]
         public NetworkInfo NetworkInfo{ get; set; }
 
         /// <summary>
         /// <p>用户kafka拓展信息</p>
         /// </summary>
-        [JsonProperty("UserKafkaMeta")]
+        [Newtonsoft.Json.JsonProperty("UserKafkaMeta")]
         public UserKafkaMeta UserKafkaMeta{ get; set; }
 
 

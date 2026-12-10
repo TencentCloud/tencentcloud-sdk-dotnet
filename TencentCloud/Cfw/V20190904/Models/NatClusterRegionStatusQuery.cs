@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatClusterRegionStatusQuery : AbstractModel
+    public class NatClusterRegionStatusQuery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>云联网ID</p>
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// <p>NAT网关ID</p>
         /// </summary>
-        [JsonProperty("NatInsId")]
+        [Newtonsoft.Json.JsonProperty("NatInsId")]
         public string NatInsId{ get; set; }
 
         /// <summary>
         /// <p>资产类型，取值：nat_ccn-CCN+NAT场景，nat-独立NAT场景</p>
         /// </summary>
-        [JsonProperty("AssetType")]
+        [Newtonsoft.Json.JsonProperty("AssetType")]
         public string AssetType{ get; set; }
 
         /// <summary>
         /// <p>引流路由方法，0-多路由表模式，1-策略路由模式</p>
         /// </summary>
-        [JsonProperty("RoutingMode")]
+        [Newtonsoft.Json.JsonProperty("RoutingMode")]
         public long? RoutingMode{ get; set; }
 
 

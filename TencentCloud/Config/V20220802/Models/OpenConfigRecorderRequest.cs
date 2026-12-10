@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Config.V20220802.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenConfigRecorderRequest : AbstractModel
+    public class OpenConfigRecorderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>1:从控制中心调用</p>
         /// </summary>
-        [JsonProperty("FromMode")]
+        [Newtonsoft.Json.JsonProperty("FromMode")]
         public ulong? FromMode{ get; set; }
 
 

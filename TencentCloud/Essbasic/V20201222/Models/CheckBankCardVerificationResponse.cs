@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckBankCardVerificationResponse : AbstractModel
+    public class CheckBankCardVerificationResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -48,19 +46,19 @@ namespace TencentCloud.Essbasic.V20201222.Models
         ///   104: 身份证号码有误
         ///   105: 手机号码不合法
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 结果描述; 未通过时必选
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

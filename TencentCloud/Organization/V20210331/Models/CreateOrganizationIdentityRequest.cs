@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateOrganizationIdentityRequest : AbstractModel
+    public class CreateOrganizationIdentityRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 身份名称
         /// </summary>
-        [JsonProperty("IdentityAliasName")]
+        [Newtonsoft.Json.JsonProperty("IdentityAliasName")]
         public string IdentityAliasName{ get; set; }
 
         /// <summary>
         /// 身份策略
         /// </summary>
-        [JsonProperty("IdentityPolicy")]
+        [Newtonsoft.Json.JsonProperty("IdentityPolicy")]
         public IdentityPolicy[] IdentityPolicy{ get; set; }
 
         /// <summary>
         /// 身份描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

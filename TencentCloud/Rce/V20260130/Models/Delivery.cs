@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Delivery : AbstractModel
+    public class Delivery : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>物流方式</p><ul><li>physical：物理投送</li><li>electonic：电子投送</li></ul>
         /// </summary>
-        [JsonProperty("DeliveryMethod")]
+        [Newtonsoft.Json.JsonProperty("DeliveryMethod")]
         public string DeliveryMethod{ get; set; }
 
         /// <summary>
         /// <p>物流费用</p>
         /// </summary>
-        [JsonProperty("DeliveryAmount")]
+        [Newtonsoft.Json.JsonProperty("DeliveryAmount")]
         public Amount DeliveryAmount{ get; set; }
 
         /// <summary>
         /// <p>收货地址</p>
         /// </summary>
-        [JsonProperty("DeliveryAddress")]
+        [Newtonsoft.Json.JsonProperty("DeliveryAddress")]
         public Address DeliveryAddress{ get; set; }
 
         /// <summary>
         /// <p>收货人电话</p><p>参数格式：符合E.164标准的带“+”、地区编码和号码的格式</p>
         /// </summary>
-        [JsonProperty("ConsigneePhone")]
+        [Newtonsoft.Json.JsonProperty("ConsigneePhone")]
         public string ConsigneePhone{ get; set; }
 
         /// <summary>
         /// <p>收货人邮箱</p>
         /// </summary>
-        [JsonProperty("ConsigneeEmail")]
+        [Newtonsoft.Json.JsonProperty("ConsigneeEmail")]
         public string ConsigneeEmail{ get; set; }
 
         /// <summary>
         /// <p>收货人姓名</p>
         /// </summary>
-        [JsonProperty("ConsigneeName")]
+        [Newtonsoft.Json.JsonProperty("ConsigneeName")]
         public string ConsigneeName{ get; set; }
 
         /// <summary>
         /// <p>是否加急</p>
         /// </summary>
-        [JsonProperty("Expedited")]
+        [Newtonsoft.Json.JsonProperty("Expedited")]
         public bool? Expedited{ get; set; }
 
         /// <summary>
         /// <p>物流厂商，一般是物流的公司</p>
         /// </summary>
-        [JsonProperty("DeliveryCarrier")]
+        [Newtonsoft.Json.JsonProperty("DeliveryCarrier")]
         public string DeliveryCarrier{ get; set; }
 
         /// <summary>
         /// <p>物流追踪单号</p>
         /// </summary>
-        [JsonProperty("DeliveryTracking")]
+        [Newtonsoft.Json.JsonProperty("DeliveryTracking")]
         public string DeliveryTracking{ get; set; }
 
 

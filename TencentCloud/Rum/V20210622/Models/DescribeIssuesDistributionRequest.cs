@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIssuesDistributionRequest : AbstractModel
+    public class DescribeIssuesDistributionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>产品Id</p>
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// <p>接口调试专用，当 token 为空时，以这里的 value 作为筛选表单信息</p>
         /// </summary>
-        [JsonProperty("FormListString")]
+        [Newtonsoft.Json.JsonProperty("FormListString")]
         public string FormListString{ get; set; }
 
         /// <summary>
         /// <p>分布维度是自定义维度时，填‘user_custom’</p>
         /// </summary>
-        [JsonProperty("DimType")]
+        [Newtonsoft.Json.JsonProperty("DimType")]
         public string DimType{ get; set; }
 
         /// <summary>
         /// <p>维度，e.g. os_version, app_version, model等</p>
         /// </summary>
-        [JsonProperty("Dimension")]
+        [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
         /// <p>数字类型字段的区间范围</p>
         /// </summary>
-        [JsonProperty("Intervals")]
+        [Newtonsoft.Json.JsonProperty("Intervals")]
         public long?[] Intervals{ get; set; }
 
         /// <summary>
         /// <p>提供给前端使用，当填写本字段时，会覆盖 form_list 的值</p>
         /// </summary>
-        [JsonProperty("ParamToken")]
+        [Newtonsoft.Json.JsonProperty("ParamToken")]
         public string ParamToken{ get; set; }
 
         /// <summary>
         /// <p>问题Id</p>
         /// </summary>
-        [JsonProperty("IssueId")]
+        [Newtonsoft.Json.JsonProperty("IssueId")]
         public string IssueId{ get; set; }
 
         /// <summary>
         /// <p>问题类型</p>
         /// </summary>
-        [JsonProperty("IssueType")]
+        [Newtonsoft.Json.JsonProperty("IssueType")]
         public long? IssueType{ get; set; }
 
         /// <summary>
         /// <p>限制返回的个数，默认返回所有值</p>
         /// </summary>
-        [JsonProperty("ParamLimit")]
+        [Newtonsoft.Json.JsonProperty("ParamLimit")]
         public long? ParamLimit{ get; set; }
 
         /// <summary>
         /// <p>键</p>
         /// </summary>
-        [JsonProperty("MapKey")]
+        [Newtonsoft.Json.JsonProperty("MapKey")]
         public string MapKey{ get; set; }
 
         /// <summary>
         /// <p>名称</p>
         /// </summary>
-        [JsonProperty("MapName")]
+        [Newtonsoft.Json.JsonProperty("MapName")]
         public string MapName{ get; set; }
 
         /// <summary>
         /// <p>指标类型</p>
         /// </summary>
-        [JsonProperty("MetricType")]
+        [Newtonsoft.Json.JsonProperty("MetricType")]
         public long? MetricType{ get; set; }
 
         /// <summary>
         /// <p>每页数目</p>
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// <p>页码</p>
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// <p>用户自定义维度key</p>
         /// </summary>
-        [JsonProperty("UserCustomKey")]
+        [Newtonsoft.Json.JsonProperty("UserCustomKey")]
         public string UserCustomKey{ get; set; }
 
         /// <summary>
         /// <p>拓展字段</p>
         /// </summary>
-        [JsonProperty("ExtraData")]
+        [Newtonsoft.Json.JsonProperty("ExtraData")]
         public string ExtraData{ get; set; }
 
         /// <summary>
         /// <p>请求头</p>
         /// </summary>
-        [JsonProperty("RequestHeader")]
+        [Newtonsoft.Json.JsonProperty("RequestHeader")]
         public string RequestHeader{ get; set; }
 
 

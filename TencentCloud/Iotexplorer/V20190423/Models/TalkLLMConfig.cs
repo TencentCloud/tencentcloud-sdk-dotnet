@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TalkLLMConfig : AbstractModel
+    public class TalkLLMConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>LLM类型：default-平台默认；openai-OpenAI兼容模型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>系统提示词</p>
         /// </summary>
-        [JsonProperty("SystemPrompt")]
+        [Newtonsoft.Json.JsonProperty("SystemPrompt")]
         public string SystemPrompt{ get; set; }
 
         /// <summary>
         /// <p>采样温度，建议范围0-2</p>
         /// </summary>
-        [JsonProperty("Temperature")]
+        [Newtonsoft.Json.JsonProperty("Temperature")]
         public float? Temperature{ get; set; }
 
         /// <summary>
         /// <p>上下文历史轮数，建议范围0-50</p>
         /// </summary>
-        [JsonProperty("History")]
+        [Newtonsoft.Json.JsonProperty("History")]
         public long? History{ get; set; }
 
         /// <summary>
         /// <p>超时时间，秒</p>
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// <p>OpenAI兼容模型的Base URL，Type=openai时必填</p>
         /// </summary>
-        [JsonProperty("BaseUrl")]
+        [Newtonsoft.Json.JsonProperty("BaseUrl")]
         public string BaseUrl{ get; set; }
 
         /// <summary>
         /// <p>模型名称，Type=openai时必填</p>
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public string Model{ get; set; }
 
         /// <summary>
         /// <p>模型API Key，Type=openai时必填</p>
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
         /// <p>额外模型请求体参数，JSON对象字符串，只允许JSON object，不允许普通字符串</p>
         /// </summary>
-        [JsonProperty("ExtraBody")]
+        [Newtonsoft.Json.JsonProperty("ExtraBody")]
         public string ExtraBody{ get; set; }
 
         /// <summary>
         /// <p>ADP 平台配置</p>
         /// </summary>
-        [JsonProperty("ADP")]
+        [Newtonsoft.Json.JsonProperty("ADP")]
         public ADPConfig ADP{ get; set; }
 
 

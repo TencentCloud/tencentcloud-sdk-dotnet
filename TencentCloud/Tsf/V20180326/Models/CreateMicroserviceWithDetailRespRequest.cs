@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMicroserviceWithDetailRespRequest : AbstractModel
+    public class CreateMicroserviceWithDetailRespRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>命名空间ID。该参数可以通过调用 <a href="https://cloud.tencent.com/document/api/649/36096">DescribeSimpleNamespaces</a> 的返回值中的 NamespaceId 字段来获取或通过登录<a href="https://console.cloud.tencent.com/tsf/resource?tab=namespace">控制台</a>查看；也可以调用<a href="https://cloud.tencent.com/document/product/649/36098">CreateNamespace</a>创建新的命名空间。</p>
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// <p>微服务名称，最多支持128个字符。</p>
         /// </summary>
-        [JsonProperty("MicroserviceName")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceName")]
         public string MicroserviceName{ get; set; }
 
         /// <summary>
         /// <p>微服务描述信息，最多支持200个字符。</p>
         /// </summary>
-        [JsonProperty("MicroserviceDesc")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceDesc")]
         public string MicroserviceDesc{ get; set; }
 
         /// <summary>
         /// <p>服务类型，默认SDK</p><p>枚举值：</p><ul><li>SDK： sdk服务</li><li>MESH_EXTERNAL： mesh外部服务</li></ul>
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// <p>域名+端口，或者是纯域名方式，其他的不允许配置，不支持 IP</p>
         /// </summary>
-        [JsonProperty("ServiceUrl")]
+        [Newtonsoft.Json.JsonProperty("ServiceUrl")]
         public string ServiceUrl{ get; set; }
 
         /// <summary>
         /// <p>协议类型</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>服务发现方式</p><p>枚举值：</p><ul><li>DNS： DNS方式</li></ul>
         /// </summary>
-        [JsonProperty("ServiceDiscovery")]
+        [Newtonsoft.Json.JsonProperty("ServiceDiscovery")]
         public string ServiceDiscovery{ get; set; }
 
 

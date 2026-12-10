@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyGroupDetail : AbstractModel
+    public class ProxyGroupDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 项目ID
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public long? ProjectId{ get; set; }
 
         /// <summary>
         /// 通道组中通道数量
         /// </summary>
-        [JsonProperty("ProxyNum")]
+        [Newtonsoft.Json.JsonProperty("ProxyNum")]
         public long? ProxyNum{ get; set; }
 
         /// <summary>
@@ -50,92 +48,92 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 11表示迁移中；
         /// 12表示部分部署中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 归属Uin
         /// </summary>
-        [JsonProperty("OwnerUin")]
+        [Newtonsoft.Json.JsonProperty("OwnerUin")]
         public string OwnerUin{ get; set; }
 
         /// <summary>
         /// 创建Uin
         /// </summary>
-        [JsonProperty("CreateUin")]
+        [Newtonsoft.Json.JsonProperty("CreateUin")]
         public string CreateUin{ get; set; }
 
         /// <summary>
         /// 通道名称
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// 通道组域名解析默认IP
         /// </summary>
-        [JsonProperty("DnsDefaultIp")]
+        [Newtonsoft.Json.JsonProperty("DnsDefaultIp")]
         public string DnsDefaultIp{ get; set; }
 
         /// <summary>
         /// 通道组域名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 目标地域
         /// </summary>
-        [JsonProperty("RealServerRegionInfo")]
+        [Newtonsoft.Json.JsonProperty("RealServerRegionInfo")]
         public RegionDetail RealServerRegionInfo{ get; set; }
 
         /// <summary>
         /// 是否老通道组，2018-08-03之前创建的通道组为老通道组
         /// </summary>
-        [JsonProperty("IsOldGroup")]
+        [Newtonsoft.Json.JsonProperty("IsOldGroup")]
         public bool? IsOldGroup{ get; set; }
 
         /// <summary>
         /// 通道组ID
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 标签列表
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public TagPair[] TagSet{ get; set; }
 
         /// <summary>
         /// 安全策略ID，当设置了安全策略时，存在该字段。
         /// </summary>
-        [JsonProperty("PolicyId")]
+        [Newtonsoft.Json.JsonProperty("PolicyId")]
         public string PolicyId{ get; set; }
 
         /// <summary>
         /// 通道组版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 通道获取客户端IP的方式，0表示TOA，1表示Proxy Protocol
         /// </summary>
-        [JsonProperty("ClientIPMethod")]
+        [Newtonsoft.Json.JsonProperty("ClientIPMethod")]
         public long?[] ClientIPMethod{ get; set; }
 
         /// <summary>
         /// IP版本，可取值：IPv4、IPv6，默认值IPv4
         /// </summary>
-        [JsonProperty("IPAddressVersion")]
+        [Newtonsoft.Json.JsonProperty("IPAddressVersion")]
         public string IPAddressVersion{ get; set; }
 
         /// <summary>
         /// 通道组套餐类型：Thunder表示标准通道组，Accelerator表示银牌加速通道组，CrossBorder表示跨境通道组。
         /// </summary>
-        [JsonProperty("PackageType")]
+        [Newtonsoft.Json.JsonProperty("PackageType")]
         public string PackageType{ get; set; }
 
         /// <summary>
@@ -143,7 +141,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0表示关闭；
         /// 1表示启用。
         /// </summary>
-        [JsonProperty("Http3Supported")]
+        [Newtonsoft.Json.JsonProperty("Http3Supported")]
         public long? Http3Supported{ get; set; }
 
         /// <summary>
@@ -160,7 +158,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 第7个bit，支持接入段Qos加速。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FeatureBitmap")]
+        [Newtonsoft.Json.JsonProperty("FeatureBitmap")]
         public long? FeatureBitmap{ get; set; }
 
         /// <summary>
@@ -168,7 +166,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0表示不支持；
         /// 1表示支持。
         /// </summary>
-        [JsonProperty("IsSupportTLSChoice")]
+        [Newtonsoft.Json.JsonProperty("IsSupportTLSChoice")]
         public ulong? IsSupportTLSChoice{ get; set; }
 
 

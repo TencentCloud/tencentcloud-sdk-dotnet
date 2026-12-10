@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ca.V20230228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateVerifyReportRequest : AbstractModel
+    public class CreateVerifyReportRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 申请者类型 1:个人，2:企业
         /// </summary>
-        [JsonProperty("ApplyCustomerType")]
+        [Newtonsoft.Json.JsonProperty("ApplyCustomerType")]
         public string ApplyCustomerType{ get; set; }
 
         /// <summary>
         /// 申请企业 or 自然人名称
         /// </summary>
-        [JsonProperty("ApplyCustomerName")]
+        [Newtonsoft.Json.JsonProperty("ApplyCustomerName")]
         public string ApplyCustomerName{ get; set; }
 
         /// <summary>
         /// 验签申请经办人姓名
         /// </summary>
-        [JsonProperty("ApplyName")]
+        [Newtonsoft.Json.JsonProperty("ApplyName")]
         public string ApplyName{ get; set; }
 
         /// <summary>
         /// 验签申请经办人电话
         /// </summary>
-        [JsonProperty("ApplyMobile")]
+        [Newtonsoft.Json.JsonProperty("ApplyMobile")]
         public string ApplyMobile{ get; set; }
 
         /// <summary>
         /// 验签文件id
         /// </summary>
-        [JsonProperty("FileId")]
+        [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
         /// 验签申请经办人邮箱
         /// </summary>
-        [JsonProperty("ApplyEmail")]
+        [Newtonsoft.Json.JsonProperty("ApplyEmail")]
         public string ApplyEmail{ get; set; }
 
         /// <summary>
         /// 证书用户身份及身份鉴别信息
         /// </summary>
-        [JsonProperty("CertificateIdentityUsers")]
+        [Newtonsoft.Json.JsonProperty("CertificateIdentityUsers")]
         public CertificateIdentityUser[] CertificateIdentityUsers{ get; set; }
 
 

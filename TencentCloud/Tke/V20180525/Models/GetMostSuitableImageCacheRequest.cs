@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetMostSuitableImageCacheRequest : AbstractModel
+    public class GetMostSuitableImageCacheRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 容器镜像列表
         /// </summary>
-        [JsonProperty("Images")]
+        [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
         /// 容器镜像制作snapshotter
         /// </summary>
-        [JsonProperty("Snapshotter")]
+        [Newtonsoft.Json.JsonProperty("Snapshotter")]
         public string Snapshotter{ get; set; }
 
 

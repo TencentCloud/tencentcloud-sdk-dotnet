@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetServiceStatusResponse : AbstractModel
+    public class GetServiceStatusResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>KMS服务是否开通， true 表示已开通</p>
         /// </summary>
-        [JsonProperty("ServiceEnabled")]
+        [Newtonsoft.Json.JsonProperty("ServiceEnabled")]
         public bool? ServiceEnabled{ get; set; }
 
         /// <summary>
         /// <p>服务不可用类型： 0-未购买，1-正常， 2-欠费停服， 3-资源释放</p>
         /// </summary>
-        [JsonProperty("InvalidType")]
+        [Newtonsoft.Json.JsonProperty("InvalidType")]
         public long? InvalidType{ get; set; }
 
         /// <summary>
         /// <p>0-普通版，1-旗舰版</p>
         /// </summary>
-        [JsonProperty("UserLevel")]
+        [Newtonsoft.Json.JsonProperty("UserLevel")]
         public ulong? UserLevel{ get; set; }
 
         /// <summary>
         /// <p>旗舰版到期时间（Epoch Unix Timestamp）。</p>
         /// </summary>
-        [JsonProperty("ProExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ProExpireTime")]
         public ulong? ProExpireTime{ get; set; }
 
         /// <summary>
         /// <p>旗舰版是否自动续费：0-不自动续费，1-自动续费</p>
         /// </summary>
-        [JsonProperty("ProRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("ProRenewFlag")]
         public ulong? ProRenewFlag{ get; set; }
 
         /// <summary>
         /// <p>旗舰版购买记录的唯一性标识。如果未开通旗舰版，则返回值为空</p>
         /// </summary>
-        [JsonProperty("ProResourceId")]
+        [Newtonsoft.Json.JsonProperty("ProResourceId")]
         public string ProResourceId{ get; set; }
 
         /// <summary>
         /// <p>是否开通 KMS 托管版</p>
         /// </summary>
-        [JsonProperty("ExclusiveVSMEnabled")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveVSMEnabled")]
         public bool? ExclusiveVSMEnabled{ get; set; }
 
         /// <summary>
         /// <p>是否开通 KMS 独享版</p>
         /// </summary>
-        [JsonProperty("ExclusiveHSMEnabled")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveHSMEnabled")]
         public bool? ExclusiveHSMEnabled{ get; set; }
 
         /// <summary>
         /// <p>KMS 订阅信息。</p>
         /// </summary>
-        [JsonProperty("SubscriptionInfo")]
+        [Newtonsoft.Json.JsonProperty("SubscriptionInfo")]
         public string SubscriptionInfo{ get; set; }
 
         /// <summary>
         /// <p>返回KMS用户密钥使用数量</p>
         /// </summary>
-        [JsonProperty("CmkUserCount")]
+        [Newtonsoft.Json.JsonProperty("CmkUserCount")]
         public ulong? CmkUserCount{ get; set; }
 
         /// <summary>
         /// <p>返回KMS用户密钥规格数量</p>
         /// </summary>
-        [JsonProperty("CmkLimit")]
+        [Newtonsoft.Json.JsonProperty("CmkLimit")]
         public ulong? CmkLimit{ get; set; }
 
         /// <summary>
         /// <p>返回独享集群组</p>
         /// </summary>
-        [JsonProperty("ExclusiveHSMList")]
+        [Newtonsoft.Json.JsonProperty("ExclusiveHSMList")]
         public ExclusiveHSM[] ExclusiveHSMList{ get; set; }
 
         /// <summary>
         /// <p>是否支持数据密钥托管。1:支持，0:不支持。</p>
         /// </summary>
-        [JsonProperty("IsAllowedDataKeyHosted")]
+        [Newtonsoft.Json.JsonProperty("IsAllowedDataKeyHosted")]
         public bool? IsAllowedDataKeyHosted{ get; set; }
 
         /// <summary>
         /// <p>IsAllowedDataKeyHosted为1时有效，数据密钥的购买额度</p>
         /// </summary>
-        [JsonProperty("DataKeyLimit")]
+        [Newtonsoft.Json.JsonProperty("DataKeyLimit")]
         public ulong? DataKeyLimit{ get; set; }
 
         /// <summary>
         /// <p>IsAllowedDataKeyHosted为1时有效，数据密钥免费额度。</p>
         /// </summary>
-        [JsonProperty("FreeDataKeyLimit")]
+        [Newtonsoft.Json.JsonProperty("FreeDataKeyLimit")]
         public ulong? FreeDataKeyLimit{ get; set; }
 
         /// <summary>
         /// <p>IsAllowedDataKeyHosted为1时有效，已使用的数据密钥数量。</p>
         /// </summary>
-        [JsonProperty("DataKeyUsedCount")]
+        [Newtonsoft.Json.JsonProperty("DataKeyUsedCount")]
         public ulong? DataKeyUsedCount{ get; set; }
 
         /// <summary>
         /// <p>同步任务的目标地域信息</p>
         /// </summary>
-        [JsonProperty("SyncTaskList")]
+        [Newtonsoft.Json.JsonProperty("SyncTaskList")]
         public DestinationSyncConfig[] SyncTaskList{ get; set; }
 
         /// <summary>
         /// <p>是否支持同步任务。true:支持，false:不支持。</p>
         /// </summary>
-        [JsonProperty("IsAllowedSync")]
+        [Newtonsoft.Json.JsonProperty("IsAllowedSync")]
         public bool? IsAllowedSync{ get; set; }
 
         /// <summary>
         /// <p>地域下的QPS</p>
         /// </summary>
-        [JsonProperty("QpsLimit")]
+        [Newtonsoft.Json.JsonProperty("QpsLimit")]
         public ulong? QpsLimit{ get; set; }
 
         /// <summary>
         /// <p>总的QPS值</p>
         /// </summary>
-        [JsonProperty("QpsTotalLimit")]
+        [Newtonsoft.Json.JsonProperty("QpsTotalLimit")]
         public ulong? QpsTotalLimit{ get; set; }
 
         /// <summary>
         /// <p>地域下的QPS</p>
         /// </summary>
-        [JsonProperty("RegionsQps")]
+        [Newtonsoft.Json.JsonProperty("RegionsQps")]
         public RegionQps[] RegionsQps{ get; set; }
 
         /// <summary>
         /// <p>资源的地域信息</p>
         /// </summary>
-        [JsonProperty("ResourceZone")]
+        [Newtonsoft.Json.JsonProperty("ResourceZone")]
         public ulong? ResourceZone{ get; set; }
 
         /// <summary>
         /// <p>资源的地域可用区信息</p>
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public ulong? ResourceRegion{ get; set; }
 
         /// <summary>
         /// <p>多账号开通额度</p><p>单位：个数</p>
         /// </summary>
-        [JsonProperty("MultiAccountLimit")]
+        [Newtonsoft.Json.JsonProperty("MultiAccountLimit")]
         public ulong? MultiAccountLimit{ get; set; }
 
         /// <summary>
         /// <p>多账号启用个数</p><p>单位：个数</p>
         /// </summary>
-        [JsonProperty("MultiAccountUsedCount")]
+        [Newtonsoft.Json.JsonProperty("MultiAccountUsedCount")]
         public ulong? MultiAccountUsedCount{ get; set; }
 
         /// <summary>
         /// <p>根密钥的扩展包数量</p><p>单位：个</p>
         /// </summary>
-        [JsonProperty("CmkExtPackCount")]
+        [Newtonsoft.Json.JsonProperty("CmkExtPackCount")]
         public ulong? CmkExtPackCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

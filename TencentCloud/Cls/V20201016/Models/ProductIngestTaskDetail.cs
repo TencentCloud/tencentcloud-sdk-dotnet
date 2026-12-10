@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProductIngestTaskDetail : AbstractModel
+    public class ProductIngestTaskDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接入任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>接入任务信息</p>
         /// </summary>
-        [JsonProperty("ProductIngestTaskItem")]
+        [Newtonsoft.Json.JsonProperty("ProductIngestTaskItem")]
         public ProductIngestTaskItem ProductIngestTaskItem{ get; set; }
 
         /// <summary>
         /// <p>接入实例选择方式</p><p>枚举值：</p><ul><li>0： 全部实例</li><li>1： 按标签筛选</li><li>2： 手动选择</li></ul>
         /// </summary>
-        [JsonProperty("SelectionMode")]
+        [Newtonsoft.Json.JsonProperty("SelectionMode")]
         public ulong? SelectionMode{ get; set; }
 
         /// <summary>
         /// <p>所选实例id列表</p>
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// <p>所选接入实例所处范围标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>eBPF 采集规则</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EBPFCollectRule")]
+        [Newtonsoft.Json.JsonProperty("EBPFCollectRule")]
         public EBPFCollectRule EBPFCollectRule{ get; set; }
 
 

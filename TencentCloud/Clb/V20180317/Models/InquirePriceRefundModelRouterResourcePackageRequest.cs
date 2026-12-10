@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceRefundModelRouterResourcePackageRequest : AbstractModel
+    public class InquirePriceRefundModelRouterResourcePackageRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>待退款的模型路由资源包Id</p><p>非有效状态或者设置了自动续订且自动续订已生效的资源包不允许退款。</p>
         /// </summary>
-        [JsonProperty("ModelRouterResourcePackageIds")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterResourcePackageIds")]
         public string[] ModelRouterResourcePackageIds{ get; set; }
 
 

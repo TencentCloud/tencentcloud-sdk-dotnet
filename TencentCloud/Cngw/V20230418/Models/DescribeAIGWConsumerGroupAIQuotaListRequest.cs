@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAIGWConsumerGroupAIQuotaListRequest : AbstractModel
+    public class DescribeAIGWConsumerGroupAIQuotaListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>网关实例Id</p>
         /// </summary>
-        [JsonProperty("GatewayId")]
+        [Newtonsoft.Json.JsonProperty("GatewayId")]
         public string GatewayId{ get; set; }
 
         /// <summary>
         /// <p>当前消费者组的组织 UUID，与 ResourceType=ConsumerGroup 配额的 ResourceId 相同。</p>
         /// </summary>
-        [JsonProperty("ConsumerGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupId")]
         public string ConsumerGroupId{ get; set; }
 
         /// <summary>
         /// <p>关系范围。CurrentAndAncestors：当前组及沿全部父边可达的祖先；DescendantsAndDirectConsumers：沿全部子边可达的所有后代组，以及本组存在且未软删除的全部直属消费者，不含后代组成员。自定义和同步组织均不按 IsPrimary 筛选，重复资源按类型和 UUID 去重。</p>
         /// </summary>
-        [JsonProperty("RelationType")]
+        [Newtonsoft.Json.JsonProperty("RelationType")]
         public string RelationType{ get; set; }
 
         /// <summary>
         /// <p>每页规则数，必填，范围 1～100。</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>可选，RequestCount、TotalToken、Cost；省略查询全部类型。</p>
         /// </summary>
-        [JsonProperty("QuotaType")]
+        [Newtonsoft.Json.JsonProperty("QuotaType")]
         public string QuotaType{ get; set; }
 
         /// <summary>
         /// <p>配额周期：Day（日）、Week（周）、Month（月）、Year（年）、Unlimit（不按周期重置，不表示额度无限）。 可选，省略查询全部周期。</p>
         /// </summary>
-        [JsonProperty("PeriodUnit")]
+        [Newtonsoft.Json.JsonProperty("PeriodUnit")]
         public string PeriodUnit{ get; set; }
 
         /// <summary>
         /// <p>告警等级过滤，可选 Normal、Warning、NearLimit、Exceeded，最多 4 项。仅过滤列表，不影响全范围 AlarmStatistics。</p>
         /// </summary>
-        [JsonProperty("AlarmLevels")]
+        [Newtonsoft.Json.JsonProperty("AlarmLevels")]
         public string[] AlarmLevels{ get; set; }
 
         /// <summary>
         /// <p>分页偏移量，可选，默认 0，不能小于 0。</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

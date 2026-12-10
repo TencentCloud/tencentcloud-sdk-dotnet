@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceDeploy : AbstractModel
+    public class ServiceDeploy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>组件名称</p>
         /// </summary>
-        [JsonProperty("SoftwareName")]
+        [Newtonsoft.Json.JsonProperty("SoftwareName")]
         public string SoftwareName{ get; set; }
 
         /// <summary>
         /// <p>组件下角色名称</p>
         /// </summary>
-        [JsonProperty("Roles")]
+        [Newtonsoft.Json.JsonProperty("Roles")]
         public string[] Roles{ get; set; }
 
 

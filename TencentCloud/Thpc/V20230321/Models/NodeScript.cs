@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeScript : AbstractModel
+    public class NodeScript : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 节点执行脚本获取地址。
         /// 目前仅支持cos地址。地址最大长度：255。
         /// </summary>
-        [JsonProperty("ScriptPath")]
+        [Newtonsoft.Json.JsonProperty("ScriptPath")]
         public string ScriptPath{ get; set; }
 
         /// <summary>
         /// 脚本执行超时时间（包含拉取脚本的时间）。单位秒，默认值：30。取值范围：10～1200。
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
 

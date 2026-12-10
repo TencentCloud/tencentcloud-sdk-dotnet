@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginParam : AbstractModel
+    public class PluginParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参数配置是否隐藏不可见</p>
         /// </summary>
-        [JsonProperty("IsGlobalHidden")]
+        [Newtonsoft.Json.JsonProperty("IsGlobalHidden")]
         public bool? IsGlobalHidden{ get; set; }
 
         /// <summary>
         /// <p>参数是否必填</p>
         /// </summary>
-        [JsonProperty("IsRequired")]
+        [Newtonsoft.Json.JsonProperty("IsRequired")]
         public bool? IsRequired{ get; set; }
 
         /// <summary>
         /// <p>参数名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>参数值</p>
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }
 
         /// <summary>
         /// <p>默认值配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DefaultValueConfig")]
+        [Newtonsoft.Json.JsonProperty("DefaultValueConfig")]
         public ParamValueConfig DefaultValueConfig{ get; set; }
 
 

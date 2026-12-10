@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RuleAction : AbstractModel
+    public class RuleAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>转发动作执行顺序，不能重复，按从小到大顺序执行。取值范围：1 ~ 50000。</p>
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// <p>转发动作类型。转发动作必选包含TargetGroup,Redirect,FixedResponse其中一个，并且执行顺序放在最后。</p><p>枚举值：</p><ul><li>TargetGroup： 转发至目标组</li><li>Redirect： 重定向</li><li>FixedResponse： 返回固定内容</li><li>Rewrite： 重写</li><li>InsertHeader： 写入HTTP Header</li><li>RemoveHeader： 删除HTTP Header</li><li>Cors： 跨域</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>固定响应内容配置。</p>
         /// </summary>
-        [JsonProperty("FixedResponseConfig")]
+        [Newtonsoft.Json.JsonProperty("FixedResponseConfig")]
         public FixedResponseInfo FixedResponseConfig{ get; set; }
 
         /// <summary>
         /// <p>插入HTTP Header配置。</p>
         /// </summary>
-        [JsonProperty("InsertHeaderConfig")]
+        [Newtonsoft.Json.JsonProperty("InsertHeaderConfig")]
         public InsertHTTPHeaderInfo InsertHeaderConfig{ get; set; }
 
         /// <summary>
         /// <p>重定向配置。除HttpCode外，其他配置不能都使用默认值。</p>
         /// </summary>
-        [JsonProperty("RedirectConfig")]
+        [Newtonsoft.Json.JsonProperty("RedirectConfig")]
         public HTTPRedirectInfo RedirectConfig{ get; set; }
 
         /// <summary>
         /// <p>删除HTTP Header配置。</p>
         /// </summary>
-        [JsonProperty("RemoveHeaderConfig")]
+        [Newtonsoft.Json.JsonProperty("RemoveHeaderConfig")]
         public RemoveHTTPHeaderInfo RemoveHeaderConfig{ get; set; }
 
         /// <summary>
         /// <p>重写配置。</p>
         /// </summary>
-        [JsonProperty("RewriteConfig")]
+        [Newtonsoft.Json.JsonProperty("RewriteConfig")]
         public HTTPRewriteInfo RewriteConfig{ get; set; }
 
         /// <summary>
         /// <p>转发目标组配置。</p>
         /// </summary>
-        [JsonProperty("TargetGroupConfig")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupConfig")]
         public TargetGroupConfig TargetGroupConfig{ get; set; }
 
         /// <summary>
         /// <p>CORS跨域配置</p>
         /// </summary>
-        [JsonProperty("CorsConfig")]
+        [Newtonsoft.Json.JsonProperty("CorsConfig")]
         public CorsConfig CorsConfig{ get; set; }
 
 

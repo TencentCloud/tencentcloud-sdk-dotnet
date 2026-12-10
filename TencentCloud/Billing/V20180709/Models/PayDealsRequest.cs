@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PayDealsRequest : AbstractModel
+    public class PayDealsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要支付的一个或者多个子订单号，与BigDealIds字段两者必须且仅传一个参数
         /// </summary>
-        [JsonProperty("OrderIds")]
+        [Newtonsoft.Json.JsonProperty("OrderIds")]
         public string[] OrderIds{ get; set; }
 
         /// <summary>
         /// 是否自动使用代金券,1:是,0否,默认0
         /// </summary>
-        [JsonProperty("AutoVoucher")]
+        [Newtonsoft.Json.JsonProperty("AutoVoucher")]
         public long? AutoVoucher{ get; set; }
 
         /// <summary>
         /// 代金券ID列表,目前仅支持指定一张代金券
         /// </summary>
-        [JsonProperty("VoucherIds")]
+        [Newtonsoft.Json.JsonProperty("VoucherIds")]
         public string[] VoucherIds{ get; set; }
 
         /// <summary>
         /// 需要支付的一个或者多个大订单号，与OrderIds字段两者必须且仅传一个参数
         /// </summary>
-        [JsonProperty("BigDealIds")]
+        [Newtonsoft.Json.JsonProperty("BigDealIds")]
         public string[] BigDealIds{ get; set; }
 
         /// <summary>
         /// 0非代理，1代理商代付，3集团代理，4代理商为代客下产品级代付单，默认0
         /// </summary>
-        [JsonProperty("AgentPay")]
+        [Newtonsoft.Json.JsonProperty("AgentPay")]
         public long? AgentPay{ get; set; }
 
         /// <summary>
         /// 推荐者，用于返利
         /// </summary>
-        [JsonProperty("CpsUin")]
+        [Newtonsoft.Json.JsonProperty("CpsUin")]
         public string CpsUin{ get; set; }
 
 

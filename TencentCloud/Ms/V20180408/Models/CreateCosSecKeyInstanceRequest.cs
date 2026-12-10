@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCosSecKeyInstanceRequest : AbstractModel
+    public class CreateCosSecKeyInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 地域信息，例如广州：ap-guangzhou，上海：ap-shanghai，默认为广州。
         /// </summary>
-        [JsonProperty("CosRegion")]
+        [Newtonsoft.Json.JsonProperty("CosRegion")]
         public string CosRegion{ get; set; }
 
         /// <summary>
         /// 密钥有效时间，默认为1小时。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
 

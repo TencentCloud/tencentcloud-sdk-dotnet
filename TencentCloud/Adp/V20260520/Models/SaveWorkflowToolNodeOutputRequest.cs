@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SaveWorkflowToolNodeOutputRequest : AbstractModel
+    public class SaveWorkflowToolNodeOutputRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>回调Token</p><p>Request Header X-ADP-Callback-Token</p>
         /// </summary>
-        [JsonProperty("CallbackToken")]
+        [Newtonsoft.Json.JsonProperty("CallbackToken")]
         public string CallbackToken{ get; set; }
 
         /// <summary>
         /// <p>回调结果</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
 

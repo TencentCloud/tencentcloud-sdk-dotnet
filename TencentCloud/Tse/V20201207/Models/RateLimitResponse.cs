@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RateLimitResponse : AbstractModel
+    public class RateLimitResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义响应体
         /// </summary>
-        [JsonProperty("Body")]
+        [Newtonsoft.Json.JsonProperty("Body")]
         public string Body{ get; set; }
 
         /// <summary>
         /// Headers
         /// </summary>
-        [JsonProperty("Headers")]
+        [Newtonsoft.Json.JsonProperty("Headers")]
         public KVMapping[] Headers{ get; set; }
 
         /// <summary>
         /// http状态码
         /// </summary>
-        [JsonProperty("HttpStatus")]
+        [Newtonsoft.Json.JsonProperty("HttpStatus")]
         public long? HttpStatus{ get; set; }
 
 

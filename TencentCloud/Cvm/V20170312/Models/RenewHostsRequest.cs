@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RenewHostsRequest : AbstractModel
+    public class RenewHostsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 一个或多个待操作的CDH实例ID。每次请求的CDH实例的上限为100。
         /// </summary>
-        [JsonProperty("HostIds")]
+        [Newtonsoft.Json.JsonProperty("HostIds")]
         public string[] HostIds{ get; set; }
 
         /// <summary>
         /// 预付费模式，即包年包月相关参数设置。通过该参数可以指定包年包月实例的购买时长、是否设置自动续费等属性。若指定实例的付费模式为预付费则该参数必传。
         /// </summary>
-        [JsonProperty("HostChargePrepaid")]
+        [Newtonsoft.Json.JsonProperty("HostChargePrepaid")]
         public ChargePrepaid HostChargePrepaid{ get; set; }
 
 

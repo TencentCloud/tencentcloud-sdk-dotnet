@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCustomCategoryRequest : AbstractModel
+    public class CreateCustomCategoryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 自定义一级类型
         /// </summary>
-        [JsonProperty("L1Category")]
+        [Newtonsoft.Json.JsonProperty("L1Category")]
         public string L1Category{ get; set; }
 
         /// <summary>
         /// 自定义二级类型
         /// </summary>
-        [JsonProperty("L2Category")]
+        [Newtonsoft.Json.JsonProperty("L2Category")]
         public string L2Category{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEnableVpcCniProgressRequest : AbstractModel
+    public class DescribeEnableVpcCniProgressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开启vpc-cni的集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

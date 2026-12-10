@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteEnvironmentsRequest : AbstractModel
+    public class DeleteEnvironmentsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境（命名空间）数组，每次最多删除20个。
         /// </summary>
-        [JsonProperty("EnvironmentIds")]
+        [Newtonsoft.Json.JsonProperty("EnvironmentIds")]
         public string[] EnvironmentIds{ get; set; }
 
         /// <summary>
         /// Pulsar 集群的ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
 

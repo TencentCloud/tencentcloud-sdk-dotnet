@@ -17,132 +17,130 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Orders : AbstractModel
+    public class Orders : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单号
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 平台类型整型值 
         /// </summary>
-        [JsonProperty("PlatformType")]
+        [Newtonsoft.Json.JsonProperty("PlatformType")]
         public long? PlatformType{ get; set; }
 
         /// <summary>
         /// 平台类型描述：  1.android加固   2.ios源码混淆  3.sdk加固  4.applet小程序加固
         /// </summary>
-        [JsonProperty("PlatformTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("PlatformTypeDesc")]
         public string PlatformTypeDesc{ get; set; }
 
         /// <summary>
         /// 订单采购类型整型值
         /// </summary>
-        [JsonProperty("OrderType")]
+        [Newtonsoft.Json.JsonProperty("OrderType")]
         public long? OrderType{ get; set; }
 
         /// <summary>
         /// 订单采购类型描述： 1-免费试用 2-按年收费 3-按次收费
         /// </summary>
-        [JsonProperty("OrderTypeDesc")]
+        [Newtonsoft.Json.JsonProperty("OrderTypeDesc")]
         public string OrderTypeDesc{ get; set; }
 
         /// <summary>
         /// android包年收费加固的包名
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
         /// <summary>
         /// 资源号
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源状态整型值
         /// </summary>
-        [JsonProperty("ResourceStatus")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatus")]
         public long? ResourceStatus{ get; set; }
 
         /// <summary>
         /// 资源状态描述
         /// 0-未生效、1-生效中、2-已失效。
         /// </summary>
-        [JsonProperty("ResourceStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("ResourceStatusDesc")]
         public string ResourceStatusDesc{ get; set; }
 
         /// <summary>
         /// 订单类型为免费试用时的免费加固次数。
         /// </summary>
-        [JsonProperty("TestTimes")]
+        [Newtonsoft.Json.JsonProperty("TestTimes")]
         public long? TestTimes{ get; set; }
 
         /// <summary>
         /// 资源生效时间
         /// </summary>
-        [JsonProperty("ValidTime")]
+        [Newtonsoft.Json.JsonProperty("ValidTime")]
         public string ValidTime{ get; set; }
 
         /// <summary>
         /// 资源过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 资源创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 订单审批人
         /// </summary>
-        [JsonProperty("Approver")]
+        [Newtonsoft.Json.JsonProperty("Approver")]
         public string Approver{ get; set; }
 
         /// <summary>
         /// 订单审批状态整型值
         /// </summary>
-        [JsonProperty("ApprovalStatus")]
+        [Newtonsoft.Json.JsonProperty("ApprovalStatus")]
         public long? ApprovalStatus{ get; set; }
 
         /// <summary>
         /// 订单审批状态整型值描述：0-未审批、1-审批通过、2-驳回。
         /// </summary>
-        [JsonProperty("ApprovalStatusDesc")]
+        [Newtonsoft.Json.JsonProperty("ApprovalStatusDesc")]
         public string ApprovalStatusDesc{ get; set; }
 
         /// <summary>
         /// 订单审批时间
         /// </summary>
-        [JsonProperty("ApprovalTime")]
+        [Newtonsoft.Json.JsonProperty("ApprovalTime")]
         public string ApprovalTime{ get; set; }
 
         /// <summary>
         /// 按次收费加固资源，其关联的总任务数
         /// </summary>
-        [JsonProperty("TimesTaskTotalCount")]
+        [Newtonsoft.Json.JsonProperty("TimesTaskTotalCount")]
         public long? TimesTaskTotalCount{ get; set; }
 
         /// <summary>
         /// 按次收费加固资源，其关联的任务成功数
         /// </summary>
-        [JsonProperty("TimesTaskSuccessCount")]
+        [Newtonsoft.Json.JsonProperty("TimesTaskSuccessCount")]
         public long? TimesTaskSuccessCount{ get; set; }
 
         /// <summary>
         /// 按次收费加固资源，其关联的任务失败数
         /// </summary>
-        [JsonProperty("TimesTaskFailCount")]
+        [Newtonsoft.Json.JsonProperty("TimesTaskFailCount")]
         public long? TimesTaskFailCount{ get; set; }
 
 

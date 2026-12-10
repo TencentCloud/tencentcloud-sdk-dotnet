@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryExternalContactDetailRequest : AbstractModel
+    public class QueryExternalContactDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 外部联系人的userid，注意不是企业成员的账号
         /// </summary>
-        [JsonProperty("ExternalUserId")]
+        [Newtonsoft.Json.JsonProperty("ExternalUserId")]
         public string ExternalUserId{ get; set; }
 
         /// <summary>
         /// 用于分页查询的游标，字符串类型，由上一次调用返回，首次调用可不填。当客户在企业内的跟进人超过500人时需要使用cursor参数进行分页获取
         /// </summary>
-        [JsonProperty("Cursor")]
+        [Newtonsoft.Json.JsonProperty("Cursor")]
         public string Cursor{ get; set; }
 
         /// <summary>
         /// 当前接口Limit不需要传参， 保留Limit只是为了保持向后兼容性， Limit默认值为500，当返回结果超过500时， NextCursor才有返回值
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
 

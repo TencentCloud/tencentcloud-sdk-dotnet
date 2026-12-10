@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BoundK8SInfo : AbstractModel
+    public class BoundK8SInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 绑定的kubernetes集群ID
         /// </summary>
-        [JsonProperty("BoundClusterId")]
+        [Newtonsoft.Json.JsonProperty("BoundClusterId")]
         public string BoundClusterId{ get; set; }
 
         /// <summary>
         /// 绑定的kubernetes的集群类型，分tke和eks两种
         /// </summary>
-        [JsonProperty("BoundClusterType")]
+        [Newtonsoft.Json.JsonProperty("BoundClusterType")]
         public string BoundClusterType{ get; set; }
 
         /// <summary>
         /// 服务同步模式，all为全量同步，demand为按需同步
         /// </summary>
-        [JsonProperty("SyncMode")]
+        [Newtonsoft.Json.JsonProperty("SyncMode")]
         public string SyncMode{ get; set; }
 
         /// <summary>
         /// 绑定的kubernetes集群所在地域
         /// </summary>
-        [JsonProperty("BindRegion")]
+        [Newtonsoft.Json.JsonProperty("BindRegion")]
         public string BindRegion{ get; set; }
 
 

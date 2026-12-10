@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCloudRunVersionsRequest : AbstractModel
+    public class DeleteCloudRunVersionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境 Id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 是否删除服务，只有最后一个版本的时候才生效
         /// </summary>
-        [JsonProperty("IsDeleteServer")]
+        [Newtonsoft.Json.JsonProperty("IsDeleteServer")]
         public bool? IsDeleteServer{ get; set; }
 
         /// <summary>
         /// 只有删除服务的时候，才生效
         /// </summary>
-        [JsonProperty("IsDeleteImage")]
+        [Newtonsoft.Json.JsonProperty("IsDeleteImage")]
         public bool? IsDeleteImage{ get; set; }
 
         /// <summary>
         /// 删除版本的信息
         /// </summary>
-        [JsonProperty("SimpleVersions")]
+        [Newtonsoft.Json.JsonProperty("SimpleVersions")]
         public SimpleVersion[] SimpleVersions{ get; set; }
 
         /// <summary>
         /// 操作备注
         /// </summary>
-        [JsonProperty("OperatorRemark")]
+        [Newtonsoft.Json.JsonProperty("OperatorRemark")]
         public string OperatorRemark{ get; set; }
 
 

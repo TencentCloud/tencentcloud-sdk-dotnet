@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeConfig : AbstractModel
+    public class NodeConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Node ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// Node parallelism
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Parallelism")]
+        [Newtonsoft.Json.JsonProperty("Parallelism")]
         public long? Parallelism{ get; set; }
 
         /// <summary>
         /// Slot sharing group
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SlotSharingGroup")]
+        [Newtonsoft.Json.JsonProperty("SlotSharingGroup")]
         public string SlotSharingGroup{ get; set; }
 
         /// <summary>
         /// Configuration properties
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Configuration")]
+        [Newtonsoft.Json.JsonProperty("Configuration")]
         public Property[] Configuration{ get; set; }
 
         /// <summary>
         /// 节点的状态ttl配置, 多个用 ; 分割
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StateTTL")]
+        [Newtonsoft.Json.JsonProperty("StateTTL")]
         public string StateTTL{ get; set; }
 
 

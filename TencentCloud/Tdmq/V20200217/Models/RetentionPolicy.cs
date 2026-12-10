@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RetentionPolicy : AbstractModel
+    public class RetentionPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 消息保留时长
         /// </summary>
-        [JsonProperty("TimeInMinutes")]
+        [Newtonsoft.Json.JsonProperty("TimeInMinutes")]
         public long? TimeInMinutes{ get; set; }
 
         /// <summary>
         /// 消息保留大小
         /// </summary>
-        [JsonProperty("SizeInMB")]
+        [Newtonsoft.Json.JsonProperty("SizeInMB")]
         public long? SizeInMB{ get; set; }
 
 

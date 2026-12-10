@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunGroupTimeoutNotification : AbstractModel
+    public class RunGroupTimeoutNotification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务批次超时时间，单位分钟。
         /// </summary>
-        [JsonProperty("TimeoutMinutes")]
+        [Newtonsoft.Json.JsonProperty("TimeoutMinutes")]
         public ulong? TimeoutMinutes{ get; set; }
 
         /// <summary>
         /// 通知类型。
         /// </summary>
-        [JsonProperty("NotificationType")]
+        [Newtonsoft.Json.JsonProperty("NotificationType")]
         public NotificationType NotificationType{ get; set; }
 
 

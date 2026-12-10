@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteImageLifecycleGlobalPersonalRequest : AbstractModel
+    public class DeleteImageLifecycleGlobalPersonalRequest : TencentCloud.Common.AbstractModel
     {
         
 

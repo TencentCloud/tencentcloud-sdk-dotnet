@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountWarningRequest : AbstractModel
+    public class DescribeAccountWarningRequest : TencentCloud.Common.AbstractModel
     {
         
 

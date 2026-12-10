@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Backup : AbstractModel
+    public class Backup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件名，对于单库备份文件不返回此值；单库备份文件通过DescribeBackupFiles接口获取文件名
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// 文件大小，单位 KB，对于单库备份文件不返回此值；单库备份文件通过DescribeBackupFiles接口获取文件大小
         /// </summary>
-        [JsonProperty("Size")]
+        [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }
 
         /// <summary>
         /// 备份开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 备份结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 内网下载地址，对于单库备份文件不返回此值；单库备份文件通过DescribeBackupFiles接口获取下载地址
         /// </summary>
-        [JsonProperty("InternalAddr")]
+        [Newtonsoft.Json.JsonProperty("InternalAddr")]
         public string InternalAddr{ get; set; }
 
         /// <summary>
         /// 外网下载地址，对于单库备份文件不返回此值；单库备份文件通过DescribeBackupFiles接口获取下载地址
         /// </summary>
-        [JsonProperty("ExternalAddr")]
+        [Newtonsoft.Json.JsonProperty("ExternalAddr")]
         public string ExternalAddr{ get; set; }
 
         /// <summary>
         /// 备份文件唯一标识，RestoreInstance接口会用到该字段，对于单库备份文件不返回此值；单库备份文件通过DescribeBackupFiles接口获取可回档的ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 备份文件状态（0-创建中；1-成功；2-失败）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 多库备份时的DB列表
         /// </summary>
-        [JsonProperty("DBs")]
+        [Newtonsoft.Json.JsonProperty("DBs")]
         public string[] DBs{ get; set; }
 
         /// <summary>
         /// 备份策略（0-实例备份；1-多库备份）
         /// </summary>
-        [JsonProperty("Strategy")]
+        [Newtonsoft.Json.JsonProperty("Strategy")]
         public long? Strategy{ get; set; }
 
         /// <summary>
         /// 备份存储策略 0-跟随自定义备份保留策略 1-跟随实例生命周期直到实例下线
         /// </summary>
-        [JsonProperty("StorageStrategy")]
+        [Newtonsoft.Json.JsonProperty("StorageStrategy")]
         public long? StorageStrategy{ get; set; }
 
         /// <summary>
         /// 备份方式，0-定时备份；1-手动临时备份；2-定期备份
         /// </summary>
-        [JsonProperty("BackupWay")]
+        [Newtonsoft.Json.JsonProperty("BackupWay")]
         public long? BackupWay{ get; set; }
 
         /// <summary>
         /// 备份任务名称，可自定义
         /// </summary>
-        [JsonProperty("BackupName")]
+        [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
 
         /// <summary>
         /// 聚合Id，对于打包备份文件不返回此值。通过此值调用DescribeBackupFiles接口，获取单库备份文件的详细信息
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 备份文件形式（pkg-打包备份文件，single-单库备份文件）
         /// </summary>
-        [JsonProperty("BackupFormat")]
+        [Newtonsoft.Json.JsonProperty("BackupFormat")]
         public string BackupFormat{ get; set; }
 
         /// <summary>
         /// 实例当前地域Code
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 跨地域备份的目的地域下载链接
         /// </summary>
-        [JsonProperty("CrossBackupAddr")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupAddr")]
         public CrossBackupAddr[] CrossBackupAddr{ get; set; }
 
         /// <summary>
         /// 跨地域备份的目标地域和备份状态
         /// </summary>
-        [JsonProperty("CrossBackupStatus")]
+        [Newtonsoft.Json.JsonProperty("CrossBackupStatus")]
         public CrossRegionStatus[] CrossBackupStatus{ get; set; }
 
 

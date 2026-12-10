@@ -17,185 +17,183 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResidenceBookletOCRResponse : AbstractModel
+    public class ResidenceBookletOCRResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 户号
         /// </summary>
-        [JsonProperty("HouseholdNumber")]
+        [Newtonsoft.Json.JsonProperty("HouseholdNumber")]
         public string HouseholdNumber{ get; set; }
 
         /// <summary>
         /// 姓名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 性别
         /// </summary>
-        [JsonProperty("Sex")]
+        [Newtonsoft.Json.JsonProperty("Sex")]
         public string Sex{ get; set; }
 
         /// <summary>
         /// 出生地
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
         /// <summary>
         /// 民族
         /// </summary>
-        [JsonProperty("Nation")]
+        [Newtonsoft.Json.JsonProperty("Nation")]
         public string Nation{ get; set; }
 
         /// <summary>
         /// 籍贯
         /// </summary>
-        [JsonProperty("NativePlace")]
+        [Newtonsoft.Json.JsonProperty("NativePlace")]
         public string NativePlace{ get; set; }
 
         /// <summary>
         /// 出生日期
         /// </summary>
-        [JsonProperty("BirthDate")]
+        [Newtonsoft.Json.JsonProperty("BirthDate")]
         public string BirthDate{ get; set; }
 
         /// <summary>
         /// 公民身份证件编号
         /// </summary>
-        [JsonProperty("IdCardNumber")]
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
         public string IdCardNumber{ get; set; }
 
         /// <summary>
         /// 文化程度
         /// </summary>
-        [JsonProperty("EducationDegree")]
+        [Newtonsoft.Json.JsonProperty("EducationDegree")]
         public string EducationDegree{ get; set; }
 
         /// <summary>
         /// 服务处所
         /// </summary>
-        [JsonProperty("ServicePlace")]
+        [Newtonsoft.Json.JsonProperty("ServicePlace")]
         public string ServicePlace{ get; set; }
 
         /// <summary>
         /// 户别
         /// </summary>
-        [JsonProperty("Household")]
+        [Newtonsoft.Json.JsonProperty("Household")]
         public string Household{ get; set; }
 
         /// <summary>
         /// 住址
         /// </summary>
-        [JsonProperty("Address")]
+        [Newtonsoft.Json.JsonProperty("Address")]
         public string Address{ get; set; }
 
         /// <summary>
         /// 承办人签章文字
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// 签发日期
         /// </summary>
-        [JsonProperty("IssueDate")]
+        [Newtonsoft.Json.JsonProperty("IssueDate")]
         public string IssueDate{ get; set; }
 
         /// <summary>
         /// 户主页编号
         /// </summary>
-        [JsonProperty("HomePageNumber")]
+        [Newtonsoft.Json.JsonProperty("HomePageNumber")]
         public string HomePageNumber{ get; set; }
 
         /// <summary>
         /// 户主姓名
         /// </summary>
-        [JsonProperty("HouseholderName")]
+        [Newtonsoft.Json.JsonProperty("HouseholderName")]
         public string HouseholderName{ get; set; }
 
         /// <summary>
         /// 户主或与户主关系
         /// </summary>
-        [JsonProperty("Relationship")]
+        [Newtonsoft.Json.JsonProperty("Relationship")]
         public string Relationship{ get; set; }
 
         /// <summary>
         /// 本市（县）其他住址
         /// </summary>
-        [JsonProperty("OtherAddresses")]
+        [Newtonsoft.Json.JsonProperty("OtherAddresses")]
         public string OtherAddresses{ get; set; }
 
         /// <summary>
         /// 宗教信仰
         /// </summary>
-        [JsonProperty("ReligiousBelief")]
+        [Newtonsoft.Json.JsonProperty("ReligiousBelief")]
         public string ReligiousBelief{ get; set; }
 
         /// <summary>
         /// 身高
         /// </summary>
-        [JsonProperty("Height")]
+        [Newtonsoft.Json.JsonProperty("Height")]
         public string Height{ get; set; }
 
         /// <summary>
         /// 血型
         /// </summary>
-        [JsonProperty("BloodType")]
+        [Newtonsoft.Json.JsonProperty("BloodType")]
         public string BloodType{ get; set; }
 
         /// <summary>
         /// 婚姻状况
         /// </summary>
-        [JsonProperty("MaritalStatus")]
+        [Newtonsoft.Json.JsonProperty("MaritalStatus")]
         public string MaritalStatus{ get; set; }
 
         /// <summary>
         /// 兵役状况
         /// </summary>
-        [JsonProperty("VeteranStatus")]
+        [Newtonsoft.Json.JsonProperty("VeteranStatus")]
         public string VeteranStatus{ get; set; }
 
         /// <summary>
         /// 职业
         /// </summary>
-        [JsonProperty("Profession")]
+        [Newtonsoft.Json.JsonProperty("Profession")]
         public string Profession{ get; set; }
 
         /// <summary>
         /// 何时由何地迁来本市(县)
         /// </summary>
-        [JsonProperty("MoveToCityInformation")]
+        [Newtonsoft.Json.JsonProperty("MoveToCityInformation")]
         public string MoveToCityInformation{ get; set; }
 
         /// <summary>
         /// 何时由何地迁来本址
         /// </summary>
-        [JsonProperty("MoveToSiteInformation")]
+        [Newtonsoft.Json.JsonProperty("MoveToSiteInformation")]
         public string MoveToSiteInformation{ get; set; }
 
         /// <summary>
         /// 登记日期
         /// </summary>
-        [JsonProperty("RegistrationDate")]
+        [Newtonsoft.Json.JsonProperty("RegistrationDate")]
         public string RegistrationDate{ get; set; }
 
         /// <summary>
         /// 曾用名
         /// </summary>
-        [JsonProperty("FormerName")]
+        [Newtonsoft.Json.JsonProperty("FormerName")]
         public string FormerName{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

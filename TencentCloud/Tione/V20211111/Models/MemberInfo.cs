@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MemberInfo : AbstractModel
+    public class MemberInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>超管成员列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuperAdmins")]
+        [Newtonsoft.Json.JsonProperty("SuperAdmins")]
         public UserBriefInfo[] SuperAdmins{ get; set; }
 
         /// <summary>
         /// <p>空间内管理员列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Admins")]
+        [Newtonsoft.Json.JsonProperty("Admins")]
         public UserBriefInfo[] Admins{ get; set; }
 
 

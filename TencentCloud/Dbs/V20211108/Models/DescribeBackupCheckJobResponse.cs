@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBackupCheckJobResponse : AbstractModel
+    public class DescribeBackupCheckJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 校验任务状态。可能的取值为："finished" - 已完成; "running" - 进行中。
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 任务进度。取值范围为[0, 100]，表示任务完成的百分比。例如：30表示任务完成30%。
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 校验是否通过标记。可能的取值为："1" - 校验通过;"0" - 校验未通过。
         /// </summary>
-        [JsonProperty("CheckFlag")]
+        [Newtonsoft.Json.JsonProperty("CheckFlag")]
         public long? CheckFlag{ get; set; }
 
         /// <summary>
         /// 错误信息。
         /// </summary>
-        [JsonProperty("ErrMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrMessage")]
         public string ErrMessage{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

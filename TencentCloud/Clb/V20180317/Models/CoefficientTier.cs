@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CoefficientTier : AbstractModel
+    public class CoefficientTier : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>积分分级条件</p>
         /// </summary>
-        [JsonProperty("Condition")]
+        [Newtonsoft.Json.JsonProperty("Condition")]
         public CoefficientTierCondition Condition{ get; set; }
 
         /// <summary>
         /// <p>积分系数</p>
         /// </summary>
-        [JsonProperty("Coefficient")]
+        [Newtonsoft.Json.JsonProperty("Coefficient")]
         public Coefficient Coefficient{ get; set; }
 
 

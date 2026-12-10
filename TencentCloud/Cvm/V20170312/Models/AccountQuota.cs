@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccountQuota : AbstractModel
+    public class AccountQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 后付费配额列表
         /// </summary>
-        [JsonProperty("PostPaidQuotaSet")]
+        [Newtonsoft.Json.JsonProperty("PostPaidQuotaSet")]
         public PostPaidQuota[] PostPaidQuotaSet{ get; set; }
 
         /// <summary>
         /// 预付费配额列表
         /// </summary>
-        [JsonProperty("PrePaidQuotaSet")]
+        [Newtonsoft.Json.JsonProperty("PrePaidQuotaSet")]
         public PrePaidQuota[] PrePaidQuotaSet{ get; set; }
 
         /// <summary>
         /// spot配额列表
         /// </summary>
-        [JsonProperty("SpotPaidQuotaSet")]
+        [Newtonsoft.Json.JsonProperty("SpotPaidQuotaSet")]
         public SpotPaidQuota[] SpotPaidQuotaSet{ get; set; }
 
         /// <summary>
         /// 镜像配额列表
         /// </summary>
-        [JsonProperty("ImageQuotaSet")]
+        [Newtonsoft.Json.JsonProperty("ImageQuotaSet")]
         public ImageQuota[] ImageQuotaSet{ get; set; }
 
         /// <summary>
         /// 置放群组配额列表
         /// </summary>
-        [JsonProperty("DisasterRecoverGroupQuotaSet")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupQuotaSet")]
         public DisasterRecoverGroupQuota[] DisasterRecoverGroupQuotaSet{ get; set; }
 
 

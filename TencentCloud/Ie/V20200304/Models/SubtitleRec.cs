@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleRec : AbstractModel
+    public class SubtitleRec : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// zh：中文
         /// en：英文
         /// </summary>
-        [JsonProperty("AsrDst")]
+        [Newtonsoft.Json.JsonProperty("AsrDst")]
         public string AsrDst{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// zh：中文
         /// en：英文
         /// </summary>
-        [JsonProperty("TransDst")]
+        [Newtonsoft.Json.JsonProperty("TransDst")]
         public string TransDst{ get; set; }
 
 

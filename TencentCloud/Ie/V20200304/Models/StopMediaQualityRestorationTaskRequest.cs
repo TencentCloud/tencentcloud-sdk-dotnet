@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopMediaQualityRestorationTaskRequest : AbstractModel
+    public class StopMediaQualityRestorationTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要删除的画质重生任务ID。
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

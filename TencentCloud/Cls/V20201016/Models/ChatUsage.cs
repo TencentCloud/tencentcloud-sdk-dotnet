@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ChatUsage : AbstractModel
+    public class ChatUsage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入token数
         /// </summary>
-        [JsonProperty("PromptTokens")]
+        [Newtonsoft.Json.JsonProperty("PromptTokens")]
         public long? PromptTokens{ get; set; }
 
         /// <summary>
         /// 输出token数
         /// </summary>
-        [JsonProperty("CompletionTokens")]
+        [Newtonsoft.Json.JsonProperty("CompletionTokens")]
         public long? CompletionTokens{ get; set; }
 
         /// <summary>
         /// 总token数
         /// </summary>
-        [JsonProperty("TotalTokens")]
+        [Newtonsoft.Json.JsonProperty("TotalTokens")]
         public long? TotalTokens{ get; set; }
 
 

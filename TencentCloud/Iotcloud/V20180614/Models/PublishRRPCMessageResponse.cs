@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublishRRPCMessageResponse : AbstractModel
+    public class PublishRRPCMessageResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RRPC消息ID
         /// </summary>
-        [JsonProperty("MessageId")]
+        [Newtonsoft.Json.JsonProperty("MessageId")]
         public long? MessageId{ get; set; }
 
         /// <summary>
         /// 设备回复的消息内容，采用base64编码
         /// </summary>
-        [JsonProperty("PayloadBase64")]
+        [Newtonsoft.Json.JsonProperty("PayloadBase64")]
         public string PayloadBase64{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeScanTaskDetailsResponse : AbstractModel
+    public class DescribeScanTaskDetailsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扫描任务信息列表
         /// </summary>
-        [JsonProperty("ScanTaskDetailList")]
+        [Newtonsoft.Json.JsonProperty("ScanTaskDetailList")]
         public ScanTaskDetails[] ScanTaskDetailList{ get; set; }
 
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 扫描机器总数
         /// </summary>
-        [JsonProperty("ScanMachineCount")]
+        [Newtonsoft.Json.JsonProperty("ScanMachineCount")]
         public ulong? ScanMachineCount{ get; set; }
 
         /// <summary>
         /// 发现风险机器数
         /// </summary>
-        [JsonProperty("RiskMachineCount")]
+        [Newtonsoft.Json.JsonProperty("RiskMachineCount")]
         public ulong? RiskMachineCount{ get; set; }
 
         /// <summary>
         /// 扫描开始时间
         /// </summary>
-        [JsonProperty("ScanBeginTime")]
+        [Newtonsoft.Json.JsonProperty("ScanBeginTime")]
         public string ScanBeginTime{ get; set; }
 
         /// <summary>
         /// 扫描结束时间
         /// </summary>
-        [JsonProperty("ScanEndTime")]
+        [Newtonsoft.Json.JsonProperty("ScanEndTime")]
         public string ScanEndTime{ get; set; }
 
         /// <summary>
         /// 检测时间
         /// </summary>
-        [JsonProperty("ScanTime")]
+        [Newtonsoft.Json.JsonProperty("ScanTime")]
         public ulong? ScanTime{ get; set; }
 
         /// <summary>
         /// 扫描进度
         /// </summary>
-        [JsonProperty("ScanProgress")]
+        [Newtonsoft.Json.JsonProperty("ScanProgress")]
         public ulong? ScanProgress{ get; set; }
 
         /// <summary>
         /// 扫描剩余时间
         /// </summary>
-        [JsonProperty("ScanLeftTime")]
+        [Newtonsoft.Json.JsonProperty("ScanLeftTime")]
         public ulong? ScanLeftTime{ get; set; }
 
         /// <summary>
         /// 扫描内容
         /// </summary>
-        [JsonProperty("ScanContent")]
+        [Newtonsoft.Json.JsonProperty("ScanContent")]
         public string[] ScanContent{ get; set; }
 
         /// <summary>
         /// 漏洞信息
         /// </summary>
-        [JsonProperty("VulInfo")]
+        [Newtonsoft.Json.JsonProperty("VulInfo")]
         public VulDetailInfo[] VulInfo{ get; set; }
 
         /// <summary>
         /// 风险事件个数
         /// </summary>
-        [JsonProperty("RiskEventCount")]
+        [Newtonsoft.Json.JsonProperty("RiskEventCount")]
         public ulong? RiskEventCount{ get; set; }
 
         /// <summary>
         /// 0一键检测 1定时检测
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 任务是否全部正在被停止 ture是
         /// </summary>
-        [JsonProperty("StoppingAll")]
+        [Newtonsoft.Json.JsonProperty("StoppingAll")]
         public bool? StoppingAll{ get; set; }
 
         /// <summary>
         /// 扫描出漏洞个数
         /// </summary>
-        [JsonProperty("VulCount")]
+        [Newtonsoft.Json.JsonProperty("VulCount")]
         public ulong? VulCount{ get; set; }
 
         /// <summary>
         /// 单独扫描kb时的信息
         /// </summary>
-        [JsonProperty("PatchInfo")]
+        [Newtonsoft.Json.JsonProperty("PatchInfo")]
         public PatchInfoDetail[] PatchInfo{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

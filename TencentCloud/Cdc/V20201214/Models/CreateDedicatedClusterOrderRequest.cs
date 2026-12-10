@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cdc.V20201214.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDedicatedClusterOrderRequest : AbstractModel
+    public class CreateDedicatedClusterOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用集群id
         /// </summary>
-        [JsonProperty("DedicatedClusterId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterId")]
         public string DedicatedClusterId{ get; set; }
 
         /// <summary>
         /// order关联的专用集群类型数组
         /// </summary>
-        [JsonProperty("DedicatedClusterTypes")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterTypes")]
         public DedicatedClusterTypeInfo[] DedicatedClusterTypes{ get; set; }
 
         /// <summary>
         /// order关联的cos存储信息
         /// </summary>
-        [JsonProperty("CosInfo")]
+        [Newtonsoft.Json.JsonProperty("CosInfo")]
         public CosInfo CosInfo{ get; set; }
 
         /// <summary>
         /// order关联的cbs存储信息
         /// </summary>
-        [JsonProperty("CbsInfo")]
+        [Newtonsoft.Json.JsonProperty("CbsInfo")]
         public CbsInfo CbsInfo{ get; set; }
 
         /// <summary>
         /// 购买来源，默认为cloudApi
         /// </summary>
-        [JsonProperty("PurchaseSource")]
+        [Newtonsoft.Json.JsonProperty("PurchaseSource")]
         public string PurchaseSource{ get; set; }
 
         /// <summary>
         /// 当调用API接口提交订单时，需要提交DedicatedClusterOrderId，此处DedicatedClusterOrderId是之前创建的订单，可通过DescribeDedicatedClusterOrders接口查询，这里传入DedicatedClusterOrderId用于调整订单和支付。
         /// </summary>
-        [JsonProperty("DedicatedClusterOrderId")]
+        [Newtonsoft.Json.JsonProperty("DedicatedClusterOrderId")]
         public string DedicatedClusterOrderId{ get; set; }
 
 

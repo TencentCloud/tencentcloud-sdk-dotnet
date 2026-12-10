@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Iot.V20180123.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DataTemplate : AbstractModel
+    public class DataTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Number")]
+        [Newtonsoft.Json.JsonProperty("Number")]
         public NumberData Number{ get; set; }
 
         /// <summary>
         /// 字符串类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("String")]
+        [Newtonsoft.Json.JsonProperty("String")]
         public StringData String{ get; set; }
 
         /// <summary>
         /// 枚举类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enum")]
+        [Newtonsoft.Json.JsonProperty("Enum")]
         public EnumData Enum{ get; set; }
 
         /// <summary>
         /// 布尔类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bool")]
+        [Newtonsoft.Json.JsonProperty("Bool")]
         public BoolData Bool{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssessmentTemplate : AbstractModel
+    public class AssessmentTemplate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 评估模板Id
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 评估模板名称
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 模板来源，内置/用户自定，取值（system，user）
         /// </summary>
-        [JsonProperty("Source")]
+        [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
         /// 模板类型，自动化/半自动化/问卷，取值（auto，semi-auto，law）等
         /// </summary>
-        [JsonProperty("UseType")]
+        [Newtonsoft.Json.JsonProperty("UseType")]
         public string UseType{ get; set; }
 
         /// <summary>
         /// 评估模板创建时间
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 模板关联的评估项数量
         /// </summary>
-        [JsonProperty("ControlItemCount")]
+        [Newtonsoft.Json.JsonProperty("ControlItemCount")]
         public long? ControlItemCount{ get; set; }
 
         /// <summary>
         /// 模板已启用的评估项数量
         /// </summary>
-        [JsonProperty("AppliedItemCount")]
+        [Newtonsoft.Json.JsonProperty("AppliedItemCount")]
         public long? AppliedItemCount{ get; set; }
 
         /// <summary>
         /// 模板启用状态，草稿/已启用，取值draft / launched
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 支持的数据源类型
         /// </summary>
-        [JsonProperty("SupportDataSource")]
+        [Newtonsoft.Json.JsonProperty("SupportDataSource")]
         public string[] SupportDataSource{ get; set; }
 
         /// <summary>
         /// 是否包含攻击面风险
         /// </summary>
-        [JsonProperty("IsASMTemplate")]
+        [Newtonsoft.Json.JsonProperty("IsASMTemplate")]
         public bool? IsASMTemplate{ get; set; }
 
         /// <summary>
         /// 合规组id
         /// </summary>
-        [JsonProperty("IdentifyComplianceId")]
+        [Newtonsoft.Json.JsonProperty("IdentifyComplianceId")]
         public long? IdentifyComplianceId{ get; set; }
 
 

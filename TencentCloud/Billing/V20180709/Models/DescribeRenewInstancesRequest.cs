@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Billing.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRenewInstancesRequest : AbstractModel
+    public class DescribeRenewInstancesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 每页的最大实例条数。 取值范围：1~100。
         /// </summary>
-        [JsonProperty("MaxResults")]
+        [Newtonsoft.Json.JsonProperty("MaxResults")]
         public ulong? MaxResults{ get; set; }
 
         /// <summary>
         /// 查询返回结果下一页的令牌。首次调用 API 不需要NextToken。
         /// </summary>
-        [JsonProperty("NextToken")]
+        [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Billing.V20180709.Models
         /// false=正序（默认）
         /// true=倒序
         /// </summary>
-        [JsonProperty("Reverse")]
+        [Newtonsoft.Json.JsonProperty("Reverse")]
         public bool? Reverse{ get; set; }
 
         /// <summary>
@@ -50,25 +48,25 @@ namespace TencentCloud.Billing.V20180709.Models
         /// NOTIFY_AND_AUTO_RENEW：自动续费
         /// DISABLE_NOTIFY_AND_MANUAL_RENEW：到期不续
         /// </summary>
-        [JsonProperty("RenewFlagList")]
+        [Newtonsoft.Json.JsonProperty("RenewFlagList")]
         public string[] RenewFlagList{ get; set; }
 
         /// <summary>
         /// 实例ID。多个ID用英文逗号分隔，最多不超过100个。
         /// </summary>
-        [JsonProperty("InstanceIdList")]
+        [Newtonsoft.Json.JsonProperty("InstanceIdList")]
         public string[] InstanceIdList{ get; set; }
 
         /// <summary>
         /// 到期时间段起，格式为yyyy-MM-dd HH:mm:ss。
         /// </summary>
-        [JsonProperty("ExpireTimeStart")]
+        [Newtonsoft.Json.JsonProperty("ExpireTimeStart")]
         public string ExpireTimeStart{ get; set; }
 
         /// <summary>
         /// 到期时间段止，格式为yyyy-MM-dd HH:mm:ss。
         /// </summary>
-        [JsonProperty("ExpireTimeEnd")]
+        [Newtonsoft.Json.JsonProperty("ExpireTimeEnd")]
         public string ExpireTimeEnd{ get; set; }
 
 

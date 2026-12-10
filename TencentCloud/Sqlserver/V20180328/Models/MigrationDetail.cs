@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrationDetail : AbstractModel
+    public class MigrationDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总步骤数
         /// </summary>
-        [JsonProperty("StepAll")]
+        [Newtonsoft.Json.JsonProperty("StepAll")]
         public long? StepAll{ get; set; }
 
         /// <summary>
         /// 当前步骤
         /// </summary>
-        [JsonProperty("StepNow")]
+        [Newtonsoft.Json.JsonProperty("StepNow")]
         public long? StepNow{ get; set; }
 
         /// <summary>
         /// 总进度,如："30"表示30%
         /// </summary>
-        [JsonProperty("Progress")]
+        [Newtonsoft.Json.JsonProperty("Progress")]
         public long? Progress{ get; set; }
 
         /// <summary>
         /// 步骤信息，null表示还未开始迁移
         /// </summary>
-        [JsonProperty("StepInfo")]
+        [Newtonsoft.Json.JsonProperty("StepInfo")]
         public MigrationStep[] StepInfo{ get; set; }
 
 

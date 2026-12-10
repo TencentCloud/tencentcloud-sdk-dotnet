@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GatewayPluginBoundParam : AbstractModel
+    public class GatewayPluginBoundParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件id
         /// </summary>
-        [JsonProperty("PluginId")]
+        [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
         /// 插件绑定到的对象类型:group/api/all
         /// </summary>
-        [JsonProperty("ScopeType")]
+        [Newtonsoft.Json.JsonProperty("ScopeType")]
         public string ScopeType{ get; set; }
 
         /// <summary>
         /// 插件绑定到的对象主键值，例如分组的ID/API的ID
         /// </summary>
-        [JsonProperty("ScopeValue")]
+        [Newtonsoft.Json.JsonProperty("ScopeValue")]
         public string ScopeValue{ get; set; }
 
         /// <summary>
         /// 创建关联的服务id，关联envoy网关时使用
         /// </summary>
-        [JsonProperty("MicroserviceId")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceId")]
         public string MicroserviceId{ get; set; }
 
         /// <summary>
         /// 网关id
         /// </summary>
-        [JsonProperty("GatewayInstanceId")]
+        [Newtonsoft.Json.JsonProperty("GatewayInstanceId")]
         public string GatewayInstanceId{ get; set; }
 
 

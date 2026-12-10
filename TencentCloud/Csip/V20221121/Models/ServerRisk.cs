@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerRisk : AbstractModel
+    public class ServerRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 测绘标签
         /// </summary>
-        [JsonProperty("ServiceTag")]
+        [Newtonsoft.Json.JsonProperty("ServiceTag")]
         public string ServiceTag{ get; set; }
 
         /// <summary>
         /// 端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 影响资产
         /// </summary>
-        [JsonProperty("AffectAsset")]
+        [Newtonsoft.Json.JsonProperty("AffectAsset")]
         public string AffectAsset{ get; set; }
 
         /// <summary>
         /// 实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 资产类型
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// 风险等级 low:低危 high:高危 middle:中危 info:提示 extreme:严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// 协议
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 组件
         /// </summary>
-        [JsonProperty("Component")]
+        [Newtonsoft.Json.JsonProperty("Component")]
         public string Component{ get; set; }
 
         /// <summary>
         /// 服务
         /// </summary>
-        [JsonProperty("Service")]
+        [Newtonsoft.Json.JsonProperty("Service")]
         public string Service{ get; set; }
 
         /// <summary>
         /// 最近识别时间
         /// </summary>
-        [JsonProperty("RecentTime")]
+        [Newtonsoft.Json.JsonProperty("RecentTime")]
         public string RecentTime{ get; set; }
 
         /// <summary>
         /// 首次识别时间
         /// </summary>
-        [JsonProperty("FirstTime")]
+        [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }
 
         /// <summary>
         /// 风险详情
         /// </summary>
-        [JsonProperty("RiskDetails")]
+        [Newtonsoft.Json.JsonProperty("RiskDetails")]
         public string RiskDetails{ get; set; }
 
         /// <summary>
         /// 处置建议
         /// </summary>
-        [JsonProperty("Suggestion")]
+        [Newtonsoft.Json.JsonProperty("Suggestion")]
         public string Suggestion{ get; set; }
 
         /// <summary>
         /// 状态，0未处理、1已处置、2已忽略、3云防已防护
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 资产唯一id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 用户appid
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// 用户昵称
         /// </summary>
-        [JsonProperty("Nick")]
+        [Newtonsoft.Json.JsonProperty("Nick")]
         public string Nick{ get; set; }
 
         /// <summary>
         /// 用户uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 服务快照
         /// </summary>
-        [JsonProperty("ServiceSnapshot")]
+        [Newtonsoft.Json.JsonProperty("ServiceSnapshot")]
         public string ServiceSnapshot{ get; set; }
 
         /// <summary>
         /// 服务访问的url
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 列表索引值
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public string Index{ get; set; }
 
         /// <summary>
         /// 风险列表
         /// </summary>
-        [JsonProperty("RiskList")]
+        [Newtonsoft.Json.JsonProperty("RiskList")]
         public ServerRiskSuggestion[] RiskList{ get; set; }
 
         /// <summary>
         /// 建议列表
         /// </summary>
-        [JsonProperty("SuggestionList")]
+        [Newtonsoft.Json.JsonProperty("SuggestionList")]
         public ServerRiskSuggestion[] SuggestionList{ get; set; }
 
         /// <summary>
         /// HTTP响应状态码
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public string StatusCode{ get; set; }
 
         /// <summary>
         /// 新风险等级,high_risk 高危 suspect 疑似 Normal 暂无风险
         /// </summary>
-        [JsonProperty("NewLevel")]
+        [Newtonsoft.Json.JsonProperty("NewLevel")]
         public string NewLevel{ get; set; }
 
         /// <summary>
         /// 状态，0未处理、1已处置、2已忽略、3云防已防护、4无需处理
         /// </summary>
-        [JsonProperty("XspmStatus")]
+        [Newtonsoft.Json.JsonProperty("XspmStatus")]
         public ulong? XspmStatus{ get; set; }
 
 

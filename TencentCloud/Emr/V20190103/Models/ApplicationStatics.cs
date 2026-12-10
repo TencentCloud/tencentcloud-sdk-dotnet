@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplicationStatics : AbstractModel
+    public class ApplicationStatics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 队列名
         /// </summary>
-        [JsonProperty("Queue")]
+        [Newtonsoft.Json.JsonProperty("Queue")]
         public string Queue{ get; set; }
 
         /// <summary>
         /// 用户名
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 作业类型
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// SumMemorySeconds含义
         /// </summary>
-        [JsonProperty("SumMemorySeconds")]
+        [Newtonsoft.Json.JsonProperty("SumMemorySeconds")]
         public long? SumMemorySeconds{ get; set; }
 
         /// <summary>
         /// SumVCoreSeconds含义
         /// </summary>
-        [JsonProperty("SumVCoreSeconds")]
+        [Newtonsoft.Json.JsonProperty("SumVCoreSeconds")]
         public long? SumVCoreSeconds{ get; set; }
 
         /// <summary>
         /// SumHDFSBytesWritten（带单位）
         /// </summary>
-        [JsonProperty("SumHDFSBytesWritten")]
+        [Newtonsoft.Json.JsonProperty("SumHDFSBytesWritten")]
         public string SumHDFSBytesWritten{ get; set; }
 
         /// <summary>
         /// SumHDFSBytesRead（待单位）
         /// </summary>
-        [JsonProperty("SumHDFSBytesRead")]
+        [Newtonsoft.Json.JsonProperty("SumHDFSBytesRead")]
         public string SumHDFSBytesRead{ get; set; }
 
         /// <summary>
         /// 作业数
         /// </summary>
-        [JsonProperty("CountApps")]
+        [Newtonsoft.Json.JsonProperty("CountApps")]
         public long? CountApps{ get; set; }
 
 

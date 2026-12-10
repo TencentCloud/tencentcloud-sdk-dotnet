@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobStatusHistory : AbstractModel
+    public class JobStatusHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 历史记录ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 作业ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// 作业名称
         /// </summary>
-        [JsonProperty("JobName")]
+        [Newtonsoft.Json.JsonProperty("JobName")]
         public string JobName{ get; set; }
 
         /// <summary>
         /// 源状态
         /// </summary>
-        [JsonProperty("FromState")]
+        [Newtonsoft.Json.JsonProperty("FromState")]
         public string FromState{ get; set; }
 
         /// <summary>
         /// 目标状态
         /// </summary>
-        [JsonProperty("ToState")]
+        [Newtonsoft.Json.JsonProperty("ToState")]
         public string ToState{ get; set; }
 
         /// <summary>
         /// 触发事件
         /// </summary>
-        [JsonProperty("Event")]
+        [Newtonsoft.Json.JsonProperty("Event")]
         public string Event{ get; set; }
 
         /// <summary>
         /// 消息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 转换时间（毫秒时间戳）
         /// </summary>
-        [JsonProperty("TransitionTime")]
+        [Newtonsoft.Json.JsonProperty("TransitionTime")]
         public ulong? TransitionTime{ get; set; }
 
 

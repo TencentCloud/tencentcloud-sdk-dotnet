@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePortraitSingJobResponse : AbstractModel
+    public class DescribePortraitSingJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务ID
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
@@ -37,37 +35,37 @@ namespace TencentCloud.Vclm.V20240523.Models
         /// —STOP：处理终止
         /// —DONE：处理完成
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public string StatusCode{ get; set; }
 
         /// <summary>
         /// 任务状态信息
         /// </summary>
-        [JsonProperty("StatusMsg")]
+        [Newtonsoft.Json.JsonProperty("StatusMsg")]
         public string StatusMsg{ get; set; }
 
         /// <summary>
         /// 任务执行错误码。当任务状态不为FAIL时，该值为""。
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// 任务执行错误信息。当任务状态不为FAIL时，该值为""。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 生成视频的URL地址。有效期24小时。
         /// </summary>
-        [JsonProperty("ResultVideoUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultVideoUrl")]
         public string ResultVideoUrl{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

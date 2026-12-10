@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Dbs.V20211108.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BackupProgress : AbstractModel
+    public class BackupProgress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 全量备份状态。
         /// </summary>
-        [JsonProperty("FullBackupStatus")]
+        [Newtonsoft.Json.JsonProperty("FullBackupStatus")]
         public string FullBackupStatus{ get; set; }
 
         /// <summary>
         /// 增量备份状态。
         /// </summary>
-        [JsonProperty("IncrementBackupStatus")]
+        [Newtonsoft.Json.JsonProperty("IncrementBackupStatus")]
         public string IncrementBackupStatus{ get; set; }
 
         /// <summary>
         /// 上次备份执行时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00，尚未执行过备份时为空字符串。
         /// </summary>
-        [JsonProperty("LastBackupTime")]
+        [Newtonsoft.Json.JsonProperty("LastBackupTime")]
         public string LastBackupTime{ get; set; }
 
         /// <summary>
         /// 下次备份执行时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00，尚未确定时为空字符串。
         /// </summary>
-        [JsonProperty("NextBackupTime")]
+        [Newtonsoft.Json.JsonProperty("NextBackupTime")]
         public string NextBackupTime{ get; set; }
 
         /// <summary>
         /// 上次恢复时间。格式为 YYYY-MM-DD HH:mm:ss，如 2024-01-01 00:00:00，尚未执行过恢复时为空字符串。
         /// </summary>
-        [JsonProperty("LastRestoreTime")]
+        [Newtonsoft.Json.JsonProperty("LastRestoreTime")]
         public string LastRestoreTime{ get; set; }
 
         /// <summary>
         /// 上次恢复任务状态。
         /// </summary>
-        [JsonProperty("LastRestoreStatus")]
+        [Newtonsoft.Json.JsonProperty("LastRestoreStatus")]
         public string LastRestoreStatus{ get; set; }
 
         /// <summary>
         /// 当前备份作业状态。
         /// </summary>
-        [JsonProperty("CurrentBackupJobStatus")]
+        [Newtonsoft.Json.JsonProperty("CurrentBackupJobStatus")]
         public string CurrentBackupJobStatus{ get; set; }
 
 

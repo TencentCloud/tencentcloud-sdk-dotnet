@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Npp.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DelVirtualNumRequest : AbstractModel
+    public class DelVirtualNumRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务appid
         /// </summary>
-        [JsonProperty("BizAppId")]
+        [Newtonsoft.Json.JsonProperty("BizAppId")]
         public string BizAppId{ get; set; }
 
         /// <summary>
         /// 双方号码 + 中间号绑定 ID，该 ID 全局唯一
         /// </summary>
-        [JsonProperty("BindId")]
+        [Newtonsoft.Json.JsonProperty("BindId")]
         public string BindId{ get; set; }
 
         /// <summary>
         /// 应用二级业务 ID，bizId 需保证在该 appId 下全局唯一，最大长度不超过 16 个字节。
         /// </summary>
-        [JsonProperty("BizId")]
+        [Newtonsoft.Json.JsonProperty("BizId")]
         public string BizId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Chc.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIdcUnitAssetDetailRequest : AbstractModel
+    public class DescribeIdcUnitAssetDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机房管理单元ID
         /// </summary>
-        [JsonProperty("IdcUnitId")]
+        [Newtonsoft.Json.JsonProperty("IdcUnitId")]
         public ulong? IdcUnitId{ get; set; }
 
 

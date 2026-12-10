@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceInitInfo : AbstractModel
+    public class InstanceInitInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例cpu</p>
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// <p>实例内存</p>
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// <p>实例类型 rw/ro</p>
         /// </summary>
-        [JsonProperty("InstanceType")]
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
         /// <p>实例个数,范围[1,15]</p>
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// <p>Serverless实例个数最小值，范围[1,15]</p>
         /// </summary>
-        [JsonProperty("MinRoCount")]
+        [Newtonsoft.Json.JsonProperty("MinRoCount")]
         public long? MinRoCount{ get; set; }
 
         /// <summary>
         /// <p>Serverless实例个数最大值，范围[1,15]</p>
         /// </summary>
-        [JsonProperty("MaxRoCount")]
+        [Newtonsoft.Json.JsonProperty("MaxRoCount")]
         public long? MaxRoCount{ get; set; }
 
         /// <summary>
         /// <p>Serverless实例最小规格</p>
         /// </summary>
-        [JsonProperty("MinRoCpu")]
+        [Newtonsoft.Json.JsonProperty("MinRoCpu")]
         public float? MinRoCpu{ get; set; }
 
         /// <summary>
         /// <p>Serverless实例最大规格</p>
         /// </summary>
-        [JsonProperty("MaxRoCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxRoCpu")]
         public float? MaxRoCpu{ get; set; }
 
         /// <summary>
         /// <p>实例机器类型</p><ol><li>common，通用型。</li><li>exclusive，独享型。</li></ol>
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Fwm.V20250611.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganSummary : AbstractModel
+    public class OrganSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集团名称</p>
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>管理员账号信息</p>
         /// </summary>
-        [JsonProperty("AdminInfo")]
+        [Newtonsoft.Json.JsonProperty("AdminInfo")]
         public MemberInfo AdminInfo{ get; set; }
 
         /// <summary>
         /// <p>管理员/委派管理员数量</p>
         /// </summary>
-        [JsonProperty("AdminCount")]
+        [Newtonsoft.Json.JsonProperty("AdminCount")]
         public long? AdminCount{ get; set; }
 
         /// <summary>
         /// <p>已接入成员数</p>
         /// </summary>
-        [JsonProperty("JoinedMemberCount")]
+        [Newtonsoft.Json.JsonProperty("JoinedMemberCount")]
         public long? JoinedMemberCount{ get; set; }
 
         /// <summary>
         /// <p>接入成员上限（-1表示无上限）</p>
         /// </summary>
-        [JsonProperty("MemberLimit")]
+        [Newtonsoft.Json.JsonProperty("MemberLimit")]
         public long? MemberLimit{ get; set; }
 
         /// <summary>
         /// <p>接入成员上限显示</p>
         /// </summary>
-        [JsonProperty("MemberLimitDisplay")]
+        [Newtonsoft.Json.JsonProperty("MemberLimitDisplay")]
         public string MemberLimitDisplay{ get; set; }
 
         /// <summary>
         /// <p>规格共享者数量</p>
         /// </summary>
-        [JsonProperty("CfwSharerCount")]
+        [Newtonsoft.Json.JsonProperty("CfwSharerCount")]
         public long? CfwSharerCount{ get; set; }
 
         /// <summary>
         /// <p>规格使用者数量</p>
         /// </summary>
-        [JsonProperty("CfwUserCount")]
+        [Newtonsoft.Json.JsonProperty("CfwUserCount")]
         public long? CfwUserCount{ get; set; }
 
         /// <summary>
         /// <p>部门名称列表</p>
         /// </summary>
-        [JsonProperty("Departments")]
+        [Newtonsoft.Json.JsonProperty("Departments")]
         public string[] Departments{ get; set; }
 
         /// <summary>
         /// <p>纳管账号数</p>
         /// </summary>
-        [JsonProperty("ManagedMemberCount")]
+        [Newtonsoft.Json.JsonProperty("ManagedMemberCount")]
         public long? ManagedMemberCount{ get; set; }
 
         /// <summary>
         /// <p>纳管产品数</p>
         /// </summary>
-        [JsonProperty("ManagedProductCount")]
+        [Newtonsoft.Json.JsonProperty("ManagedProductCount")]
         public long? ManagedProductCount{ get; set; }
 
         /// <summary>
         /// <p>纳管账号数</p>
         /// </summary>
-        [JsonProperty("CfwManageCount")]
+        [Newtonsoft.Json.JsonProperty("CfwManageCount")]
         public long? CfwManageCount{ get; set; }
 
         /// <summary>
         /// <p>规格共享总配额</p>
         /// </summary>
-        [JsonProperty("FwmShareUserQuota")]
+        [Newtonsoft.Json.JsonProperty("FwmShareUserQuota")]
         public long? FwmShareUserQuota{ get; set; }
 
 

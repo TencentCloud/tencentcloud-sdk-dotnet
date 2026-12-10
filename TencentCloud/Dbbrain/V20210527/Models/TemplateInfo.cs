@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TemplateInfo : AbstractModel
+    public class TemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板id,通过接口[通知模板查询](https://cloud.tencent.com/document/product/1130/97726)获得。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 模板名,通过接口[通知模板查询](https://cloud.tencent.com/document/product/1130/97726)获得。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
 

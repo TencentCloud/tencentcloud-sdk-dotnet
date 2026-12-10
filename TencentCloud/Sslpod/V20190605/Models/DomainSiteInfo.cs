@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Sslpod.V20190605.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DomainSiteInfo : AbstractModel
+    public class DomainSiteInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ID标识
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// IP地址
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 是否自动获取IP：true：是，false:否
         /// </summary>
-        [JsonProperty("AutoIP")]
+        [Newtonsoft.Json.JsonProperty("AutoIP")]
         public bool? AutoIP{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Sslpod.V20190605.Models
         ///  "F"，
         /// "T"，
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public string Grade{ get; set; }
 
         /// <summary>
         /// 证书品牌
         /// </summary>
-        [JsonProperty("Brand")]
+        [Newtonsoft.Json.JsonProperty("Brand")]
         public string Brand{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Sslpod.V20190605.Models
         /// 2: IMAP
         /// 3: POP3
         /// </summary>
-        [JsonProperty("ServerType")]
+        [Newtonsoft.Json.JsonProperty("ServerType")]
         public long? ServerType{ get; set; }
 
         /// <summary>
@@ -92,26 +90,26 @@ namespace TencentCloud.Sslpod.V20190605.Models
         /// 8： "F"，
         /// 9："T"，
         /// </summary>
-        [JsonProperty("GradeCode")]
+        [Newtonsoft.Json.JsonProperty("GradeCode")]
         public long? GradeCode{ get; set; }
 
         /// <summary>
         /// 是否监控告警；true：是，false:否
         /// </summary>
-        [JsonProperty("Notice")]
+        [Newtonsoft.Json.JsonProperty("Notice")]
         public bool? Notice{ get; set; }
 
         /// <summary>
         /// 账号域名关系ID
         /// </summary>
-        [JsonProperty("AccountDomainId")]
+        [Newtonsoft.Json.JsonProperty("AccountDomainId")]
         public long? AccountDomainId{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
@@ -128,13 +126,13 @@ namespace TencentCloud.Sslpod.V20190605.Models
         /// 正常，
         /// 部分异常
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 域名端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public string Port{ get; set; }
 
 

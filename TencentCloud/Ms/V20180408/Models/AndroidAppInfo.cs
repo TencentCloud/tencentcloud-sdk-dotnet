@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidAppInfo : AbstractModel
+    public class AndroidAppInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,51 +28,51 @@ namespace TencentCloud.Ms.V20180408.Models
         /// #md5sum test.apk 
         /// d40cc11e4bddd643ecdf29cde729a12b
         /// </summary>
-        [JsonProperty("AppMd5")]
+        [Newtonsoft.Json.JsonProperty("AppMd5")]
         public string AppMd5{ get; set; }
 
         /// <summary>
         /// app的大小，非必输。
         /// </summary>
-        [JsonProperty("AppSize")]
+        [Newtonsoft.Json.JsonProperty("AppSize")]
         public long? AppSize{ get; set; }
 
         /// <summary>
         /// app下载链接，在线加固必输。
         /// </summary>
-        [JsonProperty("AppUrl")]
+        [Newtonsoft.Json.JsonProperty("AppUrl")]
         public string AppUrl{ get; set; }
 
         /// <summary>
         /// app名称，非必输
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// app的包名，本次操作的包名。
         /// 当Android是按年收费、免费试用加固时，在线加固和输出工具要求该字段必输，且与AndroidPlan.AppPkgName值相等。
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
         /// <summary>
         /// app的文件名，非必输。
         /// </summary>
-        [JsonProperty("AppFileName")]
+        [Newtonsoft.Json.JsonProperty("AppFileName")]
         public string AppFileName{ get; set; }
 
         /// <summary>
         /// app版本号，非必输。
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// Android app的文件类型，本次加固操作的应用类型 。
         /// Android在线加固和输出工具加固必输，其值需等于“apk”或“aab”，且与AndroidAppInfo.AppType值相等。
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
 

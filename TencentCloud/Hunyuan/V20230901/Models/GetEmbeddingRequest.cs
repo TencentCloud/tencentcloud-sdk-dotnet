@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hunyuan.V20230901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetEmbeddingRequest : AbstractModel
+    public class GetEmbeddingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 输入文本。总长度不超过 1024 个 Token，超过则会截断最后面的内容。
         /// </summary>
-        [JsonProperty("Input")]
+        [Newtonsoft.Json.JsonProperty("Input")]
         public string Input{ get; set; }
 
         /// <summary>
         /// 输入文本数组。输入数组总长度不超过 50 。
         /// </summary>
-        [JsonProperty("InputList")]
+        [Newtonsoft.Json.JsonProperty("InputList")]
         public string[] InputList{ get; set; }
 
 

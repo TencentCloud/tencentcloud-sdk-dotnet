@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyStreamPackageSourceRequest : AbstractModel
+    public class ModifyStreamPackageSourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Source Id。
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 修改后的名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 区分直播Live和点播VOD source类型。	
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// source配置。	
         /// </summary>
-        [JsonProperty("PackageConfs")]
+        [Newtonsoft.Json.JsonProperty("PackageConfs")]
         public SourcePackageConf[] PackageConfs{ get; set; }
 
         /// <summary>
         /// ADS可以根据Source Tag信息，返回更精准的广告。
         /// </summary>
-        [JsonProperty("SourceTags")]
+        [Newtonsoft.Json.JsonProperty("SourceTags")]
         public SourceTag[] SourceTags{ get; set; }
 
 

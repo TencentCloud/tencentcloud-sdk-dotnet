@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlvSpecialParam : AbstractModel
+    public class FlvSpecialParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启边录边传，仅flv格式有效。
         /// </summary>
-        [JsonProperty("UploadInRecording")]
+        [Newtonsoft.Json.JsonProperty("UploadInRecording")]
         public bool? UploadInRecording{ get; set; }
 
 

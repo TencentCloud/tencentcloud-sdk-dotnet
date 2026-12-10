@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteReplicationRuleRequest : AbstractModel
+    public class DeleteReplicationRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源实例ID
         /// </summary>
-        [JsonProperty("SourceRegistryId")]
+        [Newtonsoft.Json.JsonProperty("SourceRegistryId")]
         public string SourceRegistryId{ get; set; }
 
         /// <summary>
         /// 同步规则名称
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// 规则描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
 

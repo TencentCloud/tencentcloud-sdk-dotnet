@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Organization.V20210331.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OrganizationServiceAssignMember : AbstractModel
+    public class OrganizationServiceAssignMember : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集团服务ID。
         /// </summary>
-        [JsonProperty("ServiceId")]
+        [Newtonsoft.Json.JsonProperty("ServiceId")]
         public ulong? ServiceId{ get; set; }
 
         /// <summary>
         /// 集团服务产品名称。
         /// </summary>
-        [JsonProperty("ProductName")]
+        [Newtonsoft.Json.JsonProperty("ProductName")]
         public string ProductName{ get; set; }
 
         /// <summary>
         /// 委派管理员Uin。
         /// </summary>
-        [JsonProperty("MemberUin")]
+        [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
         /// 委派管理员名称。
         /// </summary>
-        [JsonProperty("MemberName")]
+        [Newtonsoft.Json.JsonProperty("MemberName")]
         public string MemberName{ get; set; }
 
         /// <summary>
         /// 启用状态 。取值：0-服务无启用状态  1-已启用  2-未启用
         /// </summary>
-        [JsonProperty("UsageStatus")]
+        [Newtonsoft.Json.JsonProperty("UsageStatus")]
         public ulong? UsageStatus{ get; set; }
 
         /// <summary>
         /// 委派时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 委派管理员管理范围。取值: 1-全部成员  2-部分成员
         /// </summary>
-        [JsonProperty("ManagementScope")]
+        [Newtonsoft.Json.JsonProperty("ManagementScope")]
         public ulong? ManagementScope{ get; set; }
 
         /// <summary>
         /// 管理的成员Uin列表。ManagementScope值为2时该参数有效
         /// </summary>
-        [JsonProperty("ManagementScopeMembers")]
+        [Newtonsoft.Json.JsonProperty("ManagementScopeMembers")]
         public MemberMainInfo[] ManagementScopeMembers{ get; set; }
 
         /// <summary>
         /// 管理的部门ID列表。ManagementScope值为2时该参数有效
         /// </summary>
-        [JsonProperty("ManagementScopeNodes")]
+        [Newtonsoft.Json.JsonProperty("ManagementScopeNodes")]
         public NodeMainInfo[] ManagementScopeNodes{ get; set; }
 
 

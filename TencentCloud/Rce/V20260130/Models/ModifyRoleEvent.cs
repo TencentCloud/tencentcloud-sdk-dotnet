@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRoleEvent : AbstractModel
+    public class ModifyRoleEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修改后的角色名，允许空串</p>
         /// </summary>
-        [JsonProperty("RoleNameAfter")]
+        [Newtonsoft.Json.JsonProperty("RoleNameAfter")]
         public string RoleNameAfter{ get; set; }
 
         /// <summary>
         /// <p>修改后的签名档，允许空串</p>
         /// </summary>
-        [JsonProperty("RoleSignatureAfter")]
+        [Newtonsoft.Json.JsonProperty("RoleSignatureAfter")]
         public string RoleSignatureAfter{ get; set; }
 
         /// <summary>
         /// <p>所属服务器ID，允许空串</p>
         /// </summary>
-        [JsonProperty("ServerId")]
+        [Newtonsoft.Json.JsonProperty("ServerId")]
         public string ServerId{ get; set; }
 
         /// <summary>
         /// <p>编辑者账号信息</p>
         /// </summary>
-        [JsonProperty("UserInfo")]
+        [Newtonsoft.Json.JsonProperty("UserInfo")]
         public User UserInfo{ get; set; }
 
         /// <summary>
         /// <p>角色信息</p>
         /// </summary>
-        [JsonProperty("RoleInfo")]
+        [Newtonsoft.Json.JsonProperty("RoleInfo")]
         public Role RoleInfo{ get; set; }
 
         /// <summary>
         /// <p>与RCE-PRO约定的定制化信息。为K:V 格式的对象数组。示例：[{&quot;Key&quot;: &quot;ApproverName&quot;, &quot;Value&quot;: &quot;bob&quot;},{&quot;Key&quot;:&quot;ApproverPhone&quot;,&quot;Value&quot;: &quot;+86131****5678&quot;}]</p>
         /// </summary>
-        [JsonProperty("Cust")]
+        [Newtonsoft.Json.JsonProperty("Cust")]
         public Cust[] Cust{ get; set; }
 
 

@@ -17,105 +17,103 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceClass : AbstractModel
+    public class DeviceClass : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机型ID
         /// </summary>
-        [JsonProperty("DeviceClassCode")]
+        [Newtonsoft.Json.JsonProperty("DeviceClassCode")]
         public string DeviceClassCode{ get; set; }
 
         /// <summary>
         /// CPU描述
         /// </summary>
-        [JsonProperty("CpuDescription")]
+        [Newtonsoft.Json.JsonProperty("CpuDescription")]
         public string CpuDescription{ get; set; }
 
         /// <summary>
         /// 内存描述
         /// </summary>
-        [JsonProperty("MemDescription")]
+        [Newtonsoft.Json.JsonProperty("MemDescription")]
         public string MemDescription{ get; set; }
 
         /// <summary>
         /// 硬盘描述
         /// </summary>
-        [JsonProperty("DiskDescription")]
+        [Newtonsoft.Json.JsonProperty("DiskDescription")]
         public string DiskDescription{ get; set; }
 
         /// <summary>
         /// 是否支持RAID. 0:不支持; 1:支持
         /// </summary>
-        [JsonProperty("HaveRaidCard")]
+        [Newtonsoft.Json.JsonProperty("HaveRaidCard")]
         public ulong? HaveRaidCard{ get; set; }
 
         /// <summary>
         /// 网卡描述
         /// </summary>
-        [JsonProperty("NicDescription")]
+        [Newtonsoft.Json.JsonProperty("NicDescription")]
         public string NicDescription{ get; set; }
 
         /// <summary>
         /// GPU描述
         /// </summary>
-        [JsonProperty("GpuDescription")]
+        [Newtonsoft.Json.JsonProperty("GpuDescription")]
         public string GpuDescription{ get; set; }
 
         /// <summary>
         /// 单价折扣
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Discount")]
+        [Newtonsoft.Json.JsonProperty("Discount")]
         public float? Discount{ get; set; }
 
         /// <summary>
         /// 用户刊例价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UnitPrice")]
+        [Newtonsoft.Json.JsonProperty("UnitPrice")]
         public ulong? UnitPrice{ get; set; }
 
         /// <summary>
         /// 实际价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealPrice")]
+        [Newtonsoft.Json.JsonProperty("RealPrice")]
         public ulong? RealPrice{ get; set; }
 
         /// <summary>
         /// 官网刊例价格
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NormalPrice")]
+        [Newtonsoft.Json.JsonProperty("NormalPrice")]
         public ulong? NormalPrice{ get; set; }
 
         /// <summary>
         /// 设备使用场景类型
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 机型系列
         /// </summary>
-        [JsonProperty("Series")]
+        [Newtonsoft.Json.JsonProperty("Series")]
         public ulong? Series{ get; set; }
 
         /// <summary>
         /// cpu的核心数。仅是物理服务器未开启超线程的核心数， 超线程的核心数为Cpu*2
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public ulong? Cpu{ get; set; }
 
         /// <summary>
         /// 内存容量。单位G
         /// </summary>
-        [JsonProperty("Mem")]
+        [Newtonsoft.Json.JsonProperty("Mem")]
         public ulong? Mem{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateStorageServiceRequest : AbstractModel
+    public class CreateStorageServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -41,43 +39,43 @@ namespace TencentCloud.Iotvideo.V20191126.Models
         /// yc1w7d : 全时7天存储周套餐。
         /// ye1w7d : 事件7天存储周套餐。
         /// </summary>
-        [JsonProperty("PkgId")]
+        [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 订单数量,可一次性创建多个订单
         /// </summary>
-        [JsonProperty("OrderCount")]
+        [Newtonsoft.Json.JsonProperty("OrderCount")]
         public long? OrderCount{ get; set; }
 
         /// <summary>
         /// 云存服务所在的区域,如ap-guangzhou,ap-singapore, na-siliconvalley, eu-frankfurt
         /// </summary>
-        [JsonProperty("StorageRegion")]
+        [Newtonsoft.Json.JsonProperty("StorageRegion")]
         public string StorageRegion{ get; set; }
 
         /// <summary>
         /// 视频流通道号。(对于存在多路视频流的设备，如NVR设备，与设备实际视频流通道号对应)
         /// </summary>
-        [JsonProperty("ChnNum")]
+        [Newtonsoft.Json.JsonProperty("ChnNum")]
         public long? ChnNum{ get; set; }
 
         /// <summary>
         /// 设备主人用户在IoT Video平台的注册ID。该参数用于验证Paas/Saas平台的设备/用户关系链是否一致
         /// </summary>
-        [JsonProperty("AccessId")]
+        [Newtonsoft.Json.JsonProperty("AccessId")]
         public string AccessId{ get; set; }
 
         /// <summary>
         /// 服务生效时间,若不指定此参数，服务立即生效
         /// </summary>
-        [JsonProperty("EnableTime")]
+        [Newtonsoft.Json.JsonProperty("EnableTime")]
         public long? EnableTime{ get; set; }
 
 

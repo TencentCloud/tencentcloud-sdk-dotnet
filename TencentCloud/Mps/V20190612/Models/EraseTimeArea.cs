@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EraseTimeArea : AbstractModel
+    public class EraseTimeArea : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开始时间，单位:毫秒
         /// </summary>
-        [JsonProperty("BeginMs")]
+        [Newtonsoft.Json.JsonProperty("BeginMs")]
         public ulong? BeginMs{ get; set; }
 
         /// <summary>
         /// 结束时间，单位:毫秒
         /// </summary>
-        [JsonProperty("EndMs")]
+        [Newtonsoft.Json.JsonProperty("EndMs")]
         public ulong? EndMs{ get; set; }
 
         /// <summary>
         /// 时间段内擦除区域列表
         /// </summary>
-        [JsonProperty("Areas")]
+        [Newtonsoft.Json.JsonProperty("Areas")]
         public EraseArea[] Areas{ get; set; }
 
 

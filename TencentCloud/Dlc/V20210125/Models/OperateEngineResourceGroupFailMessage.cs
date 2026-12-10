@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OperateEngineResourceGroupFailMessage : AbstractModel
+    public class OperateEngineResourceGroupFailMessage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎资源组名称
         /// </summary>
-        [JsonProperty("EngineResourceGroupName")]
+        [Newtonsoft.Json.JsonProperty("EngineResourceGroupName")]
         public string EngineResourceGroupName{ get; set; }
 
         /// <summary>
         /// 操作失败的提示信息
         /// </summary>
-        [JsonProperty("FailMessage")]
+        [Newtonsoft.Json.JsonProperty("FailMessage")]
         public string FailMessage{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWTokenLengthRouteRule : AbstractModel
+    public class AIGWTokenLengthRouteRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>token 长度下界，闭区间；0 合法</p>
         /// </summary>
-        [JsonProperty("MinTokenLength")]
+        [Newtonsoft.Json.JsonProperty("MinTokenLength")]
         public long? MinTokenLength{ get; set; }
 
         /// <summary>
         /// <p>token 长度上界，闭区间</p>
         /// </summary>
-        [JsonProperty("MaxTokenLength")]
+        [Newtonsoft.Json.JsonProperty("MaxTokenLength")]
         public long? MaxTokenLength{ get; set; }
 
         /// <summary>
         /// <p>命中该分段后执行的二级路由</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public AIGWLLMModelServiceSubRoute Target{ get; set; }
 
 

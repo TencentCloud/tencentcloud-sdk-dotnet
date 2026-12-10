@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dts.V20211206.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ViewFilter : AbstractModel
+    public class ViewFilter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则生效的视图名
         /// </summary>
-        [JsonProperty("ViewName")]
+        [Newtonsoft.Json.JsonProperty("ViewName")]
         public string ViewName{ get; set; }
 
         /// <summary>
         /// 视图级 DDL/DML 过滤规则
         /// </summary>
-        [JsonProperty("OpFilter")]
+        [Newtonsoft.Json.JsonProperty("OpFilter")]
         public OpFilter OpFilter{ get; set; }
 
 

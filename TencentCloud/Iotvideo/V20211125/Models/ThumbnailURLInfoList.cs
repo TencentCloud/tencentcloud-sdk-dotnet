@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ThumbnailURLInfoList : AbstractModel
+    public class ThumbnailURLInfoList : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 缩略图访问地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ThumbnailURL")]
+        [Newtonsoft.Json.JsonProperty("ThumbnailURL")]
         public string ThumbnailURL{ get; set; }
 
         /// <summary>
         /// 缩略图访问地址的过期时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
 

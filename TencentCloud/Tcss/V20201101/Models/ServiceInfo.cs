@@ -17,167 +17,165 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceInfo : AbstractModel
+    public class ServiceInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 服务id
         /// </summary>
-        [JsonProperty("ServiceID")]
+        [Newtonsoft.Json.JsonProperty("ServiceID")]
         public string ServiceID{ get; set; }
 
         /// <summary>
         /// 主机id
         /// </summary>
-        [JsonProperty("HostID")]
+        [Newtonsoft.Json.JsonProperty("HostID")]
         public string HostID{ get; set; }
 
         /// <summary>
         /// 主机ip
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// 容器名
         /// </summary>
-        [JsonProperty("ContainerName")]
+        [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
         /// 服务名 例如nginx/redis
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 版本
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 账号
         /// </summary>
-        [JsonProperty("RunAs")]
+        [Newtonsoft.Json.JsonProperty("RunAs")]
         public string RunAs{ get; set; }
 
         /// <summary>
         /// 监听端口
         /// </summary>
-        [JsonProperty("Listen")]
+        [Newtonsoft.Json.JsonProperty("Listen")]
         public string[] Listen{ get; set; }
 
         /// <summary>
         /// 配置
         /// </summary>
-        [JsonProperty("Config")]
+        [Newtonsoft.Json.JsonProperty("Config")]
         public string Config{ get; set; }
 
         /// <summary>
         /// 关联进程数
         /// </summary>
-        [JsonProperty("ProcessCnt")]
+        [Newtonsoft.Json.JsonProperty("ProcessCnt")]
         public ulong? ProcessCnt{ get; set; }
 
         /// <summary>
         /// 访问日志
         /// </summary>
-        [JsonProperty("AccessLog")]
+        [Newtonsoft.Json.JsonProperty("AccessLog")]
         public string AccessLog{ get; set; }
 
         /// <summary>
         /// 错误日志
         /// </summary>
-        [JsonProperty("ErrorLog")]
+        [Newtonsoft.Json.JsonProperty("ErrorLog")]
         public string ErrorLog{ get; set; }
 
         /// <summary>
         /// 数据目录
         /// </summary>
-        [JsonProperty("DataPath")]
+        [Newtonsoft.Json.JsonProperty("DataPath")]
         public string DataPath{ get; set; }
 
         /// <summary>
         /// web目录
         /// </summary>
-        [JsonProperty("WebRoot")]
+        [Newtonsoft.Json.JsonProperty("WebRoot")]
         public string WebRoot{ get; set; }
 
         /// <summary>
         /// 关联的进程id
         /// </summary>
-        [JsonProperty("Pids")]
+        [Newtonsoft.Json.JsonProperty("Pids")]
         public ulong?[] Pids{ get; set; }
 
         /// <summary>
         /// 服务类型 app,web,db
         /// </summary>
-        [JsonProperty("MainType")]
+        [Newtonsoft.Json.JsonProperty("MainType")]
         public string MainType{ get; set; }
 
         /// <summary>
         /// 执行文件
         /// </summary>
-        [JsonProperty("Exe")]
+        [Newtonsoft.Json.JsonProperty("Exe")]
         public string Exe{ get; set; }
 
         /// <summary>
         /// 服务命令行参数
         /// </summary>
-        [JsonProperty("Parameter")]
+        [Newtonsoft.Json.JsonProperty("Parameter")]
         public string Parameter{ get; set; }
 
         /// <summary>
         /// 容器id
         /// </summary>
-        [JsonProperty("ContainerId")]
+        [Newtonsoft.Json.JsonProperty("ContainerId")]
         public string ContainerId{ get; set; }
 
         /// <summary>
         /// 主机名称
         /// </summary>
-        [JsonProperty("HostName")]
+        [Newtonsoft.Json.JsonProperty("HostName")]
         public string HostName{ get; set; }
 
         /// <summary>
         /// 外网ip
         /// </summary>
-        [JsonProperty("PublicIp")]
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
         public string PublicIp{ get; set; }
 
         /// <summary>
         /// 节点id
         /// </summary>
-        [JsonProperty("NodeID")]
+        [Newtonsoft.Json.JsonProperty("NodeID")]
         public string NodeID{ get; set; }
 
         /// <summary>
         /// podip
         /// </summary>
-        [JsonProperty("PodIP")]
+        [Newtonsoft.Json.JsonProperty("PodIP")]
         public string PodIP{ get; set; }
 
         /// <summary>
         /// pod名称
         /// </summary>
-        [JsonProperty("PodName")]
+        [Newtonsoft.Json.JsonProperty("PodName")]
         public string PodName{ get; set; }
 
         /// <summary>
         /// 节点类型
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 超级节点唯一id
         /// </summary>
-        [JsonProperty("NodeUniqueID")]
+        [Newtonsoft.Json.JsonProperty("NodeUniqueID")]
         public string NodeUniqueID{ get; set; }
 
 

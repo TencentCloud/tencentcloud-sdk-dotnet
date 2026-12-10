@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20191016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDBSpaceStatusRequest : AbstractModel
+    public class DescribeDBSpaceStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID 。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 时间段天数，截止日期为当日，默认为7天。
         /// </summary>
-        [JsonProperty("RangeDays")]
+        [Newtonsoft.Json.JsonProperty("RangeDays")]
         public long? RangeDays{ get; set; }
 
         /// <summary>
         /// 服务产品类型，支持值包括： "mysql" - 云数据库 MySQL， "cynosdb" - 云数据库 CynosDB  for MySQL，默认为"mysql"。
         /// </summary>
-        [JsonProperty("Product")]
+        [Newtonsoft.Json.JsonProperty("Product")]
         public string Product{ get; set; }
 
 

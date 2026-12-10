@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Tcbr.V20220217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServerManageTaskInfo : AbstractModel
+    public class ServerManageTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 环境Id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServerName")]
+        [Newtonsoft.Json.JsonProperty("ServerName")]
         public string ServerName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 变更类型
         /// </summary>
-        [JsonProperty("ChangeType")]
+        [Newtonsoft.Json.JsonProperty("ChangeType")]
         public string ChangeType{ get; set; }
 
         /// <summary>
         /// 发布类型
         /// </summary>
-        [JsonProperty("ReleaseType")]
+        [Newtonsoft.Json.JsonProperty("ReleaseType")]
         public string ReleaseType{ get; set; }
 
         /// <summary>
         /// 部署类型
         /// </summary>
-        [JsonProperty("DeployType")]
+        [Newtonsoft.Json.JsonProperty("DeployType")]
         public string DeployType{ get; set; }
 
         /// <summary>
         /// 上一个版本名
         /// </summary>
-        [JsonProperty("PreVersionName")]
+        [Newtonsoft.Json.JsonProperty("PreVersionName")]
         public string PreVersionName{ get; set; }
 
         /// <summary>
         /// 版本名
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// 流水线Id
         /// </summary>
-        [JsonProperty("PipelineId")]
+        [Newtonsoft.Json.JsonProperty("PipelineId")]
         public long? PipelineId{ get; set; }
 
         /// <summary>
         /// 流水线任务Id
         /// </summary>
-        [JsonProperty("PipelineTaskId")]
+        [Newtonsoft.Json.JsonProperty("PipelineTaskId")]
         public long? PipelineTaskId{ get; set; }
 
         /// <summary>
         /// 发布单Id
         /// </summary>
-        [JsonProperty("ReleaseId")]
+        [Newtonsoft.Json.JsonProperty("ReleaseId")]
         public long? ReleaseId{ get; set; }
 
         /// <summary>
         /// 状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 步骤信息
         /// </summary>
-        [JsonProperty("Steps")]
+        [Newtonsoft.Json.JsonProperty("Steps")]
         public TaskStepInfo[] Steps{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
         /// <summary>
         /// 操作标识
         /// </summary>
-        [JsonProperty("OperatorRemark")]
+        [Newtonsoft.Json.JsonProperty("OperatorRemark")]
         public string OperatorRemark{ get; set; }
 
 

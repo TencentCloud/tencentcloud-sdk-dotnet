@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUserUsageCntRequest : AbstractModel
+    public class DescribeUserUsageCntRequest : TencentCloud.Common.AbstractModel
     {
         
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cvm.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisasterRecoverGroupQuota : AbstractModel
+    public class DisasterRecoverGroupQuota : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可创建置放群组数量的上限。
         /// </summary>
-        [JsonProperty("GroupQuota")]
+        [Newtonsoft.Json.JsonProperty("GroupQuota")]
         public long? GroupQuota{ get; set; }
 
         /// <summary>
         /// 当前用户已经创建的置放群组数量。
         /// </summary>
-        [JsonProperty("CurrentNum")]
+        [Newtonsoft.Json.JsonProperty("CurrentNum")]
         public long? CurrentNum{ get; set; }
 
         /// <summary>
         /// 物理机类型容灾组内实例的配额数。
         /// </summary>
-        [JsonProperty("CvmInHostGroupQuota")]
+        [Newtonsoft.Json.JsonProperty("CvmInHostGroupQuota")]
         public long? CvmInHostGroupQuota{ get; set; }
 
         /// <summary>
         /// 交换机类型容灾组内实例的配额数。
         /// </summary>
-        [JsonProperty("CvmInSwitchGroupQuota")]
+        [Newtonsoft.Json.JsonProperty("CvmInSwitchGroupQuota")]
         public long? CvmInSwitchGroupQuota{ get; set; }
 
         /// <summary>
         /// 机架类型容灾组内实例的配额数。
         /// </summary>
-        [JsonProperty("CvmInRackGroupQuota")]
+        [Newtonsoft.Json.JsonProperty("CvmInRackGroupQuota")]
         public long? CvmInRackGroupQuota{ get; set; }
 
 

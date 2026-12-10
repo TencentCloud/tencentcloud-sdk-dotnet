@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RolePrivilege : AbstractModel
+    public class RolePrivilege : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源</p>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public RoleResource Resource{ get; set; }
 
         /// <summary>
         /// <p>动作</p>
         /// </summary>
-        [JsonProperty("Actions")]
+        [Newtonsoft.Json.JsonProperty("Actions")]
         public string[] Actions{ get; set; }
 
 

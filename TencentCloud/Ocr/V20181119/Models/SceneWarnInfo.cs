@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneWarnInfo : AbstractModel
+    public class SceneWarnInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否存在该提示</p>
         /// </summary>
-        [JsonProperty("IsWarn")]
+        [Newtonsoft.Json.JsonProperty("IsWarn")]
         public bool? IsWarn{ get; set; }
 
         /// <summary>
         /// <p>风险程度（0-1）</p>
         /// </summary>
-        [JsonProperty("RiskConfidence")]
+        [Newtonsoft.Json.JsonProperty("RiskConfidence")]
         public float? RiskConfidence{ get; set; }
 
         /// <summary>
         /// <p>提示位置四点坐标，仅部分提示类型支持返回提示位置坐标</p>
         /// </summary>
-        [JsonProperty("Polygon")]
+        [Newtonsoft.Json.JsonProperty("Polygon")]
         public Polygon[] Polygon{ get; set; }
 
 

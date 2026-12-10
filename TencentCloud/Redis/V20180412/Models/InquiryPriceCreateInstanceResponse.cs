@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquiryPriceCreateInstanceResponse : AbstractModel
+    public class InquiryPriceCreateInstanceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>折扣后价格</p>
         /// </summary>
-        [JsonProperty("Price")]
+        [Newtonsoft.Json.JsonProperty("Price")]
         public float? Price{ get; set; }
 
         /// <summary>
         /// <p>高精度折扣后价格</p>
         /// </summary>
-        [JsonProperty("HighPrecisionPrice")]
+        [Newtonsoft.Json.JsonProperty("HighPrecisionPrice")]
         public float? HighPrecisionPrice{ get; set; }
 
         /// <summary>
         /// <p>原价</p>
         /// </summary>
-        [JsonProperty("OriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("OriginalPrice")]
         public float? OriginalPrice{ get; set; }
 
         /// <summary>
         /// <p>高精度原价</p>
         /// </summary>
-        [JsonProperty("HighPrecisionOriginalPrice")]
+        [Newtonsoft.Json.JsonProperty("HighPrecisionOriginalPrice")]
         public float? HighPrecisionOriginalPrice{ get; set; }
 
         /// <summary>
         /// <p>币种</p>
         /// </summary>
-        [JsonProperty("Currency")]
+        [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }
 
         /// <summary>
         /// <p>价格金额单位</p><ul><li>pent: 分</li><li>microPent: 微分</li></ul>
         /// </summary>
-        [JsonProperty("AmountUnit")]
+        [Newtonsoft.Json.JsonProperty("AmountUnit")]
         public string AmountUnit{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

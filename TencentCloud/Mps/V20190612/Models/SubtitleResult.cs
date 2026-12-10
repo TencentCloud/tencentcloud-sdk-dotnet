@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubtitleResult : AbstractModel
+    public class SubtitleResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>字幕文件语言</p>
         /// </summary>
-        [JsonProperty("Language")]
+        [Newtonsoft.Json.JsonProperty("Language")]
         public string Language{ get; set; }
 
         /// <summary>
         /// <p>处理是否成功</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>字幕文件路径。</p>
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// <p>字幕压制视频路径。</p>
         /// </summary>
-        [JsonProperty("SubtitleEmbedPath")]
+        [Newtonsoft.Json.JsonProperty("SubtitleEmbedPath")]
         public string SubtitleEmbedPath{ get; set; }
 
         /// <summary>
         /// <p>字幕文件FileId。</p>
         /// </summary>
-        [JsonProperty("SubtitleFileId")]
+        [Newtonsoft.Json.JsonProperty("SubtitleFileId")]
         public string SubtitleFileId{ get; set; }
 
 

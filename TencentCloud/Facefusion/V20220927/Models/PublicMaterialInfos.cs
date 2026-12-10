@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PublicMaterialInfos : AbstractModel
+    public class PublicMaterialInfos : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 素材Id
         /// </summary>
-        [JsonProperty("MaterialId")]
+        [Newtonsoft.Json.JsonProperty("MaterialId")]
         public string MaterialId{ get; set; }
 
         /// <summary>
@@ -46,37 +44,37 @@ namespace TencentCloud.Facefusion.V20220927.Models
         /// 32  视频素材预处理失败
         /// 33  角色不在视频中
         /// </summary>
-        [JsonProperty("MaterialStatus")]
+        [Newtonsoft.Json.JsonProperty("MaterialStatus")]
         public long? MaterialStatus{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 人脸信息
         /// </summary>
-        [JsonProperty("MaterialFaceList")]
+        [Newtonsoft.Json.JsonProperty("MaterialFaceList")]
         public MaterialFaces[] MaterialFaceList{ get; set; }
 
         /// <summary>
         /// 素材名
         /// </summary>
-        [JsonProperty("MaterialName")]
+        [Newtonsoft.Json.JsonProperty("MaterialName")]
         public string MaterialName{ get; set; }
 
         /// <summary>
         /// 审核原因
         /// </summary>
-        [JsonProperty("AuditResult")]
+        [Newtonsoft.Json.JsonProperty("AuditResult")]
         public string AuditResult{ get; set; }
 
 

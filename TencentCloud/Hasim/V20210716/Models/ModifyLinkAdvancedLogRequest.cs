@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hasim.V20210716.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLinkAdvancedLogRequest : AbstractModel
+    public class ModifyLinkAdvancedLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云兔ID
         /// </summary>
-        [JsonProperty("LinkID")]
+        [Newtonsoft.Json.JsonProperty("LinkID")]
         public long? LinkID{ get; set; }
 
         /// <summary>
         /// 是否激活高级日志 0 关闭 1激活
         /// </summary>
-        [JsonProperty("IsAdLog")]
+        [Newtonsoft.Json.JsonProperty("IsAdLog")]
         public long? IsAdLog{ get; set; }
 
 

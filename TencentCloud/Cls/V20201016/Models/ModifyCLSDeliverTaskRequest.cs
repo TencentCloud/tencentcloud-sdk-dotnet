@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCLSDeliverTaskRequest : AbstractModel
+    public class ModifyCLSDeliverTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务id</p>
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// <p>任务名称</p><p>参数格式：<code>^[a-zA-Z0-9_-]{1,64}$</code></p>
         /// </summary>
-        [JsonProperty("TaskName")]
+        [Newtonsoft.Json.JsonProperty("TaskName")]
         public string TaskName{ get; set; }
 
         /// <summary>
         /// <p>源主题信息</p>
         /// </summary>
-        [JsonProperty("SourceTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("SourceTopicConfig")]
         public SourceTopicConfig SourceTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>目标主题信息</p>
         /// </summary>
-        [JsonProperty("TargetTopicConfig")]
+        [Newtonsoft.Json.JsonProperty("TargetTopicConfig")]
         public TargetTopicConfig TargetTopicConfig{ get; set; }
 
         /// <summary>
         /// <p>投递规则</p>
         /// </summary>
-        [JsonProperty("DeliverRule")]
+        [Newtonsoft.Json.JsonProperty("DeliverRule")]
         public DeliverRule DeliverRule{ get; set; }
 
         /// <summary>
         /// <p>状态</p><p>枚举值：</p><ul><li>0： 运行</li><li>1： 暂停</li></ul>
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public ulong? Enable{ get; set; }
 
         /// <summary>
         /// <p>是否开启投递服务日志。</p><p>枚举值：</p><ul><li>1： 关闭</li><li>2： 开启</li></ul>
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
 

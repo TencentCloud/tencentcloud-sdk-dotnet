@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserCallRecord : AbstractModel
+    public class UserCallRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用源IP
         /// </summary>
-        [JsonProperty("SourceIP")]
+        [Newtonsoft.Json.JsonProperty("SourceIP")]
         public string SourceIP{ get; set; }
 
         /// <summary>
@@ -35,68 +33,68 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0:控制台调用
         /// 1:API
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public long? EventType{ get; set; }
 
         /// <summary>
         /// 调用次数
         /// </summary>
-        [JsonProperty("CallCount")]
+        [Newtonsoft.Json.JsonProperty("CallCount")]
         public long? CallCount{ get; set; }
 
         /// <summary>
         /// 调用错误码
         /// 0表示成功
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// 首次调用时间
         /// </summary>
-        [JsonProperty("FirstCallTime")]
+        [Newtonsoft.Json.JsonProperty("FirstCallTime")]
         public string FirstCallTime{ get; set; }
 
         /// <summary>
         /// 最后调用时间
         /// </summary>
-        [JsonProperty("LastCallTime")]
+        [Newtonsoft.Json.JsonProperty("LastCallTime")]
         public string LastCallTime{ get; set; }
 
         /// <summary>
         /// 调用源IP备注
         /// </summary>
-        [JsonProperty("SourceIPRemark")]
+        [Newtonsoft.Json.JsonProperty("SourceIPRemark")]
         public string SourceIPRemark{ get; set; }
 
         /// <summary>
         /// 调用源IP地域
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// 用户/角色名称
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 聚合日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// appid
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// 运营商
         /// </summary>
-        [JsonProperty("ISP")]
+        [Newtonsoft.Json.JsonProperty("ISP")]
         public string ISP{ get; set; }
 
 

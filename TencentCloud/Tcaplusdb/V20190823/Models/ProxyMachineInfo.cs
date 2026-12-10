@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProxyMachineInfo : AbstractModel
+    public class ProxyMachineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 唯一id
         /// </summary>
-        [JsonProperty("ProxyUid")]
+        [Newtonsoft.Json.JsonProperty("ProxyUid")]
         public string ProxyUid{ get; set; }
 
         /// <summary>
         /// 机器类型
         /// </summary>
-        [JsonProperty("MachineType")]
+        [Newtonsoft.Json.JsonProperty("MachineType")]
         public string MachineType{ get; set; }
 
         /// <summary>
         /// 可分配proxy资源数
         /// </summary>
-        [JsonProperty("AvailableCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableCount")]
         public long? AvailableCount{ get; set; }
 
 

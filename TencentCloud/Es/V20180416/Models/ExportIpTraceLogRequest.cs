@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExportIpTraceLogRequest : AbstractModel
+    public class ExportIpTraceLogRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ES集群ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>起始偏移量</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>数据条数</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>访问IP</p>
         /// </summary>
-        [JsonProperty("RemoteIp")]
+        [Newtonsoft.Json.JsonProperty("RemoteIp")]
         public string[] RemoteIp{ get; set; }
 
         /// <summary>
         /// <p>Request/Response 请求/返回, 非必填</p>
         /// </summary>
-        [JsonProperty("TraceType")]
+        [Newtonsoft.Json.JsonProperty("TraceType")]
         public string[] TraceType{ get; set; }
 
         /// <summary>
         /// <p>Public/Private 公网访问/内网访问, 非必填</p>
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string[] NetType{ get; set; }
 
         /// <summary>
         /// <p>POST/GET/PUT/DELETE/HEAD/OPTIONS/PATCH/CONNECT/TRACE/CONNECT等, 非必填</p>
         /// </summary>
-        [JsonProperty("ReqTypeOrRspStatus")]
+        [Newtonsoft.Json.JsonProperty("ReqTypeOrRspStatus")]
         public string[] ReqTypeOrRspStatus{ get; set; }
 
         /// <summary>
         /// <p>关键字模糊查询，支持Lucene Query String</p>
         /// </summary>
-        [JsonProperty("SearchKey")]
+        [Newtonsoft.Json.JsonProperty("SearchKey")]
         public string SearchKey{ get; set; }
 
         /// <summary>
         /// <p>uri搜索</p>
         /// </summary>
-        [JsonProperty("Uri")]
+        [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
         /// <p>集群节点IP</p>
         /// </summary>
-        [JsonProperty("NodeIp")]
+        [Newtonsoft.Json.JsonProperty("NodeIp")]
         public string[] NodeIp{ get; set; }
 
 

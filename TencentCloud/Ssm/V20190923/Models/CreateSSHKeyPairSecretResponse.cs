@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ssm.V20190923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateSSHKeyPairSecretResponse : AbstractModel
+    public class CreateSSHKeyPairSecretResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建的凭据名称。</p>
         /// </summary>
-        [JsonProperty("SecretName")]
+        [Newtonsoft.Json.JsonProperty("SecretName")]
         public string SecretName{ get; set; }
 
         /// <summary>
         /// <p>创建的SSH密钥ID。</p>
         /// </summary>
-        [JsonProperty("SSHKeyID")]
+        [Newtonsoft.Json.JsonProperty("SSHKeyID")]
         public string SSHKeyID{ get; set; }
 
         /// <summary>
         /// <p>创建的SSH密钥名称。</p>
         /// </summary>
-        [JsonProperty("SSHKeyName")]
+        [Newtonsoft.Json.JsonProperty("SSHKeyName")]
         public string SSHKeyName{ get; set; }
 
         /// <summary>
         /// <p>标签操作的返回码. 0: 成功；1: 内部错误；2: 业务处理错误</p>
         /// </summary>
-        [JsonProperty("TagCode")]
+        [Newtonsoft.Json.JsonProperty("TagCode")]
         public ulong? TagCode{ get; set; }
 
         /// <summary>
         /// <p>标签操作的返回信息。</p>
         /// </summary>
-        [JsonProperty("TagMsg")]
+        [Newtonsoft.Json.JsonProperty("TagMsg")]
         public string TagMsg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

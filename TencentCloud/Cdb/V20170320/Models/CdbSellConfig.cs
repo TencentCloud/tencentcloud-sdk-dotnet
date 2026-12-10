@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CdbSellConfig : AbstractModel
+    public class CdbSellConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 内存大小，单位为MB
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// CPU核心数
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 磁盘最小规格，单位为GB
         /// </summary>
-        [JsonProperty("VolumeMin")]
+        [Newtonsoft.Json.JsonProperty("VolumeMin")]
         public long? VolumeMin{ get; set; }
 
         /// <summary>
         /// 磁盘最大规格，单位为GB
         /// </summary>
-        [JsonProperty("VolumeMax")]
+        [Newtonsoft.Json.JsonProperty("VolumeMax")]
         public long? VolumeMax{ get; set; }
 
         /// <summary>
         /// 磁盘步长，单位为GB
         /// </summary>
-        [JsonProperty("VolumeStep")]
+        [Newtonsoft.Json.JsonProperty("VolumeStep")]
         public long? VolumeStep{ get; set; }
 
         /// <summary>
         /// 每秒IO数量
         /// </summary>
-        [JsonProperty("Iops")]
+        [Newtonsoft.Json.JsonProperty("Iops")]
         public long? Iops{ get; set; }
 
         /// <summary>
         /// 应用场景描述
         /// </summary>
-        [JsonProperty("Info")]
+        [Newtonsoft.Json.JsonProperty("Info")]
         public string Info{ get; set; }
 
         /// <summary>
         /// 状态值，0 表示该规格对外售卖
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 实例类型，可能的取值范围有：UNIVERSAL (通用型), EXCLUSIVE (独享型), BASIC (基础型), BASIC_V2 (基础型v2)
         /// </summary>
-        [JsonProperty("DeviceType")]
+        [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
         /// 引擎类型描述，可能的取值范围有：Innodb，RocksDB
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// 售卖规格Id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Cbs.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ApplySnapshotGroupRequest : AbstractModel
+    public class ApplySnapshotGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回滚的快照组ID。
         /// </summary>
-        [JsonProperty("SnapshotGroupId")]
+        [Newtonsoft.Json.JsonProperty("SnapshotGroupId")]
         public string SnapshotGroupId{ get; set; }
 
         /// <summary>
         /// 回滚的快照组关联的快照ID，及快照对应的原云硬盘ID列表。
         /// </summary>
-        [JsonProperty("ApplyDisks")]
+        [Newtonsoft.Json.JsonProperty("ApplyDisks")]
         public ApplyDisk[] ApplyDisks{ get; set; }
 
         /// <summary>
         /// 回滚前是否执行自动关机。
         /// </summary>
-        [JsonProperty("AutoStopInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStopInstance")]
         public bool? AutoStopInstance{ get; set; }
 
         /// <summary>
         /// 回滚完成后是否自动开机。
         /// </summary>
-        [JsonProperty("AutoStartInstance")]
+        [Newtonsoft.Json.JsonProperty("AutoStartInstance")]
         public bool? AutoStartInstance{ get; set; }
 
 

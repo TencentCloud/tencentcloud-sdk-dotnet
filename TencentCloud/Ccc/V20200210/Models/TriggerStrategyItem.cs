@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerStrategyItem : AbstractModel
+    public class TriggerStrategyItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>http 接口相关参数</p>
         /// </summary>
-        [JsonProperty("InterfaceConfig")]
+        [Newtonsoft.Json.JsonProperty("InterfaceConfig")]
         public HttpCallbackConfig InterfaceConfig{ get; set; }
 
         /// <summary>
         /// <p>挂断类型</p>
         /// </summary>
-        [JsonProperty("HangupTypes")]
+        [Newtonsoft.Json.JsonProperty("HangupTypes")]
         public string[] HangupTypes{ get; set; }
 
         /// <summary>
         /// <p>通话标签</p>
         /// </summary>
-        [JsonProperty("CallTags")]
+        [Newtonsoft.Json.JsonProperty("CallTags")]
         public RetryTagItem[] CallTags{ get; set; }
 
         /// <summary>
         /// <p>触发模式</p><p>枚举值：</p><ul><li>ONCE_PER_NUMBER： 每个号码仅第一次命中条件时触发</li><li>ALWAYS_ON_MATCH： 每次命中条件均触发</li></ul>
         /// </summary>
-        [JsonProperty("TriggerMode")]
+        [Newtonsoft.Json.JsonProperty("TriggerMode")]
         public string TriggerMode{ get; set; }
 
 

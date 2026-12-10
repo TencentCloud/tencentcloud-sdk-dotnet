@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceGroupDetail : AbstractModel
+    public class ComplianceGroupDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 模板名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 模板类型
         /// </summary>
-        [JsonProperty("ComplianceGroupType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupType")]
         public long? ComplianceGroupType{ get; set; }
 
         /// <summary>
         /// 模板分级方案id
         /// </summary>
-        [JsonProperty("LevelGroupId")]
+        [Newtonsoft.Json.JsonProperty("LevelGroupId")]
         public ulong? LevelGroupId{ get; set; }
 
         /// <summary>
         /// 模板分级方案名称
         /// </summary>
-        [JsonProperty("LevelGroupName")]
+        [Newtonsoft.Json.JsonProperty("LevelGroupName")]
         public string LevelGroupName{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 是否开启别名
         /// </summary>
-        [JsonProperty("IsAlias")]
+        [Newtonsoft.Json.JsonProperty("IsAlias")]
         public bool? IsAlias{ get; set; }
 
 

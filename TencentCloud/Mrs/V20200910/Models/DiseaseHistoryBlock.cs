@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiseaseHistoryBlock : AbstractModel
+    public class DiseaseHistoryBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主要病史
         /// </summary>
-        [JsonProperty("MainDiseaseHistory")]
+        [Newtonsoft.Json.JsonProperty("MainDiseaseHistory")]
         public MainDiseaseHistoryBlock MainDiseaseHistory{ get; set; }
 
         /// <summary>
         /// 过敏史
         /// </summary>
-        [JsonProperty("AllergyHistory")]
+        [Newtonsoft.Json.JsonProperty("AllergyHistory")]
         public MainDiseaseHistoryBlock AllergyHistory{ get; set; }
 
         /// <summary>
         /// 注射史
         /// </summary>
-        [JsonProperty("InfectHistory")]
+        [Newtonsoft.Json.JsonProperty("InfectHistory")]
         public MainDiseaseHistoryBlock InfectHistory{ get; set; }
 
         /// <summary>
         /// 手术史
         /// </summary>
-        [JsonProperty("SurgeryHistory")]
+        [Newtonsoft.Json.JsonProperty("SurgeryHistory")]
         public SurgeryHistoryBlock SurgeryHistory{ get; set; }
 
         /// <summary>
         /// 输血史
         /// </summary>
-        [JsonProperty("TransfusionHistory")]
+        [Newtonsoft.Json.JsonProperty("TransfusionHistory")]
         public TransfusionHistoryBlock TransfusionHistory{ get; set; }
 
 

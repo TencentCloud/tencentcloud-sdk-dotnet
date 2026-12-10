@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginProtectionInfo : AbstractModel
+    public class OriginProtectionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 域名列表。
         /// </summary>
-        [JsonProperty("Hosts")]
+        [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
         /// 代理ID列表。
         /// </summary>
-        [JsonProperty("ProxyIds")]
+        [Newtonsoft.Json.JsonProperty("ProxyIds")]
         public string[] ProxyIds{ get; set; }
 
         /// <summary>
         /// 当前版本的IP白名单。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CurrentIPWhitelist")]
+        [Newtonsoft.Json.JsonProperty("CurrentIPWhitelist")]
         public IPWhitelist CurrentIPWhitelist{ get; set; }
 
         /// <summary>
@@ -54,7 +52,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true ：需要更新IP白名单 ；</li>
         /// <li>false ：无需更新IP白名单。</li>
         /// </summary>
-        [JsonProperty("NeedUpdate")]
+        [Newtonsoft.Json.JsonProperty("NeedUpdate")]
         public bool? NeedUpdate{ get; set; }
 
         /// <summary>
@@ -63,7 +61,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>offline ：源站防护已停用 ；</li>
         /// <li>nonactivate ：源站防护未激活，仅在从未使用过源站防护功能的站点调用中返回。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
@@ -71,14 +69,14 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>true ：支持 ；</li>
         /// <li>false ：不支持。</li>
         /// </summary>
-        [JsonProperty("PlanSupport")]
+        [Newtonsoft.Json.JsonProperty("PlanSupport")]
         public bool? PlanSupport{ get; set; }
 
         /// <summary>
         /// 最新IP白名单与当前IP白名单的对比。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiffIPWhitelist")]
+        [Newtonsoft.Json.JsonProperty("DiffIPWhitelist")]
         public DiffIPWhitelist DiffIPWhitelist{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PortRanges : AbstractModel
+    public class PortRanges : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 起始端口。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FromPort")]
+        [Newtonsoft.Json.JsonProperty("FromPort")]
         public ulong? FromPort{ get; set; }
 
         /// <summary>
         /// 终点端口。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ToPort")]
+        [Newtonsoft.Json.JsonProperty("ToPort")]
         public ulong? ToPort{ get; set; }
 
 

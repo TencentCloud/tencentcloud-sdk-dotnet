@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUinInWhitelistRequest : AbstractModel
+    public class DescribeUinInWhitelistRequest : TencentCloud.Common.AbstractModel
     {
         
 

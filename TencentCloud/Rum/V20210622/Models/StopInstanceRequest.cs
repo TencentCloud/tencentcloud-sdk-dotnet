@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StopInstanceRequest : AbstractModel
+    public class StopInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需要停止的实例id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 修改是否包括白名单
         /// </summary>
-        [JsonProperty("IsModifyAll")]
+        [Newtonsoft.Json.JsonProperty("IsModifyAll")]
         public bool? IsModifyAll{ get; set; }
 
 

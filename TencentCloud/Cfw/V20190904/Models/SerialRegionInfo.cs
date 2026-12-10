@@ -17,57 +17,55 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SerialRegionInfo : AbstractModel
+    public class SerialRegionInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>分配带宽值 单位Mbps</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Width")]
+        [Newtonsoft.Json.JsonProperty("Width")]
         public long? Width{ get; set; }
 
         /// <summary>
         /// <p>弹性开关</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ElasticSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
         public long? ElasticSwitch{ get; set; }
 
         /// <summary>
         /// <p>弹性带宽上限，单位Mbps</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ElasticBandwidth")]
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
         public long? ElasticBandwidth{ get; set; }
 
         /// <summary>
         /// <p>七天入向峰值带宽，单位bps</p>
         /// </summary>
-        [JsonProperty("InFlowMax")]
+        [Newtonsoft.Json.JsonProperty("InFlowMax")]
         public long? InFlowMax{ get; set; }
 
         /// <summary>
         /// <p>七天出向峰值带宽，单位bps</p>
         /// </summary>
-        [JsonProperty("OutFlowMax")]
+        [Newtonsoft.Json.JsonProperty("OutFlowMax")]
         public long? OutFlowMax{ get; set; }
 
         /// <summary>
         /// <p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
         /// </summary>
-        [JsonProperty("ElasticTrafficSwitch")]
+        [Newtonsoft.Json.JsonProperty("ElasticTrafficSwitch")]
         public long? ElasticTrafficSwitch{ get; set; }
 
 

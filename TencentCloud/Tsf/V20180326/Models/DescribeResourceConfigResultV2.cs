@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeResourceConfigResultV2 : AbstractModel
+    public class DescribeResourceConfigResultV2 : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// STS参数配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sts")]
+        [Newtonsoft.Json.JsonProperty("Sts")]
         public DescribeResourceConfigSts Sts{ get; set; }
 
         /// <summary>
         /// 许可信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("License")]
+        [Newtonsoft.Json.JsonProperty("License")]
         public DescribeResourceConfigLicense License{ get; set; }
 
         /// <summary>
         /// 部署组相关的参数配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Group")]
+        [Newtonsoft.Json.JsonProperty("Group")]
         public GroupResourceConfig Group{ get; set; }
 
         /// <summary>
         /// 实例相关的参数配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Instance")]
+        [Newtonsoft.Json.JsonProperty("Instance")]
         public InstanceResourceConfig Instance{ get; set; }
 
         /// <summary>
         /// Cluster相关配置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Cluster")]
+        [Newtonsoft.Json.JsonProperty("Cluster")]
         public DescribeResourceConfigCluster Cluster{ get; set; }
 
         /// <summary>
         /// 程序包相关配置信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Package")]
+        [Newtonsoft.Json.JsonProperty("Package")]
         public PackageConfig Package{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Omics.V20221128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnvironmentConfig : AbstractModel
+    public class EnvironmentConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络配置。
         /// </summary>
-        [JsonProperty("VPCOption")]
+        [Newtonsoft.Json.JsonProperty("VPCOption")]
         public VPCOption VPCOption{ get; set; }
 
         /// <summary>
         /// 计算集群配置。
         /// </summary>
-        [JsonProperty("ClusterOption")]
+        [Newtonsoft.Json.JsonProperty("ClusterOption")]
         public ClusterOption ClusterOption{ get; set; }
 
         /// <summary>
         /// 数据库配置。
         /// </summary>
-        [JsonProperty("DatabaseOption")]
+        [Newtonsoft.Json.JsonProperty("DatabaseOption")]
         public DatabaseOption DatabaseOption{ get; set; }
 
         /// <summary>
         /// 存储配置。
         /// </summary>
-        [JsonProperty("StorageOption")]
+        [Newtonsoft.Json.JsonProperty("StorageOption")]
         public StorageOption StorageOption{ get; set; }
 
         /// <summary>
         /// 云服务器配置。
         /// </summary>
-        [JsonProperty("CVMOption")]
+        [Newtonsoft.Json.JsonProperty("CVMOption")]
         public CVMOption CVMOption{ get; set; }
 
         /// <summary>
         /// 安全组配置。
         /// </summary>
-        [JsonProperty("SecurityGroupOption")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupOption")]
         public SecurityGroupOption SecurityGroupOption{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Postgres.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeliverSummary : AbstractModel
+    public class DeliverSummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>投递消费者，当前仅支持CLS</p>
         /// </summary>
-        [JsonProperty("DeliverConsumer")]
+        [Newtonsoft.Json.JsonProperty("DeliverConsumer")]
         public string DeliverConsumer{ get; set; }
 
         /// <summary>
         /// <p>投递消费者名称，当前仅支持CLS</p>
         /// </summary>
-        [JsonProperty("DeliverConsumerName")]
+        [Newtonsoft.Json.JsonProperty("DeliverConsumerName")]
         public string DeliverConsumerName{ get; set; }
 
         /// <summary>
         /// <p>投递类型当前仅支持mq</p>
         /// </summary>
-        [JsonProperty("DeliverType")]
+        [Newtonsoft.Json.JsonProperty("DeliverType")]
         public string DeliverType{ get; set; }
 
         /// <summary>
         /// <p>投递子类型，当前仅支持CLS</p>
         /// </summary>
-        [JsonProperty("DeliverSubType")]
+        [Newtonsoft.Json.JsonProperty("DeliverSubType")]
         public string DeliverSubType{ get; set; }
 
         /// <summary>
         /// <p>投递报错</p>
         /// </summary>
-        [JsonProperty("DeliverError")]
+        [Newtonsoft.Json.JsonProperty("DeliverError")]
         public string DeliverError{ get; set; }
 
 

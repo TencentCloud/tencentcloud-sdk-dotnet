@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssetRiskContent : AbstractModel
+    public class AssetRiskContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险引擎</p>
         /// </summary>
-        [JsonProperty("EngineType")]
+        [Newtonsoft.Json.JsonProperty("EngineType")]
         public string EngineType{ get; set; }
 
         /// <summary>
         /// <p>风险引擎下具体风险分布</p>
         /// </summary>
-        [JsonProperty("Risks")]
+        [Newtonsoft.Json.JsonProperty("Risks")]
         public AssetRiskInfo[] Risks{ get; set; }
 
         /// <summary>
         /// <p>资产ID</p>
         /// </summary>
-        [JsonProperty("AssetRID")]
+        [Newtonsoft.Json.JsonProperty("AssetRID")]
         public string AssetRID{ get; set; }
 
 

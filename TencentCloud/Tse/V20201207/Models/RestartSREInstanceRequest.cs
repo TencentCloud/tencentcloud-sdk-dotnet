@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RestartSREInstanceRequest : AbstractModel
+    public class RestartSREInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 微服务引擎实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 重启的环境类型（PROD，DEV，UAT等）
         /// </summary>
-        [JsonProperty("EnvTypes")]
+        [Newtonsoft.Json.JsonProperty("EnvTypes")]
         public string[] EnvTypes{ get; set; }
 
         /// <summary>
         /// 指定需要重启的实例节点（当前仅支持zk单节点重启）
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
 

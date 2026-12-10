@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeploymentConfig : AbstractModel
+    public class DeploymentConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>容器配置</p>
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public ContainerInfo Container{ get; set; }
 
         /// <summary>
         /// <p>容器数量</p>
         /// </summary>
-        [JsonProperty("ContainerCount")]
+        [Newtonsoft.Json.JsonProperty("ContainerCount")]
         public long? ContainerCount{ get; set; }
 
 

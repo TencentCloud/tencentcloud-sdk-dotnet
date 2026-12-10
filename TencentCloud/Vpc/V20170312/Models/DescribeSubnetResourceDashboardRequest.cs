@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubnetResourceDashboardRequest : AbstractModel
+    public class DescribeSubnetResourceDashboardRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Subnet实例ID，例如：subnet-f1xjkw1b。</p>
         /// </summary>
-        [JsonProperty("SubnetIds")]
+        [Newtonsoft.Json.JsonProperty("SubnetIds")]
         public string[] SubnetIds{ get; set; }
 
 

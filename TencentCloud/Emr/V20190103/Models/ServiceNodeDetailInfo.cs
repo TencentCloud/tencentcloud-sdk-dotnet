@@ -17,140 +17,138 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceNodeDetailInfo : AbstractModel
+    public class ServiceNodeDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 进程所在节点IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 进程类型
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public long? NodeType{ get; set; }
 
         /// <summary>
         /// 进程名称
         /// </summary>
-        [JsonProperty("NodeName")]
+        [Newtonsoft.Json.JsonProperty("NodeName")]
         public string NodeName{ get; set; }
 
         /// <summary>
         /// 服务组件状态
         /// </summary>
-        [JsonProperty("ServiceStatus")]
+        [Newtonsoft.Json.JsonProperty("ServiceStatus")]
         public long? ServiceStatus{ get; set; }
 
         /// <summary>
         /// 进程监控状态
         /// </summary>
-        [JsonProperty("MonitorStatus")]
+        [Newtonsoft.Json.JsonProperty("MonitorStatus")]
         public long? MonitorStatus{ get; set; }
 
         /// <summary>
         /// 服务组件状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 进程端口信息
         /// </summary>
-        [JsonProperty("PortsInfo")]
+        [Newtonsoft.Json.JsonProperty("PortsInfo")]
         public string PortsInfo{ get; set; }
 
         /// <summary>
         /// 最近重启时间
         /// </summary>
-        [JsonProperty("LastRestartTime")]
+        [Newtonsoft.Json.JsonProperty("LastRestartTime")]
         public string LastRestartTime{ get; set; }
 
         /// <summary>
         /// 节点类型
         /// </summary>
-        [JsonProperty("Flag")]
+        [Newtonsoft.Json.JsonProperty("Flag")]
         public long? Flag{ get; set; }
 
         /// <summary>
         /// 配置组ID
         /// </summary>
-        [JsonProperty("ConfGroupId")]
+        [Newtonsoft.Json.JsonProperty("ConfGroupId")]
         public long? ConfGroupId{ get; set; }
 
         /// <summary>
         /// 配置组名称
         /// </summary>
-        [JsonProperty("ConfGroupName")]
+        [Newtonsoft.Json.JsonProperty("ConfGroupName")]
         public string ConfGroupName{ get; set; }
 
         /// <summary>
         /// 节点是否需要重启
         /// </summary>
-        [JsonProperty("ConfStatus")]
+        [Newtonsoft.Json.JsonProperty("ConfStatus")]
         public long? ConfStatus{ get; set; }
 
         /// <summary>
         /// 进程探测信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceDetectionInfo")]
+        [Newtonsoft.Json.JsonProperty("ServiceDetectionInfo")]
         public ServiceProcessFunctionInfo[] ServiceDetectionInfo{ get; set; }
 
         /// <summary>
         /// 节点类型
         /// </summary>
-        [JsonProperty("NodeFlagFilter")]
+        [Newtonsoft.Json.JsonProperty("NodeFlagFilter")]
         public string NodeFlagFilter{ get; set; }
 
         /// <summary>
         /// 进程健康状态
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("HealthStatus")]
+        [Newtonsoft.Json.JsonProperty("HealthStatus")]
         public HealthStatus HealthStatus{ get; set; }
 
         /// <summary>
         /// 角色是否支持监控
         /// </summary>
-        [JsonProperty("IsSupportRoleMonitor")]
+        [Newtonsoft.Json.JsonProperty("IsSupportRoleMonitor")]
         public bool? IsSupportRoleMonitor{ get; set; }
 
         /// <summary>
         /// 暂停策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StopPolicies")]
+        [Newtonsoft.Json.JsonProperty("StopPolicies")]
         public RestartPolicy[] StopPolicies{ get; set; }
 
         /// <summary>
         /// 测试环境api强校验，现网没有，emrcc接口返回有。不加会报错
         /// </summary>
-        [JsonProperty("HAState")]
+        [Newtonsoft.Json.JsonProperty("HAState")]
         public string HAState{ get; set; }
 
         /// <summary>
         /// NameService名称
         /// </summary>
-        [JsonProperty("NameService")]
+        [Newtonsoft.Json.JsonProperty("NameService")]
         public string NameService{ get; set; }
 
         /// <summary>
         /// 是否支持联邦
         /// </summary>
-        [JsonProperty("IsFederation")]
+        [Newtonsoft.Json.JsonProperty("IsFederation")]
         public bool? IsFederation{ get; set; }
 
         /// <summary>
         /// datanode是否是维护状态
         /// </summary>
-        [JsonProperty("DataNodeMaintenanceState")]
+        [Newtonsoft.Json.JsonProperty("DataNodeMaintenanceState")]
         public long? DataNodeMaintenanceState{ get; set; }
 
 

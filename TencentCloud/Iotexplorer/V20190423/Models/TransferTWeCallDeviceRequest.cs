@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TransferTWeCallDeviceRequest : AbstractModel
+    public class TransferTWeCallDeviceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// sn信息，product_deviceName
         /// </summary>
-        [JsonProperty("TransferInDevice")]
+        [Newtonsoft.Json.JsonProperty("TransferInDevice")]
         public string TransferInDevice{ get; set; }
 
         /// <summary>
         /// sn信息，product_deviceName
         /// </summary>
-        [JsonProperty("TransferOutDevice")]
+        [Newtonsoft.Json.JsonProperty("TransferOutDevice")]
         public string TransferOutDevice{ get; set; }
 
 

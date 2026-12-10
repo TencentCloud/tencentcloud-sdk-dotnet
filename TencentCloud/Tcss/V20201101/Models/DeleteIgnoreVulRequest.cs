@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteIgnoreVulRequest : AbstractModel
+    public class DeleteIgnoreVulRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞PocID 信息列表
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public ModifyIgnoreVul[] List{ get; set; }
 
 

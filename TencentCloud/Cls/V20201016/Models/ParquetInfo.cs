@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ParquetInfo : AbstractModel
+    public class ParquetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ParquetKeyInfo数组
         /// </summary>
-        [JsonProperty("ParquetKeyInfo")]
+        [Newtonsoft.Json.JsonProperty("ParquetKeyInfo")]
         public ParquetKeyInfo[] ParquetKeyInfo{ get; set; }
 
 

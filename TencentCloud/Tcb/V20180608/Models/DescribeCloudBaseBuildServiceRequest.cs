@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCloudBaseBuildServiceRequest : AbstractModel
+    public class DescribeCloudBaseBuildServiceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 环境id
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ServiceName")]
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
         public string ServiceName{ get; set; }
 
         /// <summary>
         /// build类型,枚举值有: cloudbaserun, framework-ci
         /// </summary>
-        [JsonProperty("CIBusiness")]
+        [Newtonsoft.Json.JsonProperty("CIBusiness")]
         public string CIBusiness{ get; set; }
 
         /// <summary>
         /// 服务版本
         /// </summary>
-        [JsonProperty("ServiceVersion")]
+        [Newtonsoft.Json.JsonProperty("ServiceVersion")]
         public string ServiceVersion{ get; set; }
 
         /// <summary>
         /// 文件后缀
         /// </summary>
-        [JsonProperty("Suffix")]
+        [Newtonsoft.Json.JsonProperty("Suffix")]
         public string Suffix{ get; set; }
 
 

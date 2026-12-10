@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EvaluationTaskStatistics : AbstractModel
+    public class EvaluationTaskStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限范围内的逻辑任务总数
         /// </summary>
-        [JsonProperty("TotalTaskCount")]
+        [Newtonsoft.Json.JsonProperty("TotalTaskCount")]
         public long? TotalTaskCount{ get; set; }
 
         /// <summary>
         /// latest execution 状态为 COMPLETED 的逻辑任务数
         /// </summary>
-        [JsonProperty("CompletedTaskCount")]
+        [Newtonsoft.Json.JsonProperty("CompletedTaskCount")]
         public long? CompletedTaskCount{ get; set; }
 
         /// <summary>
         /// latest execution 状态为 EVALUATING 的逻辑任务数
         /// </summary>
-        [JsonProperty("EvaluatingTaskCount")]
+        [Newtonsoft.Json.JsonProperty("EvaluatingTaskCount")]
         public long? EvaluatingTaskCount{ get; set; }
 
         /// <summary>
         /// latest execution 由评测模板创建的逻辑任务数
         /// </summary>
-        [JsonProperty("TemplateTaskCount")]
+        [Newtonsoft.Json.JsonProperty("TemplateTaskCount")]
         public long? TemplateTaskCount{ get; set; }
 
 

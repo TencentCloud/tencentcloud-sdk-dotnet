@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cetcd.V20220325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEtcdRegionsRequest : AbstractModel
+    public class DescribeEtcdRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
 

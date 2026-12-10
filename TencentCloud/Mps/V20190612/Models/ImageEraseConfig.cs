@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageEraseConfig : AbstractModel
+    public class ImageEraseConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>图标擦除配置。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageEraseLogo")]
+        [Newtonsoft.Json.JsonProperty("ImageEraseLogo")]
         public ImageEraseLogoConfig ImageEraseLogo{ get; set; }
 
         /// <summary>
         /// <p>通用图像物体擦除</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ImageEraseObject")]
+        [Newtonsoft.Json.JsonProperty("ImageEraseObject")]
         public ImageEraseObjectConfig ImageEraseObject{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ServiceLimit : AbstractModel
+    public class ServiceLimit : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启实例层面限流限速，true or false。true 则 InstanceRpsLimit 必填， false 则 InstanceRpsLimit 不生效
         /// </summary>
-        [JsonProperty("EnableInstanceRpsLimit")]
+        [Newtonsoft.Json.JsonProperty("EnableInstanceRpsLimit")]
         public bool? EnableInstanceRpsLimit{ get; set; }
 
         /// <summary>
         /// 每个服务实例的 request per second 限速, 0 为不限流
         /// </summary>
-        [JsonProperty("InstanceRpsLimit")]
+        [Newtonsoft.Json.JsonProperty("InstanceRpsLimit")]
         public long? InstanceRpsLimit{ get; set; }
 
         /// <summary>
         /// 是否开启单实例最大并发数限制，true or false。true 则 InstanceReqLimit 必填， false 则 InstanceReqLimit 不生效
         /// </summary>
-        [JsonProperty("EnableInstanceReqLimit")]
+        [Newtonsoft.Json.JsonProperty("EnableInstanceReqLimit")]
         public bool? EnableInstanceReqLimit{ get; set; }
 
         /// <summary>
         /// 每个服务实例的最大并发
         /// </summary>
-        [JsonProperty("InstanceReqLimit")]
+        [Newtonsoft.Json.JsonProperty("InstanceReqLimit")]
         public long? InstanceReqLimit{ get; set; }
 
 

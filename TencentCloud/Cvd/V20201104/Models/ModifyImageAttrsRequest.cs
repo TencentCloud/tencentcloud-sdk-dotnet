@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cvd.V20201104.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyImageAttrsRequest : AbstractModel
+    public class ModifyImageAttrsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像id</p>
         /// </summary>
-        [JsonProperty("ImageId")]
+        [Newtonsoft.Json.JsonProperty("ImageId")]
         public string ImageId{ get; set; }
 
         /// <summary>
         /// <p>支持修改的属性列表为：{ImageName}</p>
         /// </summary>
-        [JsonProperty("Attrs")]
+        [Newtonsoft.Json.JsonProperty("Attrs")]
         public AttributeInfo[] Attrs{ get; set; }
 
 

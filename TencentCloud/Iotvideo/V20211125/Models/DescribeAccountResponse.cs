@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotvideo.V20211125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccountResponse : AbstractModel
+    public class DescribeAccountResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询的账号id
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 1线上计费，2线下计费
         /// </summary>
-        [JsonProperty("BillType")]
+        [Newtonsoft.Json.JsonProperty("BillType")]
         public ulong? BillType{ get; set; }
 
         /// <summary>
         /// 0未定义，1按套餐预付费，2按量后付费
         /// </summary>
-        [JsonProperty("BillMode")]
+        [Newtonsoft.Json.JsonProperty("BillMode")]
         public ulong? BillMode{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

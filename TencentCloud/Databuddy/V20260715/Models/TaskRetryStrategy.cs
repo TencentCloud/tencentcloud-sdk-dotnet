@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskRetryStrategy : AbstractModel
+    public class TaskRetryStrategy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最多重试次数，默认3
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxRetryTimes")]
+        [Newtonsoft.Json.JsonProperty("MaxRetryTimes")]
         public long? MaxRetryTimes{ get; set; }
 
         /// <summary>
         /// 重试之间等待时间，默认5
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryBetweenWaitTime")]
+        [Newtonsoft.Json.JsonProperty("RetryBetweenWaitTime")]
         public long? RetryBetweenWaitTime{ get; set; }
 
         /// <summary>
@@ -43,21 +41,21 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// 毫秒：MILLISECOND秒：SECOND分钟（默认）：MINUTE小时：HOUR
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RetryBetweenWaitTimeUnit")]
+        [Newtonsoft.Json.JsonProperty("RetryBetweenWaitTimeUnit")]
         public string RetryBetweenWaitTimeUnit{ get; set; }
 
         /// <summary>
         /// 任务运行失败时重试开关，默认为true
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskRunFailureRetrySwitch")]
+        [Newtonsoft.Json.JsonProperty("TaskRunFailureRetrySwitch")]
         public bool? TaskRunFailureRetrySwitch{ get; set; }
 
         /// <summary>
         /// 任务运行超时时重试开关，默认为false
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskRunTimeoutRetrySwitch")]
+        [Newtonsoft.Json.JsonProperty("TaskRunTimeoutRetrySwitch")]
         public bool? TaskRunTimeoutRetrySwitch{ get; set; }
 
 

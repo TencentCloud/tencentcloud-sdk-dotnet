@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AttachDetail : AbstractModel
+    public class AttachDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例已挂载弹性云盘数量
         /// </summary>
-        [JsonProperty("AttachedDiskCount")]
+        [Newtonsoft.Json.JsonProperty("AttachedDiskCount")]
         public long? AttachedDiskCount{ get; set; }
 
         /// <summary>
         /// 可挂载弹性云盘数量
         /// </summary>
-        [JsonProperty("MaxAttachCount")]
+        [Newtonsoft.Json.JsonProperty("MaxAttachCount")]
         public long? MaxAttachCount{ get; set; }
 
 

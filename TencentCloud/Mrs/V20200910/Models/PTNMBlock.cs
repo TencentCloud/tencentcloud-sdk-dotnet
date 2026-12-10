@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PTNMBlock : AbstractModel
+    public class PTNMBlock : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// PTNM分期
         /// </summary>
-        [JsonProperty("PTNMM")]
+        [Newtonsoft.Json.JsonProperty("PTNMM")]
         public string PTNMM{ get; set; }
 
         /// <summary>
         /// PTNM分期
         /// </summary>
-        [JsonProperty("PTNMN")]
+        [Newtonsoft.Json.JsonProperty("PTNMN")]
         public string PTNMN{ get; set; }
 
         /// <summary>
         /// PTNM分期
         /// </summary>
-        [JsonProperty("PTNMT")]
+        [Newtonsoft.Json.JsonProperty("PTNMT")]
         public string PTNMT{ get; set; }
 
 

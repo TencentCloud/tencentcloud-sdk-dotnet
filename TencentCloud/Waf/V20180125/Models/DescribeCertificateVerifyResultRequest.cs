@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCertificateVerifyResultRequest : AbstractModel
+    public class DescribeCertificateVerifyResultRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 域名
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// 证书类型，此参数和GmCertType不可同时为0。 0：不检测国际标准证书 1：证书来源为自有证书 2：证书来源为托管证书
         /// </summary>
-        [JsonProperty("CertType")]
+        [Newtonsoft.Json.JsonProperty("CertType")]
         public long? CertType{ get; set; }
 
         /// <summary>
         /// CertType为1时，需要填充此参数，表示自有证书的证书链
         /// </summary>
-        [JsonProperty("Certificate")]
+        [Newtonsoft.Json.JsonProperty("Certificate")]
         public string Certificate{ get; set; }
 
         /// <summary>
         /// CertType为2时，需要填充此参数，表示腾讯云SSL平台托管的证书id
         /// </summary>
-        [JsonProperty("CertID")]
+        [Newtonsoft.Json.JsonProperty("CertID")]
         public string CertID{ get; set; }
 
         /// <summary>
         /// CertType为1时，需要填充此参数，表示自有证书的私钥
         /// </summary>
-        [JsonProperty("PrivateKey")]
+        [Newtonsoft.Json.JsonProperty("PrivateKey")]
         public string PrivateKey{ get; set; }
 
         /// <summary>
         /// 国密证书类型，此参数和CertType不可同时为0。0：不检测国密证书 1：证书来源为自有国密证书 2：证书来源为托管国密证书
         /// </summary>
-        [JsonProperty("GmCertType")]
+        [Newtonsoft.Json.JsonProperty("GmCertType")]
         public long? GmCertType{ get; set; }
 
         /// <summary>
         /// GmCertType为1时，需要填充此参数，表示自有国密证书的证书链
         /// </summary>
-        [JsonProperty("GmCert")]
+        [Newtonsoft.Json.JsonProperty("GmCert")]
         public string GmCert{ get; set; }
 
         /// <summary>
         /// GmCertType为1时，需要填充此参数，表示自有国密证书的私钥
         /// </summary>
-        [JsonProperty("GmPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("GmPrivateKey")]
         public string GmPrivateKey{ get; set; }
 
         /// <summary>
         /// GmCertType为1时，需要填充此参数，表示自有国密证书的加密证书
         /// </summary>
-        [JsonProperty("GmEncCert")]
+        [Newtonsoft.Json.JsonProperty("GmEncCert")]
         public string GmEncCert{ get; set; }
 
         /// <summary>
         /// GmCertType为1时，需要填充此参数，表示自有国密证书的加密证书的私钥
         /// </summary>
-        [JsonProperty("GmEncPrivateKey")]
+        [Newtonsoft.Json.JsonProperty("GmEncPrivateKey")]
         public string GmEncPrivateKey{ get; set; }
 
         /// <summary>
         /// GmCertType为2时，需要填充此参数，表示腾讯云SSL平台托管的证书id
         /// </summary>
-        [JsonProperty("GmSSLId")]
+        [Newtonsoft.Json.JsonProperty("GmSSLId")]
         public string GmSSLId{ get; set; }
 
 

@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RedoLogItem : AbstractModel
+    public class RedoLogItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>文件大小</p>
         /// </summary>
-        [JsonProperty("FileSize")]
+        [Newtonsoft.Json.JsonProperty("FileSize")]
         public long? FileSize{ get; set; }
 
         /// <summary>
         /// <p>备份时间</p>
         /// </summary>
-        [JsonProperty("BackupTime")]
+        [Newtonsoft.Json.JsonProperty("BackupTime")]
         public string BackupTime{ get; set; }
 
         /// <summary>
         /// <p>redoLogId</p>
         /// </summary>
-        [JsonProperty("RedoLogId")]
+        [Newtonsoft.Json.JsonProperty("RedoLogId")]
         public long? RedoLogId{ get; set; }
 
         /// <summary>
         /// <p>跨地域信息</p>
         /// </summary>
-        [JsonProperty("RedoCrossRegions")]
+        [Newtonsoft.Json.JsonProperty("RedoCrossRegions")]
         public BackupRegionAndIds[] RedoCrossRegions{ get; set; }
 
         /// <summary>
         /// <p>状态</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>开始时间</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>完成时间</p>
         /// </summary>
-        [JsonProperty("FinishTime")]
+        [Newtonsoft.Json.JsonProperty("FinishTime")]
         public string FinishTime{ get; set; }
 
         /// <summary>
         /// <p>保险箱信息</p>
         /// </summary>
-        [JsonProperty("VaultInfos")]
+        [Newtonsoft.Json.JsonProperty("VaultInfos")]
         public VaultInfo[] VaultInfos{ get; set; }
 
         /// <summary>
         /// <p>备份投递状态</p>
         /// </summary>
-        [JsonProperty("CopyStatus")]
+        [Newtonsoft.Json.JsonProperty("CopyStatus")]
         public string CopyStatus{ get; set; }
 
         /// <summary>
         /// <p>加密秘钥key</p>
         /// </summary>
-        [JsonProperty("EncryptKeyId")]
+        [Newtonsoft.Json.JsonProperty("EncryptKeyId")]
         public string EncryptKeyId{ get; set; }
 
         /// <summary>
         /// <p>加密秘钥地域</p>
         /// </summary>
-        [JsonProperty("EncryptRegion")]
+        [Newtonsoft.Json.JsonProperty("EncryptRegion")]
         public string EncryptRegion{ get; set; }
 
 

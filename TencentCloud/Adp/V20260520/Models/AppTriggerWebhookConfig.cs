@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppTriggerWebhookConfig : AbstractModel
+    public class AppTriggerWebhookConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>触发器webhook参数配置</p>
         /// </summary>
-        [JsonProperty("ParamSchemaConfig")]
+        [Newtonsoft.Json.JsonProperty("ParamSchemaConfig")]
         public AppTriggerWebhookParamSchemaConfig ParamSchemaConfig{ get; set; }
 
         /// <summary>
         /// Webhook 来源扩展配置。通用 Webhook 不传；工蜂/TAPD 传对应配置及 OAuth 凭证，GongfengConfig 与 TAPDConfig 互斥且须与 WebhookProvider 一致。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WebhookConfigExt")]
+        [Newtonsoft.Json.JsonProperty("WebhookConfigExt")]
         public AppTriggerWebhookConfigExt WebhookConfigExt{ get; set; }
 
         /// <summary>
         /// <p>webhook的key</p>
         /// </summary>
-        [JsonProperty("WebhookKey")]
+        [Newtonsoft.Json.JsonProperty("WebhookKey")]
         public string WebhookKey{ get; set; }
 
         /// <summary>
         /// Webhook 来源。0：未指定，兼容通用 Webhook；1：工蜂；2：TAPD。
         /// </summary>
-        [JsonProperty("WebhookProvider")]
+        [Newtonsoft.Json.JsonProperty("WebhookProvider")]
         public long? WebhookProvider{ get; set; }
 
         /// <summary>
         /// <p>webhook的密钥</p>
         /// </summary>
-        [JsonProperty("WebhookToken")]
+        [Newtonsoft.Json.JsonProperty("WebhookToken")]
         public string WebhookToken{ get; set; }
 
         /// <summary>
         /// <p>webhook的地址</p>
         /// </summary>
-        [JsonProperty("WebhookUrl")]
+        [Newtonsoft.Json.JsonProperty("WebhookUrl")]
         public string WebhookUrl{ get; set; }
 
 

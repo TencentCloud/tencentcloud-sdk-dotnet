@@ -17,43 +17,41 @@
 
 namespace TencentCloud.Hai.V20230812.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetworkStatus : AbstractModel
+    public class NetworkStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// HAI 的实例 ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 公网 IP 地址
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AddressIp")]
+        [Newtonsoft.Json.JsonProperty("AddressIp")]
         public string AddressIp{ get; set; }
 
         /// <summary>
         /// 出带宽上限，单位Mbps
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// 流量包总量，单位GB
         /// </summary>
-        [JsonProperty("TotalTrafficAmount")]
+        [Newtonsoft.Json.JsonProperty("TotalTrafficAmount")]
         public float? TotalTrafficAmount{ get; set; }
 
         /// <summary>
         /// 流量包剩余量，单位GB
         /// </summary>
-        [JsonProperty("RemainingTrafficAmount")]
+        [Newtonsoft.Json.JsonProperty("RemainingTrafficAmount")]
         public float? RemainingTrafficAmount{ get; set; }
 
 

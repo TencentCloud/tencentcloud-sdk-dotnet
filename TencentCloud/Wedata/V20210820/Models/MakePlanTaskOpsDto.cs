@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MakePlanTaskOpsDto : AbstractModel
+    public class MakePlanTaskOpsDto : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务基本信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TaskBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("TaskBaseInfo")]
         public TaskOpsDto TaskBaseInfo{ get; set; }
 
         /// <summary>
         /// 补录该任务当前已生成的实例数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
         /// 补录任务实例完成百分数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CompletePercent")]
+        [Newtonsoft.Json.JsonProperty("CompletePercent")]
         public long? CompletePercent{ get; set; }
 
         /// <summary>
         /// 补录任务实例成功百分数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SuccessPercent")]
+        [Newtonsoft.Json.JsonProperty("SuccessPercent")]
         public long? SuccessPercent{ get; set; }
 
         /// <summary>
         /// 预计生成的总实例个数，由于是异步生成，-1代表实例还未完全生成
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("InstanceTotalCount")]
+        [Newtonsoft.Json.JsonProperty("InstanceTotalCount")]
         public long? InstanceTotalCount{ get; set; }
 
         /// <summary>
         /// 补录任务实例失败百分数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FailurePercent")]
+        [Newtonsoft.Json.JsonProperty("FailurePercent")]
         public long? FailurePercent{ get; set; }
 
 

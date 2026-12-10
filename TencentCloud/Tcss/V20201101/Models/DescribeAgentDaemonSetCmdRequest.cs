@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentDaemonSetCmdRequest : AbstractModel
+    public class DescribeAgentDaemonSetCmdRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否是腾讯云
         /// </summary>
-        [JsonProperty("IsCloud")]
+        [Newtonsoft.Json.JsonProperty("IsCloud")]
         public bool? IsCloud{ get; set; }
 
         /// <summary>
         /// 网络类型：basic-基础网络，private-VPC, public-公网，direct-专线
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 地域标示, NetType=direct时必填
         /// </summary>
-        [JsonProperty("RegionCode")]
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
         public string RegionCode{ get; set; }
 
         /// <summary>
         /// VpcId, NetType=direct时必填
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 命令有效期，非腾讯云时必填
         /// </summary>
-        [JsonProperty("ExpireDate")]
+        [Newtonsoft.Json.JsonProperty("ExpireDate")]
         public string ExpireDate{ get; set; }
 
         /// <summary>
         /// 集群自定义参数
         /// </summary>
-        [JsonProperty("ClusterCustomParameters")]
+        [Newtonsoft.Json.JsonProperty("ClusterCustomParameters")]
         public ClusterCustomParameters[] ClusterCustomParameters{ get; set; }
 
 

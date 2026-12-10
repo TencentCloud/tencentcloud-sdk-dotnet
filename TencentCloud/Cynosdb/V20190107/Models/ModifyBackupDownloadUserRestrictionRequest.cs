@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyBackupDownloadUserRestrictionRequest : AbstractModel
+    public class ModifyBackupDownloadUserRestrictionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 下载限制类型，NoLimit-不限制,LimitOnlyIntranet-限制内网 ,Customize-自定义
         /// </summary>
-        [JsonProperty("LimitType")]
+        [Newtonsoft.Json.JsonProperty("LimitType")]
         public string LimitType{ get; set; }
 
         /// <summary>
         /// 该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In
         /// </summary>
-        [JsonProperty("VpcComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("VpcComparisonSymbol")]
         public string VpcComparisonSymbol{ get; set; }
 
         /// <summary>
         /// In: 指定的ip可以下载； NotIn: 指定的ip不可以下载
         /// </summary>
-        [JsonProperty("IpComparisonSymbol")]
+        [Newtonsoft.Json.JsonProperty("IpComparisonSymbol")]
         public string IpComparisonSymbol{ get; set; }
 
         /// <summary>
         /// 限制下载的vpc设置
         /// </summary>
-        [JsonProperty("LimitVpcs")]
+        [Newtonsoft.Json.JsonProperty("LimitVpcs")]
         public BackupLimitVpcItem[] LimitVpcs{ get; set; }
 
         /// <summary>
         /// 限制下载的ip设置
         /// </summary>
-        [JsonProperty("LimitIps")]
+        [Newtonsoft.Json.JsonProperty("LimitIps")]
         public string[] LimitIps{ get; set; }
 
 

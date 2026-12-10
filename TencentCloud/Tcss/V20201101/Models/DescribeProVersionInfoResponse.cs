@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeProVersionInfoResponse : AbstractModel
+    public class DescribeProVersionInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专业版开始时间，补充购买时才不为空
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 专业版结束时间，补充购买时才不为空
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 需购买的机器核数
         /// </summary>
-        [JsonProperty("CoresCnt")]
+        [Newtonsoft.Json.JsonProperty("CoresCnt")]
         public ulong? CoresCnt{ get; set; }
 
         /// <summary>
         /// 弹性计费上限
         /// </summary>
-        [JsonProperty("MaxPostPayCoresCnt")]
+        [Newtonsoft.Json.JsonProperty("MaxPostPayCoresCnt")]
         public ulong? MaxPostPayCoresCnt{ get; set; }
 
         /// <summary>
         /// 资源ID
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
@@ -60,19 +58,19 @@ namespace TencentCloud.Tcss.V20201101.Models
         /// 已购: Normal
         /// 隔离: Isolate
         /// </summary>
-        [JsonProperty("BuyStatus")]
+        [Newtonsoft.Json.JsonProperty("BuyStatus")]
         public string BuyStatus{ get; set; }
 
         /// <summary>
         /// 是否曾经购买过(false:未曾 true:曾经购买过)
         /// </summary>
-        [JsonProperty("IsPurchased")]
+        [Newtonsoft.Json.JsonProperty("IsPurchased")]
         public bool? IsPurchased{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

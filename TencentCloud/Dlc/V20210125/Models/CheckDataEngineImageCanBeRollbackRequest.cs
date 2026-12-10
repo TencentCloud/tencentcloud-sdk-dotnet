@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckDataEngineImageCanBeRollbackRequest : AbstractModel
+    public class CheckDataEngineImageCanBeRollbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 引擎唯一id
         /// </summary>
-        [JsonProperty("DataEngineId")]
+        [Newtonsoft.Json.JsonProperty("DataEngineId")]
         public string DataEngineId{ get; set; }
 
 

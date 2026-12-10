@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordingRuleYamlTaskInfo : AbstractModel
+    public class RecordingRuleYamlTaskInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// yaml配置文件id
         /// </summary>
-        [JsonProperty("YamlId")]
+        [Newtonsoft.Json.JsonProperty("YamlId")]
         public string YamlId{ get; set; }
 
         /// <summary>
         /// 源日志主题id
         /// </summary>
-        [JsonProperty("TopicId")]
+        [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
         /// 写入描述的日志主题id
         /// </summary>
-        [JsonProperty("DstTopicId")]
+        [Newtonsoft.Json.JsonProperty("DstTopicId")]
         public string DstTopicId{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 任务更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
@@ -59,55 +57,55 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 
         /// 5: 访问权限问题 6:内部故障 7:其他故障
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 任务启用状态，1开启,  2关闭
         /// </summary>
-        [JsonProperty("EnableFlag")]
+        [Newtonsoft.Json.JsonProperty("EnableFlag")]
         public long? EnableFlag{ get; set; }
 
         /// <summary>
         /// 调度开始时间
         /// </summary>
-        [JsonProperty("ProcessStartTime")]
+        [Newtonsoft.Json.JsonProperty("ProcessStartTime")]
         public ulong? ProcessStartTime{ get; set; }
 
         /// <summary>
         /// 调度周期(分钟)
         /// </summary>
-        [JsonProperty("ProcessPeriod")]
+        [Newtonsoft.Json.JsonProperty("ProcessPeriod")]
         public long? ProcessPeriod{ get; set; }
 
         /// <summary>
         /// 执行延迟(秒)
         /// </summary>
-        [JsonProperty("ProcessDelay")]
+        [Newtonsoft.Json.JsonProperty("ProcessDelay")]
         public long? ProcessDelay{ get; set; }
 
         /// <summary>
         /// 是否开启投递服务日志。1：关闭，2：开启。
         /// </summary>
-        [JsonProperty("HasServicesLog")]
+        [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
         /// <summary>
         /// yaml配置文件名称
         /// </summary>
-        [JsonProperty("YamlConfigName")]
+        [Newtonsoft.Json.JsonProperty("YamlConfigName")]
         public string YamlConfigName{ get; set; }
 
         /// <summary>
         /// yaml配置文件内容
         /// </summary>
-        [JsonProperty("YamlContent")]
+        [Newtonsoft.Json.JsonProperty("YamlContent")]
         public string YamlContent{ get; set; }
 
         /// <summary>
         /// yaml文件子任务数量
         /// </summary>
-        [JsonProperty("SubTaskCount")]
+        [Newtonsoft.Json.JsonProperty("SubTaskCount")]
         public long? SubTaskCount{ get; set; }
 
 

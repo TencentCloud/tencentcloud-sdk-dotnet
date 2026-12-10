@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InferenceServiceDeploymentRecord : AbstractModel
+    public class InferenceServiceDeploymentRecord : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署记录 ID。
         /// </summary>
-        [JsonProperty("RecordId")]
+        [Newtonsoft.Json.JsonProperty("RecordId")]
         public string RecordId{ get; set; }
 
         /// <summary>
@@ -37,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>resume：启用；</li>
         /// <li>stop：停用。</li>
         /// </summary>
-        [JsonProperty("Operation")]
+        [Newtonsoft.Json.JsonProperty("Operation")]
         public string Operation{ get; set; }
 
         /// <summary>
@@ -46,25 +44,25 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>succeeded：部署成功；</li>
         /// <li>failed：部署失败。</li>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 部署时长，单位：秒。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public long? Duration{ get; set; }
 
         /// <summary>
         /// 本次推理服务部署的配置。
         /// </summary>
-        [JsonProperty("InferenceServiceConfig")]
+        [Newtonsoft.Json.JsonProperty("InferenceServiceConfig")]
         public InferenceServiceConfig InferenceServiceConfig{ get; set; }
 
         /// <summary>
         /// 部署发起时间，使用 [ISO 日期格式](https://cloud.tencent.com/document/product/266/11732#I)。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
@@ -72,7 +70,7 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li> active：当前生效配置；</li>
         /// <li> inactive：历史版本或异常版本配置。</li>
         /// </summary>
-        [JsonProperty("ActiveStatus")]
+        [Newtonsoft.Json.JsonProperty("ActiveStatus")]
         public string ActiveStatus{ get; set; }
 
 

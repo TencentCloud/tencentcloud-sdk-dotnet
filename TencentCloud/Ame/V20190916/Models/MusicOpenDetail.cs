@@ -17,81 +17,79 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MusicOpenDetail : AbstractModel
+    public class MusicOpenDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音乐Id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MusicId")]
+        [Newtonsoft.Json.JsonProperty("MusicId")]
         public string MusicId{ get; set; }
 
         /// <summary>
         /// 专辑名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlbumName")]
+        [Newtonsoft.Json.JsonProperty("AlbumName")]
         public string AlbumName{ get; set; }
 
         /// <summary>
         /// 专辑图片路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AlbumImageUrl")]
+        [Newtonsoft.Json.JsonProperty("AlbumImageUrl")]
         public string AlbumImageUrl{ get; set; }
 
         /// <summary>
         /// 音乐名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MusicName")]
+        [Newtonsoft.Json.JsonProperty("MusicName")]
         public string MusicName{ get; set; }
 
         /// <summary>
         /// 音乐图片路径
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MusicImageUrl")]
+        [Newtonsoft.Json.JsonProperty("MusicImageUrl")]
         public string MusicImageUrl{ get; set; }
 
         /// <summary>
         /// 歌手
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Singers")]
+        [Newtonsoft.Json.JsonProperty("Singers")]
         public string[] Singers{ get; set; }
 
         /// <summary>
         /// 播放时长
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// 歌词url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LyricUrl")]
+        [Newtonsoft.Json.JsonProperty("LyricUrl")]
         public string LyricUrl{ get; set; }
 
         /// <summary>
         /// 波形图url
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("WaveformUrl")]
+        [Newtonsoft.Json.JsonProperty("WaveformUrl")]
         public string WaveformUrl{ get; set; }
 
 

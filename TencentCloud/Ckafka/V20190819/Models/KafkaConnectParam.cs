@@ -17,84 +17,82 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KafkaConnectParam : AbstractModel
+    public class KafkaConnectParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Kafka连接源的实例资源, 非自建时必填，NetworkType=VPC时传clb实例id</p>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// <p>是否为自建集群</p>
         /// </summary>
-        [JsonProperty("SelfBuilt")]
+        [Newtonsoft.Json.JsonProperty("SelfBuilt")]
         public bool? SelfBuilt{ get; set; }
 
         /// <summary>
         /// <p>是否更新到关联的Dip任务</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsUpdate")]
+        [Newtonsoft.Json.JsonProperty("IsUpdate")]
         public bool? IsUpdate{ get; set; }
 
         /// <summary>
         /// <p>Kafka连接的broker地址, NetworkType=PUBLIC公网时必填</p>
         /// </summary>
-        [JsonProperty("BrokerAddress")]
+        [Newtonsoft.Json.JsonProperty("BrokerAddress")]
         public string BrokerAddress{ get; set; }
 
         /// <summary>
         /// <p>CKafka连接源的实例资源地域, 跨地域时必填</p>
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>网络类型：PUBLIC公网；VPC</p>
         /// </summary>
-        [JsonProperty("NetworkType")]
+        [Newtonsoft.Json.JsonProperty("NetworkType")]
         public string NetworkType{ get; set; }
 
         /// <summary>
         /// <p>vpcId，NetworkType=VPC时必传</p>
         /// </summary>
-        [JsonProperty("UniqVpcId")]
+        [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
         /// <p>vip，NetworkType=VPC时必传</p>
         /// </summary>
-        [JsonProperty("ServiceVip")]
+        [Newtonsoft.Json.JsonProperty("ServiceVip")]
         public string ServiceVip{ get; set; }
 
         /// <summary>
         /// <p>端口，NetworkType=VPC时必传</p>
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }
 
         /// <summary>
         /// <p>跨云同步下需要客户传递唯一Id标志一组资源</p>
         /// </summary>
-        [JsonProperty("CrossNetResourceUniqueId")]
+        [Newtonsoft.Json.JsonProperty("CrossNetResourceUniqueId")]
         public string CrossNetResourceUniqueId{ get; set; }
 
         /// <summary>
         /// <p>跨云子网ID</p>
         /// </summary>
-        [JsonProperty("CrossNetVpcSubNetId")]
+        [Newtonsoft.Json.JsonProperty("CrossNetVpcSubNetId")]
         public string CrossNetVpcSubNetId{ get; set; }
 
         /// <summary>
         /// <p>用户输入原始broker接入点地址</p>
         /// </summary>
-        [JsonProperty("OriginalBrokerAddresses")]
+        [Newtonsoft.Json.JsonProperty("OriginalBrokerAddresses")]
         public string OriginalBrokerAddresses{ get; set; }
 
 

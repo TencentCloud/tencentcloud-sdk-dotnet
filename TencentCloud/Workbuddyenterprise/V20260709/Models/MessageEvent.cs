@@ -17,46 +17,44 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MessageEvent : AbstractModel
+    public class MessageEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>序号</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sequence")]
+        [Newtonsoft.Json.JsonProperty("Sequence")]
         public long? Sequence{ get; set; }
 
         /// <summary>
         /// <p>类型 USER/TOOL/ASSISTANT</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EventType")]
+        [Newtonsoft.Json.JsonProperty("EventType")]
         public string EventType{ get; set; }
 
         /// <summary>
         /// <p>发生时间 ISO8601</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OccurredAt")]
+        [Newtonsoft.Json.JsonProperty("OccurredAt")]
         public string OccurredAt{ get; set; }
 
         /// <summary>
         /// <p>消息内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public MessageEventMessage Message{ get; set; }
 
         /// <summary>
         /// <p>工具调用</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ToolCall")]
+        [Newtonsoft.Json.JsonProperty("ToolCall")]
         public MessageEventToolCall ToolCall{ get; set; }
 
 

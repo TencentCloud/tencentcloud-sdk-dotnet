@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tem.V20210701.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EksService : AbstractModel
+    public class EksService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// service name
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 可用端口
         /// </summary>
-        [JsonProperty("Ports")]
+        [Newtonsoft.Json.JsonProperty("Ports")]
         public long?[] Ports{ get; set; }
 
         /// <summary>
         /// yaml 内容
         /// </summary>
-        [JsonProperty("Yaml")]
+        [Newtonsoft.Json.JsonProperty("Yaml")]
         public string Yaml{ get; set; }
 
         /// <summary>
         /// 服务名
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 版本名
         /// </summary>
-        [JsonProperty("VersionName")]
+        [Newtonsoft.Json.JsonProperty("VersionName")]
         public string VersionName{ get; set; }
 
         /// <summary>
         /// 内网ip
         /// </summary>
-        [JsonProperty("ClusterIp")]
+        [Newtonsoft.Json.JsonProperty("ClusterIp")]
         public string[] ClusterIp{ get; set; }
 
         /// <summary>
         /// 外网ip
         /// </summary>
-        [JsonProperty("ExternalIp")]
+        [Newtonsoft.Json.JsonProperty("ExternalIp")]
         public string ExternalIp{ get; set; }
 
         /// <summary>
@@ -72,62 +70,62 @@ namespace TencentCloud.Tem.V20210701.Models
         /// - VPC（vpc内访问）
         /// - CLUSTER（集群内访问）
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 子网ID，只在类型为vpc访问时才有值
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 负载均衡ID，只在外网访问和vpc内访问才有值，默认自动创建
         /// </summary>
-        [JsonProperty("LoadBalanceId")]
+        [Newtonsoft.Json.JsonProperty("LoadBalanceId")]
         public string LoadBalanceId{ get; set; }
 
         /// <summary>
         /// 端口映射
         /// </summary>
-        [JsonProperty("PortMappings")]
+        [Newtonsoft.Json.JsonProperty("PortMappings")]
         public PortMapping[] PortMappings{ get; set; }
 
         /// <summary>
         /// 每种类型访问配置详情
         /// </summary>
-        [JsonProperty("ServicePortMappingList")]
+        [Newtonsoft.Json.JsonProperty("ServicePortMappingList")]
         public ServicePortMapping[] ServicePortMappingList{ get; set; }
 
         /// <summary>
         /// 刷新复写所有类型
         /// </summary>
-        [JsonProperty("FlushAll")]
+        [Newtonsoft.Json.JsonProperty("FlushAll")]
         public bool? FlushAll{ get; set; }
 
         /// <summary>
         /// 1: 下次部署自动注入注册中心信息；0：不注入
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EnableRegistryNextDeploy")]
+        [Newtonsoft.Json.JsonProperty("EnableRegistryNextDeploy")]
         public long? EnableRegistryNextDeploy{ get; set; }
 
         /// <summary>
         /// 返回应用id
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 所有服务IP是否已经ready
         /// </summary>
-        [JsonProperty("AllIpDone")]
+        [Newtonsoft.Json.JsonProperty("AllIpDone")]
         public bool? AllIpDone{ get; set; }
 
         /// <summary>
         /// clb 域名
         /// </summary>
-        [JsonProperty("ExternalDomain")]
+        [Newtonsoft.Json.JsonProperty("ExternalDomain")]
         public string ExternalDomain{ get; set; }
 
 

@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PrometheusMetricScrapeStatistics : AbstractModel
+    public class PrometheusMetricScrapeStatistics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MetricName")]
+        [Newtonsoft.Json.JsonProperty("MetricName")]
         public string MetricName{ get; set; }
 
         /// <summary>
         /// 原始数据中的点数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SamplesRate")]
+        [Newtonsoft.Json.JsonProperty("SamplesRate")]
         public float? SamplesRate{ get; set; }
 
         /// <summary>
         /// 被采集的点数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ScrapedRate")]
+        [Newtonsoft.Json.JsonProperty("ScrapedRate")]
         public float? ScrapedRate{ get; set; }
 
         /// <summary>
         /// 是否推荐采集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsRecommended")]
+        [Newtonsoft.Json.JsonProperty("IsRecommended")]
         public bool? IsRecommended{ get; set; }
 
 

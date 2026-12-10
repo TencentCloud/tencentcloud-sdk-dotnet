@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckLockMetaDataRequest : AbstractModel
+    public class CheckLockMetaDataRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 锁ID
         /// </summary>
-        [JsonProperty("LockId")]
+        [Newtonsoft.Json.JsonProperty("LockId")]
         public long? LockId{ get; set; }
 
         /// <summary>
         /// 数据源名称
         /// </summary>
-        [JsonProperty("DatasourceConnectionName")]
+        [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
         /// 事务ID
         /// </summary>
-        [JsonProperty("TxnId")]
+        [Newtonsoft.Json.JsonProperty("TxnId")]
         public long? TxnId{ get; set; }
 
         /// <summary>
         /// 过期时间ms
         /// </summary>
-        [JsonProperty("ElapsedMs")]
+        [Newtonsoft.Json.JsonProperty("ElapsedMs")]
         public long? ElapsedMs{ get; set; }
 
 

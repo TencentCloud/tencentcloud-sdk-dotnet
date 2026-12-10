@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowLogInfo : AbstractModel
+    public class FlowLogInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间戳，单位为秒。</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// <p>输入输出类型（input/output）。</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>输入或输出Id。</p>
         /// </summary>
-        [JsonProperty("InputOutputId")]
+        [Newtonsoft.Json.JsonProperty("InputOutputId")]
         public string InputOutputId{ get; set; }
 
         /// <summary>
         /// <p>协议。</p>
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// <p>事件代码。</p>
         /// </summary>
-        [JsonProperty("EventCode")]
+        [Newtonsoft.Json.JsonProperty("EventCode")]
         public string EventCode{ get; set; }
 
         /// <summary>
         /// <p>事件信息。</p>
         /// </summary>
-        [JsonProperty("EventMessage")]
+        [Newtonsoft.Json.JsonProperty("EventMessage")]
         public string EventMessage{ get; set; }
 
         /// <summary>
         /// <p>对端IP。</p>
         /// </summary>
-        [JsonProperty("RemoteIp")]
+        [Newtonsoft.Json.JsonProperty("RemoteIp")]
         public string RemoteIp{ get; set; }
 
         /// <summary>
         /// <p>对端端口。</p>
         /// </summary>
-        [JsonProperty("RemotePort")]
+        [Newtonsoft.Json.JsonProperty("RemotePort")]
         public string RemotePort{ get; set; }
 
         /// <summary>
         /// <p>主备通道，0为主通道，1为备通道。</p>
         /// </summary>
-        [JsonProperty("Pipeline")]
+        [Newtonsoft.Json.JsonProperty("Pipeline")]
         public string Pipeline{ get; set; }
 
         /// <summary>
         /// <p>输入或输出的名称。</p>
         /// </summary>
-        [JsonProperty("InputOutputName")]
+        [Newtonsoft.Json.JsonProperty("InputOutputName")]
         public string InputOutputName{ get; set; }
 
 

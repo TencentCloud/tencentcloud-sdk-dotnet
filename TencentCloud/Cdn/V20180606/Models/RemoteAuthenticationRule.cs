@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Cdn.V20180606.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoteAuthenticationRule : AbstractModel
+    public class RemoteAuthenticationRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 远程鉴权Server。
         /// 默认值:和上层配置的"Server"一致；
         /// </summary>
-        [JsonProperty("Server")]
+        [Newtonsoft.Json.JsonProperty("Server")]
         public string Server{ get; set; }
 
         /// <summary>
@@ -36,7 +34,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// all: 表示"遵循终端用户请求方法"
         /// 默认值: all
         /// </summary>
-        [JsonProperty("AuthMethod")]
+        [Newtonsoft.Json.JsonProperty("AuthMethod")]
         public string AuthMethod{ get; set; }
 
         /// <summary>
@@ -47,7 +45,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// path：指定文件绝对路径生效
         /// 默认值:all
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public string RuleType{ get; set; }
 
         /// <summary>
@@ -59,7 +57,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// index 时填充 /
         /// 默认值:*
         /// </summary>
-        [JsonProperty("RulePaths")]
+        [Newtonsoft.Json.JsonProperty("RulePaths")]
         public string[] RulePaths{ get; set; }
 
         /// <summary>
@@ -67,7 +65,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// 取值范围：[1,30 000]
         /// 默认值:20000
         /// </summary>
-        [JsonProperty("AuthTimeout")]
+        [Newtonsoft.Json.JsonProperty("AuthTimeout")]
         public long? AuthTimeout{ get; set; }
 
         /// <summary>
@@ -76,7 +74,7 @@ namespace TencentCloud.Cdn.V20180606.Models
         /// RETURN_403:超时拦截；
         /// 默认值:RETURN_200
         /// </summary>
-        [JsonProperty("AuthTimeoutAction")]
+        [Newtonsoft.Json.JsonProperty("AuthTimeoutAction")]
         public string AuthTimeoutAction{ get; set; }
 
 

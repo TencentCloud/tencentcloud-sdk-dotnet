@@ -17,107 +17,105 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSymbolArtifactUploadCredentialRequest : AbstractModel
+    public class DescribeSymbolArtifactUploadCredentialRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>制品类型。取值：js_sourcemap、ios_dsym、macos_dsym、windows_pdb、android_mapping、android_native、system_symbol。</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// <p>上传文件名。</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>应用 ID。应用级制品必填；system_symbol 不传。</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>兼容别名，未传 AppId 时使用。</p>
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// <p>保留字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("Release")]
+        [Newtonsoft.Json.JsonProperty("Release")]
         public string Release{ get; set; }
 
         /// <summary>
         /// <p>保留字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("Dist")]
+        [Newtonsoft.Json.JsonProperty("Dist")]
         public string Dist{ get; set; }
 
         /// <summary>
         /// <p>保留字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("MinifiedUrl")]
+        [Newtonsoft.Json.JsonProperty("MinifiedUrl")]
         public string MinifiedUrl{ get; set; }
 
         /// <summary>
         /// <p>保留字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("FileType")]
+        [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
         /// <p>保留字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("DebugId")]
+        [Newtonsoft.Json.JsonProperty("DebugId")]
         public string DebugId{ get; set; }
 
         /// <summary>
         /// <p>保留字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("BuildId")]
+        [Newtonsoft.Json.JsonProperty("BuildId")]
         public string BuildId{ get; set; }
 
         /// <summary>
         /// <p>保留字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// <p>保留字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// <p>系统名称。</p>
         /// </summary>
-        [JsonProperty("OS")]
+        [Newtonsoft.Json.JsonProperty("OS")]
         public string OS{ get; set; }
 
         /// <summary>
         /// <p>系统版本。</p>
         /// </summary>
-        [JsonProperty("OSVersion")]
+        [Newtonsoft.Json.JsonProperty("OSVersion")]
         public string OSVersion{ get; set; }
 
         /// <summary>
         /// <p>保留字段，请勿传入。</p>
         /// </summary>
-        [JsonProperty("StorePath")]
+        [Newtonsoft.Json.JsonProperty("StorePath")]
         public string StorePath{ get; set; }
 
         /// <summary>
         /// <p>文件内容类型，如 application/json。</p>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
 

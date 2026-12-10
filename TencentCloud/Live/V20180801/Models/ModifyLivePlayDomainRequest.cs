@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLivePlayDomainRequest : AbstractModel
+    public class ModifyLivePlayDomainRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 播放域名。
         /// </summary>
-        [JsonProperty("DomainName")]
+        [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
         /// 拉流域名类型。1-国内；2-全球；3-境外
         /// </summary>
-        [JsonProperty("PlayType")]
+        [Newtonsoft.Json.JsonProperty("PlayType")]
         public long? PlayType{ get; set; }
 
 

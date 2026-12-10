@@ -17,179 +17,177 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillScanAlertDetailResponse : AbstractModel
+    public class DescribeSkillScanAlertDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警记录 ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// <p>租户 AppID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>主机 UUID</p>
         /// </summary>
-        [JsonProperty("UUID")]
+        [Newtonsoft.Json.JsonProperty("UUID")]
         public string UUID{ get; set; }
 
         /// <summary>
         /// <p>主机 IP 地址</p>
         /// </summary>
-        [JsonProperty("HostIP")]
+        [Newtonsoft.Json.JsonProperty("HostIP")]
         public string HostIP{ get; set; }
 
         /// <summary>
         /// <p>实例 ID<br>参数格式：形如 ins-xxxxxxxx</p>
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// <p>实例名称</p>
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// <p>归属资产类型<br>枚举值：<br>HOST：主机<br>CONTAINER：容器</p>
         /// </summary>
-        [JsonProperty("BelongAssetType")]
+        [Newtonsoft.Json.JsonProperty("BelongAssetType")]
         public string BelongAssetType{ get; set; }
 
         /// <summary>
         /// <p>Skill 名称</p>
         /// </summary>
-        [JsonProperty("SkillName")]
+        [Newtonsoft.Json.JsonProperty("SkillName")]
         public string SkillName{ get; set; }
 
         /// <summary>
         /// <p>Skill 文件路径</p>
         /// </summary>
-        [JsonProperty("SkillPath")]
+        [Newtonsoft.Json.JsonProperty("SkillPath")]
         public string SkillPath{ get; set; }
 
         /// <summary>
         /// <p>Skill 作用域</p>
         /// </summary>
-        [JsonProperty("Scope")]
+        [Newtonsoft.Json.JsonProperty("Scope")]
         public string Scope{ get; set; }
 
         /// <summary>
         /// <p>Skill 版本号</p>
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// <p>文件内容 SHA256 哈希值<br>参数格式：sha256:&lt;64位hex&gt;</p>
         /// </summary>
-        [JsonProperty("ContentHash")]
+        [Newtonsoft.Json.JsonProperty("ContentHash")]
         public string ContentHash{ get; set; }
 
         /// <summary>
         /// <p>风险等级<br>枚举值：<br>malicious：恶意<br>suspicious：可疑</p>
         /// </summary>
-        [JsonProperty("RiskLevel")]
+        [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
         /// <p>安全评分<br>取值范围：[0, 100]</p>
         /// </summary>
-        [JsonProperty("SecurityScore")]
+        [Newtonsoft.Json.JsonProperty("SecurityScore")]
         public long? SecurityScore{ get; set; }
 
         /// <summary>
         /// <p>主命中规则 ID</p>
         /// </summary>
-        [JsonProperty("PrimaryRuleID")]
+        [Newtonsoft.Json.JsonProperty("PrimaryRuleID")]
         public string PrimaryRuleID{ get; set; }
 
         /// <summary>
         /// <p>检测引擎版本号</p>
         /// </summary>
-        [JsonProperty("EngineVersion")]
+        [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public long? EngineVersion{ get; set; }
 
         /// <summary>
         /// <p>处理状态<br>枚举值：<br>0：未处理<br>1：已处理<br>2：已忽略<br>3：已信任</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>告警级别<br>枚举值：<br>high：高危<br>medium：中危</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public string Level{ get; set; }
 
         /// <summary>
         /// <p>首次检出时间<br>参数格式：YYYY-MM-DDTHH:mm:ssZ（ISO8601格式）</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>Skill 功能描述（引擎实时查询返回）</p>
         /// </summary>
-        [JsonProperty("SkillDescription")]
+        [Newtonsoft.Json.JsonProperty("SkillDescription")]
         public string SkillDescription{ get; set; }
 
         /// <summary>
         /// <p>综合风险摘要，概括本次检测发现的主要风险/攻击链（引擎实时查询返回）。传 Language=en-US 时返回英文文案</p>
         /// </summary>
-        [JsonProperty("RiskDescription")]
+        [Newtonsoft.Json.JsonProperty("RiskDescription")]
         public string RiskDescription{ get; set; }
 
         /// <summary>
         /// <p>处置建议（引擎实时查询返回）</p>
         /// </summary>
-        [JsonProperty("Mitigation")]
+        [Newtonsoft.Json.JsonProperty("Mitigation")]
         public string Mitigation{ get; set; }
 
         /// <summary>
         /// <p>Skill 能力标签列表（引擎实时查询返回）</p>
         /// </summary>
-        [JsonProperty("CapabilityTags")]
+        [Newtonsoft.Json.JsonProperty("CapabilityTags")]
         public SkillCapabilityTag[] CapabilityTags{ get; set; }
 
         /// <summary>
         /// <p>融合规则目录列表（引擎实时查询返回）</p>
         /// </summary>
-        [JsonProperty("RuleCatalog")]
+        [Newtonsoft.Json.JsonProperty("RuleCatalog")]
         public SkillRuleCatalogItem[] RuleCatalog{ get; set; }
 
         /// <summary>
         /// <p>扫描结果详情列表（引擎实时查询返回）</p>
         /// </summary>
-        [JsonProperty("ScanItems")]
+        [Newtonsoft.Json.JsonProperty("ScanItems")]
         public SkillScanEngineResult[] ScanItems{ get; set; }
 
         /// <summary>
         /// <p>检测报告链接（引擎实时查询返回）</p>
         /// </summary>
-        [JsonProperty("ReportURL")]
+        [Newtonsoft.Json.JsonProperty("ReportURL")]
         public string ReportURL{ get; set; }
 
         /// <summary>
         /// <p>扫描完成时间（引擎实时查询返回）<br>参数格式：ISO8601 格式</p>
         /// </summary>
-        [JsonProperty("ScannedAt")]
+        [Newtonsoft.Json.JsonProperty("ScannedAt")]
         public string ScannedAt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

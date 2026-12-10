@@ -17,24 +17,22 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TakeMusicOffShelves : AbstractModel
+    public class TakeMusicOffShelves : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源方对应音乐Id
         /// </summary>
-        [JsonProperty("MusicIds")]
+        [Newtonsoft.Json.JsonProperty("MusicIds")]
         public string MusicIds{ get; set; }
 
         /// <summary>
         /// 当曲目临时下架时：已订购客户无影响，无需消息通知。当曲目封杀下架后，推送消息至已订购老客户，枚举值，判断是否上/下架
         /// 在售状态，0在售，1临时下架，2永久下架
         /// </summary>
-        [JsonProperty("SaleStatus")]
+        [Newtonsoft.Json.JsonProperty("SaleStatus")]
         public string SaleStatus{ get; set; }
 
 

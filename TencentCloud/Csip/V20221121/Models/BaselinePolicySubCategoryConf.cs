@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaselinePolicySubCategoryConf : AbstractModel
+    public class BaselinePolicySubCategoryConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>基线子分类 ID。</p>
         /// </summary>
-        [JsonProperty("CategoryID")]
+        [Newtonsoft.Json.JsonProperty("CategoryID")]
         public ulong? CategoryID{ get; set; }
 
         /// <summary>
         /// <p>是否全选该子分类下所有检测项。true 全选，false 按 ItemIDList 明细生效。</p>
         /// </summary>
-        [JsonProperty("AllSelect")]
+        [Newtonsoft.Json.JsonProperty("AllSelect")]
         public bool? AllSelect{ get; set; }
 
         /// <summary>
         /// <p>已选的检测项 ID 列表，AllSelect=false 时按此明细生效。</p>
         /// </summary>
-        [JsonProperty("ItemIDList")]
+        [Newtonsoft.Json.JsonProperty("ItemIDList")]
         public ulong?[] ItemIDList{ get; set; }
 
 

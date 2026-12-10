@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ForceSchedule : AbstractModel
+    public class ForceSchedule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("AffinityList")]
+        [Newtonsoft.Json.JsonProperty("AffinityList")]
         public Affinity[] AffinityList{ get; set; }
 
         /// <summary>
         /// -
         /// </summary>
-        [JsonProperty("AntiAffinityList")]
+        [Newtonsoft.Json.JsonProperty("AntiAffinityList")]
         public Affinity[] AntiAffinityList{ get; set; }
 
 

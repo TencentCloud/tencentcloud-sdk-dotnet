@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePackageDetailRequest : AbstractModel
+    public class DescribePackageDetailRequest : TencentCloud.Common.AbstractModel
     {
         
 

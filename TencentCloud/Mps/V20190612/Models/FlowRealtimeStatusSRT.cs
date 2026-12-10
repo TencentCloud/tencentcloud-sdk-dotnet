@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowRealtimeStatusSRT : AbstractModel
+    public class FlowRealtimeStatusSRT : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 延迟，单位为ms。
         /// </summary>
-        [JsonProperty("Latency")]
+        [Newtonsoft.Json.JsonProperty("Latency")]
         public long? Latency{ get; set; }
 
         /// <summary>
         /// RTT，单位为ms。
         /// </summary>
-        [JsonProperty("RTT")]
+        [Newtonsoft.Json.JsonProperty("RTT")]
         public long? RTT{ get; set; }
 
         /// <summary>
         /// 实时发包数或者收包数。
         /// </summary>
-        [JsonProperty("Packets")]
+        [Newtonsoft.Json.JsonProperty("Packets")]
         public long? Packets{ get; set; }
 
         /// <summary>
         /// 丢包率。
         /// </summary>
-        [JsonProperty("PacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("PacketLossRate")]
         public float? PacketLossRate{ get; set; }
 
         /// <summary>
         /// 重传率。
         /// </summary>
-        [JsonProperty("RetransmitRate")]
+        [Newtonsoft.Json.JsonProperty("RetransmitRate")]
         public float? RetransmitRate{ get; set; }
 
         /// <summary>
         /// 实时丢包数。
         /// </summary>
-        [JsonProperty("DroppedPackets")]
+        [Newtonsoft.Json.JsonProperty("DroppedPackets")]
         public long? DroppedPackets{ get; set; }
 
         /// <summary>
         /// 是否加密，On|Off。
         /// </summary>
-        [JsonProperty("Encryption")]
+        [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
 

@@ -17,95 +17,93 @@
 
 namespace TencentCloud.Cdwch.V20200915.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceConfigInfo : AbstractModel
+    public class InstanceConfigInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配置项名称</p>
         /// </summary>
-        [JsonProperty("ConfKey")]
+        [Newtonsoft.Json.JsonProperty("ConfKey")]
         public string ConfKey{ get; set; }
 
         /// <summary>
         /// <p>配置项内容</p>
         /// </summary>
-        [JsonProperty("ConfValue")]
+        [Newtonsoft.Json.JsonProperty("ConfValue")]
         public string ConfValue{ get; set; }
 
         /// <summary>
         /// <p>默认值</p>
         /// </summary>
-        [JsonProperty("DefaultValue")]
+        [Newtonsoft.Json.JsonProperty("DefaultValue")]
         public string DefaultValue{ get; set; }
 
         /// <summary>
         /// <p>是否需要重启</p>
         /// </summary>
-        [JsonProperty("NeedRestart")]
+        [Newtonsoft.Json.JsonProperty("NeedRestart")]
         public bool? NeedRestart{ get; set; }
 
         /// <summary>
         /// <p>是否可编辑</p>
         /// </summary>
-        [JsonProperty("Editable")]
+        [Newtonsoft.Json.JsonProperty("Editable")]
         public bool? Editable{ get; set; }
 
         /// <summary>
         /// <p>配置项解释</p>
         /// </summary>
-        [JsonProperty("ConfDesc")]
+        [Newtonsoft.Json.JsonProperty("ConfDesc")]
         public string ConfDesc{ get; set; }
 
         /// <summary>
         /// <p>文件名称</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>规则名称类型</p>
         /// </summary>
-        [JsonProperty("ModifyRuleType")]
+        [Newtonsoft.Json.JsonProperty("ModifyRuleType")]
         public string ModifyRuleType{ get; set; }
 
         /// <summary>
         /// <p>规则名称内容</p>
         /// </summary>
-        [JsonProperty("ModifyRuleValue")]
+        [Newtonsoft.Json.JsonProperty("ModifyRuleValue")]
         public string ModifyRuleValue{ get; set; }
 
         /// <summary>
         /// <p>修改人的uin</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>取值范围</p>
         /// </summary>
-        [JsonProperty("ValueRange")]
+        [Newtonsoft.Json.JsonProperty("ValueRange")]
         public string ValueRange{ get; set; }
 
         /// <summary>
         /// <p>标记异常</p>
         /// </summary>
-        [JsonProperty("AbnormalParam")]
+        [Newtonsoft.Json.JsonProperty("AbnormalParam")]
         public string AbnormalParam{ get; set; }
 
         /// <summary>
         /// <p>是否生效</p>
         /// </summary>
-        [JsonProperty("ConfigEffective")]
+        [Newtonsoft.Json.JsonProperty("ConfigEffective")]
         public string ConfigEffective{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyConfigAttributeRequest : AbstractModel
+    public class ModifyConfigAttributeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 漏洞告警通知等级，4位分别代表：高危、中危、低危、提示
         /// </summary>
-        [JsonProperty("NoticeLevel")]
+        [Newtonsoft.Json.JsonProperty("NoticeLevel")]
         public string NoticeLevel{ get; set; }
 
 

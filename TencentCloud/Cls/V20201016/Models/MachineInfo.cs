@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MachineInfo : AbstractModel
+    public class MachineInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器的IP
         /// </summary>
-        [JsonProperty("Ip")]
+        [Newtonsoft.Json.JsonProperty("Ip")]
         public string Ip{ get; set; }
 
         /// <summary>
         /// 机器实例ID
         /// </summary>
-        [JsonProperty("InstanceID")]
+        [Newtonsoft.Json.JsonProperty("InstanceID")]
         public string InstanceID{ get; set; }
 
         /// <summary>
         /// 机器状态，0:异常，1:正常
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 机器离线时间，空为正常，异常返回具体时间。时间格式：YYYY-MM-DD HH:mm:ss
         /// </summary>
-        [JsonProperty("OfflineTime")]
+        [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
         /// 机器是否开启自动升级。0:关闭，1:开启
         /// </summary>
-        [JsonProperty("AutoUpdate")]
+        [Newtonsoft.Json.JsonProperty("AutoUpdate")]
         public long? AutoUpdate{ get; set; }
 
         /// <summary>
         /// 机器当前版本号。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 机器升级功能状态。 0：升级成功；1：升级中；-1：升级失败。
         /// </summary>
-        [JsonProperty("UpdateStatus")]
+        [Newtonsoft.Json.JsonProperty("UpdateStatus")]
         public long? UpdateStatus{ get; set; }
 
         /// <summary>
         /// 机器升级结果标识。
         /// 0：成功；1200：升级成功；其他值表示异常。
         /// </summary>
-        [JsonProperty("ErrCode")]
+        [Newtonsoft.Json.JsonProperty("ErrCode")]
         public long? ErrCode{ get; set; }
 
         /// <summary>
         /// 机器升级结果信息。
         /// “ok”：成功；“update success”：升级成功；其他值为失败原因。
         /// </summary>
-        [JsonProperty("ErrMsg")]
+        [Newtonsoft.Json.JsonProperty("ErrMsg")]
         public string ErrMsg{ get; set; }
 
 

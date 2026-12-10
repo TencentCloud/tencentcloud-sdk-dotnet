@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IcebergParam : AbstractModel
+    public class IcebergParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Iceberg 连接资源 (EMR 实例)</p>
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// <p>目标数据库名（Hive catalog 下的 namespace），必填</p>
         /// </summary>
-        [JsonProperty("Database")]
+        [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
         /// <p>目标表名</p>
         /// </summary>
-        [JsonProperty("TableName")]
+        [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
         /// <p>消息解析格式，当前仅支持 JSON</p><p>枚举值：</p><ul><li>JSON： JSON解析格式</li></ul>
         /// </summary>
-        [JsonProperty("SchemeType")]
+        [Newtonsoft.Json.JsonProperty("SchemeType")]
         public string SchemeType{ get; set; }
 
         /// <summary>
         /// <p>表字段扩展开关</p><p>枚举值：</p><ul><li>true： 开</li><li>false： 关</li></ul>
         /// </summary>
-        [JsonProperty("EnableFieldExtension")]
+        [Newtonsoft.Json.JsonProperty("EnableFieldExtension")]
         public bool? EnableFieldExtension{ get; set; }
 
         /// <summary>
         /// <p>Upset/CDC 模式，默认off</p><p>枚举值：</p><ul><li>Off： Off</li><li>UPSERT： UPSERT</li><li>CDC： CDC</li></ul>
         /// </summary>
-        [JsonProperty("UpsertMode")]
+        [Newtonsoft.Json.JsonProperty("UpsertMode")]
         public string UpsertMode{ get; set; }
 
         /// <summary>
         /// <p>主键字段：UPSERT / CDC 模式必填（多个字段以英文逗号分隔）</p>
         /// </summary>
-        [JsonProperty("PrimaryKeys")]
+        [Newtonsoft.Json.JsonProperty("PrimaryKeys")]
         public string PrimaryKeys{ get; set; }
 
 

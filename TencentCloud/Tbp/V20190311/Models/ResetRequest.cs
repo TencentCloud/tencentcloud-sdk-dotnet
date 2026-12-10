@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tbp.V20190311.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResetRequest : AbstractModel
+    public class ResetRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机器人标识
         /// </summary>
-        [JsonProperty("BotId")]
+        [Newtonsoft.Json.JsonProperty("BotId")]
         public string BotId{ get; set; }
 
         /// <summary>
         /// 子账户id，每个终端对应一个
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// 机器人版本号。BotVersion/BotEnv二选一：二者均填，仅BotVersion有效；二者均不填，默认BotEnv=dev
         /// </summary>
-        [JsonProperty("BotVersion")]
+        [Newtonsoft.Json.JsonProperty("BotVersion")]
         public string BotVersion{ get; set; }
 
         /// <summary>
         /// 机器人环境{dev:测试;release:线上}。BotVersion/BotEnv二选一：二者均填，仅BotVersion有效；二者均不填，默认BotEnv=dev
         /// </summary>
-        [JsonProperty("BotEnv")]
+        [Newtonsoft.Json.JsonProperty("BotEnv")]
         public string BotEnv{ get; set; }
 
 

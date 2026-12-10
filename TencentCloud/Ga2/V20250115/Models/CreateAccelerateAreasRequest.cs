@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAccelerateAreasRequest : AbstractModel
+    public class CreateAccelerateAreasRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>全球加速实例ID。</p>
         /// </summary>
-        [JsonProperty("GlobalAcceleratorId")]
+        [Newtonsoft.Json.JsonProperty("GlobalAcceleratorId")]
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
         /// <p>加速地域信息。一次最多创建10组加速地域。</p>
         /// </summary>
-        [JsonProperty("AcceleratorAreas")]
+        [Newtonsoft.Json.JsonProperty("AcceleratorAreas")]
         public CreateAcceleratorAreasInfo[] AcceleratorAreas{ get; set; }
 
 

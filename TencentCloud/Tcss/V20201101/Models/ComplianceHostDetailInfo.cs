@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComplianceHostDetailInfo : AbstractModel
+    public class ComplianceHostDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机上的Docker版本。
         /// </summary>
-        [JsonProperty("DockerVersion")]
+        [Newtonsoft.Json.JsonProperty("DockerVersion")]
         public string DockerVersion{ get; set; }
 
         /// <summary>
         /// 主机上的K8S的版本。
         /// </summary>
-        [JsonProperty("K8SVersion")]
+        [Newtonsoft.Json.JsonProperty("K8SVersion")]
         public string K8SVersion{ get; set; }
 
         /// <summary>
         /// 主机上Containerd版本
         /// </summary>
-        [JsonProperty("ContainerdVersion")]
+        [Newtonsoft.Json.JsonProperty("ContainerdVersion")]
         public string ContainerdVersion{ get; set; }
 
 

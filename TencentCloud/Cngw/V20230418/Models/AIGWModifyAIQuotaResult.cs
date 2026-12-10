@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cngw.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWModifyAIQuotaResult : AbstractModel
+    public class AIGWModifyAIQuotaResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>修改是否成功</p><p>枚举值：</p><ul><li>true： 修改成功</li><li>false： 修改失败</li></ul>
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
         /// <summary>
         /// <p>Source字段是否发生修改</p><p>枚举值：</p><ul><li>true： Source字段发生修改</li><li>false： Source字段未发生修改</li></ul><p>ConsumerGroup 规则始终返回 false。</p>
         /// </summary>
-        [JsonProperty("SourceChanged")]
+        [Newtonsoft.Json.JsonProperty("SourceChanged")]
         public bool? SourceChanged{ get; set; }
 
 

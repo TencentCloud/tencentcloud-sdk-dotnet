@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HistoryJob : AbstractModel
+    public class HistoryJob : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作类型
         /// </summary>
-        [JsonProperty("OperationType")]
+        [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
         /// 扩容类型
         /// </summary>
-        [JsonProperty("ExpandType")]
+        [Newtonsoft.Json.JsonProperty("ExpandType")]
         public string ExpandType{ get; set; }
 
         /// <summary>
         /// 扩容开始时间
         /// 说明：此项显示的格式是 int 类型的 unix 时间戳
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 扩容结束时间
         /// 说明：此项显示的格式是 int 类型的 unix 时间戳
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 扩容前核数
         /// </summary>
-        [JsonProperty("OldCpu")]
+        [Newtonsoft.Json.JsonProperty("OldCpu")]
         public long? OldCpu{ get; set; }
 
         /// <summary>
         /// 扩容后核数
         /// </summary>
-        [JsonProperty("NewCpu")]
+        [Newtonsoft.Json.JsonProperty("NewCpu")]
         public long? NewCpu{ get; set; }
 
         /// <summary>
         /// 增减的cpu数
         /// </summary>
-        [JsonProperty("ExtendCPUNum")]
+        [Newtonsoft.Json.JsonProperty("ExtendCPUNum")]
         public long? ExtendCPUNum{ get; set; }
 
         /// <summary>
         /// extend_failed操作上报
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public string Error{ get; set; }
 
 

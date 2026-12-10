@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class FlowLogStorage : AbstractModel
+    public class FlowLogStorage : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 存储实例Id，当流日志存储类型为ckafka时，必填。
         /// </summary>
-        [JsonProperty("StorageId")]
+        [Newtonsoft.Json.JsonProperty("StorageId")]
         public string StorageId{ get; set; }
 
         /// <summary>
         /// 主题Id，当流日志存储类型为ckafka时，必填。
         /// </summary>
-        [JsonProperty("StorageTopic")]
+        [Newtonsoft.Json.JsonProperty("StorageTopic")]
         public string StorageTopic{ get; set; }
 
 

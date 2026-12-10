@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateLoadBalancerRequest : AbstractModel
+    public class CreateLoadBalancerRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,31 +29,31 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// - **Intranet**：负载均衡只有私网IP地址，DNS域名被解析到私网IP，因此只能被负载均衡所在VPC的内网环境访问。
         /// </summary>
-        [JsonProperty("AddressType")]
+        [Newtonsoft.Json.JsonProperty("AddressType")]
         public string AddressType{ get; set; }
 
         /// <summary>
         /// 应用型负载均衡实例计费配置。
         /// </summary>
-        [JsonProperty("LoadBalancerBillingConfig")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerBillingConfig")]
         public LoadBalancerBillingConfig LoadBalancerBillingConfig{ get; set; }
 
         /// <summary>
         /// 私有网络 ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 可用区及私有网络子网映射列表，最多支持添加10个可用区。若当前地域支持2个及以上的可用区，至少需要添加2个可用区。
         /// </summary>
-        [JsonProperty("ZoneMappings")]
+        [Newtonsoft.Json.JsonProperty("ZoneMappings")]
         public ZoneMappingsItem[] ZoneMappings{ get; set; }
 
         /// <summary>
         /// IP 地址版本，取值 IPv4 或 IPv6。
         /// </summary>
-        [JsonProperty("AddressIpVersion")]
+        [Newtonsoft.Json.JsonProperty("AddressIpVersion")]
         public string AddressIpVersion{ get; set; }
 
         /// <summary>
@@ -63,13 +61,13 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// 从您的客户端生成一个参数值，确保不同请求间该参数值唯一。ClientToken只支持ASCII字符。
         /// </summary>
-        [JsonProperty("ClientToken")]
+        [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
         /// 删除保护配置。
         /// </summary>
-        [JsonProperty("DeleteProtection")]
+        [Newtonsoft.Json.JsonProperty("DeleteProtection")]
         public DeletionProtectionConfig DeleteProtection{ get; set; }
 
         /// <summary>
@@ -79,7 +77,7 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// - **false**（默认值）：发送正常请求，通过检查后返回HTTP 2xx状态码并直接进行操作。
         /// </summary>
-        [JsonProperty("DryRun")]
+        [Newtonsoft.Json.JsonProperty("DryRun")]
         public bool? DryRun{ get; set; }
 
         /// <summary>
@@ -92,19 +90,19 @@ namespace TencentCloud.Alb.V20251030.Models
         /// 
         /// 不传默认是EIP。
         /// </summary>
-        [JsonProperty("InternetAddressType")]
+        [Newtonsoft.Json.JsonProperty("InternetAddressType")]
         public string InternetAddressType{ get; set; }
 
         /// <summary>
         /// 应用型负载均衡实例名称。长度为1~80个字符，可包含中文、字母、数字、短划线（-）、正斜线（/）、半角句号（.）和下划线（_）。
         /// </summary>
-        [JsonProperty("LoadBalancerName")]
+        [Newtonsoft.Json.JsonProperty("LoadBalancerName")]
         public string LoadBalancerName{ get; set; }
 
         /// <summary>
         /// 标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
 

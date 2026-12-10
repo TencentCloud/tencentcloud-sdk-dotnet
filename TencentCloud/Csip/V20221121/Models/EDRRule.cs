@@ -17,275 +17,273 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EDRRule : AbstractModel
+    public class EDRRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>策略ID</p>
         /// </summary>
-        [JsonProperty("RuleID")]
+        [Newtonsoft.Json.JsonProperty("RuleID")]
         public string RuleID{ get; set; }
 
         /// <summary>
         /// <p>策略类型，0-系统策略/System Rule, 1-自定义策略/Custom Rule</p>
         /// </summary>
-        [JsonProperty("RuleType")]
+        [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
 
         /// <summary>
         /// <p>策略名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>策略描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>内容类型 / Content Type: md5-文件MD5/File MD5, cmdline-命令行/Command Line, dns-DNS, ip_inbound-入站IP/Inbound IP, ip_outbound-出站IP/Outbound IP, custom_file-自定义文件/Custom File, process_network-进程网络/Process Network, k8s_api-K8s API/K8s API</p><p>枚举值：</p><ul><li>md5-文件MD5： File MD5</li></ul>
         /// </summary>
-        [JsonProperty("ContentType")]
+        [Newtonsoft.Json.JsonProperty("ContentType")]
         public string ContentType{ get; set; }
 
         /// <summary>
         /// <p>执行动作 / Action: 0-告警/Alert, 1-放行/Allow, 2-告警并拦截/Alert and Block</p>
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public long? Action{ get; set; }
 
         /// <summary>
         /// <p>告警等级 / Alert Level: 0-无/None, 1-高危/High, 2-中危/Medium, 3-低危/Low, 4-提示/Reminder</p>
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// <p>检测模式 / Detect Mode: 0-精准/Precise, 1-均衡/Balanced, 2-深度/Deep</p>
         /// </summary>
-        [JsonProperty("DetectMode")]
+        [Newtonsoft.Json.JsonProperty("DetectMode")]
         public long? DetectMode{ get; set; }
 
         /// <summary>
         /// <p>检测方式 / Detect Type: 0-主机检测/Host Detection, 1-网络检测/Network Detection</p>
         /// </summary>
-        [JsonProperty("DetectType")]
+        [Newtonsoft.Json.JsonProperty("DetectType")]
         public long? DetectType{ get; set; }
 
         /// <summary>
         /// <p>攻击阶段</p>
         /// </summary>
-        [JsonProperty("AttackStage")]
+        [Newtonsoft.Json.JsonProperty("AttackStage")]
         public string AttackStage{ get; set; }
 
         /// <summary>
         /// <p>主机生效资产范围 / Effective Scope: 0-指定主机/Specified Hosts, 1-全部主机/All Hosts, 2-专业版/Professional, 3-旗舰版/Flagship, 4-专业版+旗舰版/Professional+Flagship</p>
         /// </summary>
-        [JsonProperty("CWPScope")]
+        [Newtonsoft.Json.JsonProperty("CWPScope")]
         public long? CWPScope{ get; set; }
 
         /// <summary>
         /// <p>主机运行时的自选主机</p>
         /// </summary>
-        [JsonProperty("QUUIDS")]
+        [Newtonsoft.Json.JsonProperty("QUUIDS")]
         public string[] QUUIDS{ get; set; }
 
         /// <summary>
         /// <p>状态 / Status: 0-开启/Enabled, 1-关闭/Disabled</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>是否支持拦截 / Support Block: 0-不支持/Not Supported, 1-支持/Supported</p>
         /// </summary>
-        [JsonProperty("SupportBlock")]
+        [Newtonsoft.Json.JsonProperty("SupportBlock")]
         public long? SupportBlock{ get; set; }
 
         /// <summary>
         /// <p>MD5列表,ContentType=md5 时填充</p>
         /// </summary>
-        [JsonProperty("Md5List")]
+        [Newtonsoft.Json.JsonProperty("Md5List")]
         public string[] Md5List{ get; set; }
 
         /// <summary>
         /// <p>文件名列表,ContentType=custom_file 时填充</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string[] FileName{ get; set; }
 
         /// <summary>
         /// <p>文件目录列表,ContentType=custom_file 时填充</p>
         /// </summary>
-        [JsonProperty("FileDirectory")]
+        [Newtonsoft.Json.JsonProperty("FileDirectory")]
         public string[] FileDirectory{ get; set; }
 
         /// <summary>
         /// <p>域名列表,ContentType=dns 时填充</p>
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// <p>出站IP列表,ContentType=ip_outbound 时填充</p>
         /// </summary>
-        [JsonProperty("OutboundIP")]
+        [Newtonsoft.Json.JsonProperty("OutboundIP")]
         public string[] OutboundIP{ get; set; }
 
         /// <summary>
         /// <p>入站IP列表,ContentType=ip_inbound 时填充</p>
         /// </summary>
-        [JsonProperty("InboundIP")]
+        [Newtonsoft.Json.JsonProperty("InboundIP")]
         public string[] InboundIP{ get; set; }
 
         /// <summary>
         /// <p>命令行规则,ContentType=cmdline 时填充</p>
         /// </summary>
-        [JsonProperty("CmdLineRules")]
+        [Newtonsoft.Json.JsonProperty("CmdLineRules")]
         public RuleContentCmdLine CmdLineRules{ get; set; }
 
         /// <summary>
         /// <p>容器生效镜像范围 / Container Image Scope: 0-指定镜像/Specified Images, 1-全部镜像/All Images</p>
         /// </summary>
-        [JsonProperty("TCSSScope")]
+        [Newtonsoft.Json.JsonProperty("TCSSScope")]
         public long? TCSSScope{ get; set; }
 
         /// <summary>
         /// <p>生效镜像ID列表 / Image IDs (when TCSSScope=0)</p>
         /// </summary>
-        [JsonProperty("ImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ImageIDs")]
         public string[] ImageIDs{ get; set; }
 
         /// <summary>
         /// <p>镜像名正则表达式 / Image Names Regex</p>
         /// </summary>
-        [JsonProperty("ImageNamesRegex")]
+        [Newtonsoft.Json.JsonProperty("ImageNamesRegex")]
         public string ImageNamesRegex{ get; set; }
 
         /// <summary>
         /// <p>置信度 / Confidence: 0-低/Low, 1-中/Medium, 2-高/High</p>
         /// </summary>
-        [JsonProperty("Confidence")]
+        [Newtonsoft.Json.JsonProperty("Confidence")]
         public long? Confidence{ get; set; }
 
         /// <summary>
         /// <p>排除的主机列表 / Excluded Host QUUIDS</p>
         /// </summary>
-        [JsonProperty("ExcludeQUUIDS")]
+        [Newtonsoft.Json.JsonProperty("ExcludeQUUIDS")]
         public string[] ExcludeQUUIDS{ get; set; }
 
         /// <summary>
         /// <p>排除的镜像ID列表 / Excluded Image IDs</p>
         /// </summary>
-        [JsonProperty("ExcludeImageIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeImageIDs")]
         public string[] ExcludeImageIDs{ get; set; }
 
         /// <summary>
         /// <p>进程网络规则 / Process network rules</p>
         /// </summary>
-        [JsonProperty("ProcessNetworkRules")]
+        [Newtonsoft.Json.JsonProperty("ProcessNetworkRules")]
         public RuleContentProcessNetwork ProcessNetworkRules{ get; set; }
 
         /// <summary>
         /// <p>策略对应APPID</p>
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// <p>自选实例ID范围</p>
         /// </summary>
-        [JsonProperty("InstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("InstanceIDs")]
         public string[] InstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>排除实例ID</p>
         /// </summary>
-        [JsonProperty("ExcludeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeInstanceIDs")]
         public string[] ExcludeInstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>生效集群ID列表（TCSSScope=0 时有值；空返回 []）</p>
         /// </summary>
-        [JsonProperty("ClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ClusterIDs")]
         public string[] ClusterIDs{ get; set; }
 
         /// <summary>
         /// <p>排除集群ID列表（空返回 []）</p>
         /// </summary>
-        [JsonProperty("ExcludeClusterIDs")]
+        [Newtonsoft.Json.JsonProperty("ExcludeClusterIDs")]
         public string[] ExcludeClusterIDs{ get; set; }
 
         /// <summary>
         /// <p>容器条件匹配</p>
         /// </summary>
-        [JsonProperty("ConditionMatches")]
+        [Newtonsoft.Json.JsonProperty("ConditionMatches")]
         public ConditionMatch[] ConditionMatches{ get; set; }
 
         /// <summary>
         /// <p>安全中心标签</p>
         /// </summary>
-        [JsonProperty("TagItems")]
+        [Newtonsoft.Json.JsonProperty("TagItems")]
         public EDRRuleTagItem[] TagItems{ get; set; }
 
         /// <summary>
         /// <p>文件操作规则，ContentType=file_operation 时填充（文件路径正则 AND 动作多选或）</p>
         /// </summary>
-        [JsonProperty("FileOperationRules")]
+        [Newtonsoft.Json.JsonProperty("FileOperationRules")]
         public RuleContentFileOperation FileOperationRules{ get; set; }
 
         /// <summary>
         /// <p>K8s API 规则，ContentType=k8s_api 的自定义规则填充</p>
         /// </summary>
-        [JsonProperty("K8sApiRule")]
+        [Newtonsoft.Json.JsonProperty("K8sApiRule")]
         public RuleContentK8sAPI K8sApiRule{ get; set; }
 
         /// <summary>
         /// <p>容器逃逸白名单规则（ContentType=container_escape 时传入/返回）</p>
         /// </summary>
-        [JsonProperty("ContainerEscapeRules")]
+        [Newtonsoft.Json.JsonProperty("ContainerEscapeRules")]
         public RuleContentContainerEscape ContainerEscapeRules{ get; set; }
 
         /// <summary>
         /// <p>内存马扫描白名单内容</p>
         /// </summary>
-        [JsonProperty("MemShellScanRule")]
+        [Newtonsoft.Json.JsonProperty("MemShellScanRule")]
         public RuleContentMemShellScan MemShellScanRule{ get; set; }
 
         /// <summary>
         /// <p>漏洞防御和内存马注入白名单内容</p>
         /// </summary>
-        [JsonProperty("RaspAllowRule")]
+        [Newtonsoft.Json.JsonProperty("RaspAllowRule")]
         public RuleContentRaspAllow RaspAllowRule{ get; set; }
 
         /// <summary>
         /// <p>直接选择的容器节点列表</p>
         /// </summary>
-        [JsonProperty("ContainerNodeInstanceIDs")]
+        [Newtonsoft.Json.JsonProperty("ContainerNodeInstanceIDs")]
         public string[] ContainerNodeInstanceIDs{ get; set; }
 
         /// <summary>
         /// <p>直接选择的超级节点列表</p>
         /// </summary>
-        [JsonProperty("SuperNodeUniqueIDs")]
+        [Newtonsoft.Json.JsonProperty("SuperNodeUniqueIDs")]
         public string[] SuperNodeUniqueIDs{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CCRuleConfig : AbstractModel
+    public class CCRuleConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 统计周期，单位秒，取值[10, 30, 60]
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
         /// 访问次数，取值[1-10000]
         /// </summary>
-        [JsonProperty("ReqNumber")]
+        [Newtonsoft.Json.JsonProperty("ReqNumber")]
         public ulong? ReqNumber{ get; set; }
 
         /// <summary>
         /// 执行动作，取值["alg"（人机识别）, "drop"（拦截）]
         /// </summary>
-        [JsonProperty("Action")]
+        [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
         /// 执行时间，单位秒，取值[1-900]
         /// </summary>
-        [JsonProperty("ExeDuration")]
+        [Newtonsoft.Json.JsonProperty("ExeDuration")]
         public ulong? ExeDuration{ get; set; }
 
 

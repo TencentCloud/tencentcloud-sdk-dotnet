@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAIGWCustomGuardrailPolicyResult : AbstractModel
+    public class ModifyAIGWCustomGuardrailPolicyResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>本次配置同步是否全部成功。即使云 API 未返回 Response.Error，仍须检查此值、SyncStatus 和 FailedResources。</p>
         /// </summary>
-        [JsonProperty("Success")]
+        [Newtonsoft.Json.JsonProperty("Success")]
         public bool? Success{ get; set; }
 
         /// <summary>
         /// <p>变更后的策略</p>
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public CustomGuardrailPolicy Policy{ get; set; }
 
         /// <summary>
         /// <p>本次同步成功的业务资源引用；Modify 返回的不是严格的新增差集。</p>
         /// </summary>
-        [JsonProperty("AddedResources")]
+        [Newtonsoft.Json.JsonProperty("AddedResources")]
         public CustomGuardrailResourceRef[] AddedResources{ get; set; }
 
         /// <summary>
         /// <p>与修改前相比移除的 Route 绑定数量；一个业务资源可有多条 Route，因此不等于业务资源数量。</p>
         /// </summary>
-        [JsonProperty("RemovedCount")]
+        [Newtonsoft.Json.JsonProperty("RemovedCount")]
         public long? RemovedCount{ get; set; }
 
         /// <summary>
         /// <p>失败资源及原因；非空表示配置同步仍需处理，不要因 HTTP 200 判定全部成功。</p>
         /// </summary>
-        [JsonProperty("FailedResources")]
+        [Newtonsoft.Json.JsonProperty("FailedResources")]
         public CustomGuardrailSyncFailure[] FailedResources{ get; set; }
 
         /// <summary>
         /// <p>同步状态：pending 待同步，synced 已完成本次配置同步，partial 部分失败，failed 失败。需结合 FailedResources/SyncError；synced 不等于已完成所有数据面实例的业务端到端验证。</p>
         /// </summary>
-        [JsonProperty("SyncStatus")]
+        [Newtonsoft.Json.JsonProperty("SyncStatus")]
         public string SyncStatus{ get; set; }
 
 

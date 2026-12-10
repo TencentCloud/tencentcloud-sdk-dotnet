@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ocr.V20181119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MixedInvoiceItem : AbstractModel
+    public class MixedInvoiceItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// FailedOperation.UnKnowError：表示识别失败；
         /// 其它错误码见各个票据接口的定义。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public string Code{ get; set; }
 
         /// <summary>
@@ -50,31 +48,31 @@ namespace TencentCloud.Ocr.V20181119.Models
         /// 15：非税发票
         /// 16：全电发票
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 识别出的图片在混贴票据图片中的位置信息。与Angel结合可以得出原图位置，组成RotatedRect((X+0.5\*Width,Y+0.5\*Height), (Width, Height), Angle)，详情可参考OpenCV文档。
         /// </summary>
-        [JsonProperty("Rect")]
+        [Newtonsoft.Json.JsonProperty("Rect")]
         public Rect Rect{ get; set; }
 
         /// <summary>
         /// 识别出的图片在混贴票据图片中的旋转角度。
         /// </summary>
-        [JsonProperty("Angle")]
+        [Newtonsoft.Json.JsonProperty("Angle")]
         public float? Angle{ get; set; }
 
         /// <summary>
         /// 识别到的内容。
         /// </summary>
-        [JsonProperty("SingleInvoiceInfos")]
+        [Newtonsoft.Json.JsonProperty("SingleInvoiceInfos")]
         public SingleInvoiceInfo[] SingleInvoiceInfos{ get; set; }
 
         /// <summary>
         /// 发票处于识别图片或PDF文件中的页教，默认从1开始。
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

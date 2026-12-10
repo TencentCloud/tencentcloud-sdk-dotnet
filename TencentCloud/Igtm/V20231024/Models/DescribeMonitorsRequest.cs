@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMonitorsRequest : AbstractModel
+    public class DescribeMonitorsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页，偏移值
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页，当前分页记录数
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 查询过滤条件：MonitorName：监控器名称；MonitorId：监控器id
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public ResourceFilter[] Filters{ get; set; }
 
         /// <summary>
         /// 是否查探测次数0否1是
         /// </summary>
-        [JsonProperty("IsDetectNum")]
+        [Newtonsoft.Json.JsonProperty("IsDetectNum")]
         public ulong? IsDetectNum{ get; set; }
 
 

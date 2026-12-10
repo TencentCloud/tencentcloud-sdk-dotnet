@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerAIWorkbenchSREDigitalTwinTaskRequest : AbstractModel
+    public class TriggerAIWorkbenchSREDigitalTwinTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字分身任务ID
         /// </summary>
-        [JsonProperty("TaskID")]
+        [Newtonsoft.Json.JsonProperty("TaskID")]
         public long? TaskID{ get; set; }
 
 

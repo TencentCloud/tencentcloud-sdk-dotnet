@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AIGWLLMHealthCheckSetting : AbstractModel
+    public class AIGWLLMHealthCheckSetting : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// <p>检查间隔</p>
-        /// </summary>
-        [JsonProperty("HealthCheckIntervalSecond")]
-        public ulong? HealthCheckIntervalSecond{ get; set; }
-
-        /// <summary>
-        /// <p>检查超时时间</p>
-        /// </summary>
-        [JsonProperty("HealthCheckTimeout")]
-        public ulong? HealthCheckTimeout{ get; set; }
-
-        /// <summary>
         /// <p>检查失败阈值</p>
         /// </summary>
-        [JsonProperty("HealthCheckFailThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckFailThreshold")]
         public ulong? HealthCheckFailThreshold{ get; set; }
+
+        /// <summary>
+        /// <p>检查间隔</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HealthCheckIntervalSecond")]
+        public ulong? HealthCheckIntervalSecond{ get; set; }
 
         /// <summary>
         /// <p>检查恢复阈值</p>
         /// </summary>
-        [JsonProperty("HealthCheckRecoverThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckRecoverThreshold")]
         public ulong? HealthCheckRecoverThreshold{ get; set; }
+
+        /// <summary>
+        /// <p>检查超时时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HealthCheckTimeout")]
+        public ulong? HealthCheckTimeout{ get; set; }
 
         /// <summary>
         /// <p>检查路径</p>
         /// </summary>
-        [JsonProperty("HealthCheckPath")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckPath")]
         public string HealthCheckPath{ get; set; }
 
 
@@ -60,10 +58,10 @@ namespace TencentCloud.Tse.V20201207.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "HealthCheckIntervalSecond", this.HealthCheckIntervalSecond);
-            this.SetParamSimple(map, prefix + "HealthCheckTimeout", this.HealthCheckTimeout);
             this.SetParamSimple(map, prefix + "HealthCheckFailThreshold", this.HealthCheckFailThreshold);
+            this.SetParamSimple(map, prefix + "HealthCheckIntervalSecond", this.HealthCheckIntervalSecond);
             this.SetParamSimple(map, prefix + "HealthCheckRecoverThreshold", this.HealthCheckRecoverThreshold);
+            this.SetParamSimple(map, prefix + "HealthCheckTimeout", this.HealthCheckTimeout);
             this.SetParamSimple(map, prefix + "HealthCheckPath", this.HealthCheckPath);
         }
     }

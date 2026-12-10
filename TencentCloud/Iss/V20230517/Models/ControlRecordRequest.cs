@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ControlRecordRequest : AbstractModel
+    public class ControlRecordRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道ID（录像播放地址格式 https://${domain}/live/${ChannelId}@${Session}）
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 录像会话 ID （ 录像播放地址格式 https://${domain}/live/${ChannelId}@${Session}）
         /// </summary>
-        [JsonProperty("Session")]
+        [Newtonsoft.Json.JsonProperty("Session")]
         public string Session{ get; set; }
 
         /// <summary>
         /// 录像操作类型 （play:播放；pause:暂停 ；stop:关闭）
         /// </summary>
-        [JsonProperty("ControlAction")]
+        [Newtonsoft.Json.JsonProperty("ControlAction")]
         public string ControlAction{ get; set; }
 
         /// <summary>
         /// 跳转进度 （ 参数应大于等于0，跳转到录像开始时间的相对时间（单位秒），例如0就是跳转到录像开始的时间,不可以和 Scale 参数同时出现）
         /// </summary>
-        [JsonProperty("Position")]
+        [Newtonsoft.Json.JsonProperty("Position")]
         public long? Position{ get; set; }
 
         /// <summary>
         /// 速度 （ 范围（0.25,0.5,1,2,4,8），不可以和 Pos 参数同时出现）
         /// </summary>
-        [JsonProperty("Scale")]
+        [Newtonsoft.Json.JsonProperty("Scale")]
         public float? Scale{ get; set; }
 
 

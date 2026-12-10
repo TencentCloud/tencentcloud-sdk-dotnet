@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeIntegrationVersionNodesInfoRequest : AbstractModel
+    public class DescribeIntegrationVersionNodesInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务id
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 该任务选定版本的存储路径：
         /// DescribeDsTaskVersionList 或者 DescribeDsTaskVersionInfo 返回的对应的 TaskInfo.TaskExt.Properties 下 Base64.encode($region | $bucket | $ftp.file.name) 值
         /// </summary>
-        [JsonProperty("TaskVersionPath")]
+        [Newtonsoft.Json.JsonProperty("TaskVersionPath")]
         public string TaskVersionPath{ get; set; }
 
         /// <summary>
         /// 该任务选定版本id：
         /// DescribeDsTaskVersionList 或者 DescribeDsTaskVersionInfo 返回的对应的 VersionId 取值
         /// </summary>
-        [JsonProperty("TaskVersion")]
+        [Newtonsoft.Json.JsonProperty("TaskVersion")]
         public string TaskVersion{ get; set; }
 
 

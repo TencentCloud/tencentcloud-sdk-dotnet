@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yunjing.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeWeeklyReportNonlocalLoginPlacesResponse : AbstractModel
+    public class DescribeWeeklyReportNonlocalLoginPlacesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专业周报异地登录数据。
         /// </summary>
-        [JsonProperty("WeeklyReportNonlocalLoginPlaces")]
+        [Newtonsoft.Json.JsonProperty("WeeklyReportNonlocalLoginPlaces")]
         public WeeklyReportNonlocalLoginPlace[] WeeklyReportNonlocalLoginPlaces{ get; set; }
 
         /// <summary>
         /// 记录总数。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

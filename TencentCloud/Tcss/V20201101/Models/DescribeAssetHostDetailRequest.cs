@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAssetHostDetailRequest : AbstractModel
+    public class DescribeAssetHostDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 主机id
         /// </summary>
-        [JsonProperty("HostId")]
+        [Newtonsoft.Json.JsonProperty("HostId")]
         public string HostId{ get; set; }
 
 

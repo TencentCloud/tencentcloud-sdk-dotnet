@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Redis.V20180412.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstanceSecurityGroupDetail : AbstractModel
+    public class InstanceSecurityGroupDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例 ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 安全组信息，包括：安全组 ID、安全组名称、安全组出入站规则。
         /// </summary>
-        [JsonProperty("SecurityGroupDetails")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupDetails")]
         public SecurityGroupDetail[] SecurityGroupDetails{ get; set; }
 
 

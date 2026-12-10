@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginOutHisToolRequest : AbstractModel
+    public class LoginOutHisToolRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 登出请求header
         /// </summary>
-        [JsonProperty("Header")]
+        [Newtonsoft.Json.JsonProperty("Header")]
         public LoginOutHeader Header{ get; set; }
 
         /// <summary>
         /// 登出请求数据
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public LoginOutData Data{ get; set; }
 
 

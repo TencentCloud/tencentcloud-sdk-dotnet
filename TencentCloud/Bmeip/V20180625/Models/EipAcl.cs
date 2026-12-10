@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EipAcl : AbstractModel
+    public class EipAcl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACL 实例 ID。
         /// </summary>
-        [JsonProperty("AclId")]
+        [Newtonsoft.Json.JsonProperty("AclId")]
         public string AclId{ get; set; }
 
         /// <summary>
         /// ACL 实例名称
         /// </summary>
-        [JsonProperty("AclName")]
+        [Newtonsoft.Json.JsonProperty("AclName")]
         public string AclName{ get; set; }
 
         /// <summary>
         /// ACL 状态。0：无状态，1：有状态
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// EIPACL 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// EIPACL 已关联的 eip 数目
         /// </summary>
-        [JsonProperty("EipNum")]
+        [Newtonsoft.Json.JsonProperty("EipNum")]
         public long? EipNum{ get; set; }
 
         /// <summary>
         /// 出站规则
         /// </summary>
-        [JsonProperty("OutRules")]
+        [Newtonsoft.Json.JsonProperty("OutRules")]
         public EipAclRule[] OutRules{ get; set; }
 
         /// <summary>
         /// 入站规则
         /// </summary>
-        [JsonProperty("InRules")]
+        [Newtonsoft.Json.JsonProperty("InRules")]
         public EipAclRule[] InRules{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveAvatarTimbreListRequest : AbstractModel
+    public class DescribeLiveAvatarTimbreListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Live.V20180801.Models
         /// male - 男性，
         /// female -女性。
         /// </summary>
-        [JsonProperty("TimbreGender")]
+        [Newtonsoft.Json.JsonProperty("TimbreGender")]
         public string TimbreGender{ get; set; }
 
 

@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Gaap.V20180529.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TCPListener : AbstractModel
+    public class TCPListener : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监听器ID
         /// </summary>
-        [JsonProperty("ListenerId")]
+        [Newtonsoft.Json.JsonProperty("ListenerId")]
         public string ListenerId{ get; set; }
 
         /// <summary>
         /// 监听器名称
         /// </summary>
-        [JsonProperty("ListenerName")]
+        [Newtonsoft.Json.JsonProperty("ListenerName")]
         public string ListenerName{ get; set; }
 
         /// <summary>
         /// 监听器端口
         /// </summary>
-        [JsonProperty("Port")]
+        [Newtonsoft.Json.JsonProperty("Port")]
         public ulong? Port{ get; set; }
 
         /// <summary>
         /// 监听器转发源站端口，仅对版本为1.0的通道有效
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RealServerPort")]
+        [Newtonsoft.Json.JsonProperty("RealServerPort")]
         public ulong? RealServerPort{ get; set; }
 
         /// <summary>
         /// 监听器绑定源站类型
         /// </summary>
-        [JsonProperty("RealServerType")]
+        [Newtonsoft.Json.JsonProperty("RealServerType")]
         public string RealServerType{ get; set; }
 
         /// <summary>
         /// 监听器协议， TCP
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
@@ -69,25 +67,25 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 3表示源站调整中；
         /// 4表示配置变更中。
         /// </summary>
-        [JsonProperty("ListenerStatus")]
+        [Newtonsoft.Json.JsonProperty("ListenerStatus")]
         public ulong? ListenerStatus{ get; set; }
 
         /// <summary>
         /// 监听器源站访问策略，其中：rr表示轮询；wrr表示加权轮询；lc表示最小连接数；lrtt表示最小时延。
         /// </summary>
-        [JsonProperty("Scheduler")]
+        [Newtonsoft.Json.JsonProperty("Scheduler")]
         public string Scheduler{ get; set; }
 
         /// <summary>
         /// 源站健康检查响应超时时间，单位：秒
         /// </summary>
-        [JsonProperty("ConnectTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnectTimeout")]
         public ulong? ConnectTimeout{ get; set; }
 
         /// <summary>
         /// 源站健康检查时间间隔，单位：秒
         /// </summary>
-        [JsonProperty("DelayLoop")]
+        [Newtonsoft.Json.JsonProperty("DelayLoop")]
         public ulong? DelayLoop{ get; set; }
 
         /// <summary>
@@ -95,7 +93,7 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0表示关闭；
         /// 1表示开启
         /// </summary>
-        [JsonProperty("HealthCheck")]
+        [Newtonsoft.Json.JsonProperty("HealthCheck")]
         public ulong? HealthCheck{ get; set; }
 
         /// <summary>
@@ -103,62 +101,62 @@ namespace TencentCloud.Gaap.V20180529.Models
         /// 0表示异常；
         /// 1表示正常。
         /// </summary>
-        [JsonProperty("BindStatus")]
+        [Newtonsoft.Json.JsonProperty("BindStatus")]
         public ulong? BindStatus{ get; set; }
 
         /// <summary>
         /// 监听器绑定的源站信息
         /// </summary>
-        [JsonProperty("RealServerSet")]
+        [Newtonsoft.Json.JsonProperty("RealServerSet")]
         public BindRealServer[] RealServerSet{ get; set; }
 
         /// <summary>
         /// 监听器创建时间，Unix时间戳
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public ulong? CreateTime{ get; set; }
 
         /// <summary>
         /// 监听器获取客户端 IP 的方式，0表示TOA, 1表示Proxy Protocol
         /// </summary>
-        [JsonProperty("ClientIPMethod")]
+        [Newtonsoft.Json.JsonProperty("ClientIPMethod")]
         public ulong? ClientIPMethod{ get; set; }
 
         /// <summary>
         /// 健康阈值，表示连续检查成功多少次后认定源站健康。范围为1到10
         /// </summary>
-        [JsonProperty("HealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("HealthyThreshold")]
         public ulong? HealthyThreshold{ get; set; }
 
         /// <summary>
         /// 不健康阈值，表示连续检查失败多少次数后认为源站不健康。范围为1到10
         /// </summary>
-        [JsonProperty("UnhealthyThreshold")]
+        [Newtonsoft.Json.JsonProperty("UnhealthyThreshold")]
         public ulong? UnhealthyThreshold{ get; set; }
 
         /// <summary>
         /// 源站是否开启主备模式：1开启，0关闭，DOMAIN类型源站不支持开启
         /// </summary>
-        [JsonProperty("FailoverSwitch")]
+        [Newtonsoft.Json.JsonProperty("FailoverSwitch")]
         public ulong? FailoverSwitch{ get; set; }
 
         /// <summary>
         /// 是否开启会话保持选项：0关闭， 非0开启，非0值为会话保持时间
         /// </summary>
-        [JsonProperty("SessionPersist")]
+        [Newtonsoft.Json.JsonProperty("SessionPersist")]
         public ulong? SessionPersist{ get; set; }
 
         /// <summary>
         /// 监听器的通道ID，如果监听器属于通道组，则为null
         /// </summary>
-        [JsonProperty("ProxyId")]
+        [Newtonsoft.Json.JsonProperty("ProxyId")]
         public string ProxyId{ get; set; }
 
         /// <summary>
         /// 监听器的通道组ID，如果监听器属于通道，则为null
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
 

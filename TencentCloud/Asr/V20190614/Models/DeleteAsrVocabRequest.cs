@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteAsrVocabRequest : AbstractModel
+    public class DeleteAsrVocabRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 热词表Id
         /// </summary>
-        [JsonProperty("VocabId")]
+        [Newtonsoft.Json.JsonProperty("VocabId")]
         public string VocabId{ get; set; }
 
 

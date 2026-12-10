@@ -17,144 +17,142 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SubnetInfo : AbstractModel
+    public class SubnetInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 私有网络的唯一ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// VPC的名称。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// VPC的CIDR。
         /// </summary>
-        [JsonProperty("VpcCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("VpcCidrBlock")]
         public string VpcCidrBlock{ get; set; }
 
         /// <summary>
         /// 私有网络的唯一ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网名称。
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 子网CIDR。
         /// </summary>
-        [JsonProperty("CidrBlock")]
+        [Newtonsoft.Json.JsonProperty("CidrBlock")]
         public string CidrBlock{ get; set; }
 
         /// <summary>
         /// 子网类型。0: 黑石物理机子网; 6: ccs子网; 7 Docker子网; 8: 虚拟机子网
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
         /// 子网可用区ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public ulong? ZoneId{ get; set; }
 
         /// <summary>
         /// 子网物理机的个数
         /// </summary>
-        [JsonProperty("CpmNum")]
+        [Newtonsoft.Json.JsonProperty("CpmNum")]
         public ulong? CpmNum{ get; set; }
 
         /// <summary>
         /// 子网的VlanId。
         /// </summary>
-        [JsonProperty("VlanId")]
+        [Newtonsoft.Json.JsonProperty("VlanId")]
         public ulong? VlanId{ get; set; }
 
         /// <summary>
         /// 是否开启分布式网关 ，关闭为0，开启为1。
         /// </summary>
-        [JsonProperty("DistributedFlag")]
+        [Newtonsoft.Json.JsonProperty("DistributedFlag")]
         public ulong? DistributedFlag{ get; set; }
 
         /// <summary>
         /// 是否开启dhcp relay ，关闭为0，开启为1。默认为0。
         /// </summary>
-        [JsonProperty("DhcpEnable")]
+        [Newtonsoft.Json.JsonProperty("DhcpEnable")]
         public ulong? DhcpEnable{ get; set; }
 
         /// <summary>
         /// DHCP SERVER 的IP地址数组。IP地址为相同VPC的子网内分配的IP。
         /// </summary>
-        [JsonProperty("DhcpServerIp")]
+        [Newtonsoft.Json.JsonProperty("DhcpServerIp")]
         public string[] DhcpServerIp{ get; set; }
 
         /// <summary>
         /// 预留的IP个数。从该子网的最大可分配IP倒序分配N个IP 用于DHCP 动态分配使用的地址段。
         /// </summary>
-        [JsonProperty("IpReserve")]
+        [Newtonsoft.Json.JsonProperty("IpReserve")]
         public ulong? IpReserve{ get; set; }
 
         /// <summary>
         /// 子网中可用的IP个数
         /// </summary>
-        [JsonProperty("AvailableIpNum")]
+        [Newtonsoft.Json.JsonProperty("AvailableIpNum")]
         public ulong? AvailableIpNum{ get; set; }
 
         /// <summary>
         /// 子网中总共的IP个数
         /// </summary>
-        [JsonProperty("TotalIpNum")]
+        [Newtonsoft.Json.JsonProperty("TotalIpNum")]
         public ulong? TotalIpNum{ get; set; }
 
         /// <summary>
         /// 子网创建时间
         /// </summary>
-        [JsonProperty("SubnetCreateTime")]
+        [Newtonsoft.Json.JsonProperty("SubnetCreateTime")]
         public string SubnetCreateTime{ get; set; }
 
         /// <summary>
         /// 25G子网标识
         /// </summary>
-        [JsonProperty("IsSmartNic")]
+        [Newtonsoft.Json.JsonProperty("IsSmartNic")]
         public ulong? IsSmartNic{ get; set; }
 
         /// <summary>
         /// 子网可用区。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// VPC所在可用区ID
         /// </summary>
-        [JsonProperty("VpcZoneId")]
+        [Newtonsoft.Json.JsonProperty("VpcZoneId")]
         public ulong? VpcZoneId{ get; set; }
 
         /// <summary>
         /// VPC所在可用区
         /// </summary>
-        [JsonProperty("VpcZone")]
+        [Newtonsoft.Json.JsonProperty("VpcZone")]
         public string VpcZone{ get; set; }
 
         /// <summary>
         /// 是否开启广播，关闭为0，开启为1。
         /// </summary>
-        [JsonProperty("BroadcastFlag")]
+        [Newtonsoft.Json.JsonProperty("BroadcastFlag")]
         public ulong? BroadcastFlag{ get; set; }
 
 

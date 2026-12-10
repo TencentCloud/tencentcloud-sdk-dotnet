@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspaDiscoveryComplianceGroup : AbstractModel
+    public class DspaDiscoveryComplianceGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 合规组ID
         /// </summary>
-        [JsonProperty("ComplianceGroupId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupId")]
         public long? ComplianceGroupId{ get; set; }
 
         /// <summary>
         /// 合规组名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 合规组描述信息
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 合规组类型；0 默认合规组，1 系统合规组（除默认合规组外）, 2 自定义合规组
         /// </summary>
-        [JsonProperty("ComplianceGroupType")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupType")]
         public long? ComplianceGroupType{ get; set; }
 
         /// <summary>
         /// 合规组对应的规则项
         /// </summary>
-        [JsonProperty("ComplianceGroupRules")]
+        [Newtonsoft.Json.JsonProperty("ComplianceGroupRules")]
         public DspaDiscoveryComplianceGroupRuleInfo[] ComplianceGroupRules{ get; set; }
 
         /// <summary>
         /// 合规组对应的分级组ID
         /// </summary>
-        [JsonProperty("LevelGroupId")]
+        [Newtonsoft.Json.JsonProperty("LevelGroupId")]
         public ulong? LevelGroupId{ get; set; }
 
 

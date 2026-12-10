@@ -17,64 +17,62 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMSSESummaryResponse : AbstractModel
+    public class DescribeTDEMSSESummaryResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>对话次数。一条大模型对话对应一条 sse_call。</p>
         /// </summary>
-        [JsonProperty("ConversationCount")]
+        [Newtonsoft.Json.JsonProperty("ConversationCount")]
         public long? ConversationCount{ get; set; }
 
         /// <summary>
         /// <p>token 总数。对话次数为 0 时为 0。</p>
         /// </summary>
-        [JsonProperty("TotalTokenCount")]
+        [Newtonsoft.Json.JsonProperty("TotalTokenCount")]
         public long? TotalTokenCount{ get; set; }
 
         /// <summary>
         /// <p>token 吞吐率，单位 token/秒。对话次数为 0 时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TokenThroughput")]
+        [Newtonsoft.Json.JsonProperty("TokenThroughput")]
         public float? TokenThroughput{ get; set; }
 
         /// <summary>
         /// <p>首次消息时延，单位毫秒。对话次数为 0 时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FirstMessageDelay")]
+        [Newtonsoft.Json.JsonProperty("FirstMessageDelay")]
         public float? FirstMessageDelay{ get; set; }
 
         /// <summary>
         /// <p>错误率，已乘 100。对话次数为 0 时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorRate")]
+        [Newtonsoft.Json.JsonProperty("ErrorRate")]
         public float? ErrorRate{ get; set; }
 
         /// <summary>
         /// <p>卡死率，已乘 100。对话次数为 0 时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StallRate")]
+        [Newtonsoft.Json.JsonProperty("StallRate")]
         public float? StallRate{ get; set; }
 
         /// <summary>
         /// <p>流畅度，已乘 100。对话次数为 0 时为 null。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Fluency")]
+        [Newtonsoft.Json.JsonProperty("Fluency")]
         public float? Fluency{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

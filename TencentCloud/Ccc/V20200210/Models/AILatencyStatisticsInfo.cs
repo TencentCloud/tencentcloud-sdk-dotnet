@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AILatencyStatisticsInfo : AbstractModel
+    public class AILatencyStatisticsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 最小值
         /// </summary>
-        [JsonProperty("MinLatency")]
+        [Newtonsoft.Json.JsonProperty("MinLatency")]
         public long? MinLatency{ get; set; }
 
         /// <summary>
         /// 中位数
         /// </summary>
-        [JsonProperty("MiddleLatency")]
+        [Newtonsoft.Json.JsonProperty("MiddleLatency")]
         public long? MiddleLatency{ get; set; }
 
         /// <summary>
         /// p90
         /// </summary>
-        [JsonProperty("P90Latency")]
+        [Newtonsoft.Json.JsonProperty("P90Latency")]
         public long? P90Latency{ get; set; }
 
 

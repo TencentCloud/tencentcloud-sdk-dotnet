@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AggregationLegend : AbstractModel
+    public class AggregationLegend : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指标支持的聚合函数
         /// </summary>
-        [JsonProperty("Aggregation")]
+        [Newtonsoft.Json.JsonProperty("Aggregation")]
         public string Aggregation{ get; set; }
 
         /// <summary>
         /// 聚合函数作用于指标后对应的描述
         /// </summary>
-        [JsonProperty("Legend")]
+        [Newtonsoft.Json.JsonProperty("Legend")]
         public string Legend{ get; set; }
 
         /// <summary>
         /// 聚合之后的指标单位
         /// </summary>
-        [JsonProperty("Unit")]
+        [Newtonsoft.Json.JsonProperty("Unit")]
         public string Unit{ get; set; }
 
 

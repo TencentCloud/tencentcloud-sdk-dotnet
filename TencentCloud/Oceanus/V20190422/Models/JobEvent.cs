@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobEvent : AbstractModel
+    public class JobEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>内部定义的事件类型</p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>事件类型的说明文字</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>事件发生的 Unix 时间戳（秒）</p>
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public ulong? Timestamp{ get; set; }
 
         /// <summary>
         /// <p>事件发生时的运行 ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RunningOrderId")]
+        [Newtonsoft.Json.JsonProperty("RunningOrderId")]
         public ulong? RunningOrderId{ get; set; }
 
         /// <summary>
         /// <p>事件的一些可选说明</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// <p>异常事件的排查手册链接</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SolutionLink")]
+        [Newtonsoft.Json.JsonProperty("SolutionLink")]
         public string SolutionLink{ get; set; }
 
         /// <summary>
         /// <p>异常事件原因分析</p>
         /// </summary>
-        [JsonProperty("CauseAnalysis")]
+        [Newtonsoft.Json.JsonProperty("CauseAnalysis")]
         public string CauseAnalysis{ get; set; }
 
         /// <summary>
         /// <p>异常事件处理的参考方案</p>
         /// </summary>
-        [JsonProperty("Solution")]
+        [Newtonsoft.Json.JsonProperty("Solution")]
         public string Solution{ get; set; }
 
 

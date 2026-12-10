@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VpcFwJoinInstanceType : AbstractModel
+    public class VpcFwJoinInstanceType : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 接入实例类型，VPC、DIRECTCONNECT、 VPNGW 等
         /// </summary>
-        [JsonProperty("JoinType")]
+        [Newtonsoft.Json.JsonProperty("JoinType")]
         public string JoinType{ get; set; }
 
         /// <summary>
         /// 接入的对应网络实例类型的数量
         /// </summary>
-        [JsonProperty("Num")]
+        [Newtonsoft.Json.JsonProperty("Num")]
         public long? Num{ get; set; }
 
 

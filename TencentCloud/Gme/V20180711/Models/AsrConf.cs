@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AsrConf : AbstractModel
+    public class AsrConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 语音转文本服务开关，取值：open/close
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
 

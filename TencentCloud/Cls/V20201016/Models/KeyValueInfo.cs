@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KeyValueInfo : AbstractModel
+    public class KeyValueInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -33,13 +31,13 @@ namespace TencentCloud.Cls.V20201016.Models
         /// 3，Key的层级不能超过10层，例如a.b.c.d.e.f.g.h.j.k
         /// 4，不允许同时包含json父子级字段，例如a及a.b
         /// </summary>
-        [JsonProperty("Key")]
+        [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
         /// 字段的索引描述信息
         /// </summary>
-        [JsonProperty("Value")]
+        [Newtonsoft.Json.JsonProperty("Value")]
         public ValueInfo Value{ get; set; }
 
 

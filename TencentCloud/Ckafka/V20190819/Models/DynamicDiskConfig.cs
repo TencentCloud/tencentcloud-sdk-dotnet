@@ -17,39 +17,37 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicDiskConfig : AbstractModel
+    public class DynamicDiskConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 动态硬盘扩容配置开关（0: 关闭，1: 开启）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Enable")]
+        [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
         /// <summary>
         /// 每次磁盘动态扩容大小百分比
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StepForwardPercentage")]
+        [Newtonsoft.Json.JsonProperty("StepForwardPercentage")]
         public long? StepForwardPercentage{ get; set; }
 
         /// <summary>
         /// 磁盘配额百分比触发条件，即消息达到此值触发硬盘自动扩容事件
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DiskQuotaPercentage")]
+        [Newtonsoft.Json.JsonProperty("DiskQuotaPercentage")]
         public long? DiskQuotaPercentage{ get; set; }
 
         /// <summary>
         /// 最大扩容硬盘大小，以 GB 为单位
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxDiskSpace")]
+        [Newtonsoft.Json.JsonProperty("MaxDiskSpace")]
         public long? MaxDiskSpace{ get; set; }
 
 

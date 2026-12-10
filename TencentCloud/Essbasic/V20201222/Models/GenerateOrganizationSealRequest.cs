@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GenerateOrganizationSealRequest : AbstractModel
+    public class GenerateOrganizationSealRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
@@ -39,31 +37,31 @@ namespace TencentCloud.Essbasic.V20201222.Models
         /// SPECIAL_NATIONWIDE_INVOICE-发票专用章
         /// OTHER-其他
         /// </summary>
-        [JsonProperty("SealType")]
+        [Newtonsoft.Json.JsonProperty("SealType")]
         public string SealType{ get; set; }
 
         /// <summary>
         /// 请求生成企业印章的客户端Ip
         /// </summary>
-        [JsonProperty("SourceIp")]
+        [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
         /// 电子印章名称
         /// </summary>
-        [JsonProperty("SealName")]
+        [Newtonsoft.Json.JsonProperty("SealName")]
         public string SealName{ get; set; }
 
         /// <summary>
         /// 企业印章横向文字，最多可填8个汉字（可不填，默认为"电子签名专用章"）
         /// </summary>
-        [JsonProperty("SealHorizontalText")]
+        [Newtonsoft.Json.JsonProperty("SealHorizontalText")]
         public string SealHorizontalText{ get; set; }
 
         /// <summary>
         /// 是否是默认印章 true：是，false：否
         /// </summary>
-        [JsonProperty("IsDefault")]
+        [Newtonsoft.Json.JsonProperty("IsDefault")]
         public bool? IsDefault{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeEipAclsRequest : AbstractModel
+    public class DescribeEipAclsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ACL 名称，支持模糊查找
         /// </summary>
-        [JsonProperty("AclName")]
+        [Newtonsoft.Json.JsonProperty("AclName")]
         public string AclName{ get; set; }
 
         /// <summary>
         /// ACL 实例 ID 列表，数组下标从 0 开始
         /// </summary>
-        [JsonProperty("AclIds")]
+        [Newtonsoft.Json.JsonProperty("AclIds")]
         public string[] AclIds{ get; set; }
 
         /// <summary>
         /// 分页参数。偏移量，默认为 0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 分页参数。每一页的 EIPACL 列表数目
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// EIP实例ID列表
         /// </summary>
-        [JsonProperty("EipIds")]
+        [Newtonsoft.Json.JsonProperty("EipIds")]
         public string[] EipIds{ get; set; }
 
         /// <summary>
         /// EIP IP地址列表
         /// </summary>
-        [JsonProperty("EipIps")]
+        [Newtonsoft.Json.JsonProperty("EipIps")]
         public string[] EipIps{ get; set; }
 
         /// <summary>
         /// EIP名称列表
         /// </summary>
-        [JsonProperty("EipNames")]
+        [Newtonsoft.Json.JsonProperty("EipNames")]
         public string[] EipNames{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("OrderField")]
+        [Newtonsoft.Json.JsonProperty("OrderField")]
         public string OrderField{ get; set; }
 
         /// <summary>
         /// 排序方式，取值：0:增序(默认)，1:降序
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public ulong? Order{ get; set; }
 
         /// <summary>
         /// ACL名称列表，支持模糊查找
         /// </summary>
-        [JsonProperty("AclNames")]
+        [Newtonsoft.Json.JsonProperty("AclNames")]
         public string[] AclNames{ get; set; }
 
 

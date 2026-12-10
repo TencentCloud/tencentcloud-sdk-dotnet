@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLogstashViewsRequest : AbstractModel
+    public class DescribeLogstashViewsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// longstash集群ID
         /// </summary>
-        [JsonProperty("LogstashInstanceId")]
+        [Newtonsoft.Json.JsonProperty("LogstashInstanceId")]
         public string LogstashInstanceId{ get; set; }
 
 

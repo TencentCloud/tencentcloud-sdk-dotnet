@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordTimeLine : AbstractModel
+    public class RecordTimeLine : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>时间片段开始时间，UTC秒数，例如：1662114146</p>
         /// </summary>
-        [JsonProperty("Begin")]
+        [Newtonsoft.Json.JsonProperty("Begin")]
         public ulong? Begin{ get; set; }
 
         /// <summary>
         /// <p>时间片段结束时间，UTC秒数，例如：1662114146</p>
         /// </summary>
-        [JsonProperty("End")]
+        [Newtonsoft.Json.JsonProperty("End")]
         public ulong? End{ get; set; }
 
         /// <summary>
         /// <p>对应时间片段的hls播放url</p>
         /// </summary>
-        [JsonProperty("HlsUrl")]
+        [Newtonsoft.Json.JsonProperty("HlsUrl")]
         public string HlsUrl{ get; set; }
 
         /// <summary>
         /// <p>对应时间片段的flv播放url</p>
         /// </summary>
-        [JsonProperty("FlvUrl")]
+        [Newtonsoft.Json.JsonProperty("FlvUrl")]
         public string FlvUrl{ get; set; }
 
 

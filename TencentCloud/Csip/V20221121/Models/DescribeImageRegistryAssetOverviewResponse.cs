@@ -17,119 +17,117 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageRegistryAssetOverviewResponse : AbstractModel
+    public class DescribeImageRegistryAssetOverviewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>镜像总数</p>
         /// </summary>
-        [JsonProperty("ImageCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageCnt")]
         public ulong? ImageCnt{ get; set; }
 
         /// <summary>
         /// <p>已扫描镜像数</p>
         /// </summary>
-        [JsonProperty("ImageScannedCnt")]
+        [Newtonsoft.Json.JsonProperty("ImageScannedCnt")]
         public ulong? ImageScannedCnt{ get; set; }
 
         /// <summary>
         /// <p>组件数</p>
         /// </summary>
-        [JsonProperty("ComponentCnt")]
+        [Newtonsoft.Json.JsonProperty("ComponentCnt")]
         public ulong? ComponentCnt{ get; set; }
 
         /// <summary>
         /// <p>漏洞数</p>
         /// </summary>
-        [JsonProperty("VulCnt")]
+        [Newtonsoft.Json.JsonProperty("VulCnt")]
         public ulong? VulCnt{ get; set; }
 
         /// <summary>
         /// <p>木马数</p>
         /// </summary>
-        [JsonProperty("VirusCnt")]
+        [Newtonsoft.Json.JsonProperty("VirusCnt")]
         public ulong? VirusCnt{ get; set; }
 
         /// <summary>
         /// <p>敏感信息数</p>
         /// </summary>
-        [JsonProperty("SensitiveCnt")]
+        [Newtonsoft.Json.JsonProperty("SensitiveCnt")]
         public ulong? SensitiveCnt{ get; set; }
 
         /// <summary>
         /// <p>定时扫描配置数</p>
         /// </summary>
-        [JsonProperty("TimedScanTaskConfigCnt")]
+        [Newtonsoft.Json.JsonProperty("TimedScanTaskConfigCnt")]
         public ulong? TimedScanTaskConfigCnt{ get; set; }
 
         /// <summary>
         /// <p>总配额</p>
         /// </summary>
-        [JsonProperty("TotalQuota")]
+        [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public ulong? TotalQuota{ get; set; }
 
         /// <summary>
         /// <p>已使用配额</p>
         /// </summary>
-        [JsonProperty("UsedQuota")]
+        [Newtonsoft.Json.JsonProperty("UsedQuota")]
         public ulong? UsedQuota{ get; set; }
 
         /// <summary>
         /// <p>剩余配额</p>
         /// </summary>
-        [JsonProperty("RemainingQuota")]
+        [Newtonsoft.Json.JsonProperty("RemainingQuota")]
         public ulong? RemainingQuota{ get; set; }
 
         /// <summary>
         /// <p>试用配额</p>
         /// </summary>
-        [JsonProperty("TrialQuota")]
+        [Newtonsoft.Json.JsonProperty("TrialQuota")]
         public ulong? TrialQuota{ get; set; }
 
         /// <summary>
         /// <p>有风险的镜像数</p>
         /// </summary>
-        [JsonProperty("RiskImageCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskImageCnt")]
         public ulong? RiskImageCnt{ get; set; }
 
         /// <summary>
         /// <p>CICD镜像数</p>
         /// </summary>
-        [JsonProperty("CICDImageCnt")]
+        [Newtonsoft.Json.JsonProperty("CICDImageCnt")]
         public ulong? CICDImageCnt{ get; set; }
 
         /// <summary>
         /// <p>CICD已扫描镜数</p>
         /// </summary>
-        [JsonProperty("CICDImageScannedCnt")]
+        [Newtonsoft.Json.JsonProperty("CICDImageScannedCnt")]
         public ulong? CICDImageScannedCnt{ get; set; }
 
         /// <summary>
         /// <p>有风险的CICD镜像数</p>
         /// </summary>
-        [JsonProperty("RiskCICDImageCnt")]
+        [Newtonsoft.Json.JsonProperty("RiskCICDImageCnt")]
         public ulong? RiskCICDImageCnt{ get; set; }
 
         /// <summary>
         /// <p>敏感文件数</p>
         /// </summary>
-        [JsonProperty("SecretFileCnt")]
+        [Newtonsoft.Json.JsonProperty("SecretFileCnt")]
         public ulong? SecretFileCnt{ get; set; }
 
         /// <summary>
         /// <p>构建风险数</p>
         /// </summary>
-        [JsonProperty("BuildRiskCnt")]
+        [Newtonsoft.Json.JsonProperty("BuildRiskCnt")]
         public ulong? BuildRiskCnt{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

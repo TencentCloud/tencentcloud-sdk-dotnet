@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackData : AbstractModel
+    public class RollbackData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例CPU
         /// </summary>
-        [JsonProperty("Cpu")]
+        [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
         /// 实例内存
         /// </summary>
-        [JsonProperty("Memory")]
+        [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
         /// 集群存储上限
         /// </summary>
-        [JsonProperty("StorageLimit")]
+        [Newtonsoft.Json.JsonProperty("StorageLimit")]
         public long? StorageLimit{ get; set; }
 
         /// <summary>
         /// 原集群id
         /// </summary>
-        [JsonProperty("OriginalClusterId")]
+        [Newtonsoft.Json.JsonProperty("OriginalClusterId")]
         public string OriginalClusterId{ get; set; }
 
         /// <summary>
         /// 原集群名
         /// </summary>
-        [JsonProperty("OriginalClusterName")]
+        [Newtonsoft.Json.JsonProperty("OriginalClusterName")]
         public string OriginalClusterName{ get; set; }
 
         /// <summary>
         /// 回档方式
         /// </summary>
-        [JsonProperty("RollbackStrategy")]
+        [Newtonsoft.Json.JsonProperty("RollbackStrategy")]
         public string RollbackStrategy{ get; set; }
 
         /// <summary>
         /// 快照时间
         /// </summary>
-        [JsonProperty("SnapshotTime")]
+        [Newtonsoft.Json.JsonProperty("SnapshotTime")]
         public string SnapshotTime{ get; set; }
 
         /// <summary>
         /// 回档到 Serverless 集群时最小 CPU
         /// </summary>
-        [JsonProperty("MinCpu")]
+        [Newtonsoft.Json.JsonProperty("MinCpu")]
         public long? MinCpu{ get; set; }
 
         /// <summary>
         /// 回档到 Serverless 集群时最大 CPU
         /// </summary>
-        [JsonProperty("MaxCpu")]
+        [Newtonsoft.Json.JsonProperty("MaxCpu")]
         public long? MaxCpu{ get; set; }
 
         /// <summary>
         /// 快照ID
         /// </summary>
-        [JsonProperty("SnapShotId")]
+        [Newtonsoft.Json.JsonProperty("SnapShotId")]
         public ulong? SnapShotId{ get; set; }
 
         /// <summary>
         /// 回档数据库
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RollbackDatabases")]
+        [Newtonsoft.Json.JsonProperty("RollbackDatabases")]
         public RollbackDatabase[] RollbackDatabases{ get; set; }
 
         /// <summary>
         /// 回档数据表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RollbackTables")]
+        [Newtonsoft.Json.JsonProperty("RollbackTables")]
         public RollbackTable[] RollbackTables{ get; set; }
 
         /// <summary>
         /// 备份文件名称
         /// </summary>
-        [JsonProperty("BackupFileName")]
+        [Newtonsoft.Json.JsonProperty("BackupFileName")]
         public string BackupFileName{ get; set; }
 
         /// <summary>
         /// 回档进程
         /// </summary>
-        [JsonProperty("RollbackProcess")]
+        [Newtonsoft.Json.JsonProperty("RollbackProcess")]
         public RollbackProcessInfo RollbackProcess{ get; set; }
 
 

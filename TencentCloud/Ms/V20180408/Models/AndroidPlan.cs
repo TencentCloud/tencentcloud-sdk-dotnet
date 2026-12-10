@@ -17,31 +17,29 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidPlan : AbstractModel
+    public class AndroidPlan : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 非必输字段，PlanId 是指本次加固使用的配置策略Id，可通过载入上次配置接口获取。其值非0时，代表引用对应的策略。
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public long? PlanId{ get; set; }
 
         /// <summary>
         /// 本次操作的包名。
         /// 当收费模式是android按年收费和android免费试用的在线加固和输出工具加固时，要求该字段必输，且与AndroidAppInfo.AppPkgName值相等。
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
         /// <summary>
         /// android app的文件类型，本次加固操作的应用类型 。 
         /// android在线加固和输出工具加固必输，其值需等于“apk”或“aab”，且与AndroidAppInfo.AppType值相等。
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
@@ -158,7 +156,7 @@ namespace TencentCloud.Ms.V20180408.Models
         ///     }
         /// }’
         /// </summary>
-        [JsonProperty("EncryptParam")]
+        [Newtonsoft.Json.JsonProperty("EncryptParam")]
         public string EncryptParam{ get; set; }
 
 

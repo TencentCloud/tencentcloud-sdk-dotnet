@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LogstashZoneResource : AbstractModel
+    public class LogstashZoneResource : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 可用区名称
         /// </summary>
-        [JsonProperty("ZoneName")]
+        [Newtonsoft.Json.JsonProperty("ZoneName")]
         public string ZoneName{ get; set; }
 
         /// <summary>
         /// 是否可售
         /// </summary>
-        [JsonProperty("Available")]
+        [Newtonsoft.Json.JsonProperty("Available")]
         public bool? Available{ get; set; }
 
         /// <summary>
         /// 节点规格资源列表
         /// </summary>
-        [JsonProperty("NodeTypeList")]
+        [Newtonsoft.Json.JsonProperty("NodeTypeList")]
         public LogstashNodeTypeResource[] NodeTypeList{ get; set; }
 
         /// <summary>
         /// 可用节点机型族列表
         /// </summary>
-        [JsonProperty("AvailNodeFamilies")]
+        [Newtonsoft.Json.JsonProperty("AvailNodeFamilies")]
         public string[] AvailNodeFamilies{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Pts.V20210728.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRegionsRequest : AbstractModel
+    public class DescribeRegionsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通过该参数指定不同压测网络环境，在不同网络环境下，PTS可用的地域不一样
         /// </summary>
-        [JsonProperty("LoadType")]
+        [Newtonsoft.Json.JsonProperty("LoadType")]
         public ulong? LoadType{ get; set; }
 
 

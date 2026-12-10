@@ -17,145 +17,143 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MonitorDetail : AbstractModel
+    public class MonitorDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 探测规则id
         /// </summary>
-        [JsonProperty("MonitorId")]
+        [Newtonsoft.Json.JsonProperty("MonitorId")]
         public ulong? MonitorId{ get; set; }
 
         /// <summary>
         /// 监控器名称
         /// </summary>
-        [JsonProperty("MonitorName")]
+        [Newtonsoft.Json.JsonProperty("MonitorName")]
         public string MonitorName{ get; set; }
 
         /// <summary>
         /// 所属用户
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 监控节点id组
         /// </summary>
-        [JsonProperty("DetectorGroupIds")]
+        [Newtonsoft.Json.JsonProperty("DetectorGroupIds")]
         public ulong?[] DetectorGroupIds{ get; set; }
 
         /// <summary>
         /// 探测协议 PING TCP HTTP HTTPS
         /// </summary>
-        [JsonProperty("CheckProtocol")]
+        [Newtonsoft.Json.JsonProperty("CheckProtocol")]
         public string CheckProtocol{ get; set; }
 
         /// <summary>
         /// 探测周期
         /// </summary>
-        [JsonProperty("CheckInterval")]
+        [Newtonsoft.Json.JsonProperty("CheckInterval")]
         public ulong? CheckInterval{ get; set; }
 
         /// <summary>
         /// 发包数量
         /// </summary>
-        [JsonProperty("PingNum")]
+        [Newtonsoft.Json.JsonProperty("PingNum")]
         public ulong? PingNum{ get; set; }
 
         /// <summary>
         /// tcp端口
         /// </summary>
-        [JsonProperty("TcpPort")]
+        [Newtonsoft.Json.JsonProperty("TcpPort")]
         public ulong? TcpPort{ get; set; }
 
         /// <summary>
         /// 探测 host
         /// </summary>
-        [JsonProperty("Host")]
+        [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }
 
         /// <summary>
         /// 探测路径
         /// </summary>
-        [JsonProperty("Path")]
+        [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
         /// 返回值阈值
         /// </summary>
-        [JsonProperty("ReturnCodeThreshold")]
+        [Newtonsoft.Json.JsonProperty("ReturnCodeThreshold")]
         public ulong? ReturnCodeThreshold{ get; set; }
 
         /// <summary>
         /// 是否开启3xx重定向跟随 ENABLED DISABLED
         /// </summary>
-        [JsonProperty("EnableRedirect")]
+        [Newtonsoft.Json.JsonProperty("EnableRedirect")]
         public string EnableRedirect{ get; set; }
 
         /// <summary>
         /// 是否启用 sni
         /// ENABLED DISABLED
         /// </summary>
-        [JsonProperty("EnableSni")]
+        [Newtonsoft.Json.JsonProperty("EnableSni")]
         public string EnableSni{ get; set; }
 
         /// <summary>
         /// 丢包率上限
         /// </summary>
-        [JsonProperty("PacketLossRate")]
+        [Newtonsoft.Json.JsonProperty("PacketLossRate")]
         public ulong? PacketLossRate{ get; set; }
 
         /// <summary>
         /// 探测超时
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public ulong? Timeout{ get; set; }
 
         /// <summary>
         /// 失败次数
         /// </summary>
-        [JsonProperty("FailTimes")]
+        [Newtonsoft.Json.JsonProperty("FailTimes")]
         public ulong? FailTimes{ get; set; }
 
         /// <summary>
         /// 失败率上限100
         /// </summary>
-        [JsonProperty("FailRate")]
+        [Newtonsoft.Json.JsonProperty("FailRate")]
         public ulong? FailRate{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedOn")]
+        [Newtonsoft.Json.JsonProperty("CreatedOn")]
         public string CreatedOn{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedOn")]
+        [Newtonsoft.Json.JsonProperty("UpdatedOn")]
         public string UpdatedOn{ get; set; }
 
         /// <summary>
         /// 监控节点类型
         /// AUTO INTERNAL OVERSEAS IPV6 ALL
         /// </summary>
-        [JsonProperty("DetectorStyle")]
+        [Newtonsoft.Json.JsonProperty("DetectorStyle")]
         public string DetectorStyle{ get; set; }
 
         /// <summary>
         /// 探测次数
         /// </summary>
-        [JsonProperty("DetectNum")]
+        [Newtonsoft.Json.JsonProperty("DetectNum")]
         public ulong? DetectNum{ get; set; }
 
         /// <summary>
         /// 持续周期数
         /// </summary>
-        [JsonProperty("ContinuePeriod")]
+        [Newtonsoft.Json.JsonProperty("ContinuePeriod")]
         public ulong? ContinuePeriod{ get; set; }
 
 

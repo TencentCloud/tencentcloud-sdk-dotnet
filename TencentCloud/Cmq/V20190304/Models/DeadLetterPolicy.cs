@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cmq.V20190304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeadLetterPolicy : AbstractModel
+    public class DeadLetterPolicy : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 死信队列。
         /// </summary>
-        [JsonProperty("DeadLetterQueue")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterQueue")]
         public string DeadLetterQueue{ get; set; }
 
         /// <summary>
         /// 死信队列名字。
         /// </summary>
-        [JsonProperty("DeadLetterQueueName")]
+        [Newtonsoft.Json.JsonProperty("DeadLetterQueueName")]
         public string DeadLetterQueueName{ get; set; }
 
         /// <summary>
         /// 最大未消费过期时间。Policy为1时必选。范围300-43200，单位秒，需要小于消息最大保留时间MsgRetentionSeconds。
         /// </summary>
-        [JsonProperty("MaxTimeToLive")]
+        [Newtonsoft.Json.JsonProperty("MaxTimeToLive")]
         public ulong? MaxTimeToLive{ get; set; }
 
         /// <summary>
         /// 死信队列策略。
         /// </summary>
-        [JsonProperty("Policy")]
+        [Newtonsoft.Json.JsonProperty("Policy")]
         public ulong? Policy{ get; set; }
 
         /// <summary>
         /// 最大接收次数。
         /// </summary>
-        [JsonProperty("MaxReceiveCount")]
+        [Newtonsoft.Json.JsonProperty("MaxReceiveCount")]
         public ulong? MaxReceiveCount{ get; set; }
 
 

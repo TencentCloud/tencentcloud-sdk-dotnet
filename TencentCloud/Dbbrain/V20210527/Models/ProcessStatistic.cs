@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dbbrain.V20210527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProcessStatistic : AbstractModel
+    public class ProcessStatistic : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 会话详情数组。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public SessionItem[] Items{ get; set; }
 
         /// <summary>
         /// 总连接数。
         /// </summary>
-        [JsonProperty("AllConnSum")]
+        [Newtonsoft.Json.JsonProperty("AllConnSum")]
         public long? AllConnSum{ get; set; }
 
         /// <summary>
         /// 总活跃连接数。
         /// </summary>
-        [JsonProperty("ActiveConnSum")]
+        [Newtonsoft.Json.JsonProperty("ActiveConnSum")]
         public long? ActiveConnSum{ get; set; }
 
 

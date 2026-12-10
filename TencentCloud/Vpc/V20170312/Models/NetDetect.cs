@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NetDetect : AbstractModel
+    public class NetDetect : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// `VPC`实例`ID`。形如：`vpc-12345678`
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// `VPC`实例名称。
         /// </summary>
-        [JsonProperty("VpcName")]
+        [Newtonsoft.Json.JsonProperty("VpcName")]
         public string VpcName{ get; set; }
 
         /// <summary>
         /// 子网实例ID。形如：subnet-12345678。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网实例名称。
         /// </summary>
-        [JsonProperty("SubnetName")]
+        [Newtonsoft.Json.JsonProperty("SubnetName")]
         public string SubnetName{ get; set; }
 
         /// <summary>
         /// 网络探测实例ID。形如：netd-12345678。
         /// </summary>
-        [JsonProperty("NetDetectId")]
+        [Newtonsoft.Json.JsonProperty("NetDetectId")]
         public string NetDetectId{ get; set; }
 
         /// <summary>
         /// 网络探测名称，最大长度不能超过60个字节。
         /// </summary>
-        [JsonProperty("NetDetectName")]
+        [Newtonsoft.Json.JsonProperty("NetDetectName")]
         public string NetDetectName{ get; set; }
 
         /// <summary>
         /// 探测目的IPv4地址数组，最多两个。
         /// </summary>
-        [JsonProperty("DetectDestinationIp")]
+        [Newtonsoft.Json.JsonProperty("DetectDestinationIp")]
         public string[] DetectDestinationIp{ get; set; }
 
         /// <summary>
         /// 系统自动分配的探测源IPv4数组。长度为2。
         /// </summary>
-        [JsonProperty("DetectSourceIp")]
+        [Newtonsoft.Json.JsonProperty("DetectSourceIp")]
         public string[] DetectSourceIp{ get; set; }
 
         /// <summary>
@@ -82,7 +80,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// CCN：云联网网关；
         /// NONEXTHOP：无下一跳；
         /// </summary>
-        [JsonProperty("NextHopType")]
+        [Newtonsoft.Json.JsonProperty("NextHopType")]
         public string NextHopType{ get; set; }
 
         /// <summary>
@@ -95,31 +93,31 @@ namespace TencentCloud.Vpc.V20170312.Models
         /// 下一跳类型为CCN，取值云联网ID，形如：ccn-12345678；
         /// 下一跳类型为NONEXTHOP，指定网络探测为无下一跳的网络探测，添加和修改时，不需要指定值，查询时值为空字符串；
         /// </summary>
-        [JsonProperty("NextHopDestination")]
+        [Newtonsoft.Json.JsonProperty("NextHopDestination")]
         public string NextHopDestination{ get; set; }
 
         /// <summary>
         /// 下一跳网关名称。
         /// </summary>
-        [JsonProperty("NextHopName")]
+        [Newtonsoft.Json.JsonProperty("NextHopName")]
         public string NextHopName{ get; set; }
 
         /// <summary>
         /// 网络探测描述。
         /// </summary>
-        [JsonProperty("NetDetectDescription")]
+        [Newtonsoft.Json.JsonProperty("NetDetectDescription")]
         public string NetDetectDescription{ get; set; }
 
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 标签键值对。	
         /// </summary>
-        [JsonProperty("TagSet")]
+        [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
 

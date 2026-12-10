@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TaskRunConditionRule : AbstractModel
+    public class TaskRunConditionRule : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>上游任务ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpstreamTaskId")]
+        [Newtonsoft.Json.JsonProperty("UpstreamTaskId")]
         public string UpstreamTaskId{ get; set; }
 
         /// <summary>
         /// <p>上游任务名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UpstreamTaskName")]
+        [Newtonsoft.Json.JsonProperty("UpstreamTaskName")]
         public string UpstreamTaskName{ get; set; }
 
         /// <summary>
         /// <p>任务可运行条件<br>支持的状态值： - SUCCESS: 成功 - FAILED: 失败 - UPSTREAM_FAILED: 上游失败 - EXCLUDED: 排除运行</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AllowedStates")]
+        [Newtonsoft.Json.JsonProperty("AllowedStates")]
         public string[] AllowedStates{ get; set; }
 
 

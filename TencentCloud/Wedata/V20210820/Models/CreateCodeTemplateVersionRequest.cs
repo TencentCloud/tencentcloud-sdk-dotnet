@@ -17,54 +17,52 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCodeTemplateVersionRequest : AbstractModel
+    public class CreateCodeTemplateVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模版Id
         /// </summary>
-        [JsonProperty("CodeTemplateId")]
+        [Newtonsoft.Json.JsonProperty("CodeTemplateId")]
         public string CodeTemplateId{ get; set; }
 
         /// <summary>
         /// 项目Id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 模版关联的任务以及调度参数设置
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public TaskFormParams[] Tasks{ get; set; }
 
         /// <summary>
         /// 代码模本脚本内置参数
         /// </summary>
-        [JsonProperty("OriginalParams")]
+        [Newtonsoft.Json.JsonProperty("OriginalParams")]
         public string[] OriginalParams{ get; set; }
 
         /// <summary>
         /// 提交描述
         /// </summary>
-        [JsonProperty("VersionRemark")]
+        [Newtonsoft.Json.JsonProperty("VersionRemark")]
         public string VersionRemark{ get; set; }
 
         /// <summary>
         /// true表示：针对新建、已下线状态的任务仅生成开发态保存版本，您可在任务中自行提交到生产。针对调度中、已暂停、已失效的任务生成开发态保存版本并提交到生产（即本次代码模板的改动在调度中生效）； 
         /// false表示：针对所有状态的任务均仅生成开发态保存版本。
         /// </summary>
-        [JsonProperty("NeedSubmitScheduleForTemplate")]
+        [Newtonsoft.Json.JsonProperty("NeedSubmitScheduleForTemplate")]
         public bool? NeedSubmitScheduleForTemplate{ get; set; }
 
         /// <summary>
         /// 指定审批人列表
         /// </summary>
-        [JsonProperty("AssignApprovalList")]
+        [Newtonsoft.Json.JsonProperty("AssignApprovalList")]
         public string[] AssignApprovalList{ get; set; }
 
 

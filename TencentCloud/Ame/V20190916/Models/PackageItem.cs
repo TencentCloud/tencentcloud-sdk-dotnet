@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PackageItem : AbstractModel
+    public class PackageItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单id
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 歌曲名
         /// </summary>
-        [JsonProperty("TrackName")]
+        [Newtonsoft.Json.JsonProperty("TrackName")]
         public string TrackName{ get; set; }
 
         /// <summary>
         /// 歌曲ID
         /// </summary>
-        [JsonProperty("ItemID")]
+        [Newtonsoft.Json.JsonProperty("ItemID")]
         public string ItemID{ get; set; }
 
         /// <summary>
         /// 专辑图片
         /// </summary>
-        [JsonProperty("Img")]
+        [Newtonsoft.Json.JsonProperty("Img")]
         public string Img{ get; set; }
 
         /// <summary>
         /// 歌手名
         /// </summary>
-        [JsonProperty("ArtistName")]
+        [Newtonsoft.Json.JsonProperty("ArtistName")]
         public string ArtistName{ get; set; }
 
         /// <summary>
         /// 歌曲时长
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// 授权区域，global: 全球 CN: 中国
         /// </summary>
-        [JsonProperty("AuthorizedArea")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedArea")]
         public string AuthorizedArea{ get; set; }
 
         /// <summary>
         /// 标签数组
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
 

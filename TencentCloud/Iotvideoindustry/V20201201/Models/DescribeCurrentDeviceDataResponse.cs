@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCurrentDeviceDataResponse : AbstractModel
+    public class DescribeCurrentDeviceDataResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 通道数
         /// </summary>
-        [JsonProperty("Channels")]
+        [Newtonsoft.Json.JsonProperty("Channels")]
         public long? Channels{ get; set; }
 
         /// <summary>
         /// 设备数
         /// </summary>
-        [JsonProperty("Devices")]
+        [Newtonsoft.Json.JsonProperty("Devices")]
         public long? Devices{ get; set; }
 
         /// <summary>
         /// 在线通道数
         /// </summary>
-        [JsonProperty("OnlineChannels")]
+        [Newtonsoft.Json.JsonProperty("OnlineChannels")]
         public long? OnlineChannels{ get; set; }
 
         /// <summary>
         /// 在线设备数
         /// </summary>
-        [JsonProperty("OnlineDevices")]
+        [Newtonsoft.Json.JsonProperty("OnlineDevices")]
         public long? OnlineDevices{ get; set; }
 
         /// <summary>
         /// 正在录制通道数
         /// </summary>
-        [JsonProperty("RecordingChannels")]
+        [Newtonsoft.Json.JsonProperty("RecordingChannels")]
         public long? RecordingChannels{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,71 +17,69 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCustomRiskRulesResponse : AbstractModel
+    public class DescribeCustomRiskRulesResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险规则数量</p>
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// <p>风险规则列表</p>
         /// </summary>
-        [JsonProperty("RiskRuleList")]
+        [Newtonsoft.Json.JsonProperty("RiskRuleList")]
         public CustomRiskRuleItem[] RiskRuleList{ get; set; }
 
         /// <summary>
         /// <p>云厂商选项</p>
         /// </summary>
-        [JsonProperty("ProviderList")]
+        [Newtonsoft.Json.JsonProperty("ProviderList")]
         public AttributeOptionSet[] ProviderList{ get; set; }
 
         /// <summary>
         /// <p>资产类型选项</p>
         /// </summary>
-        [JsonProperty("AssetTypeList")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeList")]
         public AttributeOptionSet[] AssetTypeList{ get; set; }
 
         /// <summary>
         /// <p>安全条款规范</p>
         /// </summary>
-        [JsonProperty("StandardNameList")]
+        [Newtonsoft.Json.JsonProperty("StandardNameList")]
         public StandardItem[] StandardNameList{ get; set; }
 
         /// <summary>
         /// <p>风险等级</p>
         /// </summary>
-        [JsonProperty("RuleSeverityList")]
+        [Newtonsoft.Json.JsonProperty("RuleSeverityList")]
         public RuleStatisticsItem[] RuleSeverityList{ get; set; }
 
         /// <summary>
         /// <p>检查类型</p>
         /// </summary>
-        [JsonProperty("CheckTypeList")]
+        [Newtonsoft.Json.JsonProperty("CheckTypeList")]
         public RuleStatisticsItem[] CheckTypeList{ get; set; }
 
         /// <summary>
         /// <p>安全分类</p>
         /// </summary>
-        [JsonProperty("ClassifyList")]
+        [Newtonsoft.Json.JsonProperty("ClassifyList")]
         public RuleStatisticsItem[] ClassifyList{ get; set; }
 
         /// <summary>
         /// <p>安全规范</p>
         /// </summary>
-        [JsonProperty("StandardList")]
+        [Newtonsoft.Json.JsonProperty("StandardList")]
         public RuleStatisticsItem[] StandardList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

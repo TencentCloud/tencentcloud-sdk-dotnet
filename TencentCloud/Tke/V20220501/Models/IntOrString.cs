@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Tke.V20220501.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntOrString : AbstractModel
+    public class IntOrString : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数值类型，0是int,  1是字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
         /// 整数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntVal")]
+        [Newtonsoft.Json.JsonProperty("IntVal")]
         public long? IntVal{ get; set; }
 
         /// <summary>
         /// 字符串
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StrVal")]
+        [Newtonsoft.Json.JsonProperty("StrVal")]
         public string StrVal{ get; set; }
 
 

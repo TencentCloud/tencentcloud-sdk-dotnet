@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class McuAudioParams : AbstractModel
+    public class McuAudioParams : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 音频编码参数。
         /// </summary>
-        [JsonProperty("AudioEncode")]
+        [Newtonsoft.Json.JsonProperty("AudioEncode")]
         public AudioEncode AudioEncode{ get; set; }
 
         /// <summary>
@@ -35,14 +33,14 @@ namespace TencentCloud.Trtc.V20190722.Models
         /// 使用黑白名单时，黑白名单必须同时填写。都不填写时表示不更新。同一个用户同时在黑白名单时，以黑名单为主。
         /// 注：如果是跨房pk时，跨房混流需要指定音频白名单，否则pk主播的音频上行会被拉到两次，产生重音。
         /// </summary>
-        [JsonProperty("SubscribeAudioList")]
+        [Newtonsoft.Json.JsonProperty("SubscribeAudioList")]
         public McuUserInfoParams[] SubscribeAudioList{ get; set; }
 
         /// <summary>
         /// 音频用户黑名单，为空或不填表示无黑名单，填具体值表示不混指定主播音频。update时，不填表示不更新，为空表示更新为清空黑名单，填具体值表示更新为不混指定主播音频。
         /// 使用黑白名单时，黑白名单必须同时填写。都不填写时表示不更新。同一个用户同时在黑白名单时，以黑名单为主。
         /// </summary>
-        [JsonProperty("UnSubscribeAudioList")]
+        [Newtonsoft.Json.JsonProperty("UnSubscribeAudioList")]
         public McuUserInfoParams[] UnSubscribeAudioList{ get; set; }
 
 

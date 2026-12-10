@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigratePrivateIpAddressRequest : AbstractModel
+    public class MigratePrivateIpAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当内网IP绑定的弹性网卡实例ID，例如：eni-m6dyj72l。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
         /// </summary>
-        [JsonProperty("SourceNetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("SourceNetworkInterfaceId")]
         public string SourceNetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 待迁移的目的弹性网卡实例ID。可通过[DescribeNetworkInterfaces](https://cloud.tencent.com/document/product/215/15817)接口获取。
         /// </summary>
-        [JsonProperty("DestinationNetworkInterfaceId")]
+        [Newtonsoft.Json.JsonProperty("DestinationNetworkInterfaceId")]
         public string DestinationNetworkInterfaceId{ get; set; }
 
         /// <summary>
         /// 迁移的内网IP地址，例如：10.0.0.6。
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
 

@@ -18,25 +18,22 @@
 namespace TencentCloud.Mps.V20190612
 {
 
-   using Newtonsoft.Json;
    using System.Threading.Tasks;
-   using TencentCloud.Common;
-   using TencentCloud.Common.Profile;
    using TencentCloud.Mps.V20190612.Models;
 
-   public class MpsClient : AbstractClient{
+   public class MpsClient : TencentCloud.Common.AbstractClient{
 
        private const string endpoint = "mps.tencentcloudapi.com";
        private const string version = "2019-06-12";
-       private const string sdkVersion = "SDK_NET_3.0.1550";
+       private const string sdkVersion = "SDK_NET_3.0.1551";
 
         /// <summary>
         /// Client constructor.
         /// </summary>
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
-        public MpsClient(Credential credential, string region)
-            : this(credential, region, new ClientProfile { Language = Language.ZH_CN })
+        public MpsClient(TencentCloud.Common.Credential credential, string region)
+            : this(credential, region, new TencentCloud.Common.Profile.ClientProfile { Language = TencentCloud.Common.Profile.Language.ZH_CN })
         {
 
         }
@@ -47,7 +44,7 @@ namespace TencentCloud.Mps.V20190612
         /// <param name="credential">Credentials.</param>
         /// <param name="region">Region name, such as "ap-guangzhou".</param>
         /// <param name="profile">Client profiles.</param>
-        public MpsClient(Credential credential, string region, ClientProfile profile)
+        public MpsClient(TencentCloud.Common.Credential credential, string region, TencentCloud.Common.Profile.ClientProfile profile)
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
@@ -224,7 +221,7 @@ namespace TencentCloud.Mps.V20190612
         }
 
         /// <summary>
-        /// 同步接口，使用该接口从参考音频克隆一个音色
+        /// 同步接口，使用该接口从参考音频克隆音色。克隆/设计音色数量上限默认100
         /// </summary>
         /// <param name="req"><see cref="CloneVoiceRequest"/></param>
         /// <returns><see cref="CloneVoiceResponse"/></returns>
@@ -234,7 +231,7 @@ namespace TencentCloud.Mps.V20190612
         }
 
         /// <summary>
-        /// 同步接口，使用该接口从参考音频克隆一个音色
+        /// 同步接口，使用该接口从参考音频克隆音色。克隆/设计音色数量上限默认100
         /// </summary>
         /// <param name="req"><see cref="CloneVoiceRequest"/></param>
         /// <returns><see cref="CloneVoiceResponse"/></returns>
@@ -325,6 +322,27 @@ namespace TencentCloud.Mps.V20190612
         public CreateAgentRecordTaskResponse CreateAgentRecordTaskSync(CreateAgentRecordTaskRequest req)
         {
             return InternalRequestAsync<CreateAgentRecordTaskResponse>(req, "CreateAgentRecordTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，用于创建Agent白模任务。任务和产物只保留 14 天，如需长期保留请及时下载保存。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAgentWhiteModelTaskRequest"/></param>
+        /// <returns><see cref="CreateAgentWhiteModelTaskResponse"/></returns>
+        public Task<CreateAgentWhiteModelTaskResponse> CreateAgentWhiteModelTask(CreateAgentWhiteModelTaskRequest req)
+        {
+            return InternalRequestAsync<CreateAgentWhiteModelTaskResponse>(req, "CreateAgentWhiteModelTask");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于创建Agent白模任务。任务和产物只保留 14 天，如需长期保留请及时下载保存。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAgentWhiteModelTaskRequest"/></param>
+        /// <returns><see cref="CreateAgentWhiteModelTaskResponse"/></returns>
+        public CreateAgentWhiteModelTaskResponse CreateAgentWhiteModelTaskSync(CreateAgentWhiteModelTaskRequest req)
+        {
+            return InternalRequestAsync<CreateAgentWhiteModelTaskResponse>(req, "CreateAgentWhiteModelTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2090,6 +2108,27 @@ namespace TencentCloud.Mps.V20190612
         public DescribeAgentRecordTaskResponse DescribeAgentRecordTaskSync(DescribeAgentRecordTaskRequest req)
         {
             return InternalRequestAsync<DescribeAgentRecordTaskResponse>(req, "DescribeAgentRecordTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，用于查询Agent录制任务的进度以及获取生成结果。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentWhiteModelTaskRequest"/></param>
+        /// <returns><see cref="DescribeAgentWhiteModelTaskResponse"/></returns>
+        public Task<DescribeAgentWhiteModelTaskResponse> DescribeAgentWhiteModelTask(DescribeAgentWhiteModelTaskRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentWhiteModelTaskResponse>(req, "DescribeAgentWhiteModelTask");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于查询Agent录制任务的进度以及获取生成结果。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentWhiteModelTaskRequest"/></param>
+        /// <returns><see cref="DescribeAgentWhiteModelTaskResponse"/></returns>
+        public DescribeAgentWhiteModelTaskResponse DescribeAgentWhiteModelTaskSync(DescribeAgentWhiteModelTaskRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentWhiteModelTaskResponse>(req, "DescribeAgentWhiteModelTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -4729,27 +4768,6 @@ namespace TencentCloud.Mps.V20190612
         }
 
         /// <summary>
-        /// 查询混元3D任务对应的结果
-        /// </summary>
-        /// <param name="req"><see cref="QueryHunyuan3DTaskRequest"/></param>
-        /// <returns><see cref="QueryHunyuan3DTaskResponse"/></returns>
-        public Task<QueryHunyuan3DTaskResponse> QueryHunyuan3DTask(QueryHunyuan3DTaskRequest req)
-        {
-            return InternalRequestAsync<QueryHunyuan3DTaskResponse>(req, "QueryHunyuan3DTask");
-        }
-
-        /// <summary>
-        /// 查询混元3D任务对应的结果
-        /// </summary>
-        /// <param name="req"><see cref="QueryHunyuan3DTaskRequest"/></param>
-        /// <returns><see cref="QueryHunyuan3DTaskResponse"/></returns>
-        public QueryHunyuan3DTaskResponse QueryHunyuan3DTaskSync(QueryHunyuan3DTaskRequest req)
-        {
-            return InternalRequestAsync<QueryHunyuan3DTaskResponse>(req, "QueryHunyuan3DTask")
-                .ConfigureAwait(false).GetAwaiter().GetResult();
-        }
-
-        /// <summary>
         /// 剧集项目查询
         /// </summary>
         /// <param name="req"><see cref="QueryProjectRequest"/></param>
@@ -4914,27 +4932,6 @@ namespace TencentCloud.Mps.V20190612
         public StopStreamPackageLinearAssemblyChannelResponse StopStreamPackageLinearAssemblyChannelSync(StopStreamPackageLinearAssemblyChannelRequest req)
         {
             return InternalRequestAsync<StopStreamPackageLinearAssemblyChannelResponse>(req, "StopStreamPackageLinearAssemblyChannel")
-                .ConfigureAwait(false).GetAwaiter().GetResult();
-        }
-
-        /// <summary>
-        /// 提交创建混元3D的任务
-        /// </summary>
-        /// <param name="req"><see cref="SubmitHunyuan3DTaskRequest"/></param>
-        /// <returns><see cref="SubmitHunyuan3DTaskResponse"/></returns>
-        public Task<SubmitHunyuan3DTaskResponse> SubmitHunyuan3DTask(SubmitHunyuan3DTaskRequest req)
-        {
-            return InternalRequestAsync<SubmitHunyuan3DTaskResponse>(req, "SubmitHunyuan3DTask");
-        }
-
-        /// <summary>
-        /// 提交创建混元3D的任务
-        /// </summary>
-        /// <param name="req"><see cref="SubmitHunyuan3DTaskRequest"/></param>
-        /// <returns><see cref="SubmitHunyuan3DTaskResponse"/></returns>
-        public SubmitHunyuan3DTaskResponse SubmitHunyuan3DTaskSync(SubmitHunyuan3DTaskRequest req)
-        {
-            return InternalRequestAsync<SubmitHunyuan3DTaskResponse>(req, "SubmitHunyuan3DTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

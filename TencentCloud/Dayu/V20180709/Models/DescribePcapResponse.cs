@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Dayu.V20180709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePcapResponse : AbstractModel
+    public class DescribePcapResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// pcap包的下载链接列表，无pcap包时为空数组；
         /// </summary>
-        [JsonProperty("PcapUrlList")]
+        [Newtonsoft.Json.JsonProperty("PcapUrlList")]
         public string[] PcapUrlList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

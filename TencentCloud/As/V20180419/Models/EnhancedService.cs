@@ -17,36 +17,34 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EnhancedService : AbstractModel
+    public class EnhancedService : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 开启云安全服务。若不指定该参数，则默认开启云安全服务。
         /// </summary>
-        [JsonProperty("SecurityService")]
+        [Newtonsoft.Json.JsonProperty("SecurityService")]
         public RunSecurityServiceEnabled SecurityService{ get; set; }
 
         /// <summary>
         /// 开启云监控服务。若不指定该参数，则默认开启云监控服务。
         /// </summary>
-        [JsonProperty("MonitorService")]
+        [Newtonsoft.Json.JsonProperty("MonitorService")]
         public RunMonitorServiceEnabled MonitorService{ get; set; }
 
         /// <summary>
         /// 该参数已废弃，查询时会返回空值，请勿使用。
         /// </summary>
-        [JsonProperty("AutomationService")]
+        [Newtonsoft.Json.JsonProperty("AutomationService")]
         [System.Obsolete]
         public RunAutomationServiceEnabled[] AutomationService{ get; set; }
 
         /// <summary>
         /// 开启自动化助手服务。若不指定该参数，则默认逻辑与CVM保持一致。注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AutomationToolsService")]
+        [Newtonsoft.Json.JsonProperty("AutomationToolsService")]
         public RunAutomationServiceEnabled AutomationToolsService{ get; set; }
 
 

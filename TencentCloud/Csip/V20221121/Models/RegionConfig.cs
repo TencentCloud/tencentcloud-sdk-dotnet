@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RegionConfig : AbstractModel
+    public class RegionConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>地域</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Region")]
+        [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
         /// <p>地域中文</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionName")]
+        [Newtonsoft.Json.JsonProperty("RegionName")]
         public string RegionName{ get; set; }
 
         /// <summary>
         /// <p>是否境外</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Foreign")]
+        [Newtonsoft.Json.JsonProperty("Foreign")]
         public long? Foreign{ get; set; }
 
         /// <summary>
         /// <p>地域码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public long? Code{ get; set; }
 
         /// <summary>
         /// <p>是否自驾云</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsAutoDriveCloud")]
+        [Newtonsoft.Json.JsonProperty("IsAutoDriveCloud")]
         public long? IsAutoDriveCloud{ get; set; }
 
         /// <summary>
         /// <p>是否支持nat</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsSupportNat")]
+        [Newtonsoft.Json.JsonProperty("IsSupportNat")]
         public long? IsSupportNat{ get; set; }
 
         /// <summary>
         /// <p>地区信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegionArea")]
+        [Newtonsoft.Json.JsonProperty("RegionArea")]
         public string RegionArea{ get; set; }
 
         /// <summary>
         /// <p>地域英文</p>
         /// </summary>
-        [JsonProperty("RegionNameEN")]
+        [Newtonsoft.Json.JsonProperty("RegionNameEN")]
         public string RegionNameEN{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreatePPTCheckTaskRequest : AbstractModel
+    public class CreatePPTCheckTaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户的SdkAppId
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public long? SdkAppId{ get; set; }
 
         /// <summary>
         /// 经过URL编码后的PPT文件地址。URL 编码会将字符转换为可通过因特网传输的格式，例如文档地址为http://example.com/测试.pptx，经过URL编码之后为http://example.com/%E6%B5%8B%E8%AF%95.pptx。为了提高URL解析的成功率，请对URL进行编码。
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
@@ -43,7 +41,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 当设置为`true`时，可配合`AutoHandleUnsupportedElementTypes`参数使用，具体有哪些不兼容元素类型，可参考`AutoHandleUnsupportedElementTypes`参数的说明。
         /// </summary>
-        [JsonProperty("AutoHandleUnsupportedElement")]
+        [Newtonsoft.Json.JsonProperty("AutoHandleUnsupportedElement")]
         public bool? AutoHandleUnsupportedElement{ get; set; }
 
         /// <summary>
@@ -94,7 +92,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 13: 存在带有特殊符号内容的datetime类型的a:fld标签元素
         /// -- 自动处理方式： a:fld标签替换为普通文本
         /// </summary>
-        [JsonProperty("AutoHandleUnsupportedElementTypes")]
+        [Newtonsoft.Json.JsonProperty("AutoHandleUnsupportedElementTypes")]
         public long?[] AutoHandleUnsupportedElementTypes{ get; set; }
 
 

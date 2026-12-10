@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Vms.V20200902.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendStatus : AbstractModel
+    public class SendStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标识本次发送 ID，标识一次下发记录。
         /// </summary>
-        [JsonProperty("CallId")]
+        [Newtonsoft.Json.JsonProperty("CallId")]
         public string CallId{ get; set; }
 
         /// <summary>
         /// 用户的 session 内容，腾讯 server 回包中会原样返回。
         /// </summary>
-        [JsonProperty("SessionContext")]
+        [Newtonsoft.Json.JsonProperty("SessionContext")]
         public string SessionContext{ get; set; }
 
 

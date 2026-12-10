@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RevokePrivilegesRequest : AbstractModel
+    public class RevokePrivilegesRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源数组，数据来源于ListPermissions接口返回的Resource中的ResourceType和ResourceUri
         /// </summary>
-        [JsonProperty("Resources")]
+        [Newtonsoft.Json.JsonProperty("Resources")]
         public PrivilegeResource[] Resources{ get; set; }
 
         /// <summary>
@@ -35,13 +33,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// 1.SubjectType 和SubjectValues的取值参考ListPermissions接口中返回SubjectDetails中的SubjectType和SubjectValue
         /// 2.批量回收时，Subjects数组长度需要与权限点Privileges长度一致，并且数据一一对应
         /// </summary>
-        [JsonProperty("Subjects")]
+        [Newtonsoft.Json.JsonProperty("Subjects")]
         public Subject[] Subjects{ get; set; }
 
         /// <summary>
         /// 权限点，Name来源于ListPermissions接口返回的PermissionDetails中的Name，例如：BROWSE 、GRANT_PRIVILEGES
         /// </summary>
-        [JsonProperty("Privileges")]
+        [Newtonsoft.Json.JsonProperty("Privileges")]
         public PrivilegeInfo[] Privileges{ get; set; }
 
 

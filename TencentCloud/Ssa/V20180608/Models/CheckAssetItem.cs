@@ -17,90 +17,88 @@
 
 namespace TencentCloud.Ssa.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckAssetItem : AbstractModel
+    public class CheckAssetItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 检查项下资产组ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
         /// 资产组实例id
         /// </summary>
-        [JsonProperty("Instid")]
+        [Newtonsoft.Json.JsonProperty("Instid")]
         public string Instid{ get; set; }
 
         /// <summary>
         /// 处置跳转URL
         /// </summary>
-        [JsonProperty("Url")]
+        [Newtonsoft.Json.JsonProperty("Url")]
         public string Url{ get; set; }
 
         /// <summary>
         /// 检查任务id
         /// </summary>
-        [JsonProperty("Taskid")]
+        [Newtonsoft.Json.JsonProperty("Taskid")]
         public string Taskid{ get; set; }
 
         /// <summary>
         /// 检查结果
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public long? Result{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("Updatetime")]
+        [Newtonsoft.Json.JsonProperty("Updatetime")]
         public string Updatetime{ get; set; }
 
         /// <summary>
         /// 标签
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string Tag{ get; set; }
 
         /// <summary>
         /// 是否忽略
         /// </summary>
-        [JsonProperty("IsIgnore")]
+        [Newtonsoft.Json.JsonProperty("IsIgnore")]
         public long? IsIgnore{ get; set; }
 
         /// <summary>
         /// 检查状态
         /// </summary>
-        [JsonProperty("IsChecked")]
+        [Newtonsoft.Json.JsonProperty("IsChecked")]
         public long? IsChecked{ get; set; }
 
         /// <summary>
         /// 资产组信息
         /// </summary>
-        [JsonProperty("AssetInfo")]
+        [Newtonsoft.Json.JsonProperty("AssetInfo")]
         public string AssetInfo{ get; set; }
 
         /// <summary>
         /// 资产组ES的_id
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// 详情
         /// </summary>
-        [JsonProperty("Detail")]
+        [Newtonsoft.Json.JsonProperty("Detail")]
         public string Detail{ get; set; }
 
         /// <summary>
         /// 备注内容
         /// </summary>
-        [JsonProperty("Remarks")]
+        [Newtonsoft.Json.JsonProperty("Remarks")]
         public string Remarks{ get; set; }
 
 

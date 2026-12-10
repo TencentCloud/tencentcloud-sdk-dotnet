@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRocketMQGroupRequest : AbstractModel
+    public class ModifyRocketMQGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
         /// </summary>
-        [JsonProperty("NamespaceId")]
+        [Newtonsoft.Json.JsonProperty("NamespaceId")]
         public string NamespaceId{ get; set; }
 
         /// <summary>
         /// 消费组名称
         /// </summary>
-        [JsonProperty("GroupId")]
+        [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 说明信息，最长128个字符
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否开启消费
         /// </summary>
-        [JsonProperty("ReadEnable")]
+        [Newtonsoft.Json.JsonProperty("ReadEnable")]
         public bool? ReadEnable{ get; set; }
 
         /// <summary>
         /// 是否开启广播消费
         /// </summary>
-        [JsonProperty("BroadcastEnable")]
+        [Newtonsoft.Json.JsonProperty("BroadcastEnable")]
         public bool? BroadcastEnable{ get; set; }
 
         /// <summary>
         /// 最大重试次数
         /// </summary>
-        [JsonProperty("RetryMaxTimes")]
+        [Newtonsoft.Json.JsonProperty("RetryMaxTimes")]
         public ulong? RetryMaxTimes{ get; set; }
 
 

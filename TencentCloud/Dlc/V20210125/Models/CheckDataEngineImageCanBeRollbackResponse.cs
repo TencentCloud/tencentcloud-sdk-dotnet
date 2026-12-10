@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckDataEngineImageCanBeRollbackResponse : AbstractModel
+    public class CheckDataEngineImageCanBeRollbackResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回滚后日志记录id
         /// </summary>
-        [JsonProperty("ToRecordId")]
+        [Newtonsoft.Json.JsonProperty("ToRecordId")]
         public string ToRecordId{ get; set; }
 
         /// <summary>
         /// 回滚前日志记录id
         /// </summary>
-        [JsonProperty("FromRecordId")]
+        [Newtonsoft.Json.JsonProperty("FromRecordId")]
         public string FromRecordId{ get; set; }
 
         /// <summary>
         /// 是否能够回滚
         /// </summary>
-        [JsonProperty("IsRollback")]
+        [Newtonsoft.Json.JsonProperty("IsRollback")]
         public bool? IsRollback{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

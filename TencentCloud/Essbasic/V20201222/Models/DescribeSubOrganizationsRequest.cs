@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Essbasic.V20201222.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSubOrganizationsRequest : AbstractModel
+    public class DescribeSubOrganizationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 调用方信息
         /// </summary>
-        [JsonProperty("Caller")]
+        [Newtonsoft.Json.JsonProperty("Caller")]
         public Caller Caller{ get; set; }
 
         /// <summary>
         /// 子机构ID数组
         /// </summary>
-        [JsonProperty("SubOrganizationIds")]
+        [Newtonsoft.Json.JsonProperty("SubOrganizationIds")]
         public string[] SubOrganizationIds{ get; set; }
 
 

@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePullTransformPushInfoResponse : AbstractModel
+    public class DescribePullTransformPushInfoResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时长统计数据列表
         /// </summary>
-        [JsonProperty("DataInfoList")]
+        [Newtonsoft.Json.JsonProperty("DataInfoList")]
         public TaskDurationInfo[] DataInfoList{ get; set; }
 
         /// <summary>
         /// 拉流转推得总时长
         /// </summary>
-        [JsonProperty("TotalDuration")]
+        [Newtonsoft.Json.JsonProperty("TotalDuration")]
         public ulong? TotalDuration{ get; set; }
 
         /// <summary>
         /// 拉流转推得总时长（秒）
         /// </summary>
-        [JsonProperty("TotalDurationSecond")]
+        [Newtonsoft.Json.JsonProperty("TotalDurationSecond")]
         public ulong? TotalDurationSecond{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

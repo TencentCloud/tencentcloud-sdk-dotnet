@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tsi.V20210325.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DisplayInfo : AbstractModel
+    public class DisplayInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 句子 ID
         /// </summary>
-        [JsonProperty("SeId")]
+        [Newtonsoft.Json.JsonProperty("SeId")]
         public string SeId{ get; set; }
 
         /// <summary>
         /// 句子版本号
         /// </summary>
-        [JsonProperty("SeVer")]
+        [Newtonsoft.Json.JsonProperty("SeVer")]
         public ulong? SeVer{ get; set; }
 
         /// <summary>
         /// 识别结果
         /// </summary>
-        [JsonProperty("SourceText")]
+        [Newtonsoft.Json.JsonProperty("SourceText")]
         public string SourceText{ get; set; }
 
         /// <summary>
         ///  翻译结果
         /// </summary>
-        [JsonProperty("TargetText")]
+        [Newtonsoft.Json.JsonProperty("TargetText")]
         public string TargetText{ get; set; }
 
         /// <summary>
         /// 句子开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
         /// 句子结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
         ///  当前句子是否已结束
         /// </summary>
-        [JsonProperty("IsEnd")]
+        [Newtonsoft.Json.JsonProperty("IsEnd")]
         public bool? IsEnd{ get; set; }
 
         /// <summary>
         /// base64编码的wav/mp3音频数据
         /// </summary>
-        [JsonProperty("Audio")]
+        [Newtonsoft.Json.JsonProperty("Audio")]
         public string Audio{ get; set; }
 
 

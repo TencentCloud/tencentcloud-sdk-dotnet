@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Sqlserver.V20180328.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossBackupAddr : AbstractModel
+    public class CrossBackupAddr : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跨地域备份目标地域
         /// </summary>
-        [JsonProperty("CrossRegion")]
+        [Newtonsoft.Json.JsonProperty("CrossRegion")]
         public string CrossRegion{ get; set; }
 
         /// <summary>
         /// 跨地域备份内网下载地址
         /// </summary>
-        [JsonProperty("CrossInternalAddr")]
+        [Newtonsoft.Json.JsonProperty("CrossInternalAddr")]
         public string CrossInternalAddr{ get; set; }
 
         /// <summary>
         /// 跨地域备份外网下载地址
         /// </summary>
-        [JsonProperty("CrossExternalAddr")]
+        [Newtonsoft.Json.JsonProperty("CrossExternalAddr")]
         public string CrossExternalAddr{ get; set; }
 
 

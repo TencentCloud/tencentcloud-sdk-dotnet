@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRoleListRequest : AbstractModel
+    public class DescribeRoleListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 返回所有角色。
         /// </summary>
-        [JsonProperty("ShowAllRoles")]
+        [Newtonsoft.Json.JsonProperty("ShowAllRoles")]
         public bool? ShowAllRoles{ get; set; }
 
         /// <summary>
         /// 需要返回的角色类型(system,tenant,project)
         /// </summary>
-        [JsonProperty("IncludeRoleTypes")]
+        [Newtonsoft.Json.JsonProperty("IncludeRoleTypes")]
         public string[] IncludeRoleTypes{ get; set; }
 
         /// <summary>
         /// 返回角色绑定人员统计，仅私有化版本支持
         /// </summary>
-        [JsonProperty("DescribeMemberCount")]
+        [Newtonsoft.Json.JsonProperty("DescribeMemberCount")]
         public bool? DescribeMemberCount{ get; set; }
 
         /// <summary>
         /// 返回操作者信息，私有化多租户版本
         /// </summary>
-        [JsonProperty("DescribeOperator")]
+        [Newtonsoft.Json.JsonProperty("DescribeOperator")]
         public bool? DescribeOperator{ get; set; }
 
         /// <summary>
         /// 系统角色
         /// </summary>
-        [JsonProperty("DescribeSystemRoleOnly")]
+        [Newtonsoft.Json.JsonProperty("DescribeSystemRoleOnly")]
         public bool? DescribeSystemRoleOnly{ get; set; }
 
         /// <summary>
         /// 自定义角色
         /// </summary>
-        [JsonProperty("DescribeCustomRoleOnly")]
+        [Newtonsoft.Json.JsonProperty("DescribeCustomRoleOnly")]
         public bool? DescribeCustomRoleOnly{ get; set; }
 
         /// <summary>
         /// 查看权限
         /// </summary>
-        [JsonProperty("DescribePrivileges")]
+        [Newtonsoft.Json.JsonProperty("DescribePrivileges")]
         public bool? DescribePrivileges{ get; set; }
 
         /// <summary>
         /// 筛选角色id
         /// </summary>
-        [JsonProperty("RoleIds")]
+        [Newtonsoft.Json.JsonProperty("RoleIds")]
         public string[] RoleIds{ get; set; }
 
         /// <summary>
         /// 项目id
         /// </summary>
-        [JsonProperty("ProjectId")]
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
         public string ProjectId{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 分页信息
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 查询字段
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("OrderFields")]
+        [Newtonsoft.Json.JsonProperty("OrderFields")]
         public OrderFields[] OrderFields{ get; set; }
 
 

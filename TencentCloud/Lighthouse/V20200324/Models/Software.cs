@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Lighthouse.V20200324.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Software : AbstractModel
+    public class Software : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 软件名称。
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 软件版本。
         /// </summary>
-        [JsonProperty("Version")]
+        [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
         /// 软件图片 URL。
         /// </summary>
-        [JsonProperty("ImageUrl")]
+        [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
         /// <summary>
         /// 软件安装目录。
         /// </summary>
-        [JsonProperty("InstallDir")]
+        [Newtonsoft.Json.JsonProperty("InstallDir")]
         public string InstallDir{ get; set; }
 
         /// <summary>
         /// 软件详情列表。
         /// </summary>
-        [JsonProperty("DetailSet")]
+        [Newtonsoft.Json.JsonProperty("DetailSet")]
         public SoftwareDetail[] DetailSet{ get; set; }
 
 

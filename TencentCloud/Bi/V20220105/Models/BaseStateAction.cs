@@ -17,88 +17,86 @@
 
 namespace TencentCloud.Bi.V20220105.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class BaseStateAction : AbstractModel
+    public class BaseStateAction : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 编辑是否可见
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowEdit")]
+        [Newtonsoft.Json.JsonProperty("ShowEdit")]
         public bool? ShowEdit{ get; set; }
 
         /// <summary>
         /// 编辑是否可点击
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsEdit")]
+        [Newtonsoft.Json.JsonProperty("IsEdit")]
         public bool? IsEdit{ get; set; }
 
         /// <summary>
         /// 编辑按钮的文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EditText")]
+        [Newtonsoft.Json.JsonProperty("EditText")]
         public string EditText{ get; set; }
 
         /// <summary>
         /// 编辑不可用时的提示文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EditTips")]
+        [Newtonsoft.Json.JsonProperty("EditTips")]
         public string EditTips{ get; set; }
 
         /// <summary>
         /// 删除是否可见
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowDel")]
+        [Newtonsoft.Json.JsonProperty("ShowDel")]
         public bool? ShowDel{ get; set; }
 
         /// <summary>
         /// 删除是否可点击
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsDel")]
+        [Newtonsoft.Json.JsonProperty("IsDel")]
         public bool? IsDel{ get; set; }
 
         /// <summary>
         /// 删除按钮的文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DelText")]
+        [Newtonsoft.Json.JsonProperty("DelText")]
         public string DelText{ get; set; }
 
         /// <summary>
         /// 删除不可用时的提示文本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DelTips")]
+        [Newtonsoft.Json.JsonProperty("DelTips")]
         public string DelTips{ get; set; }
 
         /// <summary>
         /// 复制是否可见
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowCopy")]
+        [Newtonsoft.Json.JsonProperty("ShowCopy")]
         public bool? ShowCopy{ get; set; }
 
         /// <summary>
         /// 是否可见
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowView")]
+        [Newtonsoft.Json.JsonProperty("ShowView")]
         public bool? ShowView{ get; set; }
 
         /// <summary>
         /// 是否可重命名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShowRename")]
+        [Newtonsoft.Json.JsonProperty("ShowRename")]
         public bool? ShowRename{ get; set; }
 
 

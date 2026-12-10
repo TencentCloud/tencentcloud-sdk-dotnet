@@ -17,96 +17,94 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeUsersRequest : AbstractModel
+    public class DescribeUsersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 如果IdSet不为空，则忽略其他参数
         /// </summary>
-        [JsonProperty("IdSet")]
+        [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
         /// <summary>
         /// 模糊查询，IdSet、UserName、Phone为空时才生效，对用户名和姓名进行模糊查询
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 分页偏移位置，默认值为0
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 每页条目数量，默认20, 最大500
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 精确查询，IdSet为空时才生效
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 精确查询，IdSet、UserName为空时才生效。
         /// 大陆手机号直接填写，如果是其他国家、地区号码,按照"国家地区代码|手机号"的格式输入。如: "+852|xxxxxxxx"
         /// </summary>
-        [JsonProperty("Phone")]
+        [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 邮箱，精确查询
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
         /// 查询具有指定资产ID访问权限的用户
         /// </summary>
-        [JsonProperty("AuthorizedDeviceIdSet")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedDeviceIdSet")]
         public ulong?[] AuthorizedDeviceIdSet{ get; set; }
 
         /// <summary>
         /// 查询具有指定应用资产ID访问权限的用户
         /// </summary>
-        [JsonProperty("AuthorizedAppAssetIdSet")]
+        [Newtonsoft.Json.JsonProperty("AuthorizedAppAssetIdSet")]
         public ulong?[] AuthorizedAppAssetIdSet{ get; set; }
 
         /// <summary>
         /// 认证方式，0 - 本地, 1 - LDAP, 2 - OAuth, 3-ioa 不传为全部
         /// </summary>
-        [JsonProperty("AuthTypeSet")]
+        [Newtonsoft.Json.JsonProperty("AuthTypeSet")]
         public ulong?[] AuthTypeSet{ get; set; }
 
         /// <summary>
         /// 部门ID，用于过滤属于某个部门的用户
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 参数过滤数组
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 是否获取cam用户, 0-否，1-是
         /// </summary>
-        [JsonProperty("IsCamUser")]
+        [Newtonsoft.Json.JsonProperty("IsCamUser")]
         public ulong? IsCamUser{ get; set; }
 
         /// <summary>
         /// 用户来源，0-bh，1-ioa,不传为全部
         /// </summary>
-        [JsonProperty("UserFromSet")]
+        [Newtonsoft.Json.JsonProperty("UserFromSet")]
         public ulong?[] UserFromSet{ get; set; }
 
 

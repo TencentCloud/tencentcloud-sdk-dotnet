@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDirectConnectTunnelsRequest : AbstractModel
+    public class DescribeDirectConnectTunnelsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,25 +29,25 @@ namespace TencentCloud.Dc.V20180410.Models
         /// direct-connect-tunnel-id, 专用通道实例ID，如：dcx-abcdefgh。
         /// direct-connect-id, 物理专线实例ID，如：dc-abcdefgh。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
         /// 专用通道ID数组。
         /// </summary>
-        [JsonProperty("DirectConnectTunnelIds")]
+        [Newtonsoft.Json.JsonProperty("DirectConnectTunnelIds")]
         public string[] DirectConnectTunnelIds{ get; set; }
 
         /// <summary>
         /// 偏移量，默认为0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 返回数量，默认为20，最大值为100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
 

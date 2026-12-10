@@ -17,44 +17,42 @@
 
 namespace TencentCloud.Apis.V20240801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AgentAppServiceDTO : AbstractModel
+    public class AgentAppServiceDTO : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
         /// <p>是否限流</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfigStatus")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfigStatus")]
         [System.Obsolete]
         public bool? InvokeLimitConfigStatus{ get; set; }
 
         /// <summary>
         /// <p>限流配置</p>
         /// </summary>
-        [JsonProperty("InvokeLimitConfig")]
+        [Newtonsoft.Json.JsonProperty("InvokeLimitConfig")]
         [System.Obsolete]
         public InvokeLimitConfigDTO InvokeLimitConfig{ get; set; }
 
         /// <summary>
         /// <p>是否要认证（已废弃，请勿使用）</p>
         /// </summary>
-        [JsonProperty("NeedAuth")]
+        [Newtonsoft.Json.JsonProperty("NeedAuth")]
         [System.Obsolete]
         public bool? NeedAuth{ get; set; }
 
         /// <summary>
         /// <p>凭据ID（已废弃，请勿使用）</p>
         /// </summary>
-        [JsonProperty("AgentCredentialID")]
+        [Newtonsoft.Json.JsonProperty("AgentCredentialID")]
         [System.Obsolete]
         public string AgentCredentialID{ get; set; }
 

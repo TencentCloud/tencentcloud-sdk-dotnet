@@ -17,131 +17,129 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TrinoQueryInfo : AbstractModel
+    public class TrinoQueryInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// catalog
         /// </summary>
-        [JsonProperty("Catalog")]
+        [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
         /// 提交IP
         /// </summary>
-        [JsonProperty("ClientIpAddr")]
+        [Newtonsoft.Json.JsonProperty("ClientIpAddr")]
         public string ClientIpAddr{ get; set; }
 
         /// <summary>
         /// 切片数
         /// </summary>
-        [JsonProperty("CompletedSplits")]
+        [Newtonsoft.Json.JsonProperty("CompletedSplits")]
         public string CompletedSplits{ get; set; }
 
         /// <summary>
         /// CPU时间
         /// </summary>
-        [JsonProperty("CpuTime")]
+        [Newtonsoft.Json.JsonProperty("CpuTime")]
         public long? CpuTime{ get; set; }
 
         /// <summary>
         /// 累计内存
         /// </summary>
-        [JsonProperty("CumulativeMemory")]
+        [Newtonsoft.Json.JsonProperty("CumulativeMemory")]
         public long? CumulativeMemory{ get; set; }
 
         /// <summary>
         /// 执行时长
         /// </summary>
-        [JsonProperty("DurationMillis")]
+        [Newtonsoft.Json.JsonProperty("DurationMillis")]
         public long? DurationMillis{ get; set; }
 
         /// <summary>
         /// 结束时间 (s)
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 查询ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 内部传输量
         /// </summary>
-        [JsonProperty("InternalNetworkBytes")]
+        [Newtonsoft.Json.JsonProperty("InternalNetworkBytes")]
         public long? InternalNetworkBytes{ get; set; }
 
         /// <summary>
         /// 输出字节数
         /// </summary>
-        [JsonProperty("OutputBytes")]
+        [Newtonsoft.Json.JsonProperty("OutputBytes")]
         public long? OutputBytes{ get; set; }
 
         /// <summary>
         /// 峰值内存量
         /// </summary>
-        [JsonProperty("PeakUserMemoryBytes")]
+        [Newtonsoft.Json.JsonProperty("PeakUserMemoryBytes")]
         public long? PeakUserMemoryBytes{ get; set; }
 
         /// <summary>
         /// 物理输入量
         /// </summary>
-        [JsonProperty("PhysicalInputBytes")]
+        [Newtonsoft.Json.JsonProperty("PhysicalInputBytes")]
         public long? PhysicalInputBytes{ get; set; }
 
         /// <summary>
         /// 处理输入量
         /// </summary>
-        [JsonProperty("ProcessedInputBytes")]
+        [Newtonsoft.Json.JsonProperty("ProcessedInputBytes")]
         public long? ProcessedInputBytes{ get; set; }
 
         /// <summary>
         /// 编译时长
         /// </summary>
-        [JsonProperty("SqlCompileTime")]
+        [Newtonsoft.Json.JsonProperty("SqlCompileTime")]
         public long? SqlCompileTime{ get; set; }
 
         /// <summary>
         /// 开始时间 (s)
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 执行状态
         /// </summary>
-        [JsonProperty("State")]
+        [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
         /// 执行语句
         /// </summary>
-        [JsonProperty("Statement")]
+        [Newtonsoft.Json.JsonProperty("Statement")]
         public string Statement{ get; set; }
 
         /// <summary>
         /// 提交用户
         /// </summary>
-        [JsonProperty("User")]
+        [Newtonsoft.Json.JsonProperty("User")]
         public string User{ get; set; }
 
         /// <summary>
         /// 写入字节数
         /// </summary>
-        [JsonProperty("WrittenBytes")]
+        [Newtonsoft.Json.JsonProperty("WrittenBytes")]
         public long? WrittenBytes{ get; set; }
 
         /// <summary>
         /// Error日志
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
 

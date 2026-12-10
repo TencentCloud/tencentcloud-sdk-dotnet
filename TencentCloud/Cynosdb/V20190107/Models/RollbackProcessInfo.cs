@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RollbackProcessInfo : AbstractModel
+    public class RollbackProcessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否可以交换vip
         /// </summary>
-        [JsonProperty("IsVipSwitchable")]
+        [Newtonsoft.Json.JsonProperty("IsVipSwitchable")]
         public bool? IsVipSwitchable{ get; set; }
 
         /// <summary>
         /// vip可交换时间
         /// </summary>
-        [JsonProperty("VipSwitchableTime")]
+        [Newtonsoft.Json.JsonProperty("VipSwitchableTime")]
         public string VipSwitchableTime{ get; set; }
 
         /// <summary>
         /// 交换实例列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExchangeInstanceInfoList")]
+        [Newtonsoft.Json.JsonProperty("ExchangeInstanceInfoList")]
         public ExchangeInstanceInfo[] ExchangeInstanceInfoList{ get; set; }
 
         /// <summary>
         /// 交换RO组列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExchangeRoGroupInfoList")]
+        [Newtonsoft.Json.JsonProperty("ExchangeRoGroupInfoList")]
         public ExchangeRoGroupInfo[] ExchangeRoGroupInfoList{ get; set; }
 
         /// <summary>
         /// 当前步骤
         /// </summary>
-        [JsonProperty("CurrentStep")]
+        [Newtonsoft.Json.JsonProperty("CurrentStep")]
         public string CurrentStep{ get; set; }
 
         /// <summary>
         /// 当前步骤进度
         /// </summary>
-        [JsonProperty("CurrentStepProgress")]
+        [Newtonsoft.Json.JsonProperty("CurrentStepProgress")]
         public long? CurrentStepProgress{ get; set; }
 
         /// <summary>
         /// 当前步骤剩余时间
         /// </summary>
-        [JsonProperty("CurrentStepRemainingTime")]
+        [Newtonsoft.Json.JsonProperty("CurrentStepRemainingTime")]
         public string CurrentStepRemainingTime{ get; set; }
 
 

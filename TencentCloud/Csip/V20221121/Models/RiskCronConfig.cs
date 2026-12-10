@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RiskCronConfig : AbstractModel
+    public class RiskCronConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>周期任务创建者appid</p>
         /// </summary>
-        [JsonProperty("CreateAppID")]
+        [Newtonsoft.Json.JsonProperty("CreateAppID")]
         public ulong? CreateAppID{ get; set; }
 
         /// <summary>
         /// <p>周期计划</p>
         /// </summary>
-        [JsonProperty("PlanContent")]
+        [Newtonsoft.Json.JsonProperty("PlanContent")]
         public string PlanContent{ get; set; }
 
         /// <summary>
-        /// <p>周期扫描开启状态</p>
+        /// <p>周期扫描开启状态</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 已开启</li><li>2： 已关闭</li></ul>
         /// </summary>
-        [JsonProperty("CronStatus")]
+        [Newtonsoft.Json.JsonProperty("CronStatus")]
         public ulong? CronStatus{ get; set; }
 
         /// <summary>
         /// <p>新增规则是否自动加入扫描</p>
         /// </summary>
-        [JsonProperty("AddRuleEnableStatus")]
+        [Newtonsoft.Json.JsonProperty("AddRuleEnableStatus")]
         public bool? AddRuleEnableStatus{ get; set; }
 
         /// <summary>
         /// <p>时区</p>
         /// </summary>
-        [JsonProperty("ScanPlanTimezone")]
+        [Newtonsoft.Json.JsonProperty("ScanPlanTimezone")]
         public string ScanPlanTimezone{ get; set; }
 
         /// <summary>
         /// <p>增量资产开启风险扫描</p>
         /// </summary>
-        [JsonProperty("IncrementAssetScanRisk")]
+        [Newtonsoft.Json.JsonProperty("IncrementAssetScanRisk")]
         public bool? IncrementAssetScanRisk{ get; set; }
 
 

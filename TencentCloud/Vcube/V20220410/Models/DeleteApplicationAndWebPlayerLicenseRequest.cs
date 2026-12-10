@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteApplicationAndWebPlayerLicenseRequest : AbstractModel
+    public class DeleteApplicationAndWebPlayerLicenseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// license唯一标识
         /// </summary>
-        [JsonProperty("LicenseId")]
+        [Newtonsoft.Json.JsonProperty("LicenseId")]
         public ulong? LicenseId{ get; set; }
 
 

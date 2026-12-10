@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Clb.V20180317.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyKeysBlockStatusRequest : AbstractModel
+    public class ModifyKeysBlockStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型路由实例ID</p>
         /// </summary>
-        [JsonProperty("ModelRouterId")]
+        [Newtonsoft.Json.JsonProperty("ModelRouterId")]
         public string ModelRouterId{ get; set; }
 
         /// <summary>
         /// <p>是否停止使用</p>
         /// </summary>
-        [JsonProperty("Blocked")]
+        [Newtonsoft.Json.JsonProperty("Blocked")]
         public bool? Blocked{ get; set; }
 
         /// <summary>
         /// <p>需要修改的Key的ID列表</p>
         /// </summary>
-        [JsonProperty("KeyIds")]
+        [Newtonsoft.Json.JsonProperty("KeyIds")]
         public string[] KeyIds{ get; set; }
 
 

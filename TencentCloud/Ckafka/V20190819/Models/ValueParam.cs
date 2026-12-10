@@ -17,87 +17,85 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueParam : AbstractModel
+    public class ValueParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 处理模式，REPLACE替换，SUBSTR截取，DATE日期转换，TRIM去除前后空格，REGEX_REPLACE正则替换，URL_DECODE，LOWERCASE转换为小写
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 替换，TYPE=REPLACE时必传
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Replace")]
+        [Newtonsoft.Json.JsonProperty("Replace")]
         public ReplaceParam Replace{ get; set; }
 
         /// <summary>
         /// 截取，TYPE=SUBSTR时必传
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Substr")]
+        [Newtonsoft.Json.JsonProperty("Substr")]
         public SubstrParam Substr{ get; set; }
 
         /// <summary>
         /// 时间转换，TYPE=DATE时必传
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public DateParam Date{ get; set; }
 
         /// <summary>
         /// 正则替换，TYPE=REGEX_REPLACE时必传
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RegexReplace")]
+        [Newtonsoft.Json.JsonProperty("RegexReplace")]
         public RegexReplaceParam RegexReplace{ get; set; }
 
         /// <summary>
         /// 值支持一拆多，TYPE=SPLIT时必传
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Split")]
+        [Newtonsoft.Json.JsonProperty("Split")]
         public SplitParam Split{ get; set; }
 
         /// <summary>
         /// key-value二次解析，TYPE=KV时必传
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KV")]
+        [Newtonsoft.Json.JsonProperty("KV")]
         public KVParam KV{ get; set; }
 
         /// <summary>
         /// 处理结果
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
         /// <summary>
         /// JsonPath替换，TYPE=JSON_PATH_REPLACE时必传
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("JsonPathReplace")]
+        [Newtonsoft.Json.JsonProperty("JsonPathReplace")]
         public JsonPathReplaceParam JsonPathReplace{ get; set; }
 
         /// <summary>
         /// Url解析
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UrlDecode")]
+        [Newtonsoft.Json.JsonProperty("UrlDecode")]
         public UrlDecodeParam UrlDecode{ get; set; }
 
         /// <summary>
         /// 小写字符解析
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Lowercase")]
+        [Newtonsoft.Json.JsonProperty("Lowercase")]
         public LowercaseParam Lowercase{ get; set; }
 
 

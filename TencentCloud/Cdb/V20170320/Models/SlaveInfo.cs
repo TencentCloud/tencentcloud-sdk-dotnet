@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdb.V20170320.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SlaveInfo : AbstractModel
+    public class SlaveInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>第一备机信息</p>
         /// </summary>
-        [JsonProperty("First")]
+        [Newtonsoft.Json.JsonProperty("First")]
         public SlaveInstanceInfo First{ get; set; }
 
         /// <summary>
         /// <p>第二备机信息</p>
         /// </summary>
-        [JsonProperty("Second")]
+        [Newtonsoft.Json.JsonProperty("Second")]
         public SlaveInstanceInfo Second{ get; set; }
 
         /// <summary>
         /// <p>第三备机信息</p>
         /// </summary>
-        [JsonProperty("Third")]
+        [Newtonsoft.Json.JsonProperty("Third")]
         public SlaveInstanceInfo Third{ get; set; }
 
 

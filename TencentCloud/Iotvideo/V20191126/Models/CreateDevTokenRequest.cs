@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDevTokenRequest : AbstractModel
+    public class CreateDevTokenRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 客户的终端用户在IoT Video上的唯一标识ID
         /// </summary>
-        [JsonProperty("AccessId")]
+        [Newtonsoft.Json.JsonProperty("AccessId")]
         public string AccessId{ get; set; }
 
         /// <summary>
         /// 设备TID列表,0<元素数量<=100
         /// </summary>
-        [JsonProperty("Tids")]
+        [Newtonsoft.Json.JsonProperty("Tids")]
         public string[] Tids{ get; set; }
 
         /// <summary>
         /// Token的TTL(time to alive)分钟数
         /// </summary>
-        [JsonProperty("TtlMinutes")]
+        [Newtonsoft.Json.JsonProperty("TtlMinutes")]
         public ulong? TtlMinutes{ get; set; }
 
 

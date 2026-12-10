@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VirusTendencyInfo : AbstractModel
+    public class VirusTendencyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日期
         /// </summary>
-        [JsonProperty("Date")]
+        [Newtonsoft.Json.JsonProperty("Date")]
         public string Date{ get; set; }
 
         /// <summary>
         /// 待处理事件总数
         /// </summary>
-        [JsonProperty("PendingEventCount")]
+        [Newtonsoft.Json.JsonProperty("PendingEventCount")]
         public ulong? PendingEventCount{ get; set; }
 
         /// <summary>
         /// 风险容器总数
         /// </summary>
-        [JsonProperty("RiskContainerCount")]
+        [Newtonsoft.Json.JsonProperty("RiskContainerCount")]
         public ulong? RiskContainerCount{ get; set; }
 
         /// <summary>
         /// 事件总数
         /// </summary>
-        [JsonProperty("EventCount")]
+        [Newtonsoft.Json.JsonProperty("EventCount")]
         public ulong? EventCount{ get; set; }
 
         /// <summary>
         /// 隔离事件总数
         /// </summary>
-        [JsonProperty("IsolateEventCount")]
+        [Newtonsoft.Json.JsonProperty("IsolateEventCount")]
         public ulong? IsolateEventCount{ get; set; }
 
 

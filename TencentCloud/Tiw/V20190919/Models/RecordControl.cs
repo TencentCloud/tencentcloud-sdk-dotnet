@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tiw.V20190919.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RecordControl : AbstractModel
+    public class RecordControl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设置是否开启录制控制参数，只有设置为true的时候，录制控制参数才生效。
         /// </summary>
-        [JsonProperty("Enabled")]
+        [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 这里的设置对所有流都生效，如果同时在 `StreamControls` 列表中针对指定流设置了控制参数，则优先采用`StreamControls`中设置的控制参数。
         /// </summary>
-        [JsonProperty("DisableRecord")]
+        [Newtonsoft.Json.JsonProperty("DisableRecord")]
         public bool? DisableRecord{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 这里的设置对所有流都生效，如果同时在 `StreamControls` 列表中针对指定流设置了控制参数，则优先采用`StreamControls`中设置的控制参数。
         /// </summary>
-        [JsonProperty("DisableAudio")]
+        [Newtonsoft.Json.JsonProperty("DisableAudio")]
         public bool? DisableAudio{ get; set; }
 
         /// <summary>
@@ -60,13 +58,13 @@ namespace TencentCloud.Tiw.V20190919.Models
         /// 
         /// 这里的设置对所有流都生效，如果同时在 `StreamControls` 列表中针对指定流设置了控制参数，则优先采用`StreamControls`中设置的控制参数。
         /// </summary>
-        [JsonProperty("PullSmallVideo")]
+        [Newtonsoft.Json.JsonProperty("PullSmallVideo")]
         public bool? PullSmallVideo{ get; set; }
 
         /// <summary>
         /// 针对具体流指定控制参数，如果列表为空，则所有流采用全局配置的控制参数进行录制。列表不为空，则列表中指定的流将优先按此列表指定的控制参数进行录制。
         /// </summary>
-        [JsonProperty("StreamControls")]
+        [Newtonsoft.Json.JsonProperty("StreamControls")]
         public StreamControl[] StreamControls{ get; set; }
 
 

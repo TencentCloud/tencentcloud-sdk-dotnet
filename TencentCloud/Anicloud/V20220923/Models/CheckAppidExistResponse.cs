@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Anicloud.V20220923.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckAppidExistResponse : AbstractModel
+    public class CheckAppidExistResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// appid是否存在
         /// </summary>
-        [JsonProperty("Exist")]
+        [Newtonsoft.Json.JsonProperty("Exist")]
         public bool? Exist{ get; set; }
 
         /// <summary>
         /// 请求是否成功
         /// </summary>
-        [JsonProperty("HasError")]
+        [Newtonsoft.Json.JsonProperty("HasError")]
         public bool? HasError{ get; set; }
 
         /// <summary>
         /// 出错消息
         /// </summary>
-        [JsonProperty("Msg")]
+        [Newtonsoft.Json.JsonProperty("Msg")]
         public string Msg{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

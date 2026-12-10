@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Cloudaudit.V20190319.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Tracks : AbstractModel
+    public class Tracks : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 跟踪集名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 跟踪事件类型（读：Read；写：Write；全部：*）
         /// </summary>
-        [JsonProperty("ActionType")]
+        [Newtonsoft.Json.JsonProperty("ActionType")]
         public string ActionType{ get; set; }
 
         /// <summary>
         /// 跟踪事件所属产品（如：cos，全部：*）
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
         /// 跟踪集状态（未开启：0；开启：1）
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 跟踪事件接口名列表（全部：[*]）
         /// </summary>
-        [JsonProperty("EventNames")]
+        [Newtonsoft.Json.JsonProperty("EventNames")]
         public string[] EventNames{ get; set; }
 
         /// <summary>
         /// 数据投递存储（目前支持 cos、cls）
         /// </summary>
-        [JsonProperty("Storage")]
+        [Newtonsoft.Json.JsonProperty("Storage")]
         public Storage Storage{ get; set; }
 
         /// <summary>
         /// 跟踪集创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 跟踪集 ID
         /// </summary>
-        [JsonProperty("TrackId")]
+        [Newtonsoft.Json.JsonProperty("TrackId")]
         public ulong? TrackId{ get; set; }
 
 

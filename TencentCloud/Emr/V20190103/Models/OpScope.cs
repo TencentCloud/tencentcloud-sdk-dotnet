@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpScope : AbstractModel
+    public class OpScope : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作范围，要操作的服务信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ServiceInfoList")]
+        [Newtonsoft.Json.JsonProperty("ServiceInfoList")]
         public ServiceBasicRestartInfo[] ServiceInfoList{ get; set; }
 
 

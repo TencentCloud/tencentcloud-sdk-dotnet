@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DrmInfo : AbstractModel
+    public class DrmInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -54,20 +52,20 @@ namespace TencentCloud.Mps.V20190612.Models
         ///  HLS格式时，可以使用切片模式或singfile模式
         ///  MPEG-DASH时，只能使用singlefile模式
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// SimpleAes 加密信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SimpleAesDrm")]
+        [Newtonsoft.Json.JsonProperty("SimpleAesDrm")]
         public SimpleAesDrm SimpleAesDrm{ get; set; }
 
         /// <summary>
         /// FairPlay，WideVine，PlayReady 加密信息。
         /// </summary>
-        [JsonProperty("SpekeDrm")]
+        [Newtonsoft.Json.JsonProperty("SpekeDrm")]
         public SpekeDrm SpekeDrm{ get; set; }
 
 

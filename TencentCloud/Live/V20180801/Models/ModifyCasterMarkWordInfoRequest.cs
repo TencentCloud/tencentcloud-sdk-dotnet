@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyCasterMarkWordInfoRequest : AbstractModel
+    public class ModifyCasterMarkWordInfoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导播台ID。
         /// </summary>
-        [JsonProperty("CasterId")]
+        [Newtonsoft.Json.JsonProperty("CasterId")]
         public ulong? CasterId{ get; set; }
 
         /// <summary>
         /// 修改的文本配置。
         /// </summary>
-        [JsonProperty("MarkWordInfo")]
+        [Newtonsoft.Json.JsonProperty("MarkWordInfo")]
         public CasterMarkWordInfo MarkWordInfo{ get; set; }
 
 

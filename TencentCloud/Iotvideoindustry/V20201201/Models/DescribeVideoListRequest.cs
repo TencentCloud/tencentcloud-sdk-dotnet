@@ -17,113 +17,111 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoListRequest : AbstractModel
+    public class DescribeVideoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 偏移
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// 限制
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 开始时间戳，秒级
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// 结束时间戳，秒级
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// 设备Id
         /// </summary>
-        [JsonProperty("DeviceId")]
+        [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
         /// 开始录制范围 开始
         /// </summary>
-        [JsonProperty("StartRecordTime")]
+        [Newtonsoft.Json.JsonProperty("StartRecordTime")]
         public long? StartRecordTime{ get; set; }
 
         /// <summary>
         /// 开始录制范围 结束
         /// </summary>
-        [JsonProperty("EndRecordTime")]
+        [Newtonsoft.Json.JsonProperty("EndRecordTime")]
         public long? EndRecordTime{ get; set; }
 
         /// <summary>
         /// 过期时间范围 开始
         /// </summary>
-        [JsonProperty("StartExpireTime")]
+        [Newtonsoft.Json.JsonProperty("StartExpireTime")]
         public long? StartExpireTime{ get; set; }
 
         /// <summary>
         /// 过期时间范围 结束
         /// </summary>
-        [JsonProperty("EndExpireTime")]
+        [Newtonsoft.Json.JsonProperty("EndExpireTime")]
         public long? EndExpireTime{ get; set; }
 
         /// <summary>
         /// 文件大小范围 开始 单位byte
         /// </summary>
-        [JsonProperty("StartFileSize")]
+        [Newtonsoft.Json.JsonProperty("StartFileSize")]
         public long? StartFileSize{ get; set; }
 
         /// <summary>
         /// 文件大小范围 结束 单位byte
         /// </summary>
-        [JsonProperty("EndFileSize")]
+        [Newtonsoft.Json.JsonProperty("EndFileSize")]
         public long? EndFileSize{ get; set; }
 
         /// <summary>
         /// 录制状态 99: 录制方已经回写状态 1: 开始录制了，等待回写 2: 已经到了时间模板的停止时间，在等待录制方回写
         /// </summary>
-        [JsonProperty("IsRecording")]
+        [Newtonsoft.Json.JsonProperty("IsRecording")]
         public long? IsRecording{ get; set; }
 
         /// <summary>
         /// 通道ID默认必传
         /// </summary>
-        [JsonProperty("ChannelId")]
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
         /// 录制计划ID
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
         /// <summary>
         /// 场景ID
         /// </summary>
-        [JsonProperty("SceneId")]
+        [Newtonsoft.Json.JsonProperty("SceneId")]
         public long? SceneId{ get; set; }
 
         /// <summary>
         /// 告警ID
         /// </summary>
-        [JsonProperty("WarnId")]
+        [Newtonsoft.Json.JsonProperty("WarnId")]
         public long? WarnId{ get; set; }
 
         /// <summary>
         /// 录制类型 1: 联动计划录制 2: 告警录制
         /// </summary>
-        [JsonProperty("RecordType")]
+        [Newtonsoft.Json.JsonProperty("RecordType")]
         public long?[] RecordType{ get; set; }
 
 

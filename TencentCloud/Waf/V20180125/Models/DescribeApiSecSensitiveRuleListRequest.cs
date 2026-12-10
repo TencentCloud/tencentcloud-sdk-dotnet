@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApiSecSensitiveRuleListRequest : AbstractModel
+    public class DescribeApiSecSensitiveRuleListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>域名</p>
         /// </summary>
-        [JsonProperty("Domain")]
+        [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
         /// <p>是否查询api提取规则策略，true表示查询</p>
         /// </summary>
-        [JsonProperty("IsQueryApiExtractRule")]
+        [Newtonsoft.Json.JsonProperty("IsQueryApiExtractRule")]
         public bool? IsQueryApiExtractRule{ get; set; }
 
         /// <summary>
         /// <p>是否查询api鉴权规则</p>
         /// </summary>
-        [JsonProperty("IsQueryApiPrivilegeRule")]
+        [Newtonsoft.Json.JsonProperty("IsQueryApiPrivilegeRule")]
         public bool? IsQueryApiPrivilegeRule{ get; set; }
 
         /// <summary>
         /// <p>是否查询api场景规则</p>
         /// </summary>
-        [JsonProperty("IsQueryApiSceneRule")]
+        [Newtonsoft.Json.JsonProperty("IsQueryApiSceneRule")]
         public bool? IsQueryApiSceneRule{ get; set; }
 
         /// <summary>
         /// <p>查询鉴权配置的时候，该rule只返回鉴权配置的规则</p>
         /// </summary>
-        [JsonProperty("RuleName")]
+        [Newtonsoft.Json.JsonProperty("RuleName")]
         public string RuleName{ get; set; }
 
         /// <summary>
         /// <p>是否查询api自定义事件规则</p>
         /// </summary>
-        [JsonProperty("IsQueryApiCustomEventRule")]
+        [Newtonsoft.Json.JsonProperty("IsQueryApiCustomEventRule")]
         public bool? IsQueryApiCustomEventRule{ get; set; }
 
         /// <summary>
         /// <p>是否查询无效api排除策略</p>
         /// </summary>
-        [JsonProperty("IsQueryApiExcludeRule")]
+        [Newtonsoft.Json.JsonProperty("IsQueryApiExcludeRule")]
         public bool? IsQueryApiExcludeRule{ get; set; }
 
         /// <summary>
         /// <p>是否查询敏感数据加白规则</p>
         /// </summary>
-        [JsonProperty("IsQueryApiSensitiveWhiteRule")]
+        [Newtonsoft.Json.JsonProperty("IsQueryApiSensitiveWhiteRule")]
         public bool? IsQueryApiSensitiveWhiteRule{ get; set; }
 
 

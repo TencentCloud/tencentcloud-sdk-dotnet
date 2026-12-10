@@ -17,186 +17,184 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateInferenceModelResponse : AbstractModel
+    public class CreateInferenceModelResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型ID</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ModelId")]
+        [Newtonsoft.Json.JsonProperty("ModelId")]
         public string ModelId{ get; set; }
 
         /// <summary>
         /// <p>模型UID</p>
         /// </summary>
-        [JsonProperty("ModelUid")]
+        [Newtonsoft.Json.JsonProperty("ModelUid")]
         public string ModelUid{ get; set; }
 
         /// <summary>
         /// <p>模型名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>模型提供方</p>
         /// </summary>
-        [JsonProperty("Provider")]
+        [Newtonsoft.Json.JsonProperty("Provider")]
         public string Provider{ get; set; }
 
         /// <summary>
         /// <p>模型描述</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>模型类型</p>
         /// </summary>
-        [JsonProperty("ModelType")]
+        [Newtonsoft.Json.JsonProperty("ModelType")]
         public string ModelType{ get; set; }
 
         /// <summary>
         /// <p>参数大小</p>
         /// </summary>
-        [JsonProperty("ParameterSize")]
+        [Newtonsoft.Json.JsonProperty("ParameterSize")]
         public string ParameterSize{ get; set; }
 
         /// <summary>
         /// <p>模型标签</p>
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
         /// <p>最新版本</p>
         /// </summary>
-        [JsonProperty("LatestVersion")]
+        [Newtonsoft.Json.JsonProperty("LatestVersion")]
         public string LatestVersion{ get; set; }
 
         /// <summary>
         /// <p>版本总数</p>
         /// </summary>
-        [JsonProperty("VersionCount")]
+        [Newtonsoft.Json.JsonProperty("VersionCount")]
         public long? VersionCount{ get; set; }
 
         /// <summary>
         /// <p>关联的推理服务数量</p>
         /// </summary>
-        [JsonProperty("ServiceCount")]
+        [Newtonsoft.Json.JsonProperty("ServiceCount")]
         public long? ServiceCount{ get; set; }
 
         /// <summary>
         /// <p>是否有存储</p>
         /// </summary>
-        [JsonProperty("HasStorage")]
+        [Newtonsoft.Json.JsonProperty("HasStorage")]
         public bool? HasStorage{ get; set; }
 
         /// <summary>
         /// <p>是否使用用户自带存储桶</p>
         /// </summary>
-        [JsonProperty("HasCustomStorage")]
+        [Newtonsoft.Json.JsonProperty("HasCustomStorage")]
         public bool? HasCustomStorage{ get; set; }
 
         /// <summary>
         /// <p>存储后端类型</p>
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
         /// <summary>
         /// <p>是否内置模型</p>
         /// </summary>
-        [JsonProperty("BuiltIn")]
+        [Newtonsoft.Json.JsonProperty("BuiltIn")]
         public bool? BuiltIn{ get; set; }
 
         /// <summary>
         /// <p>任务类型列表</p>
         /// </summary>
-        [JsonProperty("Tasks")]
+        [Newtonsoft.Json.JsonProperty("Tasks")]
         public string[] Tasks{ get; set; }
 
         /// <summary>
         /// <p>APPID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>Sub UIN</p>
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// <p>系统标签列表（TagKey-TagValue）</p>
         /// </summary>
-        [JsonProperty("ResourceTags")]
+        [Newtonsoft.Json.JsonProperty("ResourceTags")]
         public Tag[] ResourceTags{ get; set; }
 
         /// <summary>
         /// <p>模型来源标识（如 train-checkpoint=训练 Checkpoint 注册；空=普通上传等无注册元信息链路）</p>
         /// </summary>
-        [JsonProperty("ModelSource")]
+        [Newtonsoft.Json.JsonProperty("ModelSource")]
         public string ModelSource{ get; set; }
 
         /// <summary>
         /// <p>模型类别：Base=普通（基座）模型；LoRA=LoRA Adapter 系列（各版本为 Adapter）</p>
         /// </summary>
-        [JsonProperty("ModelCategory")]
+        [Newtonsoft.Json.JsonProperty("ModelCategory")]
         public string ModelCategory{ get; set; }
 
         /// <summary>
         /// <p>LoRA 基座模型 UID（仅 ModelCategory=LoRA 时有值）</p>
         /// </summary>
-        [JsonProperty("BaseModelUid")]
+        [Newtonsoft.Json.JsonProperty("BaseModelUid")]
         public string BaseModelUid{ get; set; }
 
         /// <summary>
         /// <p>最新版本的全局唯一标识（VersionUid）。CreateInferenceModel 返回时即初始版本的 VersionUid</p>
         /// </summary>
-        [JsonProperty("LatestVersionUid")]
+        [Newtonsoft.Json.JsonProperty("LatestVersionUid")]
         public string LatestVersionUid{ get; set; }
 
         /// <summary>
         /// <p>LoRA 基座模型版本 UID（仅 ModelCategory=LoRA 且创建时指定了基座版本时有值）</p>
         /// </summary>
-        [JsonProperty("BaseModelVersionUid")]
+        [Newtonsoft.Json.JsonProperty("BaseModelVersionUid")]
         public string BaseModelVersionUid{ get; set; }
 
         /// <summary>
         /// <p>LoRA 基座模型名称（仅 ModelCategory=LoRA 且基座存在时有值；列表展示「基座模型及版本」用）</p>
         /// </summary>
-        [JsonProperty("BaseModelName")]
+        [Newtonsoft.Json.JsonProperty("BaseModelName")]
         public string BaseModelName{ get; set; }
 
         /// <summary>
         /// <p>LoRA 基座模型版本号（如 v2；仅 ModelCategory=LoRA 且创建时指定了基座版本时有值）</p>
         /// </summary>
-        [JsonProperty("BaseModelVersion")]
+        [Newtonsoft.Json.JsonProperty("BaseModelVersion")]
         public string BaseModelVersion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

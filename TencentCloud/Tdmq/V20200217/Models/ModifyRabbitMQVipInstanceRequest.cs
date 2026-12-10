@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyRabbitMQVipInstanceRequest : AbstractModel
+    public class ModifyRabbitMQVipInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例Id
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 集群名称，不填则不修改。非空字符串时必须 3-64 个字符，只能包含数字、字母、“-”和“_”
         /// </summary>
-        [JsonProperty("ClusterName")]
+        [Newtonsoft.Json.JsonProperty("ClusterName")]
         public string ClusterName{ get; set; }
 
         /// <summary>
         /// 备注，不填则不修改
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 是否开启删除保护，不填则不修改
         /// </summary>
-        [JsonProperty("EnableDeletionProtection")]
+        [Newtonsoft.Json.JsonProperty("EnableDeletionProtection")]
         public bool? EnableDeletionProtection{ get; set; }
 
         /// <summary>
         /// 是否删除所有标签，默认为false
         /// </summary>
-        [JsonProperty("RemoveAllTags")]
+        [Newtonsoft.Json.JsonProperty("RemoveAllTags")]
         public bool? RemoveAllTags{ get; set; }
 
         /// <summary>
         /// 修改实例的标签信息，全量标签信息，非增量
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 是否开启集群风险提示
         /// </summary>
-        [JsonProperty("EnableRiskWarning")]
+        [Newtonsoft.Json.JsonProperty("EnableRiskWarning")]
         public bool? EnableRiskWarning{ get; set; }
 
 

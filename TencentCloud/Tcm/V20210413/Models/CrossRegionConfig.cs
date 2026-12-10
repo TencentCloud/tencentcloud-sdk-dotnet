@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcm.V20210413.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CrossRegionConfig : AbstractModel
+    public class CrossRegionConfig : TencentCloud.Common.AbstractModel
     {
         
 

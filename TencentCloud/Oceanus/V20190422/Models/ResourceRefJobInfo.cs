@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceRefJobInfo : AbstractModel
+    public class ResourceRefJobInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Job id
         /// </summary>
-        [JsonProperty("JobId")]
+        [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
         /// Job配置版本
         /// </summary>
-        [JsonProperty("JobConfigVersion")]
+        [Newtonsoft.Json.JsonProperty("JobConfigVersion")]
         public long? JobConfigVersion{ get; set; }
 
         /// <summary>
         /// 资源版本
         /// </summary>
-        [JsonProperty("ResourceVersion")]
+        [Newtonsoft.Json.JsonProperty("ResourceVersion")]
         public long? ResourceVersion{ get; set; }
 
 

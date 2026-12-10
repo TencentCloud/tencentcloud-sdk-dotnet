@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rum.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTDEMUsageSummaryRequest : AbstractModel
+    public class DescribeTDEMUsageSummaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>开始时间，YYYY-MM-DD HH:00:00（小时对齐，必填）</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间，YYYY-MM-DD HH:00:00（小时对齐，必填）</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>演示模式开关</p>
         /// </summary>
-        [JsonProperty("DemoMode")]
+        [Newtonsoft.Json.JsonProperty("DemoMode")]
         public bool? DemoMode{ get; set; }
 
 

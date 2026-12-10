@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Rce.V20260130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Person : AbstractModel
+    public class Person : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>姓名全称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>性别</p>
         /// </summary>
-        [JsonProperty("Gender")]
+        [Newtonsoft.Json.JsonProperty("Gender")]
         public string Gender{ get; set; }
 
         /// <summary>
         /// <p>出生日期</p><p>参数格式：YYYY-MM-DD</p>
         /// </summary>
-        [JsonProperty("Birthday")]
+        [Newtonsoft.Json.JsonProperty("Birthday")]
         public string Birthday{ get; set; }
 
         /// <summary>
         /// <p>学历</p>
         /// </summary>
-        [JsonProperty("Degree")]
+        [Newtonsoft.Json.JsonProperty("Degree")]
         public string Degree{ get; set; }
 
         /// <summary>
         /// <p>职业</p>
         /// </summary>
-        [JsonProperty("Occupation")]
+        [Newtonsoft.Json.JsonProperty("Occupation")]
         public string Occupation{ get; set; }
 
 

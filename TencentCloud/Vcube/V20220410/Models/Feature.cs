@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Feature : AbstractModel
+    public class Feature : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 索引
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 功能ID
         /// </summary>
-        [JsonProperty("FeatureId")]
+        [Newtonsoft.Json.JsonProperty("FeatureId")]
         public ulong? FeatureId{ get; set; }
 
         /// <summary>
         /// 功能名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 功能类型
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 是否可以申请试用
         /// </summary>
-        [JsonProperty("Trial")]
+        [Newtonsoft.Json.JsonProperty("Trial")]
         public bool? Trial{ get; set; }
 
         /// <summary>
         /// 可以试用的次数
         /// </summary>
-        [JsonProperty("TrialCount")]
+        [Newtonsoft.Json.JsonProperty("TrialCount")]
         public ulong? TrialCount{ get; set; }
 
         /// <summary>
         /// 可以试用的时长，单位天
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// 更新时间
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
 

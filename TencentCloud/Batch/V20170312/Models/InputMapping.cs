@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputMapping : AbstractModel
+    public class InputMapping : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源端路径
         /// </summary>
-        [JsonProperty("SourcePath")]
+        [Newtonsoft.Json.JsonProperty("SourcePath")]
         public string SourcePath{ get; set; }
 
         /// <summary>
         /// 目的端路径
         /// </summary>
-        [JsonProperty("DestinationPath")]
+        [Newtonsoft.Json.JsonProperty("DestinationPath")]
         public string DestinationPath{ get; set; }
 
         /// <summary>
         /// 挂载配置项参数
         /// </summary>
-        [JsonProperty("MountOptionParameter")]
+        [Newtonsoft.Json.JsonProperty("MountOptionParameter")]
         public string MountOptionParameter{ get; set; }
 
         /// <summary>
         /// 挂载COS存储时支持的挂载工具；当前可选值：COSFS、GooseFS-Lite。
         /// </summary>
-        [JsonProperty("MountType")]
+        [Newtonsoft.Json.JsonProperty("MountType")]
         public string MountType{ get; set; }
 
 

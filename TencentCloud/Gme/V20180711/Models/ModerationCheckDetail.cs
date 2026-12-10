@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Gme.V20180711.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModerationCheckDetail : AbstractModel
+    public class ModerationCheckDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>该字段在内容理解回调事件中可直接忽略，仅在第三方审核时存在，检出违规的模型场景，枚举值：Ad/Porn/Abuse/Illegal/Polity/Terror/Sexy/Moan/Custom</p>
         /// </summary>
-        [JsonProperty("Scene")]
+        [Newtonsoft.Json.JsonProperty("Scene")]
         public string Scene{ get; set; }
 
         /// <summary>
         /// <p>Normal：正常文本  Ad:广告 Porn：色情 Abuse：谩骂 Illegal: 违禁 Polity: 涉政 Terror: 暴恐 Sexy: 性感 Moan: 呻吟/娇喘 QRCode: 二维码 Custom: 自定义</p>
         /// </summary>
-        [JsonProperty("Label")]
+        [Newtonsoft.Json.JsonProperty("Label")]
         public string Label{ get; set; }
 
         /// <summary>
         /// <p>二级标签</p>
         /// </summary>
-        [JsonProperty("SubLabel")]
+        [Newtonsoft.Json.JsonProperty("SubLabel")]
         public string SubLabel{ get; set; }
 
         /// <summary>
         /// <p>处理建议</p>
         /// </summary>
-        [JsonProperty("Suggest")]
+        [Newtonsoft.Json.JsonProperty("Suggest")]
         public long? Suggest{ get; set; }
 
         /// <summary>
         /// <p>自定义词库名</p>
         /// </summary>
-        [JsonProperty("LibName")]
+        [Newtonsoft.Json.JsonProperty("LibName")]
         public string LibName{ get; set; }
 
         /// <summary>
         /// <p>命中的关键词</p>
         /// </summary>
-        [JsonProperty("Keywords")]
+        [Newtonsoft.Json.JsonProperty("Keywords")]
         public string[] Keywords{ get; set; }
 
         /// <summary>
         /// <p>中文二级标签。</p>
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// <p>置信度分值</p>
         /// </summary>
-        [JsonProperty("Score")]
+        [Newtonsoft.Json.JsonProperty("Score")]
         public long? Score{ get; set; }
 
         /// <summary>
         /// <p>违规严重程度: 0-不区分 1-轻度 2-严重</p>
         /// </summary>
-        [JsonProperty("Severity")]
+        [Newtonsoft.Json.JsonProperty("Severity")]
         public long? Severity{ get; set; }
 
         /// <summary>
         /// <p>违规严重程度描述 仅名单内sdkappid返回 负面表达,正面或中性表达,语义模糊</p>
         /// </summary>
-        [JsonProperty("SeverityDesc")]
+        [Newtonsoft.Json.JsonProperty("SeverityDesc")]
         public string SeverityDesc{ get; set; }
 
         /// <summary>
         /// <p>音频切片位置信息</p>
         /// </summary>
-        [JsonProperty("AudioSegments")]
+        [Newtonsoft.Json.JsonProperty("AudioSegments")]
         public AudioSegments AudioSegments{ get; set; }
 
         /// <summary>
         /// <p>图片命中坐标信息。</p>
         /// </summary>
-        [JsonProperty("ImageLocation")]
+        [Newtonsoft.Json.JsonProperty("ImageLocation")]
         public ImageLocation ImageLocation{ get; set; }
 
 

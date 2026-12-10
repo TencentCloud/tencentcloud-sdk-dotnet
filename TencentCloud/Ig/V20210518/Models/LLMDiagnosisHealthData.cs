@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Ig.V20210518.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LLMDiagnosisHealthData : AbstractModel
+    public class LLMDiagnosisHealthData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>大模型返回问答内容</p>
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
         /// <p>大模型返回思考内容</p>
         /// </summary>
-        [JsonProperty("Think")]
+        [Newtonsoft.Json.JsonProperty("Think")]
         public string Think{ get; set; }
 
         /// <summary>
         /// <p>序号，无业务含义，标识流式结果的序号</p>
         /// </summary>
-        [JsonProperty("Sort")]
+        [Newtonsoft.Json.JsonProperty("Sort")]
         public long? Sort{ get; set; }
 
         /// <summary>
         /// <p>流式输出结束标识，false:未结束，true:结束</p>
         /// </summary>
-        [JsonProperty("IsFinish")]
+        [Newtonsoft.Json.JsonProperty("IsFinish")]
         public bool? IsFinish{ get; set; }
 
         /// <summary>
         /// <p>是否命中敏感词，false:否，true:是；</p>
         /// </summary>
-        [JsonProperty("IsSensitive")]
+        [Newtonsoft.Json.JsonProperty("IsSensitive")]
         public bool? IsSensitive{ get; set; }
 
         /// <summary>
         /// <p>结果类型，0：正常结果，1：追问问题</p>
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public long? Kind{ get; set; }
 
         /// <summary>
         /// <p>风险提示</p>
         /// </summary>
-        [JsonProperty("RiskReminder")]
+        [Newtonsoft.Json.JsonProperty("RiskReminder")]
         public string RiskReminder{ get; set; }
 
         /// <summary>
         /// <p>引用资料列表，流式输出方式，只在流式输出第一次返回；</p>
         /// </summary>
-        [JsonProperty("ReferResourceItems")]
+        [Newtonsoft.Json.JsonProperty("ReferResourceItems")]
         public ReferResourceInfo[] ReferResourceItems{ get; set; }
 
         /// <summary>
         /// <p>猜你想问列表，流式输出方式，只在流式结束输出结果；</p>
         /// </summary>
-        [JsonProperty("GuessQuestions")]
+        [Newtonsoft.Json.JsonProperty("GuessQuestions")]
         public GuessQuestion[] GuessQuestions{ get; set; }
 
         /// <summary>
         /// <p>高亮词列表，流式输出方式在流式过程中输出结果。</p>
         /// </summary>
-        [JsonProperty("HighlightWords")]
+        [Newtonsoft.Json.JsonProperty("HighlightWords")]
         public HighlightWordInfo[] HighlightWords{ get; set; }
 
         /// <summary>
         /// <p>追问问题列表，流式输出方式，只在流式结束输出结果。只会在kind=1追问类型时有结果。</p>
         /// </summary>
-        [JsonProperty("FollowUpQuestions")]
+        [Newtonsoft.Json.JsonProperty("FollowUpQuestions")]
         public HealthFollowUpQuestion[] FollowUpQuestions{ get; set; }
 
         /// <summary>
         /// <p>药品列表，流式输出方式，只在流式结束输出结果。</p>
         /// </summary>
-        [JsonProperty("DrugList")]
+        [Newtonsoft.Json.JsonProperty("DrugList")]
         public StandardDrugCardInfo[] DrugList{ get; set; }
 
 

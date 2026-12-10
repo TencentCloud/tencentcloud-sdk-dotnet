@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcaplusdb.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImportSnapshotsRequest : AbstractModel
+    public class ImportSnapshotsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表格所属的集群id
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 用于导入的快照信息
         /// </summary>
-        [JsonProperty("Snapshots")]
+        [Newtonsoft.Json.JsonProperty("Snapshots")]
         public SnapshotInfo Snapshots{ get; set; }
 
         /// <summary>
         /// 是否导入部分记录，TRUE表示导入部分记录，FALSE表示全表导入
         /// </summary>
-        [JsonProperty("ImportSpecialKey")]
+        [Newtonsoft.Json.JsonProperty("ImportSpecialKey")]
         public string ImportSpecialKey{ get; set; }
 
         /// <summary>
         /// 是否导入到当前表，TRUE表示导入到当前表，FALSE表示导入到新表
         /// </summary>
-        [JsonProperty("ImportOriginTable")]
+        [Newtonsoft.Json.JsonProperty("ImportOriginTable")]
         public string ImportOriginTable{ get; set; }
 
         /// <summary>
         /// 部分记录的key文件
         /// </summary>
-        [JsonProperty("KeyFile")]
+        [Newtonsoft.Json.JsonProperty("KeyFile")]
         public KeyFile KeyFile{ get; set; }
 
         /// <summary>
         /// 如果导入到新表，此为新表所属的表格组id
         /// </summary>
-        [JsonProperty("NewTableGroupId")]
+        [Newtonsoft.Json.JsonProperty("NewTableGroupId")]
         public string NewTableGroupId{ get; set; }
 
         /// <summary>
         /// 如果导入到新表，此为新表的表名，系统会以该名称自动创建一张结构相同的空表
         /// </summary>
-        [JsonProperty("NewTableName")]
+        [Newtonsoft.Json.JsonProperty("NewTableName")]
         public string NewTableName{ get; set; }
 
 

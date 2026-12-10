@@ -17,125 +17,123 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenPlanApiKeyListItem : AbstractModel
+    public class TokenPlanApiKeyListItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>API Key ID。</p>
         /// </summary>
-        [JsonProperty("ApiKeyId")]
+        [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
         /// <p>API Key 密钥值（脱敏）。</p>
         /// </summary>
-        [JsonProperty("ApiKey")]
+        [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
         /// <p>API Key 名称。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>所属套餐 ID。</p>
         /// </summary>
-        [JsonProperty("TeamId")]
+        [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }
 
         /// <summary>
         /// <p>账号APP ID。</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>主账号 UIN。最大 128 字符。</p>
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// <p>API Key 可用模型列表（JSON 数组字符串）。</p>
         /// </summary>
-        [JsonProperty("AllowedModels")]
+        [Newtonsoft.Json.JsonProperty("AllowedModels")]
         public string AllowedModels{ get; set; }
 
         /// <summary>
         /// <p>API Key 是否可用。取值：enable（启用）、disable（停用）。</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>API Key 停用原因。取值：NORMAL（正常，默认值），QUOTA_EXHAUSTED（API Key额度包耗尽），ABNORMAL（异常，需人工介入）</p>
         /// </summary>
-        [JsonProperty("StopReason")]
+        [Newtonsoft.Json.JsonProperty("StopReason")]
         public string StopReason{ get; set; }
 
         /// <summary>
         /// <p>用户侧开关。取值：enable（启用）、disable（停用）。</p>
         /// </summary>
-        [JsonProperty("UseStatus")]
+        [Newtonsoft.Json.JsonProperty("UseStatus")]
         public string UseStatus{ get; set; }
 
         /// <summary>
         /// <p>密钥版本号。</p>
         /// </summary>
-        [JsonProperty("KeyVersion")]
+        [Newtonsoft.Json.JsonProperty("KeyVersion")]
         public long? KeyVersion{ get; set; }
 
         /// <summary>
         /// <p>最近一次重置时间。（ISO 8601）</p>
         /// </summary>
-        [JsonProperty("LastRotatedAt")]
+        [Newtonsoft.Json.JsonProperty("LastRotatedAt")]
         public string LastRotatedAt{ get; set; }
 
         /// <summary>
         /// <p>创建人，如果是子账号创建，则该值为子账号UIN。</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>创建时间。</p>
         /// </summary>
-        [JsonProperty("CreatedAt")]
+        [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
 
         /// <summary>
         /// <p>更新时间。</p>
         /// </summary>
-        [JsonProperty("UpdatedAt")]
+        [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
 
         /// <summary>
         /// <p>API Key 额度用量信息</p>
         /// </summary>
-        [JsonProperty("Balance")]
+        [Newtonsoft.Json.JsonProperty("Balance")]
         public SubPackageBalance Balance{ get; set; }
 
         /// <summary>
         /// <p>套餐类型。取值：enterprise（企业版专业套餐）、enterprise-auto（企业版轻享套餐）。</p>
         /// </summary>
-        [JsonProperty("ProductType")]
+        [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
         /// <summary>
         /// <p>IP 白名单列表。支持 IPv4 单地址与 IPv4 CIDR 格式，空数组表示不限制。</p>
         /// </summary>
-        [JsonProperty("IpWhitelist")]
+        [Newtonsoft.Json.JsonProperty("IpWhitelist")]
         public string[] IpWhitelist{ get; set; }
 
         /// <summary>
         /// <p>是否开启超额按量计费。开启后，若 APIKey 用量达到总额度上限，并且使用的模型已开启按量计费，将自动切换至按量计费模式；未开启时用量达上限后调用报错。</p>
         /// </summary>
-        [JsonProperty("OverageEnabled")]
+        [Newtonsoft.Json.JsonProperty("OverageEnabled")]
         public bool? OverageEnabled{ get; set; }
 
 

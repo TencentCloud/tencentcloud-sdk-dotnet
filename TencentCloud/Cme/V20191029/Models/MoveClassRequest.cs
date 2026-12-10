@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MoveClassRequest : AbstractModel
+    public class MoveClassRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 平台名称，指定访问的平台。关于平台概念，请参见文档 [平台](https://cloud.tencent.com/document/product/1156/43767)。
         /// </summary>
-        [JsonProperty("Platform")]
+        [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
         /// 归属者。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
         /// 源分类路径。
         /// </summary>
-        [JsonProperty("SourceClassPath")]
+        [Newtonsoft.Json.JsonProperty("SourceClassPath")]
         public string SourceClassPath{ get; set; }
 
         /// <summary>
         /// 目标分类路径。
         /// </summary>
-        [JsonProperty("DestinationClassPath")]
+        [Newtonsoft.Json.JsonProperty("DestinationClassPath")]
         public string DestinationClassPath{ get; set; }
 
         /// <summary>
         /// 操作者。填写用户的 Id，用于标识调用者及校验操作权限。
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
 

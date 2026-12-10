@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PluginConfig : AbstractModel
+    public class PluginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// API插件配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ApiPluginConfig")]
+        [Newtonsoft.Json.JsonProperty("ApiPluginConfig")]
         public ApiPluginConfig ApiPluginConfig{ get; set; }
 
         /// <summary>
         /// 应用插件配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppPluginConfig")]
+        [Newtonsoft.Json.JsonProperty("AppPluginConfig")]
         public AppPluginConfig AppPluginConfig{ get; set; }
 
         /// <summary>
         /// mcp插件配置
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MCPPluginConfig")]
+        [Newtonsoft.Json.JsonProperty("MCPPluginConfig")]
         public MCPPluginConfig MCPPluginConfig{ get; set; }
 
 

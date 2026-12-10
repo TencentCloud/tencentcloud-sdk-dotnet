@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Trtc.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VolcParam : AbstractModel
+    public class VolcParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>火山引擎 AppID。</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
         /// <p>房间号。</p>
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// <p>进房 Token。</p><p>需要开启鉴权，生成 Token时，注意RoomId 、UserId 需要对应上。详见：https://www.volcengine.com/docs/6348/70121</p>
         /// </summary>
-        [JsonProperty("Token")]
+        [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
         /// <summary>
         /// <p>分配给拉流端的UserId。</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>订阅用户名单。</p><p>当前名单列表为空时，默认为全订阅；当名单列表有用户id,则只会订阅列表中用户。</p>
         /// </summary>
-        [JsonProperty("TrustedUserIdList")]
+        [Newtonsoft.Json.JsonProperty("TrustedUserIdList")]
         public string TrustedUserIdList{ get; set; }
 
         /// <summary>
         /// <p>不订阅用户名单</p>
         /// </summary>
-        [JsonProperty("UntrustedUserIdList")]
+        [Newtonsoft.Json.JsonProperty("UntrustedUserIdList")]
         public string UntrustedUserIdList{ get; set; }
 
 

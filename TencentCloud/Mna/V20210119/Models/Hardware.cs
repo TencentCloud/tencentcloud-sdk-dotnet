@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Hardware : AbstractModel
+    public class Hardware : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 硬件序列号
         /// </summary>
-        [JsonProperty("SN")]
+        [Newtonsoft.Json.JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Mna.V20210119.Models
         /// 2，厂商月付费
         /// 3，厂商永久授权
         /// </summary>
-        [JsonProperty("LicenseChargingMode")]
+        [Newtonsoft.Json.JsonProperty("LicenseChargingMode")]
         public long? LicenseChargingMode{ get; set; }
 
         /// <summary>
         /// 设备描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 硬件ID，入参无需传递
         /// </summary>
-        [JsonProperty("HardwareId")]
+        [Newtonsoft.Json.JsonProperty("HardwareId")]
         public string HardwareId{ get; set; }
 
 

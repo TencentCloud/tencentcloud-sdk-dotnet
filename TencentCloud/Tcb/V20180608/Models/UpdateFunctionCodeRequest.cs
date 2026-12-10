@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateFunctionCodeRequest : AbstractModel
+    public class UpdateFunctionCodeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>创建的函数名称</p>
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// <p>环境ID</p>
         /// </summary>
-        [JsonProperty("EnvId")]
+        [Newtonsoft.Json.JsonProperty("EnvId")]
         public string EnvId{ get; set; }
 
         /// <summary>
         /// <p>函数处理方法名称</p>
         /// </summary>
-        [JsonProperty("Handler")]
+        [Newtonsoft.Json.JsonProperty("Handler")]
         public string Handler{ get; set; }
 
         /// <summary>
         /// <p>函数所属命名空间</p>
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// <p>在线依赖安装</p>
         /// </summary>
-        [JsonProperty("InstallDependency")]
+        [Newtonsoft.Json.JsonProperty("InstallDependency")]
         public string InstallDependency{ get; set; }
 
         /// <summary>
         /// <p>在更新时是否同步发布新版本，默认为：FALSE，不发布 示例值：FALSE</p>
         /// </summary>
-        [JsonProperty("Publish")]
+        [Newtonsoft.Json.JsonProperty("Publish")]
         public string Publish{ get; set; }
 
         /// <summary>
         /// <p>包含函数代码文件的zip格式文件</p>
         /// </summary>
-        [JsonProperty("Code")]
+        [Newtonsoft.Json.JsonProperty("Code")]
         public CodeReq Code{ get; set; }
 
         /// <summary>
         /// <p>代码来源方式，支持 ZipFile, Cos, Inline 之一 示例值：Cos</p>
         /// </summary>
-        [JsonProperty("CodeSource")]
+        [Newtonsoft.Json.JsonProperty("CodeSource")]
         public string CodeSource{ get; set; }
 
 

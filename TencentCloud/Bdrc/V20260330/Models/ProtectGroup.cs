@@ -17,173 +17,171 @@
 
 namespace TencentCloud.Bdrc.V20260330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectGroup : AbstractModel
+    public class ProtectGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户AppId
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// 保护组ID
         /// </summary>
-        [JsonProperty("ProtectGroupId")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupId")]
         public string ProtectGroupId{ get; set; }
 
         /// <summary>
         /// 保护组名称
         /// </summary>
-        [JsonProperty("ProtectGroupName")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupName")]
         public string ProtectGroupName{ get; set; }
 
         /// <summary>
         /// 保护组类型（产品类型，如 DISK/CFS/INSTANCE）
         /// </summary>
-        [JsonProperty("ProtectGroupType")]
+        [Newtonsoft.Json.JsonProperty("ProtectGroupType")]
         public string ProtectGroupType{ get; set; }
 
         /// <summary>
         /// 所属容灾策略ID
         /// </summary>
-        [JsonProperty("SitePairId")]
+        [Newtonsoft.Json.JsonProperty("SitePairId")]
         public string SitePairId{ get; set; }
 
         /// <summary>
         /// 所属容灾策略名称
         /// </summary>
-        [JsonProperty("SitePairName")]
+        [Newtonsoft.Json.JsonProperty("SitePairName")]
         public string SitePairName{ get; set; }
 
         /// <summary>
         /// RPO时间（单位秒）
         /// </summary>
-        [JsonProperty("RecoveryPointObjective")]
+        [Newtonsoft.Json.JsonProperty("RecoveryPointObjective")]
         public long? RecoveryPointObjective{ get; set; }
 
         /// <summary>
         /// 生产地域（当 DataDirection=REVERSE 时会与 TargetRegion 自动轮转，保持用户视角一致）
         /// </summary>
-        [JsonProperty("SourceRegion")]
+        [Newtonsoft.Json.JsonProperty("SourceRegion")]
         public string SourceRegion{ get; set; }
 
         /// <summary>
         /// 生产可用区（REVERSE 时与 TargetZone 自动轮转）
         /// </summary>
-        [JsonProperty("SourceZone")]
+        [Newtonsoft.Json.JsonProperty("SourceZone")]
         public string SourceZone{ get; set; }
 
         /// <summary>
         /// 生产端VPC（REVERSE 时与 TargetVpc 自动轮转）
         /// </summary>
-        [JsonProperty("SourceVpc")]
+        [Newtonsoft.Json.JsonProperty("SourceVpc")]
         public string SourceVpc{ get; set; }
 
         /// <summary>
         /// 容灾地域（REVERSE 时与 SourceRegion 自动轮转）
         /// </summary>
-        [JsonProperty("TargetRegion")]
+        [Newtonsoft.Json.JsonProperty("TargetRegion")]
         public string TargetRegion{ get; set; }
 
         /// <summary>
         /// 容灾可用区
         /// </summary>
-        [JsonProperty("TargetZone")]
+        [Newtonsoft.Json.JsonProperty("TargetZone")]
         public string TargetZone{ get; set; }
 
         /// <summary>
         /// 容灾端VPC
         /// </summary>
-        [JsonProperty("TargetVpc")]
+        [Newtonsoft.Json.JsonProperty("TargetVpc")]
         public string TargetVpc{ get; set; }
 
         /// <summary>
         /// 复制技术（SYN 同步 / ASY 异步）
         /// </summary>
-        [JsonProperty("CopyType")]
+        [Newtonsoft.Json.JsonProperty("CopyType")]
         public string CopyType{ get; set; }
 
         /// <summary>
         /// 容灾类型（CROSS_ZONE 跨可用区 / CROSS_REGION 跨地域 / CROSS_CLOUD 跨云）
         /// </summary>
-        [JsonProperty("DisasterRecoveryType")]
+        [Newtonsoft.Json.JsonProperty("DisasterRecoveryType")]
         public string DisasterRecoveryType{ get; set; }
 
         /// <summary>
         /// 数据复制方向（POSITIVE 正向 / REVERSE 反向）
         /// </summary>
-        [JsonProperty("DataDirection")]
+        [Newtonsoft.Json.JsonProperty("DataDirection")]
         public string DataDirection{ get; set; }
 
         /// <summary>
         /// 跨云场景对端云名称（仅 DisasterRecoveryType=CROSS_CLOUD 时返回）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PeerCloudName")]
+        [Newtonsoft.Json.JsonProperty("PeerCloudName")]
         public string PeerCloudName{ get; set; }
 
         /// <summary>
         /// 创建来源（LOCAL 本端创建 / PEER 对端创建）
         /// </summary>
-        [JsonProperty("CreateFrom")]
+        [Newtonsoft.Json.JsonProperty("CreateFrom")]
         public string CreateFrom{ get; set; }
 
         /// <summary>
         /// 生命周期状态
         /// </summary>
-        [JsonProperty("LifeState")]
+        [Newtonsoft.Json.JsonProperty("LifeState")]
         public string LifeState{ get; set; }
 
         /// <summary>
         /// 创建保护组的账户主账号 Uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccountUin")]
+        [Newtonsoft.Json.JsonProperty("AccountUin")]
         public string AccountUin{ get; set; }
 
         /// <summary>
         /// 创建保护组的子账号 Uin
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SubAccountUin")]
+        [Newtonsoft.Json.JsonProperty("SubAccountUin")]
         public string SubAccountUin{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 绑定的已保护资源数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BindProtectedResourceCount")]
+        [Newtonsoft.Json.JsonProperty("BindProtectedResourceCount")]
         public long? BindProtectedResourceCount{ get; set; }
 
         /// <summary>
         /// RPO 异常（超过 15 分钟未同步）的复制对数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorRecoveryPointObjectiveCount")]
+        [Newtonsoft.Json.JsonProperty("ErrorRecoveryPointObjectiveCount")]
         public long? ErrorRecoveryPointObjectiveCount{ get; set; }
 
         /// <summary>
         /// 已保护资源状态统计，key 为复制对状态，value 为该状态下的资源数量
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ProtectedResourceStatusSet")]
+        [Newtonsoft.Json.JsonProperty("ProtectedResourceStatusSet")]
         public ProtectedResourceStatus[] ProtectedResourceStatusSet{ get; set; }
 
 

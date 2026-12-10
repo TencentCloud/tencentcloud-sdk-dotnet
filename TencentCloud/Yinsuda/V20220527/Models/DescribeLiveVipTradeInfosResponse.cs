@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeLiveVipTradeInfosResponse : AbstractModel
+    public class DescribeLiveVipTradeInfosResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 直播会员充值流水信息列表
         /// </summary>
-        [JsonProperty("LiveVipTradeInfoSet")]
+        [Newtonsoft.Json.JsonProperty("LiveVipTradeInfoSet")]
         public LiveVipTradeInfo[] LiveVipTradeInfoSet{ get; set; }
 
         /// <summary>
         /// 直播会员充值流水总数。
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

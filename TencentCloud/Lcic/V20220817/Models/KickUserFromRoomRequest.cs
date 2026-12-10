@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lcic.V20220817.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KickUserFromRoomRequest : AbstractModel
+    public class KickUserFromRoomRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 课堂Id。
         /// </summary>
-        [JsonProperty("RoomId")]
+        [Newtonsoft.Json.JsonProperty("RoomId")]
         public ulong? RoomId{ get; set; }
 
         /// <summary>
         /// 低代码平台的SdkAppId。
         /// </summary>
-        [JsonProperty("SdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public ulong? SdkAppId{ get; set; }
 
         /// <summary>
         /// 需要踢出成员Id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
@@ -47,13 +45,13 @@ namespace TencentCloud.Lcic.V20220817.Models
         /// 1：临时踢出，可以使用Duration参数指定污点时间，污点时间间隔内用户无法进入房间。
         /// 2：永久踢出
         /// </summary>
-        [JsonProperty("KickType")]
+        [Newtonsoft.Json.JsonProperty("KickType")]
         public ulong? KickType{ get; set; }
 
         /// <summary>
         /// 污点时间(单位秒)，KickType = 1时生效，默认为0
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public ulong? Duration{ get; set; }
 
 

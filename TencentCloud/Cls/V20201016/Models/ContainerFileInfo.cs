@@ -17,74 +17,72 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ContainerFileInfo : AbstractModel
+    public class ContainerFileInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// namespace可以多个，用分隔号分割,例如A,B
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 容器名称
         /// </summary>
-        [JsonProperty("Container")]
+        [Newtonsoft.Json.JsonProperty("Container")]
         public string Container{ get; set; }
 
         /// <summary>
         /// 日志文件夹
         /// </summary>
-        [JsonProperty("LogPath")]
+        [Newtonsoft.Json.JsonProperty("LogPath")]
         public string LogPath{ get; set; }
 
         /// <summary>
         /// 日志名称
         /// </summary>
-        [JsonProperty("FilePattern")]
+        [Newtonsoft.Json.JsonProperty("FilePattern")]
         public string FilePattern{ get; set; }
 
         /// <summary>
         /// 日志文件信息
         /// </summary>
-        [JsonProperty("FilePaths")]
+        [Newtonsoft.Json.JsonProperty("FilePaths")]
         public FilePathInfo[] FilePaths{ get; set; }
 
         /// <summary>
         /// pod标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IncludeLabels")]
+        [Newtonsoft.Json.JsonProperty("IncludeLabels")]
         public string[] IncludeLabels{ get; set; }
 
         /// <summary>
         /// 工作负载信息
         /// </summary>
-        [JsonProperty("WorkLoad")]
+        [Newtonsoft.Json.JsonProperty("WorkLoad")]
         public ContainerWorkLoadInfo WorkLoad{ get; set; }
 
         /// <summary>
         /// 需要排除的namespace可以多个，用分隔号分割,例如A,B
         /// </summary>
-        [JsonProperty("ExcludeNamespace")]
+        [Newtonsoft.Json.JsonProperty("ExcludeNamespace")]
         public string ExcludeNamespace{ get; set; }
 
         /// <summary>
         /// 需要排除的pod标签信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExcludeLabels")]
+        [Newtonsoft.Json.JsonProperty("ExcludeLabels")]
         public string[] ExcludeLabels{ get; set; }
 
         /// <summary>
         /// metadata信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CustomLabels")]
+        [Newtonsoft.Json.JsonProperty("CustomLabels")]
         public string[] CustomLabels{ get; set; }
 
 

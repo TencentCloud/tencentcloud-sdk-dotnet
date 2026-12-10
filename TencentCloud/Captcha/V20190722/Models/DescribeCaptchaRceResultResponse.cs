@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Captcha.V20190722.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCaptchaRceResultResponse : AbstractModel
+    public class DescribeCaptchaRceResultResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -34,13 +32,13 @@ namespace TencentCloud.Captcha.V20190722.Models
         /// 21 diff 票据校验异常，可能的原因是（1）若Ticket包含trerror前缀，一般是由于用户网络较差，导致前端自动容灾，而生成了容灾票据，业务侧可根据需要进行跳过或二次处理。（2）若Ticket不包含trerror前缀，则是由于验证码风控系统发现请求有安全风险，业务侧可根据需要进行拦截。
         /// 100 appid-secretkey-ticket mismatch 参数校验错误，（1）请检查CaptchaAppId与AppSecretKey是否正确，CaptchaAppId、AppSecretKey需要在验证码控制台【验证管理】>【基础配置】中获取（2）请检查传入的Ticket是否由传入的CaptchaAppId生成
         /// </summary>
-        [JsonProperty("CaptchaCode")]
+        [Newtonsoft.Json.JsonProperty("CaptchaCode")]
         public long? CaptchaCode{ get; set; }
 
         /// <summary>
         /// 状态描述及验证错误信息
         /// </summary>
-        [JsonProperty("CaptchaMsg")]
+        [Newtonsoft.Json.JsonProperty("CaptchaMsg")]
         public string CaptchaMsg{ get; set; }
 
         /// <summary>
@@ -48,44 +46,44 @@ namespace TencentCloud.Captcha.V20190722.Models
         /// EvilLevel=0 请求无恶意
         /// EvilLevel=100 请求有恶意
         /// </summary>
-        [JsonProperty("EvilLevel")]
+        [Newtonsoft.Json.JsonProperty("EvilLevel")]
         public long? EvilLevel{ get; set; }
 
         /// <summary>
         /// 前端获取验证码时间，时间戳格式
         /// </summary>
-        [JsonProperty("GetCaptchaTime")]
+        [Newtonsoft.Json.JsonProperty("GetCaptchaTime")]
         public long? GetCaptchaTime{ get; set; }
 
         /// <summary>
         /// 拦截类型
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EvilBitmap")]
+        [Newtonsoft.Json.JsonProperty("EvilBitmap")]
         public long? EvilBitmap{ get; set; }
 
         /// <summary>
         /// 提交验证码时间
         /// </summary>
-        [JsonProperty("SubmitCaptchaTime")]
+        [Newtonsoft.Json.JsonProperty("SubmitCaptchaTime")]
         public long? SubmitCaptchaTime{ get; set; }
 
         /// <summary>
         /// rce检测结果
         /// </summary>
-        [JsonProperty("RceResult")]
+        [Newtonsoft.Json.JsonProperty("RceResult")]
         public RceResult RceResult{ get; set; }
 
         /// <summary>
         /// 设备风险大类
         /// </summary>
-        [JsonProperty("DeviceRiskCategory")]
+        [Newtonsoft.Json.JsonProperty("DeviceRiskCategory")]
         public string DeviceRiskCategory{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

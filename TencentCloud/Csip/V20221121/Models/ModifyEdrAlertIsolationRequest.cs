@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEdrAlertIsolationRequest : AbstractModel
+    public class ModifyEdrAlertIsolationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>告警定位列表（1-500）</p>
         /// </summary>
-        [JsonProperty("Targets")]
+        [Newtonsoft.Json.JsonProperty("Targets")]
         public EdrAlertTarget[] Targets{ get; set; }
 
         /// <summary>
         /// <p>操作类型：Isolate（隔离）/ RestoreIsolate（恢复隔离）/ KillProcess（进程查杀）枚举值：Isolate： 隔离RestoreIsolate： 恢复隔离KillProcess： 进程查杀</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// <p>是否终止关联进程，仅 Status=Isolate 有效，Status=KillProcess 时忽略</p>
         /// </summary>
-        [JsonProperty("KillProcess")]
+        [Newtonsoft.Json.JsonProperty("KillProcess")]
         public bool? KillProcess{ get; set; }
 
 

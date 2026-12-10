@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateModelVersionRequest : AbstractModel
+    public class UpdateModelVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>目录名称，必填</p>
         /// </summary>
-        [JsonProperty("CatalogName")]
+        [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
         /// <p>模式名称，必填</p>
         /// </summary>
-        [JsonProperty("SchemaName")]
+        [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
         /// <p>模型名称，必填</p>
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// <p>模型版本号，必填</p>
         /// </summary>
-        [JsonProperty("ModelVersion")]
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
         public long? ModelVersion{ get; set; }
 
         /// <summary>
         /// <p>调用时所在workspace唯一id，必填</p>
         /// </summary>
-        [JsonProperty("WorkspaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
         /// <summary>
         /// <p>要添加的别名，可选</p>
         /// </summary>
-        [JsonProperty("AddedAliases")]
+        [Newtonsoft.Json.JsonProperty("AddedAliases")]
         public string[] AddedAliases{ get; set; }
 
         /// <summary>
         /// <p>要移除的别名，可选</p>
         /// </summary>
-        [JsonProperty("RemovedAliases")]
+        [Newtonsoft.Json.JsonProperty("RemovedAliases")]
         public string[] RemovedAliases{ get; set; }
 
         /// <summary>
         /// <p>新注释，可选，为空表示不修改注释</p>
         /// </summary>
-        [JsonProperty("NewComment")]
+        [Newtonsoft.Json.JsonProperty("NewComment")]
         public string NewComment{ get; set; }
 
 

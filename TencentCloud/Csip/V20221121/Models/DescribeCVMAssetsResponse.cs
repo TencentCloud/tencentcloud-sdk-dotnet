@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCVMAssetsResponse : AbstractModel
+    public class DescribeCVMAssetsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 机器列表
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public CVMAssetVO[] Data{ get; set; }
 
         /// <summary>
         /// 地域列表
         /// </summary>
-        [JsonProperty("RegionList")]
+        [Newtonsoft.Json.JsonProperty("RegionList")]
         public FilterDataObject[] RegionList{ get; set; }
 
         /// <summary>
         /// 防护状态
         /// </summary>
-        [JsonProperty("DefenseStatusList")]
+        [Newtonsoft.Json.JsonProperty("DefenseStatusList")]
         public FilterDataObject[] DefenseStatusList{ get; set; }
 
         /// <summary>
         /// vpc枚举
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public FilterDataObject[] VpcList{ get; set; }
 
         /// <summary>
         /// 资产类型枚举
         /// </summary>
-        [JsonProperty("AssetTypeList")]
+        [Newtonsoft.Json.JsonProperty("AssetTypeList")]
         public FilterDataObject[] AssetTypeList{ get; set; }
 
         /// <summary>
         /// 操作系统枚举
         /// </summary>
-        [JsonProperty("SystemTypeList")]
+        [Newtonsoft.Json.JsonProperty("SystemTypeList")]
         public FilterDataObject[] SystemTypeList{ get; set; }
 
         /// <summary>
         /// ip列表
         /// </summary>
-        [JsonProperty("IpTypeList")]
+        [Newtonsoft.Json.JsonProperty("IpTypeList")]
         public FilterDataObject[] IpTypeList{ get; set; }
 
         /// <summary>
         /// appid列表
         /// </summary>
-        [JsonProperty("AppIdList")]
+        [Newtonsoft.Json.JsonProperty("AppIdList")]
         public FilterDataObject[] AppIdList{ get; set; }
 
         /// <summary>
         /// 可用区列表
         /// </summary>
-        [JsonProperty("ZoneList")]
+        [Newtonsoft.Json.JsonProperty("ZoneList")]
         public FilterDataObject[] ZoneList{ get; set; }
 
         /// <summary>
         /// os列表
         /// </summary>
-        [JsonProperty("OsList")]
+        [Newtonsoft.Json.JsonProperty("OsList")]
         public FilterDataObject[] OsList{ get; set; }
 
         /// <summary>
         /// 资产类型和实例类型的对应关系
         /// </summary>
-        [JsonProperty("AssetMapInstanceTypeList")]
+        [Newtonsoft.Json.JsonProperty("AssetMapInstanceTypeList")]
         public AssetInstanceTypeMap[] AssetMapInstanceTypeList{ get; set; }
 
         /// <summary>
         /// 公网内网枚举
         /// </summary>
-        [JsonProperty("PublicPrivateAttr")]
+        [Newtonsoft.Json.JsonProperty("PublicPrivateAttr")]
         public FilterDataObject[] PublicPrivateAttr{ get; set; }
 
         /// <summary>
         /// 主机防护状态
         /// </summary>
-        [JsonProperty("ProtectStatusList")]
+        [Newtonsoft.Json.JsonProperty("ProtectStatusList")]
         public FilterDataObject[] ProtectStatusList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

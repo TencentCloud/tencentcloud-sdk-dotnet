@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SecurityContext : AbstractModel
+    public class SecurityContext : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>是否开启特权</p><p>默认值：true</p>
         /// </summary>
-        [JsonProperty("Privileged")]
+        [Newtonsoft.Json.JsonProperty("Privileged")]
         public bool? Privileged{ get; set; }
 
         /// <summary>
         /// <p>Capabilities 指的是可以添加到正在运行的容器中或从中移除的 POSIX capabilities。</p>
         /// </summary>
-        [JsonProperty("Capabilities")]
+        [Newtonsoft.Json.JsonProperty("Capabilities")]
         public Capabilities Capabilities{ get; set; }
 
 

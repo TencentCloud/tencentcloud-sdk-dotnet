@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RemoveWorkspaceUsersRsp : AbstractModel
+    public class RemoveWorkspaceUsersRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>请求已完成处理；即使部分失败也为 true，逐个结果以 SuccessUins/FailItems 为准</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }
 
         /// <summary>
         /// <p>移除成功的用户 UIN 列表</p>
         /// </summary>
-        [JsonProperty("SuccessUins")]
+        [Newtonsoft.Json.JsonProperty("SuccessUins")]
         public string[] SuccessUins{ get; set; }
 
         /// <summary>
         /// <p>失败项列表（Item 为用户 UIN，FailReason 为失败原因）</p>
         /// </summary>
-        [JsonProperty("FailItems")]
+        [Newtonsoft.Json.JsonProperty("FailItems")]
         public CommonFailItem[] FailItems{ get; set; }
 
 

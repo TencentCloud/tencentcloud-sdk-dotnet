@@ -17,72 +17,70 @@
 
 namespace TencentCloud.Goosefs.V20220519.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateFileSystemRequest : AbstractModel
+    public class CreateFileSystemRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 文件系统名
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 文件系统备注描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// vpc网络ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 子网ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 子网所在的可用区
         /// </summary>
-        [JsonProperty("Zone")]
+        [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
         /// 文件系统类型, 可填goosefs和goosefsx
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         [System.Obsolete]
         public string Type{ get; set; }
 
         /// <summary>
         /// 文件系统关联的tag
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag[] Tag{ get; set; }
 
         /// <summary>
         /// GooseFSx构建时要传递的参数
         /// </summary>
-        [JsonProperty("GooseFSxBuildElements")]
+        [Newtonsoft.Json.JsonProperty("GooseFSxBuildElements")]
         public GooseFSxBuildElement GooseFSxBuildElements{ get; set; }
 
         /// <summary>
         /// 客户端集群所属的安全组
         /// </summary>
-        [JsonProperty("SecurityGroupId")]
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
         public string SecurityGroupId{ get; set; }
 
         /// <summary>
         /// 集群ssh通信端口，默认是22
         /// </summary>
-        [JsonProperty("ClusterPort")]
+        [Newtonsoft.Json.JsonProperty("ClusterPort")]
         public ulong? ClusterPort{ get; set; }
 
 

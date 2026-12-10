@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Facefusion.V20220927.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageCodecParam : AbstractModel
+    public class ImageCodecParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 元数据是描述媒体文件的附加信息。通过添加自定义的元数据，可以将一些附加信息嵌入到文件中。这些信息可以用于版权、描述、标识等目的，并在后续的媒体处理或管理过程中使用。
         /// 个数不能大于1。
         /// </summary>
-        [JsonProperty("MetaData")]
+        [Newtonsoft.Json.JsonProperty("MetaData")]
         public MetaData[] MetaData{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntranetConfigIn : AbstractModel
+    public class IntranetConfigIn : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Scf.V20180416.Models
         /// ENABLE 为开启
         /// DISABLE 为不开启
         /// </summary>
-        [JsonProperty("IpFixed")]
+        [Newtonsoft.Json.JsonProperty("IpFixed")]
         public string IpFixed{ get; set; }
 
 

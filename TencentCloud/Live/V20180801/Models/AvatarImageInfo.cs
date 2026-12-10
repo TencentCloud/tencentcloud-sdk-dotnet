@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AvatarImageInfo : AbstractModel
+    public class AvatarImageInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 数字人原始缩放系数。数字人展示大小=原始大小*缩放系数。
         /// </summary>
-        [JsonProperty("OriginZoom")]
+        [Newtonsoft.Json.JsonProperty("OriginZoom")]
         public float? OriginZoom{ get; set; }
 
         /// <summary>
         /// 数字人KEY。
         /// </summary>
-        [JsonProperty("AvatarKey")]
+        [Newtonsoft.Json.JsonProperty("AvatarKey")]
         public string AvatarKey{ get; set; }
 
         /// <summary>
         /// 分辨率。
         /// </summary>
-        [JsonProperty("Resolution")]
+        [Newtonsoft.Json.JsonProperty("Resolution")]
         public string Resolution{ get; set; }
 
 

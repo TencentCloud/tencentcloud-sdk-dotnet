@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SsoDepartment : AbstractModel
+    public class SsoDepartment : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部门ID
         /// </summary>
-        [JsonProperty("DepartmentId")]
+        [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
         /// 部门名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 父级部门ID
         /// </summary>
-        [JsonProperty("ParentDepartmentId")]
+        [Newtonsoft.Json.JsonProperty("ParentDepartmentId")]
         public string ParentDepartmentId{ get; set; }
 
 

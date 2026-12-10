@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateRoleSessionDurationRequest : AbstractModel
+    public class UpdateRoleSessionDurationRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 时长(秒)
         /// </summary>
-        [JsonProperty("SessionDuration")]
+        [Newtonsoft.Json.JsonProperty("SessionDuration")]
         public ulong? SessionDuration{ get; set; }
 
         /// <summary>
         /// 角色名(与角色ID必填一个)
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 角色ID(与角色名必填一个)
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public ulong? RoleId{ get; set; }
 
 

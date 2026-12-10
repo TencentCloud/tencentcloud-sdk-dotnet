@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OAuthConfig : AbstractModel
+    public class OAuthConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// OAuth服务方授权页url地址
         /// </summary>
-        [JsonProperty("AuthorizationUrl")]
+        [Newtonsoft.Json.JsonProperty("AuthorizationUrl")]
         public string AuthorizationUrl{ get; set; }
 
         /// <summary>
         /// 客户端ID
         /// </summary>
-        [JsonProperty("ClientId")]
+        [Newtonsoft.Json.JsonProperty("ClientId")]
         public string ClientId{ get; set; }
 
         /// <summary>
         /// 客户端密钥
         /// </summary>
-        [JsonProperty("ClientSecret")]
+        [Newtonsoft.Json.JsonProperty("ClientSecret")]
         public string ClientSecret{ get; set; }
 
         /// <summary>
         /// 请求授权的数据范围
         /// </summary>
-        [JsonProperty("ScopeList")]
+        [Newtonsoft.Json.JsonProperty("ScopeList")]
         public string[] ScopeList{ get; set; }
 
         /// <summary>
         /// 获取access token的url地址
         /// </summary>
-        [JsonProperty("TokenUrl")]
+        [Newtonsoft.Json.JsonProperty("TokenUrl")]
         public string TokenUrl{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunTimeTendencyInfo : AbstractModel
+    public class RunTimeTendencyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 当天时间
         /// </summary>
-        [JsonProperty("CurTime")]
+        [Newtonsoft.Json.JsonProperty("CurTime")]
         public string CurTime{ get; set; }
 
         /// <summary>
         /// 当前数量
         /// </summary>
-        [JsonProperty("Cnt")]
+        [Newtonsoft.Json.JsonProperty("Cnt")]
         public ulong? Cnt{ get; set; }
 
 

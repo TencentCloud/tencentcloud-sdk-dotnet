@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InquirePriceRenewResponse : AbstractModel
+    public class InquirePriceRenewResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群ID
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// 实例ID列表
         /// </summary>
-        [JsonProperty("InstanceIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
         /// 对应的询价结果数组
         /// </summary>
-        [JsonProperty("Prices")]
+        [Newtonsoft.Json.JsonProperty("Prices")]
         public TradePrice[] Prices{ get; set; }
 
         /// <summary>
         /// 续费计算节点的总价格
         /// </summary>
-        [JsonProperty("InstanceRealTotalPrice")]
+        [Newtonsoft.Json.JsonProperty("InstanceRealTotalPrice")]
         public long? InstanceRealTotalPrice{ get; set; }
 
         /// <summary>
         /// 续费存储节点的总价格
         /// </summary>
-        [JsonProperty("StorageRealTotalPrice")]
+        [Newtonsoft.Json.JsonProperty("StorageRealTotalPrice")]
         public long? StorageRealTotalPrice{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCCCBuyInfoListRequest : AbstractModel
+    public class DescribeCCCBuyInfoListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID列表，不传时查询所有应用
         /// </summary>
-        [JsonProperty("SdkAppIds")]
+        [Newtonsoft.Json.JsonProperty("SdkAppIds")]
         public long?[] SdkAppIds{ get; set; }
 
 

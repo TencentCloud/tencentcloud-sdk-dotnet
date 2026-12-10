@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InstallPluginsRequest : AbstractModel
+    public class InstallPluginsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 插件信息(可通过 DescribePluginOverviews 接口获取)
         /// </summary>
-        [JsonProperty("Plugins")]
+        [Newtonsoft.Json.JsonProperty("Plugins")]
         public GrafanaPlugin[] Plugins{ get; set; }
 
         /// <summary>
         /// Grafana 实例 ID，例如：grafana-abcdefgh
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
 

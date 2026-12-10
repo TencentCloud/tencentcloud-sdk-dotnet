@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Monitor.V20230616.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QCloudYeheNoticeTmpl : AbstractModel
+    public class QCloudYeheNoticeTmpl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 邮件通知渠道
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public QCloudYeheNoticeTmplItem Email{ get; set; }
 
         /// <summary>
         /// 企业微信通知渠道
         /// </summary>
-        [JsonProperty("QYWX")]
+        [Newtonsoft.Json.JsonProperty("QYWX")]
         public QCloudYeheNoticeTmplItem QYWX{ get; set; }
 
         /// <summary>
         /// 短信通知渠道
         /// </summary>
-        [JsonProperty("SMS")]
+        [Newtonsoft.Json.JsonProperty("SMS")]
         public QCloudYeheNoticeTmplItem SMS{ get; set; }
 
         /// <summary>
         /// 语音通知渠道
         /// </summary>
-        [JsonProperty("Voice")]
+        [Newtonsoft.Json.JsonProperty("Voice")]
         public QCloudYeheNoticeTmplItem Voice{ get; set; }
 
         /// <summary>
         /// 微信通知渠道
         /// </summary>
-        [JsonProperty("WeChat")]
+        [Newtonsoft.Json.JsonProperty("WeChat")]
         public QCloudYeheWeChatNoticeTmplItem WeChat{ get; set; }
 
         /// <summary>
         /// 站内信通知渠道
         /// </summary>
-        [JsonProperty("Site")]
+        [Newtonsoft.Json.JsonProperty("Site")]
         public QCloudYeheNoticeTmplItem Site{ get; set; }
 
         /// <summary>
         /// 安灯通知渠道
         /// </summary>
-        [JsonProperty("Andon")]
+        [Newtonsoft.Json.JsonProperty("Andon")]
         public QCloudYeheNoticeTmplItem Andon{ get; set; }
 
 

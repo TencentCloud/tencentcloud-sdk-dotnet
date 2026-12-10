@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ToolBilling : AbstractModel
+    public class ToolBilling : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>基础计费信息</p>
         /// </summary>
-        [JsonProperty("BasicBilling")]
+        [Newtonsoft.Json.JsonProperty("BasicBilling")]
         public BasicBilling BasicBilling{ get; set; }
 
         /// <summary>
         /// <table><tbody><tr><td>枚举项</td><td>枚举值</td><td>描述</td></tr><tr><td>BILLING_TYPE_FREE</td><td>0</td><td>免费</td></tr><tr><td>BILLING_TYPE_LIMITED_FREE</td><td>1</td><td>限时免费</td></tr><tr><td>BILLING_TYPE_OFFICIAL_PAID</td><td>2</td><td>官方收费</td></tr><tr><td>BILLING_TYPE_OFFICIAL_PAID_OLD_FREE</td><td>3</td><td>官方收费（新/升级用户收费，存量老用户限时免费）</td></tr></tbody></table>
         /// </summary>
-        [JsonProperty("BillingType")]
+        [Newtonsoft.Json.JsonProperty("BillingType")]
         public long? BillingType{ get; set; }
 
         /// <summary>
         /// <p>复合类型计费信息</p>
         /// </summary>
-        [JsonProperty("ComplexBilling")]
+        [Newtonsoft.Json.JsonProperty("ComplexBilling")]
         public ComplexBilling ComplexBilling{ get; set; }
 
         /// <summary>
         /// <p>双向计费信息</p>
         /// </summary>
-        [JsonProperty("DuplexBilling")]
+        [Newtonsoft.Json.JsonProperty("DuplexBilling")]
         public DuplexBilling DuplexBilling{ get; set; }
 
 

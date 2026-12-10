@@ -17,23 +17,21 @@
 
 namespace TencentCloud.As.V20180419.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Activity : AbstractModel
+    public class Activity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 伸缩组ID。
         /// </summary>
-        [JsonProperty("AutoScalingGroupId")]
+        [Newtonsoft.Json.JsonProperty("AutoScalingGroupId")]
         public string AutoScalingGroupId{ get; set; }
 
         /// <summary>
         /// 伸缩活动ID。
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>STOP_INSTANCES：关闭实例</li>
         /// <li>INVOKE_COMMAND：执行命令</li>
         /// </summary>
-        [JsonProperty("ActivityType")]
+        [Newtonsoft.Json.JsonProperty("ActivityType")]
         public string ActivityType{ get; set; }
 
         /// <summary>
@@ -61,80 +59,80 @@ namespace TencentCloud.As.V20180419.Models
         /// <li>FAILED：活动失败</li>
         /// <li>CANCELLED：活动取消</li>
         /// </summary>
-        [JsonProperty("StatusCode")]
+        [Newtonsoft.Json.JsonProperty("StatusCode")]
         public string StatusCode{ get; set; }
 
         /// <summary>
         /// 伸缩活动状态描述。
         /// </summary>
-        [JsonProperty("StatusMessage")]
+        [Newtonsoft.Json.JsonProperty("StatusMessage")]
         public string StatusMessage{ get; set; }
 
         /// <summary>
         /// 伸缩活动起因。
         /// </summary>
-        [JsonProperty("Cause")]
+        [Newtonsoft.Json.JsonProperty("Cause")]
         public string Cause{ get; set; }
 
         /// <summary>
         /// 伸缩活动描述。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 伸缩活动开始时间，为 `UTC` 标准时间。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 伸缩活动结束时间，为 `UTC` 标准时间。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 伸缩活动创建时间，为 `UTC` 标准时间。
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 该参数已废弃，请勿使用。
         /// </summary>
-        [JsonProperty("ActivityRelatedInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("ActivityRelatedInstanceSet")]
         [System.Obsolete]
         public ActivtyRelatedInstance[] ActivityRelatedInstanceSet{ get; set; }
 
         /// <summary>
         /// 伸缩活动状态简要描述。
         /// </summary>
-        [JsonProperty("StatusMessageSimplified")]
+        [Newtonsoft.Json.JsonProperty("StatusMessageSimplified")]
         public string StatusMessageSimplified{ get; set; }
 
         /// <summary>
         /// 伸缩活动中生命周期挂钩的执行结果。
         /// </summary>
-        [JsonProperty("LifecycleActionResultSet")]
+        [Newtonsoft.Json.JsonProperty("LifecycleActionResultSet")]
         public LifecycleActionResultInfo[] LifecycleActionResultSet{ get; set; }
 
         /// <summary>
         /// 伸缩活动状态详细描述。
         /// </summary>
-        [JsonProperty("DetailedStatusMessageSet")]
+        [Newtonsoft.Json.JsonProperty("DetailedStatusMessageSet")]
         public DetailedStatusMessage[] DetailedStatusMessageSet{ get; set; }
 
         /// <summary>
         /// 执行命令结果。
         /// </summary>
-        [JsonProperty("InvocationResultSet")]
+        [Newtonsoft.Json.JsonProperty("InvocationResultSet")]
         public InvocationResult[] InvocationResultSet{ get; set; }
 
         /// <summary>
         /// 伸缩活动相关实例信息集合。
         /// </summary>
-        [JsonProperty("RelatedInstanceSet")]
+        [Newtonsoft.Json.JsonProperty("RelatedInstanceSet")]
         public RelatedInstance[] RelatedInstanceSet{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MFALoginConfig : AbstractModel
+    public class MFALoginConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,7 +29,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 不传则不修改当前配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("On")]
+        [Newtonsoft.Json.JsonProperty("On")]
         public string On{ get; set; }
 
         /// <summary>
@@ -41,7 +39,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 不传则不修改当前配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Sms")]
+        [Newtonsoft.Json.JsonProperty("Sms")]
         public string Sms{ get; set; }
 
         /// <summary>
@@ -51,7 +49,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 不传则不修改当前配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Email")]
+        [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
@@ -61,7 +59,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// 不传则不修改当前配置。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RequiredBindPhone")]
+        [Newtonsoft.Json.JsonProperty("RequiredBindPhone")]
         public string RequiredBindPhone{ get; set; }
 
 

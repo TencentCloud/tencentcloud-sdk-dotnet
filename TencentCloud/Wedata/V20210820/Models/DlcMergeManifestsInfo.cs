@@ -17,32 +17,30 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DlcMergeManifestsInfo : AbstractModel
+    public class DlcMergeManifestsInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否启用合并元数据Manifests文件治理项：enable、none
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MergeManifestsEnable")]
+        [Newtonsoft.Json.JsonProperty("MergeManifestsEnable")]
         public string MergeManifestsEnable{ get; set; }
 
         /// <summary>
         /// 用于运行合并元数据Manifests文件治理项的引擎名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Engine")]
+        [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
         /// 合并元数据Manifests文件治理运行周期，单位为分钟
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IntervalMin")]
+        [Newtonsoft.Json.JsonProperty("IntervalMin")]
         public ulong? IntervalMin{ get; set; }
 
 

@@ -17,50 +17,48 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CcnSwitchInfo : AbstractModel
+    public class CcnSwitchInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ccn的id
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CcnId")]
+        [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
 
         /// <summary>
         /// 开关接入模式，1:自动接入,2:手动接入
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SwitchMode")]
+        [Newtonsoft.Json.JsonProperty("SwitchMode")]
         public ulong? SwitchMode{ get; set; }
 
         /// <summary>
         /// 引流路由方法 0:多路由表, 1:策略路由
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RoutingMode")]
+        [Newtonsoft.Json.JsonProperty("RoutingMode")]
         public long? RoutingMode{ get; set; }
 
         /// <summary>
         /// 地域级别CIDR配置
         /// </summary>
-        [JsonProperty("RegionCidrConfigs")]
+        [Newtonsoft.Json.JsonProperty("RegionCidrConfigs")]
         public RegionCidrConfig[] RegionCidrConfigs{ get; set; }
 
         /// <summary>
         /// 互联集合对列表
         /// </summary>
-        [JsonProperty("InterconnectPairs")]
+        [Newtonsoft.Json.JsonProperty("InterconnectPairs")]
         public InterconnectPair[] InterconnectPairs{ get; set; }
 
         /// <summary>
         /// 引流通用CIDR(废弃)
         /// </summary>
-        [JsonProperty("FwVpcCidr")]
+        [Newtonsoft.Json.JsonProperty("FwVpcCidr")]
         public string FwVpcCidr{ get; set; }
 
 

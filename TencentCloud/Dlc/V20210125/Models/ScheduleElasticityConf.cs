@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScheduleElasticityConf : AbstractModel
+    public class ScheduleElasticityConf : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 是否开启弹性伸缩：true/false
         /// </summary>
-        [JsonProperty("ScheduledElasticityEnabled")]
+        [Newtonsoft.Json.JsonProperty("ScheduledElasticityEnabled")]
         public bool? ScheduledElasticityEnabled{ get; set; }
 
         /// <summary>
         /// 调度类型：ONCE（一次性调度），DAILY（每日调度），WEEKLY（每周调度），MONTHLY（每月调度）
         /// </summary>
-        [JsonProperty("ScheduleType")]
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
         public string ScheduleType{ get; set; }
 
         /// <summary>
         /// 调度日期：WEEKLY传：1~7； MONTHLY传:1~31；其它类型不传
         /// </summary>
-        [JsonProperty("ScheduleDays")]
+        [Newtonsoft.Json.JsonProperty("ScheduleDays")]
         public long?[] ScheduleDays{ get; set; }
 
         /// <summary>
         /// 调度时区
         /// </summary>
-        [JsonProperty("TimeZone")]
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
         public string TimeZone{ get; set; }
 
         /// <summary>
         /// 弹性伸缩计划
         /// </summary>
-        [JsonProperty("ElasticPlans")]
+        [Newtonsoft.Json.JsonProperty("ElasticPlans")]
         public ElasticPlan[] ElasticPlans{ get; set; }
 
 

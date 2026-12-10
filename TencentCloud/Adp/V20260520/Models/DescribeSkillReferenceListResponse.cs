@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSkillReferenceListResponse : AbstractModel
+    public class DescribeSkillReferenceListResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>按 SkillRefType 分组的引用汇总：某类型 total_count = 0 时不入组（不返回空占位） 本期同时落 OPENCLAW / AGENT / CORP_ASSISTANT 三路</p>
         /// </summary>
-        [JsonProperty("ReferenceList")]
+        [Newtonsoft.Json.JsonProperty("ReferenceList")]
         public SkillReferenceGroup[] ReferenceList{ get; set; }
 
         /// <summary>
         /// <p>当前用户是否允许强制删除有引用的Skill</p>
         /// </summary>
-        [JsonProperty("AllowForceModify")]
+        [Newtonsoft.Json.JsonProperty("AllowForceModify")]
         public bool? AllowForceModify{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

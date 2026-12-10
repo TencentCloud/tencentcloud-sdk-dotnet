@@ -17,209 +17,207 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateInstancePublicAccessRequest : AbstractModel
+    public class UpdateInstancePublicAccessRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例名称（1-50 个英文、汉字、数字、连接线-或下划线_）
         /// </summary>
-        [JsonProperty("InstanceName")]
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
         /// 已废弃请使用NodeInfoList
         /// 节点个数（2-50个）
         /// </summary>
-        [JsonProperty("NodeNum")]
+        [Newtonsoft.Json.JsonProperty("NodeNum")]
         public ulong? NodeNum{ get; set; }
 
         /// <summary>
         /// ES配置项（JSON格式字符串）
         /// </summary>
-        [JsonProperty("EsConfig")]
+        [Newtonsoft.Json.JsonProperty("EsConfig")]
         public string EsConfig{ get; set; }
 
         /// <summary>
         /// 默认用户elastic的密码（8到16位，至少包括两项（[a-z,A-Z],[0-9]和[-!@#$%&^*+=_:;,.?]的特殊符号）
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 访问控制列表
         /// </summary>
-        [JsonProperty("EsAcl")]
+        [Newtonsoft.Json.JsonProperty("EsAcl")]
         public EsAcl EsAcl{ get; set; }
 
         /// <summary>
         /// 已废弃请使用NodeInfoList
         /// 磁盘大小（单位GB）
         /// </summary>
-        [JsonProperty("DiskSize")]
+        [Newtonsoft.Json.JsonProperty("DiskSize")]
         public ulong? DiskSize{ get; set; }
 
         /// <summary>
         /// 已废弃请使用NodeInfoList
         /// 节点规格<li>ES.S1.SMALL2：1核2G</li><li>ES.S1.MEDIUM4：2核4G</li><li>ES.S1.MEDIUM8：2核8G</li><li>ES.S1.LARGE16：4核16G</li><li>ES.S1.2XLARGE32：8核32G</li><li>ES.S1.4XLARGE32：16核32G</li><li>ES.S1.4XLARGE64：16核64G</li>
         /// </summary>
-        [JsonProperty("NodeType")]
+        [Newtonsoft.Json.JsonProperty("NodeType")]
         public string NodeType{ get; set; }
 
         /// <summary>
         /// 已废弃请使用NodeInfoList
         /// 专用主节点个数（只支持3个或5个）
         /// </summary>
-        [JsonProperty("MasterNodeNum")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeNum")]
         public ulong? MasterNodeNum{ get; set; }
 
         /// <summary>
         /// 已废弃请使用NodeInfoList
         /// 专用主节点规格<li>ES.S1.SMALL2：1核2G</li><li>ES.S1.MEDIUM4：2核4G</li><li>ES.S1.MEDIUM8：2核8G</li><li>ES.S1.LARGE16：4核16G</li><li>ES.S1.2XLARGE32：8核32G</li><li>ES.S1.4XLARGE32：16核32G</li><li>ES.S1.4XLARGE64：16核64G</li>
         /// </summary>
-        [JsonProperty("MasterNodeType")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeType")]
         public string MasterNodeType{ get; set; }
 
         /// <summary>
         /// 已废弃请使用NodeInfoList
         /// 专用主节点磁盘大小（单位GB系统默认配置为50GB,暂不支持自定义）
         /// </summary>
-        [JsonProperty("MasterNodeDiskSize")]
+        [Newtonsoft.Json.JsonProperty("MasterNodeDiskSize")]
         public ulong? MasterNodeDiskSize{ get; set; }
 
         /// <summary>
         /// 更新配置时是否强制重启<li>true强制重启</li><li>false不强制重启</li>当前仅更新EsConfig时需要设置，默认值为false
         /// </summary>
-        [JsonProperty("ForceRestart")]
+        [Newtonsoft.Json.JsonProperty("ForceRestart")]
         public bool? ForceRestart{ get; set; }
 
         /// <summary>
         /// COS自动备份信息
         /// </summary>
-        [JsonProperty("CosBackup")]
+        [Newtonsoft.Json.JsonProperty("CosBackup")]
         public CosBackup CosBackup{ get; set; }
 
         /// <summary>
         /// 节点信息列表，可以只传递要更新的节点及其对应的规格信息。支持的操作包括<li>修改一种节点的个数</li><li>修改一种节点的节点规格及磁盘大小</li><li>增加一种节点类型（需要同时指定该节点的类型，个数，规格，磁盘等信息）</li>上述操作一次只能进行一种，且磁盘类型不支持修改
         /// </summary>
-        [JsonProperty("NodeInfoList")]
+        [Newtonsoft.Json.JsonProperty("NodeInfoList")]
         public NodeInfo[] NodeInfoList{ get; set; }
 
         /// <summary>
         /// 公网访问状态
         /// </summary>
-        [JsonProperty("PublicAccess")]
+        [Newtonsoft.Json.JsonProperty("PublicAccess")]
         public string PublicAccess{ get; set; }
 
         /// <summary>
         /// 公网访问控制列表
         /// </summary>
-        [JsonProperty("EsPublicAcl")]
+        [Newtonsoft.Json.JsonProperty("EsPublicAcl")]
         public EsPublicAcl EsPublicAcl{ get; set; }
 
         /// <summary>
         /// Kibana公网访问状态
         /// </summary>
-        [JsonProperty("KibanaPublicAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaPublicAccess")]
         public string KibanaPublicAccess{ get; set; }
 
         /// <summary>
         /// Kibana内网访问状态
         /// </summary>
-        [JsonProperty("KibanaPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaPrivateAccess")]
         public string KibanaPrivateAccess{ get; set; }
 
         /// <summary>
         /// ES 6.8及以上版本基础版开启或关闭用户认证
         /// </summary>
-        [JsonProperty("BasicSecurityType")]
+        [Newtonsoft.Json.JsonProperty("BasicSecurityType")]
         public long? BasicSecurityType{ get; set; }
 
         /// <summary>
         /// Kibana内网端口
         /// </summary>
-        [JsonProperty("KibanaPrivatePort")]
+        [Newtonsoft.Json.JsonProperty("KibanaPrivatePort")]
         public ulong? KibanaPrivatePort{ get; set; }
 
         /// <summary>
         /// 0: 蓝绿变更方式扩容，集群不重启 （默认） 1: 磁盘解挂载扩容，集群滚动重启
         /// </summary>
-        [JsonProperty("ScaleType")]
+        [Newtonsoft.Json.JsonProperty("ScaleType")]
         public long? ScaleType{ get; set; }
 
         /// <summary>
         /// 多可用区部署
         /// </summary>
-        [JsonProperty("MultiZoneInfo")]
+        [Newtonsoft.Json.JsonProperty("MultiZoneInfo")]
         public ZoneDetail[] MultiZoneInfo{ get; set; }
 
         /// <summary>
         /// 场景化模板类型 -1：不启用 1：通用 2：日志 3：搜索
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public long? SceneType{ get; set; }
 
         /// <summary>
         /// Kibana配置项（JSON格式字符串）
         /// </summary>
-        [JsonProperty("KibanaConfig")]
+        [Newtonsoft.Json.JsonProperty("KibanaConfig")]
         public string KibanaConfig{ get; set; }
 
         /// <summary>
         /// 可视化节点配置
         /// </summary>
-        [JsonProperty("WebNodeTypeInfo")]
+        [Newtonsoft.Json.JsonProperty("WebNodeTypeInfo")]
         public WebNodeTypeInfo WebNodeTypeInfo{ get; set; }
 
         /// <summary>
         /// 切换到新网络架构
         /// </summary>
-        [JsonProperty("SwitchPrivateLink")]
+        [Newtonsoft.Json.JsonProperty("SwitchPrivateLink")]
         public string SwitchPrivateLink{ get; set; }
 
         /// <summary>
         /// 启用Cerebro
         /// </summary>
-        [JsonProperty("EnableCerebro")]
+        [Newtonsoft.Json.JsonProperty("EnableCerebro")]
         public bool? EnableCerebro{ get; set; }
 
         /// <summary>
         /// Cerebro公网访问状态
         /// </summary>
-        [JsonProperty("CerebroPublicAccess")]
+        [Newtonsoft.Json.JsonProperty("CerebroPublicAccess")]
         public string CerebroPublicAccess{ get; set; }
 
         /// <summary>
         /// Cerebro内网访问状态
         /// </summary>
-        [JsonProperty("CerebroPrivateAccess")]
+        [Newtonsoft.Json.JsonProperty("CerebroPrivateAccess")]
         public string CerebroPrivateAccess{ get; set; }
 
         /// <summary>
         /// 新增或修改的配置组信息
         /// </summary>
-        [JsonProperty("EsConfigSet")]
+        [Newtonsoft.Json.JsonProperty("EsConfigSet")]
         public EsConfigSetInfo EsConfigSet{ get; set; }
 
         /// <summary>
         /// 可维护时间段
         /// </summary>
-        [JsonProperty("OperationDuration")]
+        [Newtonsoft.Json.JsonProperty("OperationDuration")]
         public OperationDurationUpdated OperationDuration{ get; set; }
 
         /// <summary>
         /// 是否开启Altering 外网告警输出
         /// </summary>
-        [JsonProperty("KibanaAlteringPublicAccess")]
+        [Newtonsoft.Json.JsonProperty("KibanaAlteringPublicAccess")]
         public string[] KibanaAlteringPublicAccess{ get; set; }
 
 

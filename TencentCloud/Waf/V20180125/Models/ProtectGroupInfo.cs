@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Waf.V20180125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ProtectGroupInfo : AbstractModel
+    public class ProtectGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>防护对象组ID</p>
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public ulong? ID{ get; set; }
 
         /// <summary>
         /// <p>防护对象组名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>防护对象组备注</p>
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// <p>防护对象组中绑定的域名详情</p>
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public ProtectGroupDomainInfo[] Domains{ get; set; }
 
         /// <summary>
         /// <p>关联的批量规则数</p>
         /// </summary>
-        [JsonProperty("RuleNum")]
+        [Newtonsoft.Json.JsonProperty("RuleNum")]
         public ulong? RuleNum{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// <p>标签信息</p>
         /// </summary>
-        [JsonProperty("TagInfos")]
+        [Newtonsoft.Json.JsonProperty("TagInfos")]
         public TagInfo[] TagInfos{ get; set; }
 
         /// <summary>
         /// <p>是否绑定了模板</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BoundTemplate")]
+        [Newtonsoft.Json.JsonProperty("BoundTemplate")]
         public bool? BoundTemplate{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OpenPolicyInfo : AbstractModel
+    public class OpenPolicyInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 策略分类：cluster集群策略、node节点策略、namespace命名空间策略、configuration配置相关策略、compute计算资源策略、storage存储资源策略、network网络资源策略
         /// </summary>
-        [JsonProperty("PolicyCategory")]
+        [Newtonsoft.Json.JsonProperty("PolicyCategory")]
         public string PolicyCategory{ get; set; }
 
         /// <summary>
         /// 策略中文名称
         /// </summary>
-        [JsonProperty("PolicyName")]
+        [Newtonsoft.Json.JsonProperty("PolicyName")]
         public string PolicyName{ get; set; }
 
         /// <summary>
         /// 策略描述
         /// </summary>
-        [JsonProperty("PolicyDesc")]
+        [Newtonsoft.Json.JsonProperty("PolicyDesc")]
         public string PolicyDesc{ get; set; }
 
         /// <summary>
         /// 策略运行模式：dryrun空跑不生效，deny拦截生效
         /// </summary>
-        [JsonProperty("EnforcementAction")]
+        [Newtonsoft.Json.JsonProperty("EnforcementAction")]
         public string EnforcementAction{ get; set; }
 
         /// <summary>
         /// 关联的事件数量(最近7d)
         /// </summary>
-        [JsonProperty("EventNums")]
+        [Newtonsoft.Json.JsonProperty("EventNums")]
         public ulong? EventNums{ get; set; }
 
         /// <summary>
         /// 策略英文名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
@@ -119,26 +117,26 @@ namespace TencentCloud.Tke.V20180525.Models
         /// k8spspallowedusers：约束PodSecurityPolicy中的runAsUser、runAsGroup、supplementalGroups和fsGroup字段
         /// k8spspvolumetypes：约束PodSecurityPolicy中的volumes字段类型
         /// </summary>
-        [JsonProperty("Kind")]
+        [Newtonsoft.Json.JsonProperty("Kind")]
         public string Kind{ get; set; }
 
         /// <summary>
         /// 策略开关状态：open打开，close关闭
         /// </summary>
-        [JsonProperty("EnabledStatus")]
+        [Newtonsoft.Json.JsonProperty("EnabledStatus")]
         public string EnabledStatus{ get; set; }
 
         /// <summary>
         /// 策略的实例的yaml示例base64编码
         /// </summary>
-        [JsonProperty("ConstraintYamlExample")]
+        [Newtonsoft.Json.JsonProperty("ConstraintYamlExample")]
         public string ConstraintYamlExample{ get; set; }
 
         /// <summary>
         /// 策略关联的实例列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OpenConstraintInfoList")]
+        [Newtonsoft.Json.JsonProperty("OpenConstraintInfoList")]
         public OpenConstraintInfo[] OpenConstraintInfoList{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteCompliancePolicyItemFromWhitelistRequest : AbstractModel
+    public class DeleteCompliancePolicyItemFromWhitelistRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 指定的白名单项的ID的列表
         /// </summary>
-        [JsonProperty("WhitelistIdSet")]
+        [Newtonsoft.Json.JsonProperty("WhitelistIdSet")]
         public ulong?[] WhitelistIdSet{ get; set; }
 
 

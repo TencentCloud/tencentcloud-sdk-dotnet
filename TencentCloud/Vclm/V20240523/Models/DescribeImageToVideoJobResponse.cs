@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Vclm.V20240523.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeImageToVideoJobResponse : AbstractModel
+    public class DescribeImageToVideoJobResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>任务状态。WAIT：等待中，RUN：执行中，FAIL：任务失败，DONE：任务成功</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>任务执行错误码。当任务状态不为 FAIL 时，该值为&quot;&quot;。</p>
         /// </summary>
-        [JsonProperty("ErrorCode")]
+        [Newtonsoft.Json.JsonProperty("ErrorCode")]
         public string ErrorCode{ get; set; }
 
         /// <summary>
         /// <p>任务执行错误信息。当任务状态不为 FAIL 时，该值为&quot;&quot;。</p>
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// <p>结果视频 URL。有效期 24 小时。</p>
         /// </summary>
-        [JsonProperty("ResultVideoUrl")]
+        [Newtonsoft.Json.JsonProperty("ResultVideoUrl")]
         public string ResultVideoUrl{ get; set; }
 
         /// <summary>
         /// <p>视频id</p>
         /// </summary>
-        [JsonProperty("VideoId")]
+        [Newtonsoft.Json.JsonProperty("VideoId")]
         public string VideoId{ get; set; }
 
         /// <summary>
         /// <p>视频总时长，单位s</p>
         /// </summary>
-        [JsonProperty("Duration")]
+        [Newtonsoft.Json.JsonProperty("Duration")]
         public string Duration{ get; set; }
 
         /// <summary>
         /// <p>任务最终扣减积分数值</p>
         /// </summary>
-        [JsonProperty("FinalUnitDeduction")]
+        [Newtonsoft.Json.JsonProperty("FinalUnitDeduction")]
         public string FinalUnitDeduction{ get; set; }
 
         /// <summary>
         /// 
         /// </summary>
-        [JsonProperty("ExternalTaskId")]
+        [Newtonsoft.Json.JsonProperty("ExternalTaskId")]
         public string ExternalTaskId{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

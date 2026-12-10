@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ByteCapacity : AbstractModel
+    public class ByteCapacity : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>最大容量</p>
         /// </summary>
-        [JsonProperty("MaxCapacity")]
+        [Newtonsoft.Json.JsonProperty("MaxCapacity")]
         public string MaxCapacity{ get; set; }
 
         /// <summary>
         /// <p>超量失效容量</p>
         /// </summary>
-        [JsonProperty("ExceededInvalidCapacity")]
+        [Newtonsoft.Json.JsonProperty("ExceededInvalidCapacity")]
         public string ExceededInvalidCapacity{ get; set; }
 
         /// <summary>
         /// <p>已使用容量</p>
         /// </summary>
-        [JsonProperty("UsedCapacity")]
+        [Newtonsoft.Json.JsonProperty("UsedCapacity")]
         public string UsedCapacity{ get; set; }
 
 

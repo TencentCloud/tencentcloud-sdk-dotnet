@@ -17,77 +17,75 @@
 
 namespace TencentCloud.Workbuddyenterprise.V20260709.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SessionArtifactDetail : AbstractModel
+    public class SessionArtifactDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>物料ID</p>
         /// </summary>
-        [JsonProperty("ArtifactId")]
+        [Newtonsoft.Json.JsonProperty("ArtifactId")]
         public string ArtifactId{ get; set; }
 
         /// <summary>
         /// <p>会话ID</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>AgentID</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>文件名</p>
         /// </summary>
-        [JsonProperty("FileName")]
+        [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
         /// <p>文件沙箱内路径</p>
         /// </summary>
-        [JsonProperty("FilePath")]
+        [Newtonsoft.Json.JsonProperty("FilePath")]
         public string FilePath{ get; set; }
 
         /// <summary>
         /// <p>文件字节数</p>
         /// </summary>
-        [JsonProperty("FileSizeBytes")]
+        [Newtonsoft.Json.JsonProperty("FileSizeBytes")]
         public long? FileSizeBytes{ get; set; }
 
         /// <summary>
         /// <p>文件摘要值(Sha256)</p>
         /// </summary>
-        [JsonProperty("FileSha256")]
+        [Newtonsoft.Json.JsonProperty("FileSha256")]
         public string FileSha256{ get; set; }
 
         /// <summary>
         /// <p>物料状态</p><p>枚举值：</p><ul><li>PENDING： 处理中</li><li>READY： 准备完毕</li><li>FAILED： 失败</li></ul>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>参数格式：RFC3339 UTC</p>
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// <p>更新时间</p><p>参数格式：RFC3339 UTC</p>
         /// </summary>
-        [JsonProperty("UploadedTime")]
+        [Newtonsoft.Json.JsonProperty("UploadedTime")]
         public string UploadedTime{ get; set; }
 
         /// <summary>
         /// <p>过期时间</p><p>参数格式：RFC3339 UTC</p>
         /// </summary>
-        [JsonProperty("ExpiredTime")]
+        [Newtonsoft.Json.JsonProperty("ExpiredTime")]
         public string ExpiredTime{ get; set; }
 
 

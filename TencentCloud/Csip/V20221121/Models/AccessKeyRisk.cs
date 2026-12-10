@@ -17,116 +17,114 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AccessKeyRisk : AbstractModel
+    public class AccessKeyRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 风险名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 风险等级
         /// 0-无效 1-提示 2-低危 3-中危 4-高危 5-严重
         /// </summary>
-        [JsonProperty("Level")]
+        [Newtonsoft.Json.JsonProperty("Level")]
         public long? Level{ get; set; }
 
         /// <summary>
         /// 风险记录ID
         /// </summary>
-        [JsonProperty("ID")]
+        [Newtonsoft.Json.JsonProperty("ID")]
         public long? ID{ get; set; }
 
         /// <summary>
         /// 风险规则ID
         /// </summary>
-        [JsonProperty("RiskRuleID")]
+        [Newtonsoft.Json.JsonProperty("RiskRuleID")]
         public long? RiskRuleID{ get; set; }
 
         /// <summary>
         /// 风险类型
         /// 0-配置风险
         /// </summary>
-        [JsonProperty("RiskType")]
+        [Newtonsoft.Json.JsonProperty("RiskType")]
         public long? RiskType{ get; set; }
 
         /// <summary>
         /// 访问密钥
         /// </summary>
-        [JsonProperty("AccessKey")]
+        [Newtonsoft.Json.JsonProperty("AccessKey")]
         public string AccessKey{ get; set; }
 
         /// <summary>
         /// 访问密钥ID
         /// </summary>
-        [JsonProperty("AccessKeyID")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyID")]
         public ulong? AccessKeyID{ get; set; }
 
         /// <summary>
         /// 访问密钥备注
         /// </summary>
-        [JsonProperty("AccessKeyRemark")]
+        [Newtonsoft.Json.JsonProperty("AccessKeyRemark")]
         public string AccessKeyRemark{ get; set; }
 
         /// <summary>
         /// 风险检出时间
         /// </summary>
-        [JsonProperty("RiskTime")]
+        [Newtonsoft.Json.JsonProperty("RiskTime")]
         public string RiskTime{ get; set; }
 
         /// <summary>
         /// 风险状态
         /// 0-未处理 2-已忽略 3-已收敛
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 风险标签
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public string[] Tag{ get; set; }
 
         /// <summary>
         /// 风险证据
         /// </summary>
-        [JsonProperty("Evidence")]
+        [Newtonsoft.Json.JsonProperty("Evidence")]
         public string Evidence{ get; set; }
 
         /// <summary>
         /// 风险描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 所属主账号Uin
         /// </summary>
-        [JsonProperty("Uin")]
+        [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
         /// 所属主账号昵称
         /// </summary>
-        [JsonProperty("Nickname")]
+        [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 所属子账号Uin
         /// </summary>
-        [JsonProperty("SubUin")]
+        [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
         /// 所属子账号昵称
         /// </summary>
-        [JsonProperty("SubNickname")]
+        [Newtonsoft.Json.JsonProperty("SubNickname")]
         public string SubNickname{ get; set; }
 
         /// <summary>
@@ -134,7 +132,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0 主账号AK 1子账号AK
         /// 2 临时密钥
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
 
         /// <summary>
@@ -142,31 +140,31 @@ namespace TencentCloud.Csip.V20221121.Models
         /// 0表示 已检测
         /// 1表示 检测中
         /// </summary>
-        [JsonProperty("CheckStatus")]
+        [Newtonsoft.Json.JsonProperty("CheckStatus")]
         public long? CheckStatus{ get; set; }
 
         /// <summary>
         /// 所属appid
         /// </summary>
-        [JsonProperty("AppID")]
+        [Newtonsoft.Json.JsonProperty("AppID")]
         public long? AppID{ get; set; }
 
         /// <summary>
         /// 对应风险的查询参数
         /// </summary>
-        [JsonProperty("QueryParam")]
+        [Newtonsoft.Json.JsonProperty("QueryParam")]
         public string QueryParam{ get; set; }
 
         /// <summary>
         /// 云类型 0-腾讯云 4-阿里云
         /// </summary>
-        [JsonProperty("CloudType")]
+        [Newtonsoft.Json.JsonProperty("CloudType")]
         public long? CloudType{ get; set; }
 
         /// <summary>
         /// 相关的AK列表，包含AK名和AK备注
         /// </summary>
-        [JsonProperty("RelatedAK")]
+        [Newtonsoft.Json.JsonProperty("RelatedAK")]
         public AKInfo[] RelatedAK{ get; set; }
 
 

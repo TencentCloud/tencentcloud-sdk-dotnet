@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDataModelRequest : AbstractModel
+    public class CreateDataModelRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 云应用的实例id
         /// </summary>
-        [JsonProperty("CloudappId")]
+        [Newtonsoft.Json.JsonProperty("CloudappId")]
         public string CloudappId{ get; set; }
 
         /// <summary>
         /// 用户的子账号id
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// Wedata数据建模购买参数，包年包月类型单位，年：y，月：m，默认m
         /// </summary>
-        [JsonProperty("TimeUnit")]
+        [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
         /// Wedata数据建模购买参数，购买时长，默认1
         /// </summary>
-        [JsonProperty("TimeSpan")]
+        [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public long? TimeSpan{ get; set; }
 
         /// <summary>
         /// Wedata数据建模购买参数，是否自动续费，是：1，否：0，默认0
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public ulong? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// Wedata数据建模购买参数，标准版：DATA_MODEL_STANDARD，企业版：DATA_MODEL_PRO，默认DATA_MODEL_STANDARD
         /// </summary>
-        [JsonProperty("DataModelVersion")]
+        [Newtonsoft.Json.JsonProperty("DataModelVersion")]
         public string DataModelVersion{ get; set; }
 
 

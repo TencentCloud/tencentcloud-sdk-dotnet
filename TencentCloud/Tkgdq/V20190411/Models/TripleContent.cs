@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tkgdq.V20190411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TripleContent : AbstractModel
+    public class TripleContent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实体id
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// 实体名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 实体order
         /// </summary>
-        [JsonProperty("Order")]
+        [Newtonsoft.Json.JsonProperty("Order")]
         public long? Order{ get; set; }
 
         /// <summary>
         /// 实体流行度
         /// </summary>
-        [JsonProperty("Popular")]
+        [Newtonsoft.Json.JsonProperty("Popular")]
         public long? Popular{ get; set; }
 
 

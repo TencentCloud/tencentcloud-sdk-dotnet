@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Aca.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LoginHeader : AbstractModel
+    public class LoginHeader : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 机构ID
         /// </summary>
-        [JsonProperty("HospitalId")]
+        [Newtonsoft.Json.JsonProperty("HospitalId")]
         public string HospitalId{ get; set; }
 
         /// <summary>
         /// 合作方ID
         /// </summary>
-        [JsonProperty("PartnerId")]
+        [Newtonsoft.Json.JsonProperty("PartnerId")]
         public string PartnerId{ get; set; }
 
         /// <summary>
         /// 加密时间戳毫秒
         /// </summary>
-        [JsonProperty("Timestamp")]
+        [Newtonsoft.Json.JsonProperty("Timestamp")]
         public long? Timestamp{ get; set; }
 
         /// <summary>
         /// 签名数据
         /// </summary>
-        [JsonProperty("Signature")]
+        [Newtonsoft.Json.JsonProperty("Signature")]
         public string Signature{ get; set; }
 
         /// <summary>
         /// 平台ID，平台版登录时传入
         /// </summary>
-        [JsonProperty("PlatformId")]
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
         public string PlatformId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SourceTopicConfig : AbstractModel
+    public class SourceTopicConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>日志主题筛选方式。</p><p>枚举值：</p><ul><li>1： 静态选择</li></ul>
         /// </summary>
-        [JsonProperty("TopicFilterType")]
+        [Newtonsoft.Json.JsonProperty("TopicFilterType")]
         public ulong? TopicFilterType{ get; set; }
 
         /// <summary>
         /// <p>源日志集id</p>
         /// </summary>
-        [JsonProperty("LogsetId")]
+        [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
         /// <p>源日志主题列表</p><p>TopicFilterType=1时必填</p>
         /// </summary>
-        [JsonProperty("Topics")]
+        [Newtonsoft.Json.JsonProperty("Topics")]
         public SourceTopicInfo[] Topics{ get; set; }
 
 

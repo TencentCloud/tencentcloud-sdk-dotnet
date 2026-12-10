@@ -17,37 +17,35 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMusicRequest : AbstractModel
+    public class DescribeMusicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲ID
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 在应用前端播放音乐C端用户的唯一标识。无需是账户信息，用户唯一标识即可。
         /// </summary>
-        [JsonProperty("IdentityId")]
+        [Newtonsoft.Json.JsonProperty("IdentityId")]
         public string IdentityId{ get; set; }
 
         /// <summary>
         /// MP3-320K-FTD-P  为获取320kbps歌曲热门片段。
         /// MP3-320K-FTD 为获取320kbps已核验歌曲完整资源。
         /// </summary>
-        [JsonProperty("SubItemType")]
+        [Newtonsoft.Json.JsonProperty("SubItemType")]
         public string SubItemType{ get; set; }
 
         /// <summary>
         /// CDN URL Protocol:HTTP or HTTPS/SSL
         /// Values:Y , N(default)
         /// </summary>
-        [JsonProperty("Ssl")]
+        [Newtonsoft.Json.JsonProperty("Ssl")]
         public string Ssl{ get; set; }
 
 

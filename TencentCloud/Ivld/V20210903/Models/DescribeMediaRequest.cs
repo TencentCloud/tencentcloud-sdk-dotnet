@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeMediaRequest : AbstractModel
+    public class DescribeMediaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 导入媒资返回的媒资ID
         /// </summary>
-        [JsonProperty("MediaId")]
+        [Newtonsoft.Json.JsonProperty("MediaId")]
         public string MediaId{ get; set; }
 
 

@@ -17,66 +17,64 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QASummary : AbstractModel
+    public class QASummary : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>所属分类路径（包含分类 ID、从根节点开始的分类 ID 路径和分类名称路径）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CategoryPath")]
+        [Newtonsoft.Json.JsonProperty("CategoryPath")]
         public CategoryPath CategoryPath{ get; set; }
 
         /// <summary>
         /// <p>知识生效范围</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("KnowledgeScope")]
+        [Newtonsoft.Json.JsonProperty("KnowledgeScope")]
         public KnowledgeScope KnowledgeScope{ get; set; }
 
         /// <summary>
         /// <p>生命周期信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Lifecycle")]
+        [Newtonsoft.Json.JsonProperty("Lifecycle")]
         public QALifecycle Lifecycle{ get; set; }
 
         /// <summary>
         /// <p>元信息（问题/答案/大小统计）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Metadata")]
+        [Newtonsoft.Json.JsonProperty("Metadata")]
         public QAMetadata Metadata{ get; set; }
 
         /// <summary>
         /// <p>操作者信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("OperatorInfo")]
+        [Newtonsoft.Json.JsonProperty("OperatorInfo")]
         public QAOperator OperatorInfo{ get; set; }
 
         /// <summary>
         /// <p>QA ID</p>
         /// </summary>
-        [JsonProperty("QaId")]
+        [Newtonsoft.Json.JsonProperty("QaId")]
         public string QaId{ get; set; }
 
         /// <summary>
         /// <p>相似问统计</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SimilarQuestion")]
+        [Newtonsoft.Json.JsonProperty("SimilarQuestion")]
         public SimilarQuestionStat SimilarQuestion{ get; set; }
 
         /// <summary>
         /// <p>来源信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SourceInfo")]
+        [Newtonsoft.Json.JsonProperty("SourceInfo")]
         public QASourceInfo SourceInfo{ get; set; }
 
 

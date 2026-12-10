@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Bh.V20230418.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncDevicesToIOARequest : AbstractModel
+    public class SyncDevicesToIOARequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资产ID集合。资产必须已绑定支持IOA功能的堡垒机实例。每次最多同步200个资产。
         /// </summary>
-        [JsonProperty("DeviceIdSet")]
+        [Newtonsoft.Json.JsonProperty("DeviceIdSet")]
         public ulong?[] DeviceIdSet{ get; set; }
 
 

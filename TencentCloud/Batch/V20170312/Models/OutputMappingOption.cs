@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Batch.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OutputMappingOption : AbstractModel
+    public class OutputMappingOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -29,7 +27,7 @@ namespace TencentCloud.Batch.V20170312.Models
         /// BATCH_WORKSPACE: 工作空间为BATCH在实例内定义的工作空间，BATCH侧保证作业之间的隔离。（默认）
         /// GLOBAL_WORKSPACE: 工作空间为实例操作系统空间。
         /// </summary>
-        [JsonProperty("Workspace")]
+        [Newtonsoft.Json.JsonProperty("Workspace")]
         public string Workspace{ get; set; }
 
 

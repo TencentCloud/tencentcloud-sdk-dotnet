@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Lke.V20231130.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateReleaseRequest : AbstractModel
+    public class CreateReleaseRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("BotBizId")]
+        [Newtonsoft.Json.JsonProperty("BotBizId")]
         public string BotBizId{ get; set; }
 
         /// <summary>
         /// 发布描述
         /// </summary>
-        [JsonProperty("Desc")]
+        [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 渠道业务ID，从ListChannel接口的响应字段ChannelId获取
         /// </summary>
-        [JsonProperty("ChannelBizIds")]
+        [Newtonsoft.Json.JsonProperty("ChannelBizIds")]
         public string[] ChannelBizIds{ get; set; }
 
 

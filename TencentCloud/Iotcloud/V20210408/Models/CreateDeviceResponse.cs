@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iotcloud.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDeviceResponse : AbstractModel
+    public class CreateDeviceResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备名称
         /// </summary>
-        [JsonProperty("DeviceName")]
+        [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
         /// 对称加密密钥，base64编码。采用对称加密时返回该参数
         /// </summary>
-        [JsonProperty("DevicePsk")]
+        [Newtonsoft.Json.JsonProperty("DevicePsk")]
         public string DevicePsk{ get; set; }
 
         /// <summary>
         /// 设备证书，用于 TLS 建立链接时校验客户端身份。采用非对称加密时返回该参数
         /// </summary>
-        [JsonProperty("DeviceCert")]
+        [Newtonsoft.Json.JsonProperty("DeviceCert")]
         public string DeviceCert{ get; set; }
 
         /// <summary>
         /// 设备私钥，用于 TLS 建立链接时校验客户端身份，腾讯云后台不保存，请妥善保管。采用非对称加密时返回该参数
         /// </summary>
-        [JsonProperty("DevicePrivateKey")]
+        [Newtonsoft.Json.JsonProperty("DevicePrivateKey")]
         public string DevicePrivateKey{ get; set; }
 
         /// <summary>
         /// LoRa设备的DevEui，当设备是LoRa设备时，会返回该字段
         /// </summary>
-        [JsonProperty("LoraDevEui")]
+        [Newtonsoft.Json.JsonProperty("LoraDevEui")]
         public string LoraDevEui{ get; set; }
 
         /// <summary>
         /// LoRa设备的MoteType，当设备是LoRa设备时，会返回该字段
         /// </summary>
-        [JsonProperty("LoraMoteType")]
+        [Newtonsoft.Json.JsonProperty("LoraMoteType")]
         public ulong? LoraMoteType{ get; set; }
 
         /// <summary>
         /// LoRa设备的AppKey，当设备是LoRa设备时，会返回该字段
         /// </summary>
-        [JsonProperty("LoraAppKey")]
+        [Newtonsoft.Json.JsonProperty("LoraAppKey")]
         public string LoraAppKey{ get; set; }
 
         /// <summary>
         /// LoRa设备的NwkKey，当设备是LoRa设备时，会返回该字段
         /// </summary>
-        [JsonProperty("LoraNwkKey")]
+        [Newtonsoft.Json.JsonProperty("LoraNwkKey")]
         public string LoraNwkKey{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

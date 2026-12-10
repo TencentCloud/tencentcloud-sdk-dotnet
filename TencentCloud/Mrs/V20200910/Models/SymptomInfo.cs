@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SymptomInfo : AbstractModel
+    public class SymptomInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 等级
         /// </summary>
-        [JsonProperty("Grade")]
+        [Newtonsoft.Json.JsonProperty("Grade")]
         public BlockInfo Grade{ get; set; }
 
         /// <summary>
         /// 部位
         /// </summary>
-        [JsonProperty("Part")]
+        [Newtonsoft.Json.JsonProperty("Part")]
         public Part Part{ get; set; }
 
         /// <summary>
         /// 原文位置
         /// </summary>
-        [JsonProperty("Index")]
+        [Newtonsoft.Json.JsonProperty("Index")]
         public long?[] Index{ get; set; }
 
         /// <summary>
         /// 病变
         /// </summary>
-        [JsonProperty("Symptom")]
+        [Newtonsoft.Json.JsonProperty("Symptom")]
         public BlockInfo Symptom{ get; set; }
 
         /// <summary>
         /// 属性
         /// </summary>
-        [JsonProperty("Attrs")]
+        [Newtonsoft.Json.JsonProperty("Attrs")]
         public BlockInfo[] Attrs{ get; set; }
 
         /// <summary>
         /// 原文
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 坐标
         /// </summary>
-        [JsonProperty("Coords")]
+        [Newtonsoft.Json.JsonProperty("Coords")]
         public Coord[] Coords{ get; set; }
 
 

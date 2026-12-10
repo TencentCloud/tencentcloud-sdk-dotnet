@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiagnoseInstanceRequest : AbstractModel
+    public class DiagnoseInstanceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// ES实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 需要触发的诊断项
         /// </summary>
-        [JsonProperty("DiagnoseJobs")]
+        [Newtonsoft.Json.JsonProperty("DiagnoseJobs")]
         public string[] DiagnoseJobs{ get; set; }
 
         /// <summary>
         /// 需要诊断的索引，支持通配符
         /// </summary>
-        [JsonProperty("DiagnoseIndices")]
+        [Newtonsoft.Json.JsonProperty("DiagnoseIndices")]
         public string DiagnoseIndices{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ctem.V20231128.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobRecordProgress : AbstractModel
+    public class JobRecordProgress : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 正在执行的任务数
         /// </summary>
-        [JsonProperty("Doing")]
+        [Newtonsoft.Json.JsonProperty("Doing")]
         public long? Doing{ get; set; }
 
         /// <summary>
         /// 已完成的任务数
         /// </summary>
-        [JsonProperty("Done")]
+        [Newtonsoft.Json.JsonProperty("Done")]
         public long? Done{ get; set; }
 
         /// <summary>
         /// 发生错误的任务数
         /// </summary>
-        [JsonProperty("Error")]
+        [Newtonsoft.Json.JsonProperty("Error")]
         public long? Error{ get; set; }
 
         /// <summary>
         /// 超时
         /// </summary>
-        [JsonProperty("Timeout")]
+        [Newtonsoft.Json.JsonProperty("Timeout")]
         public long? Timeout{ get; set; }
 
         /// <summary>
         /// 停止
         /// </summary>
-        [JsonProperty("Stop")]
+        [Newtonsoft.Json.JsonProperty("Stop")]
         public long? Stop{ get; set; }
 
         /// <summary>
         /// 暂停
         /// </summary>
-        [JsonProperty("Todo")]
+        [Newtonsoft.Json.JsonProperty("Todo")]
         public long? Todo{ get; set; }
 
 

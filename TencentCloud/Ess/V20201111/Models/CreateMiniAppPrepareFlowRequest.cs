@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMiniAppPrepareFlowRequest : AbstractModel
+    public class CreateMiniAppPrepareFlowRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -30,7 +28,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 注: `在调用此接口时，请确保指定的员工已获得所需的接口调用权限，并具备接口传入的相应资源的数据权限。`
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public UserInfo Operator{ get; set; }
 
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// <ul><li> **1**：模板</li>
         /// <li> **2**：文件 </li></ul>
         /// </summary>
-        [JsonProperty("ResourceType")]
+        [Newtonsoft.Json.JsonProperty("ResourceType")]
         public long? ResourceType{ get; set; }
 
         /// <summary>
@@ -49,7 +47,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// </ul>
         /// 注意：需要同时设置 ResourceType 参数指定资源类型
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
@@ -57,20 +55,20 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 该名称还将用于合同签署完成后文件下载的默认文件名称。
         /// </summary>
-        [JsonProperty("FlowName")]
+        [Newtonsoft.Json.JsonProperty("FlowName")]
         public string FlowName{ get; set; }
 
         /// <summary>
         /// 代理企业和员工的信息。
         /// 在集团企业代理子企业操作的场景中，需设置此参数。在此情境下，ProxyOrganizationId（子企业的组织ID）为必填项。
         /// </summary>
-        [JsonProperty("Agent")]
+        [Newtonsoft.Json.JsonProperty("Agent")]
         public Agent Agent{ get; set; }
 
         /// <summary>
         /// 合同流程的参与方列表，最多可支持50个参与方，可在列表中指定企业B端签署方和个人C端签署方的联系和认证方式等信息。
         /// </summary>
-        [JsonProperty("Approvers")]
+        [Newtonsoft.Json.JsonProperty("Approvers")]
         public MiniAppCreateApproverInfo[] Approvers{ get; set; }
 
         /// <summary>
@@ -78,7 +76,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// **注：暂不支持通过NotifyType参数控制抄送人通知方式**
         /// </summary>
-        [JsonProperty("CcInfos")]
+        [Newtonsoft.Json.JsonProperty("CcInfos")]
         public CcInfo[] CcInfos{ get; set; }
 
         /// <summary>
@@ -88,19 +86,19 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// **注：仅在文件发起模式下设置有效，模板发起以模板配置为准**
         /// </summary>
-        [JsonProperty("Unordered")]
+        [Newtonsoft.Json.JsonProperty("Unordered")]
         public bool? Unordered{ get; set; }
 
         /// <summary>
         /// 合同发起后经过多少天截止（1-30天可选），默认7天
         /// </summary>
-        [JsonProperty("DeadlineAfterStartDays")]
+        [Newtonsoft.Json.JsonProperty("DeadlineAfterStartDays")]
         public long? DeadlineAfterStartDays{ get; set; }
 
         /// <summary>
         /// 用户自定义合同类型Id  该id为电子签企业内的合同类型id， 可以在控制台-合同-自定义合同类型处获取
         /// </summary>
-        [JsonProperty("UserFlowTypeId")]
+        [Newtonsoft.Json.JsonProperty("UserFlowTypeId")]
         public string UserFlowTypeId{ get; set; }
 
         /// <summary>
@@ -108,14 +106,14 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 用于满足小程序合同创建的个性化要求
         /// 具体定制化内容详见数据接口说明
         /// </summary>
-        [JsonProperty("FlowOption")]
+        [Newtonsoft.Json.JsonProperty("FlowOption")]
         public MiniAppCreateFlowOption FlowOption{ get; set; }
 
         /// <summary>
         /// 发起合同小程序页面个性化参数 
         /// 用于满足小程序合同创建页面的个性化要求 具体定制化内容详见数据接口说明
         /// </summary>
-        [JsonProperty("PageOption")]
+        [Newtonsoft.Json.JsonProperty("PageOption")]
         public MiniAppCreateFlowPageOption PageOption{ get; set; }
 
         /// <summary>
@@ -123,7 +121,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 在合同状态变更的回调信息等场景中，该字段的信息将原封不动地透传给贵方。回调的相关说明可参考开发者中心的<a href="https://qian.tencent.com/developers/company/callback_types_v2" target="_blank">回调通知</a>模块。
         /// </summary>
-        [JsonProperty("UserData")]
+        [Newtonsoft.Json.JsonProperty("UserData")]
         public string UserData{ get; set; }
 
         /// <summary>
@@ -138,7 +136,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// 
         /// 注:  `字段为数组, 可以传值隐藏多个按钮`
         /// </summary>
-        [JsonProperty("Hides")]
+        [Newtonsoft.Json.JsonProperty("Hides")]
         public long?[] Hides{ get; set; }
 
 

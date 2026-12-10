@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ess.V20201111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IntegrateRole : AbstractModel
+    public class IntegrateRole : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 角色id
         /// </summary>
-        [JsonProperty("RoleId")]
+        [Newtonsoft.Json.JsonProperty("RoleId")]
         public string RoleId{ get; set; }
 
         /// <summary>
         /// 角色名
         /// </summary>
-        [JsonProperty("RoleName")]
+        [Newtonsoft.Json.JsonProperty("RoleName")]
         public string RoleName{ get; set; }
 
         /// <summary>
         /// 角色状态，1-启用，2-禁用
         /// </summary>
-        [JsonProperty("RoleStatus")]
+        [Newtonsoft.Json.JsonProperty("RoleStatus")]
         public ulong? RoleStatus{ get; set; }
 
         /// <summary>
         /// 是否是集团角色，true-是，false-否
         /// </summary>
-        [JsonProperty("IsGroupRole")]
+        [Newtonsoft.Json.JsonProperty("IsGroupRole")]
         public bool? IsGroupRole{ get; set; }
 
         /// <summary>
         /// 管辖的子企业列表
         /// </summary>
-        [JsonProperty("SubOrgIdList")]
+        [Newtonsoft.Json.JsonProperty("SubOrgIdList")]
         public string[] SubOrgIdList{ get; set; }
 
         /// <summary>
         /// 权限树
         /// </summary>
-        [JsonProperty("PermissionGroups")]
+        [Newtonsoft.Json.JsonProperty("PermissionGroups")]
         public PermissionGroup[] PermissionGroups{ get; set; }
 
 

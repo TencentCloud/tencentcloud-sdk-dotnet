@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ResourceLoc : AbstractModel
+    public class ResourceLoc : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源位置的存储类型，目前只支持1:COS
         /// </summary>
-        [JsonProperty("StorageType")]
+        [Newtonsoft.Json.JsonProperty("StorageType")]
         public long? StorageType{ get; set; }
 
         /// <summary>
         /// 描述资源位置的json
         /// </summary>
-        [JsonProperty("Param")]
+        [Newtonsoft.Json.JsonProperty("Param")]
         public ResourceLocParam Param{ get; set; }
 
 

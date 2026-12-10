@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Iotcloud.V20180614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTopicPolicyRequest : AbstractModel
+    public class CreateTopicPolicyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品自身ID
         /// </summary>
-        [JsonProperty("ProductID")]
+        [Newtonsoft.Json.JsonProperty("ProductID")]
         public string ProductID{ get; set; }
 
         /// <summary>
         /// Topic名称
         /// </summary>
-        [JsonProperty("TopicName")]
+        [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
         /// Topic权限，1发布，2订阅，3订阅和发布
         /// </summary>
-        [JsonProperty("Privilege")]
+        [Newtonsoft.Json.JsonProperty("Privilege")]
         public ulong? Privilege{ get; set; }
 
         /// <summary>
         /// 代理订阅信息，网关产品为绑定的子产品创建topic时需要填写，内容为子产品的ID和设备信息。
         /// </summary>
-        [JsonProperty("BrokerSubscribe")]
+        [Newtonsoft.Json.JsonProperty("BrokerSubscribe")]
         public BrokerSubscribe BrokerSubscribe{ get; set; }
 
 

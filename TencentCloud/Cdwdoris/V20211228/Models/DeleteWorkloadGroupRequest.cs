@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cdwdoris.V20211228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteWorkloadGroupRequest : AbstractModel
+    public class DeleteWorkloadGroupRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>需要删除的资源组名称</p>
         /// </summary>
-        [JsonProperty("WorkloadGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkloadGroupName")]
         public string WorkloadGroupName{ get; set; }
 
         /// <summary>
         /// <p>资源组归属的计算组ID</p>
         /// </summary>
-        [JsonProperty("ComputeGroup")]
+        [Newtonsoft.Json.JsonProperty("ComputeGroup")]
         public string ComputeGroup{ get; set; }
 
 

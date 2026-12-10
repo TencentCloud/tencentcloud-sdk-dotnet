@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class OriginGroupHealthStatus : AbstractModel
+    public class OriginGroupHealthStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 源站组 ID。
         /// </summary>
-        [JsonProperty("OriginGroupID")]
+        [Newtonsoft.Json.JsonProperty("OriginGroupID")]
         public string OriginGroupID{ get; set; }
 
         /// <summary>
         /// 源站组名。
         /// </summary>
-        [JsonProperty("OriginGroupName")]
+        [Newtonsoft.Json.JsonProperty("OriginGroupName")]
         public string OriginGroupName{ get; set; }
 
         /// <summary>
@@ -41,19 +39,19 @@ namespace TencentCloud.Teo.V20220901.Models
         /// <li>HTTP：HTTP 专用型；</li>
         /// <li>GENERAL：通用型。</li>
         /// </summary>
-        [JsonProperty("OriginType")]
+        [Newtonsoft.Json.JsonProperty("OriginType")]
         public string OriginType{ get; set; }
 
         /// <summary>
         /// 优先级。
         /// </summary>
-        [JsonProperty("Priority")]
+        [Newtonsoft.Json.JsonProperty("Priority")]
         public string Priority{ get; set; }
 
         /// <summary>
         /// 源站组里各源站的健康状态。
         /// </summary>
-        [JsonProperty("OriginHealthStatus")]
+        [Newtonsoft.Json.JsonProperty("OriginHealthStatus")]
         public OriginHealthStatus[] OriginHealthStatus{ get; set; }
 
 

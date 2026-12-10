@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DspmAssetDatabaseInfo : AbstractModel
+    public class DspmAssetDatabaseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资产实例id</p>
         /// </summary>
-        [JsonProperty("AssetId")]
+        [Newtonsoft.Json.JsonProperty("AssetId")]
         public string AssetId{ get; set; }
 
         /// <summary>
         /// <p>数据库名称</p>
         /// </summary>
-        [JsonProperty("DbName")]
+        [Newtonsoft.Json.JsonProperty("DbName")]
         public string DbName{ get; set; }
 
         /// <summary>
         /// <p>总表数</p>
         /// </summary>
-        [JsonProperty("TableCount")]
+        [Newtonsoft.Json.JsonProperty("TableCount")]
         public ulong? TableCount{ get; set; }
 
         /// <summary>
         /// <p>敏感表数</p>
         /// </summary>
-        [JsonProperty("SensitiveTableCount")]
+        [Newtonsoft.Json.JsonProperty("SensitiveTableCount")]
         public ulong? SensitiveTableCount{ get; set; }
 
         /// <summary>
         /// <p>数据项id集合</p>
         /// </summary>
-        [JsonProperty("RuleIds")]
+        [Newtonsoft.Json.JsonProperty("RuleIds")]
         public ulong?[] RuleIds{ get; set; }
 
         /// <summary>
         /// <p>数据项名称集合</p>
         /// </summary>
-        [JsonProperty("RuleNames")]
+        [Newtonsoft.Json.JsonProperty("RuleNames")]
         public string[] RuleNames{ get; set; }
 
         /// <summary>
         /// <p>分类id集合</p>
         /// </summary>
-        [JsonProperty("CategoryIds")]
+        [Newtonsoft.Json.JsonProperty("CategoryIds")]
         public ulong?[] CategoryIds{ get; set; }
 
         /// <summary>
         /// <p>分类名称集合</p>
         /// </summary>
-        [JsonProperty("CategoryNames")]
+        [Newtonsoft.Json.JsonProperty("CategoryNames")]
         public string[] CategoryNames{ get; set; }
 
         /// <summary>
         /// <p>分类详情</p>
         /// </summary>
-        [JsonProperty("CategoryDetails")]
+        [Newtonsoft.Json.JsonProperty("CategoryDetails")]
         public DspmIdentifyCategoryDetail[] CategoryDetails{ get; set; }
 
 

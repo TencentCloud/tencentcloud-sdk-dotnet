@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cii.V20210408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Point : AbstractModel
+    public class Point : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// x坐标
         /// </summary>
-        [JsonProperty("XCoordinate")]
+        [Newtonsoft.Json.JsonProperty("XCoordinate")]
         public long? XCoordinate{ get; set; }
 
         /// <summary>
         /// y坐标
         /// </summary>
-        [JsonProperty("YCoordinate")]
+        [Newtonsoft.Json.JsonProperty("YCoordinate")]
         public long? YCoordinate{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

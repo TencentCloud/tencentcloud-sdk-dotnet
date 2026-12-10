@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Kms.V20190118.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class EncryptByWhiteBoxResponse : AbstractModel
+    public class EncryptByWhiteBoxResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 初始化向量，加密算法会使用到, base64编码。如果由调用方在入参中传入，则原样返回。如果调用方没有传入，则后端服务随机生成，并返回
         /// </summary>
-        [JsonProperty("InitializationVector")]
+        [Newtonsoft.Json.JsonProperty("InitializationVector")]
         public string InitializationVector{ get; set; }
 
         /// <summary>
         /// 加密后的密文，base64编码
         /// </summary>
-        [JsonProperty("CipherText")]
+        [Newtonsoft.Json.JsonProperty("CipherText")]
         public string CipherText{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

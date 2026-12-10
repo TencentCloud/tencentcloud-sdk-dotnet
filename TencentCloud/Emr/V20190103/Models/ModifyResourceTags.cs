@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyResourceTags : AbstractModel
+    public class ModifyResourceTags : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 集群id 或者 cvm id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源6段式表达式
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// 资源前缀
         /// </summary>
-        [JsonProperty("ResourcePrefix")]
+        [Newtonsoft.Json.JsonProperty("ResourcePrefix")]
         public string ResourcePrefix{ get; set; }
 
         /// <summary>
         /// ap-beijing
         /// </summary>
-        [JsonProperty("ResourceRegion")]
+        [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
         /// <summary>
         /// emr
         /// </summary>
-        [JsonProperty("ServiceType")]
+        [Newtonsoft.Json.JsonProperty("ServiceType")]
         public string ServiceType{ get; set; }
 
         /// <summary>
         /// 删除的标签列表
         /// </summary>
-        [JsonProperty("DeleteTags")]
+        [Newtonsoft.Json.JsonProperty("DeleteTags")]
         public Tag[] DeleteTags{ get; set; }
 
         /// <summary>
         /// 添加的标签列表
         /// </summary>
-        [JsonProperty("AddTags")]
+        [Newtonsoft.Json.JsonProperty("AddTags")]
         public Tag[] AddTags{ get; set; }
 
         /// <summary>
         /// 修改的标签列表
         /// </summary>
-        [JsonProperty("ModifyTags")]
+        [Newtonsoft.Json.JsonProperty("ModifyTags")]
         public Tag[] ModifyTags{ get; set; }
 
 

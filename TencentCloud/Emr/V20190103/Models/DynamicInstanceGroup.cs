@@ -17,176 +17,174 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DynamicInstanceGroup : AbstractModel
+    public class DynamicInstanceGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>资源组类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupType")]
+        [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
         /// <p>资源组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("GroupName")]
+        [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
         /// <p>pod cpu核数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodCpu")]
+        [Newtonsoft.Json.JsonProperty("PodCpu")]
         public ulong? PodCpu{ get; set; }
 
         /// <summary>
         /// <p>pod mem大小（GB）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodMem")]
+        [Newtonsoft.Json.JsonProperty("PodMem")]
         public ulong? PodMem{ get; set; }
 
         /// <summary>
         /// <p>pod gpu类型</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodGpuType")]
+        [Newtonsoft.Json.JsonProperty("PodGpuType")]
         public string PodGpuType{ get; set; }
 
         /// <summary>
         /// <p>pod gpu块数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodGpu")]
+        [Newtonsoft.Json.JsonProperty("PodGpu")]
         public ulong? PodGpu{ get; set; }
 
         /// <summary>
         /// <p>pod个数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodNum")]
+        [Newtonsoft.Json.JsonProperty("PodNum")]
         public ulong? PodNum{ get; set; }
 
         /// <summary>
         /// <p>pod弹性最小个数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinPodNum")]
+        [Newtonsoft.Json.JsonProperty("MinPodNum")]
         public ulong? MinPodNum{ get; set; }
 
         /// <summary>
         /// <p>pod弹性最大个数，当MaxPodNum &gt; MinPodNum时，默认表示开启弹性扩缩容，将在范围内扩缩容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxPodNum")]
+        [Newtonsoft.Json.JsonProperty("MaxPodNum")]
         public ulong? MaxPodNum{ get; set; }
 
         /// <summary>
         /// <p>是否支持存储配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SupportPV")]
+        [Newtonsoft.Json.JsonProperty("SupportPV")]
         public bool? SupportPV{ get; set; }
 
         /// <summary>
         /// <p>cbs存储卷列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CBSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CBSVolumes")]
         public CBSVolume[] CBSVolumes{ get; set; }
 
         /// <summary>
         /// <p>cfs存储卷列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSVolumes")]
         public CFSVolume[] CFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>cos存储卷列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("COSVolumes")]
+        [Newtonsoft.Json.JsonProperty("COSVolumes")]
         public COSVolume[] COSVolumes{ get; set; }
 
         /// <summary>
         /// <p>挂载卷列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("VolumeMounts")]
+        [Newtonsoft.Json.JsonProperty("VolumeMounts")]
         public VolumeMount[] VolumeMounts{ get; set; }
 
         /// <summary>
         /// <p>pod标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Labels")]
+        [Newtonsoft.Json.JsonProperty("Labels")]
         public TkeLabel[] Labels{ get; set; }
 
         /// <summary>
         /// <p>Tolerations定义</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Tolerations")]
+        [Newtonsoft.Json.JsonProperty("Tolerations")]
         public Toleration[] Tolerations{ get; set; }
 
         /// <summary>
         /// <p>环境变量</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Envs")]
+        [Newtonsoft.Json.JsonProperty("Envs")]
         public NameValue[] Envs{ get; set; }
 
         /// <summary>
         /// <p>节点调度策略</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("SchedulingPolicy")]
+        [Newtonsoft.Json.JsonProperty("SchedulingPolicy")]
         public string SchedulingPolicy{ get; set; }
 
         /// <summary>
         /// <p>资源标签</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceLabel")]
+        [Newtonsoft.Json.JsonProperty("ResourceLabel")]
         public string ResourceLabel{ get; set; }
 
         /// <summary>
         /// <p>GPU资源厂商key</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PodGpuResourceKey")]
+        [Newtonsoft.Json.JsonProperty("PodGpuResourceKey")]
         public string PodGpuResourceKey{ get; set; }
 
         /// <summary>
         /// <p>CFS Turbo 挂载列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("CFSTurboVolumes")]
+        [Newtonsoft.Json.JsonProperty("CFSTurboVolumes")]
         public CFSTurboVolume[] CFSTurboVolumes{ get; set; }
 
         /// <summary>
         /// <p>GooseFS盘</p>
         /// </summary>
-        [JsonProperty("GooseFSVolumes")]
+        [Newtonsoft.Json.JsonProperty("GooseFSVolumes")]
         public GooseFSVolume[] GooseFSVolumes{ get; set; }
 
         /// <summary>
         /// <p>启动前指令</p>
         /// </summary>
-        [JsonProperty("PreStartCommand")]
+        [Newtonsoft.Json.JsonProperty("PreStartCommand")]
         public string PreStartCommand{ get; set; }
 
         /// <summary>
         /// <p>Ray启动前指令</p>
         /// </summary>
-        [JsonProperty("RayStartParams")]
+        [Newtonsoft.Json.JsonProperty("RayStartParams")]
         public string RayStartParams{ get; set; }
 
 

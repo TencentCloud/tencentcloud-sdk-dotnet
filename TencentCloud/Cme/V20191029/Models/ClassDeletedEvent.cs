@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cme.V20191029.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClassDeletedEvent : AbstractModel
+    public class ClassDeletedEvent : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 删除的分类归属。
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public Entity Owner{ get; set; }
 
         /// <summary>
         /// 删除的分类路径列表。
         /// </summary>
-        [JsonProperty("ClassPathSet")]
+        [Newtonsoft.Json.JsonProperty("ClassPathSet")]
         public string[] ClassPathSet{ get; set; }
 
 

@@ -17,110 +17,108 @@
 
 namespace TencentCloud.Scf.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Function : AbstractModel
+    public class Function : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModTime")]
+        [Newtonsoft.Json.JsonProperty("ModTime")]
         public string ModTime{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("AddTime")]
+        [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
         /// 运行时
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Runtime")]
+        [Newtonsoft.Json.JsonProperty("Runtime")]
         public string Runtime{ get; set; }
 
         /// <summary>
         /// 函数名称
         /// </summary>
-        [JsonProperty("FunctionName")]
+        [Newtonsoft.Json.JsonProperty("FunctionName")]
         public string FunctionName{ get; set; }
 
         /// <summary>
         /// 函数ID
         /// </summary>
-        [JsonProperty("FunctionId")]
+        [Newtonsoft.Json.JsonProperty("FunctionId")]
         public string FunctionId{ get; set; }
 
         /// <summary>
         /// 命名空间
         /// </summary>
-        [JsonProperty("Namespace")]
+        [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
         /// 函数状态，状态值及流转[参考此处](https://cloud.tencent.com/document/product/583/17244)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 函数状态详情
         /// </summary>
-        [JsonProperty("StatusDesc")]
+        [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
         /// 函数描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 函数标签
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// 函数类型，取值为 HTTP 或者 Event
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 函数状态失败原因
         /// </summary>
-        [JsonProperty("StatusReasons")]
+        [Newtonsoft.Json.JsonProperty("StatusReasons")]
         public StatusReason[] StatusReasons{ get; set; }
 
         /// <summary>
         /// 函数所有版本预置并发内存总和
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TotalProvisionedConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("TotalProvisionedConcurrencyMem")]
         public ulong? TotalProvisionedConcurrencyMem{ get; set; }
 
         /// <summary>
         /// 函数并发保留内存
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ReservedConcurrencyMem")]
+        [Newtonsoft.Json.JsonProperty("ReservedConcurrencyMem")]
         public ulong? ReservedConcurrencyMem{ get; set; }
 
         /// <summary>
         /// 函数异步属性，取值 TRUE 或者 FALSE
         /// </summary>
-        [JsonProperty("AsyncRunEnable")]
+        [Newtonsoft.Json.JsonProperty("AsyncRunEnable")]
         public string AsyncRunEnable{ get; set; }
 
         /// <summary>
         /// 异步函数是否开启调用追踪，取值 TRUE 或者 FALSE
         /// </summary>
-        [JsonProperty("TraceEnable")]
+        [Newtonsoft.Json.JsonProperty("TraceEnable")]
         public string TraceEnable{ get; set; }
 
 

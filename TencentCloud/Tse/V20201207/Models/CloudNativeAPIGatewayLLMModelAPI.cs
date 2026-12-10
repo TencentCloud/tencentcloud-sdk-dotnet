@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayLLMModelAPI : AbstractModel
+    public class CloudNativeAPIGatewayLLMModelAPI : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>模型 API ID。</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>修改时间</p>
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// <p>AI 网关 LLM 模型 API 的唯一标识名称，格式规则：2-50 字符，支持英文、数字、下划线。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>选择业务场景,xa0 选项：Chat（聊天）。</p>
         /// </summary>
-        [JsonProperty("SceneType")]
+        [Newtonsoft.Json.JsonProperty("SceneType")]
         public string SceneType{ get; set; }
 
         /// <summary>
         /// <p>业务场景对应的请求协议，选项：OpenAI（目前只支持 OpenAI）。</p>
         /// </summary>
-        [JsonProperty("RequestProtocol")]
+        [Newtonsoft.Json.JsonProperty("RequestProtocol")]
         public string RequestProtocol{ get; set; }
 
         /// <summary>
         /// <p>路由列表</p>
         /// </summary>
-        [JsonProperty("RouteList")]
+        [Newtonsoft.Json.JsonProperty("RouteList")]
         public DefaultKongRoute[] RouteList{ get; set; }
 
         /// <summary>
         /// <p>为API设置统一的前缀，格式：以/开头，支持字母、数字、短横线。</p>
         /// </summary>
-        [JsonProperty("BasePath")]
+        [Newtonsoft.Json.JsonProperty("BasePath")]
         public string BasePath{ get; set; }
 
         /// <summary>
         /// <p>路径简化，<br>启用时：客户端请求路径 → 移除Base Path → 后端接收简洁路径<br>禁用时：客户端请求路径 → 完整传递给后端。</p>
         /// </summary>
-        [JsonProperty("StripPath")]
+        [Newtonsoft.Json.JsonProperty("StripPath")]
         public bool? StripPath{ get; set; }
 
         /// <summary>
         /// <p>模型 API 的相关描述。</p>
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// <p>模型服务Id</p>
         /// </summary>
-        [JsonProperty("ModelServiceId")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceId")]
         public string ModelServiceId{ get; set; }
 
         /// <summary>
         /// <p>模型服务名称</p>
         /// </summary>
-        [JsonProperty("ModelServiceName")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceName")]
         public string ModelServiceName{ get; set; }
 
         /// <summary>
         /// <p>模型服务路由策略（是指如何路由到模型服务）</p>
         /// </summary>
-        [JsonProperty("ModelServiceRoute")]
+        [Newtonsoft.Json.JsonProperty("ModelServiceRoute")]
         public CloudNativeAPIGatewayLLMModelServiceRoute ModelServiceRoute{ get; set; }
 
         /// <summary>
         /// <p>HTTP 请求头匹配规则，用于按请求头路由到不同模型服务。</p>
         /// </summary>
-        [JsonProperty("MatchHeaders")]
+        [Newtonsoft.Json.JsonProperty("MatchHeaders")]
         public AIGWKVMatch[] MatchHeaders{ get; set; }
 
         /// <summary>
         /// <p>是否开启跨服务fallback</p>
         /// </summary>
-        [JsonProperty("EnableCrossServiceFallback")]
+        [Newtonsoft.Json.JsonProperty("EnableCrossServiceFallback")]
         public bool? EnableCrossServiceFallback{ get; set; }
 
         /// <summary>
         /// <p>跨服务fallback配置详情</p>
         /// </summary>
-        [JsonProperty("CrossServiceFallbackConfig")]
+        [Newtonsoft.Json.JsonProperty("CrossServiceFallbackConfig")]
         public AIGWCrossServiceFallbackConfig CrossServiceFallbackConfig{ get; set; }
 
         /// <summary>
         /// <p>是否展示模型API</p>
         /// </summary>
-        [JsonProperty("DescribeCloudNativeAPIGatewayLLMModelAPI")]
+        [Newtonsoft.Json.JsonProperty("DescribeCloudNativeAPIGatewayLLMModelAPI")]
         public bool? DescribeCloudNativeAPIGatewayLLMModelAPI{ get; set; }
 
         /// <summary>
         /// <p>标签</p>
         /// </summary>
-        [JsonProperty("TagFilter")]
+        [Newtonsoft.Json.JsonProperty("TagFilter")]
         public AIGWTagFilter TagFilter{ get; set; }
 
         /// <summary>
         /// <p>日志显示相关开关</p>
         /// </summary>
-        [JsonProperty("LogConfig")]
+        [Newtonsoft.Json.JsonProperty("LogConfig")]
         public AIGWLogConfig LogConfig{ get; set; }
 
         /// <summary>
         /// <p>日志脱敏规则</p>
         /// </summary>
-        [JsonProperty("LogDesensitizeConfig")]
+        [Newtonsoft.Json.JsonProperty("LogDesensitizeConfig")]
         public AIGWLogDesensitizeConfig LogDesensitizeConfig{ get; set; }
 
         /// <summary>
         /// <p>转发脱敏规则</p>
         /// </summary>
-        [JsonProperty("ForwardDesensitizeConfig")]
+        [Newtonsoft.Json.JsonProperty("ForwardDesensitizeConfig")]
         public AIGWForwardDesensitizeConfig ForwardDesensitizeConfig{ get; set; }
 
         /// <summary>
         /// <p>rerank documents 上限</p>
         /// </summary>
-        [JsonProperty("MaxDocumentsConfig")]
+        [Newtonsoft.Json.JsonProperty("MaxDocumentsConfig")]
         public AIGWRerankMaxDocumentsConfig MaxDocumentsConfig{ get; set; }
 
         /// <summary>
         /// <p>敏感词路由配置</p>
         /// </summary>
-        [JsonProperty("SensitiveWordRoute")]
+        [Newtonsoft.Json.JsonProperty("SensitiveWordRoute")]
         public AIGWSensitiveWordRoute SensitiveWordRoute{ get; set; }
 
         /// <summary>
         /// <p>消费者组模型范围</p>
         /// </summary>
-        [JsonProperty("ConsumerGroupModelScopes")]
+        [Newtonsoft.Json.JsonProperty("ConsumerGroupModelScopes")]
         public AIGWAuthModelScopeItem[] ConsumerGroupModelScopes{ get; set; }
 
         /// <summary>
         /// <p>消费者继承的模型范围</p>
         /// </summary>
-        [JsonProperty("ConsumerInheritModelScope")]
+        [Newtonsoft.Json.JsonProperty("ConsumerInheritModelScope")]
         public AIGWConsumerModelScope ConsumerInheritModelScope{ get; set; }
 
         /// <summary>
         /// <p>消费者密钥模型范围</p>
         /// </summary>
-        [JsonProperty("SecretKeyModelScopes")]
+        [Newtonsoft.Json.JsonProperty("SecretKeyModelScopes")]
         public AIGWAuthModelScopeItem[] SecretKeyModelScopes{ get; set; }
 
         /// <summary>
         /// <p>模型API是否支持Playground调试</p>
         /// </summary>
-        [JsonProperty("PlaygroundAvailable")]
+        [Newtonsoft.Json.JsonProperty("PlaygroundAvailable")]
         public bool? PlaygroundAvailable{ get; set; }
 
         /// <summary>
         /// <p>请求优先级配置</p>
         /// </summary>
-        [JsonProperty("PriorityScheduleConfig")]
+        [Newtonsoft.Json.JsonProperty("PriorityScheduleConfig")]
         public AIGWPriorityScheduleConfig PriorityScheduleConfig{ get; set; }
 
         /// <summary>
         /// <p>消费者模型范围</p>
         /// </summary>
-        [JsonProperty("ConsumerDirectModelScopes")]
+        [Newtonsoft.Json.JsonProperty("ConsumerDirectModelScopes")]
         public AIGWAuthModelScopeItem[] ConsumerDirectModelScopes{ get; set; }
 
         /// <summary>
         /// <p>模型 API 当前配置的入口模型名路由规则，根据请求体顶层 model 字段匹配 ModelNames 中的名称或别名；未配置时不启用该入口路由规则。</p>
         /// </summary>
-        [JsonProperty("ModelNameRoute")]
+        [Newtonsoft.Json.JsonProperty("ModelNameRoute")]
         public AIGWModelNameRoute ModelNameRoute{ get; set; }
 
         /// <summary>
         /// <p>单模型 API 当前配置的顶层标准模型名称，仅适用于其关联的 TIONE 模型服务；为空表示未配置。多模型场景的标准模型名称在各路由或降级条目中返回。</p>
         /// </summary>
-        [JsonProperty("StandardModelName")]
+        [Newtonsoft.Json.JsonProperty("StandardModelName")]
         public string StandardModelName{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dnspod.V20210323.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LineGroupSum : AbstractModel
+    public class LineGroupSum : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 本次请求返回自定义线路分组个数
         /// </summary>
-        [JsonProperty("NowTotal")]
+        [Newtonsoft.Json.JsonProperty("NowTotal")]
         public ulong? NowTotal{ get; set; }
 
         /// <summary>
         /// 自定义线路分组总数
         /// </summary>
-        [JsonProperty("Total")]
+        [Newtonsoft.Json.JsonProperty("Total")]
         public ulong? Total{ get; set; }
 
         /// <summary>
         /// 还可允许添加的自定义线路分组个数
         /// </summary>
-        [JsonProperty("AvailableCount")]
+        [Newtonsoft.Json.JsonProperty("AvailableCount")]
         public ulong? AvailableCount{ get; set; }
 
 

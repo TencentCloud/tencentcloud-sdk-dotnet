@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ValueFrom : AbstractModel
+    public class ValueFrom : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// k8s env 的 FieldRef
         /// </summary>
-        [JsonProperty("FieldRef")]
+        [Newtonsoft.Json.JsonProperty("FieldRef")]
         public FieldRef FieldRef{ get; set; }
 
         /// <summary>
         /// k8s env 的 ResourceFieldRef
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ResourceFieldRef")]
+        [Newtonsoft.Json.JsonProperty("ResourceFieldRef")]
         public ResourceFieldRef ResourceFieldRef{ get; set; }
 
         /// <summary>
         /// k8s env的configMapKeyRef
         /// </summary>
-        [JsonProperty("ConfigMapKeyRef")]
+        [Newtonsoft.Json.JsonProperty("ConfigMapKeyRef")]
         public CommonRef ConfigMapKeyRef{ get; set; }
 
         /// <summary>
         /// k8s env 的 secretKeyRef
         /// </summary>
-        [JsonProperty("SecretKeyRef")]
+        [Newtonsoft.Json.JsonProperty("SecretKeyRef")]
         public CommonRef SecretKeyRef{ get; set; }
 
 

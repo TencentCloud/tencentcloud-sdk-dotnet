@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Cls.V20201016.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UserKafkaMeta : AbstractModel
+    public class UserKafkaMeta : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -38,7 +36,7 @@ namespace TencentCloud.Cls.V20201016.Models
         ///   - 3.0.0
         ///   - 3.2.0
         /// </summary>
-        [JsonProperty("KafkaVersion")]
+        [Newtonsoft.Json.JsonProperty("KafkaVersion")]
         public string KafkaVersion{ get; set; }
 
 

@@ -17,36 +17,34 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTagsRsp : AbstractModel
+    public class CreateTagsRsp : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 响应消息
         /// </summary>
-        [JsonProperty("Message")]
+        [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
         /// 创建成功的标签ID列表
         /// </summary>
-        [JsonProperty("TagIds")]
+        [Newtonsoft.Json.JsonProperty("TagIds")]
         public string[] TagIds{ get; set; }
 
         /// <summary>
         /// 标签与标签值的关联关系列表
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagIdRelation[] Tags{ get; set; }
 
         /// <summary>
         /// 每个标签的创建结果（顺序与请求 Tags[] 一一对应）
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Items")]
+        [Newtonsoft.Json.JsonProperty("Items")]
         public CreateTagResultItem[] Items{ get; set; }
 
 

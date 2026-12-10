@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyAssetScanRequest : AbstractModel
+    public class ModifyAssetScanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 扫描范围：1端口, 2端口+漏扫
         /// </summary>
-        [JsonProperty("ScanRange")]
+        [Newtonsoft.Json.JsonProperty("ScanRange")]
         public long? ScanRange{ get; set; }
 
         /// <summary>
         /// 扫描深度：'heavy', 'medium', 'light'
         /// </summary>
-        [JsonProperty("ScanDeep")]
+        [Newtonsoft.Json.JsonProperty("ScanDeep")]
         public string ScanDeep{ get; set; }
 
         /// <summary>
         /// 扫描类型：1立即扫描 2 周期任务
         /// </summary>
-        [JsonProperty("RangeType")]
+        [Newtonsoft.Json.JsonProperty("RangeType")]
         public long? RangeType{ get; set; }
 
         /// <summary>
         /// RangeType为2 是必须添加，定时任务时间
         /// </summary>
-        [JsonProperty("ScanPeriod")]
+        [Newtonsoft.Json.JsonProperty("ScanPeriod")]
         public string ScanPeriod{ get; set; }
 
         /// <summary>
         /// 立即扫描这个字段传过滤的扫描集合
         /// </summary>
-        [JsonProperty("ScanFilterIp")]
+        [Newtonsoft.Json.JsonProperty("ScanFilterIp")]
         public string[] ScanFilterIp{ get; set; }
 
         /// <summary>
         /// 1全量2单个
         /// </summary>
-        [JsonProperty("ScanType")]
+        [Newtonsoft.Json.JsonProperty("ScanType")]
         public long? ScanType{ get; set; }
 
 

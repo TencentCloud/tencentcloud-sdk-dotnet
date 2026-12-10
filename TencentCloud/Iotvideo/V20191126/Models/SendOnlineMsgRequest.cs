@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendOnlineMsgRequest : AbstractModel
+    public class SendOnlineMsgRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备TID
         /// </summary>
-        [JsonProperty("Tid")]
+        [Newtonsoft.Json.JsonProperty("Tid")]
         public string Tid{ get; set; }
 
         /// <summary>
         /// 如果设备处于休眠状态，是否唤醒设备
         /// </summary>
-        [JsonProperty("Wakeup")]
+        [Newtonsoft.Json.JsonProperty("Wakeup")]
         public bool? Wakeup{ get; set; }
 
         /// <summary>
@@ -42,19 +40,19 @@ namespace TencentCloud.Iotvideo.V20191126.Models
         /// 1：要求设备确认消息已接收,或等待超时后返回;
         /// 2：要求设备进行响应处理,收到设备的响应数据后,将设备响应数据回应给请求方;
         /// </summary>
-        [JsonProperty("WaitResp")]
+        [Newtonsoft.Json.JsonProperty("WaitResp")]
         public ulong? WaitResp{ get; set; }
 
         /// <summary>
         /// 消息主题
         /// </summary>
-        [JsonProperty("MsgTopic")]
+        [Newtonsoft.Json.JsonProperty("MsgTopic")]
         public string MsgTopic{ get; set; }
 
         /// <summary>
         /// 消息内容，最大长度不超过8k字节
         /// </summary>
-        [JsonProperty("MsgContent")]
+        [Newtonsoft.Json.JsonProperty("MsgContent")]
         public string MsgContent{ get; set; }
 
 

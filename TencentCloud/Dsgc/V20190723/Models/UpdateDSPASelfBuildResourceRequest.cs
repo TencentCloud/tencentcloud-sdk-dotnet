@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateDSPASelfBuildResourceRequest : AbstractModel
+    public class UpdateDSPASelfBuildResourceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// DSPA实例ID。
         /// </summary>
-        [JsonProperty("DspaId")]
+        [Newtonsoft.Json.JsonProperty("DspaId")]
         public string DspaId{ get; set; }
 
         /// <summary>
         /// 云资源名称，如果是通过CVM访问则填写CVM的资源ID，如果是通过LB访问则填写LB的资源ID。
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 资源绑定的端口，为0则表示不更新。
         /// </summary>
-        [JsonProperty("ResourceVPort")]
+        [Newtonsoft.Json.JsonProperty("ResourceVPort")]
         public ulong? ResourceVPort{ get; set; }
 
         /// <summary>
         /// 账户名，为空则表示不更新。
         /// UserName和Password必须同时填写或同时为空。
         /// </summary>
-        [JsonProperty("UserName")]
+        [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
         /// 账户密码，为空则表示不更新。
         /// UserName和Password必须同时填写或同时为空。
         /// </summary>
-        [JsonProperty("Password")]
+        [Newtonsoft.Json.JsonProperty("Password")]
         public string Password{ get; set; }
 
         /// <summary>
         /// 授权范围：all 授权全部  manual：手动指定
         /// </summary>
-        [JsonProperty("AuthRange")]
+        [Newtonsoft.Json.JsonProperty("AuthRange")]
         public string AuthRange{ get; set; }
 
         /// <summary>
         /// 自建数据资产的名称，支持修改
         /// </summary>
-        [JsonProperty("ResourceName")]
+        [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
 

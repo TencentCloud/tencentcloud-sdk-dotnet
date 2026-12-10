@@ -17,101 +17,99 @@
 
 namespace TencentCloud.Cwp.V20180228.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReverseShellRuleAggregation : AbstractModel
+    public class ReverseShellRuleAggregation : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 规则ID
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
         /// 客户端ID
         /// </summary>
-        [JsonProperty("UuidHostips")]
+        [Newtonsoft.Json.JsonProperty("UuidHostips")]
         public UuidHostip[] UuidHostips{ get; set; }
 
         /// <summary>
         /// 进程名称
         /// </summary>
-        [JsonProperty("ProcessName")]
+        [Newtonsoft.Json.JsonProperty("ProcessName")]
         public string ProcessName{ get; set; }
 
         /// <summary>
         /// 目标IP
         /// </summary>
-        [JsonProperty("DestIp")]
+        [Newtonsoft.Json.JsonProperty("DestIp")]
         public string DestIp{ get; set; }
 
         /// <summary>
         /// 目标端口
         /// </summary>
-        [JsonProperty("DestPort")]
+        [Newtonsoft.Json.JsonProperty("DestPort")]
         public string DestPort{ get; set; }
 
         /// <summary>
         /// 操作人
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 是否全局规则
         /// </summary>
-        [JsonProperty("IsGlobal")]
+        [Newtonsoft.Json.JsonProperty("IsGlobal")]
         public ulong? IsGlobal{ get; set; }
 
         /// <summary>
         /// 状态 (0: 有效 1: 无效)
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
         /// 创建时间
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 修改时间
         /// </summary>
-        [JsonProperty("ModifyTime")]
+        [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
         /// 加白方式， 0:常规加白 1:正则加白
         /// </summary>
-        [JsonProperty("WhiteType")]
+        [Newtonsoft.Json.JsonProperty("WhiteType")]
         public ulong? WhiteType{ get; set; }
 
         /// <summary>
         /// 正则表达式
         /// </summary>
-        [JsonProperty("RuleRegexp")]
+        [Newtonsoft.Json.JsonProperty("RuleRegexp")]
         public string RuleRegexp{ get; set; }
 
         /// <summary>
         /// 处理历史事件， 0:不处理 1:处理
         /// </summary>
-        [JsonProperty("HandleHistory")]
+        [Newtonsoft.Json.JsonProperty("HandleHistory")]
         public ulong? HandleHistory{ get; set; }
 
         /// <summary>
         /// 批次id
         /// </summary>
-        [JsonProperty("GroupID")]
+        [Newtonsoft.Json.JsonProperty("GroupID")]
         public string GroupID{ get; set; }
 
         /// <summary>
         /// 应用资产，描述服务器数量，全局时候为：全部服务器
         /// </summary>
-        [JsonProperty("MachinesNums")]
+        [Newtonsoft.Json.JsonProperty("MachinesNums")]
         public string MachinesNums{ get; set; }
 
 

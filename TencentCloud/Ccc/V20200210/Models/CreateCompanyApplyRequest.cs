@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Ccc.V20200210.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCompanyApplyRequest : AbstractModel
+    public class CreateCompanyApplyRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业资质信息
         /// </summary>
-        [JsonProperty("CompanyInfo")]
+        [Newtonsoft.Json.JsonProperty("CompanyInfo")]
         public CompanyApplyInfo CompanyInfo{ get; set; }
 
 

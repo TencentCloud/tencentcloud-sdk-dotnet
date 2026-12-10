@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteFoldersRequest : AbstractModel
+    public class DeleteFoldersRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 需删除的文件夹唯一ID
         /// </summary>
-        [JsonProperty("FolderIds")]
+        [Newtonsoft.Json.JsonProperty("FolderIds")]
         public string[] FolderIds{ get; set; }
 
         /// <summary>
         /// 文件夹类型，0是任务文件夹，1是依赖文件夹
         /// </summary>
-        [JsonProperty("FolderType")]
+        [Newtonsoft.Json.JsonProperty("FolderType")]
         public long? FolderType{ get; set; }
 
         /// <summary>
         /// 工作空间 SerialId
         /// </summary>
-        [JsonProperty("WorkSpaceId")]
+        [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
 

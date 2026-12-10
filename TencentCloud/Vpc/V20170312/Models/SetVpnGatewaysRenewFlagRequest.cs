@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SetVpnGatewaysRenewFlagRequest : AbstractModel
+    public class SetVpnGatewaysRenewFlagRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// VPNGW字符型ID列表。可通过[DescribeVpnGateways](https://cloud.tencent.com/document/api/215/17514)接口返回值VpnGatewaySet中的VpnGatewayId获取，只能选择包年包月的VPN实例。
         /// </summary>
-        [JsonProperty("VpnGatewayIds")]
+        [Newtonsoft.Json.JsonProperty("VpnGatewayIds")]
         public string[] VpnGatewayIds{ get; set; }
 
         /// <summary>
         /// 自动续费标记 [0, 1, 2]
         /// 0表示默认状态(初始状态)， 1表示自动续费，2表示明确不自动续费。
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// VPNGW类型['IPSEC', 'SSL']， 默认为IPSEC。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
 

@@ -17,89 +17,87 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SimpleApplication : AbstractModel
+    public class SimpleApplication : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用ID
         /// </summary>
-        [JsonProperty("ApplicationId")]
+        [Newtonsoft.Json.JsonProperty("ApplicationId")]
         public string ApplicationId{ get; set; }
 
         /// <summary>
         /// 应用名称
         /// </summary>
-        [JsonProperty("ApplicationName")]
+        [Newtonsoft.Json.JsonProperty("ApplicationName")]
         public string ApplicationName{ get; set; }
 
         /// <summary>
         /// 应用类型
         /// </summary>
-        [JsonProperty("ApplicationType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationType")]
         public string ApplicationType{ get; set; }
 
         /// <summary>
         /// 应用微服务类型
         /// </summary>
-        [JsonProperty("MicroserviceType")]
+        [Newtonsoft.Json.JsonProperty("MicroserviceType")]
         public string MicroserviceType{ get; set; }
 
         /// <summary>
         /// ApplicationDesc
         /// </summary>
-        [JsonProperty("ApplicationDesc")]
+        [Newtonsoft.Json.JsonProperty("ApplicationDesc")]
         public string ApplicationDesc{ get; set; }
 
         /// <summary>
         /// ProgLang
         /// </summary>
-        [JsonProperty("ProgLang")]
+        [Newtonsoft.Json.JsonProperty("ProgLang")]
         public string ProgLang{ get; set; }
 
         /// <summary>
         /// ApplicationResourceType
         /// </summary>
-        [JsonProperty("ApplicationResourceType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationResourceType")]
         public string ApplicationResourceType{ get; set; }
 
         /// <summary>
         /// CreateTime
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// UpdateTime
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// ApigatewayServiceId
         /// </summary>
-        [JsonProperty("ApigatewayServiceId")]
+        [Newtonsoft.Json.JsonProperty("ApigatewayServiceId")]
         public string ApigatewayServiceId{ get; set; }
 
         /// <summary>
         /// ApplicationRuntimeType
         /// </summary>
-        [JsonProperty("ApplicationRuntimeType")]
+        [Newtonsoft.Json.JsonProperty("ApplicationRuntimeType")]
         public string ApplicationRuntimeType{ get; set; }
 
         /// <summary>
         /// Apm业务系统id
         /// </summary>
-        [JsonProperty("AmpInstanceId")]
+        [Newtonsoft.Json.JsonProperty("AmpInstanceId")]
         public string AmpInstanceId{ get; set; }
 
         /// <summary>
         /// Apm业务系统Name
         /// </summary>
-        [JsonProperty("ApmInstanceName")]
+        [Newtonsoft.Json.JsonProperty("ApmInstanceName")]
         public string ApmInstanceName{ get; set; }
 
 

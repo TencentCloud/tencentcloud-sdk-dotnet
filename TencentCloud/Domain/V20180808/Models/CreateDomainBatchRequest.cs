@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateDomainBatchRequest : AbstractModel
+    public class CreateDomainBatchRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板ID。详情请查看：[获取模板列表](https://cloud.tencent.com/document/product/242/48940)
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }
 
         /// <summary>
         /// 购买域名的年限，可选值：[1-10]
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }
 
         /// <summary>
         /// 批量购买的域名,最多为4000个
         /// </summary>
-        [JsonProperty("Domains")]
+        [Newtonsoft.Json.JsonProperty("Domains")]
         public string[] Domains{ get; set; }
 
         /// <summary>
         /// 付费模式 0手动在线付费，1使用余额付费，2使用特惠包
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
@@ -53,43 +51,43 @@ namespace TencentCloud.Domain.V20180808.Models
         /// 0 表示关闭，不自动续费（默认值）
         /// 1 表示开启，将自动续费
         /// </summary>
-        [JsonProperty("AutoRenewFlag")]
+        [Newtonsoft.Json.JsonProperty("AutoRenewFlag")]
         public long? AutoRenewFlag{ get; set; }
 
         /// <summary>
         /// 使用的特惠包ID，PayMode为2时必填
         /// </summary>
-        [JsonProperty("PackageResourceId")]
+        [Newtonsoft.Json.JsonProperty("PackageResourceId")]
         public string PackageResourceId{ get; set; }
 
         /// <summary>
         /// 是否开启更新锁：0=默认不开启，1=开启
         /// </summary>
-        [JsonProperty("UpdateProhibition")]
+        [Newtonsoft.Json.JsonProperty("UpdateProhibition")]
         public long? UpdateProhibition{ get; set; }
 
         /// <summary>
         /// 是否开启转移锁：0=默认不开启，1=开启
         /// </summary>
-        [JsonProperty("TransferProhibition")]
+        [Newtonsoft.Json.JsonProperty("TransferProhibition")]
         public long? TransferProhibition{ get; set; }
 
         /// <summary>
         /// 渠道来源，pc/miniprogram/h5等
         /// </summary>
-        [JsonProperty("ChannelFrom")]
+        [Newtonsoft.Json.JsonProperty("ChannelFrom")]
         public string ChannelFrom{ get; set; }
 
         /// <summary>
         /// 订单来源，common正常/dianshi_active点石活动等
         /// </summary>
-        [JsonProperty("OrderFrom")]
+        [Newtonsoft.Json.JsonProperty("OrderFrom")]
         public string OrderFrom{ get; set; }
 
         /// <summary>
         /// 活动id
         /// </summary>
-        [JsonProperty("ActivityId")]
+        [Newtonsoft.Json.JsonProperty("ActivityId")]
         public string ActivityId{ get; set; }
 
 

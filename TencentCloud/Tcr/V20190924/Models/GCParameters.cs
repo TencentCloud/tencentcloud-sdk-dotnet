@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tcr.V20190924.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GCParameters : AbstractModel
+    public class GCParameters : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模拟运行
         /// </summary>
-        [JsonProperty("Dryrun")]
+        [Newtonsoft.Json.JsonProperty("Dryrun")]
         public bool? Dryrun{ get; set; }
 
 

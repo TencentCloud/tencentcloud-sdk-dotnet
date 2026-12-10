@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HarnessVersionReference : AbstractModel
+    public class HarnessVersionReference : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Harness 引擎标识，原样使用 DescribeHarnessEngineList 返回的 HarnessEngine，例如 pi。</p><p>参数格式：必填，1 至 128 字符，区分大小写，不含空白、通配符或范围表达式。与同一对象的 HarnessEngineVersion 共同标识支持的版本。</p>
         /// </summary>
-        [JsonProperty("HarnessEngine")]
+        [Newtonsoft.Json.JsonProperty("HarnessEngine")]
         public string HarnessEngine{ get; set; }
 
         /// <summary>
         /// <p>Harness 引擎的具体版本，原样使用 DescribeHarnessEngineList 返回的 HarnessEngineVersion，例如 1.3.0。</p><p>参数格式：必填，1 至 128 字符，区分大小写，不含空白、通配符或版本范围。必须与同一个对象的 HarnessEngine 精确匹配；不能只比较版本号，也不自行拼接标识。</p>
         /// </summary>
-        [JsonProperty("HarnessEngineVersion")]
+        [Newtonsoft.Json.JsonProperty("HarnessEngineVersion")]
         public string HarnessEngineVersion{ get; set; }
 
 

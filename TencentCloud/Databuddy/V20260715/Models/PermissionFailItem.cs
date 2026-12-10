@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Databuddy.V20260715.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PermissionFailItem : AbstractModel
+    public class PermissionFailItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 失败的授权项
         /// </summary>
-        [JsonProperty("Grant")]
+        [Newtonsoft.Json.JsonProperty("Grant")]
         public PermissionGrantItem Grant{ get; set; }
 
         /// <summary>
         /// 失败原因
         /// </summary>
-        [JsonProperty("FailReason")]
+        [Newtonsoft.Json.JsonProperty("FailReason")]
         public string FailReason{ get; set; }
 
 

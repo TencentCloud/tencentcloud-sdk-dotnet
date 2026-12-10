@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mna.V20210119.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetNetMonitorByNameResponse : AbstractModel
+    public class GetNetMonitorByNameResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 监控数据
         /// </summary>
-        [JsonProperty("MonitorData")]
+        [Newtonsoft.Json.JsonProperty("MonitorData")]
         public MonitorData[] MonitorData{ get; set; }
 
         /// <summary>
@@ -37,13 +35,13 @@ namespace TencentCloud.Mna.V20210119.Models
         /// EU=欧洲
         /// AM=美洲
         /// </summary>
-        [JsonProperty("AccessRegion")]
+        [Newtonsoft.Json.JsonProperty("AccessRegion")]
         public string AccessRegion{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

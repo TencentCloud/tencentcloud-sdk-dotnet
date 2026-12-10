@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Vpc.V20170312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NatGatewayFlowMonitorDetail : AbstractModel
+    public class NatGatewayFlowMonitorDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 来源`IP`。
         /// </summary>
-        [JsonProperty("PrivateIpAddress")]
+        [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
         /// 入包量。
         /// </summary>
-        [JsonProperty("InPkg")]
+        [Newtonsoft.Json.JsonProperty("InPkg")]
         public ulong? InPkg{ get; set; }
 
         /// <summary>
         /// 出包量。
         /// </summary>
-        [JsonProperty("OutPkg")]
+        [Newtonsoft.Json.JsonProperty("OutPkg")]
         public ulong? OutPkg{ get; set; }
 
         /// <summary>
         /// 入流量，单位：`Byte`。
         /// </summary>
-        [JsonProperty("InTraffic")]
+        [Newtonsoft.Json.JsonProperty("InTraffic")]
         public ulong? InTraffic{ get; set; }
 
         /// <summary>
         /// 出流量，单位：`Byte`。
         /// </summary>
-        [JsonProperty("OutTraffic")]
+        [Newtonsoft.Json.JsonProperty("OutTraffic")]
         public ulong? OutTraffic{ get; set; }
 
         /// <summary>
         /// 并发连接数。仅标准型nat支持此参数。
         /// </summary>
-        [JsonProperty("ConcurrentConnectionCount")]
+        [Newtonsoft.Json.JsonProperty("ConcurrentConnectionCount")]
         public ulong? ConcurrentConnectionCount{ get; set; }
 
         /// <summary>
         /// 新建连接速率。仅标准型nat支持此参数。
         /// </summary>
-        [JsonProperty("NewConnectionRate")]
+        [Newtonsoft.Json.JsonProperty("NewConnectionRate")]
         public ulong? NewConnectionRate{ get; set; }
 
 

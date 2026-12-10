@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeNotebookSessionStatementRequest : AbstractModel
+    public class DescribeNotebookSessionStatementRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// Session唯一标识
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// Session Statement唯一标识
         /// </summary>
-        [JsonProperty("StatementId")]
+        [Newtonsoft.Json.JsonProperty("StatementId")]
         public string StatementId{ get; set; }
 
         /// <summary>
         /// 任务唯一标识
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
 

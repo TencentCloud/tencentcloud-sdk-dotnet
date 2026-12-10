@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeApmPrometheusRuleRequest : AbstractModel
+    public class DescribeApmPrometheusRuleRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务系统ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 按有效关联过滤，0 或不传表示不过滤
         /// </summary>
-        [JsonProperty("AssociationId")]
+        [Newtonsoft.Json.JsonProperty("AssociationId")]
         public long? AssociationId{ get; set; }
 
 

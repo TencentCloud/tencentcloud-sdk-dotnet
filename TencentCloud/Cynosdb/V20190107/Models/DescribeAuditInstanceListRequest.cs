@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Cynosdb.V20190107.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuditInstanceListRequest : AbstractModel
+    public class DescribeAuditInstanceListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例审计开启的状态。1-已开启审计；0-未开启审计。
         /// </summary>
-        [JsonProperty("AuditSwitch")]
+        [Newtonsoft.Json.JsonProperty("AuditSwitch")]
         public long? AuditSwitch{ get; set; }
 
         /// <summary>
         /// 查询实例列表的过滤条件。
         /// </summary>
-        [JsonProperty("Filters")]
+        [Newtonsoft.Json.JsonProperty("Filters")]
         public AuditInstanceFilters[] Filters{ get; set; }
 
         /// <summary>
         /// 实例的审计规则模式。1-规则审计；0-全审计。
         /// </summary>
-        [JsonProperty("AuditMode")]
+        [Newtonsoft.Json.JsonProperty("AuditMode")]
         public long? AuditMode{ get; set; }
 
         /// <summary>
         /// 单次请求返回的数量。默认值为30，最大值为 100。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量，默认值为 0。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
 

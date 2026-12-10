@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Sms.V20210111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SendMultiGlobalSmsRequest : AbstractModel
+    public class SendMultiGlobalSmsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>短信 SdkAppId，在 <a href="https://console.cloud.tencent.com/smsv2/app-manage">短信控制台</a>  添加应用后生成的实际 SdkAppId。</p>
         /// </summary>
-        [JsonProperty("SmsSdkAppId")]
+        [Newtonsoft.Json.JsonProperty("SmsSdkAppId")]
         public string SmsSdkAppId{ get; set; }
 
         /// <summary>
         /// <p>批量发送信息列表，单次请求最多支持200个号码且要求全为国际/港澳台号码。每个元素包含一个手机号码及其对应的模板、模板参数等信息。</p>
         /// </summary>
-        [JsonProperty("MultiSmsInfoSet")]
+        [Newtonsoft.Json.JsonProperty("MultiSmsInfoSet")]
         public MultiSmsInfo[] MultiSmsInfoSet{ get; set; }
 
 

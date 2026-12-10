@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallBackTemplateInfo : AbstractModel
+    public class CallBackTemplateInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模板 ID。
         /// </summary>
-        [JsonProperty("TemplateId")]
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
         public long? TemplateId{ get; set; }
 
         /// <summary>
         /// 模板名称。
         /// </summary>
-        [JsonProperty("TemplateName")]
+        [Newtonsoft.Json.JsonProperty("TemplateName")]
         public string TemplateName{ get; set; }
 
         /// <summary>
         /// 描述信息。
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 开播回调 URL。
         /// </summary>
-        [JsonProperty("StreamBeginNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamBeginNotifyUrl")]
         public string StreamBeginNotifyUrl{ get; set; }
 
         /// <summary>
         /// 混流回调 URL。(参数已弃用)。
         /// </summary>
-        [JsonProperty("StreamMixNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamMixNotifyUrl")]
         public string StreamMixNotifyUrl{ get; set; }
 
         /// <summary>
         /// 断流回调 URL。
         /// </summary>
-        [JsonProperty("StreamEndNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("StreamEndNotifyUrl")]
         public string StreamEndNotifyUrl{ get; set; }
 
         /// <summary>
         /// 录制文件回调 URL。
         /// </summary>
-        [JsonProperty("RecordNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordNotifyUrl")]
         public string RecordNotifyUrl{ get; set; }
 
         /// <summary>
         /// 截图回调 URL。
         /// </summary>
-        [JsonProperty("SnapshotNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("SnapshotNotifyUrl")]
         public string SnapshotNotifyUrl{ get; set; }
 
         /// <summary>
         /// 鉴黄回调 URL。
         /// </summary>
-        [JsonProperty("PornCensorshipNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PornCensorshipNotifyUrl")]
         public string PornCensorshipNotifyUrl{ get; set; }
 
         /// <summary>
         /// 回调的鉴权 key。
         /// </summary>
-        [JsonProperty("CallbackKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackKey")]
         public string CallbackKey{ get; set; }
 
         /// <summary>
         /// 推流异常回调 URL。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PushExceptionNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("PushExceptionNotifyUrl")]
         public string PushExceptionNotifyUrl{ get; set; }
 
         /// <summary>
         /// 音频审核回调 URL。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AudioAuditNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("AudioAuditNotifyUrl")]
         public string AudioAuditNotifyUrl{ get; set; }
 
         /// <summary>
         /// 录制异常回调 URL。
         /// </summary>
-        [JsonProperty("RecordExceptionNotifyUrl")]
+        [Newtonsoft.Json.JsonProperty("RecordExceptionNotifyUrl")]
         public string RecordExceptionNotifyUrl{ get; set; }
 
         /// <summary>
         /// 录制异常回调级别，可选择：error: 错误。alarm: 告警。
         /// </summary>
-        [JsonProperty("RecordExceptionLevels")]
+        [Newtonsoft.Json.JsonProperty("RecordExceptionLevels")]
         public string[] RecordExceptionLevels{ get; set; }
 
 

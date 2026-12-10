@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateAccessKeyAlarmStatusRequest : AbstractModel
+    public class UpdateAccessKeyAlarmStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 状态  0:未处理 1:已处理 2:已忽略
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 集团账号的成员id
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
         /// <summary>
         /// 告警ID列表
         /// </summary>
-        [JsonProperty("AlarmIDList")]
+        [Newtonsoft.Json.JsonProperty("AlarmIDList")]
         public long?[] AlarmIDList{ get; set; }
 
         /// <summary>
         /// 风险ID列表
         /// </summary>
-        [JsonProperty("RiskIDList")]
+        [Newtonsoft.Json.JsonProperty("RiskIDList")]
         public long?[] RiskIDList{ get; set; }
 
 

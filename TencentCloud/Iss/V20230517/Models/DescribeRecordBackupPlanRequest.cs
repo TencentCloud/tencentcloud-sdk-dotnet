@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeRecordBackupPlanRequest : AbstractModel
+    public class DescribeRecordBackupPlanRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 录像上云计划ID（从查询录像上云计划列表接口ListRecordBackupPlans中获取）
         /// </summary>
-        [JsonProperty("PlanId")]
+        [Newtonsoft.Json.JsonProperty("PlanId")]
         public string PlanId{ get; set; }
 
 

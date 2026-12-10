@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelChatDataInputInfo : AbstractModel
+    public class ModelChatDataInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Base64输入</p>
         /// </summary>
-        [JsonProperty("Data")]
+        [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
 
 

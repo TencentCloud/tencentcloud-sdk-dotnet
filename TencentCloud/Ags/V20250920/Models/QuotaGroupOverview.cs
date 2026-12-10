@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QuotaGroupOverview : AbstractModel
+    public class QuotaGroupOverview : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>配额组关联的标签键值</p>
         /// </summary>
-        [JsonProperty("Tag")]
+        [Newtonsoft.Json.JsonProperty("Tag")]
         public Tag Tag{ get; set; }
 
         /// <summary>
         /// <p>配额组名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>配额组各资源维度的配额上限</p>
         /// </summary>
-        [JsonProperty("Quota")]
+        [Newtonsoft.Json.JsonProperty("Quota")]
         public QuotaResourceInfo Quota{ get; set; }
 
         /// <summary>
         /// <p>配额组各资源维度的当前用量</p>
         /// </summary>
-        [JsonProperty("Usage")]
+        [Newtonsoft.Json.JsonProperty("Usage")]
         public QuotaResourceInfo Usage{ get; set; }
 
         /// <summary>
         /// <p>创建时间</p><p>参数格式：RFC3339 格式</p>
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// <p>最后更新时间</p><p>参数格式：RFC3339 格式</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

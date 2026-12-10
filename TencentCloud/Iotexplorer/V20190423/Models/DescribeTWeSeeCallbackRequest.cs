@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Iotexplorer.V20190423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeTWeSeeCallbackRequest : AbstractModel
+    public class DescribeTWeSeeCallbackRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 回调目标 ID
         /// </summary>
-        [JsonProperty("CallbackId")]
+        [Newtonsoft.Json.JsonProperty("CallbackId")]
         public string CallbackId{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Cfw.V20190904.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NewModeItems : AbstractModel
+    public class NewModeItems : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 新增模式下接入的vpc列表
         /// </summary>
-        [JsonProperty("VpcList")]
+        [Newtonsoft.Json.JsonProperty("VpcList")]
         public string[] VpcList{ get; set; }
 
         /// <summary>
         /// 新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
         /// </summary>
-        [JsonProperty("Eips")]
+        [Newtonsoft.Json.JsonProperty("Eips")]
         public string[] Eips{ get; set; }
 
         /// <summary>
         /// 新增模式下新增绑定的出口弹性公网ip个数，其中Eips和AddCount至少传递一个。
         /// </summary>
-        [JsonProperty("AddCount")]
+        [Newtonsoft.Json.JsonProperty("AddCount")]
         public long? AddCount{ get; set; }
 
 

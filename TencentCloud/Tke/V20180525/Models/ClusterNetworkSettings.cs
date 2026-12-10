@@ -17,97 +17,95 @@
 
 namespace TencentCloud.Tke.V20180525.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClusterNetworkSettings : AbstractModel
+    public class ClusterNetworkSettings : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用于分配集群容器和服务 IP 的 CIDR，不得与 VPC CIDR 冲突，也不得与同 VPC 内其他集群 CIDR 冲突
         /// </summary>
-        [JsonProperty("ClusterCIDR")]
+        [Newtonsoft.Json.JsonProperty("ClusterCIDR")]
         public string ClusterCIDR{ get; set; }
 
         /// <summary>
         /// 是否忽略 ClusterCIDR 冲突错误, 默认不忽略
         /// </summary>
-        [JsonProperty("IgnoreClusterCIDRConflict")]
+        [Newtonsoft.Json.JsonProperty("IgnoreClusterCIDRConflict")]
         public bool? IgnoreClusterCIDRConflict{ get; set; }
 
         /// <summary>
         /// 集群中每个Node上最大的Pod数量(默认为256)
         /// </summary>
-        [JsonProperty("MaxNodePodNum")]
+        [Newtonsoft.Json.JsonProperty("MaxNodePodNum")]
         public ulong? MaxNodePodNum{ get; set; }
 
         /// <summary>
         /// 集群最大的service数量(默认为256)
         /// </summary>
-        [JsonProperty("MaxClusterServiceNum")]
+        [Newtonsoft.Json.JsonProperty("MaxClusterServiceNum")]
         public ulong? MaxClusterServiceNum{ get; set; }
 
         /// <summary>
         /// 是否启用IPVS(默认不开启)
         /// </summary>
-        [JsonProperty("Ipvs")]
+        [Newtonsoft.Json.JsonProperty("Ipvs")]
         public bool? Ipvs{ get; set; }
 
         /// <summary>
         /// 集群的VPCID（如果创建空集群，为必传值，否则自动设置为和集群的节点保持一致）
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 网络插件是否启用CNI(默认开启)
         /// </summary>
-        [JsonProperty("Cni")]
+        [Newtonsoft.Json.JsonProperty("Cni")]
         public bool? Cni{ get; set; }
 
         /// <summary>
         /// service的网络模式，当前参数只适用于ipvs+bpf模式
         /// </summary>
-        [JsonProperty("KubeProxyMode")]
+        [Newtonsoft.Json.JsonProperty("KubeProxyMode")]
         public string KubeProxyMode{ get; set; }
 
         /// <summary>
         /// 用于分配service的IP range，不得与 VPC CIDR 冲突，也不得与同 VPC 内其他集群 CIDR 冲突
         /// </summary>
-        [JsonProperty("ServiceCIDR")]
+        [Newtonsoft.Json.JsonProperty("ServiceCIDR")]
         public string ServiceCIDR{ get; set; }
 
         /// <summary>
         /// 集群关联的容器子网
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Subnets")]
+        [Newtonsoft.Json.JsonProperty("Subnets")]
         public string[] Subnets{ get; set; }
 
         /// <summary>
         /// 是否忽略 ServiceCIDR 冲突错误, 仅在 VPC-CNI 模式生效，默认不忽略
         /// </summary>
-        [JsonProperty("IgnoreServiceCIDRConflict")]
+        [Newtonsoft.Json.JsonProperty("IgnoreServiceCIDRConflict")]
         public bool? IgnoreServiceCIDRConflict{ get; set; }
 
         /// <summary>
         /// 集群VPC-CNI模式是否为非双栈集群，默认false，非双栈。
         /// </summary>
-        [JsonProperty("IsDualStack")]
+        [Newtonsoft.Json.JsonProperty("IsDualStack")]
         public bool? IsDualStack{ get; set; }
 
         /// <summary>
         /// 用于分配service的IP range，由系统自动分配
         /// </summary>
-        [JsonProperty("Ipv6ServiceCIDR")]
+        [Newtonsoft.Json.JsonProperty("Ipv6ServiceCIDR")]
         public string Ipv6ServiceCIDR{ get; set; }
 
         /// <summary>
         /// 集群Cilium Mode配置
         /// - clusterIP
         /// </summary>
-        [JsonProperty("CiliumMode")]
+        [Newtonsoft.Json.JsonProperty("CiliumMode")]
         public string CiliumMode{ get; set; }
 
         /// <summary>
@@ -115,13 +113,13 @@ namespace TencentCloud.Tke.V20180525.Models
         /// - 容器网络插件为CiliumOverlay。
         /// - 支持CDC的托管集群，且网络插件为VPC-CNI。
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 是否启用了 DataPlaneV2（cilium替代kube-proxy）
         /// </summary>
-        [JsonProperty("DataPlaneV2")]
+        [Newtonsoft.Json.JsonProperty("DataPlaneV2")]
         public bool? DataPlaneV2{ get; set; }
 
 

@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Es.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KibanaPublicAcl : AbstractModel
+    public class KibanaPublicAcl : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// kibana访问白名单
         /// </summary>
-        [JsonProperty("WhiteIpList")]
+        [Newtonsoft.Json.JsonProperty("WhiteIpList")]
         public string[] WhiteIpList{ get; set; }
 
 

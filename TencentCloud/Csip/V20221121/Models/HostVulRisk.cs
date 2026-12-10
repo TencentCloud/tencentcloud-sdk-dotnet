@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class HostVulRisk : AbstractModel
+    public class HostVulRisk : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>风险记录 ID（host_vul_risk.id）</p>
         /// </summary>
-        [JsonProperty("RiskID")]
+        [Newtonsoft.Json.JsonProperty("RiskID")]
         public ulong? RiskID{ get; set; }
 
         /// <summary>
         /// <p>受影响主机数</p>
         /// </summary>
-        [JsonProperty("EffectHostCount")]
+        [Newtonsoft.Json.JsonProperty("EffectHostCount")]
         public ulong? EffectHostCount{ get; set; }
 
         /// <summary>
         /// <p>最近扫描时间<br>参数格式：YYYY-MM-DD HH:mm:ss</p>
         /// </summary>
-        [JsonProperty("LatestScanTime")]
+        [Newtonsoft.Json.JsonProperty("LatestScanTime")]
         public string LatestScanTime{ get; set; }
 
         /// <summary>
         /// <p>所属账号列表</p>
         /// </summary>
-        [JsonProperty("Account")]
+        [Newtonsoft.Json.JsonProperty("Account")]
         public AccountBriefInfo[] Account{ get; set; }
 
         /// <summary>
         /// <p>漏洞防御状态<br>枚举值：<br>ENABLED：已开启<br>NOT_SUPPORTED：不支持<br>NOT_ENABLED：未开启</p>
         /// </summary>
-        [JsonProperty("DefendStatus")]
+        [Newtonsoft.Json.JsonProperty("DefendStatus")]
         public string DefendStatus{ get; set; }
 
         /// <summary>
         /// <p>修复状态<br>枚举值：<br>PENDING：待修复<br>SCANNING：扫描中<br>FIXED：已修复<br>IGNORED：已加白<br>FIXING：修复中<br>FIX_FAILED：修复失败<br>NOTSCAN：未扫描<br>WITHOUT_RISK：无风险<br>NEED_REBOOT：修复待重启</p>
         /// </summary>
-        [JsonProperty("RiskStatus")]
+        [Newtonsoft.Json.JsonProperty("RiskStatus")]
         public string RiskStatus{ get; set; }
 
         /// <summary>
         /// <p>漏洞详细信息</p>
         /// </summary>
-        [JsonProperty("VulDetail")]
+        [Newtonsoft.Json.JsonProperty("VulDetail")]
         public VulDetailInfo VulDetail{ get; set; }
 
         /// <summary>
         /// <p>修复任务ID</p>
         /// </summary>
-        [JsonProperty("FixTaskId")]
+        [Newtonsoft.Json.JsonProperty("FixTaskId")]
         public string FixTaskId{ get; set; }
 
         /// <summary>
         /// <p>当前用户可见范围内存在至少一台支持自动修复的主机时为 1，否则为 0</p><p>单位：1</p>
         /// </summary>
-        [JsonProperty("SupportAutoFix")]
+        [Newtonsoft.Json.JsonProperty("SupportAutoFix")]
         public ulong? SupportAutoFix{ get; set; }
 
 

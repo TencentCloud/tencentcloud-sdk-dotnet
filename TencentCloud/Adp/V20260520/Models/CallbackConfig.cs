@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CallbackConfig : AbstractModel
+    public class CallbackConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>回调AESKey</p>
         /// </summary>
-        [JsonProperty("CallbackAesKey")]
+        [Newtonsoft.Json.JsonProperty("CallbackAesKey")]
         public string CallbackAesKey{ get; set; }
 
         /// <summary>
         /// <p>回调Token</p>
         /// </summary>
-        [JsonProperty("CallbackToken")]
+        [Newtonsoft.Json.JsonProperty("CallbackToken")]
         public string CallbackToken{ get; set; }
 
         /// <summary>
         /// <p>回调URL</p>
         /// </summary>
-        [JsonProperty("CallbackUrl")]
+        [Newtonsoft.Json.JsonProperty("CallbackUrl")]
         public string CallbackUrl{ get; set; }
 
 

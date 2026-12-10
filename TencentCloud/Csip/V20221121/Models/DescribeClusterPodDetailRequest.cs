@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Csip.V20221121.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeClusterPodDetailRequest : AbstractModel
+    public class DescribeClusterPodDetailRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>Pod 唯一 ID</p>
         /// </summary>
-        [JsonProperty("UniqueID")]
+        [Newtonsoft.Json.JsonProperty("UniqueID")]
         public string UniqueID{ get; set; }
 
         /// <summary>
         /// <p>集团账号的成员id</p>
         /// </summary>
-        [JsonProperty("MemberId")]
+        [Newtonsoft.Json.JsonProperty("MemberId")]
         public string[] MemberId{ get; set; }
 
 

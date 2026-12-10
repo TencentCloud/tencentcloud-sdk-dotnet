@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tbaas.V20180416.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryFabricChaincodeResponse : AbstractModel
+    public class QueryFabricChaincodeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 交易ID
         /// </summary>
-        [JsonProperty("TxId")]
+        [Newtonsoft.Json.JsonProperty("TxId")]
         public string TxId{ get; set; }
 
         /// <summary>
         /// 交易状态
         /// </summary>
-        [JsonProperty("TxStatus")]
+        [Newtonsoft.Json.JsonProperty("TxStatus")]
         public string TxStatus{ get; set; }
 
         /// <summary>
         /// 交易结果
         /// </summary>
-        [JsonProperty("TxResult")]
+        [Newtonsoft.Json.JsonProperty("TxResult")]
         public string TxResult{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

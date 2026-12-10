@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Oceanus.V20190422.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class JobInstanceForSubmissionLog : AbstractModel
+    public class JobInstanceForSubmissionLog : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例的Id, 按照启动的时间顺序，从1开始
         /// </summary>
-        [JsonProperty("RunningOrderId")]
+        [Newtonsoft.Json.JsonProperty("RunningOrderId")]
         public long? RunningOrderId{ get; set; }
 
         /// <summary>
         /// 作业实例的启动时间
         /// </summary>
-        [JsonProperty("JobInstanceStartTime")]
+        [Newtonsoft.Json.JsonProperty("JobInstanceStartTime")]
         public string JobInstanceStartTime{ get; set; }
 
         /// <summary>
         /// 作业实例启动的时间（毫秒）
         /// </summary>
-        [JsonProperty("StartingMillis")]
+        [Newtonsoft.Json.JsonProperty("StartingMillis")]
         public long? StartingMillis{ get; set; }
 
 

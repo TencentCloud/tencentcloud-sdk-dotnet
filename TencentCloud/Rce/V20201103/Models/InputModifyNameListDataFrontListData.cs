@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputModifyNameListDataFrontListData : AbstractModel
+    public class InputModifyNameListDataFrontListData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名单数据集合
         /// </summary>
-        [JsonProperty("DataList")]
+        [Newtonsoft.Json.JsonProperty("DataList")]
         public InputModifyNameListDataFront[] DataList{ get; set; }
 
 

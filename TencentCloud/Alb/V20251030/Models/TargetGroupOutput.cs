@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Alb.V20251030.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TargetGroupOutput : AbstractModel
+    public class TargetGroupOutput : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 创建时间。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
         /// 健康检查配置。
         /// </summary>
-        [JsonProperty("HealthCheckConfig")]
+        [Newtonsoft.Json.JsonProperty("HealthCheckConfig")]
         public HealthCheckConfig HealthCheckConfig{ get; set; }
 
         /// <summary>
         /// 是否开启长连接。
         /// </summary>
-        [JsonProperty("KeepaliveEnabled")]
+        [Newtonsoft.Json.JsonProperty("KeepaliveEnabled")]
         public bool? KeepaliveEnabled{ get; set; }
 
         /// <summary>
@@ -49,43 +47,43 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **GRPC**：支持绑定HTTPS类型的监听器
         /// - **GRPCS**：支持绑定HTTPS类型的监听器
         /// </summary>
-        [JsonProperty("Protocol")]
+        [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
         /// 目标组关联的负载均衡数量。
         /// </summary>
-        [JsonProperty("RelatedLoadBalancersCount")]
+        [Newtonsoft.Json.JsonProperty("RelatedLoadBalancersCount")]
         public long? RelatedLoadBalancersCount{ get; set; }
 
         /// <summary>
         /// 调度算法。
         /// </summary>
-        [JsonProperty("SchedulerAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("SchedulerAlgorithm")]
         public string SchedulerAlgorithm{ get; set; }
 
         /// <summary>
         /// 会话保持配置。
         /// </summary>
-        [JsonProperty("StickySessionConfig")]
+        [Newtonsoft.Json.JsonProperty("StickySessionConfig")]
         public StickySessionConfig StickySessionConfig{ get; set; }
 
         /// <summary>
         /// 标签。
         /// </summary>
-        [JsonProperty("Tags")]
+        [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }
 
         /// <summary>
         /// 目标组 ID，格式为 lbtg- 后接 8 位字母数字。
         /// </summary>
-        [JsonProperty("TargetGroupId")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupId")]
         public string TargetGroupId{ get; set; }
 
         /// <summary>
         /// 目标组名称。默认为目标组ID。长度为 **1-255** 个字符，可包含数字、大小写字母、中文、半角句号（.）、下划线（_）和短划线（-）。
         /// </summary>
-        [JsonProperty("TargetGroupName")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupName")]
         public string TargetGroupName{ get; set; }
 
         /// <summary>
@@ -95,20 +93,20 @@ namespace TencentCloud.Alb.V20251030.Models
         /// - **Active**: 运行中。
         /// - **Configuring**：配置变更中。
         /// </summary>
-        [JsonProperty("TargetGroupStatus")]
+        [Newtonsoft.Json.JsonProperty("TargetGroupStatus")]
         public string TargetGroupStatus{ get; set; }
 
         /// <summary>
         /// 目标组类型。取值：
         /// - **Instance**：Cvm服务器类型或Eni弹性网卡类型
         /// </summary>
-        [JsonProperty("TargetType")]
+        [Newtonsoft.Json.JsonProperty("TargetType")]
         public string TargetType{ get; set; }
 
         /// <summary>
         /// 私有网络 ID。
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
 

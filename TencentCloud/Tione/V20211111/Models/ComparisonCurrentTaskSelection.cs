@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ComparisonCurrentTaskSelection : AbstractModel
+    public class ComparisonCurrentTaskSelection : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型身份
         /// </summary>
-        [JsonProperty("Model")]
+        [Newtonsoft.Json.JsonProperty("Model")]
         public ComparisonModelIdentity Model{ get; set; }
 
         /// <summary>
         /// 评测类别，QUALITY 为效果评测、EFFICIENCY 为性能评测
         /// </summary>
-        [JsonProperty("Category")]
+        [Newtonsoft.Json.JsonProperty("Category")]
         public string Category{ get; set; }
 
         /// <summary>
         /// 评测模板ID，与模型身份、评测类别共同定位一个对比分组
         /// </summary>
-        [JsonProperty("EvaluationTemplateId")]
+        [Newtonsoft.Json.JsonProperty("EvaluationTemplateId")]
         public string EvaluationTemplateId{ get; set; }
 
         /// <summary>
         /// 该分组使用的执行记录ID；必须落在该分组的候选执行记录里，否则报参数错误
         /// </summary>
-        [JsonProperty("TaskId")]
+        [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
         /// 必须使用 Context 为当前 TaskId 返回的值，从 0 开始
         /// </summary>
-        [JsonProperty("ModelIndex")]
+        [Newtonsoft.Json.JsonProperty("ModelIndex")]
         public long? ModelIndex{ get; set; }
 
 

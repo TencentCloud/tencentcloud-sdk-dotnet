@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Thpc.V20230321.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateScheduledActionRequest : AbstractModel
+    public class CreateScheduledActionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>集群 ID。</p>
         /// </summary>
-        [JsonProperty("ClusterId")]
+        [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
         /// <p>队列名称。</p>
         /// </summary>
-        [JsonProperty("QueueName")]
+        [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
         /// <p>定时伸缩任务名称。</p>
         /// </summary>
-        [JsonProperty("ScheduledActionName")]
+        [Newtonsoft.Json.JsonProperty("ScheduledActionName")]
         public string ScheduledActionName{ get; set; }
 
         /// <summary>
         /// <p>定时伸缩任务生效起始时间，格式：YYYY-MM-DD HH:MM:SS。</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// <p>定时触发后队列期望节点数。</p>
         /// </summary>
-        [JsonProperty("DesiredCapacity")]
+        [Newtonsoft.Json.JsonProperty("DesiredCapacity")]
         public long? DesiredCapacity{ get; set; }
 
         /// <summary>
         /// <p>定时伸缩任务生效结束时间，格式：YYYY-MM-DD HH:MM:SS。不传则永久有效。</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// <p>重复策略，遵循 cron 表达式格式。不传则只执行一次。</p>
         /// </summary>
-        [JsonProperty("Recurrence")]
+        [Newtonsoft.Json.JsonProperty("Recurrence")]
         public string Recurrence{ get; set; }
 
 

@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SparkMonitorMetrics : AbstractModel
+    public class SparkMonitorMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// shuffle写溢出到COS数据量，单位：byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShuffleWriteBytesCos")]
+        [Newtonsoft.Json.JsonProperty("ShuffleWriteBytesCos")]
         public long? ShuffleWriteBytesCos{ get; set; }
 
         /// <summary>
         /// shuffle写数据量，单位：byte
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ShuffleWriteBytesTotal")]
+        [Newtonsoft.Json.JsonProperty("ShuffleWriteBytesTotal")]
         public long? ShuffleWriteBytesTotal{ get; set; }
 
 

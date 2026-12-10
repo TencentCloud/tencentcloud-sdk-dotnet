@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamAuthData : AbstractModel
+    public class DescribeStreamAuthData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>鉴权配置ID（uuid）</p>
         /// </summary>
-        [JsonProperty("Id")]
+        [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
         /// <p>是否开播放鉴权（1:开启,0:关闭）</p>
         /// </summary>
-        [JsonProperty("PullState")]
+        [Newtonsoft.Json.JsonProperty("PullState")]
         public long? PullState{ get; set; }
 
         /// <summary>
         /// <p>播放密钥（仅支持字母数字，长度0-10位）</p>
         /// </summary>
-        [JsonProperty("PullSecret")]
+        [Newtonsoft.Json.JsonProperty("PullSecret")]
         public string PullSecret{ get; set; }
 
         /// <summary>
         /// <p>播放过期时间（单位：分钟）</p>
         /// </summary>
-        [JsonProperty("PullExpired")]
+        [Newtonsoft.Json.JsonProperty("PullExpired")]
         public long? PullExpired{ get; set; }
 
         /// <summary>
         /// <p>是否开启推流鉴权（1:开启,0:关闭）</p>
         /// </summary>
-        [JsonProperty("PushState")]
+        [Newtonsoft.Json.JsonProperty("PushState")]
         public long? PushState{ get; set; }
 
         /// <summary>
         /// <p>推流密钥（仅支持字母数字，长度0-10位）</p>
         /// </summary>
-        [JsonProperty("PushSecret")]
+        [Newtonsoft.Json.JsonProperty("PushSecret")]
         public string PushSecret{ get; set; }
 
         /// <summary>
         /// <p>推流过期时间（单位：分钟）</p>
         /// </summary>
-        [JsonProperty("PushExpired")]
+        [Newtonsoft.Json.JsonProperty("PushExpired")]
         public long? PushExpired{ get; set; }
 
         /// <summary>
         /// <p>用户ID</p>
         /// </summary>
-        [JsonProperty("AppId")]
+        [Newtonsoft.Json.JsonProperty("AppId")]
         public long? AppId{ get; set; }
 
         /// <summary>
         /// <p>不生效推流鉴权的域名 ID 列表</p>
         /// </summary>
-        [JsonProperty("ExcludePushDomainIds")]
+        [Newtonsoft.Json.JsonProperty("ExcludePushDomainIds")]
         public string[] ExcludePushDomainIds{ get; set; }
 
 

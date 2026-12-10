@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ItemCoordinate : AbstractModel
+    public class ItemCoordinate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>指标项名称坐标</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public Coordinate Name{ get; set; }
 
         /// <summary>
         /// <p>指标结果称坐标</p>
         /// </summary>
-        [JsonProperty("Result")]
+        [Newtonsoft.Json.JsonProperty("Result")]
         public Coordinate Result{ get; set; }
 
         /// <summary>
         /// <p>指标项范围坐标</p>
         /// </summary>
-        [JsonProperty("Range")]
+        [Newtonsoft.Json.JsonProperty("Range")]
         public Coordinate Range{ get; set; }
 
 

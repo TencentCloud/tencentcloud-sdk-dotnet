@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Ses.V20201002.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class Simple : AbstractModel
+    public class Simple : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// base64之后的Html代码。需要包含所有的代码信息，不要包含外部css，否则会导致显示格式错乱
         /// </summary>
-        [JsonProperty("Html")]
+        [Newtonsoft.Json.JsonProperty("Html")]
         public string Html{ get; set; }
 
         /// <summary>
         /// base64之后的纯文本信息，如果没有Html，邮件中会直接显示纯文本；如果有Html，它代表邮件的纯文本样式
         /// </summary>
-        [JsonProperty("Text")]
+        [Newtonsoft.Json.JsonProperty("Text")]
         public string Text{ get; set; }
 
 

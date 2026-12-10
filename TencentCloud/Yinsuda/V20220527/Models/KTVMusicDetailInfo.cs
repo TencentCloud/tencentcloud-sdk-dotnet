@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class KTVMusicDetailInfo : AbstractModel
+    public class KTVMusicDetailInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 歌曲基础信息。
         /// </summary>
-        [JsonProperty("KTVMusicBaseInfo")]
+        [Newtonsoft.Json.JsonProperty("KTVMusicBaseInfo")]
         public KTVMusicBaseInfo KTVMusicBaseInfo{ get; set; }
 
         /// <summary>
         /// 播放凭证。
         /// </summary>
-        [JsonProperty("PlayToken")]
+        [Newtonsoft.Json.JsonProperty("PlayToken")]
         public string PlayToken{ get; set; }
 
         /// <summary>
         /// 歌词下载链接。
         /// </summary>
-        [JsonProperty("LyricsUrl")]
+        [Newtonsoft.Json.JsonProperty("LyricsUrl")]
         public string LyricsUrl{ get; set; }
 
         /// <summary>
         /// 音高数据下载链接。
         /// </summary>
-        [JsonProperty("MidiUrl")]
+        [Newtonsoft.Json.JsonProperty("MidiUrl")]
         public string MidiUrl{ get; set; }
 
         /// <summary>
         /// 副歌片段信息。
         /// </summary>
-        [JsonProperty("ChorusClipSet")]
+        [Newtonsoft.Json.JsonProperty("ChorusClipSet")]
         public ChorusClip[] ChorusClipSet{ get; set; }
 
         /// <summary>
         /// 前奏间隔。
         /// </summary>
-        [JsonProperty("PreludeInterval")]
+        [Newtonsoft.Json.JsonProperty("PreludeInterval")]
         public long? PreludeInterval{ get; set; }
 
         /// <summary>
         /// 歌曲流派列表。
         /// </summary>
-        [JsonProperty("GenreSet")]
+        [Newtonsoft.Json.JsonProperty("GenreSet")]
         public string[] GenreSet{ get; set; }
 
         /// <summary>
         /// 节拍信息。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BPMInfo")]
+        [Newtonsoft.Json.JsonProperty("BPMInfo")]
         public KTVBPMInfo BPMInfo{ get; set; }
 
 

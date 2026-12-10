@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Dsgc.V20190723.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DiscoveryCondition : AbstractModel
+    public class DiscoveryCondition : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// RDB实例列表
         /// </summary>
-        [JsonProperty("RDBInstances")]
+        [Newtonsoft.Json.JsonProperty("RDBInstances")]
         public RDBInstance[] RDBInstances{ get; set; }
 
         /// <summary>
         /// COS实例列表
         /// </summary>
-        [JsonProperty("COSInstances")]
+        [Newtonsoft.Json.JsonProperty("COSInstances")]
         public COSInstance[] COSInstances{ get; set; }
 
         /// <summary>
         /// Mongo实例列表
         /// </summary>
-        [JsonProperty("NOSQLInstances")]
+        [Newtonsoft.Json.JsonProperty("NOSQLInstances")]
         public NOSQLInstance[] NOSQLInstances{ get; set; }
 
         /// <summary>
         /// ES实例列表
         /// </summary>
-        [JsonProperty("ESInstances")]
+        [Newtonsoft.Json.JsonProperty("ESInstances")]
         public ESInstance[] ESInstances{ get; set; }
 
 

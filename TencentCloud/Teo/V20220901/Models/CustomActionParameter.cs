@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomActionParameter : AbstractModel
+    public class CustomActionParameter : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>定制配置项下各参数字段名称。</p><p>您可以通过 DescribeAvailableCustomActionsForRuleEngine 接口返回值 CustomActionSet[].Parameters[].Name 获取，如 &quot;Seconds&quot;、&quot;Ports&quot;、&quot;StatusCode&quot;。</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>定制配置项下各参数字段值的类型。</p><p>枚举值：</p><ul><li>String： 字符串类型。</li><li>Integer： 整型类型。</li><li>Float： 浮点数类型。</li><li>Boolean： 布尔类型。</li><li>ArrayOfString： 字符串数组类型。</li><li>ArrayOfInteger： 整型数组类型。</li><li>ArrayOfFloat： 浮点数数组类型。</li></ul><p>您可以通过 DescribeAvailableCustomActionsForRuleEngine 接口返回值 CustomActionSet[].Parameters[].Type 获取。</p>
         /// </summary>
-        [JsonProperty("ValueType")]
+        [Newtonsoft.Json.JsonProperty("ValueType")]
         public string ValueType{ get; set; }
 
         /// <summary>
         /// <p>字符串类型参数值。当 ValueType 为 String 时，该参数必填。</p><p>您可以通过 DescribeAvailableCustomActionsForRuleEngine 接口返回值 CustomActionSet[].Parameters 获取参数值的默认值、单位、限制等说明。</p>
         /// </summary>
-        [JsonProperty("StringValue")]
+        [Newtonsoft.Json.JsonProperty("StringValue")]
         public string StringValue{ get; set; }
 
         /// <summary>
         /// <p>整型类型参数值。当 ValueType 为 Integer 时，该参数必填。</p><p>您可以通过 DescribeAvailableCustomActionsForRuleEngine 接口返回值 CustomActionSet[].Parameters 获取参数值的默认值、单位、限制等说明。</p>
         /// </summary>
-        [JsonProperty("IntegerValue")]
+        [Newtonsoft.Json.JsonProperty("IntegerValue")]
         public long? IntegerValue{ get; set; }
 
         /// <summary>
         /// <p>浮点数类型参数值。当 ValueType 为 Float 时，该参数必填。</p><p>您可以通过 DescribeAvailableCustomActionsForRuleEngine 接口返回值 CustomActionSet[].Parameters 获取参数值的默认值、单位、限制等说明。</p>
         /// </summary>
-        [JsonProperty("FloatValue")]
+        [Newtonsoft.Json.JsonProperty("FloatValue")]
         public float? FloatValue{ get; set; }
 
         /// <summary>
         /// <p>布尔类型参数值。当 ValueType 为 Boolean 时，该参数必填。</p><p>您可以通过 DescribeAvailableCustomActionsForRuleEngine 接口返回值 CustomActionSet[].Parameters 获取参数值的默认值、单位、限制等说明。</p>
         /// </summary>
-        [JsonProperty("BooleanValue")]
+        [Newtonsoft.Json.JsonProperty("BooleanValue")]
         public bool? BooleanValue{ get; set; }
 
         /// <summary>
         /// <p>字符串数组类型参数值。当 ValueType 为 ArrayOfString 时，该参数必填。</p><p>您可以通过 DescribeAvailableCustomActionsForRuleEngine 接口返回值 CustomActionSet[].Parameters 获取参数值的默认值、单位、限制等说明。</p>
         /// </summary>
-        [JsonProperty("StringArrayValue")]
+        [Newtonsoft.Json.JsonProperty("StringArrayValue")]
         public string[] StringArrayValue{ get; set; }
 
         /// <summary>
         /// <p>整型数组类型参数值。当 ValueType 为 ArrayOfInteger 时，该参数必填。</p><p>您可以通过 DescribeAvailableCustomActionsForRuleEngine 接口返回值 CustomActionSet[].Parameters 获取参数值的默认值、单位、限制等说明。</p>
         /// </summary>
-        [JsonProperty("IntegerArrayValue")]
+        [Newtonsoft.Json.JsonProperty("IntegerArrayValue")]
         public long?[] IntegerArrayValue{ get; set; }
 
         /// <summary>
         /// <p>浮点数数组类型参数值。当 ValueType 为 ArrayOfFloat 时，该参数必填。</p><p>您可以通过 DescribeAvailableCustomActionsForRuleEngine 接口返回值 CustomActionSet[].Parameters 获取参数值的默认值、单位、限制等说明。</p>
         /// </summary>
-        [JsonProperty("FloatArrayValue")]
+        [Newtonsoft.Json.JsonProperty("FloatArrayValue")]
         public float?[] FloatArrayValue{ get; set; }
 
 

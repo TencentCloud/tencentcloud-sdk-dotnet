@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bmeip.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyEipChargeRequest : AbstractModel
+    public class ModifyEipChargeRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// EIP计费方式，flow-流量计费；bandwidth-带宽计费
         /// </summary>
-        [JsonProperty("PayMode")]
+        [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
         /// Eip实例ID列表
         /// </summary>
-        [JsonProperty("EipIds")]
+        [Newtonsoft.Json.JsonProperty("EipIds")]
         public string[] EipIds{ get; set; }
 
         /// <summary>
         /// 带宽设定值（只在带宽计费时生效）
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
 

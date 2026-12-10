@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideoindustry.V20201201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyLiveVideoRequest : AbstractModel
+    public class ModifyLiveVideoRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 视频ID 列表, 大小限制(100)
         /// </summary>
-        [JsonProperty("IntIDs")]
+        [Newtonsoft.Json.JsonProperty("IntIDs")]
         public long?[] IntIDs{ get; set; }
 
         /// <summary>
         /// 过期时间 秒 (-1: 为永不过期)
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public long? ExpireTime{ get; set; }
 
 

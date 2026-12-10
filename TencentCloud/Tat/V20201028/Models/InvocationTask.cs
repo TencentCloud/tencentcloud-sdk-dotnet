@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tat.V20201028.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InvocationTask : AbstractModel
+    public class InvocationTask : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 执行活动ID。
         /// </summary>
-        [JsonProperty("InvocationId")]
+        [Newtonsoft.Json.JsonProperty("InvocationId")]
         public string InvocationId{ get; set; }
 
         /// <summary>
         /// 执行任务ID。
         /// </summary>
-        [JsonProperty("InvocationTaskId")]
+        [Newtonsoft.Json.JsonProperty("InvocationTaskId")]
         public string InvocationTaskId{ get; set; }
 
         /// <summary>
         /// 命令ID。
         /// </summary>
-        [JsonProperty("CommandId")]
+        [Newtonsoft.Json.JsonProperty("CommandId")]
         public string CommandId{ get; set; }
 
         /// <summary>
@@ -59,57 +57,57 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - CANCELLED：已取消（命令启动前就被取消）
         /// - TERMINATED：已中止（命令执行期间被取消）
         /// </summary>
-        [JsonProperty("TaskStatus")]
+        [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public string TaskStatus{ get; set; }
 
         /// <summary>
         /// 实例ID。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 执行结果。
         /// </summary>
-        [JsonProperty("TaskResult")]
+        [Newtonsoft.Json.JsonProperty("TaskResult")]
         public TaskResult TaskResult{ get; set; }
 
         /// <summary>
         /// 执行任务开始时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 执行任务结束时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 创建时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("CreatedTime")]
+        [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
         /// 更新时间。格式为：YYYY-MM-DDThh:mm:ssZ
         /// </summary>
-        [JsonProperty("UpdatedTime")]
+        [Newtonsoft.Json.JsonProperty("UpdatedTime")]
         public string UpdatedTime{ get; set; }
 
         /// <summary>
         /// 执行任务所执行的命令详情。
         /// </summary>
-        [JsonProperty("CommandDocument")]
+        [Newtonsoft.Json.JsonProperty("CommandDocument")]
         public CommandDocument CommandDocument{ get; set; }
 
         /// <summary>
         /// 执行任务失败时的错误信息。
         /// </summary>
-        [JsonProperty("ErrorInfo")]
+        [Newtonsoft.Json.JsonProperty("ErrorInfo")]
         public string ErrorInfo{ get; set; }
 
         /// <summary>
@@ -118,13 +116,13 @@ namespace TencentCloud.Tat.V20201028.Models
         /// - USER：来源于用户调用。
         /// - INVOKER：来源于定时执行。
         /// </summary>
-        [JsonProperty("InvocationSource")]
+        [Newtonsoft.Json.JsonProperty("InvocationSource")]
         public string InvocationSource{ get; set; }
 
         /// <summary>
         /// 执行的命令的名称。
         /// </summary>
-        [JsonProperty("CommandName")]
+        [Newtonsoft.Json.JsonProperty("CommandName")]
         public string CommandName{ get; set; }
 
 

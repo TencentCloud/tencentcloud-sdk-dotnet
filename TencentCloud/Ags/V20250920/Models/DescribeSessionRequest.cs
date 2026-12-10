@@ -17,48 +17,46 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeSessionRequest : AbstractModel
+    public class DescribeSessionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>会话所属空间 ID。</p>
         /// </summary>
-        [JsonProperty("SpaceId")]
+        [Newtonsoft.Json.JsonProperty("SpaceId")]
         public string SpaceId{ get; set; }
 
         /// <summary>
         /// <p>用户 ID。可通过调用方业务系统接口获取。</p>
         /// </summary>
-        [JsonProperty("UserId")]
+        [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
         /// <p>会话 ID。可通过 CreateSession 或 DescribeSessions 接口获取。</p>
         /// </summary>
-        [JsonProperty("SessionId")]
+        [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
         /// <p>Agent ID。可选。</p>
         /// </summary>
-        [JsonProperty("AgentId")]
+        [Newtonsoft.Json.JsonProperty("AgentId")]
         [System.Obsolete]
         public string AgentId{ get; set; }
 
         /// <summary>
         /// <p>返回最近事件数量，默认为 0，最大值为 200。</p>
         /// </summary>
-        [JsonProperty("NumRecentEvents")]
+        [Newtonsoft.Json.JsonProperty("NumRecentEvents")]
         public long? NumRecentEvents{ get; set; }
 
         /// <summary>
         /// <p>事件起始时间，RFC3339 格式，最大长度 64 字符。</p>
         /// </summary>
-        [JsonProperty("AfterTimestamp")]
+        [Newtonsoft.Json.JsonProperty("AfterTimestamp")]
         public string AfterTimestamp{ get; set; }
 
 

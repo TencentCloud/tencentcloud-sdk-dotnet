@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Apm.V20210622.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SpanStatusConfig : AbstractModel
+    public class SpanStatusConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>标记为错误规则组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MarkAsError")]
+        [Newtonsoft.Json.JsonProperty("MarkAsError")]
         public ErrorSpanConf MarkAsError{ get; set; }
 
         /// <summary>
         /// <p>标记为正常规则组</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MarkAsOk")]
+        [Newtonsoft.Json.JsonProperty("MarkAsOk")]
         public ErrorSpanConf MarkAsOk{ get; set; }
 
 

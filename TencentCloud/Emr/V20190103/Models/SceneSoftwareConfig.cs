@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Emr.V20190103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneSoftwareConfig : AbstractModel
+    public class SceneSoftwareConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 部署的组件列表。不同的EMR产品版本ProductVersion 对应不同可选组件列表，不同产品版本可选组件列表查询：[组件版本](https://cloud.tencent.com/document/product/589/20279) ；
         /// 填写实例值：hive、flink。
         /// </summary>
-        [JsonProperty("Software")]
+        [Newtonsoft.Json.JsonProperty("Software")]
         public string[] Software{ get; set; }
 
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// Hadoop-Hbase
         /// Hadoop-Default
         /// </summary>
-        [JsonProperty("SceneName")]
+        [Newtonsoft.Json.JsonProperty("SceneName")]
         public string SceneName{ get; set; }
 
 

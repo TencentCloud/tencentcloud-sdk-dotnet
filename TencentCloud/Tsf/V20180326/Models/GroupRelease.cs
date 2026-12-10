@@ -17,67 +17,65 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GroupRelease : AbstractModel
+    public class GroupRelease : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 程序包ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageId")]
+        [Newtonsoft.Json.JsonProperty("PackageId")]
         public string PackageId{ get; set; }
 
         /// <summary>
         /// 程序包名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageName")]
+        [Newtonsoft.Json.JsonProperty("PackageName")]
         public string PackageName{ get; set; }
 
         /// <summary>
         /// 程序包版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PackageVersion")]
+        [Newtonsoft.Json.JsonProperty("PackageVersion")]
         public string PackageVersion{ get; set; }
 
         /// <summary>
         /// 镜像名
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("RepoName")]
+        [Newtonsoft.Json.JsonProperty("RepoName")]
         public string RepoName{ get; set; }
 
         /// <summary>
         /// 镜像版本
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TagName")]
+        [Newtonsoft.Json.JsonProperty("TagName")]
         public string TagName{ get; set; }
 
         /// <summary>
         /// 已发布的全局配置列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PublicConfigReleaseList")]
+        [Newtonsoft.Json.JsonProperty("PublicConfigReleaseList")]
         public ConfigRelease[] PublicConfigReleaseList{ get; set; }
 
         /// <summary>
         /// 已发布的应用配置列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ConfigReleaseList")]
+        [Newtonsoft.Json.JsonProperty("ConfigReleaseList")]
         public ConfigRelease[] ConfigReleaseList{ get; set; }
 
         /// <summary>
         /// 已发布的文件配置列表
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("FileConfigReleaseList")]
+        [Newtonsoft.Json.JsonProperty("FileConfigReleaseList")]
         public FileConfigRelease[] FileConfigReleaseList{ get; set; }
 
 

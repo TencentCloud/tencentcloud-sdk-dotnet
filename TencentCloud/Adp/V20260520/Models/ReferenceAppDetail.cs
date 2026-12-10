@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ReferenceAppDetail : AbstractModel
+    public class ReferenceAppDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>来源应用当前名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>来源应用模式</p><p>枚举值：</p><ul><li>1： 标准模式</li><li>2： Multi-Agent模式</li><li>3： 单工作流模式</li><li>4： Claw模式</li></ul>
         /// </summary>
-        [JsonProperty("AppMode")]
+        [Newtonsoft.Json.JsonProperty("AppMode")]
         public long? AppMode{ get; set; }
 
         /// <summary>
         /// <p>主 Agent 名称</p>
         /// </summary>
-        [JsonProperty("MainAgentName")]
+        [Newtonsoft.Json.JsonProperty("MainAgentName")]
         public string MainAgentName{ get; set; }
 
         /// <summary>
         /// <p>子 Agent 名称列表</p>
         /// </summary>
-        [JsonProperty("SubAgentNameList")]
+        [Newtonsoft.Json.JsonProperty("SubAgentNameList")]
         public string[] SubAgentNameList{ get; set; }
 
         /// <summary>
         /// <p>来源应用创建人</p>
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// <p>来源应用修改时间</p>
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
 

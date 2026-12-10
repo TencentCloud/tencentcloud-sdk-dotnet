@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CheckAddressByPrometheusRequest : AbstractModel
+    public class CheckAddressByPrometheusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例id</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>探测地址</p>
         /// </summary>
-        [JsonProperty("Target")]
+        [Newtonsoft.Json.JsonProperty("Target")]
         public string Target{ get; set; }
 
         /// <summary>
         /// <p>探测方式。tcp或http，默认是tcp</p>
         /// </summary>
-        [JsonProperty("ProbeProtocol")]
+        [Newtonsoft.Json.JsonProperty("ProbeProtocol")]
         public string ProbeProtocol{ get; set; }
 
 

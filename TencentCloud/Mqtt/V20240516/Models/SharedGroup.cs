@@ -17,55 +17,53 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SharedGroup : AbstractModel
+    public class SharedGroup : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云MQTT实例ID
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 共享订阅组名
         /// </summary>
-        [JsonProperty("SharedName")]
+        [Newtonsoft.Json.JsonProperty("SharedName")]
         public string SharedName{ get; set; }
 
         /// <summary>
         /// 共享组消费负载均衡策略 1.RANDOM 2.HASH_PARTITION
         /// </summary>
-        [JsonProperty("LbStrategy")]
+        [Newtonsoft.Json.JsonProperty("LbStrategy")]
         public long? LbStrategy{ get; set; }
 
         /// <summary>
         /// HASH_PARTITION 策略下生效，表示Client掉线或新Client上线加入共享订阅组消费的延迟时间。
         /// 范围：0～600秒
         /// </summary>
-        [JsonProperty("ExpiryInterval")]
+        [Newtonsoft.Json.JsonProperty("ExpiryInterval")]
         public long? ExpiryInterval{ get; set; }
 
         /// <summary>
         /// 备注，长度不超过128个字符。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 创建时间，毫秒级时间戳 。
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public long? CreateTime{ get; set; }
 
         /// <summary>
         /// 上次更新时间，毫秒级时间戳 。
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public long? UpdateTime{ get; set; }
 
 

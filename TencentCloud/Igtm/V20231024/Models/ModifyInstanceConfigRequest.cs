@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Igtm.V20231024.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceConfigRequest : AbstractModel
+    public class ModifyInstanceConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 实例id	
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 实例配置详情
         /// </summary>
-        [JsonProperty("InstanceConfig")]
+        [Newtonsoft.Json.JsonProperty("InstanceConfig")]
         public InstanceConfig InstanceConfig{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tsf.V20180326.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TsfPageApplication : AbstractModel
+    public class TsfPageApplication : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 应用总数目
         /// </summary>
-        [JsonProperty("TotalCount")]
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
         /// 应用信息列表
         /// </summary>
-        [JsonProperty("Content")]
+        [Newtonsoft.Json.JsonProperty("Content")]
         public ApplicationForPage[] Content{ get; set; }
 
         /// <summary>
         /// 获取部署组实例列表返回的原始批次个数
         /// </summary>
-        [JsonProperty("SpecTotalCount")]
+        [Newtonsoft.Json.JsonProperty("SpecTotalCount")]
         public long? SpecTotalCount{ get; set; }
 
 

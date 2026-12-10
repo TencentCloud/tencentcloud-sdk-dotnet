@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Mqtt.V20240516.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModifyInstanceCertBindingRequest : AbstractModel
+    public class ModifyInstanceCertBindingRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 腾讯云MQTT实例ID，从 [DescribeInstanceList](https://cloud.tencent.com/document/api/1778/111029)接口或控制台获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,19 +34,19 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// mTLS：双向证书认证
         /// BYOC：一设备一证书认证
         /// </summary>
-        [JsonProperty("X509Mode")]
+        [Newtonsoft.Json.JsonProperty("X509Mode")]
         public string X509Mode{ get; set; }
 
         /// <summary>
         /// 服务端证书id，从 [获取证书列表](https://cloud.tencent.com/document/api/400/41671) 或者腾讯云证书服务控制台获取。X509Mode为mTLS或BYOC时为必填。
         /// </summary>
-        [JsonProperty("SSLServerCertId")]
+        [Newtonsoft.Json.JsonProperty("SSLServerCertId")]
         public string SSLServerCertId{ get; set; }
 
         /// <summary>
         /// CA证书id，从 [获取证书列表](https://cloud.tencent.com/document/api/400/41671) 或者腾讯云证书服务控制台获取。X509Mode为mTLS时为必填
         /// </summary>
-        [JsonProperty("SSLCaCertId")]
+        [Newtonsoft.Json.JsonProperty("SSLCaCertId")]
         public string SSLCaCertId{ get; set; }
 
         /// <summary>
@@ -57,13 +55,13 @@ namespace TencentCloud.Mqtt.V20240516.Models
         /// API：手动注册
         /// 默认值：API
         /// </summary>
-        [JsonProperty("DeviceCertificateProvisionType")]
+        [Newtonsoft.Json.JsonProperty("DeviceCertificateProvisionType")]
         public string DeviceCertificateProvisionType{ get; set; }
 
         /// <summary>
         /// 是否自动激活，默认为false
         /// </summary>
-        [JsonProperty("AutomaticActivation")]
+        [Newtonsoft.Json.JsonProperty("AutomaticActivation")]
         public bool? AutomaticActivation{ get; set; }
 
 

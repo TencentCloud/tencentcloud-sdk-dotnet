@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class RunOtaVersionRequest : AbstractModel
+    public class RunOtaVersionRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 产品ID
         /// </summary>
-        [JsonProperty("ProductId")]
+        [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
         /// 固件版本号，格式为x.y.z， x，y 范围0-63，z范围1~524288
         /// </summary>
-        [JsonProperty("OtaVersion")]
+        [Newtonsoft.Json.JsonProperty("OtaVersion")]
         public string OtaVersion{ get; set; }
 
         /// <summary>
         /// 灰度值,取值范围0-100，为0时相当于暂停发布
         /// </summary>
-        [JsonProperty("GrayValue")]
+        [Newtonsoft.Json.JsonProperty("GrayValue")]
         public ulong? GrayValue{ get; set; }
 
         /// <summary>
         /// 指定的旧版本
         /// </summary>
-        [JsonProperty("OldVersions")]
+        [Newtonsoft.Json.JsonProperty("OldVersions")]
         public string[] OldVersions{ get; set; }
 
         /// <summary>
         /// 操作人
         /// </summary>
-        [JsonProperty("Operator")]
+        [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }
 
         /// <summary>
         /// 备注信息
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
         /// 版本发布的描述信息，需要国际化，可以为空
         /// </summary>
-        [JsonProperty("Contents")]
+        [Newtonsoft.Json.JsonProperty("Contents")]
         public Contents Contents{ get; set; }
 
 

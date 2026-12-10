@@ -17,42 +17,40 @@
 
 namespace TencentCloud.Ckafka.V20190819.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ClsParam : AbstractModel
+    public class ClsParam : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 生产的信息是否为json格式
         /// </summary>
-        [JsonProperty("DecodeJson")]
+        [Newtonsoft.Json.JsonProperty("DecodeJson")]
         public bool? DecodeJson{ get; set; }
 
         /// <summary>
         /// cls日志主题id
         /// </summary>
-        [JsonProperty("Resource")]
+        [Newtonsoft.Json.JsonProperty("Resource")]
         public string Resource{ get; set; }
 
         /// <summary>
         /// cls日志集id
         /// </summary>
-        [JsonProperty("LogSet")]
+        [Newtonsoft.Json.JsonProperty("LogSet")]
         public string LogSet{ get; set; }
 
         /// <summary>
         /// 当DecodeJson为false时必填
         /// </summary>
-        [JsonProperty("ContentKey")]
+        [Newtonsoft.Json.JsonProperty("ContentKey")]
         public string ContentKey{ get; set; }
 
         /// <summary>
         /// 指定消息中的某字段内容作为cls日志的时间。
         /// 字段内容格式需要是秒级时间戳
         /// </summary>
-        [JsonProperty("TimeField")]
+        [Newtonsoft.Json.JsonProperty("TimeField")]
         public string TimeField{ get; set; }
 
 

@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Iotvideo.V20191126.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateAppUsrRequest : AbstractModel
+    public class CreateAppUsrRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 标识用户的唯一ID，防止同一个用户多次注册
         /// </summary>
-        [JsonProperty("CunionId")]
+        [Newtonsoft.Json.JsonProperty("CunionId")]
         public string CunionId{ get; set; }
 
         /// <summary>
         /// 用于小程序关联手机号
         /// </summary>
-        [JsonProperty("Mobile")]
+        [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
 
 

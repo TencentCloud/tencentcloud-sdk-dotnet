@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Bmvpc.V20180625.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class IPSECOptionsSpecification : AbstractModel
+    public class IPSECOptionsSpecification : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// PFS：可选值：'NULL', 'DH-GROUP1', 'DH-GROUP2', 'DH-GROUP5', 'DH-GROUP14', 'DH-GROUP24'，默认为NULL
         /// </summary>
-        [JsonProperty("PfsDhGroup")]
+        [Newtonsoft.Json.JsonProperty("PfsDhGroup")]
         public string PfsDhGroup{ get; set; }
 
         /// <summary>
         /// IPsec SA lifetime(KB)：单位KB，取值范围：2560-604800
         /// </summary>
-        [JsonProperty("IPSECSaLifetimeTraffic")]
+        [Newtonsoft.Json.JsonProperty("IPSECSaLifetimeTraffic")]
         public ulong? IPSECSaLifetimeTraffic{ get; set; }
 
         /// <summary>
         /// 加密算法，可选值：'3DES-CBC', 'AES-CBC-128', 'AES-CBC-192', 'AES-CBC-256', 'DES-CBC', 'NULL'， 默认为AES-CBC-128
         /// </summary>
-        [JsonProperty("EncryptAlgorithm")]
+        [Newtonsoft.Json.JsonProperty("EncryptAlgorithm")]
         public string EncryptAlgorithm{ get; set; }
 
         /// <summary>
         /// 认证算法：可选值：'MD5', 'SHA1'，默认为
         /// </summary>
-        [JsonProperty("IntegrityAlgorith")]
+        [Newtonsoft.Json.JsonProperty("IntegrityAlgorith")]
         public string IntegrityAlgorith{ get; set; }
 
         /// <summary>
         /// IPsec SA lifetime(s)：单位秒，取值范围：180-604800
         /// </summary>
-        [JsonProperty("IPSECSaLifetimeSeconds")]
+        [Newtonsoft.Json.JsonProperty("IPSECSaLifetimeSeconds")]
         public ulong? IPSECSaLifetimeSeconds{ get; set; }
 
         /// <summary>
         /// 安全协议，默认为ESP
         /// </summary>
-        [JsonProperty("SecurityProto")]
+        [Newtonsoft.Json.JsonProperty("SecurityProto")]
         public string SecurityProto{ get; set; }
 
         /// <summary>
         /// 报文封装模式:默认为Tunnel
         /// </summary>
-        [JsonProperty("EncapMode")]
+        [Newtonsoft.Json.JsonProperty("EncapMode")]
         public string EncapMode{ get; set; }
 
 

@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Dlc.V20210125.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class WorkGroupInfo : AbstractModel
+    public class WorkGroupInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 查询到的工作组唯一Id
         /// </summary>
-        [JsonProperty("WorkGroupId")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupId")]
         public long? WorkGroupId{ get; set; }
 
         /// <summary>
         /// 工作组名称
         /// </summary>
-        [JsonProperty("WorkGroupName")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupName")]
         public string WorkGroupName{ get; set; }
 
         /// <summary>
         /// 工作组描述
         /// </summary>
-        [JsonProperty("WorkGroupDescription")]
+        [Newtonsoft.Json.JsonProperty("WorkGroupDescription")]
         public string WorkGroupDescription{ get; set; }
 
         /// <summary>
         /// 工作组关联的用户数量
         /// </summary>
-        [JsonProperty("UserNum")]
+        [Newtonsoft.Json.JsonProperty("UserNum")]
         public long? UserNum{ get; set; }
 
         /// <summary>
         /// 工作组关联的用户集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("UserSet")]
+        [Newtonsoft.Json.JsonProperty("UserSet")]
         public UserMessage[] UserSet{ get; set; }
 
         /// <summary>
         /// 工作组绑定的权限集合
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("PolicySet")]
+        [Newtonsoft.Json.JsonProperty("PolicySet")]
         public Policy[] PolicySet{ get; set; }
 
         /// <summary>
         /// 工作组的创建人
         /// </summary>
-        [JsonProperty("Creator")]
+        [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
         /// 工作组的创建时间，形如2021-07-28 16:19:32
         /// </summary>
-        [JsonProperty("CreateTime")]
+        [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
 

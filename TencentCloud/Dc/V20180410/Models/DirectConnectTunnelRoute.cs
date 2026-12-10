@@ -17,59 +17,57 @@
 
 namespace TencentCloud.Dc.V20180410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DirectConnectTunnelRoute : AbstractModel
+    public class DirectConnectTunnelRoute : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 专用通道路由ID
         /// </summary>
-        [JsonProperty("RouteId")]
+        [Newtonsoft.Json.JsonProperty("RouteId")]
         public string RouteId{ get; set; }
 
         /// <summary>
         /// 网段CIDR
         /// </summary>
-        [JsonProperty("DestinationCidrBlock")]
+        [Newtonsoft.Json.JsonProperty("DestinationCidrBlock")]
         public string DestinationCidrBlock{ get; set; }
 
         /// <summary>
         /// 路由类型：BGP/STATIC路由
         /// </summary>
-        [JsonProperty("RouteType")]
+        [Newtonsoft.Json.JsonProperty("RouteType")]
         public string RouteType{ get; set; }
 
         /// <summary>
         /// ENABLE：路由启用，DISABLE：路由禁用
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// ASPath信息
         /// </summary>
-        [JsonProperty("ASPath")]
+        [Newtonsoft.Json.JsonProperty("ASPath")]
         public string[] ASPath{ get; set; }
 
         /// <summary>
         /// 路由下一跳IP
         /// </summary>
-        [JsonProperty("NextHop")]
+        [Newtonsoft.Json.JsonProperty("NextHop")]
         public string NextHop{ get; set; }
 
         /// <summary>
         /// 路由更新时间
         /// </summary>
-        [JsonProperty("UpdateTime")]
+        [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
         /// 是否配置在通道上
         /// </summary>
-        [JsonProperty("ApplyOnTunnelEnable")]
+        [Newtonsoft.Json.JsonProperty("ApplyOnTunnelEnable")]
         public bool? ApplyOnTunnelEnable{ get; set; }
 
 

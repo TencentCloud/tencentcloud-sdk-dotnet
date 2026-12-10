@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tcss.V20201101.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAgentInstallCommandResponse : AbstractModel
+    public class DescribeAgentInstallCommandResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// linux系统安装命令
         /// </summary>
-        [JsonProperty("LinuxCommand")]
+        [Newtonsoft.Json.JsonProperty("LinuxCommand")]
         public string LinuxCommand{ get; set; }
 
         /// <summary>
         /// windows系统安装命令（windows2008及以上）
         /// </summary>
-        [JsonProperty("WindowsCommand")]
+        [Newtonsoft.Json.JsonProperty("WindowsCommand")]
         public string WindowsCommand{ get; set; }
 
         /// <summary>
         /// windows系统安装命令第一步（windows2003）
         /// </summary>
-        [JsonProperty("WindowsStepOne")]
+        [Newtonsoft.Json.JsonProperty("WindowsStepOne")]
         public string WindowsStepOne{ get; set; }
 
         /// <summary>
         /// windows系统安装命令第二步（windows2003）
         /// </summary>
-        [JsonProperty("WindowsStepTwo")]
+        [Newtonsoft.Json.JsonProperty("WindowsStepTwo")]
         public string WindowsStepTwo{ get; set; }
 
         /// <summary>
         /// windows版agent下载链接
         /// </summary>
-        [JsonProperty("WindowsDownloadUrl")]
+        [Newtonsoft.Json.JsonProperty("WindowsDownloadUrl")]
         public string WindowsDownloadUrl{ get; set; }
 
         /// <summary>
         /// arm架构系统安装命令
         /// </summary>
-        [JsonProperty("ARMCommand")]
+        [Newtonsoft.Json.JsonProperty("ARMCommand")]
         public string ARMCommand{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

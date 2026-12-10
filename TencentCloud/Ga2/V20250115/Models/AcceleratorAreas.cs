@@ -17,60 +17,58 @@
 
 namespace TencentCloud.Ga2.V20250115.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AcceleratorAreas : AbstractModel
+    public class AcceleratorAreas : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>加速地域。</p>
         /// </summary>
-        [JsonProperty("AccelerateRegion")]
+        [Newtonsoft.Json.JsonProperty("AccelerateRegion")]
         public string AccelerateRegion{ get; set; }
 
         /// <summary>
         /// <p>加速地域名称。</p>
         /// </summary>
-        [JsonProperty("AccelerateRegionName")]
+        [Newtonsoft.Json.JsonProperty("AccelerateRegionName")]
         public string AccelerateRegionName{ get; set; }
 
         /// <summary>
         /// <p>带宽。</p>
         /// </summary>
-        [JsonProperty("Bandwidth")]
+        [Newtonsoft.Json.JsonProperty("Bandwidth")]
         public ulong? Bandwidth{ get; set; }
 
         /// <summary>
         /// <p>支持&#39;BGP&#39;, &#39;QUALITY_BGP&#39;, &#39;STATIC_IP&#39;，默认BGP。</p><p>枚举值：</p><ul><li>BGP： BGP</li><li>STATIC_IP： 三网</li><li>QUALITY_BGP： 精品BGP</li></ul>
         /// </summary>
-        [JsonProperty("IspType")]
+        [Newtonsoft.Json.JsonProperty("IspType")]
         public string IspType{ get; set; }
 
         /// <summary>
         /// <p>仅支持IPv4，默认是IPv4。</p>
         /// </summary>
-        [JsonProperty("IpVersion")]
+        [Newtonsoft.Json.JsonProperty("IpVersion")]
         public string IpVersion{ get; set; }
 
         /// <summary>
         /// <p>加速地域ID。</p>
         /// </summary>
-        [JsonProperty("AcceleratorAreaId")]
+        [Newtonsoft.Json.JsonProperty("AcceleratorAreaId")]
         public string AcceleratorAreaId{ get; set; }
 
         /// <summary>
         /// <p>IP。</p>
         /// </summary>
-        [JsonProperty("IpAddress")]
+        [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string[] IpAddress{ get; set; }
 
         /// <summary>
         /// <p>IP信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IpAddressInfoSet")]
+        [Newtonsoft.Json.JsonProperty("IpAddressInfoSet")]
         public IpAddressInfoSet[] IpAddressInfoSet{ get; set; }
 
 

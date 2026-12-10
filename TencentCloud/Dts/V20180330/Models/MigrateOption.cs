@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Dts.V20180330.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MigrateOption : AbstractModel
+    public class MigrateOption : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务运行模式，值包括：1-立即执行，2-定时执行
         /// </summary>
-        [JsonProperty("RunMode")]
+        [Newtonsoft.Json.JsonProperty("RunMode")]
         public long? RunMode{ get; set; }
 
         /// <summary>
         /// 期望执行时间，当runMode=2时，该字段必填，时间格式：yyyy-mm-dd hh:mm:ss
         /// </summary>
-        [JsonProperty("ExpectTime")]
+        [Newtonsoft.Json.JsonProperty("ExpectTime")]
         public string ExpectTime{ get; set; }
 
         /// <summary>
         /// 数据迁移类型，值包括：1-结构迁移,2-全量迁移,3-全量+增量迁移
         /// </summary>
-        [JsonProperty("MigrateType")]
+        [Newtonsoft.Json.JsonProperty("MigrateType")]
         public long? MigrateType{ get; set; }
 
         /// <summary>
         /// 迁移对象，1-整个实例，2-指定库表
         /// </summary>
-        [JsonProperty("MigrateObject")]
+        [Newtonsoft.Json.JsonProperty("MigrateObject")]
         public long? MigrateObject{ get; set; }
 
         /// <summary>
         /// 抽样数据一致性检测参数，1-未配置,2-全量检测,3-抽样检测, 4-仅校验不一致表,5-不检测
         /// </summary>
-        [JsonProperty("ConsistencyType")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyType")]
         public long? ConsistencyType{ get; set; }
 
         /// <summary>
         /// 是否用源库Root账户覆盖目标库，值包括：0-不覆盖，1-覆盖，选择库表或者结构迁移时应该为0
         /// </summary>
-        [JsonProperty("IsOverrideRoot")]
+        [Newtonsoft.Json.JsonProperty("IsOverrideRoot")]
         public long? IsOverrideRoot{ get; set; }
 
         /// <summary>
@@ -78,13 +76,13 @@ namespace TencentCloud.Dts.V20180330.Models
         /// }
         /// MySQL暂不支持额外参数设置。
         /// </summary>
-        [JsonProperty("ExternParams")]
+        [Newtonsoft.Json.JsonProperty("ExternParams")]
         public string ExternParams{ get; set; }
 
         /// <summary>
         /// 仅用于“抽样数据一致性检测”，ConsistencyType配置为抽样检测时，必选
         /// </summary>
-        [JsonProperty("ConsistencyParams")]
+        [Newtonsoft.Json.JsonProperty("ConsistencyParams")]
         public ConsistencyParams ConsistencyParams{ get; set; }
 
 

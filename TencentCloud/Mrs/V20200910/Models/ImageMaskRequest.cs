@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ImageMaskRequest : AbstractModel
+    public class ImageMaskRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 图片信息,目前只支持传图片base64
         /// </summary>
-        [JsonProperty("Image")]
+        [Newtonsoft.Json.JsonProperty("Image")]
         public ImageInfo Image{ get; set; }
 
         /// <summary>
         /// 图片脱敏选项, 不传默认都脱敏
         /// </summary>
-        [JsonProperty("MaskFlag")]
+        [Newtonsoft.Json.JsonProperty("MaskFlag")]
         public ImageMaskFlags MaskFlag{ get; set; }
 
         /// <summary>
         /// 是否自动矫正图片方向
         /// </summary>
-        [JsonProperty("AutoFixImageDirection")]
+        [Newtonsoft.Json.JsonProperty("AutoFixImageDirection")]
         public bool? AutoFixImageDirection{ get; set; }
 
 

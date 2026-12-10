@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Yinsuda.V20220527.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SyncRobotCommand : AbstractModel
+    public class SyncRobotCommand : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -37,49 +35,49 @@ namespace TencentCloud.Yinsuda.V20220527.Models
         /// <li>SendMessage：发送自定义消息</li>
         /// <li>SetDestroyMode：设置销毁模式</li>
         /// </summary>
-        [JsonProperty("Command")]
+        [Newtonsoft.Json.JsonProperty("Command")]
         public string Command{ get; set; }
 
         /// <summary>
         /// 播放参数。
         /// </summary>
-        [JsonProperty("PlayCommandInput")]
+        [Newtonsoft.Json.JsonProperty("PlayCommandInput")]
         public PlayCommandInput PlayCommandInput{ get; set; }
 
         /// <summary>
         /// 播放列表变更信息，当Command取SetPlaylist时，必填。
         /// </summary>
-        [JsonProperty("SetPlaylistCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetPlaylistCommandInput")]
         public SetPlaylistCommandInput SetPlaylistCommandInput{ get; set; }
 
         /// <summary>
         /// 播放进度，当Command取Seek时，必填。
         /// </summary>
-        [JsonProperty("SeekCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SeekCommandInput")]
         public SeekCommandInput SeekCommandInput{ get; set; }
 
         /// <summary>
         /// 音频参数，当Command取SetAudioParam时，必填。
         /// </summary>
-        [JsonProperty("SetAudioParamCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetAudioParamCommandInput")]
         public SetAudioParamCommandInput SetAudioParamCommandInput{ get; set; }
 
         /// <summary>
         /// 自定义消息，当Command取SendMessage时，必填。
         /// </summary>
-        [JsonProperty("SendMessageCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SendMessageCommandInput")]
         public SendMessageCommandInput SendMessageCommandInput{ get; set; }
 
         /// <summary>
         /// 播放模式，当Command取SetPlayMode时，必填。
         /// </summary>
-        [JsonProperty("SetPlayModeCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetPlayModeCommandInput")]
         public SetPlayModeCommandInput SetPlayModeCommandInput{ get; set; }
 
         /// <summary>
         /// 销毁模式，当Command取SetDestroyMode时，必填。
         /// </summary>
-        [JsonProperty("SetDestroyModeCommandInput")]
+        [Newtonsoft.Json.JsonProperty("SetDestroyModeCommandInput")]
         public SetDestroyModeCommandInput SetDestroyModeCommandInput{ get; set; }
 
 

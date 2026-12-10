@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Trp.V20210515.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateCorporationOrderRequest : AbstractModel
+    public class CreateCorporationOrderRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 企业名称
         /// </summary>
-        [JsonProperty("CorpName")]
+        [Newtonsoft.Json.JsonProperty("CorpName")]
         public string CorpName{ get; set; }
 
         /// <summary>
         /// 所有者ID
         /// </summary>
-        [JsonProperty("Owner")]
+        [Newtonsoft.Json.JsonProperty("Owner")]
         public string Owner{ get; set; }
 
         /// <summary>
         /// 溯源码额度
         /// </summary>
-        [JsonProperty("CodeQuota")]
+        [Newtonsoft.Json.JsonProperty("CodeQuota")]
         public ulong? CodeQuota{ get; set; }
 
         /// <summary>
         /// 额度过期时间
         /// </summary>
-        [JsonProperty("ExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
         /// 金额
         /// </summary>
-        [JsonProperty("Amount")]
+        [Newtonsoft.Json.JsonProperty("Amount")]
         public long? Amount{ get; set; }
 
         /// <summary>
         /// 企业ID
         /// </summary>
-        [JsonProperty("CorpId")]
+        [Newtonsoft.Json.JsonProperty("CorpId")]
         public ulong? CorpId{ get; set; }
 
         /// <summary>
         /// 联系人
         /// </summary>
-        [JsonProperty("ContactPerson")]
+        [Newtonsoft.Json.JsonProperty("ContactPerson")]
         public string ContactPerson{ get; set; }
 
         /// <summary>
         /// 联系电话
         /// </summary>
-        [JsonProperty("ContactNumber")]
+        [Newtonsoft.Json.JsonProperty("ContactNumber")]
         public string ContactNumber{ get; set; }
 
         /// <summary>
         /// 备注
         /// </summary>
-        [JsonProperty("Remark")]
+        [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
 

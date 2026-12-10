@@ -17,83 +17,81 @@
 
 namespace TencentCloud.Monitor.V20180724.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeBasicAlarmListRequest : AbstractModel
+    public class DescribeBasicAlarmListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>接口模块名，当前取值monitor</p>
         /// </summary>
-        [JsonProperty("Module")]
+        [Newtonsoft.Json.JsonProperty("Module")]
         public string Module{ get; set; }
 
         /// <summary>
         /// <p>起始时间，默认一天前的时间戳</p>
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public long? StartTime{ get; set; }
 
         /// <summary>
         /// <p>结束时间，默认当前时间戳</p>
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public long? EndTime{ get; set; }
 
         /// <summary>
         /// <p>分页参数，每页返回的数量，取值1~100，默认20</p>
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// <p>分页参数，页偏移量，从0开始计数，默认0</p>
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
         /// <p>根据发生时间排序，取值ASC或DESC</p>
         /// </summary>
-        [JsonProperty("OccurTimeOrder")]
+        [Newtonsoft.Json.JsonProperty("OccurTimeOrder")]
         public string OccurTimeOrder{ get; set; }
 
         /// <summary>
         /// <p>根据项目ID过滤</p>
         /// </summary>
-        [JsonProperty("ProjectIds")]
+        [Newtonsoft.Json.JsonProperty("ProjectIds")]
         public long?[] ProjectIds{ get; set; }
 
         /// <summary>
         /// <p>根据策略类型过滤</p>
         /// </summary>
-        [JsonProperty("ViewNames")]
+        [Newtonsoft.Json.JsonProperty("ViewNames")]
         public string[] ViewNames{ get; set; }
 
         /// <summary>
         /// <p>根据告警状态过滤</p>
         /// </summary>
-        [JsonProperty("AlarmStatus")]
+        [Newtonsoft.Json.JsonProperty("AlarmStatus")]
         public long?[] AlarmStatus{ get; set; }
 
         /// <summary>
         /// <p>根据告警对象过滤</p>
         /// </summary>
-        [JsonProperty("ObjLike")]
+        [Newtonsoft.Json.JsonProperty("ObjLike")]
         public string ObjLike{ get; set; }
 
         /// <summary>
         /// <p>根据实例组ID过滤</p>
         /// </summary>
-        [JsonProperty("InstanceGroupIds")]
+        [Newtonsoft.Json.JsonProperty("InstanceGroupIds")]
         public long?[] InstanceGroupIds{ get; set; }
 
         /// <summary>
         /// <p>根据指标名过滤</p>
         /// </summary>
-        [JsonProperty("MetricNames")]
+        [Newtonsoft.Json.JsonProperty("MetricNames")]
         public string[] MetricNames{ get; set; }
 
 

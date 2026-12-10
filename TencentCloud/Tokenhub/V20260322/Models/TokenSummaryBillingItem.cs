@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TokenSummaryBillingItem : AbstractModel
+    public class TokenSummaryBillingItem : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 计费项。取值：input（输入 Token）、output（输出 Token）、cache（缓存 Token）、call_count（调用次数）。
         /// </summary>
-        [JsonProperty("BillingItem")]
+        [Newtonsoft.Json.JsonProperty("BillingItem")]
         public string BillingItem{ get; set; }
 
         /// <summary>
         /// 该计费项在周期内的原始用量汇总，单位：tokens。
         /// </summary>
-        [JsonProperty("TotalQty")]
+        [Newtonsoft.Json.JsonProperty("TotalQty")]
         public long? TotalQty{ get; set; }
 
 

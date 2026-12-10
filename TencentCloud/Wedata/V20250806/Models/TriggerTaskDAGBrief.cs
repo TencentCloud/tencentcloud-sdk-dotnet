@@ -17,25 +17,23 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TriggerTaskDAGBrief : AbstractModel
+    public class TriggerTaskDAGBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 任务信息合集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerTasks")]
+        [Newtonsoft.Json.JsonProperty("TriggerTasks")]
         public TriggerTaskBrief[] TriggerTasks{ get; set; }
 
         /// <summary>
         /// 任务连接信息合集
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("TriggerTaskLinks")]
+        [Newtonsoft.Json.JsonProperty("TriggerTaskLinks")]
         public TriggerTaskLinkBrief[] TriggerTaskLinks{ get; set; }
 
 

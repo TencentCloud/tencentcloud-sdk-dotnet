@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Weilingwith.V20230427.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeviceShadowInfo : AbstractModel
+    public class DeviceShadowInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 设备ID
         /// </summary>
-        [JsonProperty("WID")]
+        [Newtonsoft.Json.JsonProperty("WID")]
         public string WID{ get; set; }
 
         /// <summary>
         /// 设备影子数据,返回有效数据为"x-json:"后字段
         /// </summary>
-        [JsonProperty("DeviceShadow")]
+        [Newtonsoft.Json.JsonProperty("DeviceShadow")]
         public string DeviceShadow{ get; set; }
 
         /// <summary>
         /// 设备影子更新时间
         /// </summary>
-        [JsonProperty("DeviceShadowUpdateTime")]
+        [Newtonsoft.Json.JsonProperty("DeviceShadowUpdateTime")]
         public string DeviceShadowUpdateTime{ get; set; }
 
 

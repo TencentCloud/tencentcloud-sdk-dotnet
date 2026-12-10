@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ags.V20250920.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DNSConfig : AbstractModel
+    public class DNSConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>DNS 服务器地址</p><p>参数格式：需要有效 IP 地址</p><p>默认值：10.0.0.1</p>
         /// </summary>
-        [JsonProperty("Servers")]
+        [Newtonsoft.Json.JsonProperty("Servers")]
         public string[] Servers{ get; set; }
 
         /// <summary>
         /// <p>搜索域(对应 resolv.conf 的 search 指令)</p>
         /// </summary>
-        [JsonProperty("Searches")]
+        [Newtonsoft.Json.JsonProperty("Searches")]
         public string[] Searches{ get; set; }
 
         /// <summary>
         /// <p>配置项(对应  resolv.conf 选项)</p>
         /// </summary>
-        [JsonProperty("Options")]
+        [Newtonsoft.Json.JsonProperty("Options")]
         public string[] Options{ get; set; }
 
 

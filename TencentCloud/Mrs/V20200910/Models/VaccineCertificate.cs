@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class VaccineCertificate : AbstractModel
+    public class VaccineCertificate : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 免疫接种列表
         /// </summary>
-        [JsonProperty("VaccineList")]
+        [Newtonsoft.Json.JsonProperty("VaccineList")]
         public Vaccination[] VaccineList{ get; set; }
 
         /// <summary>
         /// 数据在原PDF文件中的第几页
         /// </summary>
-        [JsonProperty("Page")]
+        [Newtonsoft.Json.JsonProperty("Page")]
         public long? Page{ get; set; }
 
 

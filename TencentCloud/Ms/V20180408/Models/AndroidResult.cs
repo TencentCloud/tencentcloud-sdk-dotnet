@@ -17,197 +17,195 @@
 
 namespace TencentCloud.Ms.V20180408.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AndroidResult : AbstractModel
+    public class AndroidResult : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 结果Id,用于查询加固结果
         /// </summary>
-        [JsonProperty("ResultId")]
+        [Newtonsoft.Json.JsonProperty("ResultId")]
         public string ResultId{ get; set; }
 
         /// <summary>
         /// 与当前任务关联的订单id
         /// </summary>
-        [JsonProperty("OrderId")]
+        [Newtonsoft.Json.JsonProperty("OrderId")]
         public string OrderId{ get; set; }
 
         /// <summary>
         /// 与当前任务关联的资源Id
         /// </summary>
-        [JsonProperty("ResourceId")]
+        [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
         /// 本次任务发起者
         /// </summary>
-        [JsonProperty("OpUin")]
+        [Newtonsoft.Json.JsonProperty("OpUin")]
         public long? OpUin{ get; set; }
 
         /// <summary>
         /// 应用类型：android-apk; android-aab;
         /// </summary>
-        [JsonProperty("AppType")]
+        [Newtonsoft.Json.JsonProperty("AppType")]
         public string AppType{ get; set; }
 
         /// <summary>
         /// 应用包名
         /// </summary>
-        [JsonProperty("AppPkgName")]
+        [Newtonsoft.Json.JsonProperty("AppPkgName")]
         public string AppPkgName{ get; set; }
 
         /// <summary>
         /// 后台资源绑定的包名
         /// </summary>
-        [JsonProperty("BindAppPkgName")]
+        [Newtonsoft.Json.JsonProperty("BindAppPkgName")]
         public string BindAppPkgName{ get; set; }
 
         /// <summary>
         /// 加固结果
         /// </summary>
-        [JsonProperty("EncryptState")]
+        [Newtonsoft.Json.JsonProperty("EncryptState")]
         public long? EncryptState{ get; set; }
 
         /// <summary>
         /// 加固结果描述
         /// </summary>
-        [JsonProperty("EncryptStateDesc")]
+        [Newtonsoft.Json.JsonProperty("EncryptStateDesc")]
         public string EncryptStateDesc{ get; set; }
 
         /// <summary>
         /// 加固失败错误码
         /// </summary>
-        [JsonProperty("EncryptErrCode")]
+        [Newtonsoft.Json.JsonProperty("EncryptErrCode")]
         public long? EncryptErrCode{ get; set; }
 
         /// <summary>
         /// 加固失败原因
         /// </summary>
-        [JsonProperty("EncryptErrDesc")]
+        [Newtonsoft.Json.JsonProperty("EncryptErrDesc")]
         public string EncryptErrDesc{ get; set; }
 
         /// <summary>
         /// 加固失败解决方案
         /// </summary>
-        [JsonProperty("EncryptErrRef")]
+        [Newtonsoft.Json.JsonProperty("EncryptErrRef")]
         public string EncryptErrRef{ get; set; }
 
         /// <summary>
         /// 任务创建时间
         /// </summary>
-        [JsonProperty("CreatTime")]
+        [Newtonsoft.Json.JsonProperty("CreatTime")]
         public string CreatTime{ get; set; }
 
         /// <summary>
         /// 任务开始处理时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 任务处理结束时间
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 加固耗时（秒单位）
         /// </summary>
-        [JsonProperty("CostTime")]
+        [Newtonsoft.Json.JsonProperty("CostTime")]
         public long? CostTime{ get; set; }
 
         /// <summary>
         /// 在线加固-android应用原包下载链接
         /// </summary>
-        [JsonProperty("AppUrl")]
+        [Newtonsoft.Json.JsonProperty("AppUrl")]
         public string AppUrl{ get; set; }
 
         /// <summary>
         /// 在线加固-android应用文件MD5算法值
         /// </summary>
-        [JsonProperty("AppMd5")]
+        [Newtonsoft.Json.JsonProperty("AppMd5")]
         public string AppMd5{ get; set; }
 
         /// <summary>
         /// 在线加固-android应用应用名称
         /// </summary>
-        [JsonProperty("AppName")]
+        [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
         /// 在线加固-android应用版本；
         /// </summary>
-        [JsonProperty("AppVersion")]
+        [Newtonsoft.Json.JsonProperty("AppVersion")]
         public string AppVersion{ get; set; }
 
         /// <summary>
         /// 在线加固-android应用大小
         /// </summary>
-        [JsonProperty("AppSize")]
+        [Newtonsoft.Json.JsonProperty("AppSize")]
         public long? AppSize{ get; set; }
 
         /// <summary>
         /// 在线加固-android加固-腾讯云应用加固工具版本
         /// </summary>
-        [JsonProperty("OnlineToolVersion")]
+        [Newtonsoft.Json.JsonProperty("OnlineToolVersion")]
         public string OnlineToolVersion{ get; set; }
 
         /// <summary>
         /// 在线加固-android加固，加固成功后文件md5算法值
         /// </summary>
-        [JsonProperty("EncryptAppMd5")]
+        [Newtonsoft.Json.JsonProperty("EncryptAppMd5")]
         public string EncryptAppMd5{ get; set; }
 
         /// <summary>
         /// 在线加固-android加固，加固成功后应用大小
         /// </summary>
-        [JsonProperty("EncryptAppSize")]
+        [Newtonsoft.Json.JsonProperty("EncryptAppSize")]
         public long? EncryptAppSize{ get; set; }
 
         /// <summary>
         /// 在线加固-android加固，加固包下载链接。
         /// </summary>
-        [JsonProperty("EncryptPkgUrl")]
+        [Newtonsoft.Json.JsonProperty("EncryptPkgUrl")]
         public string EncryptPkgUrl{ get; set; }
 
         /// <summary>
         /// 输出工具-android加固-腾讯云输出工具版本
         /// </summary>
-        [JsonProperty("OutputToolVersion")]
+        [Newtonsoft.Json.JsonProperty("OutputToolVersion")]
         public string OutputToolVersion{ get; set; }
 
         /// <summary>
         /// 输出工具-android加固-工具大小
         /// </summary>
-        [JsonProperty("OutputToolSize")]
+        [Newtonsoft.Json.JsonProperty("OutputToolSize")]
         public long? OutputToolSize{ get; set; }
 
         /// <summary>
         /// 输出工具-android加固-工具输出时间
         /// </summary>
-        [JsonProperty("ToolOutputTime")]
+        [Newtonsoft.Json.JsonProperty("ToolOutputTime")]
         public string ToolOutputTime{ get; set; }
 
         /// <summary>
         /// 输出工具-android加固-工具到期时间
         /// </summary>
-        [JsonProperty("ToolExpireTime")]
+        [Newtonsoft.Json.JsonProperty("ToolExpireTime")]
         public string ToolExpireTime{ get; set; }
 
         /// <summary>
         /// 输出工具-android加固-输出工具下载链接
         /// </summary>
-        [JsonProperty("OutputToolUrl")]
+        [Newtonsoft.Json.JsonProperty("OutputToolUrl")]
         public string OutputToolUrl{ get; set; }
 
         /// <summary>
         /// 本次android加固策略信息
         /// </summary>
-        [JsonProperty("AndroidPlan")]
+        [Newtonsoft.Json.JsonProperty("AndroidPlan")]
         public AndroidPlan AndroidPlan{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Cws.V20180312.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateMonitorsRequest : AbstractModel
+    public class CreateMonitorsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点的url列表
         /// </summary>
-        [JsonProperty("Urls")]
+        [Newtonsoft.Json.JsonProperty("Urls")]
         public string[] Urls{ get; set; }
 
         /// <summary>
         /// 任务名称
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// 扫描模式，normal-正常扫描；deep-深度扫描
         /// </summary>
-        [JsonProperty("ScannerType")]
+        [Newtonsoft.Json.JsonProperty("ScannerType")]
         public string ScannerType{ get; set; }
 
         /// <summary>
         /// 扫描周期，单位小时，每X小时执行一次
         /// </summary>
-        [JsonProperty("Crontab")]
+        [Newtonsoft.Json.JsonProperty("Crontab")]
         public ulong? Crontab{ get; set; }
 
         /// <summary>
         /// 扫描速率限制，每秒发送X个HTTP请求
         /// </summary>
-        [JsonProperty("RateLimit")]
+        [Newtonsoft.Json.JsonProperty("RateLimit")]
         public ulong? RateLimit{ get; set; }
 
         /// <summary>
         /// 首次扫描开始时间
         /// </summary>
-        [JsonProperty("FirstScanStartTime")]
+        [Newtonsoft.Json.JsonProperty("FirstScanStartTime")]
         public string FirstScanStartTime{ get; set; }
 
 

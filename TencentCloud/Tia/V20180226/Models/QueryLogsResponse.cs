@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Tia.V20180226.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class QueryLogsResponse : AbstractModel
+    public class QueryLogsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 日志查询上下文，用于加载更多日志
         /// </summary>
-        [JsonProperty("Context")]
+        [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
 
         /// <summary>
         /// 日志内容列表
         /// </summary>
-        [JsonProperty("Logs")]
+        [Newtonsoft.Json.JsonProperty("Logs")]
         public LogInfo[] Logs{ get; set; }
 
         /// <summary>
         /// 是否已经返回所有符合条件的日志
         /// </summary>
-        [JsonProperty("Listover")]
+        [Newtonsoft.Json.JsonProperty("Listover")]
         public bool? Listover{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，每次请求都会返回。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

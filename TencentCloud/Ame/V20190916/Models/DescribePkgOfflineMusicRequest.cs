@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Ame.V20190916.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribePkgOfflineMusicRequest : AbstractModel
+    public class DescribePkgOfflineMusicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 订单id
         /// </summary>
-        [JsonProperty("PackageOrderId")]
+        [Newtonsoft.Json.JsonProperty("PackageOrderId")]
         public string PackageOrderId{ get; set; }
 
         /// <summary>
         /// 分页返回的起始偏移量，默认值：0。将返回第 Offset 到第 Offset+Limit-1 条(注：单次上限为100)。
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 分页返回的记录条数，默认值：50。将返回第 Offset 到第 Offset+Limit-1 条。
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
 

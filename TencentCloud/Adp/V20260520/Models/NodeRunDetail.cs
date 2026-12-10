@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class NodeRunDetail : AbstractModel
+    public class NodeRunDetail : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>节点运行信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeRun")]
+        [Newtonsoft.Json.JsonProperty("NodeRun")]
         public NodeRun NodeRun{ get; set; }
 
         /// <summary>
         /// <p>节点运行内容</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeRunContent")]
+        [Newtonsoft.Json.JsonProperty("NodeRunContent")]
         public NodeRunContent NodeRunContent{ get; set; }
 
         /// <summary>
         /// <p>节点运行过程</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeRunExecution")]
+        [Newtonsoft.Json.JsonProperty("NodeRunExecution")]
         public NodeRunExecution NodeRunExecution{ get; set; }
 
         /// <summary>
         /// <p>节点运行日志</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("NodeRunLog")]
+        [Newtonsoft.Json.JsonProperty("NodeRunLog")]
         public NodeRunLog NodeRunLog{ get; set; }
 
         /// <summary>
         /// <p>统计信息</p>
         /// </summary>
-        [JsonProperty("StatisticList")]
+        [Newtonsoft.Json.JsonProperty("StatisticList")]
         public Statistic[] StatisticList{ get; set; }
 
 

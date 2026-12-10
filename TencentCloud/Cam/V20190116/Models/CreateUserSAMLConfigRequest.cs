@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Cam.V20190116.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateUserSAMLConfigRequest : AbstractModel
+    public class CreateUserSAMLConfigRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// SAML元数据文档，需要base64 encode
         /// </summary>
-        [JsonProperty("SAMLMetadataDocument")]
+        [Newtonsoft.Json.JsonProperty("SAMLMetadataDocument")]
         public string SAMLMetadataDocument{ get; set; }
 
         /// <summary>
         /// 辅助域名
         /// </summary>
-        [JsonProperty("AuxiliaryDomain")]
+        [Newtonsoft.Json.JsonProperty("AuxiliaryDomain")]
         public string AuxiliaryDomain{ get; set; }
 
 

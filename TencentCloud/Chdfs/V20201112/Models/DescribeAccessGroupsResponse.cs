@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Chdfs.V20201112.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAccessGroupsResponse : AbstractModel
+    public class DescribeAccessGroupsResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 权限组列表
         /// </summary>
-        [JsonProperty("AccessGroups")]
+        [Newtonsoft.Json.JsonProperty("AccessGroups")]
         public AccessGroup[] AccessGroups{ get; set; }
 
         /// <summary>
         /// 标识是否已获取全量
         /// </summary>
-        [JsonProperty("IsOver")]
+        [Newtonsoft.Json.JsonProperty("IsOver")]
         public bool? IsOver{ get; set; }
 
         /// <summary>
         /// 下一次请求起始权限组ID标记
         /// </summary>
-        [JsonProperty("NextAccessGroupIdMarker")]
+        [Newtonsoft.Json.JsonProperty("NextAccessGroupIdMarker")]
         public string NextAccessGroupIdMarker{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 

@@ -17,47 +17,45 @@
 
 namespace TencentCloud.Tione.V20211111.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelMetrics : AbstractModel
+    public class ModelMetrics : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 模型索引，从1开始
         /// </summary>
-        [JsonProperty("ModelIndex")]
+        [Newtonsoft.Json.JsonProperty("ModelIndex")]
         public ulong? ModelIndex{ get; set; }
 
         /// <summary>
         /// 该模型在所有数据集下的所有指标
         /// </summary>
-        [JsonProperty("DatasetScores")]
+        [Newtonsoft.Json.JsonProperty("DatasetScores")]
         public ModelDatasetMetrics[] DatasetScores{ get; set; }
 
         /// <summary>
         /// 模型的分数
         /// </summary>
-        [JsonProperty("ModelScore")]
+        [Newtonsoft.Json.JsonProperty("ModelScore")]
         public float? ModelScore{ get; set; }
 
         /// <summary>
         /// 该分数是否**无效**
         /// </summary>
-        [JsonProperty("IsScoreInvalid")]
+        [Newtonsoft.Json.JsonProperty("IsScoreInvalid")]
         public bool? IsScoreInvalid{ get; set; }
 
         /// <summary>
         /// 模型名称
         /// </summary>
-        [JsonProperty("ModelName")]
+        [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
         /// 模型完成第一个评测集的时间
         /// </summary>
-        [JsonProperty("FirstCompletionTime")]
+        [Newtonsoft.Json.JsonProperty("FirstCompletionTime")]
         public string FirstCompletionTime{ get; set; }
 
 

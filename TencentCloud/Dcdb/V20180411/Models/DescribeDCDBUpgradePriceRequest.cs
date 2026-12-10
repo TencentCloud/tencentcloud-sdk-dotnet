@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Dcdb.V20180411.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeDCDBUpgradePriceRequest : AbstractModel
+    public class DescribeDCDBUpgradePriceRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 待升级的实例ID。形如：dcdbt-ow728lmc，可以通过 DescribeDCDBInstances 查询实例详情获得。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
@@ -36,25 +34,25 @@ namespace TencentCloud.Dcdb.V20180411.Models
         ///  <li> EXPAND: 升级实例中的已有分片 </li> 
         ///  <li> SPLIT: 将已有分片中的数据切分到新增分片上</li>
         /// </summary>
-        [JsonProperty("UpgradeType")]
+        [Newtonsoft.Json.JsonProperty("UpgradeType")]
         public string UpgradeType{ get; set; }
 
         /// <summary>
         /// 新增分片配置，当UpgradeType为ADD时生效。
         /// </summary>
-        [JsonProperty("AddShardConfig")]
+        [Newtonsoft.Json.JsonProperty("AddShardConfig")]
         public AddShardConfig AddShardConfig{ get; set; }
 
         /// <summary>
         /// 扩容分片配置，当UpgradeType为EXPAND时生效。
         /// </summary>
-        [JsonProperty("ExpandShardConfig")]
+        [Newtonsoft.Json.JsonProperty("ExpandShardConfig")]
         public ExpandShardConfig ExpandShardConfig{ get; set; }
 
         /// <summary>
         /// 切分分片配置，当UpgradeType为SPLIT时生效。
         /// </summary>
-        [JsonProperty("SplitShardConfig")]
+        [Newtonsoft.Json.JsonProperty("SplitShardConfig")]
         public SplitShardConfig SplitShardConfig{ get; set; }
 
         /// <summary>
@@ -62,7 +60,7 @@ namespace TencentCloud.Dcdb.V20180411.Models
         /// * pent：分
         /// * microPent：微分
         /// </summary>
-        [JsonProperty("AmountUnit")]
+        [Newtonsoft.Json.JsonProperty("AmountUnit")]
         public string AmountUnit{ get; set; }
 
 

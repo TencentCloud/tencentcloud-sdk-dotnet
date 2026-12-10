@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Rce.V20201103.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class InputImportNameListDataFront : AbstractModel
+    public class InputImportNameListDataFront : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 名单ID
         /// </summary>
-        [JsonProperty("NameListId")]
+        [Newtonsoft.Json.JsonProperty("NameListId")]
         public long? NameListId{ get; set; }
 
         /// <summary>
         /// 数据来源，固定传2（手工录入）
         /// </summary>
-        [JsonProperty("DataSource")]
+        [Newtonsoft.Json.JsonProperty("DataSource")]
         public long? DataSource{ get; set; }
 
         /// <summary>
         /// 黑白名单数据内容
         /// </summary>
-        [JsonProperty("DataContentInfo")]
+        [Newtonsoft.Json.JsonProperty("DataContentInfo")]
         public DataContentInfo[] DataContentInfo{ get; set; }
 
 

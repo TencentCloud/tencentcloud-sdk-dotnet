@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Live.V20180801.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class SceneVideoReferenceVideoInfo : AbstractModel
+    public class SceneVideoReferenceVideoInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>参考视频Url，需外网可访问。</p>
         /// </summary>
-        [JsonProperty("VideoUrl")]
+        [Newtonsoft.Json.JsonProperty("VideoUrl")]
         public string VideoUrl{ get; set; }
 
 

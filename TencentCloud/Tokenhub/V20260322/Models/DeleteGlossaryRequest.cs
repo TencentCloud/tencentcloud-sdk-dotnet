@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteGlossaryRequest : AbstractModel
+    public class DeleteGlossaryRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 术语库 ID。可通过 DescribeGlossaries 接口获取。
         /// </summary>
-        [JsonProperty("GlossaryId")]
+        [Newtonsoft.Json.JsonProperty("GlossaryId")]
         public string GlossaryId{ get; set; }
 
 

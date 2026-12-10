@@ -17,30 +17,28 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeAuctionListRequest : AbstractModel
+    public class DescribeAuctionListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务ID 
         /// 通过接口[DescribeBiddingList](https://cloud.tencent.com/document/api/242/106598)返回结果中获取
         /// </summary>
-        [JsonProperty("BusinessId")]
+        [Newtonsoft.Json.JsonProperty("BusinessId")]
         public string BusinessId{ get; set; }
 
         /// <summary>
         /// 条数，默认10，最大100
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
         /// 偏移量 默认0
         /// </summary>
-        [JsonProperty("OffSet")]
+        [Newtonsoft.Json.JsonProperty("OffSet")]
         public long? OffSet{ get; set; }
 
 

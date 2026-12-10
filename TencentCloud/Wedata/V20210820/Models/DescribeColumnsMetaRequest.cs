@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Wedata.V20210820.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeColumnsMetaRequest : AbstractModel
+    public class DescribeColumnsMetaRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 表ID
         /// </summary>
-        [JsonProperty("TableId")]
+        [Newtonsoft.Json.JsonProperty("TableId")]
         public string TableId{ get; set; }
 
         /// <summary>
         /// 页码
         /// </summary>
-        [JsonProperty("PageNumber")]
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
         /// 每页大小
         /// </summary>
-        [JsonProperty("PageSize")]
+        [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
         /// 过滤器
         /// </summary>
-        [JsonProperty("FilterSet")]
+        [Newtonsoft.Json.JsonProperty("FilterSet")]
         public Filter[] FilterSet{ get; set; }
 
         /// <summary>
         /// 排序字段
         /// </summary>
-        [JsonProperty("OrderFieldSet")]
+        [Newtonsoft.Json.JsonProperty("OrderFieldSet")]
         public OrderField[] OrderFieldSet{ get; set; }
 
         /// <summary>
         /// 是否查询分区字段，默认false
         /// </summary>
-        [JsonProperty("IsPartitionQuery")]
+        [Newtonsoft.Json.JsonProperty("IsPartitionQuery")]
         public bool? IsPartitionQuery{ get; set; }
 
         /// <summary>
         /// 合规组ID
         /// </summary>
-        [JsonProperty("ComplianceId")]
+        [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public long? ComplianceId{ get; set; }
 
 

@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Vcube.V20220410.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class UpdateXMagicRequest : AbstractModel
+    public class UpdateXMagicRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 要修改的XMagic Id
         /// </summary>
-        [JsonProperty("XMagicId")]
+        [Newtonsoft.Json.JsonProperty("XMagicId")]
         public ulong? XMagicId{ get; set; }
 
         /// <summary>
         /// 资源id
         /// </summary>
-        [JsonProperty("XMagicResourceId")]
+        [Newtonsoft.Json.JsonProperty("XMagicResourceId")]
         public string XMagicResourceId{ get; set; }
 
         /// <summary>
         /// 营业执照地址
         /// </summary>
-        [JsonProperty("CompanyPermit")]
+        [Newtonsoft.Json.JsonProperty("CompanyPermit")]
         public string CompanyPermit{ get; set; }
 
         /// <summary>
         /// 公司类型
         /// </summary>
-        [JsonProperty("CompanyType")]
+        [Newtonsoft.Json.JsonProperty("CompanyType")]
         public string CompanyType{ get; set; }
 
         /// <summary>
         /// 公司名称
         /// </summary>
-        [JsonProperty("CompanyName")]
+        [Newtonsoft.Json.JsonProperty("CompanyName")]
         public string CompanyName{ get; set; }
 
 

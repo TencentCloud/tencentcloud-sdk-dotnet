@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelChatMediaInputInfo : AbstractModel
+    public class ModelChatMediaInputInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>输入类型</p><p>枚举值：</p><ul><li>URL： Url输入</li><li>DATA： Base64输入</li></ul>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>URL输入配置</p>
         /// </summary>
-        [JsonProperty("UrlInputInfo")]
+        [Newtonsoft.Json.JsonProperty("UrlInputInfo")]
         public ModelChatUrlInputInfo UrlInputInfo{ get; set; }
 
         /// <summary>
         /// <p>Base64输入配置</p>
         /// </summary>
-        [JsonProperty("DataInputInfo")]
+        [Newtonsoft.Json.JsonProperty("DataInputInfo")]
         public ModelChatDataInputInfo DataInputInfo{ get; set; }
 
 

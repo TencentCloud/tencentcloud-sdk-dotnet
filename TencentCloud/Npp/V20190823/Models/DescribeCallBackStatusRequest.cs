@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Npp.V20190823.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeCallBackStatusRequest : AbstractModel
+    public class DescribeCallBackStatusRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 业务appid
         /// </summary>
-        [JsonProperty("BizAppId")]
+        [Newtonsoft.Json.JsonProperty("BizAppId")]
         public string BizAppId{ get; set; }
 
         /// <summary>
         /// 回拨请求响应中返回的 callId
         /// </summary>
-        [JsonProperty("CallId")]
+        [Newtonsoft.Json.JsonProperty("CallId")]
         public string CallId{ get; set; }
 
         /// <summary>
         /// 主叫号码
         /// </summary>
-        [JsonProperty("Src")]
+        [Newtonsoft.Json.JsonProperty("Src")]
         public string Src{ get; set; }
 
         /// <summary>
         /// 被叫号码
         /// </summary>
-        [JsonProperty("Dst")]
+        [Newtonsoft.Json.JsonProperty("Dst")]
         public string Dst{ get; set; }
 
         /// <summary>
         /// 通话最后状态：0：未知状态 1：主叫响铃中 2：主叫接听 3：被叫响铃中 4：正常通话中 5：通话结束
         /// </summary>
-        [JsonProperty("CallStatus")]
+        [Newtonsoft.Json.JsonProperty("CallStatus")]
         public string CallStatus{ get; set; }
 
 

@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Bm.V20180423.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CustomImageProcess : AbstractModel
+    public class CustomImageProcess : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 步骤
         /// </summary>
-        [JsonProperty("StepName")]
+        [Newtonsoft.Json.JsonProperty("StepName")]
         public string StepName{ get; set; }
 
         /// <summary>
         /// 此步骤开始时间
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 0: 已完成 1: 当前进行 2: 未开始
         /// </summary>
-        [JsonProperty("StepType")]
+        [Newtonsoft.Json.JsonProperty("StepType")]
         public ulong? StepType{ get; set; }
 
 

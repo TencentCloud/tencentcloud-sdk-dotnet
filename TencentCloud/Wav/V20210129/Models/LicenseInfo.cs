@@ -17,62 +17,60 @@
 
 namespace TencentCloud.Wav.V20210129.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class LicenseInfo : AbstractModel
+    public class LicenseInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// license编号
         /// </summary>
-        [JsonProperty("License")]
+        [Newtonsoft.Json.JsonProperty("License")]
         public string License{ get; set; }
 
         /// <summary>
         /// license版本；1-基础版，2-标准版，3-增值版
         /// </summary>
-        [JsonProperty("LicenseEdition")]
+        [Newtonsoft.Json.JsonProperty("LicenseEdition")]
         public long? LicenseEdition{ get; set; }
 
         /// <summary>
         /// 生效开始时间, 格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ResourceStartTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceStartTime")]
         public string ResourceStartTime{ get; set; }
 
         /// <summary>
         /// 生效结束时间, 格式yyyy-MM-dd HH:mm:ss
         /// </summary>
-        [JsonProperty("ResourceEndTime")]
+        [Newtonsoft.Json.JsonProperty("ResourceEndTime")]
         public string ResourceEndTime{ get; set; }
 
         /// <summary>
         /// 隔离截止时间, 格式yyyy-MM-dd HH:mm:ss
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("IsolationDeadline")]
+        [Newtonsoft.Json.JsonProperty("IsolationDeadline")]
         public string IsolationDeadline{ get; set; }
 
         /// <summary>
         /// 资源计划销毁时间, 格式yyyy-MM-dd HH:mm:ss
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("DestroyTime")]
+        [Newtonsoft.Json.JsonProperty("DestroyTime")]
         public string DestroyTime{ get; set; }
 
         /// <summary>
         /// 资源状态，1.正常，2.隔离，3.销毁
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 扩展信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("Extra")]
+        [Newtonsoft.Json.JsonProperty("Extra")]
         public string Extra{ get; set; }
 
 

@@ -17,150 +17,148 @@
 
 namespace TencentCloud.Tse.V20201207.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CloudNativeAPIGatewayConfig : AbstractModel
+    public class CloudNativeAPIGatewayConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 控制台类型。
         /// </summary>
-        [JsonProperty("ConsoleType")]
+        [Newtonsoft.Json.JsonProperty("ConsoleType")]
         public string ConsoleType{ get; set; }
 
         /// <summary>
         /// HTTP链接地址。
         /// </summary>
-        [JsonProperty("HttpUrl")]
+        [Newtonsoft.Json.JsonProperty("HttpUrl")]
         public string HttpUrl{ get; set; }
 
         /// <summary>
         /// HTTPS链接地址。
         /// </summary>
-        [JsonProperty("HttpsUrl")]
+        [Newtonsoft.Json.JsonProperty("HttpsUrl")]
         public string HttpsUrl{ get; set; }
 
         /// <summary>
         /// 网络类型, Open|Internal。
         /// </summary>
-        [JsonProperty("NetType")]
+        [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
         /// 管理员用户名。
         /// </summary>
-        [JsonProperty("AdminUser")]
+        [Newtonsoft.Json.JsonProperty("AdminUser")]
         public string AdminUser{ get; set; }
 
         /// <summary>
         /// 管理员密码。
         /// </summary>
-        [JsonProperty("AdminPassword")]
+        [Newtonsoft.Json.JsonProperty("AdminPassword")]
         public string AdminPassword{ get; set; }
 
         /// <summary>
         /// 网络状态, Open|Closed|Updating
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// 网络访问策略
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AccessControl")]
+        [Newtonsoft.Json.JsonProperty("AccessControl")]
         public NetworkAccessControl AccessControl{ get; set; }
 
         /// <summary>
         /// 内网子网 ID
         /// </summary>
-        [JsonProperty("SubnetId")]
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
         /// 内网VPC ID
         /// </summary>
-        [JsonProperty("VpcId")]
+        [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
         /// 负载均衡的描述
         /// </summary>
-        [JsonProperty("Description")]
+        [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
         /// 负载均衡的规格类型
         /// </summary>
-        [JsonProperty("SlaType")]
+        [Newtonsoft.Json.JsonProperty("SlaType")]
         public string SlaType{ get; set; }
 
         /// <summary>
         /// clb规格名称
         /// </summary>
-        [JsonProperty("SlaName")]
+        [Newtonsoft.Json.JsonProperty("SlaName")]
         public string SlaName{ get; set; }
 
         /// <summary>
         /// clb vip
         /// </summary>
-        [JsonProperty("Vip")]
+        [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
         /// 带宽
         /// </summary>
-        [JsonProperty("InternetMaxBandwidthOut")]
+        [Newtonsoft.Json.JsonProperty("InternetMaxBandwidthOut")]
         public ulong? InternetMaxBandwidthOut{ get; set; }
 
         /// <summary>
         /// 是否多可用区
         /// </summary>
-        [JsonProperty("MultiZoneFlag")]
+        [Newtonsoft.Json.JsonProperty("MultiZoneFlag")]
         public bool? MultiZoneFlag{ get; set; }
 
         /// <summary>
         /// 主可用区
         /// </summary>
-        [JsonProperty("MasterZoneId")]
+        [Newtonsoft.Json.JsonProperty("MasterZoneId")]
         public string MasterZoneId{ get; set; }
 
         /// <summary>
         /// 备可用区
         /// </summary>
-        [JsonProperty("SlaveZoneId")]
+        [Newtonsoft.Json.JsonProperty("SlaveZoneId")]
         public string SlaveZoneId{ get; set; }
 
         /// <summary>
         /// 主可用区名称
         /// </summary>
-        [JsonProperty("MasterZoneName")]
+        [Newtonsoft.Json.JsonProperty("MasterZoneName")]
         public string MasterZoneName{ get; set; }
 
         /// <summary>
         /// 备可用区名称
         /// </summary>
-        [JsonProperty("SlaveZoneName")]
+        [Newtonsoft.Json.JsonProperty("SlaveZoneName")]
         public string SlaveZoneName{ get; set; }
 
         /// <summary>
         /// 网络 id
         /// </summary>
-        [JsonProperty("NetworkId")]
+        [Newtonsoft.Json.JsonProperty("NetworkId")]
         public string NetworkId{ get; set; }
 
         /// <summary>
         /// 是否为新 ipv6 CLB
         /// </summary>
-        [JsonProperty("IPV6FullChain")]
+        [Newtonsoft.Json.JsonProperty("IPV6FullChain")]
         public bool? IPV6FullChain{ get; set; }
 
         /// <summary>
         /// 负载均衡个性化配置内容
         /// </summary>
-        [JsonProperty("CustomizedConfigContent")]
+        [Newtonsoft.Json.JsonProperty("CustomizedConfigContent")]
         public string CustomizedConfigContent{ get; set; }
 
 

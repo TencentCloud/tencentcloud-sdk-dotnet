@@ -17,17 +17,15 @@
 
 namespace TencentCloud.Tokenhub.V20260322.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ModelAccessInfo : AbstractModel
+    public class ModelAccessInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 各站点的地域可用性列表。为空时表示未配置地域信息，模型不可用。
         /// </summary>
-        [JsonProperty("ModelSiteRegions")]
+        [Newtonsoft.Json.JsonProperty("ModelSiteRegions")]
         public ModelSiteRegion[] ModelSiteRegions{ get; set; }
 
 

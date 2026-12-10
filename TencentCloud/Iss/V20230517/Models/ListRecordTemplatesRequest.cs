@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRecordTemplatesRequest : AbstractModel
+    public class ListRecordTemplatesRequest : TencentCloud.Common.AbstractModel
     {
         
 

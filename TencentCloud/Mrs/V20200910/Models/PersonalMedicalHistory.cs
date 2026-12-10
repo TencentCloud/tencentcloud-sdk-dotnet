@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Mrs.V20200910.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class PersonalMedicalHistory : AbstractModel
+    public class PersonalMedicalHistory : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 出生史
         /// </summary>
-        [JsonProperty("BirthPlace")]
+        [Newtonsoft.Json.JsonProperty("BirthPlace")]
         public string BirthPlace{ get; set; }
 
         /// <summary>
         /// 居住史
         /// </summary>
-        [JsonProperty("LivePlace")]
+        [Newtonsoft.Json.JsonProperty("LivePlace")]
         public string LivePlace{ get; set; }
 
         /// <summary>
         /// 工作史
         /// </summary>
-        [JsonProperty("Job")]
+        [Newtonsoft.Json.JsonProperty("Job")]
         public string Job{ get; set; }
 
         /// <summary>
         /// 吸烟史
         /// </summary>
-        [JsonProperty("SmokeHistory")]
+        [Newtonsoft.Json.JsonProperty("SmokeHistory")]
         public string SmokeHistory{ get; set; }
 
         /// <summary>
         /// 饮酒史
         /// </summary>
-        [JsonProperty("AlcoholicHistory")]
+        [Newtonsoft.Json.JsonProperty("AlcoholicHistory")]
         public string AlcoholicHistory{ get; set; }
 
 

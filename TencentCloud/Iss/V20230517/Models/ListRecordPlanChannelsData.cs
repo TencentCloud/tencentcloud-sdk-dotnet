@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Iss.V20230517.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ListRecordPlanChannelsData : AbstractModel
+    public class ListRecordPlanChannelsData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 用户所有计划下通道id，存在通道是为数组格式，不存在时，字段数据为空 
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("List")]
+        [Newtonsoft.Json.JsonProperty("List")]
         public string[] List{ get; set; }
 
 

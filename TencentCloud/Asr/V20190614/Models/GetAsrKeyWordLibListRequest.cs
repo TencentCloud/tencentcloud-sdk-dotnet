@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Asr.V20190614.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class GetAsrKeyWordLibListRequest : AbstractModel
+    public class GetAsrKeyWordLibListRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 分页Offset
         /// </summary>
-        [JsonProperty("Offset")]
+        [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
         /// 分页Limit
         /// </summary>
-        [JsonProperty("Limit")]
+        [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
         /// 词库名称或者UIN检索
         /// </summary>
-        [JsonProperty("SpecifyNames")]
+        [Newtonsoft.Json.JsonProperty("SpecifyNames")]
         public string[] SpecifyNames{ get; set; }
 
         /// <summary>
         /// 只看用户自己创建的
         /// </summary>
-        [JsonProperty("OnlySelf")]
+        [Newtonsoft.Json.JsonProperty("OnlySelf")]
         public bool? OnlySelf{ get; set; }
 
 

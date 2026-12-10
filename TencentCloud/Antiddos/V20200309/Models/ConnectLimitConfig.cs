@@ -17,65 +17,63 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ConnectLimitConfig : AbstractModel
+    public class ConnectLimitConfig : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 基于源IP+目的IP的每秒新建数限制
         /// </summary>
-        [JsonProperty("SdNewLimit")]
+        [Newtonsoft.Json.JsonProperty("SdNewLimit")]
         public ulong? SdNewLimit{ get; set; }
 
         /// <summary>
         /// 基于目的IP的每秒新建数限制
         /// </summary>
-        [JsonProperty("DstNewLimit")]
+        [Newtonsoft.Json.JsonProperty("DstNewLimit")]
         public ulong? DstNewLimit{ get; set; }
 
         /// <summary>
         /// 基于源IP+目的IP的并发连接控制
         /// </summary>
-        [JsonProperty("SdConnLimit")]
+        [Newtonsoft.Json.JsonProperty("SdConnLimit")]
         public ulong? SdConnLimit{ get; set; }
 
         /// <summary>
         /// 基于目的IP+目的端口的并发连接控制
         /// </summary>
-        [JsonProperty("DstConnLimit")]
+        [Newtonsoft.Json.JsonProperty("DstConnLimit")]
         public ulong? DstConnLimit{ get; set; }
 
         /// <summary>
         /// 基于连接抑制触发阈值，取值范围[0,4294967295]
         /// </summary>
-        [JsonProperty("BadConnThreshold")]
+        [Newtonsoft.Json.JsonProperty("BadConnThreshold")]
         public ulong? BadConnThreshold{ get; set; }
 
         /// <summary>
         /// 异常连接检测条件，空连接防护开关，，取值范围[0,1]
         /// </summary>
-        [JsonProperty("NullConnEnable")]
+        [Newtonsoft.Json.JsonProperty("NullConnEnable")]
         public ulong? NullConnEnable{ get; set; }
 
         /// <summary>
         /// 异常连接检测条件，连接超时，，取值范围[0,65535]
         /// </summary>
-        [JsonProperty("ConnTimeout")]
+        [Newtonsoft.Json.JsonProperty("ConnTimeout")]
         public ulong? ConnTimeout{ get; set; }
 
         /// <summary>
         /// 异常连接检测条件，syn占比ack百分比，，取值范围[0,100]
         /// </summary>
-        [JsonProperty("SynRate")]
+        [Newtonsoft.Json.JsonProperty("SynRate")]
         public ulong? SynRate{ get; set; }
 
         /// <summary>
         /// 异常连接检测条件，syn阈值，取值范围[0,100]
         /// </summary>
-        [JsonProperty("SynLimit")]
+        [Newtonsoft.Json.JsonProperty("SynLimit")]
         public ulong? SynLimit{ get; set; }
 
 

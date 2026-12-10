@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Domain.V20180808.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class CreateTemplateRequest : AbstractModel
+    public class CreateTemplateRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 联系人信息
         /// </summary>
-        [JsonProperty("ContactInfo")]
+        [Newtonsoft.Json.JsonProperty("ContactInfo")]
         public ContactInfo ContactInfo{ get; set; }
 
         /// <summary>
         /// 证件信息
         /// </summary>
-        [JsonProperty("CertificateInfo")]
+        [Newtonsoft.Json.JsonProperty("CertificateInfo")]
         public CertificateInfo CertificateInfo{ get; set; }
 
 

@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ie.V20200304.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MediaCuttingOutForm : AbstractModel
+    public class MediaCuttingOutForm : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -39,7 +37,7 @@ namespace TencentCloud.Ie.V20200304.Models
         /// 
         /// 注2：当 Type=Sprite时，TargetInfo指定的尺寸表示小图的大小，最终结果尺寸以输出为准。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
@@ -50,31 +48,31 @@ namespace TencentCloud.Ie.V20200304.Models
         /// Gaussian：高斯模糊；
         /// 默认White。
         /// </summary>
-        [JsonProperty("FillType")]
+        [Newtonsoft.Json.JsonProperty("FillType")]
         public string FillType{ get; set; }
 
         /// <summary>
         /// 【废弃】参考SpriteInfo
         /// </summary>
-        [JsonProperty("SpriteRowCount")]
+        [Newtonsoft.Json.JsonProperty("SpriteRowCount")]
         public long? SpriteRowCount{ get; set; }
 
         /// <summary>
         /// 【废弃】参考SpriteInfo
         /// </summary>
-        [JsonProperty("SpriteColumnCount")]
+        [Newtonsoft.Json.JsonProperty("SpriteColumnCount")]
         public long? SpriteColumnCount{ get; set; }
 
         /// <summary>
         /// Type=Sprite时有效，表示雪碧图参数信息。
         /// </summary>
-        [JsonProperty("SpriteInfo")]
+        [Newtonsoft.Json.JsonProperty("SpriteInfo")]
         public SpriteImageInfo SpriteInfo{ get; set; }
 
         /// <summary>
         /// Type=Dynamic时有效，表示动图参数信息。
         /// </summary>
-        [JsonProperty("DynamicInfo")]
+        [Newtonsoft.Json.JsonProperty("DynamicInfo")]
         public DynamicImageInfo DynamicInfo{ get; set; }
 
 

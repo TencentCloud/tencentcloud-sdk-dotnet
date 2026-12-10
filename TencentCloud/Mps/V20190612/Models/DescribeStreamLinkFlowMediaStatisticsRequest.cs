@@ -17,61 +17,59 @@
 
 namespace TencentCloud.Mps.V20190612.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeStreamLinkFlowMediaStatisticsRequest : AbstractModel
+    public class DescribeStreamLinkFlowMediaStatisticsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 传输流ID。
         /// </summary>
-        [JsonProperty("FlowId")]
+        [Newtonsoft.Json.JsonProperty("FlowId")]
         public string FlowId{ get; set; }
 
         /// <summary>
         /// 输入或输出类型，可选[input|output]。
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// 输入或输出Id。
         /// </summary>
-        [JsonProperty("InputOutputId")]
+        [Newtonsoft.Json.JsonProperty("InputOutputId")]
         public string InputOutputId{ get; set; }
 
         /// <summary>
         /// 主通道或备通道，可选[0|1]。
         /// </summary>
-        [JsonProperty("Pipeline")]
+        [Newtonsoft.Json.JsonProperty("Pipeline")]
         public string Pipeline{ get; set; }
 
         /// <summary>
         /// 查询间隔，可选[5s|1min|5min|15min]。
         /// </summary>
-        [JsonProperty("Period")]
+        [Newtonsoft.Json.JsonProperty("Period")]
         public string Period{ get; set; }
 
         /// <summary>
         /// 统计的开始时间，默认为前一小时，最多支持查询近7天。
         /// UTC时间，如'2020-01-01T12:00:00Z'。
         /// </summary>
-        [JsonProperty("StartTime")]
+        [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
         /// 统计的结束时间，默认为StartTime后一小时，最多支持查询24小时的数据。
         /// UTC时间，如'2020-01-01T12:00:00Z'。
         /// </summary>
-        [JsonProperty("EndTime")]
+        [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
         /// 对端客户端或者服务端的IP地址
         /// </summary>
-        [JsonProperty("RemoteIp")]
+        [Newtonsoft.Json.JsonProperty("RemoteIp")]
         public string RemoteIp{ get; set; }
 
 

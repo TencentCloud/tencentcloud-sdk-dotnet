@@ -17,41 +17,39 @@
 
 namespace TencentCloud.Essbasic.V20210526.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExtentServiceAuthInfo : AbstractModel
+    public class ExtentServiceAuthInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>扩展服务类型<ul><li>AUTO_SIGN             企业“授权签”（“授权签”）</li><li>  OVERSEA_SIGN          企业与港澳台居民签署合同</li><li>  MOBILE_CHECK_APPROVER 使用手机号验证签署方身份</li><li> DOWNLOAD_FLOW         授权渠道下载合同 </li><li>AGE_LIMIT_EXPANSION 拓宽签署方年龄限制</li><li>HIDE_OPERATOR_DISPLAY 隐藏合同经办人姓名</li></ul></p>
         /// </summary>
-        [JsonProperty("Type")]
+        [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
         /// <p>扩展服务名称</p>
         /// </summary>
-        [JsonProperty("Name")]
+        [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
         /// <p>扩展服务的开通状态<br><strong>ENABLE</strong>：开通<br><strong>DISABLE</strong>：未开通</p>
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
         /// <p>操作扩展服务的操作人第三方应用平台的用户openid</p>
         /// </summary>
-        [JsonProperty("OperatorOpenId")]
+        [Newtonsoft.Json.JsonProperty("OperatorOpenId")]
         public string OperatorOpenId{ get; set; }
 
         /// <summary>
         /// <p>扩展服务的操作时间，格式为Unix标准时间戳（秒）。</p>
         /// </summary>
-        [JsonProperty("OperateOn")]
+        [Newtonsoft.Json.JsonProperty("OperateOn")]
         public long? OperateOn{ get; set; }
 
 

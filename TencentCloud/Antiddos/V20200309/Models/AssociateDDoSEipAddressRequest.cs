@@ -17,35 +17,33 @@
 
 namespace TencentCloud.Antiddos.V20200309.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AssociateDDoSEipAddressRequest : AbstractModel
+    public class AssociateDDoSEipAddressRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 资源实例ID，实例ID形如：bgpip-0000011x。只能填写高防IP实例。
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// 资源实例ID对应的高防弹性公网IP。
         /// </summary>
-        [JsonProperty("Eip")]
+        [Newtonsoft.Json.JsonProperty("Eip")]
         public string Eip{ get; set; }
 
         /// <summary>
         /// 要绑定的实例 ID。实例 ID 形如：ins-11112222。可通过登录控制台查询，也可通过 DescribeInstances 接口返回值中的InstanceId获取。
         /// </summary>
-        [JsonProperty("CvmInstanceID")]
+        [Newtonsoft.Json.JsonProperty("CvmInstanceID")]
         public string CvmInstanceID{ get; set; }
 
         /// <summary>
         /// cvm实例所在地域，例如：ap-hongkong。
         /// </summary>
-        [JsonProperty("CvmRegion")]
+        [Newtonsoft.Json.JsonProperty("CvmRegion")]
         public string CvmRegion{ get; set; }
 
 

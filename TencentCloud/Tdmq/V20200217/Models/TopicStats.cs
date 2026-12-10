@@ -17,53 +17,51 @@
 
 namespace TencentCloud.Tdmq.V20200217.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class TopicStats : AbstractModel
+    public class TopicStats : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 所属Broker节点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("BrokerName")]
+        [Newtonsoft.Json.JsonProperty("BrokerName")]
         public string BrokerName{ get; set; }
 
         /// <summary>
         /// 队列编号
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("QueueId")]
+        [Newtonsoft.Json.JsonProperty("QueueId")]
         public long? QueueId{ get; set; }
 
         /// <summary>
         /// 最小位点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MinOffset")]
+        [Newtonsoft.Json.JsonProperty("MinOffset")]
         public long? MinOffset{ get; set; }
 
         /// <summary>
         /// 最大位点
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MaxOffset")]
+        [Newtonsoft.Json.JsonProperty("MaxOffset")]
         public long? MaxOffset{ get; set; }
 
         /// <summary>
         /// 消息条数
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("MessageCount")]
+        [Newtonsoft.Json.JsonProperty("MessageCount")]
         public long? MessageCount{ get; set; }
 
         /// <summary>
         /// 消息最后写入时间
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("LastUpdateTimestamp")]
+        [Newtonsoft.Json.JsonProperty("LastUpdateTimestamp")]
         public long? LastUpdateTimestamp{ get; set; }
 
 

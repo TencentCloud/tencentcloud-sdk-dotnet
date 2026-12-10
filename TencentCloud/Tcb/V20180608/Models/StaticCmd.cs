@@ -17,29 +17,27 @@
 
 namespace TencentCloud.Tcb.V20180608.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class StaticCmd : AbstractModel
+    public class StaticCmd : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 构建命令
         /// </summary>
-        [JsonProperty("BuildCmd")]
+        [Newtonsoft.Json.JsonProperty("BuildCmd")]
         public string BuildCmd{ get; set; }
 
         /// <summary>
         /// 安装命令
         /// </summary>
-        [JsonProperty("InstallCmd")]
+        [Newtonsoft.Json.JsonProperty("InstallCmd")]
         public string InstallCmd{ get; set; }
 
         /// <summary>
         /// 部署命令
         /// </summary>
-        [JsonProperty("DeployCmd")]
+        [Newtonsoft.Json.JsonProperty("DeployCmd")]
         public string DeployCmd{ get; set; }
 
 

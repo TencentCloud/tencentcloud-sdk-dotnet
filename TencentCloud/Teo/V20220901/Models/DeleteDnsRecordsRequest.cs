@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Teo.V20220901.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DeleteDnsRecordsRequest : AbstractModel
+    public class DeleteDnsRecordsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 站点 ID。
         /// </summary>
-        [JsonProperty("ZoneId")]
+        [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
         /// 待删除的 DNS 记录 ID 列表，上限：1000。
         /// </summary>
-        [JsonProperty("RecordIds")]
+        [Newtonsoft.Json.JsonProperty("RecordIds")]
         public string[] RecordIds{ get; set; }
 
 

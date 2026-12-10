@@ -17,18 +17,16 @@
 
 namespace TencentCloud.Adp.V20260520.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class AppAppeal : AbstractModel
+    public class AppAppeal : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 申诉中的配置项
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("AppealingStatus")]
+        [Newtonsoft.Json.JsonProperty("AppealingStatus")]
         public AppealingStatus AppealingStatus{ get; set; }
 
 

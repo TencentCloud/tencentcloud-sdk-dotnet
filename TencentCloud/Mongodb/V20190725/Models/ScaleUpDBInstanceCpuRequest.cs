@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Mongodb.V20190725.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ScaleUpDBInstanceCpuRequest : AbstractModel
+    public class ScaleUpDBInstanceCpuRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// <p>实例ID</p>
         /// </summary>
-        [JsonProperty("InstanceId")]
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
         /// <p>要扩容的CPU核数（增量），每个节点都会增加这么多核数</p>
         /// </summary>
-        [JsonProperty("ExtraCpu")]
+        [Newtonsoft.Json.JsonProperty("ExtraCpu")]
         public long? ExtraCpu{ get; set; }
 
 

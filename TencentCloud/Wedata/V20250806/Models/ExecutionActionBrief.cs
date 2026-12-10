@@ -17,45 +17,43 @@
 
 namespace TencentCloud.Wedata.V20250806.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class ExecutionActionBrief : AbstractModel
+    public class ExecutionActionBrief : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// 操作实体 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ItemId")]
+        [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
         /// 操作实体名称
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ItemName")]
+        [Newtonsoft.Json.JsonProperty("ItemName")]
         public string ItemName{ get; set; }
 
         /// <summary>
         /// 操作 ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ExecutionActionId")]
+        [Newtonsoft.Json.JsonProperty("ExecutionActionId")]
         public string ExecutionActionId{ get; set; }
 
         /// <summary>
         /// 失败信息
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [JsonProperty("ErrorMessage")]
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
         public string ErrorMessage{ get; set; }
 
         /// <summary>
         /// 操作状态，true：成功，false：失败
         /// </summary>
-        [JsonProperty("OpStatus")]
+        [Newtonsoft.Json.JsonProperty("OpStatus")]
         public bool? OpStatus{ get; set; }
 
 

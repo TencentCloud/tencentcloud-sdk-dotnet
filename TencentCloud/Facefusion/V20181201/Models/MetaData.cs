@@ -17,23 +17,21 @@
 
 namespace TencentCloud.Facefusion.V20181201.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class MetaData : AbstractModel
+    public class MetaData : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
         /// MetaData的Key，长度不能超过32。
         /// </summary>
-        [JsonProperty("MetaKey")]
+        [Newtonsoft.Json.JsonProperty("MetaKey")]
         public string MetaKey{ get; set; }
 
         /// <summary>
         /// MetaData的Value，长度不能超过256。
         /// </summary>
-        [JsonProperty("MetaValue")]
+        [Newtonsoft.Json.JsonProperty("MetaValue")]
         public string MetaValue{ get; set; }
 
 

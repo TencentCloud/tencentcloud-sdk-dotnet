@@ -17,11 +17,9 @@
 
 namespace TencentCloud.Ivld.V20210903.Models
 {
-    using Newtonsoft.Json;
     using System.Collections.Generic;
-    using TencentCloud.Common;
 
-    public class DescribeVideoSummaryDetailResponse : AbstractModel
+    public class DescribeVideoSummaryDetailResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
@@ -31,67 +29,67 @@ namespace TencentCloud.Ivld.V20210903.Models
         /// 3: 处理成功
         /// 4: 处理失败
         /// </summary>
-        [JsonProperty("Status")]
+        [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
         /// 如果处理失败，返回失败的原因
         /// </summary>
-        [JsonProperty("FailedReason")]
+        [Newtonsoft.Json.JsonProperty("FailedReason")]
         public string FailedReason{ get; set; }
 
         /// <summary>
         /// 提取出的视频的 Asr 结果
         /// </summary>
-        [JsonProperty("AsrSet")]
+        [Newtonsoft.Json.JsonProperty("AsrSet")]
         public AsrResult[] AsrSet{ get; set; }
 
         /// <summary>
         /// 文本摘要结果
         /// </summary>
-        [JsonProperty("TextSummary")]
+        [Newtonsoft.Json.JsonProperty("TextSummary")]
         public string TextSummary{ get; set; }
 
         /// <summary>
         /// 文本摘要分割结果
         /// </summary>
-        [JsonProperty("TextSegSet")]
+        [Newtonsoft.Json.JsonProperty("TextSegSet")]
         public string[] TextSegSet{ get; set; }
 
         /// <summary>
         /// 镜头分割结果
         /// </summary>
-        [JsonProperty("ShotSegSet")]
+        [Newtonsoft.Json.JsonProperty("ShotSegSet")]
         public ShotInfo[] ShotSegSet{ get; set; }
 
         /// <summary>
         /// 数组第 i 个结构 TextSegMatchShotConfidenceSet[i] 表示第 i 个文本摘要分割结果和所有镜头的匹配度。
         /// </summary>
-        [JsonProperty("TextSegMatchShotScoreSet")]
+        [Newtonsoft.Json.JsonProperty("TextSegMatchShotScoreSet")]
         public TextSegMatchShotScore[] TextSegMatchShotScoreSet{ get; set; }
 
         /// <summary>
         /// TTS 输出音频下载地址列表
         /// </summary>
-        [JsonProperty("TTSResultURLSet")]
+        [Newtonsoft.Json.JsonProperty("TTSResultURLSet")]
         public string[] TTSResultURLSet{ get; set; }
 
         /// <summary>
         /// 合成视频输出下载地址
         /// </summary>
-        [JsonProperty("VideoResultURL")]
+        [Newtonsoft.Json.JsonProperty("VideoResultURL")]
         public string VideoResultURL{ get; set; }
 
         /// <summary>
         /// 合成后的视频横竖屏转换后的视频下载地址
         /// </summary>
-        [JsonProperty("VideoRotateResultURL")]
+        [Newtonsoft.Json.JsonProperty("VideoRotateResultURL")]
         public string VideoRotateResultURL{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
-        [JsonProperty("RequestId")]
+        [Newtonsoft.Json.JsonProperty("RequestId")]
         public string RequestId{ get; set; }
 
 
