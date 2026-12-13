@@ -23,13 +23,13 @@ namespace TencentCloud.Goosefs.V20220519.Models
     {
         
         /// <summary>
-        /// 总共的文件系统数量
+        /// <p>总共的文件系统数量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
-        /// 集群基本字段列表
+        /// <p>集群基本字段列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterInfoList")]
         public ClusterInfo[] ClusterInfoList{ get; set; }

@@ -53,7 +53,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>删除日期，uinx 时间戳，非计划删除状态的凭据为0。</p>
+        /// <p>删除日期，unix 时间戳，非计划删除状态的凭据为0。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeleteTime")]
         public ulong? DeleteTime{ get; set; }

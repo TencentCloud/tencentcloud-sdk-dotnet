@@ -29,7 +29,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// <p>是否开启轮转。<br>true -- 开启轮转；<br>false -- 禁止轮转。</p>
+        /// <p>是否开启轮转。</p><p>枚举值：</p><ul><li>true： 开启轮转</li><li>false： 禁止轮转</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }

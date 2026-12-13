@@ -23,10 +23,7 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// 操作类型，取值范围：
-        /// <li>add：添加 Formats 指定的格式列表；</li>
-        /// <li>delete：删除 Formats 指定的格式列表；<l/i>
-        /// <li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
+        /// <p>操作类型，取值范围：</p><li>add：添加 Formats 指定的格式列表；</li><li>delete：删除 Formats 指定的格式列表；</li><li>reset：将已配置的格式列表重置为  Formats 指定的格式列表。</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }

@@ -23,41 +23,52 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
-        /// 集群id
+        /// <p>集群id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// 应用命名空间
+        /// <p>应用命名空间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
-        /// Topic名称
-        /// 如果是死信消息 isDlqMsg=true
+        /// <p>Topic名称<br>如果是死信消息 isDlqMsg=true</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
-        /// 消息id
+        /// <p>消息id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
-        /// 是否包含消息体
+        /// <p>是否包含消息体</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IncludeMsgBody")]
         public bool? IncludeMsgBody{ get; set; }
 
         /// <summary>
-        /// 是否死信消息
+        /// <p>是否死信消息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeadLetterMsg")]
         public bool? DeadLetterMsg{ get; set; }
+
+        /// <summary>
+        /// <p>是否为重试消息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("QueryRetryMessage")]
+        public bool? QueryRetryMessage{ get; set; }
+
+        /// <summary>
+        /// <p>导出重试消息时，对应的消费组名称</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GroupId")]
+        public string GroupId{ get; set; }
 
 
         /// <summary>
@@ -71,6 +82,8 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "MsgId", this.MsgId);
             this.SetParamSimple(map, prefix + "IncludeMsgBody", this.IncludeMsgBody);
             this.SetParamSimple(map, prefix + "DeadLetterMsg", this.DeadLetterMsg);
+            this.SetParamSimple(map, prefix + "QueryRetryMessage", this.QueryRetryMessage);
+            this.SetParamSimple(map, prefix + "GroupId", this.GroupId);
         }
     }
 }

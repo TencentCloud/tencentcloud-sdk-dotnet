@@ -23,49 +23,49 @@ namespace TencentCloud.Captcha.V20190722.Models
     {
         
         /// <summary>
-        /// 用户ID
+        /// <p>用户ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserId")]
         public string UserId{ get; set; }
 
         /// <summary>
-        /// 操作时间戳
+        /// <p>操作时间戳</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PostTime")]
         public long? PostTime{ get; set; }
 
         /// <summary>
-        /// 业务参数
+        /// <p>业务参数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssociateAccount")]
         public string AssociateAccount{ get; set; }
 
         /// <summary>
-        /// 用户Ip
+        /// <p>用户Ip</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
-        /// 风险等级
+        /// <p>风险等级</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RiskLevel")]
         public string RiskLevel{ get; set; }
 
         /// <summary>
-        /// 风险类型
+        /// <p>风险类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RiskType")]
         public long?[] RiskType{ get; set; }
 
         /// <summary>
-        /// 设备唯一ID
+        /// <p>设备唯一ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConstId")]
         public string ConstId{ get; set; }
 
         /// <summary>
-        /// 风险扩展参数
+        /// <p>风险扩展参数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RiskInformation")]
         public string RiskInformation{ get; set; }

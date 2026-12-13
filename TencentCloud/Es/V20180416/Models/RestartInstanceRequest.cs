@@ -46,6 +46,18 @@ namespace TencentCloud.Es.V20180416.Models
         [Newtonsoft.Json.JsonProperty("UpgradeKernel")]
         public bool? UpgradeKernel{ get; set; }
 
+        /// <summary>
+        /// <p>是否启用灰度升级功能</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EnableGrayUpgrade")]
+        public bool? EnableGrayUpgrade{ get; set; }
+
+        /// <summary>
+        /// <p>是否接受灰度流程导致集群不健康风险，如yellow状态</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AcceptUnhealthyRisk")]
+        public bool? AcceptUnhealthyRisk{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -56,6 +68,8 @@ namespace TencentCloud.Es.V20180416.Models
             this.SetParamSimple(map, prefix + "ForceRestart", this.ForceRestart);
             this.SetParamSimple(map, prefix + "RestartMode", this.RestartMode);
             this.SetParamSimple(map, prefix + "UpgradeKernel", this.UpgradeKernel);
+            this.SetParamSimple(map, prefix + "EnableGrayUpgrade", this.EnableGrayUpgrade);
+            this.SetParamSimple(map, prefix + "AcceptUnhealthyRisk", this.AcceptUnhealthyRisk);
         }
     }
 }

@@ -47,13 +47,13 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Comment{ get; set; }
 
         /// <summary>
-        /// 音画质重生视频控制控制信息。
+        /// <p>音画质重生视频控制信息。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RebuildVideoInfo")]
         public RebuildVideoInfo RebuildVideoInfo{ get; set; }
 
         /// <summary>
-        /// 音画质重生音频控制控制信息。
+        /// <p>音画质重生音频控制信息。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RebuildAudioInfo")]
         public RebuildAudioInfo RebuildAudioInfo{ get; set; }

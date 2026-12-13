@@ -41,7 +41,7 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// <p>数据库名。可选；为空时按当前 SQL 上下文执行。最大 64 字符。</p>
+        /// <p>数据库名。可选，但建议填写；为空时按当前 SQL 上下文执行,会使用默认数据库兜底执行，如果SqlText采用的全限定名的库表字段，则当前schema可以不填写。最大 64 字符。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }

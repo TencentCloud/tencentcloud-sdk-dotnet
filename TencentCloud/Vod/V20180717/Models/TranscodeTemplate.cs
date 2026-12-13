@@ -91,7 +91,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public EnhanceConfig EnhanceConfig{ get; set; }
 
         /// <summary>
-        /// <p>封装格式过滤条件，可选值：</p><li>Video：视频格式，可以同时包含视频流和音频流的封装格式；</li><li>PureAudio：纯音频格式，只能包含音频流的封装格式板。</li>
+        /// <p>封装格式过滤条件，可选值：</p><li>Video：视频格式，可以同时包含视频流和音频流的封装格式；</li><li>PureAudio：纯音频格式，只能包含音频流的封装格式。</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ContainerType")]
         public string ContainerType{ get; set; }

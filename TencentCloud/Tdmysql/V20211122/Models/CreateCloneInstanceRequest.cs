@@ -65,6 +65,18 @@ namespace TencentCloud.Tdmysql.V20211122.Models
         public string InstanceId{ get; set; }
 
         /// <summary>
+        /// <p>存储节点CPU核数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
+        public long? StorageNodeCpu{ get; set; }
+
+        /// <summary>
+        /// <p>存储节点内存大小</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
+        public long? StorageNodeMem{ get; set; }
+
+        /// <summary>
         /// <p>实例名称，要求长度1-60，允许包含中文、英文大小写、数字、-、_</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceName")]
@@ -81,18 +93,6 @@ namespace TencentCloud.Tdmysql.V20211122.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
-
-        /// <summary>
-        /// <p>存储节点CPU核数</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("StorageNodeCpu")]
-        public long? StorageNodeCpu{ get; set; }
-
-        /// <summary>
-        /// <p>存储节点内存大小</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("StorageNodeMem")]
-        public long? StorageNodeMem{ get; set; }
 
         /// <summary>
         /// <p>创建版本</p>
@@ -161,11 +161,11 @@ namespace TencentCloud.Tdmysql.V20211122.Models
             this.SetParamSimple(map, prefix + "Disk", this.Disk);
             this.SetParamSimple(map, prefix + "StorageNodeNum", this.StorageNodeNum);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
+            this.SetParamSimple(map, prefix + "StorageNodeCpu", this.StorageNodeCpu);
+            this.SetParamSimple(map, prefix + "StorageNodeMem", this.StorageNodeMem);
             this.SetParamSimple(map, prefix + "InstanceName", this.InstanceName);
             this.SetParamArrayObj(map, prefix + "ResourceTags.", this.ResourceTags);
             this.SetParamSimple(map, prefix + "BackupName", this.BackupName);
-            this.SetParamSimple(map, prefix + "StorageNodeCpu", this.StorageNodeCpu);
-            this.SetParamSimple(map, prefix + "StorageNodeMem", this.StorageNodeMem);
             this.SetParamSimple(map, prefix + "CreateVersion", this.CreateVersion);
             this.SetParamSimple(map, prefix + "Vport", this.Vport);
             this.SetParamSimple(map, prefix + "RecoverTime", this.RecoverTime);

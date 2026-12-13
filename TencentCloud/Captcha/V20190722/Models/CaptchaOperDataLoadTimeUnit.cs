@@ -23,19 +23,19 @@ namespace TencentCloud.Captcha.V20190722.Models
     {
         
         /// <summary>
-        /// 时间
+        /// <p>时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DateKey")]
         public string DateKey{ get; set; }
 
         /// <summary>
-        /// Market加载时间
+        /// <p>Market加载时间</p><p>单位：毫秒</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MarketLoadTime")]
         public float? MarketLoadTime{ get; set; }
 
         /// <summary>
-        /// AppId加载时间
+        /// <p>AppId加载时间</p><p>单位：毫秒</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppIdLoadTime")]
         public float? AppIdLoadTime{ get; set; }

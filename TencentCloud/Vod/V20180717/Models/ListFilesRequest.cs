@@ -41,7 +41,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Delimiter{ get; set; }
 
         /// <summary>
-        /// ys 	 单次返回最大的条目数量，默认值为100，最小为1，最大为100。
+        /// <p>单次返回最大的条目数量，默认值为100，最小为1，最大为100。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MaxKeys")]
         public long? MaxKeys{ get; set; }

@@ -94,6 +94,18 @@ namespace TencentCloud.Tdmq.V20200217.Models
         [Newtonsoft.Json.JsonProperty("TenMQTTTarget")]
         public RouterTencentMQTTTarget TenMQTTTarget{ get; set; }
 
+        /// <summary>
+        /// <p>源的网络连接配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SourceNetworkConnectConfig")]
+        public RouterNetworkConnectConfig SourceNetworkConnectConfig{ get; set; }
+
+        /// <summary>
+        /// <p>目标的网络连接配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TargetNetworkConnectConfig")]
+        public RouterNetworkConnectConfig TargetNetworkConnectConfig{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -112,6 +124,8 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "AliasName", this.AliasName);
             this.SetParamObj(map, prefix + "TenMQTTSource.", this.TenMQTTSource);
             this.SetParamObj(map, prefix + "TenMQTTTarget.", this.TenMQTTTarget);
+            this.SetParamObj(map, prefix + "SourceNetworkConnectConfig.", this.SourceNetworkConnectConfig);
+            this.SetParamObj(map, prefix + "TargetNetworkConnectConfig.", this.TargetNetworkConnectConfig);
         }
     }
 }

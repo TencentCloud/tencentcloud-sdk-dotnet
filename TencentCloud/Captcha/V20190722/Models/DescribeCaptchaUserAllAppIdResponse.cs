@@ -23,19 +23,19 @@ namespace TencentCloud.Captcha.V20190722.Models
     {
         
         /// <summary>
-        /// 用户注册的所有Appid和应用名称
+        /// <p>用户注册的所有Appid和应用名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public CaptchaUserAllAppId[] Data{ get; set; }
 
         /// <summary>
-        /// 成功返回 0  其它失败
+        /// <p>成功返回 0  其它失败</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaCode")]
         public long? CaptchaCode{ get; set; }
 
         /// <summary>
-        /// 返回操作信息
+        /// <p>返回操作信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaMsg")]
         public string CaptchaMsg{ get; set; }

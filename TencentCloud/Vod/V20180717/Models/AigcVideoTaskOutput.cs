@@ -35,7 +35,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string[] ProcedureTaskIds{ get; set; }
 
         /// <summary>
-        /// <p>输入视频时长。</p>
+        /// <p>输入视频时长，单位：秒。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalInputVideoDuration")]
         public ulong? TotalInputVideoDuration{ get; set; }

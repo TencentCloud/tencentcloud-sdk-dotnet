@@ -23,92 +23,92 @@ namespace TencentCloud.Captcha.V20190722.Models
     {
         
         /// <summary>
-        /// 界面风格
+        /// <p>界面风格</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SchemeColor")]
         public string SchemeColor{ get; set; }
 
         /// <summary>
-        /// 语言
+        /// <p>语言</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Language")]
         public long? Language{ get; set; }
 
         /// <summary>
-        /// 场景
+        /// <p>场景</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SceneType")]
         public long? SceneType{ get; set; }
 
         /// <summary>
-        /// 防控风险等级
+        /// <p>防控风险等级</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EvilInterceptGrade")]
         public long? EvilInterceptGrade{ get; set; }
 
         /// <summary>
-        /// 智能验证
+        /// <p>智能验证</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SmartVerify")]
         public long? SmartVerify{ get; set; }
 
         /// <summary>
-        /// 智能引擎
+        /// <p>智能引擎</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SmartEngine")]
         public long? SmartEngine{ get; set; }
 
         /// <summary>
-        /// 验证码类型
+        /// <p>验证码类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CapType")]
         public long? CapType{ get; set; }
 
         /// <summary>
-        /// 应用名称
+        /// <p>应用名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
-        /// 域名限制
+        /// <p>域名限制</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DomainLimit")]
         public string DomainLimit{ get; set; }
 
         /// <summary>
-        /// 邮件告警
+        /// <p>邮件告警</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MailAlarm")]
         public string[] MailAlarm{ get; set; }
 
         /// <summary>
-        /// 流量控制
+        /// <p>流量控制</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrafficThreshold")]
         public long? TrafficThreshold{ get; set; }
 
         /// <summary>
-        /// 加密key
+        /// <p>加密key</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EncryptKey")]
         public string EncryptKey{ get; set; }
 
         /// <summary>
-        /// 是否全屏
+        /// <p>是否全屏</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopFullScreen")]
         public long? TopFullScreen{ get; set; }
 
         /// <summary>
-        /// 成功返回0 其它失败
+        /// <p>成功返回0 其它失败</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaCode")]
         public long? CaptchaCode{ get; set; }
 
         /// <summary>
-        /// 返回操作信息
+        /// <p>返回操作信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaMsg")]
         public string CaptchaMsg{ get; set; }

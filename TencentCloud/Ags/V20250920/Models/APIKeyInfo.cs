@@ -23,34 +23,40 @@ namespace TencentCloud.Ags.V20250920.Models
     {
         
         /// <summary>
-        /// API密钥名称
+        /// <p>API密钥名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// API密钥ID
+        /// <p>API密钥ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyId")]
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// 密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE
+        /// <p>密钥状态。可以为API_KEY_STATUS_ACTIVE，或API_KEY_STATUS_INACTIVE</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 隐藏部分字符的API密钥，方便用户辨认
+        /// <p>隐藏部分字符的API密钥，方便用户辨认</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MaskedKey")]
         public string MaskedKey{ get; set; }
 
         /// <summary>
-        /// API密钥创建时间
+        /// <p>API密钥创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedAt")]
         public string CreatedAt{ get; set; }
+
+        /// <summary>
+        /// <p>API密钥最后使用时间</p><p>参数格式：遵循RFC3339规范的UTC时间格式，例如2025-09-12T09:05:00Z</p><p>密钥从未使用过时不返回该字段；使用时间异步聚合更新，存在分钟级延迟。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LastUsedAt")]
+        public string LastUsedAt{ get; set; }
 
 
         /// <summary>
@@ -63,6 +69,7 @@ namespace TencentCloud.Ags.V20250920.Models
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "MaskedKey", this.MaskedKey);
             this.SetParamSimple(map, prefix + "CreatedAt", this.CreatedAt);
+            this.SetParamSimple(map, prefix + "LastUsedAt", this.LastUsedAt);
         }
     }
 }

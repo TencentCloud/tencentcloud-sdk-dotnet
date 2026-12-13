@@ -41,13 +41,6 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// <p>Dashboard 配置</p>
-        /// 注意：此字段可能返回 null，表示取不到有效值。
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("DashBoardConf")]
-        public string DashBoardConf{ get; set; }
-
-        /// <summary>
         /// <p>结果数据</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
@@ -87,7 +80,6 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "Content", this.Content);
             this.SetParamSimple(map, prefix + "CostTime", this.CostTime);
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
-            this.SetParamSimple(map, prefix + "DashBoardConf", this.DashBoardConf);
             this.SetParamSimple(map, prefix + "Data", this.Data);
             this.SetParamSimple(map, prefix + "ResultFilePath", this.ResultFilePath);
             this.SetParamArrayObj(map, prefix + "ResultSchema.", this.ResultSchema);

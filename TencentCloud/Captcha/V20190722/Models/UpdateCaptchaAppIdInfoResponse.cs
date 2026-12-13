@@ -23,13 +23,13 @@ namespace TencentCloud.Captcha.V20190722.Models
     {
         
         /// <summary>
-        /// 返回码 0 成功，其它失败
+        /// <p>返回码 0 成功，其它失败</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaCode")]
         public long? CaptchaCode{ get; set; }
 
         /// <summary>
-        /// 返回操作信息
+        /// <p>返回操作信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaMsg")]
         public string CaptchaMsg{ get; set; }

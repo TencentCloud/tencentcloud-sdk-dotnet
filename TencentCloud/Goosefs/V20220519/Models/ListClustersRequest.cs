@@ -23,13 +23,13 @@ namespace TencentCloud.Goosefs.V20220519.Models
     {
         
         /// <summary>
-        /// 偏移量
+        /// <p>偏移量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 每页的数量
+        /// <p>每页的数量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }

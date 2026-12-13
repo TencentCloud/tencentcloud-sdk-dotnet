@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{BAB1D217-C279-3DCE-8001-02A83445B39E}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1552</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -244,6 +244,9 @@
     <Compile Include="V20180416\Models\GetRequestTargetNodeTypesRequest.cs" />
     <Compile Include="V20180416\Models\GetRequestTargetNodeTypesResponse.cs" />
     <Compile Include="V20180416\Models\GpuInfo.cs" />
+    <Compile Include="V20180416\Models\GrayBatch.cs" />
+    <Compile Include="V20180416\Models\GrayNodeState.cs" />
+    <Compile Include="V20180416\Models\GrayUpgradeOperation.cs" />
     <Compile Include="V20180416\Models\IndexMetaField.cs" />
     <Compile Include="V20180416\Models\IndexOptionsField.cs" />
     <Compile Include="V20180416\Models\IndexPolicyField.cs" />

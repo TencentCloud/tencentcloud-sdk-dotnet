@@ -154,6 +154,12 @@ namespace TencentCloud.Dbdc.V20201029.Models
         [Newtonsoft.Json.JsonProperty("DisasterRecoverGroupIds")]
         public string[] DisasterRecoverGroupIds{ get; set; }
 
+        /// <summary>
+        /// <p>提供给节点使用的用户数据，使用该参数需要开白名单</p><p>入参限制：需要以 base64 方式编码，支持的最大数据大小为 16KB</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserData")]
+        public string UserData{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -182,6 +188,7 @@ namespace TencentCloud.Dbdc.V20201029.Models
             this.SetParamSimple(map, prefix + "DryRun", this.DryRun);
             this.SetParamArraySimple(map, prefix + "SecurityGroupIds.", this.SecurityGroupIds);
             this.SetParamArraySimple(map, prefix + "DisasterRecoverGroupIds.", this.DisasterRecoverGroupIds);
+            this.SetParamSimple(map, prefix + "UserData", this.UserData);
         }
     }
 }

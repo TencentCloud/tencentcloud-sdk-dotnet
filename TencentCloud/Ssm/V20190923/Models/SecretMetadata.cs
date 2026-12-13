@@ -47,7 +47,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         public ulong? CreateUin{ get; set; }
 
         /// <summary>
-        /// <p>凭据状态：Enabled、Disabled、PendingDelete、Creating、Failed</p>
+        /// <p>凭据状态，取值如下：</p><p>枚举值：</p><ul><li>Enabled： 凭据已启用</li><li>Disabled： 凭据已禁用</li><li>PendingDelete： 计划删除中</li><li>PendingCreate： 云产品凭据创建中</li><li>CreateFailed： 云产品凭据创建失败</li><li>Deleting： 云产品凭据异步删除中</li><li>DeleteFailed： 云产品凭据异步删除失败</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
@@ -77,7 +77,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         public long? RotationStatus{ get; set; }
 
         /// <summary>
-        /// <p>下一次轮转开始时间，uinx 时间戳</p>
+        /// <p>下一次轮转开始时间，unix 时间戳</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NextRotationTime")]
         public ulong? NextRotationTime{ get; set; }
@@ -161,7 +161,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         public string TargetUinString{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>凭据归属账号信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Owner")]
         public SecretAccount Owner{ get; set; }

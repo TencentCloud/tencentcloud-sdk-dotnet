@@ -101,7 +101,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public LiveRealTimeClipStreamInfo StreamInfo{ get; set; }
 
         /// <summary>
-        /// <p>系统保留字段，请勿填写。</p>
+        /// <p>系统保留字段。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExtInfo")]
         public string ExtInfo{ get; set; }

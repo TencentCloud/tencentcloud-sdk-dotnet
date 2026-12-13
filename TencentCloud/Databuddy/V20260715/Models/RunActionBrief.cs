@@ -58,7 +58,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public bool? OpStatus{ get; set; }
 
         /// <summary>
-        /// 工作流运行ID。重跑 / 终止场景返回被操作的运行ID；运行工作流场景为空
+        /// 工作流运行ID。运行工作流场景为本次新创建的运行ID；重跑 / 终止场景为被操作的运行ID
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WorkflowRunId")]

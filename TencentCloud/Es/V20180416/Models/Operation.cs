@@ -89,6 +89,12 @@ namespace TencentCloud.Es.V20180416.Models
         [Newtonsoft.Json.JsonProperty("SuspendedReason")]
         public string SuspendedReason{ get; set; }
 
+        /// <summary>
+        /// <p>灰度升级详情</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GrayUpgrade")]
+        public GrayUpgradeOperation GrayUpgrade{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -106,6 +112,7 @@ namespace TencentCloud.Es.V20180416.Models
             this.SetParamSimple(map, prefix + "SubAccountUin", this.SubAccountUin);
             this.SetParamSimple(map, prefix + "AutoScaleTag", this.AutoScaleTag);
             this.SetParamSimple(map, prefix + "SuspendedReason", this.SuspendedReason);
+            this.SetParamObj(map, prefix + "GrayUpgrade.", this.GrayUpgrade);
         }
     }
 }

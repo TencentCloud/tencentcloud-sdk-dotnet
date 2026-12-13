@@ -23,7 +23,7 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
     {
         
         /// <summary>
-        /// Subnet标识符
+        /// <p>SubnetId，查询子网列表接口获取或在子网控制台查看。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }

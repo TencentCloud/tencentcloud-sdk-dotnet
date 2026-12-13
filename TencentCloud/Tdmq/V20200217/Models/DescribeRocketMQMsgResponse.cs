@@ -73,6 +73,20 @@ namespace TencentCloud.Tdmq.V20200217.Models
         public long? MessageTracksCount{ get; set; }
 
         /// <summary>
+        /// <p>同 UniqKey/MsgId 命中的其它消息列表（不含主消息本身）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DuplicateMessages")]
+        public DuplicateMsgItem[] DuplicateMessages{ get; set; }
+
+        /// <summary>
+        /// <p>同 UniqKey/MsgId 命中的其它消息总条数，为 0 时表示没有重复消息</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DuplicateMessagesCount")]
+        public long? DuplicateMessagesCount{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -92,6 +106,8 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamArrayObj(map, prefix + "MessageTracks.", this.MessageTracks);
             this.SetParamSimple(map, prefix + "ShowTopicName", this.ShowTopicName);
             this.SetParamSimple(map, prefix + "MessageTracksCount", this.MessageTracksCount);
+            this.SetParamArrayObj(map, prefix + "DuplicateMessages.", this.DuplicateMessages);
+            this.SetParamSimple(map, prefix + "DuplicateMessagesCount", this.DuplicateMessagesCount);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

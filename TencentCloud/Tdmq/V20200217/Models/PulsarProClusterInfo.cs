@@ -136,6 +136,12 @@ namespace TencentCloud.Tdmq.V20200217.Models
         [Newtonsoft.Json.JsonProperty("AutoExpansionEnabled")]
         public long? AutoExpansionEnabled{ get; set; }
 
+        /// <summary>
+        /// <p>付费类型，0：按量 ，1：包年包月</p><p>枚举值：</p><ul><li>1： 包年包月</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PayMode")]
+        public ulong? PayMode{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -160,6 +166,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "ElasticTpsEnabled", this.ElasticTpsEnabled);
             this.SetParamSimple(map, prefix + "EncryptionStatus", this.EncryptionStatus);
             this.SetParamSimple(map, prefix + "AutoExpansionEnabled", this.AutoExpansionEnabled);
+            this.SetParamSimple(map, prefix + "PayMode", this.PayMode);
         }
     }
 }

@@ -23,77 +23,76 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
-        /// 消息id
+        /// <p>消息id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
-        /// 消息生成时间戳
+        /// <p>消息生成时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BornTimestamp")]
         public long? BornTimestamp{ get; set; }
 
         /// <summary>
-        /// 消息存储时间戳
+        /// <p>消息存储时间戳</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StoreTimestamp")]
         public long? StoreTimestamp{ get; set; }
 
         /// <summary>
-        /// 消息生产客户端地址
+        /// <p>消息生产客户端地址</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BornHost")]
         public string BornHost{ get; set; }
 
         /// <summary>
-        /// 消息Tag
+        /// <p>消息Tag</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MsgTag")]
         public string MsgTag{ get; set; }
 
         /// <summary>
-        /// 消息Key
+        /// <p>消息Key</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MsgKey")]
         public string MsgKey{ get; set; }
 
         /// <summary>
-        /// 消息属性
+        /// <p>消息属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Properties")]
         public string Properties{ get; set; }
 
         /// <summary>
-        /// 消息重试次数
+        /// <p>消息重试次数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReConsumeTimes")]
         public ulong? ReConsumeTimes{ get; set; }
 
         /// <summary>
-        /// Base64编码格式字符串
+        /// <p>Base64编码格式字符串</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MsgBody")]
         public string MsgBody{ get; set; }
 
         /// <summary>
-        /// 消息内容的CRC32 Code
+        /// <p>消息内容的CRC32 Code</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MsgBodyCRC")]
         public long? MsgBodyCRC{ get; set; }
 
         /// <summary>
-        /// 消息体大小（单位K）
-        /// 当大于2048时不返回消息
+        /// <p>消息体大小（单位K）<br>当大于2048时不返回消息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MsgBodySize")]
         public ulong? MsgBodySize{ get; set; }

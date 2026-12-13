@@ -46,6 +46,18 @@ namespace TencentCloud.Ags.V20250920.Models
         [Newtonsoft.Json.JsonProperty("NeedTotalCount")]
         public bool? NeedTotalCount{ get; set; }
 
+        /// <summary>
+        /// <p>返回数量</p><p>取值范围：[1, 100]</p><p>默认值：20</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Limit")]
+        public long? Limit{ get; set; }
+
+        /// <summary>
+        /// <p>偏移量</p><p>默认值：0</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Offset")]
+        public long? Offset{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -56,6 +68,8 @@ namespace TencentCloud.Ags.V20250920.Models
             this.SetParamSimple(map, prefix + "MaxResults", this.MaxResults);
             this.SetParamSimple(map, prefix + "NextToken", this.NextToken);
             this.SetParamSimple(map, prefix + "NeedTotalCount", this.NeedTotalCount);
+            this.SetParamSimple(map, prefix + "Limit", this.Limit);
+            this.SetParamSimple(map, prefix + "Offset", this.Offset);
         }
     }
 }

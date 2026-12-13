@@ -23,31 +23,31 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
     {
         
         /// <summary>
-        /// 告警事件，支持CPU、MEM、TCP
+        /// <p>告警事件，支持CPU、MEM、TCP，ClusterSync</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Event")]
         public string Event{ get; set; }
 
         /// <summary>
-        /// 告警阈值
+        /// <p>告警阈值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// 告警状态，0表示停用，1表示启动
+        /// <p>告警状态，0表示停用，1表示启动</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// 告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警
+        /// <p>告警开始时间，只有在这个时间后才会发送告警，当跟EndTime同时为空时表示全天告警</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BeginTime")]
         public string BeginTime{ get; set; }
 
         /// <summary>
-        /// 告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警
+        /// <p>告警结束时间，只有在这个时间前才会发送告警，当跟BeginTime同时为空时表示全天告警</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }

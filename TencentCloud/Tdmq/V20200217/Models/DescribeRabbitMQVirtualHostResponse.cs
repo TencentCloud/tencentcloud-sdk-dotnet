@@ -23,13 +23,13 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
-        /// 返回vhost数量
+        /// <p>返回vhost数量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// vhost详情列表
+        /// <p>vhost详情列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VirtualHostList")]
         public RabbitMQVirtualHostInfo[] VirtualHostList{ get; set; }

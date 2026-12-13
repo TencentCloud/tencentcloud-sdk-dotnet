@@ -78,6 +78,13 @@ namespace TencentCloud.Tdmq.V20200217.Models
         [Newtonsoft.Json.JsonProperty("Endpoint")]
         public string Endpoint{ get; set; }
 
+        /// <summary>
+        /// <p>消息体过滤与转换表达式</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PayloadSql")]
+        public string PayloadSql{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -92,6 +99,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "SourceConsumeConcurrentThreadCount", this.SourceConsumeConcurrentThreadCount);
             this.SetParamSimple(map, prefix + "FilterFromTimestampMs", this.FilterFromTimestampMs);
             this.SetParamSimple(map, prefix + "Endpoint", this.Endpoint);
+            this.SetParamSimple(map, prefix + "PayloadSql", this.PayloadSql);
         }
     }
 }

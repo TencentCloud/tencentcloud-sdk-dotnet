@@ -25,7 +25,7 @@ namespace TencentCloud.Vod.V20240718
 
        private const string endpoint = "vod.tencentcloudapi.com";
        private const string version = "2024-07-18";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1552";
 
         /// <summary>
         /// Client constructor.
@@ -193,7 +193,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// 创建增量迁移策略。
+        /// 修改增量迁移策略。
         /// </summary>
         /// <param name="req"><see cref="ModifyIncrementalMigrationStrategyRequest"/></param>
         /// <returns><see cref="ModifyIncrementalMigrationStrategyResponse"/></returns>
@@ -203,7 +203,7 @@ namespace TencentCloud.Vod.V20240718
         }
 
         /// <summary>
-        /// 创建增量迁移策略。
+        /// 修改增量迁移策略。
         /// </summary>
         /// <param name="req"><see cref="ModifyIncrementalMigrationStrategyRequest"/></param>
         /// <returns><see cref="ModifyIncrementalMigrationStrategyResponse"/></returns>

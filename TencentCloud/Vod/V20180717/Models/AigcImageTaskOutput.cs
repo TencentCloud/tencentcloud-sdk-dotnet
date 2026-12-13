@@ -28,6 +28,18 @@ namespace TencentCloud.Vod.V20180717.Models
         [Newtonsoft.Json.JsonProperty("FileInfos")]
         public AigcImageTaskOutputFileInfo[] FileInfos{ get; set; }
 
+        /// <summary>
+        /// <p>AIGC 生图任务的用量。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Usage")]
+        public AigcImageTaskUsage Usage{ get; set; }
+
+        /// <summary>
+        /// <p>AIGC 生图任务的AVG用量。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SvgUsage")]
+        public AigcImageTaskSvgUsage SvgUsage{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -35,6 +47,8 @@ namespace TencentCloud.Vod.V20180717.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArrayObj(map, prefix + "FileInfos.", this.FileInfos);
+            this.SetParamObj(map, prefix + "Usage.", this.Usage);
+            this.SetParamObj(map, prefix + "SvgUsage.", this.SvgUsage);
         }
     }
 }

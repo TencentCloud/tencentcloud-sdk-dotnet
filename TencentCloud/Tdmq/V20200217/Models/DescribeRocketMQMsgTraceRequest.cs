@@ -23,47 +23,59 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
-        /// 集群id
+        /// <p>集群id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// 命名空间，4.x 通用集群命名空间固定为: tdmq_default
+        /// <p>命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnvironmentId")]
         public string EnvironmentId{ get; set; }
 
         /// <summary>
-        /// 主题，rocketmq查询死信时值为groupId
+        /// <p>主题，rocketmq查询死信时值为groupId</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
-        /// 消息id
+        /// <p>消息id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MsgId")]
         public string MsgId{ get; set; }
 
         /// <summary>
-        /// 消费组、订阅
+        /// <p>消费组、订阅</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
-        /// 查询死信时该值为true
+        /// <p>查询死信时该值为true</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QueryDLQMsg")]
         [System.Obsolete]
         public bool? QueryDLQMsg{ get; set; }
 
         /// <summary>
-        /// 查询死信时该值为true
+        /// <p>查询死信时该值为true</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QueryDeadLetterMessage")]
         public string QueryDeadLetterMessage{ get; set; }
+
+        /// <summary>
+        /// <p>是否在查询延迟消息的轨迹</p><p>枚举值：</p><ul><li>true： 查询延迟消息轨迹</li><li>false： 查询非延迟消息轨迹</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("QueryDelayMessage")]
+        public bool? QueryDelayMessage{ get; set; }
+
+        /// <summary>
+        /// <p>是否为重试消息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("QueryRetryMessage")]
+        public bool? QueryRetryMessage{ get; set; }
 
 
         /// <summary>
@@ -78,6 +90,8 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "GroupName", this.GroupName);
             this.SetParamSimple(map, prefix + "QueryDLQMsg", this.QueryDLQMsg);
             this.SetParamSimple(map, prefix + "QueryDeadLetterMessage", this.QueryDeadLetterMessage);
+            this.SetParamSimple(map, prefix + "QueryDelayMessage", this.QueryDelayMessage);
+            this.SetParamSimple(map, prefix + "QueryRetryMessage", this.QueryRetryMessage);
         }
     }
 }

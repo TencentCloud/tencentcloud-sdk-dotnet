@@ -60,18 +60,21 @@ namespace TencentCloud.Tcb.V20180608.Models
 
         /// <summary>
         /// <p>数据库列表</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Databases")]
         public DatabasesInfo[] Databases{ get; set; }
 
         /// <summary>
         /// <p>存储列表</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Storages")]
         public StorageInfo[] Storages{ get; set; }
 
         /// <summary>
         /// <p>函数列表</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Functions")]
         public FunctionInfo[] Functions{ get; set; }
@@ -90,12 +93,14 @@ namespace TencentCloud.Tcb.V20180608.Models
 
         /// <summary>
         /// <p>云日志服务列表</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogServices")]
         public LogServiceInfo[] LogServices{ get; set; }
 
         /// <summary>
         /// <p>静态资源信息</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StaticStorages")]
         public StaticStorageInfo[] StaticStorages{ get; set; }
@@ -132,12 +137,14 @@ namespace TencentCloud.Tcb.V20180608.Models
 
         /// <summary>
         /// <p>环境标签列表</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
         /// <p>自定义日志服务</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CustomLogServices")]
         public ClsInfo[] CustomLogServices{ get; set; }
@@ -184,6 +191,12 @@ namespace TencentCloud.Tcb.V20180608.Models
         [Newtonsoft.Json.JsonProperty("PostgreSQL")]
         public PostgreSQLInfo[] PostgreSQL{ get; set; }
 
+        /// <summary>
+        /// <p>平台版套餐id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PlatformId")]
+        public string PlatformId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -217,6 +230,7 @@ namespace TencentCloud.Tcb.V20180608.Models
             this.SetParamSimple(map, prefix + "Recycle", this.Recycle);
             this.SetParamArrayObj(map, prefix + "Meta.", this.Meta);
             this.SetParamArrayObj(map, prefix + "PostgreSQL.", this.PostgreSQL);
+            this.SetParamSimple(map, prefix + "PlatformId", this.PlatformId);
         }
     }
 }

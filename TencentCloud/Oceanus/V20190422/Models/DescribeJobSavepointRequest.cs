@@ -23,36 +23,40 @@ namespace TencentCloud.Oceanus.V20190422.Models
     {
         
         /// <summary>
-        /// 作业 SerialId
+        /// <p>作业 SerialId</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("JobId")]
         public string JobId{ get; set; }
 
         /// <summary>
-        /// 分页参数，单页总数
+        /// <p>分页参数，单页总数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// 分页参数，偏移量
+        /// <p>分页参数，偏移量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// 工作空间 SerialId
+        /// <p>工作空间 SerialId</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WorkSpaceId")]
         public string WorkSpaceId{ get; set; }
 
         /// <summary>
-        /// 2 是checkpoint
-        /// 1 是触发savepoint
-        /// 3 停止触发的savepoint
+        /// <p>2 是checkpoint<br>1 是触发savepoint<br>3 停止触发的savepoint</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RecordTypes")]
         public long?[] RecordTypes{ get; set; }
+
+        /// <summary>
+        /// <p>实例id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("JobInstanceSerialId")]
+        public string JobInstanceSerialId{ get; set; }
 
 
         /// <summary>
@@ -65,6 +69,7 @@ namespace TencentCloud.Oceanus.V20190422.Models
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
             this.SetParamSimple(map, prefix + "WorkSpaceId", this.WorkSpaceId);
             this.SetParamArraySimple(map, prefix + "RecordTypes.", this.RecordTypes);
+            this.SetParamSimple(map, prefix + "JobInstanceSerialId", this.JobInstanceSerialId);
         }
     }
 }

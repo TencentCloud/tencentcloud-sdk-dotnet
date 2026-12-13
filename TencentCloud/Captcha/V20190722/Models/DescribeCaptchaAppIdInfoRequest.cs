@@ -23,7 +23,7 @@ namespace TencentCloud.Captcha.V20190722.Models
     {
         
         /// <summary>
-        /// 验证码应用注册APPID
+        /// <p>验证码应用注册APPID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public ulong? CaptchaAppId{ get; set; }

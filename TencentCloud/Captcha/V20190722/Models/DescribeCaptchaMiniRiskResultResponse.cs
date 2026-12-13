@@ -23,30 +23,19 @@ namespace TencentCloud.Captcha.V20190722.Models
     {
         
         /// <summary>
-        /// 1 ticket verification succeeded 票据验证成功
-        /// 7 CaptchaAppId does not match 票据与验证码应用APPID不匹配
-        /// 8 ticket expired 票据超时
-        /// 10 ticket format error 票据格式不正确
-        /// 15 ticket decryption failed 票据解密失败
-        /// 16 CaptchaAppId wrong format 检查验证码应用APPID错误
-        /// 21 ticket error 票据验证错误
-        /// 25 bad visitor 策略拦截
-        /// 26 system internal error 系统内部错误
-        /// 100 param err 参数校验错误
+        /// <p>1 ticket verification succeeded 票据验证成功<br>7 CaptchaAppId does not match 票据与验证码应用APPID不匹配<br>8 ticket expired 票据超时<br>10 ticket format error 票据格式不正确<br>15 ticket decryption failed 票据解密失败<br>16 CaptchaAppId wrong format 检查验证码应用APPID错误<br>21 ticket error 票据验证错误<br>25 bad visitor 策略拦截<br>26 system internal error 系统内部错误<br>100 param err 参数校验错误</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaCode")]
         public long? CaptchaCode{ get; set; }
 
         /// <summary>
-        /// 状态描述及验证错误信息
-        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// <p>状态描述及验证错误信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaMsg")]
         public string CaptchaMsg{ get; set; }
 
         /// <summary>
-        /// 拦截策略返回信息
-        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// <p>拦截策略返回信息<br>注意：此字段可能返回 null，表示取不到有效值。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ManageMarketingRiskValue")]
         public OutputManageMarketingRiskValue ManageMarketingRiskValue{ get; set; }

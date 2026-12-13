@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1552";
 
         /// <summary>
         /// Client constructor.
@@ -14983,6 +14983,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyImageVulWhitelistResponse ModifyImageVulWhitelistSync(ModifyImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<ModifyImageVulWhitelistResponse>(req, "ModifyImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改日志接入概览信息
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisAccessConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisAccessConfigResponse> ModifyLogAnalysisAccessConfig(ModifyLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisAccessConfigResponse>(req, "ModifyLogAnalysisAccessConfig");
+        }
+
+        /// <summary>
+        /// 修改日志接入概览信息
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisAccessConfigResponse"/></returns>
+        public ModifyLogAnalysisAccessConfigResponse ModifyLogAnalysisAccessConfigSync(ModifyLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisAccessConfigResponse>(req, "ModifyLogAnalysisAccessConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -19,29 +19,15 @@ namespace TencentCloud.Tdmq.V20200217.Models
 {
     using System.Collections.Generic;
 
-    public class VpcConfig : TencentCloud.Common.AbstractModel
+    public class DescribeRabbitMQPrometheusEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
-        /// <summary>
-        /// vpc的id
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("VpcId")]
-        public string VpcId{ get; set; }
-
-        /// <summary>
-        /// 子网id
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("SubnetId")]
-        public string SubnetId{ get; set; }
-
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
-            this.SetParamSimple(map, prefix + "SubnetId", this.SubnetId);
         }
     }
 }

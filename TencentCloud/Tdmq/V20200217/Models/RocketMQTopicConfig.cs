@@ -23,38 +23,40 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
-        /// 命名空间
+        /// <p>命名空间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
-        /// 主题名称
+        /// <p>主题名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
-        /// 主题类型：
-        /// Normal，普通
-        /// PartitionedOrder, 分区顺序
-        /// Transaction，事务消息
-        /// DelayScheduled，延迟/定时消息
+        /// <p>主题类型：<br>Normal，普通<br>PartitionedOrder, 分区顺序<br>Transaction，事务消息<br>DelayScheduled，延迟/定时消息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// 分区个数
+        /// <p>分区个数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Partitions")]
         public long? Partitions{ get; set; }
 
         /// <summary>
-        /// 备注信息
+        /// <p>备注信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
+
+        /// <summary>
+        /// <p>绑定的标签列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TagList")]
+        public Tag[] TagList{ get; set; }
 
 
         /// <summary>
@@ -67,6 +69,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "Type", this.Type);
             this.SetParamSimple(map, prefix + "Partitions", this.Partitions);
             this.SetParamSimple(map, prefix + "Remark", this.Remark);
+            this.SetParamArrayObj(map, prefix + "TagList.", this.TagList);
         }
     }
 }

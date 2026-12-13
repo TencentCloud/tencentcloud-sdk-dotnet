@@ -23,43 +23,43 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
     {
         
         /// <summary>
-        /// 需购买实例的数量
+        /// <p>需购买实例的数量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GoodsNum")]
         public long? GoodsNum{ get; set; }
 
         /// <summary>
-        /// 付费模式：0表示按需计费/后付费，1表示预付费
+        /// <p>付费模式：0表示按需计费/后付费，1表示预付费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PayMode")]
         public long? PayMode{ get; set; }
 
         /// <summary>
-        /// 商品的时间大小，整型参数，举例：当TimeSpan为1，TImeUnit为m时，表示询价购买时长为1个月时的价格
+        /// <p>商品的时间大小，整型参数，举例：当TimeSpan为1，TimeUnit为m时，表示询价购买时长为1个月时的价格</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TimeSpan")]
         public string TimeSpan{ get; set; }
 
         /// <summary>
-        /// 商品的时间单位，m表示月，y表示年
+        /// <p>商品的时间单位，m表示月，y表示年</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TimeUnit")]
         public string TimeUnit{ get; set; }
 
         /// <summary>
-        /// 默认为CREATE，可选RENEW
+        /// <p>默认为CREATE，可选RENEW</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM
+        /// <p>Hsm服务类型，可选值virtualization、physical、GHSM、EHSM、SHSM</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HsmType")]
         public string HsmType{ get; set; }
 
         /// <summary>
-        /// 货币类型，默认为CNY
+        /// <p>货币类型，默认为CNY</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Currency")]
         public string Currency{ get; set; }

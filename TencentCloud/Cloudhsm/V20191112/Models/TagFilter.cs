@@ -23,13 +23,13 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
     {
         
         /// <summary>
-        /// 标签键
+        /// <p>标签键</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
-        /// 标签值
+        /// <p>标签值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagValue")]
         public string[] TagValue{ get; set; }

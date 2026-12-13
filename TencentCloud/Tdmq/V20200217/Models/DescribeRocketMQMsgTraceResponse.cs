@@ -23,13 +23,13 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
-        /// 轨迹详情列表
+        /// <p>轨迹详情列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Result")]
         public TraceResult[] Result{ get; set; }
 
         /// <summary>
-        /// 消息轨迹页展示的topic名称
+        /// <p>消息轨迹页展示的topic名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ShowTopicName")]
         public string ShowTopicName{ get; set; }

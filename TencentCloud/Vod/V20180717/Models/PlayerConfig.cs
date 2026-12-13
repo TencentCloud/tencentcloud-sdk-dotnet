@@ -72,7 +72,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public ulong? ImageSpriteDefinition{ get; set; }
 
         /// <summary>
-        /// <p>播放器对不于不同分辨率的子流展示名字。</p>
+        /// <p>播放器对于不同分辨率的子流展示名字。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResolutionNameSet")]
         public ResolutionNameInfo[] ResolutionNameSet{ get; set; }

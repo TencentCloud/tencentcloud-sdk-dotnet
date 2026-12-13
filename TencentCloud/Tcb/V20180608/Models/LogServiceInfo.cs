@@ -23,37 +23,37 @@ namespace TencentCloud.Tcb.V20180608.Models
     {
         
         /// <summary>
-        /// log名
+        /// <p>log名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogsetName")]
         public string LogsetName{ get; set; }
 
         /// <summary>
-        /// log-id
+        /// <p>log-id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
-        /// topic名
+        /// <p>topic名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicName")]
         public string TopicName{ get; set; }
 
         /// <summary>
-        /// topic-id
+        /// <p>topic-id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
-        /// cls日志所属地域
+        /// <p>cls日志所属地域</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// topic保存时长 默认7天
+        /// <p>topic保存时长 默认7天</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Period")]
         public long? Period{ get; set; }

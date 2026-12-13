@@ -41,7 +41,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public ulong? QuotaLimit{ get; set; }
 
         /// <summary>
-        /// <p>已经使用的用量数</p><p>单位：</p><ul><li>当QuotaLimit=Image时，单位为张</li><li>当QuotaLimit=Video时，单位为秒</li></ul>
+        /// <p>已经使用的用量数。</p><p>单位按 QuotaType 区分：</p><ul><li>当 QuotaType 为 Image 时，单位为张；</li><li>当 QuotaType 为 Video 时，单位为秒；</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Usage")]
         public ulong? Usage{ get; set; }

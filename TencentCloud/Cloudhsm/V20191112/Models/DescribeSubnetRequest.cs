@@ -23,25 +23,25 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
     {
         
         /// <summary>
-        /// 返回数量。Limit需要在[1, 100]之间。
+        /// <p>返回数量。Limit需要在[1, 100]之间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// 偏移量。偏移量最小为0。
+        /// <p>偏移量。偏移量最小为0。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// 查询指定VpcId下的子网信息。
+        /// <p>VpcId，可通过查询私有网络列表接口 DescribeVpc 获取或在vpc控制台查看。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// 过滤条件
+        /// <p>过滤条件</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SearchWord")]
         public string SearchWord{ get; set; }

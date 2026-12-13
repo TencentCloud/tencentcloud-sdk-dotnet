@@ -102,6 +102,24 @@ namespace TencentCloud.Tdmq.V20200217.Models
         [Newtonsoft.Json.JsonProperty("TotalTps")]
         public long? TotalTps{ get; set; }
 
+        /// <summary>
+        /// <p>集群当前已使用的总分区数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TopicsPartitionsUsed")]
+        public long? TopicsPartitionsUsed{ get; set; }
+
+        /// <summary>
+        /// <p>主题已使用数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TopicsUsed")]
+        public long? TopicsUsed{ get; set; }
+
+        /// <summary>
+        /// <p>主题可调整上限</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MaxTopicsUpperBound")]
+        public long? MaxTopicsUpperBound{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -121,6 +139,9 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "BrokerMaxConnectionsPerIp", this.BrokerMaxConnectionsPerIp);
             this.SetParamSimple(map, prefix + "MaximumElasticStorage", this.MaximumElasticStorage);
             this.SetParamSimple(map, prefix + "TotalTps", this.TotalTps);
+            this.SetParamSimple(map, prefix + "TopicsPartitionsUsed", this.TopicsPartitionsUsed);
+            this.SetParamSimple(map, prefix + "TopicsUsed", this.TopicsUsed);
+            this.SetParamSimple(map, prefix + "MaxTopicsUpperBound", this.MaxTopicsUpperBound);
         }
     }
 }

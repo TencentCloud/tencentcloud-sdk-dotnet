@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{F0564498-7F3D-381A-922E-7C32C8AFCB36}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1552</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -1669,6 +1669,7 @@
     <Compile Include="V20221121\Models\LicenseUnbindFailedItem.cs" />
     <Compile Include="V20221121\Models\LighthouseFirewallRule.cs" />
     <Compile Include="V20221121\Models\Location.cs" />
+    <Compile Include="V20221121\Models\LogAccessSourceEntry.cs" />
     <Compile Include="V20221121\Models\LogAnalysisDeliveryCategory.cs" />
     <Compile Include="V20221121\Models\LogAnalysisDeliveryRuleGroup.cs" />
     <Compile Include="V20221121\Models\LogAppCollectPath.cs" />
@@ -1878,6 +1879,8 @@
     <Compile Include="V20221121\Models\ModifyImageVirusWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\ModifyImageVulWhitelistRequest.cs" />
     <Compile Include="V20221121\Models\ModifyImageVulWhitelistResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyLogAnalysisAccessConfigRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyLogAnalysisAccessConfigResponse.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisCLSDeliveryDetailRequest.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisCLSDeliveryDetailResponse.cs" />
     <Compile Include="V20221121\Models\ModifyLogAnalysisStoreRegionRequest.cs" />

@@ -23,28 +23,25 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// 媒体文件标识。
+        /// <p>媒体文件标识。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileId")]
         public string FileId{ get; set; }
 
         /// <summary>
-        /// 播放的音视频类型，可选值：
-        /// <li>Transcode：转码输出；转码输出会有多个模版，必须指定 Definition 字段</li>
-        /// <li>Original：原始音视频。</li>
-        /// Type 对应的格式必须为 HLS 格式。
+        /// <p>播放的音视频类型，Type 对应的格式必须为 HLS 格式。</p><p>枚举值：</p><ul><li>Transcode： 转码输出；转码输出会有多个模版，必须指定 Definition。 字段</li><li>Original： 原始音视频。</li><li>JustInTimeTranscode： 即时转码。</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AudioVideoType")]
         public string AudioVideoType{ get; set; }
 
         /// <summary>
-        /// 播放节目的 ID，由系统分配。
+        /// <p>播放节目的 ID，由系统分配。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ItemId")]
         public string ItemId{ get; set; }
 
         /// <summary>
-        /// 指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。
+        /// <p>指定播放的转码模板，当 AudioVideoType 为 Transcode 时必须指定。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Definition")]
         public long? Definition{ get; set; }

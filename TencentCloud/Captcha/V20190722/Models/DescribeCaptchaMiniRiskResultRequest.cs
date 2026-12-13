@@ -23,67 +23,67 @@ namespace TencentCloud.Captcha.V20190722.Models
     {
         
         /// <summary>
-        /// 固定填值：9（滑块验证码）
+        /// <p>固定填值：9（滑块验证码）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaType")]
         public ulong? CaptchaType{ get; set; }
 
         /// <summary>
-        /// 验证码返回给用户的票据
+        /// <p>验证码返回给用户的票据</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Ticket")]
         public string Ticket{ get; set; }
 
         /// <summary>
-        /// 业务侧获取到的验证码使用者的外网IP
+        /// <p>业务侧获取到的验证码使用者的外网IP</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserIp")]
         public string UserIp{ get; set; }
 
         /// <summary>
-        /// 验证码应用APPID
+        /// <p>验证码应用APPID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public ulong? CaptchaAppId{ get; set; }
 
         /// <summary>
-        /// 用于服务器端校验验证码票据的验证密钥，请妥善保密，请勿泄露给第三方
+        /// <p>用于服务器端校验验证码票据的验证密钥，请妥善保密，请勿泄露给第三方</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppSecretKey")]
         public string AppSecretKey{ get; set; }
 
         /// <summary>
-        /// 业务 ID，网站或应用在多个业务中使用此服务，通过此 ID 区分统计数据
+        /// <p>业务 ID，网站或应用在多个业务中使用此服务，通过此 ID 区分统计数据</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BusinessId")]
         public ulong? BusinessId{ get; set; }
 
         /// <summary>
-        /// 场景 ID，网站或应用的业务下有多个场景使用此服务，通过此 ID 区分统计数据
+        /// <p>场景 ID，网站或应用的业务下有多个场景使用此服务，通过此 ID 区分统计数据</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SceneId")]
         public ulong? SceneId{ get; set; }
 
         /// <summary>
-        /// mac 地址或设备唯一标识
+        /// <p>mac 地址或设备唯一标识</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MacAddress")]
         public string MacAddress{ get; set; }
 
         /// <summary>
-        /// 手机设备号
+        /// <p>手机设备号</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Imei")]
         public string Imei{ get; set; }
 
         /// <summary>
-        /// 验证场景：1 活动防刷场景，2 登录保护场景，3 注册保护场景。根据需求选择场景参数。
+        /// <p>验证场景：1 活动防刷场景，2 登录保护场景，3 注册保护场景。根据需求选择场景参数。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SceneCode")]
         public long? SceneCode{ get; set; }
 
         /// <summary>
-        /// 用户操作来源的微信开放账号
+        /// <p>用户操作来源的微信开放账号</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WeChatOpenId")]
         public string WeChatOpenId{ get; set; }

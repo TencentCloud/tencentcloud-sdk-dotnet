@@ -76,6 +76,18 @@ namespace TencentCloud.Sms.V20210111.Models
         [Newtonsoft.Json.JsonProperty("UserReceiveTime")]
         public ulong? UserReceiveTime{ get; set; }
 
+        /// <summary>
+        /// <p>子错误码，描述失败具体原因</p><p>参数格式：515</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubError")]
+        public string SubError{ get; set; }
+
+        /// <summary>
+        /// <p>子错误码对应的失败原因描述</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubErrorDesc")]
+        public string SubErrorDesc{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -91,6 +103,8 @@ namespace TencentCloud.Sms.V20210111.Models
             this.SetParamSimple(map, prefix + "Content", this.Content);
             this.SetParamSimple(map, prefix + "SendTime", this.SendTime);
             this.SetParamSimple(map, prefix + "UserReceiveTime", this.UserReceiveTime);
+            this.SetParamSimple(map, prefix + "SubError", this.SubError);
+            this.SetParamSimple(map, prefix + "SubErrorDesc", this.SubErrorDesc);
         }
     }
 }

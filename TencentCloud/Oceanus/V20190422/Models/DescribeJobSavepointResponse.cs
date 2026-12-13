@@ -23,28 +23,28 @@ namespace TencentCloud.Oceanus.V20190422.Models
     {
         
         /// <summary>
-        /// 快照列表总数
+        /// <p>快照列表总数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalNumber")]
         public long? TotalNumber{ get; set; }
 
         /// <summary>
-        /// 快照列表
+        /// <p>快照列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Savepoint")]
         public Savepoint[] Savepoint{ get; set; }
 
         /// <summary>
-        /// 进行中的快照列表
+        /// <p>进行中的快照列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RunningSavepoint")]
         public Savepoint[] RunningSavepoint{ get; set; }
 
         /// <summary>
-        /// 进行中的快照列表总数
+        /// <p>进行中的快照列表总数</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RunningTotalNumber")]

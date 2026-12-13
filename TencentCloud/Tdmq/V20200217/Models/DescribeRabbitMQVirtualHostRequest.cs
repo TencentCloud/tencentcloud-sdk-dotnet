@@ -23,47 +23,43 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
-        /// 集群实例Id
+        /// <p>集群实例Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// vhost名,不传则查询全部
+        /// <p>vhost名,不传则查询全部</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VirtualHost")]
         public string VirtualHost{ get; set; }
 
         /// <summary>
-        /// 分页Offset
+        /// <p>分页Offset</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// 分页Limit
+        /// <p>分页Limit</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配
+        /// <p>search-virtual-host：vhost名称模糊查询，之前前缀和后缀匹配</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter Filters{ get; set; }
 
         /// <summary>
-        /// 排序依据的字段：
-        /// MessageHeapCount - 消息堆积数；
-        /// MessageRateInOut - 生产消费速率之和；
-        /// MessageRateIn - 生产速率；
-        /// MessageRateOut - 消费速率；
+        /// <p>排序依据的字段：<br>MessageHeapCount - 消息堆积数；<br>MessageRateInOut - 生产消费速率之和；<br>MessageRateIn - 生产速率；<br>MessageRateOut - 消费速率；</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SortElement")]
         public string SortElement{ get; set; }
 
         /// <summary>
-        /// 排序顺序，ascend 或 descend
+        /// <p>排序顺序，ascend 或 descend</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SortOrder")]
         public string SortOrder{ get; set; }

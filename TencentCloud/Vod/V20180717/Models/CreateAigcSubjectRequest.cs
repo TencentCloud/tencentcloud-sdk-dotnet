@@ -47,7 +47,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string[] SubjectVideos{ get; set; }
 
         /// <summary>
-        /// <p>主体音色Id，该信息仅在创建音视频直出任务时使用</p><ul><li>注1：不传音色id 生成音视频直出任务时，系统会自动推荐音色</li><li>注2：q2-pro不支持使用音色id</li></ul>
+        /// <p>主体音色Id，该信息仅在创建音视频直出任务时使用</p><ul><li>注1：不传音色id 生成音视频直出任务时，系统会自动推荐音色</li><li>注2：q2-pro不支持使用音色id<br>音色 ID 可在云点播控制台的音色库页面查看，或通过查询音色列表（DescribeVoices）接口获取。</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VoiceId")]
         public string VoiceId{ get; set; }

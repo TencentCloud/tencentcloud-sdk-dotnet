@@ -23,7 +23,7 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
     {
         
         /// <summary>
-        /// 当前地域所支持的设备列表
+        /// <p>当前地域所支持的设备列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceTypes")]
         public DeviceInfo[] DeviceTypes{ get; set; }

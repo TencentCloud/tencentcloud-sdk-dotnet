@@ -41,7 +41,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string VoiceUrl{ get; set; }
 
         /// <summary>
-        /// <p>历史作品 ID，可通过引用历史作品提供音频素材。</p>
+        /// <p>历史作品 ID，可通过引用历史作品提供音频素材。<br>历史作品的 VideoId 即该作品的媒体文件 ID，可在云点播控制台的媒资列表中查看。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VideoId")]
         public string VideoId{ get; set; }

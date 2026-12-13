@@ -29,7 +29,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         public string TagKey{ get; set; }
 
         /// <summary>
-        /// 标签值
+        /// <p>标签值。</p><p>标签值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagValue")]
         public string[] TagValue{ get; set; }

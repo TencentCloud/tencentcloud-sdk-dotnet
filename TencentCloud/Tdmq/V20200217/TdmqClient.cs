@@ -25,7 +25,7 @@ namespace TencentCloud.Tdmq.V20200217
 
        private const string endpoint = "tdmq.tencentcloudapi.com";
        private const string version = "2020-02-17";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1552";
 
         /// <summary>
         /// Client constructor.
@@ -257,6 +257,27 @@ namespace TencentCloud.Tdmq.V20200217
         public CreateRabbitMQBindingResponse CreateRabbitMQBindingSync(CreateRabbitMQBindingRequest req)
         {
             return InternalRequestAsync<CreateRabbitMQBindingResponse>(req, "CreateRabbitMQBinding")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建 RabbitMQ Prometheus 接入点，用于为实例开启 VPC 内的 Prometheus 监控数据采集端点。仅支持 VPC 网络类型。
+        /// </summary>
+        /// <param name="req"><see cref="CreateRabbitMQPrometheusEndpointRequest"/></param>
+        /// <returns><see cref="CreateRabbitMQPrometheusEndpointResponse"/></returns>
+        public Task<CreateRabbitMQPrometheusEndpointResponse> CreateRabbitMQPrometheusEndpoint(CreateRabbitMQPrometheusEndpointRequest req)
+        {
+            return InternalRequestAsync<CreateRabbitMQPrometheusEndpointResponse>(req, "CreateRabbitMQPrometheusEndpoint");
+        }
+
+        /// <summary>
+        /// 创建 RabbitMQ Prometheus 接入点，用于为实例开启 VPC 内的 Prometheus 监控数据采集端点。仅支持 VPC 网络类型。
+        /// </summary>
+        /// <param name="req"><see cref="CreateRabbitMQPrometheusEndpointRequest"/></param>
+        /// <returns><see cref="CreateRabbitMQPrometheusEndpointResponse"/></returns>
+        public CreateRabbitMQPrometheusEndpointResponse CreateRabbitMQPrometheusEndpointSync(CreateRabbitMQPrometheusEndpointRequest req)
+        {
+            return InternalRequestAsync<CreateRabbitMQPrometheusEndpointResponse>(req, "CreateRabbitMQPrometheusEndpoint")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -821,6 +842,27 @@ namespace TencentCloud.Tdmq.V20200217
         public DeleteRabbitMQPermissionResponse DeleteRabbitMQPermissionSync(DeleteRabbitMQPermissionRequest req)
         {
             return InternalRequestAsync<DeleteRabbitMQPermissionResponse>(req, "DeleteRabbitMQPermission")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除 RabbitMQ Prometheus 接入点。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteRabbitMQPrometheusEndpointRequest"/></param>
+        /// <returns><see cref="DeleteRabbitMQPrometheusEndpointResponse"/></returns>
+        public Task<DeleteRabbitMQPrometheusEndpointResponse> DeleteRabbitMQPrometheusEndpoint(DeleteRabbitMQPrometheusEndpointRequest req)
+        {
+            return InternalRequestAsync<DeleteRabbitMQPrometheusEndpointResponse>(req, "DeleteRabbitMQPrometheusEndpoint");
+        }
+
+        /// <summary>
+        /// 删除 RabbitMQ Prometheus 接入点。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteRabbitMQPrometheusEndpointRequest"/></param>
+        /// <returns><see cref="DeleteRabbitMQPrometheusEndpointResponse"/></returns>
+        public DeleteRabbitMQPrometheusEndpointResponse DeleteRabbitMQPrometheusEndpointSync(DeleteRabbitMQPrometheusEndpointRequest req)
+        {
+            return InternalRequestAsync<DeleteRabbitMQPrometheusEndpointResponse>(req, "DeleteRabbitMQPrometheusEndpoint")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1679,6 +1721,27 @@ namespace TencentCloud.Tdmq.V20200217
         public DescribeRabbitMQPermissionResponse DescribeRabbitMQPermissionSync(DescribeRabbitMQPermissionRequest req)
         {
             return InternalRequestAsync<DescribeRabbitMQPermissionResponse>(req, "DescribeRabbitMQPermission")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询 RabbitMQ Prometheus 接入点状态与详情。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRabbitMQPrometheusEndpointRequest"/></param>
+        /// <returns><see cref="DescribeRabbitMQPrometheusEndpointResponse"/></returns>
+        public Task<DescribeRabbitMQPrometheusEndpointResponse> DescribeRabbitMQPrometheusEndpoint(DescribeRabbitMQPrometheusEndpointRequest req)
+        {
+            return InternalRequestAsync<DescribeRabbitMQPrometheusEndpointResponse>(req, "DescribeRabbitMQPrometheusEndpoint");
+        }
+
+        /// <summary>
+        /// 查询 RabbitMQ Prometheus 接入点状态与详情。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRabbitMQPrometheusEndpointRequest"/></param>
+        /// <returns><see cref="DescribeRabbitMQPrometheusEndpointResponse"/></returns>
+        public DescribeRabbitMQPrometheusEndpointResponse DescribeRabbitMQPrometheusEndpointSync(DescribeRabbitMQPrometheusEndpointRequest req)
+        {
+            return InternalRequestAsync<DescribeRabbitMQPrometheusEndpointResponse>(req, "DescribeRabbitMQPrometheusEndpoint")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

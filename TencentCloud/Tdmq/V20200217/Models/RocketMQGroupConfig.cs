@@ -23,42 +23,46 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
-        /// 命名空间
+        /// <p>命名空间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
-        /// 消费组名称
+        /// <p>消费组名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
-        /// 是否开启广播消费
+        /// <p>是否开启广播消费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConsumeBroadcastEnable")]
         public bool? ConsumeBroadcastEnable{ get; set; }
 
         /// <summary>
-        /// 是否开启消费
+        /// <p>是否开启消费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConsumeEnable")]
         public bool? ConsumeEnable{ get; set; }
 
         /// <summary>
-        /// 备注信息
+        /// <p>备注信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 协议类型，支持以下枚举值
-        /// TCP;
-        /// HTTP;
+        /// <p>协议类型，支持以下枚举值<br>TCP;<br>HTTP;</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConsumerGroupType")]
         public string ConsumerGroupType{ get; set; }
+
+        /// <summary>
+        /// <p>绑定的标签列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TagList")]
+        public Tag[] TagList{ get; set; }
 
 
         /// <summary>
@@ -72,6 +76,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "ConsumeEnable", this.ConsumeEnable);
             this.SetParamSimple(map, prefix + "Remark", this.Remark);
             this.SetParamSimple(map, prefix + "ConsumerGroupType", this.ConsumerGroupType);
+            this.SetParamArrayObj(map, prefix + "TagList.", this.TagList);
         }
     }
 }

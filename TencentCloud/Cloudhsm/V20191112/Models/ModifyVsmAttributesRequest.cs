@@ -23,46 +23,43 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
     {
         
         /// <summary>
-        /// 资源Id
+        /// <p>资源Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
-        /// UpdateResourceName-修改资源名称,
-        /// UpdateSgIds-修改安全组名称,
-        /// UpdateNetWork-修改网络,
-        /// Default-默认不修改
+        /// <p>UpdateResourceName-修改资源名称,<br>UpdateSgIds-修改安全组名称,<br>UpdateNetWork-修改网络,<br>Default-默认不修改</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string[] Type{ get; set; }
 
         /// <summary>
-        /// 资源名称
+        /// <p>资源名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceName")]
         public string ResourceName{ get; set; }
 
         /// <summary>
-        /// 安全组Id
+        /// <p>安全组Id，可通过查询安全组列表接口或安全组控制台获取。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SgIds")]
         public string[] SgIds{ get; set; }
 
         /// <summary>
-        /// 虚拟专网Id
+        /// <p>VpcId，可通过查询私有网络列表接口获取或在VPC控制台查看。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// 子网Id
+        /// <p>子网Id，通过查询子网列表接口获取或在子网控制台查看。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// 告警开关，0表示关闭告警，1表示启用告警
+        /// <p>告警开关，0表示关闭告警，1表示启用告警</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlarmStatus")]
         public long? AlarmStatus{ get; set; }

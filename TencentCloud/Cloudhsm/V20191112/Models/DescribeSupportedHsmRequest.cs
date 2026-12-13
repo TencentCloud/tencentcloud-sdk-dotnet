@@ -23,7 +23,7 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
     {
         
         /// <summary>
-        /// Hsm类型，可选值all、virtulization、GHSM、EHSM、SHSM
+        /// <p>Hsm类型，可选值all、virtualization、GHSM、EHSM、SHSM</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HsmType")]
         public string HsmType{ get; set; }

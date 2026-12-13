@@ -29,7 +29,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public string Type{ get; set; }
 
         /// <summary>
-        /// 视频码率上限，不填代表不修改。
+        /// <p>视频码率上限，单位：kbps。不填代表不修改。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MaxVideoBitrate")]
         public ulong? MaxVideoBitrate{ get; set; }

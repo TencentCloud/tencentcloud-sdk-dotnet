@@ -23,19 +23,19 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// 
+        /// <p>凭据拥有者账号的主账号 UIN。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccountUin")]
         public string AccountUin{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>凭据拥有者账号的名称。</p><p>拥有者为请求者本人（单账号场景）时，没有名称数据来源，返回空字符串。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccountName")]
         public string AccountName{ get; set; }
 
         /// <summary>
-        /// 
+        /// <p>凭据拥有者账号的 AppID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccountAppID")]
         public string AccountAppID{ get; set; }

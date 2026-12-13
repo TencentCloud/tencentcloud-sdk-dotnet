@@ -23,13 +23,13 @@ namespace TencentCloud.Cloudhsm.V20191112.Models
     {
         
         /// <summary>
-        /// 返回的子网数量。
+        /// <p>返回的子网数量。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// 返回的子网实例列表。
+        /// <p>返回的子网实例列表。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetList")]
         public Subnet[] SubnetList{ get; set; }

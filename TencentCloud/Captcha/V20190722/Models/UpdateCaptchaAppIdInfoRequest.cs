@@ -23,79 +23,79 @@ namespace TencentCloud.Captcha.V20190722.Models
     {
         
         /// <summary>
-        /// 验证码应用ID
+        /// <p>验证码应用ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaAppId")]
         public long? CaptchaAppId{ get; set; }
 
         /// <summary>
-        /// 应用名
+        /// <p>应用名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppName")]
         public string AppName{ get; set; }
 
         /// <summary>
-        /// 域名限制
+        /// <p>域名限制</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DomainLimit")]
         public string DomainLimit{ get; set; }
 
         /// <summary>
-        /// 场景类型
+        /// <p>场景类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SceneType")]
         public long? SceneType{ get; set; }
 
         /// <summary>
-        /// 验证码类型
+        /// <p>验证码类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CapType")]
         public long? CapType{ get; set; }
 
         /// <summary>
-        /// 风险级别
+        /// <p>风险级别</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EvilInterceptGrade")]
         public long? EvilInterceptGrade{ get; set; }
 
         /// <summary>
-        /// 智能检测
+        /// <p>智能检测</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SmartVerify")]
         public long? SmartVerify{ get; set; }
 
         /// <summary>
-        /// 开启智能引擎
+        /// <p>开启智能引擎</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SmartEngine")]
         public long? SmartEngine{ get; set; }
 
         /// <summary>
-        /// web风格
+        /// <p>web风格</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SchemeColor")]
         public string SchemeColor{ get; set; }
 
         /// <summary>
-        /// 语言
+        /// <p>语言</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CaptchaLanguage")]
         public long? CaptchaLanguage{ get; set; }
 
         /// <summary>
-        /// 告警邮箱
+        /// <p>告警邮箱</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MailAlarm")]
         public string MailAlarm{ get; set; }
 
         /// <summary>
-        /// 是否全屏
+        /// <p>是否全屏</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopFullScreen")]
         public long? TopFullScreen{ get; set; }
 
         /// <summary>
-        /// 流量限制
+        /// <p>流量限制</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrafficThreshold")]
         public long? TrafficThreshold{ get; set; }

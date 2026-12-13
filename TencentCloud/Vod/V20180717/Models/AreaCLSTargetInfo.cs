@@ -36,13 +36,13 @@ namespace TencentCloud.Vod.V20180717.Models
         public string CLSRegion{ get; set; }
 
         /// <summary>
-        /// 投递的目标主题 ID。
+        /// <p>投递的目标日志主题 ID，可在 CLS 控制台的主题列表查看，或通过 CLS 查询日志主题接口（DescribeTopics）获取。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
 
         /// <summary>
-        /// 投递的目标集 ID。
+        /// <p>投递的目标日志集 ID，可在 CLS 控制台的日志集列表查看，或通过 CLS 查询日志集接口（DescribeLogsets）获取。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }

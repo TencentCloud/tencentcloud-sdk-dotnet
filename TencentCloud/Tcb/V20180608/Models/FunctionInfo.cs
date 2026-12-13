@@ -23,17 +23,22 @@ namespace TencentCloud.Tcb.V20180608.Models
     {
         
         /// <summary>
-        /// 命名空间
+        /// <p>命名空间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
-        /// 所属地域。
-        /// 当前支持ap-shanghai
+        /// <p>所属地域。<br>当前支持ap-shanghai</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
+
+        /// <summary>
+        /// <p>backend</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Backend")]
+        public string Backend{ get; set; }
 
 
         /// <summary>
@@ -43,6 +48,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         {
             this.SetParamSimple(map, prefix + "Namespace", this.Namespace);
             this.SetParamSimple(map, prefix + "Region", this.Region);
+            this.SetParamSimple(map, prefix + "Backend", this.Backend);
         }
     }
 }

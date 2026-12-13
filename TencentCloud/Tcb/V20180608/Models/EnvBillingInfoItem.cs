@@ -124,6 +124,12 @@ namespace TencentCloud.Tcb.V20180608.Models
         [Newtonsoft.Json.JsonProperty("EnvActivated")]
         public string EnvActivated{ get; set; }
 
+        /// <summary>
+        /// <p>环境QPS配置信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EnvQps")]
+        public QpsConfig EnvQps{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -147,6 +153,7 @@ namespace TencentCloud.Tcb.V20180608.Models
             this.SetParamSimple(map, prefix + "ExtPackageType", this.ExtPackageType);
             this.SetParamSimple(map, prefix + "EnvCharged", this.EnvCharged);
             this.SetParamSimple(map, prefix + "EnvActivated", this.EnvActivated);
+            this.SetParamObj(map, prefix + "EnvQps.", this.EnvQps);
         }
     }
 }

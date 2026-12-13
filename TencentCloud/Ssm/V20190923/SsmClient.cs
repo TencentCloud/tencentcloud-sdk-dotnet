@@ -25,7 +25,7 @@ namespace TencentCloud.Ssm.V20190923
 
        private const string endpoint = "ssm.tencentcloudapi.com";
        private const string version = "2019-09-23";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1552";
 
         /// <summary>
         /// Client constructor.
@@ -393,7 +393,7 @@ namespace TencentCloud.Ssm.V20190923
         }
 
         /// <summary>
-        /// 该接口用户获取用户SecretsManager服务开通状态。
+        /// 该接口用于获取用户SecretsManager服务开通状态。
         /// </summary>
         /// <param name="req"><see cref="GetServiceStatusRequest"/></param>
         /// <returns><see cref="GetServiceStatusResponse"/></returns>
@@ -403,7 +403,7 @@ namespace TencentCloud.Ssm.V20190923
         }
 
         /// <summary>
-        /// 该接口用户获取用户SecretsManager服务开通状态。
+        /// 该接口用于获取用户SecretsManager服务开通状态。
         /// </summary>
         /// <param name="req"><see cref="GetServiceStatusRequest"/></param>
         /// <returns><see cref="GetServiceStatusResponse"/></returns>

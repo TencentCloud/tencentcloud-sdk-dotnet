@@ -77,7 +77,7 @@ namespace TencentCloud.Ssm.V20190923.Models
         public Tag[] Tags{ get; set; }
 
         /// <summary>
-        /// <p>KMS的独享集群的ID。当KmsKeyId为空,并且用户的KMS存在有效的HsmClusterId时有效。</p>
+        /// <p>KMS的独享集群的ID。当KmsKeyId为空,并且用户的KMS存在有效的HsmClusterId时有效。</p><p>取值参考：DescribeClusters</p><p>可通过云加密机服务的 DescribeClusters 接口查询集群列表获取。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KmsHsmClusterId")]
         public string KmsHsmClusterId{ get; set; }

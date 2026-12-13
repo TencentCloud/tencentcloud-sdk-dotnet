@@ -92,6 +92,20 @@ namespace TencentCloud.Tdmq.V20200217.Models
         [Newtonsoft.Json.JsonProperty("SourceConsumeConcurrentThreadCount")]
         public long? SourceConsumeConcurrentThreadCount{ get; set; }
 
+        /// <summary>
+        /// <p>是否使用阿里云 5.x Serverless 接入</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AliYunServerlessPublicEndpoint")]
+        public bool? AliYunServerlessPublicEndpoint{ get; set; }
+
+        /// <summary>
+        /// <p>消息体过滤与转换表达式</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PayloadSql")]
+        public string PayloadSql{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -108,6 +122,8 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "Topic", this.Topic);
             this.SetParamSimple(map, prefix + "Namespace", this.Namespace);
             this.SetParamSimple(map, prefix + "SourceConsumeConcurrentThreadCount", this.SourceConsumeConcurrentThreadCount);
+            this.SetParamSimple(map, prefix + "AliYunServerlessPublicEndpoint", this.AliYunServerlessPublicEndpoint);
+            this.SetParamSimple(map, prefix + "PayloadSql", this.PayloadSql);
         }
     }
 }

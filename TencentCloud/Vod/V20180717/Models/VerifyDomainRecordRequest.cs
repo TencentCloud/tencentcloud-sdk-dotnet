@@ -35,11 +35,7 @@ namespace TencentCloud.Vod.V20180717.Models
         public ulong? SubAppId{ get; set; }
 
         /// <summary>
-        /// 验证方式：
-        /// <li>dns：DNS 解析验证；</li>
-        /// <li>fIle：文件验证。</li>
-        /// 
-        /// 默认值：dns。
+        /// <p>验证方式：</p><li>dns：DNS 解析验证；</li><li>file：文件验证。</li><p>默认值：dns。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VerifyType")]
         public string VerifyType{ get; set; }

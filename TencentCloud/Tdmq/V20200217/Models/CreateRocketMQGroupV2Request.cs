@@ -23,55 +23,55 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
-        /// 消费组名称
+        /// <p>消费组名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
-        /// 消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default
+        /// <p>消费组所在的命名空间，4.x 通用集群命名空间固定为: tdmq_default</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Namespace")]
         public string Namespace{ get; set; }
 
         /// <summary>
-        /// 是否开启消费
+        /// <p>是否开启消费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReadEnable")]
         public bool? ReadEnable{ get; set; }
 
         /// <summary>
-        /// 是否开启广播消费
+        /// <p>是否开启广播消费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BroadcastEnable")]
         public bool? BroadcastEnable{ get; set; }
 
         /// <summary>
-        /// 集群ID
+        /// <p>集群ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// 备注
+        /// <p>备注</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// Group类型（TCP/HTTP）
+        /// <p>Group类型（TCP/HTTP）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }
 
         /// <summary>
-        /// Group最大重试次数
+        /// <p>Group最大重试次数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RetryMaxTimes")]
         public ulong? RetryMaxTimes{ get; set; }
 
         /// <summary>
-        /// 标签列表
+        /// <p>标签列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagList")]
         public Tag[] TagList{ get; set; }

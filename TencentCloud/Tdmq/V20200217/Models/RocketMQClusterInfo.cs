@@ -77,7 +77,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Vpcs")]
-        public VpcConfig[] Vpcs{ get; set; }
+        public RocketMQVpcInfo[] Vpcs{ get; set; }
 
         /// <summary>
         /// <p>是否为专享实例</p>
@@ -236,6 +236,12 @@ namespace TencentCloud.Tdmq.V20200217.Models
         [Newtonsoft.Json.JsonProperty("AutoCreateConsumeGroupEnabled")]
         public bool? AutoCreateConsumeGroupEnabled{ get; set; }
 
+        /// <summary>
+        /// <p>付费模式</p><p>枚举值：</p><ul><li>后付费： 0</li><li>预付费： 1</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PayMode")]
+        public long? PayMode{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -274,6 +280,7 @@ namespace TencentCloud.Tdmq.V20200217.Models
             this.SetParamSimple(map, prefix + "AdminSecretKey", this.AdminSecretKey);
             this.SetParamSimple(map, prefix + "EnableDeletionProtection", this.EnableDeletionProtection);
             this.SetParamSimple(map, prefix + "AutoCreateConsumeGroupEnabled", this.AutoCreateConsumeGroupEnabled);
+            this.SetParamSimple(map, prefix + "PayMode", this.PayMode);
         }
     }
 }

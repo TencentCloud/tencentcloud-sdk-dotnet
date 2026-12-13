@@ -23,7 +23,7 @@ namespace TencentCloud.Ssm.V20190923.Models
     {
         
         /// <summary>
-        /// <p>否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
+        /// <p>是否允许轮转，true表示开启轮转，false表示禁止轮转。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnableRotation")]
         public bool? EnableRotation{ get; set; }
