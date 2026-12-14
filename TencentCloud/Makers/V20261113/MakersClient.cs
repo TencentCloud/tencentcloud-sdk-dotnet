@@ -25,7 +25,7 @@ namespace TencentCloud.Makers.V20261113
 
        private const string endpoint = "makers.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1553";
 
         /// <summary>
         /// Client constructor.
@@ -156,6 +156,48 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 为项目创建自定义环境（Custom 类型）。可指定环境标识 Slug、关联 Git 分支、自动部署开关及环境专属环境变量。自定义环境数量受站点套餐限制，免费版不支持；分支规则不能与项目内其他环境重叠。
+        /// </summary>
+        /// <param name="req"><see cref="CreateEnvironmentRequest"/></param>
+        /// <returns><see cref="CreateEnvironmentResponse"/></returns>
+        public Task<CreateEnvironmentResponse> CreateEnvironment(CreateEnvironmentRequest req)
+        {
+            return InternalRequestAsync<CreateEnvironmentResponse>(req, "CreateEnvironment");
+        }
+
+        /// <summary>
+        /// 为项目创建自定义环境（Custom 类型）。可指定环境标识 Slug、关联 Git 分支、自动部署开关及环境专属环境变量。自定义环境数量受站点套餐限制，免费版不支持；分支规则不能与项目内其他环境重叠。
+        /// </summary>
+        /// <param name="req"><see cref="CreateEnvironmentRequest"/></param>
+        /// <returns><see cref="CreateEnvironmentResponse"/></returns>
+        public CreateEnvironmentResponse CreateEnvironmentSync(CreateEnvironmentRequest req)
+        {
+            return InternalRequestAsync<CreateEnvironmentResponse>(req, "CreateEnvironment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 在站点下创建事件订阅，项目部署、项目变更、域名变更等事件发生时按通知方式推送。每个站点每种通知方式只能创建一个订阅。Webhook 方式需提供推送地址，推送时通过 WebhookToken 供接收方校验来源，未指定时自动生成。
+        /// </summary>
+        /// <param name="req"><see cref="CreateEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="CreateEventSubscriptionsResponse"/></returns>
+        public Task<CreateEventSubscriptionsResponse> CreateEventSubscriptions(CreateEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<CreateEventSubscriptionsResponse>(req, "CreateEventSubscriptions");
+        }
+
+        /// <summary>
+        /// 在站点下创建事件订阅，项目部署、项目变更、域名变更等事件发生时按通知方式推送。每个站点每种通知方式只能创建一个订阅。Webhook 方式需提供推送地址，推送时通过 WebhookToken 供接收方校验来源，未指定时自动生成。
+        /// </summary>
+        /// <param name="req"><see cref="CreateEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="CreateEventSubscriptionsResponse"/></returns>
+        public CreateEventSubscriptionsResponse CreateEventSubscriptionsSync(CreateEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<CreateEventSubscriptionsResponse>(req, "CreateEventSubscriptions")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 创建项目。上传制品时 Provider 传 Upload，Channel 传 Custom。
         /// </summary>
         /// <param name="req"><see cref="CreateProjectRequest"/></param>
@@ -236,6 +278,48 @@ namespace TencentCloud.Makers.V20261113
         public DeleteDatabaseResponse DeleteDatabaseSync(DeleteDatabaseRequest req)
         {
             return InternalRequestAsync<DeleteDatabaseResponse>(req, "DeleteDatabase")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除项目的自定义环境，内置环境（Production、Preview）不可删除。删除后该环境下的部署记录归入 Preview 环境；仅作用于该环境的环境变量被删除，多环境共享的变量仅移除该环境作用域。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEnvironmentRequest"/></param>
+        /// <returns><see cref="DeleteEnvironmentResponse"/></returns>
+        public Task<DeleteEnvironmentResponse> DeleteEnvironment(DeleteEnvironmentRequest req)
+        {
+            return InternalRequestAsync<DeleteEnvironmentResponse>(req, "DeleteEnvironment");
+        }
+
+        /// <summary>
+        /// 删除项目的自定义环境，内置环境（Production、Preview）不可删除。删除后该环境下的部署记录归入 Preview 环境；仅作用于该环境的环境变量被删除，多环境共享的变量仅移除该环境作用域。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEnvironmentRequest"/></param>
+        /// <returns><see cref="DeleteEnvironmentResponse"/></returns>
+        public DeleteEnvironmentResponse DeleteEnvironmentSync(DeleteEnvironmentRequest req)
+        {
+            return InternalRequestAsync<DeleteEnvironmentResponse>(req, "DeleteEnvironment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量删除站点下的事件订阅，单次最多 100 个，重复 ID 自动去重。任一订阅不存在或不属于该站点时整批不删除并返回错误。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="DeleteEventSubscriptionsResponse"/></returns>
+        public Task<DeleteEventSubscriptionsResponse> DeleteEventSubscriptions(DeleteEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<DeleteEventSubscriptionsResponse>(req, "DeleteEventSubscriptions");
+        }
+
+        /// <summary>
+        /// 批量删除站点下的事件订阅，单次最多 100 个，重复 ID 自动去重。任一订阅不存在或不属于该站点时整批不删除并返回错误。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="DeleteEventSubscriptionsResponse"/></returns>
+        public DeleteEventSubscriptionsResponse DeleteEventSubscriptionsSync(DeleteEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<DeleteEventSubscriptionsResponse>(req, "DeleteEventSubscriptions")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -597,6 +681,27 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 分页查询站点下的事件订阅，支持按项目、事件类型、通知方式和启用状态筛选，按订阅 ID 升序返回。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="DescribeEventSubscriptionsResponse"/></returns>
+        public Task<DescribeEventSubscriptionsResponse> DescribeEventSubscriptions(DescribeEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<DescribeEventSubscriptionsResponse>(req, "DescribeEventSubscriptions");
+        }
+
+        /// <summary>
+        /// 分页查询站点下的事件订阅，支持按项目、事件类型、通知方式和启用状态筛选，按订阅 ID 升序返回。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="DescribeEventSubscriptionsResponse"/></returns>
+        public DescribeEventSubscriptionsResponse DescribeEventSubscriptionsSync(DescribeEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<DescribeEventSubscriptionsResponse>(req, "DescribeEventSubscriptions")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 列出某项目已绑定的库，按绑定时间降序。已删除的库不出现。
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
@@ -803,6 +908,48 @@ namespace TencentCloud.Makers.V20261113
         public ModifyDatabaseBindingResponse ModifyDatabaseBindingSync(ModifyDatabaseBindingRequest req)
         {
             return InternalRequestAsync<ModifyDatabaseBindingResponse>(req, "ModifyDatabaseBinding")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改项目环境的名称、关联分支、自动部署开关或环境专属环境变量，通过 ProjectId + Slug 定位环境，Slug 不可修改。内置环境（Production、Preview）不允许修改名称；Production 始终自动部署，AutoDeploy 对其不生效。传入 EnvVars 时全量替换该环境下可见的环境变量。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEnvironmentRequest"/></param>
+        /// <returns><see cref="ModifyEnvironmentResponse"/></returns>
+        public Task<ModifyEnvironmentResponse> ModifyEnvironment(ModifyEnvironmentRequest req)
+        {
+            return InternalRequestAsync<ModifyEnvironmentResponse>(req, "ModifyEnvironment");
+        }
+
+        /// <summary>
+        /// 修改项目环境的名称、关联分支、自动部署开关或环境专属环境变量，通过 ProjectId + Slug 定位环境，Slug 不可修改。内置环境（Production、Preview）不允许修改名称；Production 始终自动部署，AutoDeploy 对其不生效。传入 EnvVars 时全量替换该环境下可见的环境变量。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEnvironmentRequest"/></param>
+        /// <returns><see cref="ModifyEnvironmentResponse"/></returns>
+        public ModifyEnvironmentResponse ModifyEnvironmentSync(ModifyEnvironmentRequest req)
+        {
+            return InternalRequestAsync<ModifyEnvironmentResponse>(req, "ModifyEnvironment")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改站点下已有事件订阅的项目范围、事件类型、推送地址、鉴权 Token 或启用状态，通过 SubscriptionId 定位订阅，通知方式不可修改。未传入的字段保持不变，ProjectIds、EventTypes 传入即整体替换；至少需要传入一个可修改字段。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="ModifyEventSubscriptionsResponse"/></returns>
+        public Task<ModifyEventSubscriptionsResponse> ModifyEventSubscriptions(ModifyEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<ModifyEventSubscriptionsResponse>(req, "ModifyEventSubscriptions");
+        }
+
+        /// <summary>
+        /// 修改站点下已有事件订阅的项目范围、事件类型、推送地址、鉴权 Token 或启用状态，通过 SubscriptionId 定位订阅，通知方式不可修改。未传入的字段保持不变，ProjectIds、EventTypes 传入即整体替换；至少需要传入一个可修改字段。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEventSubscriptionsRequest"/></param>
+        /// <returns><see cref="ModifyEventSubscriptionsResponse"/></returns>
+        public ModifyEventSubscriptionsResponse ModifyEventSubscriptionsSync(ModifyEventSubscriptionsRequest req)
+        {
+            return InternalRequestAsync<ModifyEventSubscriptionsResponse>(req, "ModifyEventSubscriptions")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

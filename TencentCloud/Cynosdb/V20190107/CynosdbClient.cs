@@ -25,7 +25,7 @@ namespace TencentCloud.Cynosdb.V20190107
 
        private const string endpoint = "cynosdb.tencentcloudapi.com";
        private const string version = "2019-01-07";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1553";
 
         /// <summary>
         /// Client constructor.
@@ -4205,6 +4205,27 @@ namespace TencentCloud.Cynosdb.V20190107
         public ModifyResourcePackagesDeductionPriorityResponse ModifyResourcePackagesDeductionPrioritySync(ModifyResourcePackagesDeductionPriorityRequest req)
         {
             return InternalRequestAsync<ModifyResourcePackagesDeductionPriorityResponse>(req, "ModifyResourcePackagesDeductionPriority")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更换SSL证书
+        /// </summary>
+        /// <param name="req"><see cref="ModifySSLRequest"/></param>
+        /// <returns><see cref="ModifySSLResponse"/></returns>
+        public Task<ModifySSLResponse> ModifySSL(ModifySSLRequest req)
+        {
+            return InternalRequestAsync<ModifySSLResponse>(req, "ModifySSL");
+        }
+
+        /// <summary>
+        /// 更换SSL证书
+        /// </summary>
+        /// <param name="req"><see cref="ModifySSLRequest"/></param>
+        /// <returns><see cref="ModifySSLResponse"/></returns>
+        public ModifySSLResponse ModifySSLSync(ModifySSLRequest req)
+        {
+            return InternalRequestAsync<ModifySSLResponse>(req, "ModifySSL")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

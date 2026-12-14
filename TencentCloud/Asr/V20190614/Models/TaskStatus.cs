@@ -78,6 +78,18 @@ namespace TencentCloud.Asr.V20190614.Models
         [Newtonsoft.Json.JsonProperty("SpeakerContextId")]
         public string SpeakerContextId{ get; set; }
 
+        /// <summary>
+        /// <p>本音频的语种（仅用于 16k_auto_lang）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LangType")]
+        public string LangType{ get; set; }
+
+        /// <summary>
+        /// <p>本音频识别使用的引擎名（仅用于 16k_auto_lang）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EngineModelType")]
+        public string EngineModelType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -93,6 +105,8 @@ namespace TencentCloud.Asr.V20190614.Models
             this.SetParamSimple(map, prefix + "AudioDuration", this.AudioDuration);
             this.SetParamArrayObj(map, prefix + "LlmResults.", this.LlmResults);
             this.SetParamSimple(map, prefix + "SpeakerContextId", this.SpeakerContextId);
+            this.SetParamSimple(map, prefix + "LangType", this.LangType);
+            this.SetParamSimple(map, prefix + "EngineModelType", this.EngineModelType);
         }
     }
 }

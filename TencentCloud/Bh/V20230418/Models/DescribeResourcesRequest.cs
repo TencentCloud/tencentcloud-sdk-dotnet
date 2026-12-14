@@ -29,7 +29,7 @@ namespace TencentCloud.Bh.V20230418.Models
         public string ApCode{ get; set; }
 
         /// <summary>
-        /// <p>按照堡垒机开通的 VPC 实例ID查询</p>
+        /// <p>堡垒机开通时指定的VPC ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }

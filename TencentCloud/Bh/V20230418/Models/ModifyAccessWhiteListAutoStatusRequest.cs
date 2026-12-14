@@ -23,7 +23,7 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// true：放开自动添加IP；false：不放开自动添加IP
+        /// <p>是否放开自动添加IP</p><p>枚举值：</p><ul><li>true： 放开</li><li>false： 不放开</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowAuto")]
         public bool? AllowAuto{ get; set; }

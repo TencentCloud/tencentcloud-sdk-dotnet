@@ -23,19 +23,19 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 容器账号Id
+        /// <p>容器账号Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
-        /// 容器账号凭据
+        /// <p>容器账号凭据</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Kubeconfig")]
         public string Kubeconfig{ get; set; }
 
         /// <summary>
-        /// 托管维度。1-集群
+        /// <p>托管维度（未使用）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ManageDimension")]
         public ulong? ManageDimension{ get; set; }

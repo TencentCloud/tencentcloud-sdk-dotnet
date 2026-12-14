@@ -23,55 +23,55 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 运维任务主键ID
+        /// <p>运维任务主键ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
-        /// 运维任务ID
+        /// <p>运维任务ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OperationId")]
         public string OperationId{ get; set; }
 
         /// <summary>
-        /// 运维任务名称
+        /// <p>运维任务名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 创建用户
+        /// <p>创建用户</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
-        /// 运维人员姓名
+        /// <p>运维人员姓名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealName")]
         public string RealName{ get; set; }
 
         /// <summary>
-        /// 任务类型，1 - 手工执行任务， 2 - 周期性任务
+        /// <p>任务类型，1 - 手工执行任务， 2 - 周期性任务</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
-        /// 周期性任务执行间隔，单位天
+        /// <p>周期性任务执行间隔时间</p><p>单位：天</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Period")]
         public ulong? Period{ get; set; }
 
         /// <summary>
-        /// 执行账户
+        /// <p>下次执行时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NextTime")]
         public string NextTime{ get; set; }
 
         /// <summary>
-        /// 下一次执行时间
+        /// <p>首次执行时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FirstTime")]
         public string FirstTime{ get; set; }

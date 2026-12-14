@@ -23,7 +23,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// 操作是否成功
+        /// <p>操作是否成功</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public bool? Status{ get; set; }

@@ -119,7 +119,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
         public long? ExpiredOn{ get; set; }
 
         /// <summary>
-        /// <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。- true，跳过列表页- false (默认) 展示列表页</p>
+        /// <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。<br> <ul><li>false：(默认) 展示列表页 </li> <li>true : 跳过列表页。</li></ul></p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("JumpToDetail")]
         public bool? JumpToDetail{ get; set; }

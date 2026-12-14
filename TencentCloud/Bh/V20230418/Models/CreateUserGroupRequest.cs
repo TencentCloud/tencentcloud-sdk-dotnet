@@ -23,13 +23,13 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 用户组名，最大长度32字符
+        /// <p>用户组名，最大长度32字符</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 用户组所属部门的ID，如：1.2.3
+        /// <p>用户组所属部门的ID，如：1.2.3</p><p>若未开启部门管理，不用设置该字段。来源：API接口 DescribeDepartments 结果返回的部门ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }

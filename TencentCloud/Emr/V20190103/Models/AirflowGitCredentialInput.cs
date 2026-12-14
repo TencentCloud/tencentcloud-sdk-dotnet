@@ -34,6 +34,12 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("Token")]
         public string Token{ get; set; }
 
+        /// <summary>
+        /// <p>用户名</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserName")]
+        public string UserName{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -42,6 +48,7 @@ namespace TencentCloud.Emr.V20190103.Models
         {
             this.SetParamSimple(map, prefix + "Username", this.Username);
             this.SetParamSimple(map, prefix + "Token", this.Token);
+            this.SetParamSimple(map, prefix + "UserName", this.UserName);
         }
     }
 }

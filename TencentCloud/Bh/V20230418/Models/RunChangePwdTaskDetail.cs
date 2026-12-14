@@ -23,13 +23,13 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 资产id
+        /// <p>资产id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceId")]
         public ulong? DeviceId{ get; set; }
 
         /// <summary>
-        /// 资产账号
+        /// <p>资产账号</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }

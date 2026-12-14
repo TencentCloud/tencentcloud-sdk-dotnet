@@ -22,12 +22,19 @@ namespace TencentCloud.Tdmq.V20200217.Models
     public class DescribeRabbitMQPrometheusEndpointRequest : TencentCloud.Common.AbstractModel
     {
         
+        /// <summary>
+        /// <p>RabbitMQ 实例 ID，形如 amqp-xxxxxxxx</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
+        public string InstanceId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
         }
     }
 }

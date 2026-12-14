@@ -23,7 +23,7 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 新建成功的访问权限ID
+        /// <p>新建成功的访问权限ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }

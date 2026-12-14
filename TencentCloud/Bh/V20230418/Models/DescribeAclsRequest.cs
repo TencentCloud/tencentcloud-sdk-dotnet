@@ -23,79 +23,79 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 访问权限ID集合
+        /// <p>访问权限ID集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
         /// <summary>
-        /// 访问权限名称，模糊查询，最长64字符
+        /// <p>访问权限名称，模糊查询，最长64字符</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 分页偏移位置，默认值为0
+        /// <p>分页偏移位置，默认值为0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 每页条目数量，默认20，最大500
+        /// <p>每页条目数量，默认20，最大500</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// 是否根据Name进行精确查询，默认值false
+        /// <p>是否根据Name进行精确查询，默认值false</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Exact")]
         public bool? Exact{ get; set; }
 
         /// <summary>
-        /// 有访问权限的用户ID集合
+        /// <p>有访问权限的用户ID集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuthorizedUserIdSet")]
         public ulong?[] AuthorizedUserIdSet{ get; set; }
 
         /// <summary>
-        /// 有访问权限的资产ID集合
+        /// <p>有访问权限的资产ID集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuthorizedDeviceIdSet")]
         public ulong?[] AuthorizedDeviceIdSet{ get; set; }
 
         /// <summary>
-        /// 有访问权限的应用资产ID集合
+        /// <p>有访问权限的应用资产ID集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuthorizedAppAssetIdSet")]
         public ulong?[] AuthorizedAppAssetIdSet{ get; set; }
 
         /// <summary>
-        /// 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+        /// <p>访问权限状态</p><p>枚举值：</p><ul><li>0： 所有状态</li><li>1： 已生效</li><li>2： 未生效</li><li>3： 已过期</li></ul><p>默认值：0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// 访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期
+        /// <p>访问权限状态，1 - 已生效，2 - 未生效，3 - 已过期</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StatusSet")]
         public ulong?[] StatusSet{ get; set; }
 
         /// <summary>
-        /// 部门ID，用于过滤属于某个部门的访问权限
+        /// <p>部门ID，用于过滤属于某个部门的访问权限</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
-        /// 是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素
+        /// <p>是否根据AuthorizedDeviceIdSet,对资产账号进行精确匹配，默认false, 设置true时，确保AuthorizedDeviceIdSet只有一个元素</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExactAccount")]
         public bool? ExactAccount{ get; set; }
 
         /// <summary>
-        /// 过滤数组
+        /// <p>过滤数组</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }

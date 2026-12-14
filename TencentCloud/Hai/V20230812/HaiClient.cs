@@ -25,7 +25,7 @@ namespace TencentCloud.Hai.V20230812
 
        private const string endpoint = "hai.tencentcloudapi.com";
        private const string version = "2023-08-12";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1553";
 
         /// <summary>
         /// Client constructor.
@@ -618,6 +618,27 @@ namespace TencentCloud.Hai.V20230812
         public TerminateInstancesResponse TerminateInstancesSync(TerminateInstancesRequest req)
         {
             return InternalRequestAsync<TerminateInstancesResponse>(req, "TerminateInstances")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改包年包月推理服务自动续费开关。POSTPAID 服务返回 ServiceNotPrepaid。
+        /// </summary>
+        /// <param name="req"><see cref="UpdateInferServiceRenewFlagRequest"/></param>
+        /// <returns><see cref="UpdateInferServiceRenewFlagResponse"/></returns>
+        public Task<UpdateInferServiceRenewFlagResponse> UpdateInferServiceRenewFlag(UpdateInferServiceRenewFlagRequest req)
+        {
+            return InternalRequestAsync<UpdateInferServiceRenewFlagResponse>(req, "UpdateInferServiceRenewFlag");
+        }
+
+        /// <summary>
+        /// 修改包年包月推理服务自动续费开关。POSTPAID 服务返回 ServiceNotPrepaid。
+        /// </summary>
+        /// <param name="req"><see cref="UpdateInferServiceRenewFlagRequest"/></param>
+        /// <returns><see cref="UpdateInferServiceRenewFlagResponse"/></returns>
+        public UpdateInferServiceRenewFlagResponse UpdateInferServiceRenewFlagSync(UpdateInferServiceRenewFlagRequest req)
+        {
+            return InternalRequestAsync<UpdateInferServiceRenewFlagResponse>(req, "UpdateInferServiceRenewFlag")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

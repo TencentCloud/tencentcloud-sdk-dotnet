@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{05965FFC-72EE-352D-B47A-37859982E12F}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1553</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -74,6 +74,7 @@
     <Compile Include="V20190103\Models\CBSVolume.cs" />
     <Compile Include="V20190103\Models\CFSTurboVolume.cs" />
     <Compile Include="V20190103\Models\CFSVolume.cs" />
+    <Compile Include="V20190103\Models\CFSVolumeInfo.cs" />
     <Compile Include="V20190103\Models\CLBSetting.cs" />
     <Compile Include="V20190103\Models\COSSettings.cs" />
     <Compile Include="V20190103\Models\COSVolume.cs" />
@@ -250,7 +251,11 @@
     <Compile Include="V20190103\Models\ExportConfContext.cs" />
     <Compile Include="V20190103\Models\ExportConfMeta.cs" />
     <Compile Include="V20190103\Models\ExternalAccess.cs" />
+    <Compile Include="V20190103\Models\ExternalHdfsInfo.cs" />
+    <Compile Include="V20190103\Models\ExternalHdfsNameNode.cs" />
+    <Compile Include="V20190103\Models\ExternalKdcInfo.cs" />
     <Compile Include="V20190103\Models\ExternalService.cs" />
+    <Compile Include="V20190103\Models\ExternalZkInfo.cs" />
     <Compile Include="V20190103\Models\FairGlobalConfig.cs" />
     <Compile Include="V20190103\Models\Filter.cs" />
     <Compile Include="V20190103\Models\Filters.cs" />
@@ -430,6 +435,7 @@
     <Compile Include="V20190103\Models\ScriptBootstrapActionConfig.cs" />
     <Compile Include="V20190103\Models\SearchItem.cs" />
     <Compile Include="V20190103\Models\ServiceBasicRestartInfo.cs" />
+    <Compile Include="V20190103\Models\ServiceCredential.cs" />
     <Compile Include="V20190103\Models\ServiceDeploy.cs" />
     <Compile Include="V20190103\Models\ServiceDeployInfo.cs" />
     <Compile Include="V20190103\Models\ServiceNodeDetailInfo.cs" />
@@ -453,6 +459,7 @@
     <Compile Include="V20190103\Models\SubnetInfo.cs" />
     <Compile Include="V20190103\Models\SyncPodStateRequest.cs" />
     <Compile Include="V20190103\Models\SyncPodStateResponse.cs" />
+    <Compile Include="V20190103\Models\TCQASoftware.cs" />
     <Compile Include="V20190103\Models\TableSchemaItem.cs" />
     <Compile Include="V20190103\Models\Tag.cs" />
     <Compile Include="V20190103\Models\TagInfo.cs" />

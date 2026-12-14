@@ -23,96 +23,100 @@ namespace TencentCloud.Tke.V20180525.Models
     {
         
         /// <summary>
-        /// 用于制作镜像缓存的容器镜像列表
+        /// <p>用于制作镜像缓存的容器镜像列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
-        /// 实例所属子网 ID
+        /// <p>实例所属子网 ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// 实例所属 VPC ID
+        /// <p>实例所属 VPC ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// 镜像缓存名称
+        /// <p>镜像缓存名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheName")]
         public string ImageCacheName{ get; set; }
 
         /// <summary>
-        /// 安全组 ID
+        /// <p>安全组 ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
-        /// 镜像仓库凭证数组
+        /// <p>镜像仓库凭证数组</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageRegistryCredentials")]
         public ImageRegistryCredential[] ImageRegistryCredentials{ get; set; }
 
         /// <summary>
-        /// 用来绑定容器实例的已有EIP
+        /// <p>用来绑定容器实例的已有EIP</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExistedEipId")]
         public string ExistedEipId{ get; set; }
 
         /// <summary>
-        /// 是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥
+        /// <p>是否为容器实例自动创建EIP，默认为false。若传true，则此参数和ExistedEipIds互斥</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AutoCreateEip")]
         public bool? AutoCreateEip{ get; set; }
 
         /// <summary>
-        /// 自动创建EIP的可选参数。若传此参数，则会自动创建EIP。
-        /// 另外此参数和ExistedEipIds互斥
+        /// <p>自动创建EIP的可选参数。若传此参数，则会自动创建EIP。<br>另外此参数和ExistedEipIds互斥</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AutoCreateEipAttribute")]
         public EipAttribute AutoCreateEipAttribute{ get; set; }
 
         /// <summary>
-        /// 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
+        /// <p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheSize")]
         public ulong? ImageCacheSize{ get; set; }
 
         /// <summary>
-        /// 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+        /// <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
         /// <summary>
-        /// 指定拉取镜像仓库的镜像时不校验证书。如["harbor.example.com"]。
+        /// <p>指定拉取镜像仓库的镜像时不校验证书。如[&quot;harbor.example.com&quot;]。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegistrySkipVerifyList")]
         public string[] RegistrySkipVerifyList{ get; set; }
 
         /// <summary>
-        /// 指定拉取镜像仓库的镜像时使用 HTTP 协议。如["harbor.example.com"]。
+        /// <p>指定拉取镜像仓库的镜像时使用 HTTP 协议。如[&quot;harbor.example.com&quot;]。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegistryHttpEndPointList")]
         public string[] RegistryHttpEndPointList{ get; set; }
 
         /// <summary>
-        /// 自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：
-        /// "nameserver 4.4.4.4\nnameserver 8.8.8.8"
+        /// <p>自定义制作镜像缓存过程中容器实例的宿主机上的 DNS。如：<br>&quot;nameserver 4.4.4.4\nnameserver 8.8.8.8&quot;</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResolveConfig")]
         public string ResolveConfig{ get; set; }
 
         /// <summary>
-        /// 腾讯云标签
+        /// <p>腾讯云标签</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
+
+        /// <summary>
+        /// <p>镜像缓存盘的动态容量区间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImageCacheSizeRange")]
+        public ImageCacheSizeRange ImageCacheSizeRange{ get; set; }
 
 
         /// <summary>
@@ -135,6 +139,7 @@ namespace TencentCloud.Tke.V20180525.Models
             this.SetParamArraySimple(map, prefix + "RegistryHttpEndPointList.", this.RegistryHttpEndPointList);
             this.SetParamSimple(map, prefix + "ResolveConfig", this.ResolveConfig);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
+            this.SetParamObj(map, prefix + "ImageCacheSizeRange.", this.ImageCacheSizeRange);
         }
     }
 }

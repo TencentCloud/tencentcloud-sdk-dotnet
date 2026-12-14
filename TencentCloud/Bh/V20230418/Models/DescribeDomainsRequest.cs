@@ -23,19 +23,19 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 每页条目数量，默认20，最大500
+        /// <p>每页条目数量，默认20，最大500</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }
 
         /// <summary>
-        /// 过滤数组
+        /// <p>条件过滤</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
 
         /// <summary>
-        /// 分页偏移位置，默认值为0
+        /// <p>分页偏移位置，默认值为0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }

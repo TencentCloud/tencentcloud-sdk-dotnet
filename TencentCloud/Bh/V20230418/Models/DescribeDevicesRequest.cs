@@ -83,7 +83,7 @@ namespace TencentCloud.Bh.V20230418.Models
         public ulong?[] KindSet{ get; set; }
 
         /// <summary>
-        /// <p>资产是否包含托管账号。1，包含；0，不包含</p>
+        /// <p>资产是否包含托管账号。1，包含；0，不包含</p><p>已废弃</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ManagedAccount")]
         public string ManagedAccount{ get; set; }

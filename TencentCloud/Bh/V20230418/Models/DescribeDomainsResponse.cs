@@ -23,13 +23,13 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 网络域总数
+        /// <p>网络域总数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }
 
         /// <summary>
-        /// 网络域列表
+        /// <p>网络域列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DomainSet")]
         public Domain[] DomainSet{ get; set; }

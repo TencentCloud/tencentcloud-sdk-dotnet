@@ -28,6 +28,12 @@ namespace TencentCloud.Tcb.V20180608.Models
         [Newtonsoft.Json.JsonProperty("ServiceNameList")]
         public string[] ServiceNameList{ get; set; }
 
+        /// <summary>
+        /// <p>同时过滤多种类型资源</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeployTypes")]
+        public string[] DeployTypes{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -35,6 +41,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArraySimple(map, prefix + "ServiceNameList.", this.ServiceNameList);
+            this.SetParamArraySimple(map, prefix + "DeployTypes.", this.DeployTypes);
         }
     }
 }

@@ -23,55 +23,55 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 自增id
+        /// <p>自增id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
-        /// 网络域id
+        /// <p>网络域id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DomainId")]
         public string DomainId{ get; set; }
 
         /// <summary>
-        /// 网络域名称
+        /// <p>网络域名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DomainName")]
         public string DomainName{ get; set; }
 
         /// <summary>
-        /// 堡垒机id
+        /// <p>堡垒机id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
-        /// ip，网段
+        /// <p>ip或网段</p><p>参数格式：ip：192.168.0.1；网段 192.168.0.0/24</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WhiteIpSet")]
         public string[] WhiteIpSet{ get; set; }
 
         /// <summary>
-        /// 是否启用  默认 1启用 0禁用
+        /// <p>是否启用  默认 1启用 0禁用</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Enabled")]
         public ulong? Enabled{ get; set; }
 
         /// <summary>
-        /// 状态 0-已断开  1-已连接
+        /// <p>状态 0-已断开  1-已连接</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// 网络域创建时间
+        /// <p>网络域创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 是否资源默认网络域 1-资源默认网络域 0-用户添加网络域
+        /// <p>是否资源默认网络域 1-资源默认网络域 0-用户添加网络域</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Default")]
         public ulong? Default{ get; set; }

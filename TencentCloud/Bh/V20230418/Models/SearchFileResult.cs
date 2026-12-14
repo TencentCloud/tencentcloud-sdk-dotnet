@@ -113,7 +113,7 @@ namespace TencentCloud.Bh.V20230418.Models
         public string Protocol{ get; set; }
 
         /// <summary>
-        /// <p>文件大小</p>
+        /// <p>文件大小</p><p>单位：Byte</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Size")]
         public ulong? Size{ get; set; }

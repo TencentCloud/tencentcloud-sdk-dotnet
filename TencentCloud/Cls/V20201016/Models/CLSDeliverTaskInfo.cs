@@ -100,6 +100,12 @@ namespace TencentCloud.Cls.V20201016.Models
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public ulong? UpdateTime{ get; set; }
 
+        /// <summary>
+        /// <p>日志附加信息配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AppendFieldConfig")]
+        public AppendFieldConfigInfo AppendFieldConfig{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -119,6 +125,7 @@ namespace TencentCloud.Cls.V20201016.Models
             this.SetParamSimple(map, prefix + "HasServicesLog", this.HasServicesLog);
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
+            this.SetParamObj(map, prefix + "AppendFieldConfig.", this.AppendFieldConfig);
         }
     }
 }

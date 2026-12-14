@@ -326,6 +326,36 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("MetaDBGroupInfo")]
         public CustomMetaDBInfo[] MetaDBGroupInfo{ get; set; }
 
+        /// <summary>
+        /// <p>是否开启实例保护</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsTerminateProtection")]
+        public bool? IsTerminateProtection{ get; set; }
+
+        /// <summary>
+        /// <p>CFS挂载信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CFSVolumeList")]
+        public CFSVolumeInfo[] CFSVolumeList{ get; set; }
+
+        /// <summary>
+        /// <p>集群是否支持多db场景</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SupportMultiDB")]
+        public bool? SupportMultiDB{ get; set; }
+
+        /// <summary>
+        /// <p>元数据库信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MetaDB")]
+        public string MetaDB{ get; set; }
+
+        /// <summary>
+        /// <p>KDC来源</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("KdcSource")]
+        public string KdcSource{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -381,6 +411,11 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "RedisId", this.RedisId);
             this.SetParamSimple(map, prefix + "IsIOHungSelfRecovery", this.IsIOHungSelfRecovery);
             this.SetParamArrayObj(map, prefix + "MetaDBGroupInfo.", this.MetaDBGroupInfo);
+            this.SetParamSimple(map, prefix + "IsTerminateProtection", this.IsTerminateProtection);
+            this.SetParamArrayObj(map, prefix + "CFSVolumeList.", this.CFSVolumeList);
+            this.SetParamSimple(map, prefix + "SupportMultiDB", this.SupportMultiDB);
+            this.SetParamSimple(map, prefix + "MetaDB", this.MetaDB);
+            this.SetParamSimple(map, prefix + "KdcSource", this.KdcSource);
         }
     }
 }

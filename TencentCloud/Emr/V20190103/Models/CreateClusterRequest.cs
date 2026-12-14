@@ -202,6 +202,24 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("MetaDBGroupInfo")]
         public CustomMetaDBInfo[] MetaDBGroupInfo{ get; set; }
 
+        /// <summary>
+        /// <p>CFS信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CFSVolumes")]
+        public CFSVolume[] CFSVolumes{ get; set; }
+
+        /// <summary>
+        /// <p>kdc来源</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("KdcSource")]
+        public string KdcSource{ get; set; }
+
+        /// <summary>
+        /// <p>外部kdc信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExternalKdcInfo")]
+        public ExternalKdcInfo ExternalKdcInfo{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -238,6 +256,9 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "WebUiVersion", this.WebUiVersion);
             this.SetParamSimple(map, prefix + "EnableCbsSysEncryptFlag", this.EnableCbsSysEncryptFlag);
             this.SetParamArrayObj(map, prefix + "MetaDBGroupInfo.", this.MetaDBGroupInfo);
+            this.SetParamArrayObj(map, prefix + "CFSVolumes.", this.CFSVolumes);
+            this.SetParamSimple(map, prefix + "KdcSource", this.KdcSource);
+            this.SetParamObj(map, prefix + "ExternalKdcInfo.", this.ExternalKdcInfo);
         }
     }
 }

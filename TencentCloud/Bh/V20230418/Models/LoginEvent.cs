@@ -23,37 +23,37 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 用户名
+        /// <p>用户名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
-        /// 姓名
+        /// <p>姓名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealName")]
         public string RealName{ get; set; }
 
         /// <summary>
-        /// 操作时间
+        /// <p>操作时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Time")]
         public string Time{ get; set; }
 
         /// <summary>
-        /// 来源IP
+        /// <p>来源IP</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceIp")]
         public string SourceIp{ get; set; }
 
         /// <summary>
-        /// 登录入口：1-字符界面,2-图形界面，3-web页面, 4-API
+        /// <p>登录入口：1-字符界面,2-图形界面，3-web页面, 4-API</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Entry")]
         public ulong? Entry{ get; set; }
 
         /// <summary>
-        /// 操作结果，1-成功，2-失败
+        /// <p>操作结果</p><p>枚举值：</p><ul><li>1： 成功</li><li>2： 失败</li><li>3： 失败（账号已锁定）</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Result")]
         public ulong? Result{ get; set; }

@@ -23,7 +23,7 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// <p>若入参为Id，则其他入参字段不作为搜索依据，仅按照Id来搜索会话</p>
+        /// <p>会话Id</p><p>若该字段设置值，则其他入参字段不作为搜索依据，仅按照Id值作为唯一过滤条件搜索会话信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Sid")]
         public string Sid{ get; set; }

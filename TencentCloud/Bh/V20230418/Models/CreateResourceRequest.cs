@@ -41,7 +41,7 @@ namespace TencentCloud.Bh.V20230418.Models
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// <p>资源类型。取值:standard/pro</p>
+        /// <p>资源类型</p><p>枚举值：</p><ul><li>free： 免费版</li><li>standard： 标准版</li><li>pro： 专业版</li><li>gm： 国密版</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceEdition")]
         public string ResourceEdition{ get; set; }

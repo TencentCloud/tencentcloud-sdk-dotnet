@@ -23,13 +23,13 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// 字段名称
+        /// <p>字段名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 过滤字段值
+        /// <p>过滤字段值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }

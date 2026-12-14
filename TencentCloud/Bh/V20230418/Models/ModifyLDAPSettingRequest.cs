@@ -95,7 +95,7 @@ namespace TencentCloud.Bh.V20230418.Models
         public bool? Overwrite{ get; set; }
 
         /// <summary>
-        /// <p>同步周期，30～60000之间的整数</p>
+        /// <p>同步周期</p><p>取值范围：[30, 60000]</p><p>单位：分</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SyncPeriod")]
         public ulong? SyncPeriod{ get; set; }

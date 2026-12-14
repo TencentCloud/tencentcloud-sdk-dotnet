@@ -452,6 +452,12 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("AgentInstalled")]
         public bool? AgentInstalled{ get; set; }
 
+        /// <summary>
+        /// <p>弹性伸缩组名称</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AutoScaleGroupName")]
+        public string AutoScaleGroupName{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -529,6 +535,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "CUDNNVersion", this.CUDNNVersion);
             this.SetParamSimple(map, prefix + "InstanceType", this.InstanceType);
             this.SetParamSimple(map, prefix + "AgentInstalled", this.AgentInstalled);
+            this.SetParamSimple(map, prefix + "AutoScaleGroupName", this.AutoScaleGroupName);
         }
     }
 }

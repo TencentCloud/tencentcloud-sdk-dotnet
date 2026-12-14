@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{1AEFB0D3-6703-37E6-BC4F-5313F4E8E46F}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1553</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -78,6 +78,10 @@
     <Compile Include="V20261113\Models\CreateDatabaseResponse.cs" />
     <Compile Include="V20261113\Models\CreateDeploymentRequest.cs" />
     <Compile Include="V20261113\Models\CreateDeploymentResponse.cs" />
+    <Compile Include="V20261113\Models\CreateEnvironmentRequest.cs" />
+    <Compile Include="V20261113\Models\CreateEnvironmentResponse.cs" />
+    <Compile Include="V20261113\Models\CreateEventSubscriptionsRequest.cs" />
+    <Compile Include="V20261113\Models\CreateEventSubscriptionsResponse.cs" />
     <Compile Include="V20261113\Models\CreateProjectRequest.cs" />
     <Compile Include="V20261113\Models\CreateProjectResponse.cs" />
     <Compile Include="V20261113\Models\CreateTenantTokenRequest.cs" />
@@ -92,6 +96,10 @@
     <Compile Include="V20261113\Models\DatabaseTable.cs" />
     <Compile Include="V20261113\Models\DeleteDatabaseRequest.cs" />
     <Compile Include="V20261113\Models\DeleteDatabaseResponse.cs" />
+    <Compile Include="V20261113\Models\DeleteEnvironmentRequest.cs" />
+    <Compile Include="V20261113\Models\DeleteEnvironmentResponse.cs" />
+    <Compile Include="V20261113\Models\DeleteEventSubscriptionsRequest.cs" />
+    <Compile Include="V20261113\Models\DeleteEventSubscriptionsResponse.cs" />
     <Compile Include="V20261113\Models\DeleteProjectCustomDomainsRequest.cs" />
     <Compile Include="V20261113\Models\DeleteProjectCustomDomainsResponse.cs" />
     <Compile Include="V20261113\Models\DeleteProjectEnvsRequest.cs" />
@@ -128,6 +136,8 @@
     <Compile Include="V20261113\Models\DescribeDeploymentsResponse.cs" />
     <Compile Include="V20261113\Models\DescribeEnvironmentsRequest.cs" />
     <Compile Include="V20261113\Models\DescribeEnvironmentsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeEventSubscriptionsRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeEventSubscriptionsResponse.cs" />
     <Compile Include="V20261113\Models\DescribeProjectDatabasesRequest.cs" />
     <Compile Include="V20261113\Models\DescribeProjectDatabasesResponse.cs" />
     <Compile Include="V20261113\Models\DescribeProjectEnvsRequest.cs" />
@@ -148,6 +158,8 @@
     <Compile Include="V20261113\Models\EnvVar.cs" />
     <Compile Include="V20261113\Models\Environment.cs" />
     <Compile Include="V20261113\Models\EnvironmentEnvVar.cs" />
+    <Compile Include="V20261113\Models\EnvironmentVariableInput.cs" />
+    <Compile Include="V20261113\Models\EventSubscription.cs" />
     <Compile Include="V20261113\Models\ExecuteDatabaseStatementRequest.cs" />
     <Compile Include="V20261113\Models\ExecuteDatabaseStatementResponse.cs" />
     <Compile Include="V20261113\Models\FileVerification.cs" />
@@ -158,6 +170,10 @@
     <Compile Include="V20261113\Models\MetricTypeValue.cs" />
     <Compile Include="V20261113\Models\ModifyDatabaseBindingRequest.cs" />
     <Compile Include="V20261113\Models\ModifyDatabaseBindingResponse.cs" />
+    <Compile Include="V20261113\Models\ModifyEnvironmentRequest.cs" />
+    <Compile Include="V20261113\Models\ModifyEnvironmentResponse.cs" />
+    <Compile Include="V20261113\Models\ModifyEventSubscriptionsRequest.cs" />
+    <Compile Include="V20261113\Models\ModifyEventSubscriptionsResponse.cs" />
     <Compile Include="V20261113\Models\ModifyProjectEnvsRequest.cs" />
     <Compile Include="V20261113\Models\ModifyProjectEnvsResponse.cs" />
     <Compile Include="V20261113\Models\ModifyProjectRequest.cs" />

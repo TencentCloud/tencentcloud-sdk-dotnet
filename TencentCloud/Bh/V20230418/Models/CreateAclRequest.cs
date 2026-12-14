@@ -23,183 +23,181 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 权限名称，最大32字符，不能包含空白字符
+        /// <p>权限名称，最大32字符，不能包含空白字符</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 是否开启磁盘映射
+        /// <p>是否开启磁盘映射</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowDiskRedirect")]
         public bool? AllowDiskRedirect{ get; set; }
 
         /// <summary>
-        /// 是否允许任意账号登录
+        /// <p>是否允许任意账号登录</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowAnyAccount")]
         public bool? AllowAnyAccount{ get; set; }
 
         /// <summary>
-        /// 是否开启剪贴板文件上行
+        /// <p>是否开启剪贴板文件上行</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowClipFileUp")]
         public bool? AllowClipFileUp{ get; set; }
 
         /// <summary>
-        /// 是否开启剪贴板文件下行
+        /// <p>是否开启剪贴板文件下行</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowClipFileDown")]
         public bool? AllowClipFileDown{ get; set; }
 
         /// <summary>
-        /// 是否开启剪贴板文本（含图片）上行
+        /// <p>是否开启剪贴板文本（含图片）上行</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowClipTextUp")]
         public bool? AllowClipTextUp{ get; set; }
 
         /// <summary>
-        /// 是否开启剪贴板文本（含图片）下行
+        /// <p>是否开启剪贴板文本（含图片）下行</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowClipTextDown")]
         public bool? AllowClipTextDown{ get; set; }
 
         /// <summary>
-        /// 是否开启 SFTP 文件上传
+        /// <p>是否开启 SFTP 文件上传</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowFileUp")]
         public bool? AllowFileUp{ get; set; }
 
         /// <summary>
-        /// 文件传输上传大小限制（预留参数，目前暂未使用）
+        /// <p>文件传输上传大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MaxFileUpSize")]
         public ulong? MaxFileUpSize{ get; set; }
 
         /// <summary>
-        /// 是否开启 SFTP 文件下载
+        /// <p>是否开启 SFTP 文件下载</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowFileDown")]
         public bool? AllowFileDown{ get; set; }
 
         /// <summary>
-        /// 文件传输下载大小限制（预留参数，目前暂未使用）
+        /// <p>文件传输下载大小限制（预留参数，目前暂未使用）</p><p>单位：Byte</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MaxFileDownSize")]
         public ulong? MaxFileDownSize{ get; set; }
 
         /// <summary>
-        /// 关联的用户ID集合
+        /// <p>关联的用户ID集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserIdSet")]
         public ulong?[] UserIdSet{ get; set; }
 
         /// <summary>
-        /// 关联的用户组ID
+        /// <p>关联的用户组ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserGroupIdSet")]
         public ulong?[] UserGroupIdSet{ get; set; }
 
         /// <summary>
-        /// 关联的资产ID集合
+        /// <p>关联的资产ID集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceIdSet")]
         public ulong?[] DeviceIdSet{ get; set; }
 
         /// <summary>
-        /// 关联的应用资产ID集合
+        /// <p>关联的应用资产ID集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppAssetIdSet")]
         public ulong?[] AppAssetIdSet{ get; set; }
 
         /// <summary>
-        /// 关联的资产组ID
+        /// <p>关联的资产组ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceGroupIdSet")]
         public ulong?[] DeviceGroupIdSet{ get; set; }
 
         /// <summary>
-        /// 关联的账号
+        /// <p>关联的账号</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccountSet")]
         public string[] AccountSet{ get; set; }
 
         /// <summary>
-        /// 关联的高危命令模板ID
+        /// <p>关联的高危命令模板ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CmdTemplateIdSet")]
         public ulong?[] CmdTemplateIdSet{ get; set; }
 
         /// <summary>
-        /// 关联高危DB模板ID
+        /// <p>关联高危DB模板ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ACTemplateIdSet")]
         public string[] ACTemplateIdSet{ get; set; }
 
         /// <summary>
-        /// 是否开启rdp磁盘映射文件上传
+        /// <p>是否开启rdp磁盘映射文件上传</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowDiskFileUp")]
         public bool? AllowDiskFileUp{ get; set; }
 
         /// <summary>
-        /// 是否开启rdp磁盘映射文件下载
+        /// <p>是否开启rdp磁盘映射文件下载</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowDiskFileDown")]
         public bool? AllowDiskFileDown{ get; set; }
 
         /// <summary>
-        /// 是否开启rz sz文件上传
+        /// <p>是否开启rz sz文件上传</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowShellFileUp")]
         public bool? AllowShellFileUp{ get; set; }
 
         /// <summary>
-        /// 是否开启rz sz文件下载
+        /// <p>是否开启rz sz文件下载</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowShellFileDown")]
         public bool? AllowShellFileDown{ get; set; }
 
         /// <summary>
-        /// 是否开启 SFTP 文件删除
+        /// <p>是否开启 SFTP 文件删除</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowFileDel")]
         public bool? AllowFileDel{ get; set; }
 
         /// <summary>
-        /// 访问权限生效时间，如:"2021-09-22T00:00:00+00:00"
-        /// 生效、失效时间不填则访问权限长期有效
+        /// <p>访问权限生效时间，如:&quot;2021-09-22T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ValidateFrom")]
         public string ValidateFrom{ get; set; }
 
         /// <summary>
-        /// 访问权限失效时间，如:"2021-09-23T00:00:00+00:00"
-        /// 生效、失效时间不填则访问权限长期有效
+        /// <p>访问权限失效时间，如:&quot;2021-09-23T00:00:00+00:00&quot;<br>生效、失效时间不填则访问权限长期有效</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ValidateTo")]
         public string ValidateTo{ get; set; }
 
         /// <summary>
-        /// 访问权限所属部门的ID
+        /// <p>访问权限所属部门的ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DepartmentId")]
         public string DepartmentId{ get; set; }
 
         /// <summary>
-        /// 是否允许使用访问串，默认允许
+        /// <p>是否允许使用访问串，默认允许</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowAccessCredential")]
         public bool? AllowAccessCredential{ get; set; }
 
         /// <summary>
-        /// 是否允许键盘记录
+        /// <p>是否允许键盘记录</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowKeyboardLogger")]
         public bool? AllowKeyboardLogger{ get; set; }
 
         /// <summary>
-        /// 访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍
+        /// <p>访问串有效期最大时长，秒数，允许使用访问串时需大于0且必须为86400整数倍</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MaxAccessCredentialDuration")]
         public ulong? MaxAccessCredentialDuration{ get; set; }

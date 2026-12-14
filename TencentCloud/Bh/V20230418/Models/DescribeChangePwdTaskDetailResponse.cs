@@ -23,13 +23,13 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 总数
+        /// <p>总数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// 任务详情
+        /// <p>任务详情</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Details")]
         public ChangePwdTaskDetail[] Details{ get; set; }

@@ -25,7 +25,7 @@ namespace TencentCloud.Emr.V20190103
 
        private const string endpoint = "emr.tencentcloudapi.com";
        private const string version = "2019-01-03";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1553";
 
         /// <summary>
         /// Client constructor.
@@ -1296,7 +1296,7 @@ namespace TencentCloud.Emr.V20190103
         }
 
         /// <summary>
-        /// 查询Spark查询信息列表
+        /// 查询Spark查询信息列表。本接口仅支持查询 EMR on CVM 集群的 Spark 查询数据；查询 EMR on TKE 集群（容器集群）的 Spark 应用列表请使用 DescribeSparkApplications 接口。
         /// </summary>
         /// <param name="req"><see cref="DescribeSparkQueriesRequest"/></param>
         /// <returns><see cref="DescribeSparkQueriesResponse"/></returns>
@@ -1306,7 +1306,7 @@ namespace TencentCloud.Emr.V20190103
         }
 
         /// <summary>
-        /// 查询Spark查询信息列表
+        /// 查询Spark查询信息列表。本接口仅支持查询 EMR on CVM 集群的 Spark 查询数据；查询 EMR on TKE 集群（容器集群）的 Spark 应用列表请使用 DescribeSparkApplications 接口。
         /// </summary>
         /// <param name="req"><see cref="DescribeSparkQueriesRequest"/></param>
         /// <returns><see cref="DescribeSparkQueriesResponse"/></returns>

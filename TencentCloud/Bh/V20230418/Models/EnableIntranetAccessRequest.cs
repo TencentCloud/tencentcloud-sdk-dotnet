@@ -29,7 +29,7 @@ namespace TencentCloud.Bh.V20230418.Models
         public string ResourceId{ get; set; }
 
         /// <summary>
-        /// <p>开通内网访问的vpc id</p>
+        /// <p>开通内网访问的vpc id</p><p>vpc id 通过 vpc 接口 DescribeVpcs 查询获取</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }

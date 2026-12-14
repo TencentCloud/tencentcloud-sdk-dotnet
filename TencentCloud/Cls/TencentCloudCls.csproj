@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{C24FD66F-D1E5-392B-9497-95B74C57D999}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1553</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -73,6 +73,7 @@
     <Compile Include="V20201016\Models\AnonymousInfo.cs" />
     <Compile Include="V20201016\Models\AnonymousLoginInfo.cs" />
     <Compile Include="V20201016\Models\ApiKeyListItem.cs" />
+    <Compile Include="V20201016\Models\AppendFieldConfigInfo.cs" />
     <Compile Include="V20201016\Models\ApplyConfigToMachineGroupRequest.cs" />
     <Compile Include="V20201016\Models\ApplyConfigToMachineGroupResponse.cs" />
     <Compile Include="V20201016\Models\AppointLabel.cs" />
@@ -205,6 +206,7 @@
     <Compile Include="V20201016\Models\CreateWebCallbackRequest.cs" />
     <Compile Include="V20201016\Models\CreateWebCallbackResponse.cs" />
     <Compile Include="V20201016\Models\CsvInfo.cs" />
+    <Compile Include="V20201016\Models\CustomField.cs" />
     <Compile Include="V20201016\Models\CustomKmsInfo.cs" />
     <Compile Include="V20201016\Models\CustomLabel.cs" />
     <Compile Include="V20201016\Models\CustomMetricSpec.cs" />

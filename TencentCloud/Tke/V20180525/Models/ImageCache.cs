@@ -23,100 +23,112 @@ namespace TencentCloud.Tke.V20180525.Models
     {
         
         /// <summary>
-        /// 镜像缓存Id
+        /// <p>镜像缓存Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheId")]
         public string ImageCacheId{ get; set; }
 
         /// <summary>
-        /// 镜像缓存名称
+        /// <p>镜像缓存名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheName")]
         public string ImageCacheName{ get; set; }
 
         /// <summary>
-        /// 镜像缓存大小。单位：GiB
+        /// <p>镜像缓存大小。单位：GiB</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheSize")]
         public ulong? ImageCacheSize{ get; set; }
 
         /// <summary>
-        /// 镜像缓存包含的镜像列表
+        /// <p>镜像缓存包含的镜像列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
-        /// 创建时间
+        /// <p>创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreationTime")]
         public string CreationTime{ get; set; }
 
         /// <summary>
-        /// 到期时间
+        /// <p>到期时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExpireDateTime")]
         public string ExpireDateTime{ get; set; }
 
         /// <summary>
-        /// 镜像缓存事件信息
+        /// <p>镜像缓存事件信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Events")]
         public ImageCacheEvent[] Events{ get; set; }
 
         /// <summary>
-        /// 最新一次匹配到镜像缓存的时间
+        /// <p>最新一次匹配到镜像缓存的时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LastMatchedTime")]
         public string LastMatchedTime{ get; set; }
 
         /// <summary>
-        /// 镜像缓存对应的快照Id
+        /// <p>镜像缓存对应的快照Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SnapshotId")]
         public string SnapshotId{ get; set; }
 
         /// <summary>
-        /// 镜像缓存状态，可能取值：
-        /// Pending：创建中
-        /// Ready：创建完成
-        /// Failed：创建失败
-        /// Updating：更新中
-        /// UpdateFailed：更新失败
-        /// 只有状态为Ready时，才能正常使用镜像缓存
+        /// <p>镜像缓存状态，可能取值：<br>Pending：创建中<br>Ready：创建完成<br>Failed：创建失败<br>Updating：更新中<br>UpdateFailed：更新失败<br>只有状态为Ready时，才能正常使用镜像缓存</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+        /// <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
         /// <summary>
-        /// 镜像拉取凭证
+        /// <p>镜像拉取凭证</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageRegistryCredentials")]
         public ImageRegistryCredential[] ImageRegistryCredentials{ get; set; }
 
         /// <summary>
-        /// 腾讯云标签
+        /// <p>腾讯云标签</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
-        /// 镜像缓存类型
+        /// <p>镜像缓存类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheType")]
         public string ImageCacheType{ get; set; }
 
         /// <summary>
-        /// 镜像缓存所属snapshotter类型
+        /// <p>镜像缓存所属snapshotter类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Snapshotter")]
         public string Snapshotter{ get; set; }
+
+        /// <summary>
+        /// <p>镜像缓存盘的动态容量区间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImageCacheSizeRange")]
+        public ImageCacheSizeRange ImageCacheSizeRange{ get; set; }
+
+        /// <summary>
+        /// <p>SnapshotId 对应的源盘容量</p><p>单位：GiB</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SnapshotDiskSize")]
+        public ulong? SnapshotDiskSize{ get; set; }
+
+        /// <summary>
+        /// <p>SnapshotId 对应的快照实际占用量</p><p>单位：MiB</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SnapshotUsedSizeMiB")]
+        public ulong? SnapshotUsedSizeMiB{ get; set; }
 
 
         /// <summary>
@@ -139,6 +151,9 @@ namespace TencentCloud.Tke.V20180525.Models
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
             this.SetParamSimple(map, prefix + "ImageCacheType", this.ImageCacheType);
             this.SetParamSimple(map, prefix + "Snapshotter", this.Snapshotter);
+            this.SetParamObj(map, prefix + "ImageCacheSizeRange.", this.ImageCacheSizeRange);
+            this.SetParamSimple(map, prefix + "SnapshotDiskSize", this.SnapshotDiskSize);
+            this.SetParamSimple(map, prefix + "SnapshotUsedSizeMiB", this.SnapshotUsedSizeMiB);
         }
     }
 }

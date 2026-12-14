@@ -41,7 +41,7 @@ namespace TencentCloud.Vrs.V20200824.Models
         public long? VoiceGender{ get; set; }
 
         /// <summary>
-        /// <p>语言类型：</p><p>1-中文</p>
+        /// <p>语言类型：</p><p>1-中文<br>2-英文<br>3-粤语</p><p>说明：3-粤语仅当 EngineType 为 YTLX_V2 时支持。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VoiceLanguage")]
         public long? VoiceLanguage{ get; set; }

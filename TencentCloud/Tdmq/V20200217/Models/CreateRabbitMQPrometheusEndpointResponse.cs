@@ -23,6 +23,26 @@ namespace TencentCloud.Tdmq.V20200217.Models
     {
         
         /// <summary>
+        /// <p>接入点状态。取值：CREATING（创建中）、ON（已开启）、CREATE_FAILURE（创建失败）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public string Status{ get; set; }
+
+        /// <summary>
+        /// <p>失败原因（仅 Status 为 CREATE_FAILURE 时存在）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ErrorMessage")]
+        public string ErrorMessage{ get; set; }
+
+        /// <summary>
+        /// <p>接入点详情（仅 Status 为 ON 时存在，幂等复用场景）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PrometheusEndpointInfo")]
+        public PrometheusEndpointInfo PrometheusEndpointInfo{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -34,6 +54,9 @@ namespace TencentCloud.Tdmq.V20200217.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "Status", this.Status);
+            this.SetParamSimple(map, prefix + "ErrorMessage", this.ErrorMessage);
+            this.SetParamObj(map, prefix + "PrometheusEndpointInfo.", this.PrometheusEndpointInfo);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

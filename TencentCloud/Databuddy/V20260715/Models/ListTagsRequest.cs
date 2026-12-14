@@ -53,12 +53,6 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public long?[] Types{ get; set; }
 
         /// <summary>
-        /// <p>已废弃，请使用Keyword。关键词（可选，模糊查询标签名称，优先级高于TagNames）</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("KeyWord")]
-        public string KeyWord{ get; set; }
-
-        /// <summary>
         /// <p>排序方式列表（可选），不传默认按 ID 降序；每项格式为 "字段名 方向"</p><p>支持字段：</p><ul><li>CreateTime：创建时间</li><li>Id：标签ID</li></ul><p>支持方向：asc（升序）、desc（降序），不区分大小写</p><p>⚠️ 字段名或方向非法时返回参数错误</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OrderBy")]
@@ -117,7 +111,6 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamArraySimple(map, prefix + "TagNames.", this.TagNames);
             this.SetParamSimple(map, prefix + "Control", this.Control);
             this.SetParamArraySimple(map, prefix + "Types.", this.Types);
-            this.SetParamSimple(map, prefix + "KeyWord", this.KeyWord);
             this.SetParamArraySimple(map, prefix + "OrderBy.", this.OrderBy);
             this.SetParamArraySimple(map, prefix + "SourceTypes.", this.SourceTypes);
             this.SetParamArraySimple(map, prefix + "SecurityTypes.", this.SecurityTypes);

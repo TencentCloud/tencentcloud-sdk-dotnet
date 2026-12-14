@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1552";
+       private const string sdkVersion = "SDK_NET_3.0.1553";
 
         /// <summary>
         /// Client constructor.
@@ -3625,6 +3625,48 @@ namespace TencentCloud.Csip.V20221121
         public DescribeAIAgentCredentialLocationListResponse DescribeAIAgentCredentialLocationListSync(DescribeAIAgentCredentialLocationListRequest req)
         {
             return InternalRequestAsync<DescribeAIAgentCredentialLocationListResponse>(req, "DescribeAIAgentCredentialLocationList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取 AI Agent 主机列表，含主机标识、主机基础信息（机器类型、公网/内网 IP、标签、云主机唯一标识和地域）、主机上的 Agent 列表（名称/模型）、元数据风险、识别时间与识别方式、沙箱信息（插件状态、各模块规则生效状态/规则数/未处理告警数）、技能扫描未处理告警数与付费版本。筛选支持：InstanceID/InstanceId（精确）、InstanceName（模糊，按资产名搜索）、AgentName（精确，多值 OR）、Quuid（云主机唯一标识，多值 OR）、MachineType（机器类型，多值 OR）、Region（地域，精确）、TagList（资产标签名，多值 OR；出参为 TagItems 结构化标签列表）、PayStatus（付费版本，多值 OR，可选值与出参枚举一致：BASIC/PRO/ULTIMATE/CHEAP_PRO）；多维筛选之间为 AND
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIAgentHostListRequest"/></param>
+        /// <returns><see cref="DescribeAIAgentHostListResponse"/></returns>
+        public Task<DescribeAIAgentHostListResponse> DescribeAIAgentHostList(DescribeAIAgentHostListRequest req)
+        {
+            return InternalRequestAsync<DescribeAIAgentHostListResponse>(req, "DescribeAIAgentHostList");
+        }
+
+        /// <summary>
+        /// 获取 AI Agent 主机列表，含主机标识、主机基础信息（机器类型、公网/内网 IP、标签、云主机唯一标识和地域）、主机上的 Agent 列表（名称/模型）、元数据风险、识别时间与识别方式、沙箱信息（插件状态、各模块规则生效状态/规则数/未处理告警数）、技能扫描未处理告警数与付费版本。筛选支持：InstanceID/InstanceId（精确）、InstanceName（模糊，按资产名搜索）、AgentName（精确，多值 OR）、Quuid（云主机唯一标识，多值 OR）、MachineType（机器类型，多值 OR）、Region（地域，精确）、TagList（资产标签名，多值 OR；出参为 TagItems 结构化标签列表）、PayStatus（付费版本，多值 OR，可选值与出参枚举一致：BASIC/PRO/ULTIMATE/CHEAP_PRO）；多维筛选之间为 AND
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIAgentHostListRequest"/></param>
+        /// <returns><see cref="DescribeAIAgentHostListResponse"/></returns>
+        public DescribeAIAgentHostListResponse DescribeAIAgentHostListSync(DescribeAIAgentHostListRequest req)
+        {
+            return InternalRequestAsync<DescribeAIAgentHostListResponse>(req, "DescribeAIAgentHostList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取 AI Agent 概览统计数据，含 AI Agent 资产统计、沙箱模块规则开启/生效覆盖与告警统计、技能扫描告警统计、资产凭据统计
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIAgentOverviewRequest"/></param>
+        /// <returns><see cref="DescribeAIAgentOverviewResponse"/></returns>
+        public Task<DescribeAIAgentOverviewResponse> DescribeAIAgentOverview(DescribeAIAgentOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeAIAgentOverviewResponse>(req, "DescribeAIAgentOverview");
+        }
+
+        /// <summary>
+        /// 获取 AI Agent 概览统计数据，含 AI Agent 资产统计、沙箱模块规则开启/生效覆盖与告警统计、技能扫描告警统计、资产凭据统计
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIAgentOverviewRequest"/></param>
+        /// <returns><see cref="DescribeAIAgentOverviewResponse"/></returns>
+        public DescribeAIAgentOverviewResponse DescribeAIAgentOverviewSync(DescribeAIAgentOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeAIAgentOverviewResponse>(req, "DescribeAIAgentOverview")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -142,6 +142,18 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("MetaDBGroupInfo")]
         public CustomMetaDBInfo[] MetaDBGroupInfo{ get; set; }
 
+        /// <summary>
+        /// <p>kdc来源</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("KdcSource")]
+        public string KdcSource{ get; set; }
+
+        /// <summary>
+        /// <p>外部kdc信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExternalKdcInfo")]
+        public ExternalKdcInfo ExternalKdcInfo{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -168,6 +180,8 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "DefaultMetaVersion", this.DefaultMetaVersion);
             this.SetParamSimple(map, prefix + "NeedCdbAudit", this.NeedCdbAudit);
             this.SetParamArrayObj(map, prefix + "MetaDBGroupInfo.", this.MetaDBGroupInfo);
+            this.SetParamSimple(map, prefix + "KdcSource", this.KdcSource);
+            this.SetParamObj(map, prefix + "ExternalKdcInfo.", this.ExternalKdcInfo);
         }
     }
 }

@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{F0564498-7F3D-381A-922E-7C32C8AFCB36}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1552</VersionPrefix>
+    <VersionPrefix>3.0.1553</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -48,10 +48,15 @@
 
   <ItemGroup>
     <Compile Include="V20221121\CsipClient.cs" />
+    <Compile Include="V20221121\Models\AIAgentAgentInfo.cs" />
     <Compile Include="V20221121\Models\AIAgentAsset.cs" />
     <Compile Include="V20221121\Models\AIAgentCredential.cs" />
     <Compile Include="V20221121\Models\AIAgentCredentialLocation.cs" />
+    <Compile Include="V20221121\Models\AIAgentHost.cs" />
+    <Compile Include="V20221121\Models\AIAgentHostSandbox.cs" />
+    <Compile Include="V20221121\Models\AIAgentMachineInfo.cs" />
     <Compile Include="V20221121\Models\AIAgentSkillInfo.cs" />
+    <Compile Include="V20221121\Models\AIAgentStat.cs" />
     <Compile Include="V20221121\Models\AIAnalysisSession.cs" />
     <Compile Include="V20221121\Models\AIRecommendAction.cs" />
     <Compile Include="V20221121\Models\AIScheduleUserIdentity.cs" />
@@ -460,6 +465,7 @@
     <Compile Include="V20221121\Models\CreateVulScanManualRequest.cs" />
     <Compile Include="V20221121\Models\CreateVulScanManualResponse.cs" />
     <Compile Include="V20221121\Models\CreatedTaskItem.cs" />
+    <Compile Include="V20221121\Models\CredStat.cs" />
     <Compile Include="V20221121\Models\CredentialEffectScope.cs" />
     <Compile Include="V20221121\Models\CsipRiskCenterStatistics.cs" />
     <Compile Include="V20221121\Models\CustomAgentRunModePolicy.cs" />
@@ -580,6 +586,10 @@
     <Compile Include="V20221121\Models\DescribeAIAgentCredentialListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeAIAgentCredentialLocationListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeAIAgentCredentialLocationListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeAIAgentHostListRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeAIAgentHostListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeAIAgentOverviewRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeAIAgentOverviewResponse.cs" />
     <Compile Include="V20221121\Models\DescribeAIAgentSkillListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeAIAgentSkillListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeAIAnalysisFileDownloadURLRequest.cs" />
@@ -2051,6 +2061,8 @@
     <Compile Include="V20221121\Models\SCFFunctionVersionInfo.cs" />
     <Compile Include="V20221121\Models\SCFNamespaceInfo.cs" />
     <Compile Include="V20221121\Models\STSCredentialOutput.cs" />
+    <Compile Include="V20221121\Models\SandboxHostStat.cs" />
+    <Compile Include="V20221121\Models\SandboxStat.cs" />
     <Compile Include="V20221121\Models\ScanBaselineAssetItemListRequest.cs" />
     <Compile Include="V20221121\Models\ScanBaselineAssetItemListResponse.cs" />
     <Compile Include="V20221121\Models\ScanBaselineItemListRequest.cs" />
@@ -2079,11 +2091,13 @@
     <Compile Include="V20221121\Models\ServiceSupport.cs" />
     <Compile Include="V20221121\Models\SeverityItem.cs" />
     <Compile Include="V20221121\Models\SkillCapabilityTag.cs" />
+    <Compile Include="V20221121\Models\SkillHostStat.cs" />
     <Compile Include="V20221121\Models\SkillRuleCatalogItem.cs" />
     <Compile Include="V20221121\Models\SkillScanAlertItem.cs" />
     <Compile Include="V20221121\Models\SkillScanEngineResult.cs" />
     <Compile Include="V20221121\Models\SkillScanItem.cs" />
     <Compile Include="V20221121\Models\SkillScanRuleHit.cs" />
+    <Compile Include="V20221121\Models\SkillScanStat.cs" />
     <Compile Include="V20221121\Models\SkillScanTaskItem.cs" />
     <Compile Include="V20221121\Models\SkillState.cs" />
     <Compile Include="V20221121\Models\SourceIPAsset.cs" />

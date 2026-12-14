@@ -23,82 +23,94 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// 脚本在COS上路径
+        /// <p>脚本在COS上路径</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
-        /// 执行脚本参数
+        /// <p>执行脚本参数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Args")]
         public string Args{ get; set; }
 
         /// <summary>
-        /// COS的Bucket名称
+        /// <p>COS的Bucket名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Bucket")]
         public string Bucket{ get; set; }
 
         /// <summary>
-        /// COS的Region名称
+        /// <p>COS的Region名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// COS的Domain数据
+        /// <p>COS的Domain数据</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Domain")]
         public string Domain{ get; set; }
 
         /// <summary>
-        /// 执行顺序
+        /// <p>执行顺序</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RunOrder")]
         public long? RunOrder{ get; set; }
 
         /// <summary>
-        /// resourceAfter 或 clusterAfter
+        /// <p>resourceAfter（资源申请完成、主机初始化完成后）、clusterBefore（软件安装完成后、集群启动前）、clusterAfter（集群启动完成后）、serviceBefore（节点销毁（缩容）流程中）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WhenRun")]
         public string WhenRun{ get; set; }
 
         /// <summary>
-        /// 脚本文件名
+        /// <p>脚本文件名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CosFileName")]
         public string CosFileName{ get; set; }
 
         /// <summary>
-        /// 脚本的cos地址
+        /// <p>脚本的cos地址</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CosFileURI")]
         public string CosFileURI{ get; set; }
 
         /// <summary>
-        /// cos的SecretId
+        /// <p>cos的SecretId</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CosSecretId")]
         public string CosSecretId{ get; set; }
 
         /// <summary>
-        /// Cos的SecretKey
+        /// <p>Cos的SecretKey</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CosSecretKey")]
         public string CosSecretKey{ get; set; }
 
         /// <summary>
-        /// cos的appid
+        /// <p>cos的appid</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
-        /// 备注
+        /// <p>备注</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
+
+        /// <summary>
+        /// <p>节点类型</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("NodeTypes")]
+        public string[] NodeTypes{ get; set; }
+
+        /// <summary>
+        /// <p>脚本执行规则</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FailurePolicy")]
+        public string FailurePolicy{ get; set; }
 
 
         /// <summary>
@@ -119,6 +131,8 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "CosSecretKey", this.CosSecretKey);
             this.SetParamSimple(map, prefix + "AppId", this.AppId);
             this.SetParamSimple(map, prefix + "Remark", this.Remark);
+            this.SetParamArraySimple(map, prefix + "NodeTypes.", this.NodeTypes);
+            this.SetParamSimple(map, prefix + "FailurePolicy", this.FailurePolicy);
         }
     }
 }

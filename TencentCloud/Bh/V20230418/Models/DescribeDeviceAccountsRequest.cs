@@ -23,31 +23,31 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// 主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数
+        /// <p>主机账号ID集合，非必需，如果使用IdSet则忽略其他过滤参数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IdSet")]
         public ulong?[] IdSet{ get; set; }
 
         /// <summary>
-        /// 主机账号名，模糊查询，不能单独出现，必须于DeviceId一起提交
+        /// <p>主机账号名</p><p>模糊查询，不能单独出现，必须与入参 DeviceId 一起提交</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Account")]
         public string Account{ get; set; }
 
         /// <summary>
-        /// 主机ID，未使用IdSet时必须携带
+        /// <p>主机ID，未使用IdSet时必须携带</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceId")]
         public ulong? DeviceId{ get; set; }
 
         /// <summary>
-        /// 分页偏移位置，默认值为0
+        /// <p>分页偏移位置，默认值为0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 每页条目数量，默认20
+        /// <p>每页条目数量，默认20</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }

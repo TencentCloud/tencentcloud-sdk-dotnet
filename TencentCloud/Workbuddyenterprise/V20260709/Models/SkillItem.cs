@@ -23,7 +23,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
     {
         
         /// <summary>
-        /// 技能来源：BUILTIN（内置）/ CUSTOM（自建）/ AUTHORIZED（企业授权）
+        /// <p>技能来源：builtin、custom</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
@@ -78,16 +78,28 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         public string SkillVersion{ get; set; }
 
         /// <summary>
-        /// 创建时间，RFC3339 UTC 格式（如 2026-08-11T09:23:10Z）
+        /// <p>创建时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 更新时间，RFC3339 UTC 格式（如 2026-09-15T06:51:26Z）
+        /// <p>更新时间</p><p>参数格式：YYYY-mm-dd HH:mm:ss</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
+
+        /// <summary>
+        /// <p>启停状态：enabled、disabled</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public string Status{ get; set; }
+
+        /// <summary>
+        /// <p>扫描状态</p><p>枚举值：</p><ul><li>CHECKING： 检查中</li><li>INVALID： 失效</li><li>READY： 已准备</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScanStatus")]
+        public string ScanStatus{ get; set; }
 
 
         /// <summary>
@@ -106,6 +118,8 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamSimple(map, prefix + "SkillVersion", this.SkillVersion);
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
+            this.SetParamSimple(map, prefix + "Status", this.Status);
+            this.SetParamSimple(map, prefix + "ScanStatus", this.ScanStatus);
         }
     }
 }

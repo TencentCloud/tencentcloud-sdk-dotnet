@@ -23,16 +23,22 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// 参数key
+        /// <p>参数key</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PKey")]
         public string PKey{ get; set; }
 
         /// <summary>
-        /// 参数value
+        /// <p>参数value</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PValue")]
         public string PValue{ get; set; }
+
+        /// <summary>
+        /// <p>提示信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tips")]
+        public string Tips{ get; set; }
 
 
         /// <summary>
@@ -42,6 +48,7 @@ namespace TencentCloud.Emr.V20190103.Models
         {
             this.SetParamSimple(map, prefix + "PKey", this.PKey);
             this.SetParamSimple(map, prefix + "PValue", this.PValue);
+            this.SetParamSimple(map, prefix + "Tips", this.Tips);
         }
     }
 }

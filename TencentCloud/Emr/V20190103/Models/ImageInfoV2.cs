@@ -100,6 +100,12 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("ImagePullPolicy")]
         public string ImagePullPolicy{ get; set; }
 
+        /// <summary>
+        /// <p>用户名</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserName")]
+        public string UserName{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -119,6 +125,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "Password", this.Password);
             this.SetParamObj(map, prefix + "ImagePullSecret.", this.ImagePullSecret);
             this.SetParamSimple(map, prefix + "ImagePullPolicy", this.ImagePullPolicy);
+            this.SetParamSimple(map, prefix + "UserName", this.UserName);
         }
     }
 }

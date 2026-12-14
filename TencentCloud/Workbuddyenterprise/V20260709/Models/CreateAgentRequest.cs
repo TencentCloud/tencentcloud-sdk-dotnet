@@ -70,6 +70,12 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         [Newtonsoft.Json.JsonProperty("MemoryEnabled")]
         public bool? MemoryEnabled{ get; set; }
 
+        /// <summary>
+        /// <p>能力介绍（Agent 级属性，不跟版本）。结构为有序块数组 {Blocks:[...]}；缺省 / null / Blocks 为空数组 = 未配置，读侧回退 Description。最多 8 块、图片块 ≤6、视频块 ≤1、序列化后 ≤32 KB；图片/视频地址必须是 DescribeUploadCredential（Kind=PUBLIC）返回的 PublicUrl 前缀下的 http(s) 地址，否则返回 InvalidParameter.CapabilityIntro</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CapabilityIntro")]
+        public CapabilityIntro CapabilityIntro{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +90,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamArrayObj(map, prefix + "ConnectorSet.", this.ConnectorSet);
             this.SetParamSimple(map, prefix + "AccountId", this.AccountId);
             this.SetParamSimple(map, prefix + "MemoryEnabled", this.MemoryEnabled);
+            this.SetParamObj(map, prefix + "CapabilityIntro.", this.CapabilityIntro);
         }
     }
 }

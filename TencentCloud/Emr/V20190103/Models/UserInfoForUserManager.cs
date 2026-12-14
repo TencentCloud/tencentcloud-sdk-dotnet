@@ -23,34 +23,46 @@ namespace TencentCloud.Emr.V20190103.Models
     {
         
         /// <summary>
-        /// 用户名
+        /// <p>用户名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
-        /// 用户所属的组
+        /// <p>用户所属的组</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserGroup")]
         public string UserGroup{ get; set; }
 
         /// <summary>
-        /// 密码
+        /// <p>密码</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PassWord")]
         public string PassWord{ get; set; }
 
         /// <summary>
-        /// 备注
+        /// <p>备注</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReMark")]
         public string ReMark{ get; set; }
 
         /// <summary>
-        /// 用户副组
+        /// <p>用户副组</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Groups")]
         public string[] Groups{ get; set; }
+
+        /// <summary>
+        /// <p>密码</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Password")]
+        public string Password{ get; set; }
+
+        /// <summary>
+        /// <p>备注</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Remark")]
+        public string Remark{ get; set; }
 
 
         /// <summary>
@@ -63,6 +75,8 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "PassWord", this.PassWord);
             this.SetParamSimple(map, prefix + "ReMark", this.ReMark);
             this.SetParamArraySimple(map, prefix + "Groups.", this.Groups);
+            this.SetParamSimple(map, prefix + "Password", this.Password);
+            this.SetParamSimple(map, prefix + "Remark", this.Remark);
         }
     }
 }

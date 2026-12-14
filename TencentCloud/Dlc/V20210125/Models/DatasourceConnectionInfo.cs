@@ -23,121 +23,133 @@ namespace TencentCloud.Dlc.V20210125.Models
     {
         
         /// <summary>
-        /// 数据源数字Id
+        /// <p>数据源数字Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
-        /// 数据源字符串Id
+        /// <p>数据源字符串Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatasourceConnectionId")]
         public string DatasourceConnectionId{ get; set; }
 
         /// <summary>
-        /// 数据源名称
+        /// <p>数据源名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatasourceConnectionName")]
         public string DatasourceConnectionName{ get; set; }
 
         /// <summary>
-        /// 数据源描述
+        /// <p>数据源描述</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatasourceConnectionDesc")]
         public string DatasourceConnectionDesc{ get; set; }
 
         /// <summary>
-        /// 数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs
+        /// <p>数据源类型，支持DataLakeCatalog、IcebergCatalog、Result、Mysql、HiveCos、HiveHdfs</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatasourceConnectionType")]
         public string DatasourceConnectionType{ get; set; }
 
         /// <summary>
-        /// 数据源属性
+        /// <p>数据源属性</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DatasourceConnectionConfig")]
         public DatasourceConnectionConfig DatasourceConnectionConfig{ get; set; }
 
         /// <summary>
-        /// 数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）
+        /// <p>数据源状态：0（初始化）、1（成功）、-1（已删除）、-2（失败）、-3（删除中）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("State")]
         public long? State{ get; set; }
 
         /// <summary>
-        /// 地域
+        /// <p>地域</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// 用户AppId
+        /// <p>用户AppId</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
-        /// 数据源创建时间
+        /// <p>数据源创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 数据源最近一次更新时间
+        /// <p>数据源最近一次更新时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// 数据源同步失败原因
+        /// <p>数据源同步失败原因</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
         /// <summary>
-        /// 数据源绑定的计算引擎信息
+        /// <p>数据源绑定的计算引擎信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataEngines")]
         public DataEngineInfo[] DataEngines{ get; set; }
 
         /// <summary>
-        /// 创建人
+        /// <p>创建人</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserAlias")]
         public string UserAlias{ get; set; }
 
         /// <summary>
-        /// 网络配置列表
+        /// <p>网络配置列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NetworkConnectionSet")]
         public NetworkConnection[] NetworkConnectionSet{ get; set; }
 
         /// <summary>
-        /// 连通性状态：0（未测试，默认）、1（正常）、2（失败）
+        /// <p>连通性状态：0（未测试，默认）、1（正常）、2（失败）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConnectivityState")]
         public ulong? ConnectivityState{ get; set; }
 
         /// <summary>
-        /// 连通性测试提示信息
+        /// <p>连通性测试提示信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConnectivityTips")]
         public string ConnectivityTips{ get; set; }
 
         /// <summary>
-        /// 自定义参数
+        /// <p>自定义参数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CustomConfig")]
         public CustomConfig[] CustomConfig{ get; set; }
 
         /// <summary>
-        /// 是否允许回退
+        /// <p>是否允许回退</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowRollback")]
         public bool? AllowRollback{ get; set; }
+
+        /// <summary>
+        /// <p>当前 Catalog 场景的租户类型</p><p>枚举值：</p><ul><li>0： Hybris</li><li>1： TCC单租</li><li>2： TCC多租</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CatalogTenantType")]
+        public long? CatalogTenantType{ get; set; }
+
+        /// <summary>
+        /// <p>是否支持多租</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SupportTccMultiTenant")]
+        public bool? SupportTccMultiTenant{ get; set; }
 
 
         /// <summary>
@@ -164,6 +176,8 @@ namespace TencentCloud.Dlc.V20210125.Models
             this.SetParamSimple(map, prefix + "ConnectivityTips", this.ConnectivityTips);
             this.SetParamArrayObj(map, prefix + "CustomConfig.", this.CustomConfig);
             this.SetParamSimple(map, prefix + "AllowRollback", this.AllowRollback);
+            this.SetParamSimple(map, prefix + "CatalogTenantType", this.CatalogTenantType);
+            this.SetParamSimple(map, prefix + "SupportTccMultiTenant", this.SupportTccMultiTenant);
         }
     }
 }

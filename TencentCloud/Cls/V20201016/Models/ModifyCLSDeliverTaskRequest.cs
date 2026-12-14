@@ -64,6 +64,12 @@ namespace TencentCloud.Cls.V20201016.Models
         [Newtonsoft.Json.JsonProperty("HasServicesLog")]
         public ulong? HasServicesLog{ get; set; }
 
+        /// <summary>
+        /// <p>日志附加信息配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AppendFieldConfig")]
+        public AppendFieldConfigInfo AppendFieldConfig{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -77,6 +83,7 @@ namespace TencentCloud.Cls.V20201016.Models
             this.SetParamObj(map, prefix + "DeliverRule.", this.DeliverRule);
             this.SetParamSimple(map, prefix + "Enable", this.Enable);
             this.SetParamSimple(map, prefix + "HasServicesLog", this.HasServicesLog);
+            this.SetParamObj(map, prefix + "AppendFieldConfig.", this.AppendFieldConfig);
         }
     }
 }

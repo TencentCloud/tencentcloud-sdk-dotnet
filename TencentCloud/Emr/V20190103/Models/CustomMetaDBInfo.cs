@@ -70,6 +70,13 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("LinkInstanceId")]
         public string LinkInstanceId{ get; set; }
 
+        /// <summary>
+        /// 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Clustertype")]
+        [System.Obsolete]
+        public string Clustertype{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +91,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamArraySimple(map, prefix + "Components.", this.Components);
             this.SetParamSimple(map, prefix + "DefaultMetaVersion", this.DefaultMetaVersion);
             this.SetParamSimple(map, prefix + "LinkInstanceId", this.LinkInstanceId);
+            this.SetParamSimple(map, prefix + "Clustertype", this.Clustertype);
         }
     }
 }

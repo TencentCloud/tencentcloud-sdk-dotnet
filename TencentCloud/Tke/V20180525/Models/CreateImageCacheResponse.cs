@@ -23,7 +23,7 @@ namespace TencentCloud.Tke.V20180525.Models
     {
         
         /// <summary>
-        /// 镜像缓存Id
+        /// <p>镜像缓存Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheId")]
         public string ImageCacheId{ get; set; }

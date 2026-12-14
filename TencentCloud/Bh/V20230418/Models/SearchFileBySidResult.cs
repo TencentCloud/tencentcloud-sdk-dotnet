@@ -83,7 +83,7 @@ namespace TencentCloud.Bh.V20230418.Models
         public string FileNew{ get; set; }
 
         /// <summary>
-        /// <p>method为上传文件、下载文件、删除文件时显示文件大小。其他情况为null</p>
+        /// <p>文件大小</p><p>单位：Byte</p><p>仅method为上传文件、下载文件、删除文件时显示文件大小。其他情况为0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Size")]
         public long? Size{ get; set; }

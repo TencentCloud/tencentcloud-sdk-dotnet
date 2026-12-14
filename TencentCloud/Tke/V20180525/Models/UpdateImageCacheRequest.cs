@@ -23,52 +23,58 @@ namespace TencentCloud.Tke.V20180525.Models
     {
         
         /// <summary>
-        /// 镜像缓存ID
+        /// <p>镜像缓存ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheId")]
         public string ImageCacheId{ get; set; }
 
         /// <summary>
-        /// 镜像缓存名称
+        /// <p>镜像缓存名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheName")]
         public string ImageCacheName{ get; set; }
 
         /// <summary>
-        /// 镜像仓库凭证数组
+        /// <p>镜像仓库凭证数组</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageRegistryCredentials")]
         public ImageRegistryCredential[] ImageRegistryCredentials{ get; set; }
 
         /// <summary>
-        /// 用于制作镜像缓存的容器镜像列表
+        /// <p>用于制作镜像缓存的容器镜像列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Images")]
         public string[] Images{ get; set; }
 
         /// <summary>
-        /// 镜像缓存的大小。默认为20 GiB。取值范围参考[云硬盘类型](https://cloud.tencent.com/document/product/362/2353)中的高性能云盘类型的大小限制。
+        /// <p>镜像缓存的大小。默认为20 GiB。取值范围参考<a href="https://cloud.tencent.com/document/product/362/2353">云硬盘类型</a>中的高性能云盘类型的大小限制。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageCacheSize")]
         public ulong? ImageCacheSize{ get; set; }
 
         /// <summary>
-        /// 镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。
+        /// <p>镜像缓存保留时间天数，过期将会自动清理，默认为0，永不过期。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RetentionDays")]
         public ulong? RetentionDays{ get; set; }
 
         /// <summary>
-        /// 安全组Id
+        /// <p>安全组Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
-        /// 腾讯云标签
+        /// <p>腾讯云标签</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
+
+        /// <summary>
+        /// <p>镜像缓存盘的动态容量区间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImageCacheSizeRange")]
+        public ImageCacheSizeRange ImageCacheSizeRange{ get; set; }
 
 
         /// <summary>
@@ -84,6 +90,7 @@ namespace TencentCloud.Tke.V20180525.Models
             this.SetParamSimple(map, prefix + "RetentionDays", this.RetentionDays);
             this.SetParamArraySimple(map, prefix + "SecurityGroupIds.", this.SecurityGroupIds);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
+            this.SetParamObj(map, prefix + "ImageCacheSizeRange.", this.ImageCacheSizeRange);
         }
     }
 }
