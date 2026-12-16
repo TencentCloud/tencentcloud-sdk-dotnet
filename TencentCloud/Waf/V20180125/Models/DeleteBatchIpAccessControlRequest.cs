@@ -23,7 +23,7 @@ namespace TencentCloud.Waf.V20180125.Models
     {
         
         /// <summary>
-        /// 规则ID列表，支持批量删除
+        /// 规则ID列表，支持批量删除，可通过查询批量IP黑白名单接口（DescribeBatchIpAccessControl）获取或在控制台查看
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Ids")]
         public ulong?[] Ids{ get; set; }

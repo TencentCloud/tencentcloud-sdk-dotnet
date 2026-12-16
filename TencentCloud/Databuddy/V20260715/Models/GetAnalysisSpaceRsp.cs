@@ -135,6 +135,30 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("Avatar")]
         public string Avatar{ get; set; }
 
+        /// <summary>
+        /// 健康度汇总（2026-11）；HealthStatus=UNCHECKED 表示从未成功检查过或结果已过期。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Health")]
+        public AnalysisAgentHealth Health{ get; set; }
+
+        /// <summary>
+        /// <p>数据资产准备状态：READY（就绪）/ PREPARING（准备中，不能对话、不能再次编辑资源）/ FAILED（准备失败，资源已回滚到提交前）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PrepareStatus")]
+        public string PrepareStatus{ get; set; }
+
+        /// <summary>
+        /// <p>最近一次准备失败的原因，仅 FAILED 时有值</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PrepareError")]
+        public string PrepareError{ get; set; }
+
+        /// <summary>
+        /// <p>分析报告偏好：TRACEABLE=分析溯源，PRESENTATION=汇报与分享。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ReportStyle")]
+        public string ReportStyle{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -159,6 +183,10 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "ShowSql", this.ShowSql);
             this.SetParamSimple(map, prefix + "OwnerName", this.OwnerName);
             this.SetParamSimple(map, prefix + "Avatar", this.Avatar);
+            this.SetParamObj(map, prefix + "Health.", this.Health);
+            this.SetParamSimple(map, prefix + "PrepareStatus", this.PrepareStatus);
+            this.SetParamSimple(map, prefix + "PrepareError", this.PrepareError);
+            this.SetParamSimple(map, prefix + "ReportStyle", this.ReportStyle);
         }
     }
 }

@@ -29,7 +29,7 @@ namespace TencentCloud.Waf.V20180125.Models
         public string Domain{ get; set; }
 
         /// <summary>
-        /// 删除的规则ID
+        /// 删除的规则ID，可通过查询自定义规则列表接口（DescribeCustomRuleList）获取或在控制台查看
         /// 说明：支持批量删除，多个规则ID用英文逗号分隔
         /// 与DomainRuleIdList二选一，优先使用DomainRuleIdList
         /// </summary>

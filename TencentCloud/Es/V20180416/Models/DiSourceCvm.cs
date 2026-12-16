@@ -23,19 +23,19 @@ namespace TencentCloud.Es.V20180416.Models
     {
         
         /// <summary>
-        /// 数据源所属vpc id，创建后不允许修改
+        /// <p>数据源所属vpc id，创建后不允许修改</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// cvm列表
+        /// <p>cvm列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CvmIds")]
         public string[] CvmIds{ get; set; }
 
         /// <summary>
-        /// 采集路径列表，支持通配符
+        /// <p>采集路径列表，支持通配符</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogPaths")]
         public string[] LogPaths{ get; set; }

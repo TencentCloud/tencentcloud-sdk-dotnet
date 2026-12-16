@@ -29,6 +29,12 @@ namespace TencentCloud.Emr.V20190103.Models
         public long? FlowId{ get; set; }
 
         /// <summary>
+        /// <p>周期任务id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleId")]
+        public string ScheduleId{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -41,6 +47,7 @@ namespace TencentCloud.Emr.V20190103.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "FlowId", this.FlowId);
+            this.SetParamSimple(map, prefix + "ScheduleId", this.ScheduleId);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

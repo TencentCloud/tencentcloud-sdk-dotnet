@@ -23,7 +23,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// <p>工作空间ID（必填），可通过 ListWorkspaces 接口获取</p>
+        /// <p>工作空间ID（必填），可通过 ListWorkspaces 接口获取（返回 Items[].WorkspaceId）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
@@ -47,31 +47,31 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string Description{ get; set; }
 
         /// <summary>
-        /// <p>Studio目录树文件夹节点ID，即实验所在的目录节点，可通过 ListFiles 接口获取</p>
+        /// <p>Studio目录树文件夹节点ID（可选），即实验所在的目录节点，可通过 ListFiles 接口获取（返回 Items[].Node.FileId）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StudioId")]
         public string StudioId{ get; set; }
 
         /// <summary>
-        /// <p>实验标签列表（可选），key/value 均为字符串</p>
+        /// <p>实验标签列表（可选），由调用方自定义的 key/value 键值对（key、value 均为字符串），无需从其他接口获取；系统保留标签 key 会被忽略</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public ExperimentTag[] Tags{ get; set; }
 
         /// <summary>
-        /// <p>AutoML配置（可选，仅 Type 为 CLASSIFICATION/REGRESSION/FORECASTING 时需要），包含评估指标、搜索空间、最大运行时间/次数/并发等</p>
+        /// <p>AutoML配置（可选，仅 Type 为 CLASSIFICATION/REGRESSION/FORECASTING 时需要），包含评估指标、搜索空间、最大运行时间/次数/并发等。未传时默认值：MaxRuntimeMinutes=60、MaxRunCount=100、MaxConcurrency=1；EvaluationMetric 与 SearchSpace 默认值见字段说明</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AutoMlConf")]
         public AutoMlConf AutoMlConf{ get; set; }
 
         /// <summary>
-        /// <p>训练数据配置（可选，仅 AutoML 类型实验需要），指定训练数据表（Catalog.Schema.Table 三段式）与目标标签列</p>
+        /// <p>训练数据配置（可选，仅 AutoML 类型实验需要），指定训练数据表（Catalog.Schema.Table 三段式，可通过 ListCatalogs/ListSchemas/ListTables 接口获取）与目标标签列</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrainingData")]
         public TrainingData TrainingData{ get; set; }
 
         /// <summary>
-        /// <p>计算资源组ID（可选），指定实验运行所使用的计算资源，可通过 ListComputeResourceOptions 接口获取</p>
+        /// <p>计算资源组ID（Type 为 CLASSIFICATION/REGRESSION/FORECASTING 时必填，其他类型可选），指定实验运行所使用的计算资源，可通过 ListComputeResourceOptions 接口获取（返回 Resources[].BasicInfo.ResourceId）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
         public string ResourceGroupId{ get; set; }

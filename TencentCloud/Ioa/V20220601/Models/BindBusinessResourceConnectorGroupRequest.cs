@@ -23,13 +23,13 @@ namespace TencentCloud.Ioa.V20220601.Models
     {
         
         /// <summary>
-        /// 要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递
+        /// <p>要绑定连接器的业务资源id，创建时候响应会返回，修改调用端自己获取传递</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ServiceId")]
         public long? ServiceId{ get; set; }
 
         /// <summary>
-        /// 业务资源要绑定的连接器id
+        /// <p>业务资源要绑定的连接器 ID，可通过查询连接器分组列表接口获取，或在控制台查看</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConnectorGroupId")]
         public string ConnectorGroupId{ get; set; }

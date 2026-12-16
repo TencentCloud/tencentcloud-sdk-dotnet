@@ -173,19 +173,19 @@ namespace TencentCloud.Waf.V20180125.Models
         public string Source{ get; set; }
 
         /// <summary>
-        /// forever
+        /// 定时任务类型：forever（永久生效）、TimedJob（定时执行）、CronJob（周期执行）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("JobType")]
         public string JobType{ get; set; }
 
         /// <summary>
-        /// 无
+        /// 定时或周期任务时间配置
         /// </summary>
         [Newtonsoft.Json.JsonProperty("JobDateTime")]
         public JobDateTime JobDateTime{ get; set; }
 
         /// <summary>
-        /// 0
+        /// 规则过期时间（秒级Unix时间戳），0表示永不过期
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public ulong? ExpireTime{ get; set; }

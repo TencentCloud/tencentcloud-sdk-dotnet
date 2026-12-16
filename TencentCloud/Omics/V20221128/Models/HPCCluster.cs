@@ -124,6 +124,12 @@ namespace TencentCloud.Omics.V20221128.Models
         [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
 
+        /// <summary>
+        /// <p>是否开启删除保护</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeleteProtected")]
+        public bool? DeleteProtected{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -147,6 +153,7 @@ namespace TencentCloud.Omics.V20221128.Models
             this.SetParamSimple(map, prefix + "StatusReason", this.StatusReason);
             this.SetParamSimple(map, prefix + "IsolateTime", this.IsolateTime);
             this.SetParamSimple(map, prefix + "Message", this.Message);
+            this.SetParamSimple(map, prefix + "DeleteProtected", this.DeleteProtected);
         }
     }
 }

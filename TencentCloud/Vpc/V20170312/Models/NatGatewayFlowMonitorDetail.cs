@@ -23,46 +23,58 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// 来源`IP`。
+        /// <p>来源<code>IP</code>。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PrivateIpAddress")]
         public string PrivateIpAddress{ get; set; }
 
         /// <summary>
-        /// 入包量。
+        /// <p>入包量。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InPkg")]
         public ulong? InPkg{ get; set; }
 
         /// <summary>
-        /// 出包量。
+        /// <p>出包量。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutPkg")]
         public ulong? OutPkg{ get; set; }
 
         /// <summary>
-        /// 入流量，单位：`Byte`。
+        /// <p>入流量，单位：<code>Byte</code>。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InTraffic")]
         public ulong? InTraffic{ get; set; }
 
         /// <summary>
-        /// 出流量，单位：`Byte`。
+        /// <p>出流量，单位：<code>Byte</code>。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutTraffic")]
         public ulong? OutTraffic{ get; set; }
 
         /// <summary>
-        /// 并发连接数。仅标准型nat支持此参数。
+        /// <p>并发连接数。仅标准型nat支持此参数。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConcurrentConnectionCount")]
         public ulong? ConcurrentConnectionCount{ get; set; }
 
         /// <summary>
-        /// 新建连接速率。仅标准型nat支持此参数。
+        /// <p>新建连接速率。仅标准型nat支持此参数。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NewConnectionRate")]
         public ulong? NewConnectionRate{ get; set; }
+
+        /// <summary>
+        /// <p>入方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示入方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InBandwidthLimit")]
+        public float? InBandwidthLimit{ get; set; }
+
+        /// <summary>
+        /// <p>出方向带宽限速值。当值为 -1 时，表示未限速；当值大于等于 0 时，表示出方向带宽限速上限。</p><p>单位：Mbps</p><p>默认值：-1</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OutBandwidthLimit")]
+        public float? OutBandwidthLimit{ get; set; }
 
 
         /// <summary>
@@ -77,6 +89,8 @@ namespace TencentCloud.Vpc.V20170312.Models
             this.SetParamSimple(map, prefix + "OutTraffic", this.OutTraffic);
             this.SetParamSimple(map, prefix + "ConcurrentConnectionCount", this.ConcurrentConnectionCount);
             this.SetParamSimple(map, prefix + "NewConnectionRate", this.NewConnectionRate);
+            this.SetParamSimple(map, prefix + "InBandwidthLimit", this.InBandwidthLimit);
+            this.SetParamSimple(map, prefix + "OutBandwidthLimit", this.OutBandwidthLimit);
         }
     }
 }

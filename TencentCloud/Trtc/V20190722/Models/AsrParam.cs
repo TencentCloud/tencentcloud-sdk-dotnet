@@ -29,6 +29,12 @@ namespace TencentCloud.Trtc.V20190722.Models
         public string Lang{ get; set; }
 
         /// <summary>
+        /// <p>ASR模型类型。ASR模型高级参数，使用请联系我们技术人员。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelType")]
+        public string ModelType{ get; set; }
+
+        /// <summary>
         /// <p>语音识别vad的时间，范围为240-2000，默认为1000，单位为ms。更小的值会让语音识别分句更快。<br>示例值：1000</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VadSilenceTime")]
@@ -70,6 +76,12 @@ namespace TencentCloud.Trtc.V20190722.Models
         [Newtonsoft.Json.JsonProperty("FilterPunc")]
         public ulong? FilterPunc{ get; set; }
 
+        /// <summary>
+        /// <p>ASR模型扩展参数。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AsrExtendParams")]
+        public string AsrExtendParams{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -77,6 +89,7 @@ namespace TencentCloud.Trtc.V20190722.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "Lang", this.Lang);
+            this.SetParamSimple(map, prefix + "ModelType", this.ModelType);
             this.SetParamSimple(map, prefix + "VadSilenceTime", this.VadSilenceTime);
             this.SetParamSimple(map, prefix + "HotWordList", this.HotWordList);
             this.SetParamArraySimple(map, prefix + "AlternativeLanguage.", this.AlternativeLanguage);
@@ -84,6 +97,7 @@ namespace TencentCloud.Trtc.V20190722.Models
             this.SetParamSimple(map, prefix + "FilterDirty", this.FilterDirty);
             this.SetParamSimple(map, prefix + "FilterModal", this.FilterModal);
             this.SetParamSimple(map, prefix + "FilterPunc", this.FilterPunc);
+            this.SetParamSimple(map, prefix + "AsrExtendParams", this.AsrExtendParams);
         }
     }
 }

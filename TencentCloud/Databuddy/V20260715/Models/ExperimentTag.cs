@@ -23,13 +23,13 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// 标签键
+        /// 标签键（调用方自定义，系统保留 key 会被忽略）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// 标签值
+        /// 标签值（调用方自定义）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }

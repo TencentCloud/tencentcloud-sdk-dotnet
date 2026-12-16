@@ -106,6 +106,24 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("MaskPolicy")]
         public TagMaskPolicyBrief MaskPolicy{ get; set; }
 
+        /// <summary>
+        /// 是否已软删进回收站（v3.5 新增）；ListTags 恒返回 false（回收站不通过 OpenAPI 暴露）
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsDeleted")]
+        public bool? IsDeleted{ get; set; }
+
+        /// <summary>
+        /// 删除人 UIN（仅 IsDeleted=true 时有值）
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeletedBy")]
+        public string DeletedBy{ get; set; }
+
+        /// <summary>
+        /// 删除时间（13 位毫秒时间戳，仅 IsDeleted=true 时有值；0 表示未知）
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeletedTime")]
+        public string DeletedTime{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -126,6 +144,9 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "SourceType", this.SourceType);
             this.SetParamArraySimple(map, prefix + "SecurityTypes.", this.SecurityTypes);
             this.SetParamObj(map, prefix + "MaskPolicy.", this.MaskPolicy);
+            this.SetParamSimple(map, prefix + "IsDeleted", this.IsDeleted);
+            this.SetParamSimple(map, prefix + "DeletedBy", this.DeletedBy);
+            this.SetParamSimple(map, prefix + "DeletedTime", this.DeletedTime);
         }
     }
 }

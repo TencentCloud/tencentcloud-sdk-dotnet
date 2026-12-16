@@ -88,6 +88,24 @@ namespace TencentCloud.Ags.V20250920.Models
         [Newtonsoft.Json.JsonProperty("SecurityContext")]
         public SecurityContext SecurityContext{ get; set; }
 
+        /// <summary>
+        /// <p>已保存的业务容器 HTTP 存活探针配置</p><p>未声明时省略此字段。重启策略为 Never 时，返回配置不代表正在执行存活探测。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LivenessProbe")]
+        public LivenessProbeConfiguration LivenessProbe{ get; set; }
+
+        /// <summary>
+        /// <p>已保存的业务容器重启策略</p><p>枚举值：</p><ul><li>Always： 存活探测连续失败达到阈值时，按重启配置自动重启业务容器。</li><li>Never： 不自动重启业务容器。当前仅保存存活探针配置，不执行业务存活探测。</li></ul><p>未声明策略时可省略此字段。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RestartPolicy")]
+        public string RestartPolicy{ get; set; }
+
+        /// <summary>
+        /// <p>已保存的业务容器自动重启配置</p><p>未指定的子字段不返回。MaxRestarts 为 0 表示重启次数不限。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RestartConfig")]
+        public RestartConfiguration RestartConfig{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -105,6 +123,9 @@ namespace TencentCloud.Ags.V20250920.Models
             this.SetParamObj(map, prefix + "Probe.", this.Probe);
             this.SetParamObj(map, prefix + "DNSConfig.", this.DNSConfig);
             this.SetParamObj(map, prefix + "SecurityContext.", this.SecurityContext);
+            this.SetParamObj(map, prefix + "LivenessProbe.", this.LivenessProbe);
+            this.SetParamSimple(map, prefix + "RestartPolicy", this.RestartPolicy);
+            this.SetParamObj(map, prefix + "RestartConfig.", this.RestartConfig);
         }
     }
 }

@@ -52,6 +52,30 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("TimeOut")]
         public long? TimeOut{ get; set; }
 
+        /// <summary>
+        /// <p>周期任务设置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Cycle")]
+        public Cycle Cycle{ get; set; }
+
+        /// <summary>
+        /// <p>周期开始时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StartDate")]
+        public string StartDate{ get; set; }
+
+        /// <summary>
+        /// <p>周期结束时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EndDate")]
+        public string EndDate{ get; set; }
+
+        /// <summary>
+        /// <p>周期任务/单次任务</p><p>枚举值：</p><ul><li>0： 单次任务</li><li>1： 周期任务</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExecuteType")]
+        public long? ExecuteType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -63,6 +87,10 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "CustomTaskName", this.CustomTaskName);
             this.SetParamArrayObj(map, prefix + "ShellFileList.", this.ShellFileList);
             this.SetParamSimple(map, prefix + "TimeOut", this.TimeOut);
+            this.SetParamObj(map, prefix + "Cycle.", this.Cycle);
+            this.SetParamSimple(map, prefix + "StartDate", this.StartDate);
+            this.SetParamSimple(map, prefix + "EndDate", this.EndDate);
+            this.SetParamSimple(map, prefix + "ExecuteType", this.ExecuteType);
         }
     }
 }

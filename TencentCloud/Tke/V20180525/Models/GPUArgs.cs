@@ -23,31 +23,31 @@ namespace TencentCloud.Tke.V20180525.Models
     {
         
         /// <summary>
-        /// CUDA版本信息
+        /// <p>CUDA版本信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CUDA")]
         public DriverVersion CUDA{ get; set; }
 
         /// <summary>
-        /// cuDNN版本信息
+        /// <p>cuDNN版本信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CUDNN")]
         public CUDNN CUDNN{ get; set; }
 
         /// <summary>
-        /// 自定义GPU驱动信息
+        /// <p>自定义GPU驱动信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CustomDriver")]
         public CustomDriver CustomDriver{ get; set; }
 
         /// <summary>
-        /// GPU驱动版本信息
+        /// <p>GPU驱动版本信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Driver")]
         public DriverVersion Driver{ get; set; }
 
         /// <summary>
-        /// 是否启用MIG特性
+        /// <p>是否启用MIG特性</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MIGEnable")]
         public bool? MIGEnable{ get; set; }

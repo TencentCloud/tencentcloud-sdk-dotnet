@@ -23,63 +23,70 @@ namespace TencentCloud.Dbbrain.V20210527.Models
     {
         
         /// <summary>
-        /// <p>数据库名。</p>
+        /// 数据库名。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TableSchema")]
         public string TableSchema{ get; set; }
 
         /// <summary>
-        /// <p>表名（库内限定名 schema.table，如 dbo.users）。</p>
+        /// 表名（Level=TABLE 时返回），库内限定名 schema.table。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TableName")]
         public string TableName{ get; set; }
 
         /// <summary>
-        /// <p>存储引擎标识，固定为 SqlServer。</p>
+        /// 存储引擎标识（Level=TABLE 时返回），固定为 SqlServer。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Engine")]
         public string Engine{ get; set; }
 
         /// <summary>
-        /// <p>表状态（仅单表查询 DescribeTableSpaceDataV2 返回；取值：-1 表示库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。</p>
+        /// 表状态（仅单表查询返回；取值：-1 库表最新一次采集不到或实例超限不拉取，0 正在拉取，1 拉取完成；该字段仅针对实例级别）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TableStatus")]
         public long? TableStatus{ get; set; }
 
         /// <summary>
-        /// <p>行数。</p>
+        /// 行数。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TableRows")]
         public long? TableRows{ get; set; }
 
         /// <summary>
-        /// <p>总使用空间（MB）。</p>
+        /// 总使用空间（MB）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalLength")]
         public float? TotalLength{ get; set; }
 
         /// <summary>
-        /// <p>数据空间（MB）。</p>
+        /// 数据空间（MB）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataLength")]
         public float? DataLength{ get; set; }
 
         /// <summary>
-        /// <p>索引空间（MB）。</p>
+        /// 索引空间（MB）。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IndexLength")]
         public float? IndexLength{ get; set; }
 
         /// <summary>
-        /// <p>碎片空间（MB），对应保留空洞 reserved-used。</p>
+        /// 日志空间（MB），SQL Server 库级查询独有指标；恒等式：DataLength + LogLength = TotalLength。
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LogLength")]
+        public float? LogLength{ get; set; }
+
+        /// <summary>
+        /// 碎片空间（MB），对应保留空洞 reserved-used。
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataFree")]
@@ -99,6 +106,7 @@ namespace TencentCloud.Dbbrain.V20210527.Models
             this.SetParamSimple(map, prefix + "TotalLength", this.TotalLength);
             this.SetParamSimple(map, prefix + "DataLength", this.DataLength);
             this.SetParamSimple(map, prefix + "IndexLength", this.IndexLength);
+            this.SetParamSimple(map, prefix + "LogLength", this.LogLength);
             this.SetParamSimple(map, prefix + "DataFree", this.DataFree);
         }
     }

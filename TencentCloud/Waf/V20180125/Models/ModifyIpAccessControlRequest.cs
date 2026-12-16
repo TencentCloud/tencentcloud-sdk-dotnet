@@ -67,7 +67,7 @@ namespace TencentCloud.Waf.V20180125.Models
         public string Edition{ get; set; }
 
         /// <summary>
-        /// 是否为批量防护IP黑白名单，当为批量防护IP黑白名单时，取值为batch，否则为空
+        /// 数据来源，batch表示批量防护IP黑白名单，custom或空表示单域名自定义IP黑白名单
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }

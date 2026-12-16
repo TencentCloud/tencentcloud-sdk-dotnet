@@ -23,43 +23,43 @@ namespace TencentCloud.Dlc.V20210125.Models
     {
         
         /// <summary>
-        /// <p>资源队列ID</p>
+        /// 资源队列ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
 
         /// <summary>
-        /// <p>分区编码</p>
+        /// 分区编码
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PartitionCode")]
         public string PartitionCode{ get; set; }
 
         /// <summary>
-        /// <p>队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic</p>
+        /// 队列编码（不可变 code）：可选。传入时作为与 Id 定位记录的一致性校验键，传入值必须与队列当前 QueueName 一致，不参与更新；携带混合弹性参数（HybridElasticEnabled 或 MaxElasticCu）时必传，否则返回 InvalidParameterValue.QueueNameRequiredForHybridElastic
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QueueName")]
         public string QueueName{ get; set; }
 
         /// <summary>
-        /// <p>队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复</p>
+        /// 队列别名（显示名）：透传时更新，未透传时保持不变。可与其它队列重复
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Alias")]
         public string Alias{ get; set; }
 
         /// <summary>
-        /// <p>队列描述</p>
+        /// 队列描述
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// <p>资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
+        /// 资源规格列表，定义队列的资源类型及大小范围。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceUsages")]
         public ResourceUsage[] ResourceUsages{ get; set; }
 
         /// <summary>
-        /// <p>队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略</p>
+        /// 队列类型：1-独占型，2-共享型。条件必填：修改配额或队列类型时必传；仅修改弹性上限（只传 MaxElasticCu）时可省略
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QueueType")]
         public long? QueueType{ get; set; }

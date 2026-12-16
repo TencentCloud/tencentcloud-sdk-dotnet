@@ -23,19 +23,19 @@ namespace TencentCloud.Goosefs.V20220519.Models
     {
         
         /// <summary>
-        /// 文件系统ID
+        /// <p>文件系统ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileSystemId")]
         public string FileSystemId{ get; set; }
 
         /// <summary>
-        /// 偏移量
+        /// <p>偏移量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// 最大返回数量
+        /// <p>最大返回数量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }

@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{A2C87E76-9334-3551-9635-3923223E0A2A}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1553</VersionPrefix>
+    <VersionPrefix>3.0.1554</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -1224,6 +1224,8 @@
     <Compile Include="V20180717\Models\VideoCharacterSwapOutput.cs" />
     <Compile Include="V20180717\Models\VideoCharacterSwapOutputConfig.cs" />
     <Compile Include="V20180717\Models\VideoCharacterSwapOutputFileInfo.cs" />
+    <Compile Include="V20180717\Models\VideoCharacterSwapRequest.cs" />
+    <Compile Include="V20180717\Models\VideoCharacterSwapResponse.cs" />
     <Compile Include="V20180717\Models\VideoConfigureInfo.cs" />
     <Compile Include="V20180717\Models\VideoConfigureInfoForUpdate.cs" />
     <Compile Include="V20180717\Models\VideoDenoiseInfo.cs" />
@@ -1242,6 +1244,8 @@
     <Compile Include="V20180717\Models\VideoFaceSwapOutput.cs" />
     <Compile Include="V20180717\Models\VideoFaceSwapOutputConfig.cs" />
     <Compile Include="V20180717\Models\VideoFaceSwapOutputFileInfo.cs" />
+    <Compile Include="V20180717\Models\VideoFaceSwapRequest.cs" />
+    <Compile Include="V20180717\Models\VideoFaceSwapResponse.cs" />
     <Compile Include="V20180717\Models\VideoFrameInterpolationInfo.cs" />
     <Compile Include="V20180717\Models\VideoTemplateInfo.cs" />
     <Compile Include="V20180717\Models\VideoTemplateInfoForUpdate.cs" />

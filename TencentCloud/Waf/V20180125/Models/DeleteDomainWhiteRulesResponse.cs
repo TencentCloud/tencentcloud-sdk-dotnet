@@ -23,7 +23,7 @@ namespace TencentCloud.Waf.V20180125.Models
     {
         
         /// <summary>
-        /// 出参
+        /// 删除结果信息，正常情况下为null
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }

@@ -23,7 +23,7 @@ namespace TencentCloud.Waf.V20180125.Models
     {
         
         /// <summary>
-        /// 规则总数
+        /// 被修改的规则ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }

@@ -25,7 +25,7 @@ namespace TencentCloud.Goosefs.V20220519
 
        private const string endpoint = "goosefs.tencentcloudapi.com";
        private const string version = "2022-05-19";
-       private const string sdkVersion = "SDK_NET_3.0.1552";
+       private const string sdkVersion = "SDK_NET_3.0.1554";
 
         /// <summary>
         /// Client constructor.
@@ -576,7 +576,7 @@ namespace TencentCloud.Goosefs.V20220519
         }
 
         /// <summary>
-        /// 列出所有的数据流通任务
+        /// 列出所有的数据流动任务
         /// </summary>
         /// <param name="req"><see cref="DescribeDataRepositoryTasksRequest"/></param>
         /// <returns><see cref="DescribeDataRepositoryTasksResponse"/></returns>
@@ -586,7 +586,7 @@ namespace TencentCloud.Goosefs.V20220519
         }
 
         /// <summary>
-        /// 列出所有的数据流通任务
+        /// 列出所有的数据流动任务
         /// </summary>
         /// <param name="req"><see cref="DescribeDataRepositoryTasksRequest"/></param>
         /// <returns><see cref="DescribeDataRepositoryTasksResponse"/></returns>

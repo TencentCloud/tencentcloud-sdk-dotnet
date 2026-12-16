@@ -41,7 +41,7 @@ namespace TencentCloud.Waf.V20180125.Models
         public bool? DeleteAll{ get; set; }
 
         /// <summary>
-        /// 数据来源，'batch'表示批量黑白名单规则，空/不传表示单域名黑白名单规则
+        /// 数据来源，'batch'表示批量黑白名单规则，'custom'或空/不传表示单域名黑白名单规则
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceType")]
         public string SourceType{ get; set; }

@@ -23,34 +23,40 @@ namespace TencentCloud.Iss.V20230517.Models
     {
         
         /// <summary>
-        /// 设备通道ID
+        /// <p>设备通道ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ChannelId")]
         public string ChannelId{ get; set; }
 
         /// <summary>
-        /// 回放开始时间，UTC秒数，例如：1662114146，开始和结束时间段最长为一天，且不能跨天
+        /// <p>回放开始时间，UTC秒数，例如：1662114146，开始和结束时间段最长为一天，且不能跨天</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public ulong? StartTime{ get; set; }
 
         /// <summary>
-        /// 回放结束时间，UTC秒数，例如：1662114246，开始和结束时间段最长为一天，且不能跨天
+        /// <p>回放结束时间，UTC秒数，例如：1662114246，开始和结束时间段最长为一天，且不能跨天</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public ulong? EndTime{ get; set; }
 
         /// <summary>
-        /// 是否获取内网地址
+        /// <p>是否获取内网地址</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsInternal")]
         public bool? IsInternal{ get; set; }
 
         /// <summary>
-        /// 云录像回放时，是否需要开启时间戳矫正，主要解决时间戳反转、回退等问题导致无法播放
+        /// <p>云录像回放时，是否需要开启时间戳矫正，主要解决时间戳反转、回退等问题导致无法播放</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CorrectTimestamp")]
         public bool? CorrectTimestamp{ get; set; }
+
+        /// <summary>
+        /// <p>播放倍速，仅对 flv 地址生效。可选值：0.25、0.5、1、2、4、8。不带默认是 1 倍速</p><p>默认值：1</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Scale")]
+        public float? Scale{ get; set; }
 
 
         /// <summary>
@@ -63,6 +69,7 @@ namespace TencentCloud.Iss.V20230517.Models
             this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
             this.SetParamSimple(map, prefix + "IsInternal", this.IsInternal);
             this.SetParamSimple(map, prefix + "CorrectTimestamp", this.CorrectTimestamp);
+            this.SetParamSimple(map, prefix + "Scale", this.Scale);
         }
     }
 }

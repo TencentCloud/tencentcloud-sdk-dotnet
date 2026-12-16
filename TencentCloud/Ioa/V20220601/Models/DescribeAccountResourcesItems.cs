@@ -107,7 +107,7 @@ namespace TencentCloud.Ioa.V20220601.Models
         public ulong? Id{ get; set; }
 
         /// <summary>
-        /// 资源名称
+        /// <p>所属资源组名称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AreaName")]

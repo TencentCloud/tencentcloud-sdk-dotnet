@@ -23,13 +23,13 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// 评估指标：acc/auc/f1/mse/mae/rmse
+        /// 评估指标（必填）。取值范围随实验类型不同：CLASSIFICATION：auto/f1/log_loss/precision/accuracy/roc_auc/rmse/mae（默认 auto，等价 log_loss）；REGRESSION：auto/deviance/rmse/mae/r2/mse（默认 auto，等价 deviance）；FORECASTING：smape/mse/rmse/mae/mdape（默认 smape）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EvaluationMetric")]
         public string EvaluationMetric{ get; set; }
 
         /// <summary>
-        /// 搜索空间列表
+        /// 搜索空间算法框架列表（必填）。取值范围随实验类型不同：CLASSIFICATION、REGRESSION：sklearn/xgboost/lightgbm；FORECASTING：Prophet/ARIMA/Deep-AR。未传或为空时默认使用该实验类型支持的全部算法
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SearchSpace")]
         public string[] SearchSpace{ get; set; }

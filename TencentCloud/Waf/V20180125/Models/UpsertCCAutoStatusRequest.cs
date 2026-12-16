@@ -35,7 +35,7 @@ namespace TencentCloud.Waf.V20180125.Models
         public long? Value{ get; set; }
 
         /// <summary>
-        /// 版本：clb-waf, spart-waf
+        /// 版本：clb-waf, sparta-waf
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }

@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{BAB1D217-C279-3DCE-8001-02A83445B39E}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1552</VersionPrefix>
+    <VersionPrefix>3.0.1554</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -213,6 +213,7 @@
     <Compile Include="V20180416\Models\DiDataSourceCvm.cs" />
     <Compile Include="V20180416\Models\DiDataSourceCvmInstance.cs" />
     <Compile Include="V20180416\Models\DiDataSourceTke.cs" />
+    <Compile Include="V20180416\Models\DiSinkServerless.cs" />
     <Compile Include="V20180416\Models\DiSourceCvm.cs" />
     <Compile Include="V20180416\Models\DiSourceTke.cs" />
     <Compile Include="V20180416\Models\DiSourceTkePodLabel.cs" />
@@ -367,6 +368,8 @@
     <Compile Include="V20180416\Models\UpdatePluginsResponse.cs" />
     <Compile Include="V20180416\Models\UpdateRequestTargetNodeTypesRequest.cs" />
     <Compile Include="V20180416\Models\UpdateRequestTargetNodeTypesResponse.cs" />
+    <Compile Include="V20180416\Models\UpdateServerlessDiRequest.cs" />
+    <Compile Include="V20180416\Models\UpdateServerlessDiResponse.cs" />
     <Compile Include="V20180416\Models\UpdateServerlessInstanceRequest.cs" />
     <Compile Include="V20180416\Models\UpdateServerlessInstanceResponse.cs" />
     <Compile Include="V20180416\Models\UpdateServerlessSpaceRequest.cs" />

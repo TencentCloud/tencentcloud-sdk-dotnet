@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{0689E213-B38A-304E-8D1F-81510F158DA2}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1552</VersionPrefix>
+    <VersionPrefix>3.0.1554</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -285,6 +285,13 @@
     <Compile Include="V20210527\Models\DescribeMySqlProcessListResponse.cs" />
     <Compile Include="V20210527\Models\DescribeNoPrimaryKeyTablesRequest.cs" />
     <Compile Include="V20210527\Models\DescribeNoPrimaryKeyTablesResponse.cs" />
+    <Compile Include="V20210527\Models\DescribeProcessListMongodbParams.cs" />
+    <Compile Include="V20210527\Models\DescribeProcessListMysqlParams.cs" />
+    <Compile Include="V20210527\Models\DescribeProcessListPostgresParams.cs" />
+    <Compile Include="V20210527\Models\DescribeProcessListRedisParams.cs" />
+    <Compile Include="V20210527\Models\DescribeProcessListSqlServerParams.cs" />
+    <Compile Include="V20210527\Models\DescribeProcessListV2Request.cs" />
+    <Compile Include="V20210527\Models\DescribeProcessListV2Response.cs" />
     <Compile Include="V20210527\Models\DescribeProxyProcessStatisticsRequest.cs" />
     <Compile Include="V20210527\Models\DescribeProxyProcessStatisticsResponse.cs" />
     <Compile Include="V20210527\Models\DescribeProxySessionKillTasksRequest.cs" />
@@ -388,19 +395,28 @@
     <Compile Include="V20210527\Models\MongoDBProcessList.cs" />
     <Compile Include="V20210527\Models\MongoDBSchemaSpaceItem.cs" />
     <Compile Include="V20210527\Models\MongoDBTableSpaceItem.cs" />
+    <Compile Include="V20210527\Models\MongodbProcessResult.cs" />
     <Compile Include="V20210527\Models\MongodbSpaceObjectItem.cs" />
     <Compile Include="V20210527\Models\MonitorFloatMetric.cs" />
     <Compile Include="V20210527\Models\MonitorFloatMetricSeriesData.cs" />
     <Compile Include="V20210527\Models\MonitorMetric.cs" />
     <Compile Include="V20210527\Models\MonitorMetricSeriesData.cs" />
     <Compile Include="V20210527\Models\MySqlProcess.cs" />
+    <Compile Include="V20210527\Models\MySqlProcessItem.cs" />
+    <Compile Include="V20210527\Models\MysqlProcessResult.cs" />
     <Compile Include="V20210527\Models\MysqlSpaceObjectItem.cs" />
+    <Compile Include="V20210527\Models\NodeStatItem.cs" />
     <Compile Include="V20210527\Models\OpenAuditServiceRequest.cs" />
     <Compile Include="V20210527\Models\OpenAuditServiceResponse.cs" />
     <Compile Include="V20210527\Models\OwnerItem.cs" />
+    <Compile Include="V20210527\Models\PostgresProcessItem.cs" />
+    <Compile Include="V20210527\Models\PostgresProcessList.cs" />
+    <Compile Include="V20210527\Models\PostgresProcessResult.cs" />
     <Compile Include="V20210527\Models\PostgresSpaceObjectItem.cs" />
     <Compile Include="V20210527\Models\Process.cs" />
     <Compile Include="V20210527\Models\ProcessStatistic.cs" />
+    <Compile Include="V20210527\Models\ProcessStatisticInfo.cs" />
+    <Compile Include="V20210527\Models\ProcessStatistics.cs" />
     <Compile Include="V20210527\Models\ProfileInfo.cs" />
     <Compile Include="V20210527\Models\ReceiveInfo.cs" />
     <Compile Include="V20210527\Models\ReceiveUin.cs" />
@@ -412,6 +428,8 @@
     <Compile Include="V20210527\Models\RedisKeySpaceData.cs" />
     <Compile Include="V20210527\Models\RedisMetricTopProxiesData.cs" />
     <Compile Include="V20210527\Models\RedisPreKeySpaceData.cs" />
+    <Compile Include="V20210527\Models\RedisProcessItem.cs" />
+    <Compile Include="V20210527\Models\RedisProcessResult.cs" />
     <Compile Include="V20210527\Models\SQLFilter.cs" />
     <Compile Include="V20210527\Models\SchemaItem.cs" />
     <Compile Include="V20210527\Models\SchemaSpaceData.cs" />
@@ -430,8 +448,13 @@
     <Compile Include="V20210527\Models\SqlExplainResultV2.cs" />
     <Compile Include="V20210527\Models\SqlExplainRowV2.cs" />
     <Compile Include="V20210527\Models\SqlExplainTableRefV2.cs" />
+    <Compile Include="V20210527\Models\SqlServerProcessItem.cs" />
+    <Compile Include="V20210527\Models\SqlServerProcessList.cs" />
+    <Compile Include="V20210527\Models\SqlServerProcessResult.cs" />
     <Compile Include="V20210527\Models\SqlServerSpaceObjectItem.cs" />
+    <Compile Include="V20210527\Models\SqlTplStatItem.cs" />
     <Compile Include="V20210527\Models\StatDimension.cs" />
+    <Compile Include="V20210527\Models\StatItem.cs" />
     <Compile Include="V20210527\Models\StatisticDataInfo.cs" />
     <Compile Include="V20210527\Models\StatisticInfo.cs" />
     <Compile Include="V20210527\Models\Table.cs" />

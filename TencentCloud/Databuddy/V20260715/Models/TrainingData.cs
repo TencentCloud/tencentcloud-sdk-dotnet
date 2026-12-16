@@ -23,37 +23,37 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// Catalog名称
+        /// Catalog名称（必填，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Catalog")]
         public string Catalog{ get; set; }
 
         /// <summary>
-        /// Schema名称
+        /// Schema名称（必填，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Schema")]
         public string Schema{ get; set; }
 
         /// <summary>
-        /// Table名称
+        /// Table名称（必填，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Table")]
         public string Table{ get; set; }
 
         /// <summary>
-        /// 目标标签列
+        /// 目标标签列（必填），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）；分类为结果列、回归为标签列、时序预测为预测目标列
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TargetLabel")]
         public Label TargetLabel{ get; set; }
 
         /// <summary>
-        /// 忽略的列
+        /// 忽略的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DiscardedLabels")]
         public Label[] DiscardedLabels{ get; set; }
 
         /// <summary>
-        /// 预测列
+        /// 时序预测 时间列（可选，仅预测类型需要），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PredictionLabel")]
         public Label PredictionLabel{ get; set; }
@@ -71,25 +71,25 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public long? ForecastHorizon{ get; set; }
 
         /// <summary>
-        /// 结果集Catalog名称
+        /// 结果集Catalog名称（可选，三段式第一部分），可通过 ListCatalogs 接口获取（返回 Items[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StorageCatalog")]
         public string StorageCatalog{ get; set; }
 
         /// <summary>
-        /// 结果集Schema名称
+        /// 结果集Schema名称（可选，三段式第二部分），可通过 ListSchemas 接口获取（返回 Items[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StorageSchema")]
         public string StorageSchema{ get; set; }
 
         /// <summary>
-        /// 结果集Table名称
+        /// 结果集Table名称（可选，三段式第三部分），可通过 ListTables 接口获取（返回 Items[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StorageTable")]
         public string StorageTable{ get; set; }
 
         /// <summary>
-        /// 选中的列
+        /// 选中的列（可选），列名可通过 GetTable 接口获取（返回 Table.Columns[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SelectedLabels")]
         public Label[] SelectedLabels{ get; set; }

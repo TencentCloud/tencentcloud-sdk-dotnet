@@ -29,16 +29,16 @@ namespace TencentCloud.Cam.V20190116.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>手机号国际区号，国内为86</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("CountryCode")]
-        public string CountryCode{ get; set; }
-
-        /// <summary>
         /// <p>邮箱，例如：57<strong>*</strong>@qq.com</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
+
+        /// <summary>
+        /// <p>手机号国际区号，国内为86</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CountryCode")]
+        public string CountryCode{ get; set; }
 
         /// <summary>
         /// <p>手机号码, 例如：132****2492</p>
@@ -59,8 +59,8 @@ namespace TencentCloud.Cam.V20190116.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "Name", this.Name);
-            this.SetParamSimple(map, prefix + "CountryCode", this.CountryCode);
             this.SetParamSimple(map, prefix + "Email", this.Email);
+            this.SetParamSimple(map, prefix + "CountryCode", this.CountryCode);
             this.SetParamSimple(map, prefix + "PhoneNumber", this.PhoneNumber);
             this.SetParamSimple(map, prefix + "Remark", this.Remark);
         }

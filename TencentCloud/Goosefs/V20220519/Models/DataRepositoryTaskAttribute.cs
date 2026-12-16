@@ -179,6 +179,18 @@ namespace TencentCloud.Goosefs.V20220519.Models
         [Newtonsoft.Json.JsonProperty("CustomSrcPath")]
         public string CustomSrcPath{ get; set; }
 
+        /// <summary>
+        /// <p>每秒完成文件数（非实时速率）</p><p>单位：Count</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FilePerSec")]
+        public ulong? FilePerSec{ get; set; }
+
+        /// <summary>
+        /// <p>每秒完成字节数（非实时速率）</p><p>单位：B/s</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BytesPerSec")]
+        public ulong? BytesPerSec{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -210,6 +222,8 @@ namespace TencentCloud.Goosefs.V20220519.Models
             this.SetParamSimple(map, prefix + "OutputPrefix", this.OutputPrefix);
             this.SetParamSimple(map, prefix + "EnableCustomSrcPath", this.EnableCustomSrcPath);
             this.SetParamSimple(map, prefix + "CustomSrcPath", this.CustomSrcPath);
+            this.SetParamSimple(map, prefix + "FilePerSec", this.FilePerSec);
+            this.SetParamSimple(map, prefix + "BytesPerSec", this.BytesPerSec);
         }
     }
 }

@@ -40,6 +40,12 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         [Newtonsoft.Json.JsonProperty("MetricEntry")]
         public string MetricEntry{ get; set; }
 
+        /// <summary>
+        /// 会话级临时配置（可选），六类：Skills / Experts / Mcp / SystemPrompt / Model / Envs；只叠加到当前会话，不改 Agent 发布版本、不影响其他会话。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SessionConfig")]
+        public SessionConfig SessionConfig{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -49,6 +55,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamSimple(map, prefix + "AgentId", this.AgentId);
             this.SetParamSimple(map, prefix + "VersionId", this.VersionId);
             this.SetParamSimple(map, prefix + "MetricEntry", this.MetricEntry);
+            this.SetParamObj(map, prefix + "SessionConfig.", this.SessionConfig);
         }
     }
 }

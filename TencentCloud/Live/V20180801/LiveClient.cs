@@ -25,7 +25,7 @@ namespace TencentCloud.Live.V20180801
 
        private const string endpoint = "live.tencentcloudapi.com";
        private const string version = "2018-08-01";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1554";
 
         /// <summary>
         /// Client constructor.
@@ -2837,6 +2837,27 @@ namespace TencentCloud.Live.V20180801
         public DescribeDeliverLogDownListResponse DescribeDeliverLogDownListSync(DescribeDeliverLogDownListRequest req)
         {
             return InternalRequestAsync<DescribeDeliverLogDownListResponse>(req, "DescribeDeliverLogDownList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取播放域名，ip 访问控制，黑白名单信息。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDomainBlackWhiteIpListRequest"/></param>
+        /// <returns><see cref="DescribeDomainBlackWhiteIpListResponse"/></returns>
+        public Task<DescribeDomainBlackWhiteIpListResponse> DescribeDomainBlackWhiteIpList(DescribeDomainBlackWhiteIpListRequest req)
+        {
+            return InternalRequestAsync<DescribeDomainBlackWhiteIpListResponse>(req, "DescribeDomainBlackWhiteIpList");
+        }
+
+        /// <summary>
+        /// 获取播放域名，ip 访问控制，黑白名单信息。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDomainBlackWhiteIpListRequest"/></param>
+        /// <returns><see cref="DescribeDomainBlackWhiteIpListResponse"/></returns>
+        public DescribeDomainBlackWhiteIpListResponse DescribeDomainBlackWhiteIpListSync(DescribeDomainBlackWhiteIpListRequest req)
+        {
+            return InternalRequestAsync<DescribeDomainBlackWhiteIpListResponse>(req, "DescribeDomainBlackWhiteIpList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

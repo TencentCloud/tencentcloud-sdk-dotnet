@@ -89,7 +89,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         public GeneralCardWarnInfo Watermark{ get; set; }
 
         /// <summary>
-        /// <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别</p>
+        /// <p>是否电子证照（目前仅支持电子身份证、电子营业执照识别、电子行驶证、电子驾驶证）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Electron")]
         public GeneralCardWarnInfo Electron{ get; set; }

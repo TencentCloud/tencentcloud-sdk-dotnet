@@ -25,7 +25,7 @@ namespace TencentCloud.Es.V20180416
 
        private const string endpoint = "es.tencentcloudapi.com";
        private const string version = "2018-04-16";
-       private const string sdkVersion = "SDK_NET_3.0.1552";
+       private const string sdkVersion = "SDK_NET_3.0.1554";
 
         /// <summary>
         /// Client constructor.
@@ -1900,6 +1900,27 @@ namespace TencentCloud.Es.V20180416
         public UpdateRequestTargetNodeTypesResponse UpdateRequestTargetNodeTypesSync(UpdateRequestTargetNodeTypesRequest req)
         {
             return InternalRequestAsync<UpdateRequestTargetNodeTypesResponse>(req, "UpdateRequestTargetNodeTypes")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新serverless数据接入
+        /// </summary>
+        /// <param name="req"><see cref="UpdateServerlessDiRequest"/></param>
+        /// <returns><see cref="UpdateServerlessDiResponse"/></returns>
+        public Task<UpdateServerlessDiResponse> UpdateServerlessDi(UpdateServerlessDiRequest req)
+        {
+            return InternalRequestAsync<UpdateServerlessDiResponse>(req, "UpdateServerlessDi");
+        }
+
+        /// <summary>
+        /// 更新serverless数据接入
+        /// </summary>
+        /// <param name="req"><see cref="UpdateServerlessDiRequest"/></param>
+        /// <returns><see cref="UpdateServerlessDiResponse"/></returns>
+        public UpdateServerlessDiResponse UpdateServerlessDiSync(UpdateServerlessDiRequest req)
+        {
+            return InternalRequestAsync<UpdateServerlessDiResponse>(req, "UpdateServerlessDi")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

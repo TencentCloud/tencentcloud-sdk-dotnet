@@ -29,7 +29,7 @@ namespace TencentCloud.Waf.V20180125.Models
         public string Domain{ get; set; }
 
         /// <summary>
-        /// clb-waf 或者 sprta-waf
+        /// clb-waf 或者 sparta-waf
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Edition")]
         public string Edition{ get; set; }

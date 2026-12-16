@@ -25,7 +25,7 @@ namespace TencentCloud.Iotexplorer.V20190423
 
        private const string endpoint = "iotexplorer.tencentcloudapi.com";
        private const string version = "2019-04-23";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1554";
 
         /// <summary>
         /// Client constructor.
@@ -1236,6 +1236,27 @@ namespace TencentCloud.Iotexplorer.V20190423
         public DeleteCloudStorageEventResponse DeleteCloudStorageEventSync(DeleteCloudStorageEventRequest req)
         {
             return InternalRequestAsync<DeleteCloudStorageEventResponse>(req, "DeleteCloudStorageEvent")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除云存视频
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudStorageVideoRequest"/></param>
+        /// <returns><see cref="DeleteCloudStorageVideoResponse"/></returns>
+        public Task<DeleteCloudStorageVideoResponse> DeleteCloudStorageVideo(DeleteCloudStorageVideoRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudStorageVideoResponse>(req, "DeleteCloudStorageVideo");
+        }
+
+        /// <summary>
+        /// 删除云存视频
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudStorageVideoRequest"/></param>
+        /// <returns><see cref="DeleteCloudStorageVideoResponse"/></returns>
+        public DeleteCloudStorageVideoResponse DeleteCloudStorageVideoSync(DeleteCloudStorageVideoRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudStorageVideoResponse>(req, "DeleteCloudStorageVideo")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

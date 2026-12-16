@@ -23,61 +23,61 @@ namespace TencentCloud.Es.V20180416.Models
     {
         
         /// <summary>
-        /// 数据源所属vpc id，创建后不允许修改
+        /// <p>数据源所属vpc id，创建后不允许修改</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// tke实例id，创建后不允许修改
+        /// <p>tke实例id，创建后不允许修改</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TkeId")]
         public string TkeId{ get; set; }
 
         /// <summary>
-        /// tke包含的命名空间
+        /// <p>tke包含的命名空间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IncludeNamespaces")]
         public string[] IncludeNamespaces{ get; set; }
 
         /// <summary>
-        /// tke不包含的命名空间
+        /// <p>tke不包含的命名空间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExcludeNamespaces")]
         public string[] ExcludeNamespaces{ get; set; }
 
         /// <summary>
-        /// tke容器名称
+        /// <p>tke容器名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ContainerName")]
         public string ContainerName{ get; set; }
 
         /// <summary>
-        /// tke日志内容过滤
+        /// <p>tke日志内容过滤</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogFilters")]
         public string LogFilters{ get; set; }
 
         /// <summary>
-        /// tke beats配置项
+        /// <p>tke beats配置项</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConfigContent")]
         public string ConfigContent{ get; set; }
 
         /// <summary>
-        /// tke pod标签
+        /// <p>tke pod标签</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PodLabel")]
         public DiSourceTkePodLabel[] PodLabel{ get; set; }
 
         /// <summary>
-        /// /
+        /// <p>/</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InputType")]
         public string InputType{ get; set; }
 
         /// <summary>
-        /// tke 日志采集路径
+        /// <p>tke 日志采集路径</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InputPath")]
         public string InputPath{ get; set; }

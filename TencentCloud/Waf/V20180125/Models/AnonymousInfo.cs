@@ -23,13 +23,13 @@ namespace TencentCloud.Waf.V20180125.Models
     {
         
         /// <summary>
-        /// 操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)
+        /// <p>操作列表，支持trackLog(JS/HTTP上传日志  )和realtimeProducer(kafka协议上传日志)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Operations")]
         public string[] Operations{ get; set; }
 
         /// <summary>
-        /// 条件列表
+        /// <p>条件列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Conditions")]
         public ConditionInfo[] Conditions{ get; set; }

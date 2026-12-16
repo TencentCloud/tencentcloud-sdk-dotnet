@@ -29,7 +29,7 @@ namespace TencentCloud.Waf.V20180125.Models
         public string Domain{ get; set; }
 
         /// <summary>
-        /// 防篡改规则状态，0表示关闭，1表示开启
+        /// 防篡改规则状态，0或2表示关闭，1或3表示开启
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }

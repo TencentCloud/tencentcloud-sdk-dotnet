@@ -71,6 +71,12 @@ namespace TencentCloud.Cdb.V20170320.Models
         [Newtonsoft.Json.JsonProperty("OpenCam")]
         public bool? OpenCam{ get; set; }
 
+        /// <summary>
+        /// <p>账号锁定状态</p><p>枚举值：</p><ul><li>locked： 账号已锁定</li><li>normal： 账号正常</li><li>not_supported： 此实例的账号不支持锁定</li></ul><p>MySQL5.7版本及以上支持此功能</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AccountLockStatus")]
+        public string AccountLockStatus{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -85,6 +91,7 @@ namespace TencentCloud.Cdb.V20170320.Models
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "MaxUserConnections", this.MaxUserConnections);
             this.SetParamSimple(map, prefix + "OpenCam", this.OpenCam);
+            this.SetParamSimple(map, prefix + "AccountLockStatus", this.AccountLockStatus);
         }
     }
 }

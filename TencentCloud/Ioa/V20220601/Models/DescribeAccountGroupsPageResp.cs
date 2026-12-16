@@ -23,7 +23,7 @@ namespace TencentCloud.Ioa.V20220601.Models
     {
         
         /// <summary>
-        /// 账户分响应对象集合
+        /// <p>账户分组响应对象集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Items")]
         public DescribeAccountGroupsData[] Items{ get; set; }

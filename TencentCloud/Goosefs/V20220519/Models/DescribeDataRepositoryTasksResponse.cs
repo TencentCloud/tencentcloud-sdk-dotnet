@@ -23,13 +23,13 @@ namespace TencentCloud.Goosefs.V20220519.Models
     {
         
         /// <summary>
-        /// 数据流通任务列表
+        /// <p>数据流动任务列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataRepositoryTaskList")]
         public DataRepositoryTaskAttribute[] DataRepositoryTaskList{ get; set; }
 
         /// <summary>
-        /// 任务总数
+        /// <p>任务总数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

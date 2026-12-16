@@ -25,7 +25,7 @@ namespace TencentCloud.Cdb.V20170320
 
        private const string endpoint = "cdb.tencentcloudapi.com";
        private const string version = "2017-03-20";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1554";
 
         /// <summary>
         /// Client constructor.
@@ -2530,6 +2530,27 @@ namespace TencentCloud.Cdb.V20170320
         }
 
         /// <summary>
+        /// 本接口（LockAccount）用于锁定云数据库MySQL账号。锁定后账号无法登录，并自动断开主实例所有存量连接。然后尝试依次断开RO、DR的存量链接。仅本地盘实例（MySQL 5.7/8.0/8.4）支持。
+        /// </summary>
+        /// <param name="req"><see cref="LockAccountRequest"/></param>
+        /// <returns><see cref="LockAccountResponse"/></returns>
+        public Task<LockAccountResponse> LockAccount(LockAccountRequest req)
+        {
+            return InternalRequestAsync<LockAccountResponse>(req, "LockAccount");
+        }
+
+        /// <summary>
+        /// 本接口（LockAccount）用于锁定云数据库MySQL账号。锁定后账号无法登录，并自动断开主实例所有存量连接。然后尝试依次断开RO、DR的存量链接。仅本地盘实例（MySQL 5.7/8.0/8.4）支持。
+        /// </summary>
+        /// <param name="req"><see cref="LockAccountRequest"/></param>
+        /// <returns><see cref="LockAccountResponse"/></returns>
+        public LockAccountResponse LockAccountSync(LockAccountRequest req)
+        {
+            return InternalRequestAsync<LockAccountResponse>(req, "LockAccount")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口(ModifyAccountDescription)用于修改云数据库账户的备注信息。
         /// </summary>
         /// <param name="req"><see cref="ModifyAccountDescriptionRequest"/></param>
@@ -3844,6 +3865,27 @@ namespace TencentCloud.Cdb.V20170320
         public SwitchForUpgradeResponse SwitchForUpgradeSync(SwitchForUpgradeRequest req)
         {
             return InternalRequestAsync<SwitchForUpgradeResponse>(req, "SwitchForUpgrade")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口（UnlockAccount）用于解锁云数据库MySQL账号。解锁后账号恢复正常登录。仅本地盘实例（MySQL 5.7/8.0/8.4）支持
+        /// </summary>
+        /// <param name="req"><see cref="UnlockAccountRequest"/></param>
+        /// <returns><see cref="UnlockAccountResponse"/></returns>
+        public Task<UnlockAccountResponse> UnlockAccount(UnlockAccountRequest req)
+        {
+            return InternalRequestAsync<UnlockAccountResponse>(req, "UnlockAccount");
+        }
+
+        /// <summary>
+        /// 本接口（UnlockAccount）用于解锁云数据库MySQL账号。解锁后账号恢复正常登录。仅本地盘实例（MySQL 5.7/8.0/8.4）支持
+        /// </summary>
+        /// <param name="req"><see cref="UnlockAccountRequest"/></param>
+        /// <returns><see cref="UnlockAccountResponse"/></returns>
+        public UnlockAccountResponse UnlockAccountSync(UnlockAccountRequest req)
+        {
+            return InternalRequestAsync<UnlockAccountResponse>(req, "UnlockAccount")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

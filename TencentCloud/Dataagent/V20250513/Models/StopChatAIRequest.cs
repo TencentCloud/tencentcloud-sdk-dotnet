@@ -23,16 +23,28 @@ namespace TencentCloud.Dataagent.V20250513.Models
     {
         
         /// <summary>
-        /// 会话ID
+        /// <p>会话ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SessionId")]
         public string SessionId{ get; set; }
 
         /// <summary>
-        /// 实例ID
+        /// <p>实例ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
+
+        /// <summary>
+        /// <p>项目id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ProjectId")]
+        public string ProjectId{ get; set; }
+
+        /// <summary>
+        /// <p>指定停止某个 Run；省略时停止当前活动 Run</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RunId")]
+        public string RunId{ get; set; }
 
 
         /// <summary>
@@ -42,6 +54,8 @@ namespace TencentCloud.Dataagent.V20250513.Models
         {
             this.SetParamSimple(map, prefix + "SessionId", this.SessionId);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
+            this.SetParamSimple(map, prefix + "ProjectId", this.ProjectId);
+            this.SetParamSimple(map, prefix + "RunId", this.RunId);
         }
     }
 }

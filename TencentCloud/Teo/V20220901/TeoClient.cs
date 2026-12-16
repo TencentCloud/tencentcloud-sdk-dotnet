@@ -25,7 +25,7 @@ namespace TencentCloud.Teo.V20220901
 
        private const string endpoint = "teo.tencentcloudapi.com";
        private const string version = "2022-09-01";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1554";
 
         /// <summary>
         /// Client constructor.
@@ -197,6 +197,27 @@ namespace TencentCloud.Teo.V20220901
         public CheckFreeCertificateVerificationResponse CheckFreeCertificateVerificationSync(CheckFreeCertificateVerificationRequest req)
         {
             return InternalRequestAsync<CheckFreeCertificateVerificationResponse>(req, "CheckFreeCertificateVerification")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 检查资源是否存在
+        /// </summary>
+        /// <param name="req"><see cref="CheckResourceRequest"/></param>
+        /// <returns><see cref="CheckResourceResponse"/></returns>
+        public Task<CheckResourceResponse> CheckResource(CheckResourceRequest req)
+        {
+            return InternalRequestAsync<CheckResourceResponse>(req, "CheckResource");
+        }
+
+        /// <summary>
+        /// 检查资源是否存在
+        /// </summary>
+        /// <param name="req"><see cref="CheckResourceRequest"/></param>
+        /// <returns><see cref="CheckResourceResponse"/></returns>
+        public CheckResourceResponse CheckResourceSync(CheckResourceRequest req)
+        {
+            return InternalRequestAsync<CheckResourceResponse>(req, "CheckResource")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -754,6 +775,29 @@ namespace TencentCloud.Teo.V20220901
         }
 
         /// <summary>
+        /// 通过本接口创建 EdgeOne 日志库，创建时需要指定站点（`ZoneId`）、数据地区（`Area`）、日志类型（`LogType`）和日志留存时长（`RetentionDays`），创建成功会返回日志集 ID（`LogStoreId`）。
+        /// 同一 `ZoneId` 在同一 `LogType` + `Area` 组合下，只允许创建一个日志库。
+        /// </summary>
+        /// <param name="req"><see cref="CreateLogStoreRequest"/></param>
+        /// <returns><see cref="CreateLogStoreResponse"/></returns>
+        public Task<CreateLogStoreResponse> CreateLogStore(CreateLogStoreRequest req)
+        {
+            return InternalRequestAsync<CreateLogStoreResponse>(req, "CreateLogStore");
+        }
+
+        /// <summary>
+        /// 通过本接口创建 EdgeOne 日志库，创建时需要指定站点（`ZoneId`）、数据地区（`Area`）、日志类型（`LogType`）和日志留存时长（`RetentionDays`），创建成功会返回日志集 ID（`LogStoreId`）。
+        /// 同一 `ZoneId` 在同一 `LogType` + `Area` 组合下，只允许创建一个日志库。
+        /// </summary>
+        /// <param name="req"><see cref="CreateLogStoreRequest"/></param>
+        /// <returns><see cref="CreateLogStoreResponse"/></returns>
+        public CreateLogStoreResponse CreateLogStoreSync(CreateLogStoreRequest req)
+        {
+            return InternalRequestAsync<CreateLogStoreResponse>(req, "CreateLogStore")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 通过本接口创建多通道安全加速网关，包括云上网关（腾讯云创建和管理的网关）和自有网关（用户部署的私有网关），需要通过接口 DescribeMultiPathGateway，查询状态为 online 即创建成功。
         /// </summary>
         /// <param name="req"><see cref="CreateMultiPathGatewayRequest"/></param>
@@ -938,10 +982,10 @@ namespace TencentCloud.Teo.V20220901
         /// | --- | --- |
         /// | 四层代理日志、边缘函数运行日志 | `custom_endpoint`、`s3`、`aws_s3` 三选一 |
         /// 
-        /// 当 `TaskType` 为 `log_analysis` 时：
+        /// 当 `TaskType` 为 `log_analysis` 或 `edgeone_logstore` 时：
         /// 
         /// - 仅支持 `LogType` 为 `l7-access-logs` 或 `web-attack`。
-        /// - 同一 `ZoneId` + `Area` 下，每种 `LogType` 仅允许创建一个任务。
+        /// - 同一 `ZoneId` + `Area` 下，每种 `LogType` 仅允许创建一个任务，`log_analysis`  与 `edgeone_logstore` 两种类型互斥。
         /// 
         /// **建议**：创建前先通过 [DescribeRealtimeLogDeliveryTasks](https://cloud.tencent.com/document/product/1552/104110) 接口查询已有任务，避免重复添加。
         /// </summary>
@@ -963,10 +1007,10 @@ namespace TencentCloud.Teo.V20220901
         /// | --- | --- |
         /// | 四层代理日志、边缘函数运行日志 | `custom_endpoint`、`s3`、`aws_s3` 三选一 |
         /// 
-        /// 当 `TaskType` 为 `log_analysis` 时：
+        /// 当 `TaskType` 为 `log_analysis` 或 `edgeone_logstore` 时：
         /// 
         /// - 仅支持 `LogType` 为 `l7-access-logs` 或 `web-attack`。
-        /// - 同一 `ZoneId` + `Area` 下，每种 `LogType` 仅允许创建一个任务。
+        /// - 同一 `ZoneId` + `Area` 下，每种 `LogType` 仅允许创建一个任务，`log_analysis`  与 `edgeone_logstore` 两种类型互斥。
         /// 
         /// **建议**：创建前先通过 [DescribeRealtimeLogDeliveryTasks](https://cloud.tencent.com/document/product/1552/104110) 接口查询已有任务，避免重复添加。
         /// </summary>
@@ -1552,6 +1596,31 @@ namespace TencentCloud.Teo.V20220901
         public DeleteLoadBalancerResponse DeleteLoadBalancerSync(DeleteLoadBalancerRequest req)
         {
             return InternalRequestAsync<DeleteLoadBalancerResponse>(req, "DeleteLoadBalancer")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 通过本接口删除 EdgeOne 日志库。通过传入  `ZoneId + LogStoreId` 删除指定日志库。
+        /// 删除时会检查待删除的日志库  `LogStore.DataSources` 中是否还存在数据来源，若存在会拒绝删除并返回 `ResourceInUse.LogStoreInUse` 。
+        /// 若需要删除存在数据来源的日志库，需要先进行数据来源清理，可根据 `LogStore.DataSources` 中的信息，通过 `DescribeRealtimeLogDeliveryTasks` 接口找到对应的实时日志推送任务，删除推送任务或者修改推送任务目的地。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLogStoreRequest"/></param>
+        /// <returns><see cref="DeleteLogStoreResponse"/></returns>
+        public Task<DeleteLogStoreResponse> DeleteLogStore(DeleteLogStoreRequest req)
+        {
+            return InternalRequestAsync<DeleteLogStoreResponse>(req, "DeleteLogStore");
+        }
+
+        /// <summary>
+        /// 通过本接口删除 EdgeOne 日志库。通过传入  `ZoneId + LogStoreId` 删除指定日志库。
+        /// 删除时会检查待删除的日志库  `LogStore.DataSources` 中是否还存在数据来源，若存在会拒绝删除并返回 `ResourceInUse.LogStoreInUse` 。
+        /// 若需要删除存在数据来源的日志库，需要先进行数据来源清理，可根据 `LogStore.DataSources` 中的信息，通过 `DescribeRealtimeLogDeliveryTasks` 接口找到对应的实时日志推送任务，删除推送任务或者修改推送任务目的地。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLogStoreRequest"/></param>
+        /// <returns><see cref="DeleteLogStoreResponse"/></returns>
+        public DeleteLogStoreResponse DeleteLogStoreSync(DeleteLogStoreRequest req)
+        {
+            return InternalRequestAsync<DeleteLogStoreResponse>(req, "DeleteLogStore")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2913,6 +2982,27 @@ namespace TencentCloud.Teo.V20220901
         public DescribeLogAnalysisStatisticsResponse DescribeLogAnalysisStatisticsSync(DescribeLogAnalysisStatisticsRequest req)
         {
             return InternalRequestAsync<DescribeLogAnalysisStatisticsResponse>(req, "DescribeLogAnalysisStatistics")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 通过本接口查询 EdgeOne 日志库列表，支持通过日志库 ID（log-store-id）, 日志类型（log-type）， 数据区域（area）等多个查询条件进行数据过滤，查询支持分页。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogStoresRequest"/></param>
+        /// <returns><see cref="DescribeLogStoresResponse"/></returns>
+        public Task<DescribeLogStoresResponse> DescribeLogStores(DescribeLogStoresRequest req)
+        {
+            return InternalRequestAsync<DescribeLogStoresResponse>(req, "DescribeLogStores");
+        }
+
+        /// <summary>
+        /// 通过本接口查询 EdgeOne 日志库列表，支持通过日志库 ID（log-store-id）, 日志类型（log-type）， 数据区域（area）等多个查询条件进行数据过滤，查询支持分页。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogStoresRequest"/></param>
+        /// <returns><see cref="DescribeLogStoresResponse"/></returns>
+        public DescribeLogStoresResponse DescribeLogStoresSync(DescribeLogStoresRequest req)
+        {
+            return InternalRequestAsync<DescribeLogStoresResponse>(req, "DescribeLogStores")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -4826,6 +4916,31 @@ namespace TencentCloud.Teo.V20220901
         public ModifyLoadBalancerResponse ModifyLoadBalancerSync(ModifyLoadBalancerRequest req)
         {
             return InternalRequestAsync<ModifyLoadBalancerResponse>(req, "ModifyLoadBalancer")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 通过本接口修改日志库。
+        /// 根据站点ID （ZoneId）和日志库 ID（LogStoreId）可指定修改对应日志库的配置，待修改的日志库 ID 可通过 `DescribeLogStores` 接口进行查询。
+        /// 当前可支持修改日志库内日志留存时长（RetentionDays）。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogStoreRequest"/></param>
+        /// <returns><see cref="ModifyLogStoreResponse"/></returns>
+        public Task<ModifyLogStoreResponse> ModifyLogStore(ModifyLogStoreRequest req)
+        {
+            return InternalRequestAsync<ModifyLogStoreResponse>(req, "ModifyLogStore");
+        }
+
+        /// <summary>
+        /// 通过本接口修改日志库。
+        /// 根据站点ID （ZoneId）和日志库 ID（LogStoreId）可指定修改对应日志库的配置，待修改的日志库 ID 可通过 `DescribeLogStores` 接口进行查询。
+        /// 当前可支持修改日志库内日志留存时长（RetentionDays）。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogStoreRequest"/></param>
+        /// <returns><see cref="ModifyLogStoreResponse"/></returns>
+        public ModifyLogStoreResponse ModifyLogStoreSync(ModifyLogStoreRequest req)
+        {
+            return InternalRequestAsync<ModifyLogStoreResponse>(req, "ModifyLogStore")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -23,25 +23,25 @@ namespace TencentCloud.Waf.V20180125.Models
     {
         
         /// <summary>
-        /// 攻击日志的详情内容
+        /// <p>攻击日志的详情内容</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }
 
         /// <summary>
-        /// CLS返回内容
+        /// <p>日志文件名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileName")]
         public string FileName{ get; set; }
 
         /// <summary>
-        /// CLS返回内容
+        /// <p>日志来源</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Source")]
         public string Source{ get; set; }
 
         /// <summary>
-        /// CLS返回内容
+        /// <p>日志时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TimeStamp")]
         public string TimeStamp{ get; set; }

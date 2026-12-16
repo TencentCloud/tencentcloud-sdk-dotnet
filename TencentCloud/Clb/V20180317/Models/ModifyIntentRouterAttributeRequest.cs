@@ -58,6 +58,12 @@ namespace TencentCloud.Clb.V20180317.Models
         [Newtonsoft.Json.JsonProperty("DecisionModelConfig")]
         public IntentRouterDecisionModelConfig DecisionModelConfig{ get; set; }
 
+        /// <summary>
+        /// <p>兜底置信度阈值，范围 [0, 1]。</p><p>取值范围：[0, 1]</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DecisionThreshold")]
+        public float? DecisionThreshold{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -70,6 +76,7 @@ namespace TencentCloud.Clb.V20180317.Models
             this.SetParamSimple(map, prefix + "RouterDescribe", this.RouterDescribe);
             this.SetParamArrayObj(map, prefix + "Tiers.", this.Tiers);
             this.SetParamObj(map, prefix + "DecisionModelConfig.", this.DecisionModelConfig);
+            this.SetParamSimple(map, prefix + "DecisionThreshold", this.DecisionThreshold);
         }
     }
 }

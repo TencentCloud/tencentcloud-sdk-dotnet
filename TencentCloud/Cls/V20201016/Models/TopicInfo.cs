@@ -196,6 +196,12 @@ namespace TencentCloud.Cls.V20201016.Models
         [Newtonsoft.Json.JsonProperty("NewBillingMode")]
         public ulong? NewBillingMode{ get; set; }
 
+        /// <summary>
+        /// <p>是否开启查询记录日志</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EnableClsAuditLog")]
+        public bool? EnableClsAuditLog{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -231,6 +237,7 @@ namespace TencentCloud.Cls.V20201016.Models
             this.SetParamSimple(map, prefix + "IsSourceFrom", this.IsSourceFrom);
             this.SetParamSimple(map, prefix + "BillingMode", this.BillingMode);
             this.SetParamSimple(map, prefix + "NewBillingMode", this.NewBillingMode);
+            this.SetParamSimple(map, prefix + "EnableClsAuditLog", this.EnableClsAuditLog);
         }
     }
 }

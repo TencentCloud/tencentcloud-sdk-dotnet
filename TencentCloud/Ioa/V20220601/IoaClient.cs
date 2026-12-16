@@ -25,7 +25,7 @@ namespace TencentCloud.Ioa.V20220601
 
        private const string endpoint = "ioa.tencentcloudapi.com";
        private const string version = "2022-06-01";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1554";
 
         /// <summary>
         /// Client constructor.
@@ -51,7 +51,7 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// saas版本，创建/修改业务资源后，调用绑定连接器接口,私有化调用path为：capi/GatewayResource/BindBusinessResourceConnectorGroup
+        /// saas版本，创建/修改业务资源后，调用绑定连接器接口，私有化调用path为：capi/GatewayResource/BindBusinessResourceConnectorGroup
         /// </summary>
         /// <param name="req"><see cref="BindBusinessResourceConnectorGroupRequest"/></param>
         /// <returns><see cref="BindBusinessResourceConnectorGroupResponse"/></returns>
@@ -61,7 +61,7 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// saas版本，创建/修改业务资源后，调用绑定连接器接口,私有化调用path为：capi/GatewayResource/BindBusinessResourceConnectorGroup
+        /// saas版本，创建/修改业务资源后，调用绑定连接器接口，私有化调用path为：capi/GatewayResource/BindBusinessResourceConnectorGroup
         /// </summary>
         /// <param name="req"><see cref="BindBusinessResourceConnectorGroupRequest"/></param>
         /// <returns><see cref="BindBusinessResourceConnectorGroupResponse"/></returns>

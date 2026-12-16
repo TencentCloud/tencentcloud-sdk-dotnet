@@ -25,7 +25,7 @@ namespace TencentCloud.Trtc.V20190722
 
        private const string endpoint = "trtc.tencentcloudapi.com";
        private const string version = "2019-07-22";
-       private const string sdkVersion = "SDK_NET_3.0.1552";
+       private const string sdkVersion = "SDK_NET_3.0.1554";
 
         /// <summary>
         /// Client constructor.
@@ -286,6 +286,27 @@ namespace TencentCloud.Trtc.V20190722
         public CreateCloudTranscriptionResponse CreateCloudTranscriptionSync(CreateCloudTranscriptionRequest req)
         {
             return InternalRequestAsync<CreateCloudTranscriptionResponse>(req, "CreateCloudTranscription")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 图片同步内容理解接口
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageModerationSyncRequest"/></param>
+        /// <returns><see cref="CreateImageModerationSyncResponse"/></returns>
+        public Task<CreateImageModerationSyncResponse> CreateImageModerationSync(CreateImageModerationSyncRequest req)
+        {
+            return InternalRequestAsync<CreateImageModerationSyncResponse>(req, "CreateImageModerationSync");
+        }
+
+        /// <summary>
+        /// 图片同步内容理解接口
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageModerationSyncRequest"/></param>
+        /// <returns><see cref="CreateImageModerationSyncResponse"/></returns>
+        public CreateImageModerationSyncResponse CreateImageModerationSyncSync(CreateImageModerationSyncRequest req)
+        {
+            return InternalRequestAsync<CreateImageModerationSyncResponse>(req, "CreateImageModerationSync")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

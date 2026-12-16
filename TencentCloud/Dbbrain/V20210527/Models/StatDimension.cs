@@ -23,18 +23,13 @@ namespace TencentCloud.Dbbrain.V20210527.Models
     {
         
         /// <summary>
-        /// 维度名称，目前仅支持：SqlTag。
+        /// <p>维度名称，目前仅支持：SqlTag。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Dimension")]
         public string Dimension{ get; set; }
 
         /// <summary>
-        /// SQL 标签过滤与统计信息
-        /// 示例：
-        /// 
-        /// 示例 1：[p=position] 统计包含 p=position 标签的 SQL 会话。
-        /// 示例 2：[p] 统计包含 p 标签的 SQL 会话。
-        /// 示例 3：[p=position, c=idCard] 统计同时包含 p=position 标签和 c=idCard 标签的 SQL 会话。
+        /// <p>SQL 标签过滤与统计信息。示例：[&quot;p=position&quot;,&quot;c=idCard&quot;]。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public string[] Data{ get; set; }

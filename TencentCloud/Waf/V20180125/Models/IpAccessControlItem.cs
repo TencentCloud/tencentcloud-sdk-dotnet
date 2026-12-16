@@ -71,7 +71,7 @@ namespace TencentCloud.Waf.V20180125.Models
         public long? ValidStatus{ get; set; }
 
         /// <summary>
-        /// 55000001
+        /// 黑白名单规则ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleId")]
         public ulong? RuleId{ get; set; }

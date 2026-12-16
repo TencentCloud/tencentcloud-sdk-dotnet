@@ -23,7 +23,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// 列名
+        /// 列名，可通过 GetTable 接口获取（返回 Table.Columns[].Name）
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ColumnName")]
         public string ColumnName{ get; set; }

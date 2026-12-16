@@ -23,7 +23,7 @@ namespace TencentCloud.Waf.V20180125.Models
     {
         
         /// <summary>
-        /// 操作成功
+        /// 批量自定义规则列表数据
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public BatchCustomRuleListData Data{ get; set; }

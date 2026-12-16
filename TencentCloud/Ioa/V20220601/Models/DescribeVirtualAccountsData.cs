@@ -58,7 +58,7 @@ namespace TencentCloud.Ioa.V20220601.Models
         public string GroupName{ get; set; }
 
         /// <summary>
-        /// <p>关联服务器名称(只支持32位)</p>
+        /// <p>账户 ID（只支持 32 位）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccountId")]

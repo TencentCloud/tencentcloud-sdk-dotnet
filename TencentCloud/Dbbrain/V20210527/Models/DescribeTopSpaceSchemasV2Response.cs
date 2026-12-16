@@ -44,6 +44,13 @@ namespace TencentCloud.Dbbrain.V20210527.Models
         public MongoDBSchemaSpaceItem[] MongodbObjects{ get; set; }
 
         /// <summary>
+        /// <p>SQL Server 产品库级空间对象列表。当产品为 sqlserver 时返回。字段结构与 MysqlSpaceObjectItem 同构，库级查询额外返回 LogLength（日志空间，MB）。</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SqlServerObjects")]
+        public SqlServerSpaceObjectItem[] SqlServerObjects{ get; set; }
+
+        /// <summary>
         /// <p>数据采集时间戳（秒）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timestamp")]
@@ -64,6 +71,7 @@ namespace TencentCloud.Dbbrain.V20210527.Models
             this.SetParamArrayObj(map, prefix + "MysqlObjects.", this.MysqlObjects);
             this.SetParamArrayObj(map, prefix + "PostgresObjects.", this.PostgresObjects);
             this.SetParamArrayObj(map, prefix + "MongodbObjects.", this.MongodbObjects);
+            this.SetParamArrayObj(map, prefix + "SqlServerObjects.", this.SqlServerObjects);
             this.SetParamSimple(map, prefix + "Timestamp", this.Timestamp);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }

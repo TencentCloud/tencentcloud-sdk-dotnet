@@ -236,6 +236,12 @@ namespace TencentCloud.Rum.V20210622.Models
         [Newtonsoft.Json.JsonProperty("Tags")]
         public StringKeyValue[] Tags{ get; set; }
 
+        /// <summary>
+        /// <p>原始URL</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RawResourceUrl")]
+        public string RawResourceUrl{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -277,6 +283,7 @@ namespace TencentCloud.Rum.V20210622.Models
             this.SetParamArrayObj(map, prefix + "EventProperties.", this.EventProperties);
             this.SetParamArrayObj(map, prefix + "ExceptionStacks.", this.ExceptionStacks);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
+            this.SetParamSimple(map, prefix + "RawResourceUrl", this.RawResourceUrl);
         }
     }
 }
