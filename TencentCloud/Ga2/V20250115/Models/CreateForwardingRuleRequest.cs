@@ -59,13 +59,13 @@ namespace TencentCloud.Ga2.V20250115.Models
         public OriginHeader[] OriginHeaders{ get; set; }
 
         /// <summary>
-        /// <p>是否开启回源sni。</p><p>默认值：False</p><p>当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+        /// <p>是否开启回源sni。</p><p>默认值：True</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnableOriginSni")]
         public bool? EnableOriginSni{ get; set; }
 
         /// <summary>
-        /// <p>回源sni。</p><p>入参限制：长度不能超过80。</p><p>当EnableOriginSni为True时，此字段必传。当RuleActions.RuleActionType是ForwardGroup时，此字段必传。</p>
+        /// <p>回源sni。长度不能超过80。</p><p>默认值：$host</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OriginSni")]
         public string OriginSni{ get; set; }

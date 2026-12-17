@@ -24,17 +24,21 @@ namespace TencentCloud.Ga2.V20250115.Models
         
         /// <summary>
         /// <p>七层转发规则条件类型</p><p>枚举值：</p><ul><li>Path： Path</li></ul>
-        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleConditionType")]
         public string RuleConditionType{ get; set; }
 
         /// <summary>
-        /// <p>七层转发规则条件值</p><p>参数格式：格式必须满足正则表达：^[a-zA-Z0-9_.-/]{1,80}$</p><p>数组长度不能超过1。</p>
-        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// <p>七层转发规则条件值</p><p>参数格式：当 PathMatchType 为 LEGACY 时，只允许大小写字母、数字及 $ - _ . + / &amp; ~ @ : 单引号；当 PathMatchType 为 REGEX 或 REGEX_IGNORE_CASE 时，为 PCRE 兼容的正则表达式（不带 ~ 前缀），只允许大小写字母、数字及 . - _ / = ? ~ ^ * $ : ( ) [ ] + | ! &amp; 单引号 @ 反斜杠；</p><p>入参限制：数组长度不能超过1</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleConditionValue")]
         public string[] RuleConditionValue{ get; set; }
+
+        /// <summary>
+        /// <p>七层转发规则路径匹配类型</p><p>枚举值：</p><ul><li>LEGACY： 精确匹配</li><li>REGEX： 正则匹配（区分大小写）</li><li>REGEX_IGNORE_CASE： 正则匹配（不区分大小写）</li></ul><p>默认值：LEGACY</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PathMatchType")]
+        public string PathMatchType{ get; set; }
 
 
         /// <summary>
@@ -44,6 +48,7 @@ namespace TencentCloud.Ga2.V20250115.Models
         {
             this.SetParamSimple(map, prefix + "RuleConditionType", this.RuleConditionType);
             this.SetParamArraySimple(map, prefix + "RuleConditionValue.", this.RuleConditionValue);
+            this.SetParamSimple(map, prefix + "PathMatchType", this.PathMatchType);
         }
     }
 }

@@ -25,7 +25,7 @@ namespace TencentCloud.Cngw.V20230418
 
        private const string endpoint = "cngw.tencentcloudapi.com";
        private const string version = "2023-04-18";
-       private const string sdkVersion = "SDK_NET_3.0.1553";
+       private const string sdkVersion = "SDK_NET_3.0.1555";
 
         /// <summary>
         /// Client constructor.
@@ -248,6 +248,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 创建AI网关模型访问组。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAIGWMAGRequest"/></param>
+        /// <returns><see cref="CreateAIGWMAGResponse"/></returns>
+        public Task<CreateAIGWMAGResponse> CreateAIGWMAG(CreateAIGWMAGRequest req)
+        {
+            return InternalRequestAsync<CreateAIGWMAGResponse>(req, "CreateAIGWMAG");
+        }
+
+        /// <summary>
+        /// 创建AI网关模型访问组。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAIGWMAGRequest"/></param>
+        /// <returns><see cref="CreateAIGWMAGResponse"/></returns>
+        public CreateAIGWMAGResponse CreateAIGWMAGSync(CreateAIGWMAGRequest req)
+        {
+            return InternalRequestAsync<CreateAIGWMAGResponse>(req, "CreateAIGWMAG")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 创建AI网关配额
         /// 
         /// 支持消费者和消费者组配额。组配额要求网关版本不低于 3.9.8、组处于 active 且不是系统未分组节点；允许超过上下级预算建议保存。
@@ -355,6 +376,27 @@ namespace TencentCloud.Cngw.V20230418
         public CreateCloudNativeAPIGatewayLLMModelAPIResponse CreateCloudNativeAPIGatewayLLMModelAPISync(CreateCloudNativeAPIGatewayLLMModelAPIRequest req)
         {
             return InternalRequestAsync<CreateCloudNativeAPIGatewayLLMModelAPIResponse>(req, "CreateCloudNativeAPIGatewayLLMModelAPI")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建AI网关模型单价配置
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayLLMModelPriceRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayLLMModelPriceResponse"/></returns>
+        public Task<CreateCloudNativeAPIGatewayLLMModelPriceResponse> CreateCloudNativeAPIGatewayLLMModelPrice(CreateCloudNativeAPIGatewayLLMModelPriceRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayLLMModelPriceResponse>(req, "CreateCloudNativeAPIGatewayLLMModelPrice");
+        }
+
+        /// <summary>
+        /// 创建AI网关模型单价配置
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayLLMModelPriceRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayLLMModelPriceResponse"/></returns>
+        public CreateCloudNativeAPIGatewayLLMModelPriceResponse CreateCloudNativeAPIGatewayLLMModelPriceSync(CreateCloudNativeAPIGatewayLLMModelPriceRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayLLMModelPriceResponse>(req, "CreateCloudNativeAPIGatewayLLMModelPrice")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -514,6 +556,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 删除AI网关模型访问组。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAIGWMAGRequest"/></param>
+        /// <returns><see cref="DeleteAIGWMAGResponse"/></returns>
+        public Task<DeleteAIGWMAGResponse> DeleteAIGWMAG(DeleteAIGWMAGRequest req)
+        {
+            return InternalRequestAsync<DeleteAIGWMAGResponse>(req, "DeleteAIGWMAG");
+        }
+
+        /// <summary>
+        /// 删除AI网关模型访问组。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAIGWMAGRequest"/></param>
+        /// <returns><see cref="DeleteAIGWMAGResponse"/></returns>
+        public DeleteAIGWMAGResponse DeleteAIGWMAGSync(DeleteAIGWMAGRequest req)
+        {
+            return InternalRequestAsync<DeleteAIGWMAGResponse>(req, "DeleteAIGWMAG")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除AI网关配额
         /// 
         /// 按规则 Id 删除 Consumer 或 ConsumerGroup 配额；组织失效后仍可删除其规则。成功无业务 Result 字段。
@@ -665,6 +728,27 @@ namespace TencentCloud.Cngw.V20230418
         public DeleteCloudNativeAPIGatewayLLMModelAPIResponse DeleteCloudNativeAPIGatewayLLMModelAPISync(DeleteCloudNativeAPIGatewayLLMModelAPIRequest req)
         {
             return InternalRequestAsync<DeleteCloudNativeAPIGatewayLLMModelAPIResponse>(req, "DeleteCloudNativeAPIGatewayLLMModelAPI")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除AI网关LLM模型单价配置
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayLLMModelPriceRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayLLMModelPriceResponse"/></returns>
+        public Task<DeleteCloudNativeAPIGatewayLLMModelPriceResponse> DeleteCloudNativeAPIGatewayLLMModelPrice(DeleteCloudNativeAPIGatewayLLMModelPriceRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayLLMModelPriceResponse>(req, "DeleteCloudNativeAPIGatewayLLMModelPrice");
+        }
+
+        /// <summary>
+        /// 删除AI网关LLM模型单价配置
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayLLMModelPriceRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayLLMModelPriceResponse"/></returns>
+        public DeleteCloudNativeAPIGatewayLLMModelPriceResponse DeleteCloudNativeAPIGatewayLLMModelPriceSync(DeleteCloudNativeAPIGatewayLLMModelPriceRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayLLMModelPriceResponse>(req, "DeleteCloudNativeAPIGatewayLLMModelPrice")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -991,6 +1075,69 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 查询已启用且当前引擎兼容的多模态模型计费目录，用于选择模型、计价单位及固定计费项。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWLLMModelBillingCatalogsRequest"/></param>
+        /// <returns><see cref="DescribeAIGWLLMModelBillingCatalogsResponse"/></returns>
+        public Task<DescribeAIGWLLMModelBillingCatalogsResponse> DescribeAIGWLLMModelBillingCatalogs(DescribeAIGWLLMModelBillingCatalogsRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWLLMModelBillingCatalogsResponse>(req, "DescribeAIGWLLMModelBillingCatalogs");
+        }
+
+        /// <summary>
+        /// 查询已启用且当前引擎兼容的多模态模型计费目录，用于选择模型、计价单位及固定计费项。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWLLMModelBillingCatalogsRequest"/></param>
+        /// <returns><see cref="DescribeAIGWLLMModelBillingCatalogsResponse"/></returns>
+        public DescribeAIGWLLMModelBillingCatalogsResponse DescribeAIGWLLMModelBillingCatalogsSync(DescribeAIGWLLMModelBillingCatalogsRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWLLMModelBillingCatalogsResponse>(req, "DescribeAIGWLLMModelBillingCatalogs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询模型访问组详情。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWMAGRequest"/></param>
+        /// <returns><see cref="DescribeAIGWMAGResponse"/></returns>
+        public Task<DescribeAIGWMAGResponse> DescribeAIGWMAG(DescribeAIGWMAGRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWMAGResponse>(req, "DescribeAIGWMAG");
+        }
+
+        /// <summary>
+        /// 查询模型访问组详情。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWMAGRequest"/></param>
+        /// <returns><see cref="DescribeAIGWMAGResponse"/></returns>
+        public DescribeAIGWMAGResponse DescribeAIGWMAGSync(DescribeAIGWMAGRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWMAGResponse>(req, "DescribeAIGWMAG")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询模型访问组列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWMAGListRequest"/></param>
+        /// <returns><see cref="DescribeAIGWMAGListResponse"/></returns>
+        public Task<DescribeAIGWMAGListResponse> DescribeAIGWMAGList(DescribeAIGWMAGListRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWMAGListResponse>(req, "DescribeAIGWMAGList");
+        }
+
+        /// <summary>
+        /// 查询模型访问组列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAIGWMAGListRequest"/></param>
+        /// <returns><see cref="DescribeAIGWMAGListResponse"/></returns>
+        public DescribeAIGWMAGListResponse DescribeAIGWMAGListSync(DescribeAIGWMAGListRequest req)
+        {
+            return InternalRequestAsync<DescribeAIGWMAGListResponse>(req, "DescribeAIGWMAGList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询云原生网关服务和路由列表
         /// </summary>
         /// <param name="req"><see cref="DescribeCNGWServicesWithRoutesRequest"/></param>
@@ -1255,6 +1402,27 @@ namespace TencentCloud.Cngw.V20230418
         public DescribeCloudNativeAPIGatewayLLMModelAPIsResponse DescribeCloudNativeAPIGatewayLLMModelAPIsSync(DescribeCloudNativeAPIGatewayLLMModelAPIsRequest req)
         {
             return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMModelAPIsResponse>(req, "DescribeCloudNativeAPIGatewayLLMModelAPIs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询 AI 网关LLM模型单价列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMModelPriceListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMModelPriceListResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayLLMModelPriceListResponse> DescribeCloudNativeAPIGatewayLLMModelPriceList(DescribeCloudNativeAPIGatewayLLMModelPriceListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMModelPriceListResponse>(req, "DescribeCloudNativeAPIGatewayLLMModelPriceList");
+        }
+
+        /// <summary>
+        /// 查询 AI 网关LLM模型单价列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMModelPriceListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMModelPriceListResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayLLMModelPriceListResponse DescribeCloudNativeAPIGatewayLLMModelPriceListSync(DescribeCloudNativeAPIGatewayLLMModelPriceListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMModelPriceListResponse>(req, "DescribeCloudNativeAPIGatewayLLMModelPriceList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1739,6 +1907,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 修改AI网关模型访问组。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAIGWMAGRequest"/></param>
+        /// <returns><see cref="ModifyAIGWMAGResponse"/></returns>
+        public Task<ModifyAIGWMAGResponse> ModifyAIGWMAG(ModifyAIGWMAGRequest req)
+        {
+            return InternalRequestAsync<ModifyAIGWMAGResponse>(req, "ModifyAIGWMAG");
+        }
+
+        /// <summary>
+        /// 修改AI网关模型访问组。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAIGWMAGRequest"/></param>
+        /// <returns><see cref="ModifyAIGWMAGResponse"/></returns>
+        public ModifyAIGWMAGResponse ModifyAIGWMAGSync(ModifyAIGWMAGRequest req)
+        {
+            return InternalRequestAsync<ModifyAIGWMAGResponse>(req, "ModifyAIGWMAG")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改AI网关配额
         /// 
         /// 根据规则 Id 修改，不能更换资源绑定。除 GatewayId、Id 外均可选；仅停用时可清理失效组规则。ConsumerGroup 只支持 Reject，修改规则不强校验上下级分配预算。
@@ -1844,6 +2033,27 @@ namespace TencentCloud.Cngw.V20230418
         public ModifyCloudNativeAPIGatewayLLMModelAPIResponse ModifyCloudNativeAPIGatewayLLMModelAPISync(ModifyCloudNativeAPIGatewayLLMModelAPIRequest req)
         {
             return InternalRequestAsync<ModifyCloudNativeAPIGatewayLLMModelAPIResponse>(req, "ModifyCloudNativeAPIGatewayLLMModelAPI")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改 LLM 模型单价配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayLLMModelPriceRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayLLMModelPriceResponse"/></returns>
+        public Task<ModifyCloudNativeAPIGatewayLLMModelPriceResponse> ModifyCloudNativeAPIGatewayLLMModelPrice(ModifyCloudNativeAPIGatewayLLMModelPriceRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayLLMModelPriceResponse>(req, "ModifyCloudNativeAPIGatewayLLMModelPrice");
+        }
+
+        /// <summary>
+        /// 修改 LLM 模型单价配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayLLMModelPriceRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayLLMModelPriceResponse"/></returns>
+        public ModifyCloudNativeAPIGatewayLLMModelPriceResponse ModifyCloudNativeAPIGatewayLLMModelPriceSync(ModifyCloudNativeAPIGatewayLLMModelPriceRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayLLMModelPriceResponse>(req, "ModifyCloudNativeAPIGatewayLLMModelPrice")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -23,13 +23,13 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// 云联网策略路由下一跳信息
+        /// <p>云联网策略路由下一跳信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CcnPolicyBasedRoutingRuleSet")]
         public CcnPolicyBasedRoutingRule[] CcnPolicyBasedRoutingRuleSet{ get; set; }
 
         /// <summary>
-        /// 符合条件的对象数
+        /// <p>符合条件的对象数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }

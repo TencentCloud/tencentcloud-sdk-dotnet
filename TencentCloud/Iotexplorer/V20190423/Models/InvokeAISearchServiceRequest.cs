@@ -35,16 +35,64 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         public string DeviceName{ get; set; }
 
         /// <summary>
-        /// <p>自然语言查询</p>
+        /// <p>用户输入的自然语言检索文本</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Query")]
         public string Query{ get; set; }
 
         /// <summary>
-        /// <p>搜索结果总结的语言类型，支持的类型有：en-US、zh-CN、id-ID、th-TH</p>
+        /// <p>是否需要返回搜索结果的总结文本</p><p>枚举值：</p><ul><li>true： 返回搜索结果总结（默认）</li><li>false： 不返回搜索结果总结</li></ul><p>默认值：true</p><p>开启该功能会略微增大响应时延</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EnableSummary")]
+        public bool? EnableSummary{ get; set; }
+
+        /// <summary>
+        /// <p>搜索结果总结的语言类型</p><p>枚举值：</p><ul><li>zh-CN： 简体中文</li><li>en-US： 英语</li><li>id-ID： 印度尼西亚语</li><li>th-TH： 泰语</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SummaryLang")]
         public string SummaryLang{ get; set; }
+
+        /// <summary>
+        /// <p>搜索模式</p><p>枚举值：</p><ul><li>1： 高级搜索（默认）</li><li>2： 快速搜索（响应速度更快，但精度低于高级搜索）</li></ul><p>默认值：1</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SearchMode")]
+        public long? SearchMode{ get; set; }
+
+        /// <summary>
+        /// <p>时区</p><p>参数格式：填写符合 IANA 标准的时区，例如：Asia/Shanghai、Asia/Bangkok</p><p>默认值：Asia/Shanghai</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
+        public string TimeZone{ get; set; }
+
+        /// <summary>
+        /// <p>搜索范围的开始时间 UNIX 时间戳</p><p>单位：毫秒</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StartTimeMs")]
+        public long? StartTimeMs{ get; set; }
+
+        /// <summary>
+        /// <p>搜索范围的结束时间 UNIX 时间戳</p><p>单位：毫秒</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EndTimeMs")]
+        public long? EndTimeMs{ get; set; }
+
+        /// <summary>
+        /// <p>搜索结果的排序方式</p><p>枚举值：</p><ul><li>CORRELATION： 按相关性（默认）</li><li>TIME_ASC： 按时间升序</li><li>TIME_DESC： 按时间降序</li></ul><p>默认值：CORRELATION</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Order")]
+        public string Order{ get; set; }
+
+        /// <summary>
+        /// <p>最终输出的结果条数</p><p>非语义类型的检索意图（例如仅时间条件的 Query “昨天的视频”），最多返回 1000 条；语义类型的检索意图，最多返回 100 条。设置 Limit 不影响搜索结果总结中体现的实际检索到的结果数。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Limit")]
+        public long? Limit{ get; set; }
+
+        /// <summary>
+        /// <p>是否输出原始任务信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WithTaskInfo")]
+        public bool? WithTaskInfo{ get; set; }
 
         /// <summary>
         /// <p>通道ID</p>
@@ -53,64 +101,16 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         public ulong? ChannelId{ get; set; }
 
         /// <summary>
-        /// <p>是否需要返回总结，默认为True；  开启后会加大接口响应时长</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("EnableSummary")]
-        public bool? EnableSummary{ get; set; }
-
-        /// <summary>
-        /// <p>开始时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("StartTimeMs")]
-        public long? StartTimeMs{ get; set; }
-
-        /// <summary>
-        /// <p>结束时间。</p><p>注：</p><ol><li>单位为毫秒（ms）</li><li>如果同时指定了StartTimeMs与EndTimeMs，时间区间不能大于7天；如果只指定其中一个（例如只指定StartTimeMs，则查询自StartTimeMs后1天内的数据， 反之EndTimeMs也一样）</li><li>只要指定了其中一个参数，接口则会忽略Query参数中关于时间的描述；（例如Query为&quot;过去三天关于猫咪的视频&quot;， 则会将&quot;过去三天忽略&quot;）</li></ol>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("EndTimeMs")]
-        public long? EndTimeMs{ get; set; }
-
-        /// <summary>
-        /// <p>时区。默认值：Asia/Shanghai</p><p>注：<br>符合iana标准 https://www.iana.org/time-zones，例如Asia/Shanghai、Asia/Bangkok</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("TimeZone")]
-        public string TimeZone{ get; set; }
-
-        /// <summary>
-        /// <p>取值为1表示高级搜索，取值为2表示简单搜索，默认为1</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("SearchMode")]
-        public long? SearchMode{ get; set; }
-
-        /// <summary>
-        /// <p>最终输出的条数；仅当SearchMode为2时支持自定义设置，默认为50</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Limit")]
-        public long? Limit{ get; set; }
-
-        /// <summary>
-        /// <p>向量搜索的相似度搜索半径，取值范围[-1, 1]；仅当SearchMode为2时支持自定义设置，默认为0.5</p>
+        /// <p>向量搜索的相似度搜索半径</p><p>此参数已废弃</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VectorSearchRadius")]
         public float? VectorSearchRadius{ get; set; }
 
         /// <summary>
-        /// <p>指定向量搜索最相似的 Top K；仅当SearchMode为2时支持自定义设置，默认为100</p>
+        /// <p>指定向量搜索最相似的 Top K</p><p>此参数已废弃</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VectorSearchTopK")]
         public long? VectorSearchTopK{ get; set; }
-
-        /// <summary>
-        /// <p>搜索结果的排序方式，可选值：</p><ul><li><code>CORRELATION</code>：按相关性（默认）</li><li><code>TIME_ASC</code>：按时间升序</li><li><code>TIME_DESC</code>：按时间降序</li></ul>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Order")]
-        public string Order{ get; set; }
-
-        /// <summary>
-        /// <p>是否输出原始任务信息</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("WithTaskInfo")]
-        public bool? WithTaskInfo{ get; set; }
 
 
         /// <summary>
@@ -121,18 +121,18 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
             this.SetParamSimple(map, prefix + "ProductId", this.ProductId);
             this.SetParamSimple(map, prefix + "DeviceName", this.DeviceName);
             this.SetParamSimple(map, prefix + "Query", this.Query);
-            this.SetParamSimple(map, prefix + "SummaryLang", this.SummaryLang);
-            this.SetParamSimple(map, prefix + "ChannelId", this.ChannelId);
             this.SetParamSimple(map, prefix + "EnableSummary", this.EnableSummary);
+            this.SetParamSimple(map, prefix + "SummaryLang", this.SummaryLang);
+            this.SetParamSimple(map, prefix + "SearchMode", this.SearchMode);
+            this.SetParamSimple(map, prefix + "TimeZone", this.TimeZone);
             this.SetParamSimple(map, prefix + "StartTimeMs", this.StartTimeMs);
             this.SetParamSimple(map, prefix + "EndTimeMs", this.EndTimeMs);
-            this.SetParamSimple(map, prefix + "TimeZone", this.TimeZone);
-            this.SetParamSimple(map, prefix + "SearchMode", this.SearchMode);
+            this.SetParamSimple(map, prefix + "Order", this.Order);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
+            this.SetParamSimple(map, prefix + "WithTaskInfo", this.WithTaskInfo);
+            this.SetParamSimple(map, prefix + "ChannelId", this.ChannelId);
             this.SetParamSimple(map, prefix + "VectorSearchRadius", this.VectorSearchRadius);
             this.SetParamSimple(map, prefix + "VectorSearchTopK", this.VectorSearchTopK);
-            this.SetParamSimple(map, prefix + "Order", this.Order);
-            this.SetParamSimple(map, prefix + "WithTaskInfo", this.WithTaskInfo);
         }
     }
 }

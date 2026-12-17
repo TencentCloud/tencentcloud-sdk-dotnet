@@ -23,13 +23,13 @@ namespace TencentCloud.Nexa.V20260713.Models
     {
         
         /// <summary>
-        /// <p>是否开通 AI 计算引擎。开通作为创建流程的阻塞子步骤，实例需等 AI 引擎就绪后才置为 running，开通失败实例进入 blocked。</p>
+        /// 是否开通AI计算引擎
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
-        /// <p>AI 计算引擎使用的安全组ID列表，元素格式为 sg- 加 1-40 位字母或数字，最多 5 个，重复项自动去重；不传时使用平台默认配置。格式非法或超过 5 个返回 InvalidParameterValue.SecurityGroupIds。</p>
+        /// AI计算引擎使用的安全组ID列表，不传使用平台默认配置
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }

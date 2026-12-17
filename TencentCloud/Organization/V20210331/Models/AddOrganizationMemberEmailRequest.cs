@@ -23,28 +23,34 @@ namespace TencentCloud.Organization.V20210331.Models
     {
         
         /// <summary>
-        /// 成员Uin。
+        /// <p>成员Uin。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MemberUin")]
         public long? MemberUin{ get; set; }
 
         /// <summary>
-        /// 邮箱地址。
+        /// <p>邮箱地址。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
-        /// 国际区号。
+        /// <p>国际区号。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
-        /// 手机号。
+        /// <p>手机号。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Phone")]
         public string Phone{ get; set; }
+
+        /// <summary>
+        /// <p>是否同步联系手机</p><p>枚举值：</p><ul><li>true： 同步</li><li>false： 不同步</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsSyncReceiver")]
+        public bool? IsSyncReceiver{ get; set; }
 
 
         /// <summary>
@@ -56,6 +62,7 @@ namespace TencentCloud.Organization.V20210331.Models
             this.SetParamSimple(map, prefix + "Email", this.Email);
             this.SetParamSimple(map, prefix + "CountryCode", this.CountryCode);
             this.SetParamSimple(map, prefix + "Phone", this.Phone);
+            this.SetParamSimple(map, prefix + "IsSyncReceiver", this.IsSyncReceiver);
         }
     }
 }

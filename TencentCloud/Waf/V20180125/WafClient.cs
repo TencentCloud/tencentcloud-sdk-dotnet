@@ -25,7 +25,7 @@ namespace TencentCloud.Waf.V20180125
 
        private const string endpoint = "waf.tencentcloudapi.com";
        private const string version = "2018-01-25";
-       private const string sdkVersion = "SDK_NET_3.0.1554";
+       private const string sdkVersion = "SDK_NET_3.0.1555";
 
         /// <summary>
         /// Client constructor.
@@ -177,6 +177,27 @@ namespace TencentCloud.Waf.V20180125
         }
 
         /// <summary>
+        /// 添加自定义拦截页面，每个用户最多允许添加5个自定义拦截页面，添加完后需要审核通过才可以应用到域名。
+        /// </summary>
+        /// <param name="req"><see cref="AddBlockPageRequest"/></param>
+        /// <returns><see cref="AddBlockPageResponse"/></returns>
+        public Task<AddBlockPageResponse> AddBlockPage(AddBlockPageRequest req)
+        {
+            return InternalRequestAsync<AddBlockPageResponse>(req, "AddBlockPage");
+        }
+
+        /// <summary>
+        /// 添加自定义拦截页面，每个用户最多允许添加5个自定义拦截页面，添加完后需要审核通过才可以应用到域名。
+        /// </summary>
+        /// <param name="req"><see cref="AddBlockPageRequest"/></param>
+        /// <returns><see cref="AddBlockPageResponse"/></returns>
+        public AddBlockPageResponse AddBlockPageSync(AddBlockPageRequest req)
+        {
+            return InternalRequestAsync<AddBlockPageResponse>(req, "AddBlockPage")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 添加一键bypass能力支持,直接添加APPID
         /// </summary>
         /// <param name="req"><see cref="AddBypassAllRuleRequest"/></param>
@@ -278,6 +299,27 @@ namespace TencentCloud.Waf.V20180125
         public AddLLMSdkAccessResponse AddLLMSdkAccessSync(AddLLMSdkAccessRequest req)
         {
             return InternalRequestAsync<AddLLMSdkAccessResponse>(req, "AddLLMSdkAccess")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 添加自定义响应页面，每个用户最多允许添加5个自定义响应页面，添加完后需要审核通过才可以应用到域名。
+        /// </summary>
+        /// <param name="req"><see cref="AddResponsePageRequest"/></param>
+        /// <returns><see cref="AddResponsePageResponse"/></returns>
+        public Task<AddResponsePageResponse> AddResponsePage(AddResponsePageRequest req)
+        {
+            return InternalRequestAsync<AddResponsePageResponse>(req, "AddResponsePage");
+        }
+
+        /// <summary>
+        /// 添加自定义响应页面，每个用户最多允许添加5个自定义响应页面，添加完后需要审核通过才可以应用到域名。
+        /// </summary>
+        /// <param name="req"><see cref="AddResponsePageRequest"/></param>
+        /// <returns><see cref="AddResponsePageResponse"/></returns>
+        public AddResponsePageResponse AddResponsePageSync(AddResponsePageRequest req)
+        {
+            return InternalRequestAsync<AddResponsePageResponse>(req, "AddResponsePage")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -765,6 +807,27 @@ namespace TencentCloud.Waf.V20180125
         }
 
         /// <summary>
+        /// 删除自定义拦截页面，所有应用了该拦截页面的域名都会自动删除该拦截页面。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteBlockPageRequest"/></param>
+        /// <returns><see cref="DeleteBlockPageResponse"/></returns>
+        public Task<DeleteBlockPageResponse> DeleteBlockPage(DeleteBlockPageRequest req)
+        {
+            return InternalRequestAsync<DeleteBlockPageResponse>(req, "DeleteBlockPage");
+        }
+
+        /// <summary>
+        /// 删除自定义拦截页面，所有应用了该拦截页面的域名都会自动删除该拦截页面。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteBlockPageRequest"/></param>
+        /// <returns><see cref="DeleteBlockPageResponse"/></returns>
+        public DeleteBlockPageResponse DeleteBlockPageSync(DeleteBlockPageRequest req)
+        {
+            return InternalRequestAsync<DeleteBlockPageResponse>(req, "DeleteBlockPage")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 场景化后删除Bot的UCB自定义规则
         /// </summary>
         /// <param name="req"><see cref="DeleteBotSceneUCBRuleRequest"/></param>
@@ -1118,6 +1181,27 @@ namespace TencentCloud.Waf.V20180125
         public DeleteRateLimitsV2Response DeleteRateLimitsV2Sync(DeleteRateLimitsV2Request req)
         {
             return InternalRequestAsync<DeleteRateLimitsV2Response>(req, "DeleteRateLimitsV2")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除自定义响应页面，所有应用了该响应页面的域名都会自动删除该响应页面。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteResponsePageRequest"/></param>
+        /// <returns><see cref="DeleteResponsePageResponse"/></returns>
+        public Task<DeleteResponsePageResponse> DeleteResponsePage(DeleteResponsePageRequest req)
+        {
+            return InternalRequestAsync<DeleteResponsePageResponse>(req, "DeleteResponsePage");
+        }
+
+        /// <summary>
+        /// 删除自定义响应页面，所有应用了该响应页面的域名都会自动删除该响应页面。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteResponsePageRequest"/></param>
+        /// <returns><see cref="DeleteResponsePageResponse"/></returns>
+        public DeleteResponsePageResponse DeleteResponsePageSync(DeleteResponsePageRequest req)
+        {
+            return InternalRequestAsync<DeleteResponsePageResponse>(req, "DeleteResponsePage")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1852,6 +1936,48 @@ namespace TencentCloud.Waf.V20180125
         public DescribeCiphersDetailResponse DescribeCiphersDetailSync(DescribeCiphersDetailRequest req)
         {
             return InternalRequestAsync<DescribeCiphersDetailResponse>(req, "DescribeCiphersDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 展示自定义页面
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomPageRequest"/></param>
+        /// <returns><see cref="DescribeCustomPageResponse"/></returns>
+        public Task<DescribeCustomPageResponse> DescribeCustomPage(DescribeCustomPageRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomPageResponse>(req, "DescribeCustomPage");
+        }
+
+        /// <summary>
+        /// 展示自定义页面
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomPageRequest"/></param>
+        /// <returns><see cref="DescribeCustomPageResponse"/></returns>
+        public DescribeCustomPageResponse DescribeCustomPageSync(DescribeCustomPageRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomPageResponse>(req, "DescribeCustomPage")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 展示自定义页面的引用规则
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomPageRuleRequest"/></param>
+        /// <returns><see cref="DescribeCustomPageRuleResponse"/></returns>
+        public Task<DescribeCustomPageRuleResponse> DescribeCustomPageRule(DescribeCustomPageRuleRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomPageRuleResponse>(req, "DescribeCustomPageRule");
+        }
+
+        /// <summary>
+        /// 展示自定义页面的引用规则
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCustomPageRuleRequest"/></param>
+        /// <returns><see cref="DescribeCustomPageRuleResponse"/></returns>
+        public DescribeCustomPageRuleResponse DescribeCustomPageRuleSync(DescribeCustomPageRuleRequest req)
+        {
+            return InternalRequestAsync<DescribeCustomPageRuleResponse>(req, "DescribeCustomPageRule")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

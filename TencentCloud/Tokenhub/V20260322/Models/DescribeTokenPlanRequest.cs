@@ -23,7 +23,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// 套餐 ID。可通过 DescribeTokenPlanList 接口获取。
+        /// <p>套餐 ID。可通过 DescribeTokenPlanList 接口获取。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TeamId")]
         public string TeamId{ get; set; }

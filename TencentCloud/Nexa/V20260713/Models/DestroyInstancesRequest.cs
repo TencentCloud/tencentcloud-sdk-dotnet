@@ -23,7 +23,7 @@ namespace TencentCloud.Nexa.V20260713.Models
     {
         
         /// <summary>
-        /// <p>待销毁的实例ID列表，至少 1 个。不存在的实例当前会被静默跳过，建议调用后按实例ID查询状态确认</p>
+        /// <p>待销毁的实例ID列表，至少 1 个。不存在的实例会被静默跳过，建议调用后按实例ID查询状态确认</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }

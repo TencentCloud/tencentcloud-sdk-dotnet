@@ -23,37 +23,40 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// 规则ID
+        /// <p>规则ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
-        /// 允许访问的客户端IP
+        /// <p>允许访问的客户端IP</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuthClientIp")]
         public string AuthClientIp{ get; set; }
 
         /// <summary>
-        /// 读写权限, ro为只读，rw为读写
+        /// <p>读写权限, ro为只读，rw为读写</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }
 
         /// <summary>
-        /// all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。
-        /// no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。
-        /// root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。
-        /// no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息
+        /// <p>all_squash：所有访问用户（含 root 用户）都会被映射为匿名用户或用户组。<br>no_all_squash：所有访问用户（含 root 用户）均保持原有的 UID/GID 信息。<br>root_squash：将来访的 root 用户映射为匿名用户或用户组，非 root 用户保持原有的 UID/GID 信息。<br>no_root_squash：与 no_all_squash 效果一致，所有访问用户（含 root 用户）均保持原有的 UID/GID 信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserPermission")]
         public string UserPermission{ get; set; }
 
         /// <summary>
-        /// 规则优先级，1-100。 其中 1 为最高，100为最低
+        /// <p>规则优先级，1-100。 其中 1 为最高，100为最低</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
+
+        /// <summary>
+        /// <p>权限组规则备注描述</p><p>参数格式：1-255个字符</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RuleDescription")]
+        public string RuleDescription{ get; set; }
 
 
         /// <summary>
@@ -66,6 +69,7 @@ namespace TencentCloud.Cfs.V20190719.Models
             this.SetParamSimple(map, prefix + "RWPermission", this.RWPermission);
             this.SetParamSimple(map, prefix + "UserPermission", this.UserPermission);
             this.SetParamSimple(map, prefix + "Priority", this.Priority);
+            this.SetParamSimple(map, prefix + "RuleDescription", this.RuleDescription);
         }
     }
 }

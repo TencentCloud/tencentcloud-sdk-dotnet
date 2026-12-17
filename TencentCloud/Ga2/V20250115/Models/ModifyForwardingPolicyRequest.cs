@@ -41,7 +41,7 @@ namespace TencentCloud.Ga2.V20250115.Models
         public string ForwardingPolicyId{ get; set; }
 
         /// <summary>
-        /// <p>域名。</p><p>入参限制：长度范围在1-80。</p><p>格式必须满足正则表达式：^(<a href="?:[a-z0-9-]{0,61}[a-z0-9]">a-z0-9</a>?.)+[a-z]{2,}$</p>
+        /// <p>域名。</p><p>参数格式：必须满足正则表达式：^(?:*.)?(<a href="?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9]">a-zA-Z0-9</a>?.)+[a-zA-Z]{2,}$</p><p>入参限制：长度范围在1-128</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Host")]
         public string Host{ get; set; }

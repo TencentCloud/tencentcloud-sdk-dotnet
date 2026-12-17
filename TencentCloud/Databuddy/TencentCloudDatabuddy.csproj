@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{9B45246C-1D28-3EEF-A426-BDA0B1AED916}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1554</VersionPrefix>
+    <VersionPrefix>3.0.1555</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -87,6 +87,9 @@
     <Compile Include="V20260715\Models\ColumnInfo.cs" />
     <Compile Include="V20260715\Models\CommonFailItem.cs" />
     <Compile Include="V20260715\Models\CommonTagInfo.cs" />
+    <Compile Include="V20260715\Models\ComputeAccessInfo.cs" />
+    <Compile Include="V20260715\Models\ComputeBasicInfo.cs" />
+    <Compile Include="V20260715\Models\ComputeConfig.cs" />
     <Compile Include="V20260715\Models\ConsoleGroupInfo.cs" />
     <Compile Include="V20260715\Models\ConsoleGroupUserInfo.cs" />
     <Compile Include="V20260715\Models\ConsoleRoleInfo.cs" />
@@ -98,6 +101,9 @@
     <Compile Include="V20260715\Models\CreateCatalogRequest.cs" />
     <Compile Include="V20260715\Models\CreateCatalogResponse.cs" />
     <Compile Include="V20260715\Models\CreateCatalogRsp.cs" />
+    <Compile Include="V20260715\Models\CreateComputeRequest.cs" />
+    <Compile Include="V20260715\Models\CreateComputeResponse.cs" />
+    <Compile Include="V20260715\Models\CreateComputeRsp.cs" />
     <Compile Include="V20260715\Models\CreateConsoleGroupRequest.cs" />
     <Compile Include="V20260715\Models\CreateConsoleGroupResponse.cs" />
     <Compile Include="V20260715\Models\CreateConsoleGroupRsp.cs" />
@@ -247,6 +253,9 @@
     <Compile Include="V20260715\Models\GetCatalogRequest.cs" />
     <Compile Include="V20260715\Models\GetCatalogResponse.cs" />
     <Compile Include="V20260715\Models\GetCatalogRsp.cs" />
+    <Compile Include="V20260715\Models\GetComputeRequest.cs" />
+    <Compile Include="V20260715\Models\GetComputeResponse.cs" />
+    <Compile Include="V20260715\Models\GetComputeRsp.cs" />
     <Compile Include="V20260715\Models\GetFileContentRequest.cs" />
     <Compile Include="V20260715\Models\GetFileContentResponse.cs" />
     <Compile Include="V20260715\Models\GetFileContentRsp.cs" />
@@ -451,6 +460,7 @@
     <Compile Include="V20260715\Models\Owner.cs" />
     <Compile Include="V20260715\Models\ParamInfo.cs" />
     <Compile Include="V20260715\Models\Partitioning.cs" />
+    <Compile Include="V20260715\Models\PayInfoOpenAPI.cs" />
     <Compile Include="V20260715\Models\PermissionDetail.cs" />
     <Compile Include="V20260715\Models\PermissionFailItem.cs" />
     <Compile Include="V20260715\Models\PermissionGrant.cs" />
@@ -548,6 +558,9 @@
     <Compile Include="V20260715\Models\UpdateCatalogRequest.cs" />
     <Compile Include="V20260715\Models\UpdateCatalogResponse.cs" />
     <Compile Include="V20260715\Models\UpdateCatalogRsp.cs" />
+    <Compile Include="V20260715\Models\UpdateComputeRequest.cs" />
+    <Compile Include="V20260715\Models\UpdateComputeResponse.cs" />
+    <Compile Include="V20260715\Models\UpdateComputeRsp.cs" />
     <Compile Include="V20260715\Models\UpdateConsoleGroupRequest.cs" />
     <Compile Include="V20260715\Models\UpdateConsoleGroupResponse.cs" />
     <Compile Include="V20260715\Models\UpdateConsoleGroupRsp.cs" />

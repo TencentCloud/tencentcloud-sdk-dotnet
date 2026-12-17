@@ -25,7 +25,7 @@ namespace TencentCloud.Sqlserver.V20180328
 
        private const string endpoint = "sqlserver.tencentcloudapi.com";
        private const string version = "2018-03-28";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1555";
 
         /// <summary>
         /// Client constructor.
@@ -2932,6 +2932,27 @@ namespace TencentCloud.Sqlserver.V20180328
         }
 
         /// <summary>
+        /// 暂停实例（单/批量合一，暂停计费 + 断流 + CVM关机 + HA排除）
+        /// </summary>
+        /// <param name="req"><see cref="PauseDBInstanceRequest"/></param>
+        /// <returns><see cref="PauseDBInstanceResponse"/></returns>
+        public Task<PauseDBInstanceResponse> PauseDBInstance(PauseDBInstanceRequest req)
+        {
+            return InternalRequestAsync<PauseDBInstanceResponse>(req, "PauseDBInstance");
+        }
+
+        /// <summary>
+        /// 暂停实例（单/批量合一，暂停计费 + 断流 + CVM关机 + HA排除）
+        /// </summary>
+        /// <param name="req"><see cref="PauseDBInstanceRequest"/></param>
+        /// <returns><see cref="PauseDBInstanceResponse"/></returns>
+        public PauseDBInstanceResponse PauseDBInstanceSync(PauseDBInstanceRequest req)
+        {
+            return InternalRequestAsync<PauseDBInstanceResponse>(req, "PauseDBInstance")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口（QueryMigrationCheckProcess）的作用是查询迁移检查任务的进度，适用于迁移源的类型为TencentDB for SQLServer 的迁移方式
         /// </summary>
         /// <param name="req"><see cref="QueryMigrationCheckProcessRequest"/></param>
@@ -3182,6 +3203,27 @@ namespace TencentCloud.Sqlserver.V20180328
         public StartBackupMigrationResponse StartBackupMigrationSync(StartBackupMigrationRequest req)
         {
             return InternalRequestAsync<StartBackupMigrationResponse>(req, "StartBackupMigration")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 启动实例（单实例，恢复计费 + 恢复断流 + CVM开机 + 恢复HA拨测）
+        /// </summary>
+        /// <param name="req"><see cref="StartDBInstanceRequest"/></param>
+        /// <returns><see cref="StartDBInstanceResponse"/></returns>
+        public Task<StartDBInstanceResponse> StartDBInstance(StartDBInstanceRequest req)
+        {
+            return InternalRequestAsync<StartDBInstanceResponse>(req, "StartDBInstance");
+        }
+
+        /// <summary>
+        /// 启动实例（单实例，恢复计费 + 恢复断流 + CVM开机 + 恢复HA拨测）
+        /// </summary>
+        /// <param name="req"><see cref="StartDBInstanceRequest"/></param>
+        /// <returns><see cref="StartDBInstanceResponse"/></returns>
+        public StartDBInstanceResponse StartDBInstanceSync(StartDBInstanceRequest req)
+        {
+            return InternalRequestAsync<StartDBInstanceResponse>(req, "StartDBInstance")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

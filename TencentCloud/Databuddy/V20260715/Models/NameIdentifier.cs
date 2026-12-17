@@ -50,18 +50,24 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string Status{ get; set; }
 
         /// <summary>
-        /// 数据源连接ID（仅 CONNECTION 来源时返回）
+        /// <p>数据源连接ID（仅 CONNECTION 来源时返回）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConnectionId")]
         public string ConnectionId{ get; set; }
 
         /// <summary>
-        /// 数据源连接名称（仅CatalogSource=CONNECTION）
+        /// <p>数据源连接名称（仅CatalogSource=CONNECTION）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConnectionName")]
         public string ConnectionName{ get; set; }
+
+        /// <summary>
+        /// <p>数据源类型（仅 CONNECTION 来源时返回）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConnectionType")]
+        public string ConnectionType{ get; set; }
 
 
         /// <summary>
@@ -75,6 +81,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
             this.SetParamSimple(map, prefix + "ConnectionName", this.ConnectionName);
+            this.SetParamSimple(map, prefix + "ConnectionType", this.ConnectionType);
         }
     }
 }

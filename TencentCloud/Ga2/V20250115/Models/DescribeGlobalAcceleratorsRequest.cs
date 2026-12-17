@@ -23,7 +23,7 @@ namespace TencentCloud.Ga2.V20250115.Models
     {
         
         /// <summary>
-        /// <p>偏移量，默认为0。</p>
+        /// <p>偏移量。</p><p>默认值：0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }

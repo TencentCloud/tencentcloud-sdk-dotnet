@@ -29,7 +29,7 @@ namespace TencentCloud.Ga2.V20250115.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>计费模式，PREPAID：表示预付费，即包年包月，POSTPAID：表示后付费，即按量计费。默认：POSTPAID。当前仅支持后付费。</p>
+        /// <p>计费模式。</p><p>枚举值：</p><ul><li>POSTPAID： 按量计费。</li></ul><p>默认值：POSTPAID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceChargeType")]
         public string InstanceChargeType{ get; set; }

@@ -101,6 +101,12 @@ namespace TencentCloud.Ga2.V20250115.Models
         [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
+        /// <summary>
+        /// <p>WAF防护地域类型</p><p>枚举值：</p><ul><li>0： 未关联</li><li>1： 中国大陆</li><li>2： 海外</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WafProtectRegionType")]
+        public ulong?[] WafProtectRegionType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -120,6 +126,7 @@ namespace TencentCloud.Ga2.V20250115.Models
             this.SetParamSimple(map, prefix + "Cname", this.Cname);
             this.SetParamSimple(map, prefix + "CrossBorderType", this.CrossBorderType);
             this.SetParamArrayObj(map, prefix + "TagSet.", this.TagSet);
+            this.SetParamArraySimple(map, prefix + "WafProtectRegionType.", this.WafProtectRegionType);
         }
     }
 }

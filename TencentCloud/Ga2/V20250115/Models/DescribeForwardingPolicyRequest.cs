@@ -35,13 +35,13 @@ namespace TencentCloud.Ga2.V20250115.Models
         public string ListenerId{ get; set; }
 
         /// <summary>
-        /// <p>偏移量，默认为0。</p>
+        /// <p>偏移量</p><p>默认值：0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// <p>返回数量，默认为20，最大值为200。</p>
+        /// <p>返回数量</p><p>取值范围：[0, 200]</p><p>默认值：20</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public ulong? Limit{ get; set; }

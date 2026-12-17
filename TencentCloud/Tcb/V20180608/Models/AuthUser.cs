@@ -71,6 +71,24 @@ namespace TencentCloud.Tcb.V20180608.Models
         public string ConfirmedAt{ get; set; }
 
         /// <summary>
+        /// <p>上次确认邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConfirmationSentAt")]
+        public string ConfirmationSentAt{ get; set; }
+
+        /// <summary>
+        /// <p>上次恢复邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RecoverySentAt")]
+        public string RecoverySentAt{ get; set; }
+
+        /// <summary>
+        /// <p>上次邮箱变更邮件发送时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EmailChangeSentAt")]
+        public string EmailChangeSentAt{ get; set; }
+
+        /// <summary>
         /// <p>管理员维度metadata(用户不可改)。因云API不支持对象类型，此处传 JSON 字符串，如 {&quot;role&quot;:&quot;admin&quot;}</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppMetadata")]
@@ -83,6 +101,24 @@ namespace TencentCloud.Tcb.V20180608.Models
         public string UserMetadata{ get; set; }
 
         /// <summary>
+        /// <p>封禁截止时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BannedUntil")]
+        public string BannedUntil{ get; set; }
+
+        /// <summary>
+        /// <p>是否匿名用户</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsAnonymous")]
+        public bool? IsAnonymous{ get; set; }
+
+        /// <summary>
+        /// <p>是否SSO用户</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsSsoUser")]
+        public bool? IsSsoUser{ get; set; }
+
+        /// <summary>
         /// <p>创建时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedAt")]
@@ -93,6 +129,18 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdatedAt")]
         public string UpdatedAt{ get; set; }
+
+        /// <summary>
+        /// <p>最近登录时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LastSignInAt")]
+        public string LastSignInAt{ get; set; }
+
+        /// <summary>
+        /// <p>软删除时间(RFC3339, UTC+0, 格式 YYYY-MM-DDTHH:mm:ssZ)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeletedAt")]
+        public string DeletedAt{ get; set; }
 
         /// <summary>
         /// <p>用户的身份（登录方式）列表，一个用户可绑定多个 identity。</p>
@@ -114,10 +162,18 @@ namespace TencentCloud.Tcb.V20180608.Models
             this.SetParamSimple(map, prefix + "Phone", this.Phone);
             this.SetParamSimple(map, prefix + "PhoneConfirmedAt", this.PhoneConfirmedAt);
             this.SetParamSimple(map, prefix + "ConfirmedAt", this.ConfirmedAt);
+            this.SetParamSimple(map, prefix + "ConfirmationSentAt", this.ConfirmationSentAt);
+            this.SetParamSimple(map, prefix + "RecoverySentAt", this.RecoverySentAt);
+            this.SetParamSimple(map, prefix + "EmailChangeSentAt", this.EmailChangeSentAt);
             this.SetParamSimple(map, prefix + "AppMetadata", this.AppMetadata);
             this.SetParamSimple(map, prefix + "UserMetadata", this.UserMetadata);
+            this.SetParamSimple(map, prefix + "BannedUntil", this.BannedUntil);
+            this.SetParamSimple(map, prefix + "IsAnonymous", this.IsAnonymous);
+            this.SetParamSimple(map, prefix + "IsSsoUser", this.IsSsoUser);
             this.SetParamSimple(map, prefix + "CreatedAt", this.CreatedAt);
             this.SetParamSimple(map, prefix + "UpdatedAt", this.UpdatedAt);
+            this.SetParamSimple(map, prefix + "LastSignInAt", this.LastSignInAt);
+            this.SetParamSimple(map, prefix + "DeletedAt", this.DeletedAt);
             this.SetParamArrayObj(map, prefix + "Identities.", this.Identities);
         }
     }

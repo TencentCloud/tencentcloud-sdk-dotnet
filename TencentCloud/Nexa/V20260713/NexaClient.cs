@@ -25,7 +25,7 @@ namespace TencentCloud.Nexa.V20260713
 
        private const string endpoint = "nexa.tencentcloudapi.com";
        private const string version = "2026-07-13";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1555";
 
         /// <summary>
         /// Client constructor.
@@ -51,7 +51,7 @@ namespace TencentCloud.Nexa.V20260713
         }
 
         /// <summary>
-        /// <p>在指定实例上创建数据库账号。账号在实例当前运行的数据面节点上执行创建，创建成功后自动授予全局全部权限（GRANT ALL PRIVILEGES ON *.*.*）；实例未运行到可连接状态或节点不可达时创建失败</p>
+        /// <p>在指定实例上创建数据库账号。账号在实例当前运行的数据面节点上执行创建，创建成功后自动授予全局全部权限（GRANT ALL PRIVILEGES ON *.*.*）；实例未运行到可连接状态或节点不可达时创建失败；同名同可登录主机（Host）的账号已存在时返回 InvalidParameterValue.AccountExists</p>
         /// </summary>
         /// <param name="req"><see cref="CreateInstanceAccountRequest"/></param>
         /// <returns><see cref="CreateInstanceAccountResponse"/></returns>
@@ -61,7 +61,7 @@ namespace TencentCloud.Nexa.V20260713
         }
 
         /// <summary>
-        /// <p>在指定实例上创建数据库账号。账号在实例当前运行的数据面节点上执行创建，创建成功后自动授予全局全部权限（GRANT ALL PRIVILEGES ON *.*.*）；实例未运行到可连接状态或节点不可达时创建失败</p>
+        /// <p>在指定实例上创建数据库账号。账号在实例当前运行的数据面节点上执行创建，创建成功后自动授予全局全部权限（GRANT ALL PRIVILEGES ON *.*.*）；实例未运行到可连接状态或节点不可达时创建失败；同名同可登录主机（Host）的账号已存在时返回 InvalidParameterValue.AccountExists</p>
         /// </summary>
         /// <param name="req"><see cref="CreateInstanceAccountRequest"/></param>
         /// <returns><see cref="CreateInstanceAccountResponse"/></returns>
@@ -311,7 +311,7 @@ namespace TencentCloud.Nexa.V20260713
         }
 
         /// <summary>
-        /// <p>销毁实例（批量）。对每个实例启动一个独立的异步销毁流程，流程内部调用云巢执行真实删除；调用成功即返回，实例状态随后收敛为 destroying → destroyed。销毁不可逆，数据按产品规则保留。当前实现注意：不存在的实例会被静默跳过且不报错；不校验实例当前状态，creating 中的实例也可发起销毁；批量时 FlowId 固定按请求中第一个实例ID生成，各实例进度请按 InstanceId 查询</p>
+        /// <p>销毁实例（批量）。对每个实例启动一个独立的异步销毁流程，流程内部调用云巢执行真实删除；调用成功即返回，实例状态随后收敛为 destroying → destroyed。销毁不可逆，数据按产品规则保留。当前实现注意：不存在的实例会被静默跳过且不报错，若没有任何实例启动销毁流程则返回空 FlowId；不校验实例当前状态，creating 中的实例也可发起销毁；批量时对实例ID排序去重后逐个启动，FlowId 为第一个实际启动成功的销毁流程ID，各实例进度请按 InstanceId 查询</p>
         /// </summary>
         /// <param name="req"><see cref="DestroyInstancesRequest"/></param>
         /// <returns><see cref="DestroyInstancesResponse"/></returns>
@@ -321,7 +321,7 @@ namespace TencentCloud.Nexa.V20260713
         }
 
         /// <summary>
-        /// <p>销毁实例（批量）。对每个实例启动一个独立的异步销毁流程，流程内部调用云巢执行真实删除；调用成功即返回，实例状态随后收敛为 destroying → destroyed。销毁不可逆，数据按产品规则保留。当前实现注意：不存在的实例会被静默跳过且不报错；不校验实例当前状态，creating 中的实例也可发起销毁；批量时 FlowId 固定按请求中第一个实例ID生成，各实例进度请按 InstanceId 查询</p>
+        /// <p>销毁实例（批量）。对每个实例启动一个独立的异步销毁流程，流程内部调用云巢执行真实删除；调用成功即返回，实例状态随后收敛为 destroying → destroyed。销毁不可逆，数据按产品规则保留。当前实现注意：不存在的实例会被静默跳过且不报错，若没有任何实例启动销毁流程则返回空 FlowId；不校验实例当前状态，creating 中的实例也可发起销毁；批量时对实例ID排序去重后逐个启动，FlowId 为第一个实际启动成功的销毁流程ID，各实例进度请按 InstanceId 查询</p>
         /// </summary>
         /// <param name="req"><see cref="DestroyInstancesRequest"/></param>
         /// <returns><see cref="DestroyInstancesResponse"/></returns>
@@ -332,7 +332,7 @@ namespace TencentCloud.Nexa.V20260713
         }
 
         /// <summary>
-        /// <p>隔离实例（批量）。把运行中的实例置为 isolated，隔离后实例不可访问但资源保留，可调用 ReleaseIsolatedInstances 解隔离。当前实现按状态 running 做条件更新：若更新成功则计入 SuccessInstanceIds，数据库报错则计入 FailedInstanceIds</p>
+        /// <p>隔离实例（批量）。把运行中的实例置为 isolated，隔离后实例不可访问但资源保留，可调用 ReleaseIsolatedInstances 解隔离。按状态 running 做条件更新：更新成功计入 SuccessInstanceIds；实例不存在、状态不是 running 或数据库报错均计入 FailedInstanceIds</p>
         /// </summary>
         /// <param name="req"><see cref="IsolateInstancesRequest"/></param>
         /// <returns><see cref="IsolateInstancesResponse"/></returns>
@@ -342,7 +342,7 @@ namespace TencentCloud.Nexa.V20260713
         }
 
         /// <summary>
-        /// <p>隔离实例（批量）。把运行中的实例置为 isolated，隔离后实例不可访问但资源保留，可调用 ReleaseIsolatedInstances 解隔离。当前实现按状态 running 做条件更新：若更新成功则计入 SuccessInstanceIds，数据库报错则计入 FailedInstanceIds</p>
+        /// <p>隔离实例（批量）。把运行中的实例置为 isolated，隔离后实例不可访问但资源保留，可调用 ReleaseIsolatedInstances 解隔离。按状态 running 做条件更新：更新成功计入 SuccessInstanceIds；实例不存在、状态不是 running 或数据库报错均计入 FailedInstanceIds</p>
         /// </summary>
         /// <param name="req"><see cref="IsolateInstancesRequest"/></param>
         /// <returns><see cref="IsolateInstancesResponse"/></returns>
@@ -374,7 +374,7 @@ namespace TencentCloud.Nexa.V20260713
         }
 
         /// <summary>
-        /// <p>解隔离实例（批量）。把已隔离（isolated）的实例恢复为 running，恢复后实例重新可访问。当前实现按状态 isolated 做条件更新：更新成功计入 SuccessInstanceIds，数据库报错计入 FailedInstanceIds</p>
+        /// <p>解隔离实例（批量）。把已隔离（isolated）的实例恢复为 running，恢复后实例重新可访问。按状态 isolated 做条件更新：更新成功计入 SuccessInstanceIds；实例不存在、状态不是 isolated 或数据库报错均计入 FailedInstanceIds</p>
         /// </summary>
         /// <param name="req"><see cref="ReleaseIsolatedInstancesRequest"/></param>
         /// <returns><see cref="ReleaseIsolatedInstancesResponse"/></returns>
@@ -384,7 +384,7 @@ namespace TencentCloud.Nexa.V20260713
         }
 
         /// <summary>
-        /// <p>解隔离实例（批量）。把已隔离（isolated）的实例恢复为 running，恢复后实例重新可访问。当前实现按状态 isolated 做条件更新：更新成功计入 SuccessInstanceIds，数据库报错计入 FailedInstanceIds</p>
+        /// <p>解隔离实例（批量）。把已隔离（isolated）的实例恢复为 running，恢复后实例重新可访问。按状态 isolated 做条件更新：更新成功计入 SuccessInstanceIds；实例不存在、状态不是 isolated 或数据库报错均计入 FailedInstanceIds</p>
         /// </summary>
         /// <param name="req"><see cref="ReleaseIsolatedInstancesRequest"/></param>
         /// <returns><see cref="ReleaseIsolatedInstancesResponse"/></returns>

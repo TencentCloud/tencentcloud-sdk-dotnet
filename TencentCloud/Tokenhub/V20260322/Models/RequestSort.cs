@@ -23,13 +23,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// 排序字段名称。
+        /// <p>排序字段名称。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 排序方向。取值：ASC（升序）、DESC（降序）。
+        /// <p>排序方向。取值：ASC（升序）、DESC（降序）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }

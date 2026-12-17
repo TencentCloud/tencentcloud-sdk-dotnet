@@ -53,7 +53,7 @@ namespace TencentCloud.Ga2.V20250115.Models
         public ulong? IdleTimeout{ get; set; }
 
         /// <summary>
-        /// <p>是否开启会话保持。</p><p>枚举值：</p><ul><li>Open： 打开。</li><li>Close： 关闭。</li></ul><p>TCP/UDP监听器支持修改此参数。</p>
+        /// <p>是否开启会话保持。</p><p>枚举值：</p><ul><li>Open： 打开。</li><li>Close： 关闭。</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClientAffinity")]
         public string ClientAffinity{ get; set; }

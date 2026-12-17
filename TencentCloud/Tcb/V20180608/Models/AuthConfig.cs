@@ -77,10 +77,40 @@ namespace TencentCloud.Tcb.V20180608.Models
         public bool? ExternalEmailMagicLinkEnabled{ get; set; }
 
         /// <summary>
+        /// <p>github OAuth client id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExternalGithubClientId")]
+        public string ExternalGithubClientId{ get; set; }
+
+        /// <summary>
+        /// <p>github 启用开关</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExternalGithubEnabled")]
+        public bool? ExternalGithubEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>github OAuth client secret(敏感)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExternalGithubSecret")]
+        public string ExternalGithubSecret{ get; set; }
+
+        /// <summary>
         /// <p>启用手机号登录</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExternalPhoneEnabled")]
         public bool? ExternalPhoneEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>OAuth默认回调URL</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExternalRedirectUrl")]
+        public string ExternalRedirectUrl{ get; set; }
+
+        /// <summary>
+        /// <p>JWT过期时间(秒)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("JwtExp")]
+        public long? JwtExp{ get; set; }
 
         /// <summary>
         /// <p>允许未验证邮箱登录</p>
@@ -111,6 +141,240 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MailerSecureEmailChangeEnabled")]
         public bool? MailerSecureEmailChangeEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>确认邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsConfirmation")]
+        public string MailerSubjectsConfirmation{ get; set; }
+
+        /// <summary>
+        /// <p>邮箱变更邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsEmailChange")]
+        public string MailerSubjectsEmailChange{ get; set; }
+
+        /// <summary>
+        /// <p>邀请邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsInvite")]
+        public string MailerSubjectsInvite{ get; set; }
+
+        /// <summary>
+        /// <p>魔法链接邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsMagicLink")]
+        public string MailerSubjectsMagicLink{ get; set; }
+
+        /// <summary>
+        /// <p>重认证邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsREAUTHENTICATION")]
+        public string MailerSubjectsREAUTHENTICATION{ get; set; }
+
+        /// <summary>
+        /// <p>密码恢复邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsRecovery")]
+        public string MailerSubjectsRecovery{ get; set; }
+
+        /// <summary>
+        /// <p>密码已变更通知邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsPasswordChangedNotification")]
+        public string MailerSubjectsPasswordChangedNotification{ get; set; }
+
+        /// <summary>
+        /// <p>邮箱已变更通知邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsEmailChangedNotification")]
+        public string MailerSubjectsEmailChangedNotification{ get; set; }
+
+        /// <summary>
+        /// <p>手机号已变更通知邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsPhoneChangedNotification")]
+        public string MailerSubjectsPhoneChangedNotification{ get; set; }
+
+        /// <summary>
+        /// <p>身份已绑定通知邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsIdentityLinkedNotification")]
+        public string MailerSubjectsIdentityLinkedNotification{ get; set; }
+
+        /// <summary>
+        /// <p>身份已解绑通知邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsIdentityUnLinkedNotification")]
+        public string MailerSubjectsIdentityUnLinkedNotification{ get; set; }
+
+        /// <summary>
+        /// <p>MFA因子已绑定通知邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsMfaFactorEnrolledNotification")]
+        public string MailerSubjectsMfaFactorEnrolledNotification{ get; set; }
+
+        /// <summary>
+        /// <p>MFA因子已解绑通知邮件主题</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerSubjectsMfaFactorUnEnrolledNotification")]
+        public string MailerSubjectsMfaFactorUnEnrolledNotification{ get; set; }
+
+        /// <summary>
+        /// <p>确认邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_CONFIRMATION_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesConfirmationContent")]
+        public string MailerTemplatesConfirmationContent{ get; set; }
+
+        /// <summary>
+        /// <p>邮箱变更邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGE_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesEmailChangeContent")]
+        public string MailerTemplatesEmailChangeContent{ get; set; }
+
+        /// <summary>
+        /// <p>邀请邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_INVITE_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesInviteContent")]
+        public string MailerTemplatesInviteContent{ get; set; }
+
+        /// <summary>
+        /// <p>魔法链接邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MAGIC_LINK_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesMagicLinkContent")]
+        public string MailerTemplatesMagicLinkContent{ get; set; }
+
+        /// <summary>
+        /// <p>重认证邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_REAUTHENTICATION_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesREAUTHENTICATIONContent")]
+        public string MailerTemplatesREAUTHENTICATIONContent{ get; set; }
+
+        /// <summary>
+        /// <p>密码恢复邮件模板正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_RECOVERY_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesRecoveryContent")]
+        public string MailerTemplatesRecoveryContent{ get; set; }
+
+        /// <summary>
+        /// <p>密码已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PASSWORD_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesPasswordChangedNotificationContent")]
+        public string MailerTemplatesPasswordChangedNotificationContent{ get; set; }
+
+        /// <summary>
+        /// <p>邮箱已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_EMAIL_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesEmailChangedNotificationContent")]
+        public string MailerTemplatesEmailChangedNotificationContent{ get; set; }
+
+        /// <summary>
+        /// <p>手机号已变更通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_PHONE_CHANGED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesPhoneChangedNotificationContent")]
+        public string MailerTemplatesPhoneChangedNotificationContent{ get; set; }
+
+        /// <summary>
+        /// <p>身份已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_LINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesIdentityLinkedNotificationContent")]
+        public string MailerTemplatesIdentityLinkedNotificationContent{ get; set; }
+
+        /// <summary>
+        /// <p>身份已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_IDENTITY_UNLINKED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesIdentityUnLinkedNotificationContent")]
+        public string MailerTemplatesIdentityUnLinkedNotificationContent{ get; set; }
+
+        /// <summary>
+        /// <p>MFA因子已绑定通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_ENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesMfaFactorEnrolledNotificationContent")]
+        public string MailerTemplatesMfaFactorEnrolledNotificationContent{ get; set; }
+
+        /// <summary>
+        /// <p>MFA因子已解绑通知邮件正文(内联HTML,对齐Supabase Management API的MAILER_TEMPLATES_MFA_FACTOR_UNENROLLED_NOTIFICATION_CONTENT;非空时直接作邮件正文)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerTemplatesMfaFactorUnEnrolledNotificationContent")]
+        public string MailerTemplatesMfaFactorUnEnrolledNotificationContent{ get; set; }
+
+        /// <summary>
+        /// <p>启用密码已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PASSWORD_CHANGED_ENABLED)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerNotificationsPasswordChangedEnabled")]
+        public bool? MailerNotificationsPasswordChangedEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>启用邮箱已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_EMAIL_CHANGED_ENABLED)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerNotificationsEmailChangedEnabled")]
+        public bool? MailerNotificationsEmailChangedEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>启用手机号已变更通知邮件(对齐Supabase MAILER_NOTIFICATIONS_PHONE_CHANGED_ENABLED)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerNotificationsPhoneChangedEnabled")]
+        public bool? MailerNotificationsPhoneChangedEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>启用身份已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_LINKED_ENABLED)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerNotificationsIdentityLinkedEnabled")]
+        public bool? MailerNotificationsIdentityLinkedEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>启用身份已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_IDENTITY_UNLINKED_ENABLED)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerNotificationsIdentityUnLinkedEnabled")]
+        public bool? MailerNotificationsIdentityUnLinkedEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>启用MFA因子已绑定通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_ENROLLED_ENABLED)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerNotificationsMfaFactorEnrolledEnabled")]
+        public bool? MailerNotificationsMfaFactorEnrolledEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>启用MFA因子已解绑通知邮件(对齐Supabase MAILER_NOTIFICATIONS_MFA_FACTOR_UNENROLLED_ENABLED)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerNotificationsMfaFactorUnEnrolledEnabled")]
+        public bool? MailerNotificationsMfaFactorUnEnrolledEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>确认邮件回跳URL相对路径</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerUrlPathsConfirmation")]
+        public string MailerUrlPathsConfirmation{ get; set; }
+
+        /// <summary>
+        /// <p>邮箱变更邮件回跳URL相对路径</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerUrlPathsEmailChange")]
+        public string MailerUrlPathsEmailChange{ get; set; }
+
+        /// <summary>
+        /// <p>邀请邮件回跳URL相对路径</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerUrlPathsInvite")]
+        public string MailerUrlPathsInvite{ get; set; }
+
+        /// <summary>
+        /// <p>密码恢复邮件回跳URL相对路径</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MailerUrlPathsRecovery")]
+        public string MailerUrlPathsRecovery{ get; set; }
+
+        /// <summary>
+        /// <p>密码最短长度</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PasswordMinLength")]
+        public long? PasswordMinLength{ get; set; }
+
+        /// <summary>
+        /// <p>密码必需字符类别</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PasswordRequiredCharacters")]
+        public string PasswordRequiredCharacters{ get; set; }
 
         /// <summary>
         /// <p>匿名用户请求上限</p>
@@ -149,10 +413,76 @@ namespace TencentCloud.Tcb.V20180608.Models
         public long? RateLimitVerify{ get; set; }
 
         /// <summary>
+        /// <p>允许加密断言</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SamlAllowEncryptedAssertions")]
+        public bool? SamlAllowEncryptedAssertions{ get; set; }
+
+        /// <summary>
+        /// <p>启用SAML</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SamlEnabled")]
+        public bool? SamlEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>SAML对外URL</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SamlExternalUrl")]
+        public string SamlExternalUrl{ get; set; }
+
+        /// <summary>
+        /// <p>启用CAPTCHA</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SecurityCaptchaEnabled")]
+        public bool? SecurityCaptchaEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>CAPTCHA提供商(hcaptcha/turnstile)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SecurityCaptchaProvider")]
+        public string SecurityCaptchaProvider{ get; set; }
+
+        /// <summary>
+        /// <p>CAPTCHA密钥(敏感)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SecurityCaptchaSecret")]
+        public string SecurityCaptchaSecret{ get; set; }
+
+        /// <summary>
+        /// <p>允许手动绑定identity</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SecurityManualLinkingEnabled")]
+        public bool? SecurityManualLinkingEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>refresh token复用窗口(秒)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SecurityRefreshTokenReuseInterval")]
+        public long? SecurityRefreshTokenReuseInterval{ get; set; }
+
+        /// <summary>
+        /// <p>SecurityUpdatePwdReAuth</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SecurityUpdatePwdReAuth")]
+        public bool? SecurityUpdatePwdReAuth{ get; set; }
+
+        /// <summary>
+        /// <p>主站URL</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SiteUrl")]
+        public string SiteUrl{ get; set; }
+
+        /// <summary>
         /// <p>是否免短信验证直接确认手机号</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SmsAUTOCONFIRM")]
         public bool? SmsAUTOCONFIRM{ get; set; }
+
+        /// <summary>
+        /// <p>同一手机号最短发信间隔(秒)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SmsMaxFrequency")]
+        public long? SmsMaxFrequency{ get; set; }
 
         /// <summary>
         /// <p>短信OTP过期时间(秒)</p>
@@ -367,19 +697,74 @@ namespace TencentCloud.Tcb.V20180608.Models
             this.SetParamSimple(map, prefix + "ExternalAppleSecret", this.ExternalAppleSecret);
             this.SetParamSimple(map, prefix + "ExternalEmailEnabled", this.ExternalEmailEnabled);
             this.SetParamSimple(map, prefix + "ExternalEmailMagicLinkEnabled", this.ExternalEmailMagicLinkEnabled);
+            this.SetParamSimple(map, prefix + "ExternalGithubClientId", this.ExternalGithubClientId);
+            this.SetParamSimple(map, prefix + "ExternalGithubEnabled", this.ExternalGithubEnabled);
+            this.SetParamSimple(map, prefix + "ExternalGithubSecret", this.ExternalGithubSecret);
             this.SetParamSimple(map, prefix + "ExternalPhoneEnabled", this.ExternalPhoneEnabled);
+            this.SetParamSimple(map, prefix + "ExternalRedirectUrl", this.ExternalRedirectUrl);
+            this.SetParamSimple(map, prefix + "JwtExp", this.JwtExp);
             this.SetParamSimple(map, prefix + "MailerAllowUnverifiedEmailSignIns", this.MailerAllowUnverifiedEmailSignIns);
             this.SetParamSimple(map, prefix + "MailerAUTOCONFIRM", this.MailerAUTOCONFIRM);
             this.SetParamSimple(map, prefix + "MailerOtpExp", this.MailerOtpExp);
             this.SetParamSimple(map, prefix + "MailerOtpLength", this.MailerOtpLength);
             this.SetParamSimple(map, prefix + "MailerSecureEmailChangeEnabled", this.MailerSecureEmailChangeEnabled);
+            this.SetParamSimple(map, prefix + "MailerSubjectsConfirmation", this.MailerSubjectsConfirmation);
+            this.SetParamSimple(map, prefix + "MailerSubjectsEmailChange", this.MailerSubjectsEmailChange);
+            this.SetParamSimple(map, prefix + "MailerSubjectsInvite", this.MailerSubjectsInvite);
+            this.SetParamSimple(map, prefix + "MailerSubjectsMagicLink", this.MailerSubjectsMagicLink);
+            this.SetParamSimple(map, prefix + "MailerSubjectsREAUTHENTICATION", this.MailerSubjectsREAUTHENTICATION);
+            this.SetParamSimple(map, prefix + "MailerSubjectsRecovery", this.MailerSubjectsRecovery);
+            this.SetParamSimple(map, prefix + "MailerSubjectsPasswordChangedNotification", this.MailerSubjectsPasswordChangedNotification);
+            this.SetParamSimple(map, prefix + "MailerSubjectsEmailChangedNotification", this.MailerSubjectsEmailChangedNotification);
+            this.SetParamSimple(map, prefix + "MailerSubjectsPhoneChangedNotification", this.MailerSubjectsPhoneChangedNotification);
+            this.SetParamSimple(map, prefix + "MailerSubjectsIdentityLinkedNotification", this.MailerSubjectsIdentityLinkedNotification);
+            this.SetParamSimple(map, prefix + "MailerSubjectsIdentityUnLinkedNotification", this.MailerSubjectsIdentityUnLinkedNotification);
+            this.SetParamSimple(map, prefix + "MailerSubjectsMfaFactorEnrolledNotification", this.MailerSubjectsMfaFactorEnrolledNotification);
+            this.SetParamSimple(map, prefix + "MailerSubjectsMfaFactorUnEnrolledNotification", this.MailerSubjectsMfaFactorUnEnrolledNotification);
+            this.SetParamSimple(map, prefix + "MailerTemplatesConfirmationContent", this.MailerTemplatesConfirmationContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesEmailChangeContent", this.MailerTemplatesEmailChangeContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesInviteContent", this.MailerTemplatesInviteContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesMagicLinkContent", this.MailerTemplatesMagicLinkContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesREAUTHENTICATIONContent", this.MailerTemplatesREAUTHENTICATIONContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesRecoveryContent", this.MailerTemplatesRecoveryContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesPasswordChangedNotificationContent", this.MailerTemplatesPasswordChangedNotificationContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesEmailChangedNotificationContent", this.MailerTemplatesEmailChangedNotificationContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesPhoneChangedNotificationContent", this.MailerTemplatesPhoneChangedNotificationContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesIdentityLinkedNotificationContent", this.MailerTemplatesIdentityLinkedNotificationContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesIdentityUnLinkedNotificationContent", this.MailerTemplatesIdentityUnLinkedNotificationContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesMfaFactorEnrolledNotificationContent", this.MailerTemplatesMfaFactorEnrolledNotificationContent);
+            this.SetParamSimple(map, prefix + "MailerTemplatesMfaFactorUnEnrolledNotificationContent", this.MailerTemplatesMfaFactorUnEnrolledNotificationContent);
+            this.SetParamSimple(map, prefix + "MailerNotificationsPasswordChangedEnabled", this.MailerNotificationsPasswordChangedEnabled);
+            this.SetParamSimple(map, prefix + "MailerNotificationsEmailChangedEnabled", this.MailerNotificationsEmailChangedEnabled);
+            this.SetParamSimple(map, prefix + "MailerNotificationsPhoneChangedEnabled", this.MailerNotificationsPhoneChangedEnabled);
+            this.SetParamSimple(map, prefix + "MailerNotificationsIdentityLinkedEnabled", this.MailerNotificationsIdentityLinkedEnabled);
+            this.SetParamSimple(map, prefix + "MailerNotificationsIdentityUnLinkedEnabled", this.MailerNotificationsIdentityUnLinkedEnabled);
+            this.SetParamSimple(map, prefix + "MailerNotificationsMfaFactorEnrolledEnabled", this.MailerNotificationsMfaFactorEnrolledEnabled);
+            this.SetParamSimple(map, prefix + "MailerNotificationsMfaFactorUnEnrolledEnabled", this.MailerNotificationsMfaFactorUnEnrolledEnabled);
+            this.SetParamSimple(map, prefix + "MailerUrlPathsConfirmation", this.MailerUrlPathsConfirmation);
+            this.SetParamSimple(map, prefix + "MailerUrlPathsEmailChange", this.MailerUrlPathsEmailChange);
+            this.SetParamSimple(map, prefix + "MailerUrlPathsInvite", this.MailerUrlPathsInvite);
+            this.SetParamSimple(map, prefix + "MailerUrlPathsRecovery", this.MailerUrlPathsRecovery);
+            this.SetParamSimple(map, prefix + "PasswordMinLength", this.PasswordMinLength);
+            this.SetParamSimple(map, prefix + "PasswordRequiredCharacters", this.PasswordRequiredCharacters);
             this.SetParamSimple(map, prefix + "RateLimitAnonymousUsers", this.RateLimitAnonymousUsers);
             this.SetParamSimple(map, prefix + "RateLimitEmailSent", this.RateLimitEmailSent);
             this.SetParamSimple(map, prefix + "RateLimitOtp", this.RateLimitOtp);
             this.SetParamSimple(map, prefix + "RateLimitSmsSent", this.RateLimitSmsSent);
             this.SetParamSimple(map, prefix + "RateLimitTokenRefresh", this.RateLimitTokenRefresh);
             this.SetParamSimple(map, prefix + "RateLimitVerify", this.RateLimitVerify);
+            this.SetParamSimple(map, prefix + "SamlAllowEncryptedAssertions", this.SamlAllowEncryptedAssertions);
+            this.SetParamSimple(map, prefix + "SamlEnabled", this.SamlEnabled);
+            this.SetParamSimple(map, prefix + "SamlExternalUrl", this.SamlExternalUrl);
+            this.SetParamSimple(map, prefix + "SecurityCaptchaEnabled", this.SecurityCaptchaEnabled);
+            this.SetParamSimple(map, prefix + "SecurityCaptchaProvider", this.SecurityCaptchaProvider);
+            this.SetParamSimple(map, prefix + "SecurityCaptchaSecret", this.SecurityCaptchaSecret);
+            this.SetParamSimple(map, prefix + "SecurityManualLinkingEnabled", this.SecurityManualLinkingEnabled);
+            this.SetParamSimple(map, prefix + "SecurityRefreshTokenReuseInterval", this.SecurityRefreshTokenReuseInterval);
+            this.SetParamSimple(map, prefix + "SecurityUpdatePwdReAuth", this.SecurityUpdatePwdReAuth);
+            this.SetParamSimple(map, prefix + "SiteUrl", this.SiteUrl);
             this.SetParamSimple(map, prefix + "SmsAUTOCONFIRM", this.SmsAUTOCONFIRM);
+            this.SetParamSimple(map, prefix + "SmsMaxFrequency", this.SmsMaxFrequency);
             this.SetParamSimple(map, prefix + "SmsOtpExp", this.SmsOtpExp);
             this.SetParamSimple(map, prefix + "SmsOtpLength", this.SmsOtpLength);
             this.SetParamSimple(map, prefix + "SmsProvider", this.SmsProvider);

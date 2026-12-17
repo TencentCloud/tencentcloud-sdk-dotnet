@@ -47,13 +47,13 @@ namespace TencentCloud.Ga2.V20250115.Models
         public string Description{ get; set; }
 
         /// <summary>
-        /// <p>监听类型，默认为智能路由。</p><p>枚举值：</p><ul><li>Standard： 智能路由。</li></ul>
+        /// <p>监听类型，默认为智能路由。</p><p>枚举值：</p><ul><li>Standard： 智能路由。</li></ul><p>默认值：Standard</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ListenerType")]
         public string ListenerType{ get; set; }
 
         /// <summary>
-        /// <p>协议，默认为TCP。支持配置&#39;TCP&#39;, &#39;UDP&#39;, &#39;HTTP&#39;, &#39;HTTPS&#39;。</p>
+        /// <p>协议。</p><p>枚举值：</p><ul><li>TCP： TCP</li><li>UDP： UDP</li><li>HTTP： HTTP</li><li>HTTPS： HTTPS</li></ul><p>默认值：TCP</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
@@ -71,7 +71,7 @@ namespace TencentCloud.Ga2.V20250115.Models
         public string GetRealIpType{ get; set; }
 
         /// <summary>
-        /// <p>是否开启会话保持。支持配置&#39;Open&#39;, &#39;Close&#39;。</p><p>枚举值：</p><ul><li>Open： 开启。</li><li>Close： 关闭。</li></ul><p>仅支持4层监听器 ，7层不支持修改</p>
+        /// <p>是否开启会话保持。</p><p>枚举值：</p><ul><li>Open： 开启。</li><li>Close： 关闭。</li></ul><p>默认值：Close</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClientAffinity")]
         public string ClientAffinity{ get; set; }

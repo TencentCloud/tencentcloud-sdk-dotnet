@@ -47,7 +47,7 @@ namespace TencentCloud.Ga2.V20250115.Models
         public string OriginSni{ get; set; }
 
         /// <summary>
-        /// <p>回源Herder信息。</p>
+        /// <p>回源Header信息。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OriginHeaders")]
         public OriginHeader[] OriginHeaders{ get; set; }
@@ -83,13 +83,13 @@ namespace TencentCloud.Ga2.V20250115.Models
         public string ForwardingRuleId{ get; set; }
 
         /// <summary>
-        /// <p>源站响应头</p>
+        /// <p>删除源站响应头</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HideResponseHeaders")]
         public HideResponseHeaders[] HideResponseHeaders{ get; set; }
 
         /// <summary>
-        /// <p>删除源站响应头</p>
+        /// <p>源站响应头</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResponseHeaders")]
         public ResponseHeaders[] ResponseHeaders{ get; set; }

@@ -25,7 +25,7 @@ namespace TencentCloud.Databuddy.V20260715
 
        private const string endpoint = "databuddy.tencentcloudapi.com";
        private const string version = "2026-07-15";
-       private const string sdkVersion = "SDK_NET_3.0.1554";
+       private const string sdkVersion = "SDK_NET_3.0.1555";
 
         /// <summary>
         /// Client constructor.
@@ -173,6 +173,27 @@ namespace TencentCloud.Databuddy.V20260715
         public CreateCatalogResponse CreateCatalogSync(CreateCatalogRequest req)
         {
             return InternalRequestAsync<CreateCatalogResponse>(req, "CreateCatalog")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建计算资源
+        /// </summary>
+        /// <param name="req"><see cref="CreateComputeRequest"/></param>
+        /// <returns><see cref="CreateComputeResponse"/></returns>
+        public Task<CreateComputeResponse> CreateCompute(CreateComputeRequest req)
+        {
+            return InternalRequestAsync<CreateComputeResponse>(req, "CreateCompute");
+        }
+
+        /// <summary>
+        /// 创建计算资源
+        /// </summary>
+        /// <param name="req"><see cref="CreateComputeRequest"/></param>
+        /// <returns><see cref="CreateComputeResponse"/></returns>
+        public CreateComputeResponse CreateComputeSync(CreateComputeRequest req)
+        {
+            return InternalRequestAsync<CreateComputeResponse>(req, "CreateCompute")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1069,6 +1090,27 @@ namespace TencentCloud.Databuddy.V20260715
         public GetCatalogResponse GetCatalogSync(GetCatalogRequest req)
         {
             return InternalRequestAsync<GetCatalogResponse>(req, "GetCatalog")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询计算资源详情
+        /// </summary>
+        /// <param name="req"><see cref="GetComputeRequest"/></param>
+        /// <returns><see cref="GetComputeResponse"/></returns>
+        public Task<GetComputeResponse> GetCompute(GetComputeRequest req)
+        {
+            return InternalRequestAsync<GetComputeResponse>(req, "GetCompute");
+        }
+
+        /// <summary>
+        /// 查询计算资源详情
+        /// </summary>
+        /// <param name="req"><see cref="GetComputeRequest"/></param>
+        /// <returns><see cref="GetComputeResponse"/></returns>
+        public GetComputeResponse GetComputeSync(GetComputeRequest req)
+        {
+            return InternalRequestAsync<GetComputeResponse>(req, "GetCompute")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2629,6 +2671,27 @@ namespace TencentCloud.Databuddy.V20260715
         public UpdateCatalogResponse UpdateCatalogSync(UpdateCatalogRequest req)
         {
             return InternalRequestAsync<UpdateCatalogResponse>(req, "UpdateCatalog")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新计算资源
+        /// </summary>
+        /// <param name="req"><see cref="UpdateComputeRequest"/></param>
+        /// <returns><see cref="UpdateComputeResponse"/></returns>
+        public Task<UpdateComputeResponse> UpdateCompute(UpdateComputeRequest req)
+        {
+            return InternalRequestAsync<UpdateComputeResponse>(req, "UpdateCompute");
+        }
+
+        /// <summary>
+        /// 更新计算资源
+        /// </summary>
+        /// <param name="req"><see cref="UpdateComputeRequest"/></param>
+        /// <returns><see cref="UpdateComputeResponse"/></returns>
+        public UpdateComputeResponse UpdateComputeSync(UpdateComputeRequest req)
+        {
+            return InternalRequestAsync<UpdateComputeResponse>(req, "UpdateCompute")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

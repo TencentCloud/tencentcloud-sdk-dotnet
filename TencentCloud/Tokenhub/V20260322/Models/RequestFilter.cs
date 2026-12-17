@@ -23,19 +23,19 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// 过滤字段名称。
+        /// <p>过滤字段名称。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。
+        /// <p>过滤操作符。取值：EXACT（精确匹配）、FUZZY（模糊匹配）、NOT（排除匹配）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Op")]
         public string Op{ get; set; }
 
         /// <summary>
-        /// 过滤值列表。最多支持 10 个。
+        /// <p>过滤值列表。最多支持 10 个。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Values")]
         public string[] Values{ get; set; }

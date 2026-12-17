@@ -23,7 +23,7 @@ namespace TencentCloud.Organization.V20210331.Models
     {
         
         /// <summary>
-        /// 绑定Id
+        /// <p>绑定Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindId")]
         public ulong? BindId{ get; set; }

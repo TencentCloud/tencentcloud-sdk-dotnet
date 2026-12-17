@@ -76,6 +76,12 @@ namespace TencentCloud.Ocr.V20181119.Models
         [Newtonsoft.Json.JsonProperty("EnableTableCellCoord")]
         public bool? EnableTableCellCoord{ get; set; }
 
+        /// <summary>
+        /// <p>Markdown文件中图片返回的形式。仅当ResultType=2或9时生效。</p><ul><li>0:markdown中图片以链接+文本内容返回。</li><li>1:markdown中图片以链接形式返回。</li><li>2:markdown中图片以图片中提取的文本内容返回。</li></ul><p>默认值：0</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MarkdownImageResponseType")]
+        public long? MarkdownImageResponseType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -91,6 +97,7 @@ namespace TencentCloud.Ocr.V20181119.Models
             this.SetParamSimple(map, prefix + "FileEndPageNumber", this.FileEndPageNumber);
             this.SetParamSimple(map, prefix + "TaskType", this.TaskType);
             this.SetParamSimple(map, prefix + "EnableTableCellCoord", this.EnableTableCellCoord);
+            this.SetParamSimple(map, prefix + "MarkdownImageResponseType", this.MarkdownImageResponseType);
         }
     }
 }

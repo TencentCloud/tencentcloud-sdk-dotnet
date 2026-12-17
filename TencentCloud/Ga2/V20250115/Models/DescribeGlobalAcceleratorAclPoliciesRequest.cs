@@ -29,13 +29,13 @@ namespace TencentCloud.Ga2.V20250115.Models
         public string GlobalAcceleratorId{ get; set; }
 
         /// <summary>
-        /// <p>偏移量。默认值为0。</p>
+        /// <p>偏移量</p><p>默认值：0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// <p>返回数量，默认值为20，最大值为200。</p>
+        /// <p>返回数量</p><p>入参限制：取值范围：[1, 200]</p><p>默认值：20</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public string Limit{ get; set; }

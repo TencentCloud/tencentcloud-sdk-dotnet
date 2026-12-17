@@ -23,154 +23,160 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// 服务商，可选值：`UNICOM`。
+        /// <p>服务商，可选值：<code>UNICOM</code>。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ServiceProvider")]
         public string ServiceProvider{ get; set; }
 
         /// <summary>
-        /// 合规化审批单`ID`。
+        /// <p>合规化审批单<code>ID</code>。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ComplianceId")]
         public ulong? ComplianceId{ get; set; }
 
         /// <summary>
-        /// 公司全称。
+        /// <p>公司全称。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Company")]
         public string Company{ get; set; }
 
         /// <summary>
-        /// 统一社会信用代码。
+        /// <p>统一社会信用代码。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UniformSocialCreditCode")]
         public string UniformSocialCreditCode{ get; set; }
 
         /// <summary>
-        /// 法定代表人。
+        /// <p>法定代表人。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LegalPerson")]
         public string LegalPerson{ get; set; }
 
         /// <summary>
-        /// 发证机关。
+        /// <p>发证机关。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IssuingAuthority")]
         public string IssuingAuthority{ get; set; }
 
         /// <summary>
-        /// 营业执照。
+        /// <p>营业执照。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BusinessLicense")]
         public string BusinessLicense{ get; set; }
 
         /// <summary>
-        /// 营业执照住所。
+        /// <p>营业执照住所。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BusinessAddress")]
         public string BusinessAddress{ get; set; }
 
         /// <summary>
-        /// 邮编。
+        /// <p>邮编。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PostCode")]
         public ulong? PostCode{ get; set; }
 
         /// <summary>
-        /// 经办人。
+        /// <p>经办人。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Manager")]
         public string Manager{ get; set; }
 
         /// <summary>
-        /// 经办人身份证号。
+        /// <p>经办人身份证号。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ManagerId")]
         public string ManagerId{ get; set; }
 
         /// <summary>
-        /// 经办人身份证。
+        /// <p>经办人身份证。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ManagerIdCard")]
         public string ManagerIdCard{ get; set; }
 
         /// <summary>
-        /// 经办人身份证地址。
+        /// <p>经办人身份证地址。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ManagerAddress")]
         public string ManagerAddress{ get; set; }
 
         /// <summary>
-        /// 经办人联系电话。
+        /// <p>经办人联系电话。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ManagerTelephone")]
         public string ManagerTelephone{ get; set; }
 
         /// <summary>
-        /// 电子邮箱。
+        /// <p>电子邮箱。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
-        /// 服务受理单。
+        /// <p>服务受理单。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ServiceHandlingForm")]
         public string ServiceHandlingForm{ get; set; }
 
         /// <summary>
-        /// 授权函。
+        /// <p>授权函。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuthorizationLetter")]
         public string AuthorizationLetter{ get; set; }
 
         /// <summary>
-        /// 信息安全承诺书。
+        /// <p>信息安全承诺书。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SafetyCommitment")]
         public string SafetyCommitment{ get; set; }
 
         /// <summary>
-        /// 服务开始时间。
+        /// <p>服务开始时间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ServiceStartDate")]
         public string ServiceStartDate{ get; set; }
 
         /// <summary>
-        /// 服务截止时间。
+        /// <p>服务截止时间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ServiceEndDate")]
         public string ServiceEndDate{ get; set; }
 
         /// <summary>
-        /// 状态。待审批：`PENDING`，已通过：`APPROVED`，已拒绝：`DENY`。
+        /// <p>状态。待审批：<code>PENDING</code>，已通过：<code>APPROVED</code>，已拒绝：<code>DENY</code>。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("State")]
         public string State{ get; set; }
 
         /// <summary>
-        /// 审批单创建时间。
+        /// <p>审批单创建时间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
-        /// 法定代表人身份证号。
+        /// <p>法定代表人身份证号。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LegalPersonId")]
         public string LegalPersonId{ get; set; }
 
         /// <summary>
-        /// 法定代表人身份证。
+        /// <p>法定代表人身份证。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LegalPersonIdCard")]
         public string LegalPersonIdCard{ get; set; }
 
         /// <summary>
-        /// 白名单开关是否开启
+        /// <p>白名单开关是否开启</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WhiteListFlag")]
         public bool? WhiteListFlag{ get; set; }
+
+        /// <summary>
+        /// <p>账户类型</p><p>枚举值：</p><ul><li>DOMESTIC： 国内站</li><li>INTERNATIONAL： 国际站</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AccountType")]
+        public string AccountType{ get; set; }
 
 
         /// <summary>
@@ -203,6 +209,7 @@ namespace TencentCloud.Vpc.V20170312.Models
             this.SetParamSimple(map, prefix + "LegalPersonId", this.LegalPersonId);
             this.SetParamSimple(map, prefix + "LegalPersonIdCard", this.LegalPersonIdCard);
             this.SetParamSimple(map, prefix + "WhiteListFlag", this.WhiteListFlag);
+            this.SetParamSimple(map, prefix + "AccountType", this.AccountType);
         }
     }
 }

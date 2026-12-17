@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{1AEFB0D3-6703-37E6-BC4F-5313F4E8E46F}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1553</VersionPrefix>
+    <VersionPrefix>3.0.1555</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -55,6 +55,8 @@
     <Compile Include="V20261113\Models\AnalysisFilter.cs" />
     <Compile Include="V20261113\Models\BindDatabaseRequest.cs" />
     <Compile Include="V20261113\Models\BindDatabaseResponse.cs" />
+    <Compile Include="V20261113\Models\BindKVNamespaceToProjectRequest.cs" />
+    <Compile Include="V20261113\Models\BindKVNamespaceToProjectResponse.cs" />
     <Compile Include="V20261113\Models\BlobStoragePoint.cs" />
     <Compile Include="V20261113\Models\BlobTimeSeriesItem.cs" />
     <Compile Include="V20261113\Models\BlockProjectRequest.cs" />
@@ -82,6 +84,8 @@
     <Compile Include="V20261113\Models\CreateEnvironmentResponse.cs" />
     <Compile Include="V20261113\Models\CreateEventSubscriptionsRequest.cs" />
     <Compile Include="V20261113\Models\CreateEventSubscriptionsResponse.cs" />
+    <Compile Include="V20261113\Models\CreateKVNamespaceRequest.cs" />
+    <Compile Include="V20261113\Models\CreateKVNamespaceResponse.cs" />
     <Compile Include="V20261113\Models\CreateProjectRequest.cs" />
     <Compile Include="V20261113\Models\CreateProjectResponse.cs" />
     <Compile Include="V20261113\Models\CreateTenantTokenRequest.cs" />
@@ -100,6 +104,10 @@
     <Compile Include="V20261113\Models\DeleteEnvironmentResponse.cs" />
     <Compile Include="V20261113\Models\DeleteEventSubscriptionsRequest.cs" />
     <Compile Include="V20261113\Models\DeleteEventSubscriptionsResponse.cs" />
+    <Compile Include="V20261113\Models\DeleteKVNamespaceRequest.cs" />
+    <Compile Include="V20261113\Models\DeleteKVNamespaceResponse.cs" />
+    <Compile Include="V20261113\Models\DeleteKVRecordRequest.cs" />
+    <Compile Include="V20261113\Models\DeleteKVRecordResponse.cs" />
     <Compile Include="V20261113\Models\DeleteProjectCustomDomainsRequest.cs" />
     <Compile Include="V20261113\Models\DeleteProjectCustomDomainsResponse.cs" />
     <Compile Include="V20261113\Models\DeleteProjectEnvsRequest.cs" />
@@ -138,6 +146,14 @@
     <Compile Include="V20261113\Models\DescribeEnvironmentsResponse.cs" />
     <Compile Include="V20261113\Models\DescribeEventSubscriptionsRequest.cs" />
     <Compile Include="V20261113\Models\DescribeEventSubscriptionsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeKVBindingsRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeKVBindingsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeKVKeysRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeKVKeysResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeKVNamespacesRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeKVNamespacesResponse.cs" />
+    <Compile Include="V20261113\Models\DescribeKVRecordRequest.cs" />
+    <Compile Include="V20261113\Models\DescribeKVRecordResponse.cs" />
     <Compile Include="V20261113\Models\DescribeProjectDatabasesRequest.cs" />
     <Compile Include="V20261113\Models\DescribeProjectDatabasesResponse.cs" />
     <Compile Include="V20261113\Models\DescribeProjectEnvsRequest.cs" />
@@ -166,6 +182,8 @@
     <Compile Include="V20261113\Models\ForceRedirectConfig.cs" />
     <Compile Include="V20261113\Models\GroupedTypeValueItem.cs" />
     <Compile Include="V20261113\Models\HstsConfig.cs" />
+    <Compile Include="V20261113\Models\KVBindingItem.cs" />
+    <Compile Include="V20261113\Models\KVNamespaceItem.cs" />
     <Compile Include="V20261113\Models\L7AnalysisDataItem.cs" />
     <Compile Include="V20261113\Models\MetricTypeValue.cs" />
     <Compile Include="V20261113\Models\ModifyDatabaseBindingRequest.cs" />
@@ -187,6 +205,8 @@
     <Compile Include="V20261113\Models\ProjectDeployment.cs" />
     <Compile Include="V20261113\Models\ProjectEnvVar.cs" />
     <Compile Include="V20261113\Models\ProjectFilter.cs" />
+    <Compile Include="V20261113\Models\PutKVRecordRequest.cs" />
+    <Compile Include="V20261113\Models\PutKVRecordResponse.cs" />
     <Compile Include="V20261113\Models\Regions.cs" />
     <Compile Include="V20261113\Models\RevealDatabaseCredentialRequest.cs" />
     <Compile Include="V20261113\Models\RevealDatabaseCredentialResponse.cs" />
@@ -199,6 +219,8 @@
     <Compile Include="V20261113\Models\TimingDetail.cs" />
     <Compile Include="V20261113\Models\UnbindDatabaseRequest.cs" />
     <Compile Include="V20261113\Models\UnbindDatabaseResponse.cs" />
+    <Compile Include="V20261113\Models\UnbindKVNamespaceFromProjectRequest.cs" />
+    <Compile Include="V20261113\Models\UnbindKVNamespaceFromProjectResponse.cs" />
     <Compile Include="V20261113\Models\ZoneDomain.cs" />
   </ItemGroup>
 </Project>

@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{D9F835F6-1803-3B17-BB4D-62B3D292010A}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1555</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -118,6 +118,7 @@
     <Compile Include="V20250115\Models\DescribeListenersResponse.cs" />
     <Compile Include="V20250115\Models\DescribeTaskResultRequest.cs" />
     <Compile Include="V20250115\Models\DescribeTaskResultResponse.cs" />
+    <Compile Include="V20250115\Models\EndpointConfigurationInfo.cs" />
     <Compile Include="V20250115\Models\EndpointConfigurations.cs" />
     <Compile Include="V20250115\Models\EndpointGroupConfiguration.cs" />
     <Compile Include="V20250115\Models\EndpointGroupConfigurationSet.cs" />

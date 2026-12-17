@@ -29,7 +29,7 @@ namespace TencentCloud.Nexa.V20260713.Models
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// <p>账号名，长度 1-32 个字符</p>
+        /// <p>账号名，长度 1-32 个字符。同一实例下同名同可登录主机的账号不允许重复创建，重复时返回 InvalidParameterValue.AccountExists</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }

@@ -23,40 +23,46 @@ namespace TencentCloud.Cfs.V20190719.Models
     {
         
         /// <summary>
-        /// 规则 ID
+        /// <p>规则 ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleId")]
         public string RuleId{ get; set; }
 
         /// <summary>
-        /// 权限组 ID
+        /// <p>权限组 ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PGroupId")]
         public string PGroupId{ get; set; }
 
         /// <summary>
-        /// 客户端 IP
+        /// <p>客户端 IP</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuthClientIp")]
         public string AuthClientIp{ get; set; }
 
         /// <summary>
-        /// 读写权限
+        /// <p>读写权限</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RWPermission")]
         public string RWPermission{ get; set; }
 
         /// <summary>
-        /// 用户权限
+        /// <p>用户权限</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserPermission")]
         public string UserPermission{ get; set; }
 
         /// <summary>
-        /// 优先级
+        /// <p>优先级</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Priority")]
         public long? Priority{ get; set; }
+
+        /// <summary>
+        /// <p>权限组规则备注描述</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RuleDescription")]
+        public string RuleDescription{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -76,6 +82,7 @@ namespace TencentCloud.Cfs.V20190719.Models
             this.SetParamSimple(map, prefix + "RWPermission", this.RWPermission);
             this.SetParamSimple(map, prefix + "UserPermission", this.UserPermission);
             this.SetParamSimple(map, prefix + "Priority", this.Priority);
+            this.SetParamSimple(map, prefix + "RuleDescription", this.RuleDescription);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }
