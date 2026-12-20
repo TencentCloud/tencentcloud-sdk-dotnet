@@ -29,7 +29,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? Status{ get; set; }
 
         /// <summary>
-        /// 选中的防火墙开关Id
+        /// 选中的防火墙公网 IP 列表
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FireWallPublicIPs")]
         public string[] FireWallPublicIPs{ get; set; }

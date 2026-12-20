@@ -23,7 +23,7 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// // Mode 取值校验：0-观察模式, 1-拦截模式, 2-严格模式
+        /// 入侵防御防护模式信息
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public ModeInfo Data{ get; set; }

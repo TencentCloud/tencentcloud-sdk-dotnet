@@ -23,7 +23,7 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 资产Id
+        /// 待查询防护状态的公网 IP 地址列表
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IPList")]
         public string[] IPList{ get; set; }

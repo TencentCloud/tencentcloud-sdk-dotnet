@@ -23,7 +23,7 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// <p>云联网ID</p>
+        /// <p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }

@@ -23,23 +23,23 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 日志主题ID
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("TopicId")]
-        public string TopicId{ get; set; }
-
-        /// <summary>
-        /// 日志存储生命周期
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Period")]
-        public long? Period{ get; set; }
-
-        /// <summary>
         /// 透传本次接口返回的Context值，可获取后续更多日志，过期时间1小时
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Context")]
         public string Context{ get; set; }
+
+        /// <summary>
+        /// 日志存储生命周期，单位：天
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Period")]
+        public long? Period{ get; set; }
+
+        /// <summary>
+        /// 日志主题ID
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TopicId")]
+        public string TopicId{ get; set; }
 
 
         /// <summary>
@@ -47,9 +47,9 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "TopicId", this.TopicId);
-            this.SetParamSimple(map, prefix + "Period", this.Period);
             this.SetParamSimple(map, prefix + "Context", this.Context);
+            this.SetParamSimple(map, prefix + "Period", this.Period);
+            this.SetParamSimple(map, prefix + "TopicId", this.TopicId);
         }
     }
 }

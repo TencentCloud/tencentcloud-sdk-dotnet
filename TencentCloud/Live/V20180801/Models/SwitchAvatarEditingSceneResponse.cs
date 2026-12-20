@@ -35,6 +35,18 @@ namespace TencentCloud.Live.V20180801.Models
         public string LiveId{ get; set; }
 
         /// <summary>
+        /// <p>本次切换编辑场景的ID</p><p>用于查询编辑结果</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SwitchId")]
+        public string SwitchId{ get; set; }
+
+        /// <summary>
+        /// <p>编辑状态</p><p>枚举值：</p><ul><li>pending： 已受理</li><li>success： 成功</li><li>failed： 失败</li><li>timeout： 超时</li><li>not_found： 无该 SwitchId</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public string Status{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -48,6 +60,8 @@ namespace TencentCloud.Live.V20180801.Models
         {
             this.SetParamSimple(map, prefix + "ChannelId", this.ChannelId);
             this.SetParamSimple(map, prefix + "LiveId", this.LiveId);
+            this.SetParamSimple(map, prefix + "SwitchId", this.SwitchId);
+            this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

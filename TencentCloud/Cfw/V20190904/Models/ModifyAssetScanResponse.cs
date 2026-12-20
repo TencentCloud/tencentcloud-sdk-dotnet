@@ -23,16 +23,16 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 接口返回信息
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
-        public string ReturnMsg{ get; set; }
-
-        /// <summary>
         /// 接口返回错误码，0请求成功  非0失败
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReturnCode")]
         public long? ReturnCode{ get; set; }
+
+        /// <summary>
+        /// 接口返回信息
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ReturnMsg")]
+        public string ReturnMsg{ get; set; }
 
         /// <summary>
         /// 状态值 0：成功，1 执行扫描中,其他：失败
@@ -52,8 +52,8 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "ReturnMsg", this.ReturnMsg);
             this.SetParamSimple(map, prefix + "ReturnCode", this.ReturnCode);
+            this.SetParamSimple(map, prefix + "ReturnMsg", this.ReturnMsg);
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }

@@ -22,12 +22,19 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
     public class DescribePrivateCAsRequest : TencentCloud.Common.AbstractModel
     {
         
+        /// <summary>
+        /// <p>实例 ID，选填。长度不超过 64 个字符。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
+        public string InstanceId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
         }
     }
 }

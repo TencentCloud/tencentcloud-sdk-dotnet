@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{CD6C0EA8-5241-363A-BC4F-E9BB21A8E370}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1556</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -1489,6 +1489,7 @@
     <Compile Include="V20210820\Models\RealtimeTaskInstanceVO.cs" />
     <Compile Include="V20210820\Models\RecordField.cs" />
     <Compile Include="V20210820\Models\RecordsSpeed.cs" />
+    <Compile Include="V20210820\Models\RecycleFileReq.cs" />
     <Compile Include="V20210820\Models\RegisterDsEventListenerRequest.cs" />
     <Compile Include="V20210820\Models\RegisterDsEventListenerResponse.cs" />
     <Compile Include="V20210820\Models\RegisterDsEventPublisherReq.cs" />
@@ -1526,6 +1527,9 @@
     <Compile Include="V20210820\Models\ReportTaskListInfo.cs" />
     <Compile Include="V20210820\Models\ResourcePathTree.cs" />
     <Compile Include="V20210820\Models\ResourcePoolInfo.cs" />
+    <Compile Include="V20210820\Models\RestoreFileDto.cs" />
+    <Compile Include="V20210820\Models\RestoreRecycleBinFilesRequest.cs" />
+    <Compile Include="V20210820\Models\RestoreRecycleBinFilesResponse.cs" />
     <Compile Include="V20210820\Models\ResumeIntegrationTaskRequest.cs" />
     <Compile Include="V20210820\Models\ResumeIntegrationTaskResponse.cs" />
     <Compile Include="V20210820\Models\RobAndLockIntegrationTaskRequest.cs" />

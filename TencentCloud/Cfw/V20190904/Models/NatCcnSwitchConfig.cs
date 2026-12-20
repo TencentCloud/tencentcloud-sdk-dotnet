@@ -23,28 +23,28 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
+        /// <p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CcnId")]
+        public string CcnId{ get; set; }
+
+        /// <summary>
         /// <p>NAT防火墙实例ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NatInsId")]
         public string NatInsId{ get; set; }
 
         /// <summary>
-        /// <p>云联网实例ID</p>
+        /// <p>引流路由方法，0:多路由表，1:策略路由。自动接入模式仅支持策略路由(1)；手动接入模式支持多路由表(0)和策略路由(1)</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("CcnId")]
-        public string CcnId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("RoutingMode")]
+        public long? RoutingMode{ get; set; }
 
         /// <summary>
         /// <p>开关接入模式，1:自动接入，2:手动接入</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SwitchMode")]
         public long? SwitchMode{ get; set; }
-
-        /// <summary>
-        /// <p>引流路由方法，0:多路由表，1:策略路由。自动接入模式仅支持策略路由(1)；手动接入模式支持多路由表(0)和策略路由(1)</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("RoutingMode")]
-        public long? RoutingMode{ get; set; }
 
         /// <summary>
         /// <p>接入的实例列表</p>
@@ -64,10 +64,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "NatInsId", this.NatInsId);
             this.SetParamSimple(map, prefix + "CcnId", this.CcnId);
-            this.SetParamSimple(map, prefix + "SwitchMode", this.SwitchMode);
+            this.SetParamSimple(map, prefix + "NatInsId", this.NatInsId);
             this.SetParamSimple(map, prefix + "RoutingMode", this.RoutingMode);
+            this.SetParamSimple(map, prefix + "SwitchMode", this.SwitchMode);
             this.SetParamArrayObj(map, prefix + "AccessInstanceList.", this.AccessInstanceList);
             this.SetParamSimple(map, prefix + "LeadVpcCidr", this.LeadVpcCidr);
         }

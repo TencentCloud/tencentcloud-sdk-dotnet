@@ -25,7 +25,7 @@ namespace TencentCloud.Databuddy.V20260715
 
        private const string endpoint = "databuddy.tencentcloudapi.com";
        private const string version = "2026-07-15";
-       private const string sdkVersion = "SDK_NET_3.0.1555";
+       private const string sdkVersion = "SDK_NET_3.0.1556";
 
         /// <summary>
         /// Client constructor.
@@ -420,6 +420,27 @@ namespace TencentCloud.Databuddy.V20260715
         public CreateSchemaResponse CreateSchemaSync(CreateSchemaRequest req)
         {
             return InternalRequestAsync<CreateSchemaResponse>(req, "CreateSchema")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="CreateSemanticModelRequest"/></param>
+        /// <returns><see cref="CreateSemanticModelResponse"/></returns>
+        public Task<CreateSemanticModelResponse> CreateSemanticModel(CreateSemanticModelRequest req)
+        {
+            return InternalRequestAsync<CreateSemanticModelResponse>(req, "CreateSemanticModel");
+        }
+
+        /// <summary>
+        /// 创建语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="CreateSemanticModelRequest"/></param>
+        /// <returns><see cref="CreateSemanticModelResponse"/></returns>
+        public CreateSemanticModelResponse CreateSemanticModelSync(CreateSemanticModelRequest req)
+        {
+            return InternalRequestAsync<CreateSemanticModelResponse>(req, "CreateSemanticModel")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -3004,6 +3025,27 @@ namespace TencentCloud.Databuddy.V20260715
         public UpdateSchemaResponse UpdateSchemaSync(UpdateSchemaRequest req)
         {
             return InternalRequestAsync<UpdateSchemaResponse>(req, "UpdateSchema")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="UpdateSemanticModelRequest"/></param>
+        /// <returns><see cref="UpdateSemanticModelResponse"/></returns>
+        public Task<UpdateSemanticModelResponse> UpdateSemanticModel(UpdateSemanticModelRequest req)
+        {
+            return InternalRequestAsync<UpdateSemanticModelResponse>(req, "UpdateSemanticModel");
+        }
+
+        /// <summary>
+        /// 更新语义实体（YAML格式）
+        /// </summary>
+        /// <param name="req"><see cref="UpdateSemanticModelRequest"/></param>
+        /// <returns><see cref="UpdateSemanticModelResponse"/></returns>
+        public UpdateSemanticModelResponse UpdateSemanticModelSync(UpdateSemanticModelRequest req)
+        {
+            return InternalRequestAsync<UpdateSemanticModelResponse>(req, "UpdateSemanticModel")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -23,6 +23,18 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
+        /// <p>排序所用到的字段</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("By")]
+        public string By{ get; set; }
+
+        /// <summary>
+        /// <p>检索的截止时间，可不传</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EndTime")]
+        public string EndTime{ get; set; }
+
+        /// <summary>
         /// <p>过滤条件组合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
@@ -41,28 +53,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// <p>检索的起始时间，可不传</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("StartTime")]
-        public string StartTime{ get; set; }
-
-        /// <summary>
-        /// <p>检索的截止时间，可不传</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("EndTime")]
-        public string EndTime{ get; set; }
-
-        /// <summary>
         /// <p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// <p>排序所用到的字段</p>
+        /// <p>检索的起始时间，可不传</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("By")]
-        public string By{ get; set; }
+        [Newtonsoft.Json.JsonProperty("StartTime")]
+        public string StartTime{ get; set; }
 
 
         /// <summary>
@@ -70,13 +70,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "By", this.By);
+            this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
             this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
-            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
-            this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
             this.SetParamSimple(map, prefix + "Order", this.Order);
-            this.SetParamSimple(map, prefix + "By", this.By);
+            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
         }
     }
 }

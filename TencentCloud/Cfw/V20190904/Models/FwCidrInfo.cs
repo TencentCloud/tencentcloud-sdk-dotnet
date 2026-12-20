@@ -29,16 +29,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string FwCidrType{ get; set; }
 
         /// <summary>
-        /// 为每个vpc指定防火墙的网段
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwCidrLst")]
-        public FwVpcCidr[] FwCidrLst{ get; set; }
-
-        /// <summary>
         /// 其他防火墙占用网段，一般是防火墙需要独占vpc时指定的网段
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ComFwCidr")]
         public string ComFwCidr{ get; set; }
+
+        /// <summary>
+        /// 为每个vpc指定防火墙的网段
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwCidrLst")]
+        public FwVpcCidr[] FwCidrLst{ get; set; }
 
 
         /// <summary>
@@ -47,8 +47,8 @@ namespace TencentCloud.Cfw.V20190904.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "FwCidrType", this.FwCidrType);
-            this.SetParamArrayObj(map, prefix + "FwCidrLst.", this.FwCidrLst);
             this.SetParamSimple(map, prefix + "ComFwCidr", this.ComFwCidr);
+            this.SetParamArrayObj(map, prefix + "FwCidrLst.", this.FwCidrLst);
         }
     }
 }

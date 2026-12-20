@@ -23,7 +23,13 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 创建结果,0成功
+        /// 规则数上限配置
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RuleLimitNum")]
+        public long? RuleLimitNum{ get; set; }
+
+        /// <summary>
+        /// 修改结果，0成功
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
@@ -33,12 +39,6 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uuid")]
         public string Uuid{ get; set; }
-
-        /// <summary>
-        /// 规则数上限配置
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("RuleLimitNum")]
-        public long? RuleLimitNum{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -52,9 +52,9 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "RuleLimitNum", this.RuleLimitNum);
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "Uuid", this.Uuid);
-            this.SetParamSimple(map, prefix + "RuleLimitNum", this.RuleLimitNum);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

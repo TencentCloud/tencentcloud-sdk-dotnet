@@ -29,16 +29,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string[] VpcList{ get; set; }
 
         /// <summary>
-        /// 新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Eips")]
-        public string[] Eips{ get; set; }
-
-        /// <summary>
         /// 新增模式下新增绑定的出口弹性公网ip个数，其中Eips和AddCount至少传递一个。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AddCount")]
         public long? AddCount{ get; set; }
+
+        /// <summary>
+        /// 新增模式下绑定的出口弹性公网ip列表，其中Eips和AddCount至少传递一个。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Eips")]
+        public string[] Eips{ get; set; }
 
 
         /// <summary>
@@ -47,8 +47,8 @@ namespace TencentCloud.Cfw.V20190904.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArraySimple(map, prefix + "VpcList.", this.VpcList);
-            this.SetParamArraySimple(map, prefix + "Eips.", this.Eips);
             this.SetParamSimple(map, prefix + "AddCount", this.AddCount);
+            this.SetParamArraySimple(map, prefix + "Eips.", this.Eips);
         }
     }
 }

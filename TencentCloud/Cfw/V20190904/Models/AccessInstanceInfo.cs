@@ -23,22 +23,10 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 实例ID
+        /// 接入防火墙的网段列表
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("InstanceId")]
-        public string InstanceId{ get; set; }
-
-        /// <summary>
-        /// 实例类型VPC or DIRECTCONNECT等类型
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("InstanceType")]
-        public string InstanceType{ get; set; }
-
-        /// <summary>
-        /// 实例所在地域
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
-        public string InstanceRegion{ get; set; }
+        [Newtonsoft.Json.JsonProperty("AccessCidrList")]
+        public string[] AccessCidrList{ get; set; }
 
         /// <summary>
         /// 接入防火墙的网段模式：0-不接入，1-接入实例关联的所有网段，2-接入用户自定义的网段
@@ -47,10 +35,22 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? AccessCidrMode{ get; set; }
 
         /// <summary>
-        /// 接入防火墙的网段列表
+        /// 实例ID
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("AccessCidrList")]
-        public string[] AccessCidrList{ get; set; }
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
+        public string InstanceId{ get; set; }
+
+        /// <summary>
+        /// 实例所在地域
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceRegion")]
+        public string InstanceRegion{ get; set; }
+
+        /// <summary>
+        /// 实例类型VPC or DIRECTCONNECT等类型
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceType")]
+        public string InstanceType{ get; set; }
 
 
         /// <summary>
@@ -58,11 +58,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
-            this.SetParamSimple(map, prefix + "InstanceType", this.InstanceType);
-            this.SetParamSimple(map, prefix + "InstanceRegion", this.InstanceRegion);
-            this.SetParamSimple(map, prefix + "AccessCidrMode", this.AccessCidrMode);
             this.SetParamArraySimple(map, prefix + "AccessCidrList.", this.AccessCidrList);
+            this.SetParamSimple(map, prefix + "AccessCidrMode", this.AccessCidrMode);
+            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
+            this.SetParamSimple(map, prefix + "InstanceRegion", this.InstanceRegion);
+            this.SetParamSimple(map, prefix + "InstanceType", this.InstanceType);
         }
     }
 }

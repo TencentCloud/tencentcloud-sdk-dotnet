@@ -23,22 +23,22 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
+        /// 部署地域信息
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwDeploy")]
+        public FwDeploy FwDeploy{ get; set; }
+
+        /// <summary>
         /// 防火墙实例名称
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 私有网络模式下接入的VpcId列表；仅私有网络模式使用
+        /// 私有网络模式下接入的VpcId列表（仅私有网络模式使用），可通过私有网络 DescribeVpcs 接口查询获取，或在私有网络控制台查看
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcIds")]
         public string[] VpcIds{ get; set; }
-
-        /// <summary>
-        /// 部署地域信息
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwDeploy")]
-        public FwDeploy FwDeploy{ get; set; }
 
         /// <summary>
         /// 防火墙实例ID (编辑场景传)
@@ -52,9 +52,9 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamObj(map, prefix + "FwDeploy.", this.FwDeploy);
             this.SetParamSimple(map, prefix + "Name", this.Name);
             this.SetParamArraySimple(map, prefix + "VpcIds.", this.VpcIds);
-            this.SetParamObj(map, prefix + "FwDeploy.", this.FwDeploy);
             this.SetParamSimple(map, prefix + "FwInsId", this.FwInsId);
         }
     }

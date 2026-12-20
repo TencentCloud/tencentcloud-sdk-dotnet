@@ -95,7 +95,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? InternalUuid{ get; set; }
 
         /// <summary>
-        /// <p>端口协议模板 ID。省略或传空字符串时使用 Protocol 和 Port；非空时必须指向当前账号已有的模板，模板条目须满足协议与目的类型的联动限制。使用模板时，Protocol 仍须有效；Protocol 不是 ICMP 时，Port 也须有效，但二者不要求固定为 ANY 和 -1/-1。</p>
+        /// <p>端口协议模板 ID，可通过 DescribeAddressTemplateList 接口（TemplateType 传 6）查询返回的 Data[].TemplateId 获取，或在云防火墙控制台参数模板页查看。省略或传空字符串时使用 Protocol 和 Port；非空时必须指向当前账号已有的模板，模板条目须满足协议与目的类型的联动限制。使用模板时，Protocol 仍须有效；Protocol 不是 ICMP 时，Port 也须有效，但二者不要求固定为 ANY 和 -1/-1。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ParamTemplateId")]
         public string ParamTemplateId{ get; set; }

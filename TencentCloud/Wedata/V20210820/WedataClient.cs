@@ -25,7 +25,7 @@ namespace TencentCloud.Wedata.V20210820
 
        private const string endpoint = "wedata.tencentcloudapi.com";
        private const string version = "2021-08-20";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1556";
 
         /// <summary>
         /// Client constructor.
@@ -5964,6 +5964,27 @@ namespace TencentCloud.Wedata.V20210820
         public ReportTaskLineageResponse ReportTaskLineageSync(ReportTaskLineageRequest req)
         {
             return InternalRequestAsync<ReportTaskLineageResponse>(req, "ReportTaskLineage")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量恢复回收站中文件
+        /// </summary>
+        /// <param name="req"><see cref="RestoreRecycleBinFilesRequest"/></param>
+        /// <returns><see cref="RestoreRecycleBinFilesResponse"/></returns>
+        public Task<RestoreRecycleBinFilesResponse> RestoreRecycleBinFiles(RestoreRecycleBinFilesRequest req)
+        {
+            return InternalRequestAsync<RestoreRecycleBinFilesResponse>(req, "RestoreRecycleBinFiles");
+        }
+
+        /// <summary>
+        /// 批量恢复回收站中文件
+        /// </summary>
+        /// <param name="req"><see cref="RestoreRecycleBinFilesRequest"/></param>
+        /// <returns><see cref="RestoreRecycleBinFilesResponse"/></returns>
+        public RestoreRecycleBinFilesResponse RestoreRecycleBinFilesSync(RestoreRecycleBinFilesRequest req)
+        {
+            return InternalRequestAsync<RestoreRecycleBinFilesResponse>(req, "RestoreRecycleBinFiles")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

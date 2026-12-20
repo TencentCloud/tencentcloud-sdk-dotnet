@@ -29,7 +29,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string FwType{ get; set; }
 
         /// <summary>
-        /// <p>带宽值</p>
+        /// <p>带宽值，单位：Mbps</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Width")]
         public ulong? Width{ get; set; }
@@ -41,28 +41,28 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string CfwInstance{ get; set; }
 
         /// <summary>
-        /// <p>弹性开关 1打开 0 关闭</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
-        public long? ElasticSwitch{ get; set; }
-
-        /// <summary>
         /// <p>弹性带宽上限，单位Mbps</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
         public long? ElasticBandwidth{ get; set; }
 
         /// <summary>
-        /// <p>按量计费标签</p>
+        /// <p>弹性开关 1打开 0 关闭</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Tags")]
-        public TagInfo[] Tags{ get; set; }
+        [Newtonsoft.Json.JsonProperty("ElasticSwitch")]
+        public long? ElasticSwitch{ get; set; }
 
         /// <summary>
         /// <p>按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ElasticTrafficSwitch")]
         public long? ElasticTrafficSwitch{ get; set; }
+
+        /// <summary>
+        /// <p>按量计费标签</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tags")]
+        public TagInfo[] Tags{ get; set; }
 
 
         /// <summary>
@@ -73,10 +73,10 @@ namespace TencentCloud.Cfw.V20190904.Models
             this.SetParamSimple(map, prefix + "FwType", this.FwType);
             this.SetParamSimple(map, prefix + "Width", this.Width);
             this.SetParamSimple(map, prefix + "CfwInstance", this.CfwInstance);
-            this.SetParamSimple(map, prefix + "ElasticSwitch", this.ElasticSwitch);
             this.SetParamSimple(map, prefix + "ElasticBandwidth", this.ElasticBandwidth);
-            this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
+            this.SetParamSimple(map, prefix + "ElasticSwitch", this.ElasticSwitch);
             this.SetParamSimple(map, prefix + "ElasticTrafficSwitch", this.ElasticTrafficSwitch);
+            this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
         }
     }
 }

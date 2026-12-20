@@ -35,10 +35,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// 规则IP地址，IP与Domain必填其中之一
+        /// 备注信息，长度不能超过50
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("IP")]
-        public string IP{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Comment")]
+        public string Comment{ get; set; }
 
         /// <summary>
         /// 规则域名，IP与Domain必填其中之一
@@ -47,16 +47,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string Domain{ get; set; }
 
         /// <summary>
+        /// 规则IP地址，IP与Domain必填其中之一
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IP")]
+        public string IP{ get; set; }
+
+        /// <summary>
         /// 规则开始时间
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
-
-        /// <summary>
-        /// 备注信息，长度不能超过50
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Comment")]
-        public string Comment{ get; set; }
 
 
         /// <summary>
@@ -66,10 +66,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         {
             this.SetParamSimple(map, prefix + "Direction", this.Direction);
             this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
-            this.SetParamSimple(map, prefix + "IP", this.IP);
-            this.SetParamSimple(map, prefix + "Domain", this.Domain);
-            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
             this.SetParamSimple(map, prefix + "Comment", this.Comment);
+            this.SetParamSimple(map, prefix + "Domain", this.Domain);
+            this.SetParamSimple(map, prefix + "IP", this.IP);
+            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
         }
     }
 }

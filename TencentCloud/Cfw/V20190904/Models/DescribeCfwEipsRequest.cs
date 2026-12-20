@@ -29,7 +29,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         public ulong? Mode{ get; set; }
 
         /// <summary>
-        /// <p>ALL：查询所有弹性公网ip; nat-xxxxx：接入模式场景指定网关的弹性公网ip</p>
+        /// <p>ALL：查询所有弹性公网ip；nat-xxxxx：接入模式场景指定 NAT 网关的弹性公网ip，NAT 网关 ID 可通过私有网络 DescribeNatGateways 接口查询获取，或在私有网络控制台 NAT 网关页查看</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NatGatewayId")]
         public string NatGatewayId{ get; set; }

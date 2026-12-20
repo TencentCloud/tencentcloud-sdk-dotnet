@@ -23,7 +23,19 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// id
+        /// NAT防火墙转发规则描述。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Description")]
+        public string Description{ get; set; }
+
+        /// <summary>
+        /// 所属防火墙实例id
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwInsId")]
+        public string FwInsId{ get; set; }
+
+        /// <summary>
+        /// DNAT 规则 ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public long? Id{ get; set; }
@@ -35,16 +47,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string IpProtocol{ get; set; }
 
         /// <summary>
-        /// 弹性IP。
+        /// 是否被关联引用，如被远程运维使用
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
-        public string PublicIpAddress{ get; set; }
+        [Newtonsoft.Json.JsonProperty("IsReferenced")]
+        public long? IsReferenced{ get; set; }
 
         /// <summary>
-        /// 公网端口。
+        /// 关联的nat网关Id
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("PublicPort")]
-        public long? PublicPort{ get; set; }
+        [Newtonsoft.Json.JsonProperty("NatGwId")]
+        public string NatGwId{ get; set; }
 
         /// <summary>
         /// 内网地址。
@@ -59,28 +71,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? PrivatePort{ get; set; }
 
         /// <summary>
-        /// NAT防火墙转发规则描述。
+        /// 弹性IP。
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Description")]
-        public string Description{ get; set; }
+        [Newtonsoft.Json.JsonProperty("PublicIpAddress")]
+        public string PublicIpAddress{ get; set; }
 
         /// <summary>
-        /// 是否被关联引用，如被远程运维使用
+        /// 公网端口。
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("IsReferenced")]
-        public long? IsReferenced{ get; set; }
-
-        /// <summary>
-        /// 所属防火墙实例id
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwInsId")]
-        public string FwInsId{ get; set; }
-
-        /// <summary>
-        /// 关联的nat网关Id
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("NatGwId")]
-        public string NatGwId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("PublicPort")]
+        public long? PublicPort{ get; set; }
 
 
         /// <summary>
@@ -88,16 +88,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamSimple(map, prefix + "FwInsId", this.FwInsId);
             this.SetParamSimple(map, prefix + "Id", this.Id);
             this.SetParamSimple(map, prefix + "IpProtocol", this.IpProtocol);
-            this.SetParamSimple(map, prefix + "PublicIpAddress", this.PublicIpAddress);
-            this.SetParamSimple(map, prefix + "PublicPort", this.PublicPort);
+            this.SetParamSimple(map, prefix + "IsReferenced", this.IsReferenced);
+            this.SetParamSimple(map, prefix + "NatGwId", this.NatGwId);
             this.SetParamSimple(map, prefix + "PrivateIpAddress", this.PrivateIpAddress);
             this.SetParamSimple(map, prefix + "PrivatePort", this.PrivatePort);
-            this.SetParamSimple(map, prefix + "Description", this.Description);
-            this.SetParamSimple(map, prefix + "IsReferenced", this.IsReferenced);
-            this.SetParamSimple(map, prefix + "FwInsId", this.FwInsId);
-            this.SetParamSimple(map, prefix + "NatGwId", this.NatGwId);
+            this.SetParamSimple(map, prefix + "PublicIpAddress", this.PublicIpAddress);
+            this.SetParamSimple(map, prefix + "PublicPort", this.PublicPort);
         }
     }
 }

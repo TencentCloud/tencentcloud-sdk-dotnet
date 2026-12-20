@@ -23,13 +23,7 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// <p>防火墙类型，&quot;VPC_FW&quot;-VPC防火墙，&quot;NAT_FW&quot;-NAT防火墙</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwType")]
-        public string FwType{ get; set; }
-
-        /// <summary>
-        /// <p>云联网实例ID</p>
+        /// <p>云联网实例ID，可通过云联网 DescribeCcns 接口查询获取，或在云联网控制台查看</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CcnId")]
         public string CcnId{ get; set; }
@@ -39,6 +33,12 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
+
+        /// <summary>
+        /// <p>防火墙类型，&quot;VPC_FW&quot;-VPC防火墙，&quot;NAT_FW&quot;-NAT防火墙</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwType")]
+        public string FwType{ get; set; }
 
         /// <summary>
         /// <p>NAT防火墙实例ID，FwType为nat时必填</p>
@@ -52,9 +52,9 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "FwType", this.FwType);
             this.SetParamSimple(map, prefix + "CcnId", this.CcnId);
             this.SetParamSimple(map, prefix + "Enable", this.Enable);
+            this.SetParamSimple(map, prefix + "FwType", this.FwType);
             this.SetParamSimple(map, prefix + "NatInsId", this.NatInsId);
         }
     }

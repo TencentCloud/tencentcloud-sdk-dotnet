@@ -40,6 +40,30 @@ namespace TencentCloud.Live.V20180801.Models
         [Newtonsoft.Json.JsonProperty("ImageUrl")]
         public string ImageUrl{ get; set; }
 
+        /// <summary>
+        /// <p>该接口支持的模型</p><p>枚举值：</p><ul><li>V-avatar-s3： avatar-s3</li><li>V-avatar-s2： avatar-s2</li></ul><p>默认值：V-avatar-s2</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Model")]
+        public string Model{ get; set; }
+
+        /// <summary>
+        /// <p>想编辑的内容提示词</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Prompt")]
+        public string Prompt{ get; set; }
+
+        /// <summary>
+        /// <p>编辑所需要的源图片</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImageUrls")]
+        public string[] ImageUrls{ get; set; }
+
+        /// <summary>
+        /// <p>表示开启提示词增强，平台先增强提示词，再开始编辑。</p><p>枚举值：</p><ul><li>true： 开启提示词增强</li><li>false： 关闭提示词增强</li></ul><p>直接使用传入的 prompt。 省略或 null 时默认为 true； 已使用增强接口返回的 prompt 时，传 false，避免重复增强</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Enhance")]
+        public string Enhance{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -49,6 +73,10 @@ namespace TencentCloud.Live.V20180801.Models
             this.SetParamSimple(map, prefix + "ChannelId", this.ChannelId);
             this.SetParamSimple(map, prefix + "EditingType", this.EditingType);
             this.SetParamSimple(map, prefix + "ImageUrl", this.ImageUrl);
+            this.SetParamSimple(map, prefix + "Model", this.Model);
+            this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
+            this.SetParamArraySimple(map, prefix + "ImageUrls.", this.ImageUrls);
+            this.SetParamSimple(map, prefix + "Enhance", this.Enhance);
         }
     }
 }

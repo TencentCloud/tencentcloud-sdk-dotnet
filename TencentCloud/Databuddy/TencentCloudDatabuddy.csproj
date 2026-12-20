@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{9B45246C-1D28-3EEF-A426-BDA0B1AED916}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1555</VersionPrefix>
+    <VersionPrefix>3.0.1556</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -131,6 +131,8 @@
     <Compile Include="V20260715\Models\CreateSchemaRequest.cs" />
     <Compile Include="V20260715\Models\CreateSchemaResponse.cs" />
     <Compile Include="V20260715\Models\CreateSchemaRsp.cs" />
+    <Compile Include="V20260715\Models\CreateSemanticModelRequest.cs" />
+    <Compile Include="V20260715\Models\CreateSemanticModelResponse.cs" />
     <Compile Include="V20260715\Models\CreateTagInfo.cs" />
     <Compile Include="V20260715\Models\CreateTagResultItem.cs" />
     <Compile Include="V20260715\Models\CreateTagValueInfo.cs" />
@@ -597,6 +599,8 @@
     <Compile Include="V20260715\Models\UpdateSchemaResponse.cs" />
     <Compile Include="V20260715\Models\UpdateSchemaRsp.cs" />
     <Compile Include="V20260715\Models\UpdateSecurityTypes.cs" />
+    <Compile Include="V20260715\Models\UpdateSemanticModelRequest.cs" />
+    <Compile Include="V20260715\Models\UpdateSemanticModelResponse.cs" />
     <Compile Include="V20260715\Models\UpdateTableColumnRequest.cs" />
     <Compile Include="V20260715\Models\UpdateTableColumnResponse.cs" />
     <Compile Include="V20260715\Models\UpdateTableColumnRsp.cs" />

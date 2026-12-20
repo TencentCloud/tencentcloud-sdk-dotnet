@@ -23,28 +23,10 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 地域KEY
+        /// 是否为地区
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("RegionCode")]
-        public string RegionCode{ get; set; }
-
-        /// <summary>
-        /// 地域名称
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("RegionName")]
-        public string RegionName{ get; set; }
-
-        /// <summary>
-        /// 上级地域信息
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Parent")]
-        public string Parent{ get; set; }
-
-        /// <summary>
-        /// 中文拼音首字母
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("ZhKey")]
-        public string ZhKey{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Area")]
+        public long? Area{ get; set; }
 
         /// <summary>
         /// 英文首字母
@@ -53,10 +35,22 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string EnKey{ get; set; }
 
         /// <summary>
-        /// 是否为地区
+        /// 是否支持旁路
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Area")]
-        public long? Area{ get; set; }
+        [Newtonsoft.Json.JsonProperty("ForBypass")]
+        public long? ForBypass{ get; set; }
+
+        /// <summary>
+        /// 是否支持NAT
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ForNat")]
+        public long? ForNat{ get; set; }
+
+        /// <summary>
+        /// 是否支持串行
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ForSerial")]
+        public long? ForSerial{ get; set; }
 
         /// <summary>
         /// 是否为省份、城市
@@ -71,22 +65,28 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? Num{ get; set; }
 
         /// <summary>
-        /// 是否支持旁路
+        /// 上级地域信息
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("ForBypass")]
-        public long? ForBypass{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Parent")]
+        public string Parent{ get; set; }
 
         /// <summary>
-        /// 是否支持串行
+        /// 地域KEY
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("ForSerial")]
-        public long? ForSerial{ get; set; }
+        [Newtonsoft.Json.JsonProperty("RegionCode")]
+        public string RegionCode{ get; set; }
 
         /// <summary>
-        /// 是否支持NAT
+        /// 地域名称
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("ForNat")]
-        public long? ForNat{ get; set; }
+        [Newtonsoft.Json.JsonProperty("RegionName")]
+        public string RegionName{ get; set; }
+
+        /// <summary>
+        /// 中文拼音首字母
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ZhKey")]
+        public string ZhKey{ get; set; }
 
 
         /// <summary>
@@ -94,17 +94,17 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "RegionCode", this.RegionCode);
-            this.SetParamSimple(map, prefix + "RegionName", this.RegionName);
-            this.SetParamSimple(map, prefix + "Parent", this.Parent);
-            this.SetParamSimple(map, prefix + "ZhKey", this.ZhKey);
-            this.SetParamSimple(map, prefix + "EnKey", this.EnKey);
             this.SetParamSimple(map, prefix + "Area", this.Area);
+            this.SetParamSimple(map, prefix + "EnKey", this.EnKey);
+            this.SetParamSimple(map, prefix + "ForBypass", this.ForBypass);
+            this.SetParamSimple(map, prefix + "ForNat", this.ForNat);
+            this.SetParamSimple(map, prefix + "ForSerial", this.ForSerial);
             this.SetParamSimple(map, prefix + "IsCity", this.IsCity);
             this.SetParamSimple(map, prefix + "Num", this.Num);
-            this.SetParamSimple(map, prefix + "ForBypass", this.ForBypass);
-            this.SetParamSimple(map, prefix + "ForSerial", this.ForSerial);
-            this.SetParamSimple(map, prefix + "ForNat", this.ForNat);
+            this.SetParamSimple(map, prefix + "Parent", this.Parent);
+            this.SetParamSimple(map, prefix + "RegionCode", this.RegionCode);
+            this.SetParamSimple(map, prefix + "RegionName", this.RegionName);
+            this.SetParamSimple(map, prefix + "ZhKey", this.ZhKey);
         }
     }
 }

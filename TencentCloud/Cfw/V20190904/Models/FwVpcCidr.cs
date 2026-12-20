@@ -23,16 +23,16 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// vpc的id
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("VpcId")]
-        public string VpcId{ get; set; }
-
-        /// <summary>
         /// 防火墙网段，最少/24的网段
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FwCidr")]
         public string FwCidr{ get; set; }
+
+        /// <summary>
+        /// vpc的id
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VpcId")]
+        public string VpcId{ get; set; }
 
 
         /// <summary>
@@ -40,8 +40,8 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
             this.SetParamSimple(map, prefix + "FwCidr", this.FwCidr);
+            this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
         }
     }
 }

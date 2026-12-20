@@ -23,6 +23,30 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
+        /// 规则描述
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Detail")]
+        public string Detail{ get; set; }
+
+        /// <summary>
+        /// 是否启用，0 不启用，1启用
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Enable")]
+        public long? Enable{ get; set; }
+
+        /// <summary>
+        /// 是否云厂商规则，0不是 1是
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsCloudRule")]
+        public long? IsCloudRule{ get; set; }
+
+        /// <summary>
+        /// 是否地域规则，0不是 1是
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsRegionRule")]
+        public long? IsRegionRule{ get; set; }
+
+        /// <summary>
         /// 访问源
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceIp")]
@@ -47,28 +71,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? TargetType{ get; set; }
 
         /// <summary>
-        /// 规则描述
+        /// 云厂商码
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Detail")]
-        public string Detail{ get; set; }
-
-        /// <summary>
-        /// 是否地域规则，0不是 1是
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("IsRegionRule")]
-        public long? IsRegionRule{ get; set; }
-
-        /// <summary>
-        /// 是否云厂商规则，0不是 1 时
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("IsCloudRule")]
-        public long? IsCloudRule{ get; set; }
-
-        /// <summary>
-        /// 是否启用，0 不启用，1启用
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Enable")]
-        public long? Enable{ get; set; }
+        [Newtonsoft.Json.JsonProperty("CloudCode")]
+        public string CloudCode{ get; set; }
 
         /// <summary>
         /// 地域码1
@@ -77,16 +83,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? FirstLevelRegionCode{ get; set; }
 
         /// <summary>
-        /// 地域码2
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("SecondLevelRegionCode")]
-        public long? SecondLevelRegionCode{ get; set; }
-
-        /// <summary>
         /// 地域名称1
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FirstLevelRegionName")]
         public string FirstLevelRegionName{ get; set; }
+
+        /// <summary>
+        /// 地域码2
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SecondLevelRegionCode")]
+        public long? SecondLevelRegionCode{ get; set; }
 
         /// <summary>
         /// 地域名称2
@@ -94,31 +100,25 @@ namespace TencentCloud.Cfw.V20190904.Models
         [Newtonsoft.Json.JsonProperty("SecondLevelRegionName")]
         public string SecondLevelRegionName{ get; set; }
 
-        /// <summary>
-        /// 云厂商码
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("CloudCode")]
-        public string CloudCode{ get; set; }
-
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "Detail", this.Detail);
+            this.SetParamSimple(map, prefix + "Enable", this.Enable);
+            this.SetParamSimple(map, prefix + "IsCloudRule", this.IsCloudRule);
+            this.SetParamSimple(map, prefix + "IsRegionRule", this.IsRegionRule);
             this.SetParamSimple(map, prefix + "SourceIp", this.SourceIp);
             this.SetParamSimple(map, prefix + "SourceType", this.SourceType);
             this.SetParamSimple(map, prefix + "TargetIp", this.TargetIp);
             this.SetParamSimple(map, prefix + "TargetType", this.TargetType);
-            this.SetParamSimple(map, prefix + "Detail", this.Detail);
-            this.SetParamSimple(map, prefix + "IsRegionRule", this.IsRegionRule);
-            this.SetParamSimple(map, prefix + "IsCloudRule", this.IsCloudRule);
-            this.SetParamSimple(map, prefix + "Enable", this.Enable);
-            this.SetParamSimple(map, prefix + "FirstLevelRegionCode", this.FirstLevelRegionCode);
-            this.SetParamSimple(map, prefix + "SecondLevelRegionCode", this.SecondLevelRegionCode);
-            this.SetParamSimple(map, prefix + "FirstLevelRegionName", this.FirstLevelRegionName);
-            this.SetParamSimple(map, prefix + "SecondLevelRegionName", this.SecondLevelRegionName);
             this.SetParamSimple(map, prefix + "CloudCode", this.CloudCode);
+            this.SetParamSimple(map, prefix + "FirstLevelRegionCode", this.FirstLevelRegionCode);
+            this.SetParamSimple(map, prefix + "FirstLevelRegionName", this.FirstLevelRegionName);
+            this.SetParamSimple(map, prefix + "SecondLevelRegionCode", this.SecondLevelRegionCode);
+            this.SetParamSimple(map, prefix + "SecondLevelRegionName", this.SecondLevelRegionName);
         }
     }
 }

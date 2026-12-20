@@ -23,16 +23,22 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
+        /// <p>防火墙实例id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CfwInstance")]
+        public string CfwInstance{ get; set; }
+
+        /// <summary>
         /// <p>模式 1：接入模式；0：新增模式</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Mode")]
         public long? Mode{ get; set; }
 
         /// <summary>
-        /// <p>防火墙实例id</p>
+        /// <p>指定防火墙使用网段信息</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("CfwInstance")]
-        public string CfwInstance{ get; set; }
+        [Newtonsoft.Json.JsonProperty("FwCidrInfo")]
+        public FwCidrInfo FwCidrInfo{ get; set; }
 
         /// <summary>
         /// <p>接入模式重新接入的nat网关列表，其中NatGwList和VpcList只能传递一个。</p>
@@ -41,16 +47,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string[] NatGwList{ get; set; }
 
         /// <summary>
-        /// <p>新增模式重新接入的vpc列表，其中NatGwList和NatgwList只能传递一个。</p>
+        /// <p>新增模式重新接入的vpc列表，其中NatGwList和VpcList只能传递一个。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcList")]
         public string[] VpcList{ get; set; }
-
-        /// <summary>
-        /// <p>指定防火墙使用网段信息</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwCidrInfo")]
-        public FwCidrInfo FwCidrInfo{ get; set; }
 
 
         /// <summary>
@@ -58,11 +58,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "Mode", this.Mode);
             this.SetParamSimple(map, prefix + "CfwInstance", this.CfwInstance);
+            this.SetParamSimple(map, prefix + "Mode", this.Mode);
+            this.SetParamObj(map, prefix + "FwCidrInfo.", this.FwCidrInfo);
             this.SetParamArraySimple(map, prefix + "NatGwList.", this.NatGwList);
             this.SetParamArraySimple(map, prefix + "VpcList.", this.VpcList);
-            this.SetParamObj(map, prefix + "FwCidrInfo.", this.FwCidrInfo);
         }
     }
 }

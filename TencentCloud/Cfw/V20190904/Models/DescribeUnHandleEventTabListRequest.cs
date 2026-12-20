@@ -23,16 +23,16 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 开始时间
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("StartTime")]
-        public string StartTime{ get; set; }
-
-        /// <summary>
         /// 结束时间
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
+
+        /// <summary>
+        /// 开始时间
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StartTime")]
+        public string StartTime{ get; set; }
 
         /// <summary>
         /// 查询示例ID
@@ -46,8 +46,8 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
             this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
+            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
             this.SetParamSimple(map, prefix + "AssetID", this.AssetID);
         }
     }

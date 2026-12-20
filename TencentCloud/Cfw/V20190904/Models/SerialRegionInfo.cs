@@ -30,11 +30,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string Region{ get; set; }
 
         /// <summary>
-        /// <p>分配带宽值 单位Mbps</p>
+        /// <p>弹性带宽上限，单位Mbps</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Width")]
-        public long? Width{ get; set; }
+        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
+        public long? ElasticBandwidth{ get; set; }
 
         /// <summary>
         /// <p>弹性开关</p>
@@ -44,11 +44,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? ElasticSwitch{ get; set; }
 
         /// <summary>
-        /// <p>弹性带宽上限，单位Mbps</p>
-        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// <p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("ElasticBandwidth")]
-        public long? ElasticBandwidth{ get; set; }
+        [Newtonsoft.Json.JsonProperty("ElasticTrafficSwitch")]
+        public long? ElasticTrafficSwitch{ get; set; }
 
         /// <summary>
         /// <p>七天入向峰值带宽，单位bps</p>
@@ -63,10 +62,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? OutFlowMax{ get; set; }
 
         /// <summary>
-        /// <p>边界按流量弹性开关</p><p>取值范围：[0, 1]</p><p>默认值：0</p>
+        /// <p>分配带宽值 单位Mbps</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("ElasticTrafficSwitch")]
-        public long? ElasticTrafficSwitch{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Width")]
+        public long? Width{ get; set; }
 
 
         /// <summary>
@@ -75,12 +75,12 @@ namespace TencentCloud.Cfw.V20190904.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "Region", this.Region);
-            this.SetParamSimple(map, prefix + "Width", this.Width);
-            this.SetParamSimple(map, prefix + "ElasticSwitch", this.ElasticSwitch);
             this.SetParamSimple(map, prefix + "ElasticBandwidth", this.ElasticBandwidth);
+            this.SetParamSimple(map, prefix + "ElasticSwitch", this.ElasticSwitch);
+            this.SetParamSimple(map, prefix + "ElasticTrafficSwitch", this.ElasticTrafficSwitch);
             this.SetParamSimple(map, prefix + "InFlowMax", this.InFlowMax);
             this.SetParamSimple(map, prefix + "OutFlowMax", this.OutFlowMax);
-            this.SetParamSimple(map, prefix + "ElasticTrafficSwitch", this.ElasticTrafficSwitch);
+            this.SetParamSimple(map, prefix + "Width", this.Width);
         }
     }
 }

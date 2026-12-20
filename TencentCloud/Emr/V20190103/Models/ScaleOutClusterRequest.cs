@@ -143,6 +143,12 @@ namespace TencentCloud.Emr.V20190103.Models
         public ScaleOutServiceConfGroupsInfo[] ScaleOutServiceConfGroupsInfo{ get; set; }
 
         /// <summary>
+        /// <p>从指定共享资源池扩容</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FromSharedResourceId")]
+        public string FromSharedResourceId{ get; set; }
+
+        /// <summary>
         /// <p>节点标记信息，当前只提供给tf平台使用</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NodeMarks")]
@@ -186,6 +192,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "Zone", this.Zone);
             this.SetParamSimple(map, prefix + "SubnetId", this.SubnetId);
             this.SetParamArrayObj(map, prefix + "ScaleOutServiceConfGroupsInfo.", this.ScaleOutServiceConfGroupsInfo);
+            this.SetParamSimple(map, prefix + "FromSharedResourceId", this.FromSharedResourceId);
             this.SetParamObj(map, prefix + "NodeMarks.", this.NodeMarks);
             this.SetParamSimple(map, prefix + "WarehouseName", this.WarehouseName);
             this.SetParamSimple(map, prefix + "PartitionNumber", this.PartitionNumber);

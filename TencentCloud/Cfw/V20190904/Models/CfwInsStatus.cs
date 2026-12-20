@@ -29,10 +29,28 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string CfwInsId{ get; set; }
 
         /// <summary>
+        /// <p>实例名称</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CfwInsName")]
+        public string CfwInsName{ get; set; }
+
+        /// <summary>
+        /// <p>事件时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EventTime")]
+        public string EventTime{ get; set; }
+
+        /// <summary>
         /// <p>防火墙类型，nat：nat防火墙；ew：vpc间防火墙</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FwType")]
         public string FwType{ get; set; }
+
+        /// <summary>
+        /// <p>恢复时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RecoverTime")]
+        public string RecoverTime{ get; set; }
 
         /// <summary>
         /// <p>实例所属地域</p>
@@ -47,24 +65,6 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>事件时间</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("EventTime")]
-        public string EventTime{ get; set; }
-
-        /// <summary>
-        /// <p>恢复时间</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("RecoverTime")]
-        public string RecoverTime{ get; set; }
-
-        /// <summary>
-        /// <p>实例名称</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("CfwInsName")]
-        public string CfwInsName{ get; set; }
-
-        /// <summary>
         /// <p>Normal: 正常模式<br>OnlyRoute: 透明模式</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrafficMode")]
@@ -77,12 +77,12 @@ namespace TencentCloud.Cfw.V20190904.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "CfwInsId", this.CfwInsId);
+            this.SetParamSimple(map, prefix + "CfwInsName", this.CfwInsName);
+            this.SetParamSimple(map, prefix + "EventTime", this.EventTime);
             this.SetParamSimple(map, prefix + "FwType", this.FwType);
+            this.SetParamSimple(map, prefix + "RecoverTime", this.RecoverTime);
             this.SetParamSimple(map, prefix + "Region", this.Region);
             this.SetParamSimple(map, prefix + "Status", this.Status);
-            this.SetParamSimple(map, prefix + "EventTime", this.EventTime);
-            this.SetParamSimple(map, prefix + "RecoverTime", this.RecoverTime);
-            this.SetParamSimple(map, prefix + "CfwInsName", this.CfwInsName);
             this.SetParamSimple(map, prefix + "TrafficMode", this.TrafficMode);
         }
     }

@@ -23,18 +23,6 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 地址模板唯一Id
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Uuid")]
-        public string Uuid{ get; set; }
-
-        /// <summary>
-        /// 模板名称
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Name")]
-        public string Name{ get; set; }
-
-        /// <summary>
         /// 模板描述
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Detail")]
@@ -48,10 +36,22 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string IpString{ get; set; }
 
         /// <summary>
+        /// 模板名称
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Name")]
+        public string Name{ get; set; }
+
+        /// <summary>
         /// 1 ip模板  5 域名模板
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public long? Type{ get; set; }
+
+        /// <summary>
+        /// 地址模板唯一Id
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Uuid")]
+        public string Uuid{ get; set; }
 
         /// <summary>
         /// 协议端口模板，协议类型，4:4层协议，7:7层协议。Type=6时必填。
@@ -65,11 +65,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "Uuid", this.Uuid);
-            this.SetParamSimple(map, prefix + "Name", this.Name);
             this.SetParamSimple(map, prefix + "Detail", this.Detail);
             this.SetParamSimple(map, prefix + "IpString", this.IpString);
+            this.SetParamSimple(map, prefix + "Name", this.Name);
             this.SetParamSimple(map, prefix + "Type", this.Type);
+            this.SetParamSimple(map, prefix + "Uuid", this.Uuid);
             this.SetParamSimple(map, prefix + "ProtocolType", this.ProtocolType);
         }
     }

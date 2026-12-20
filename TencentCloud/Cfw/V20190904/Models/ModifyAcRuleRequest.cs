@@ -29,7 +29,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         public RuleInfoData[] Data{ get; set; }
 
         /// <summary>
-        /// EdgeId值
+        /// NAT地域
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Area")]
+        public string Area{ get; set; }
+
+        /// <summary>
+        /// VPC 间防火墙两个 VPC 之间的边 ID，可通过 DescribeVpcFwGroupSwitch 或 DescribeVpcAclEdgeRange 接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EdgeId")]
         public string EdgeId{ get; set; }
@@ -40,12 +46,6 @@ namespace TencentCloud.Cfw.V20190904.Models
         [Newtonsoft.Json.JsonProperty("Enable")]
         public long? Enable{ get; set; }
 
-        /// <summary>
-        /// NAT地域
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Area")]
-        public string Area{ get; set; }
-
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -53,9 +53,9 @@ namespace TencentCloud.Cfw.V20190904.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArrayObj(map, prefix + "Data.", this.Data);
+            this.SetParamSimple(map, prefix + "Area", this.Area);
             this.SetParamSimple(map, prefix + "EdgeId", this.EdgeId);
             this.SetParamSimple(map, prefix + "Enable", this.Enable);
-            this.SetParamSimple(map, prefix + "Area", this.Area);
         }
     }
 }

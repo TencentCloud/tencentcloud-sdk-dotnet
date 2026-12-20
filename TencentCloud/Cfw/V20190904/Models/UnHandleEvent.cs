@@ -23,18 +23,6 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 伪攻击链类型
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("EventTableListStruct")]
-        public UnHandleEventDetail[] EventTableListStruct{ get; set; }
-
-        /// <summary>
-        /// 1 是  0否
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("BaseLineUser")]
-        public ulong? BaseLineUser{ get; set; }
-
-        /// <summary>
         /// 1 打开 0 关闭
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BaseLineInSwitch")]
@@ -45,6 +33,18 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BaseLineOutSwitch")]
         public ulong? BaseLineOutSwitch{ get; set; }
+
+        /// <summary>
+        /// 1 是  0否
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BaseLineUser")]
+        public ulong? BaseLineUser{ get; set; }
+
+        /// <summary>
+        /// 伪攻击链类型
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EventTableListStruct")]
+        public UnHandleEventDetail[] EventTableListStruct{ get; set; }
 
         /// <summary>
         /// vpc间防火墙实例数量
@@ -58,10 +58,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamArrayObj(map, prefix + "EventTableListStruct.", this.EventTableListStruct);
-            this.SetParamSimple(map, prefix + "BaseLineUser", this.BaseLineUser);
             this.SetParamSimple(map, prefix + "BaseLineInSwitch", this.BaseLineInSwitch);
             this.SetParamSimple(map, prefix + "BaseLineOutSwitch", this.BaseLineOutSwitch);
+            this.SetParamSimple(map, prefix + "BaseLineUser", this.BaseLineUser);
+            this.SetParamArrayObj(map, prefix + "EventTableListStruct.", this.EventTableListStruct);
             this.SetParamSimple(map, prefix + "VpcFwCount", this.VpcFwCount);
         }
     }

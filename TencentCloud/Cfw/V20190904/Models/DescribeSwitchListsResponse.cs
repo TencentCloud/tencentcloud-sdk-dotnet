@@ -23,10 +23,10 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 总条数
+        /// 区域列表
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Total")]
-        public ulong? Total{ get; set; }
+        [Newtonsoft.Json.JsonProperty("AreaLists")]
+        public string[] AreaLists{ get; set; }
 
         /// <summary>
         /// 列表数据
@@ -35,10 +35,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public SwitchListsData[] Data{ get; set; }
 
         /// <summary>
-        /// 区域列表
+        /// 关闭个数
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("AreaLists")]
-        public string[] AreaLists{ get; set; }
+        [Newtonsoft.Json.JsonProperty("OffNum")]
+        public ulong? OffNum{ get; set; }
 
         /// <summary>
         /// 打开个数
@@ -47,10 +47,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public ulong? OnNum{ get; set; }
 
         /// <summary>
-        /// 关闭个数
+        /// 总条数
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("OffNum")]
-        public ulong? OffNum{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Total")]
+        public ulong? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -64,11 +64,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "Total", this.Total);
-            this.SetParamArrayObj(map, prefix + "Data.", this.Data);
             this.SetParamArraySimple(map, prefix + "AreaLists.", this.AreaLists);
-            this.SetParamSimple(map, prefix + "OnNum", this.OnNum);
+            this.SetParamArrayObj(map, prefix + "Data.", this.Data);
             this.SetParamSimple(map, prefix + "OffNum", this.OffNum);
+            this.SetParamSimple(map, prefix + "OnNum", this.OnNum);
+            this.SetParamSimple(map, prefix + "Total", this.Total);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

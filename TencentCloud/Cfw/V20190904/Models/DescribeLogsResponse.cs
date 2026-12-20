@@ -23,16 +23,16 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
+        /// 七层协议，NTA日志有效
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AppProtocolList")]
+        public string[] AppProtocolList{ get; set; }
+
+        /// <summary>
         /// 日志列表
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public string Data{ get; set; }
-
-        /// <summary>
-        /// 总条数
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Total")]
-        public long? Total{ get; set; }
 
         /// <summary>
         /// 返回状态码 0 成功 非0不成功
@@ -47,10 +47,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string ReturnMsg{ get; set; }
 
         /// <summary>
-        /// 七层协议，NTA日志有效
+        /// 总条数
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("AppProtocolList")]
-        public string[] AppProtocolList{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Total")]
+        public long? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -64,11 +64,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamArraySimple(map, prefix + "AppProtocolList.", this.AppProtocolList);
             this.SetParamSimple(map, prefix + "Data", this.Data);
-            this.SetParamSimple(map, prefix + "Total", this.Total);
             this.SetParamSimple(map, prefix + "ReturnCode", this.ReturnCode);
             this.SetParamSimple(map, prefix + "ReturnMsg", this.ReturnMsg);
-            this.SetParamArraySimple(map, prefix + "AppProtocolList.", this.AppProtocolList);
+            this.SetParamSimple(map, prefix + "Total", this.Total);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

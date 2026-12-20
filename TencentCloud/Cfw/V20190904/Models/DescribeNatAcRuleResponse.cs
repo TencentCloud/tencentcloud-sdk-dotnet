@@ -23,10 +23,10 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// <p>总条数</p>
+        /// <p>未过滤的总条数</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Total")]
-        public ulong? Total{ get; set; }
+        [Newtonsoft.Json.JsonProperty("AllTotal")]
+        public ulong? AllTotal{ get; set; }
 
         /// <summary>
         /// <p>nat访问控制列表数据</p>
@@ -35,10 +35,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public DescAcItem[] Data{ get; set; }
 
         /// <summary>
-        /// <p>未过滤的总条数</p>
+        /// <p>总条数</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("AllTotal")]
-        public ulong? AllTotal{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Total")]
+        public ulong? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -52,9 +52,9 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "Total", this.Total);
-            this.SetParamArrayObj(map, prefix + "Data.", this.Data);
             this.SetParamSimple(map, prefix + "AllTotal", this.AllTotal);
+            this.SetParamArrayObj(map, prefix + "Data.", this.Data);
+            this.SetParamSimple(map, prefix + "Total", this.Total);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

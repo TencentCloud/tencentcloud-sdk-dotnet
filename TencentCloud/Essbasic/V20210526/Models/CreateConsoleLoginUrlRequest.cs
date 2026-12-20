@@ -173,6 +173,12 @@ namespace TencentCloud.Essbasic.V20210526.Models
         [Newtonsoft.Json.JsonProperty("BusinessLicenseId")]
         public string BusinessLicenseId{ get; set; }
 
+        /// <summary>
+        /// <p>指定企业认证时超管（经办人）的实名认证方式，支持多选: 注： 数组的第一位表示默认认证方式，如果失败会让用户选择设置的认证方式  <img src="https://qcloudimg.tencent-cloud.cn/raw/afd9aae15cbb94f9e6096f2080d4c403.png" alt="image"></p><p>枚举值：</p><ul><li>1： 人脸认证</li><li>11：  微信授权认证（仅微信小程序端支持）</li><li>3： 运营商三要素，需到运营商处比对手机号实名信息（名字、手机号、证件号）校验一致才能成功进行实名认证。（如果是港澳台客户，不支持该参数）</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AdminVerifyTypes")]
+        public ulong?[] AdminVerifyTypes{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -204,6 +210,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
             this.SetParamArrayObj(map, prefix + "JumpEvents.", this.JumpEvents);
             this.SetParamSimple(map, prefix + "ProxyOrganizationIdCardType", this.ProxyOrganizationIdCardType);
             this.SetParamSimple(map, prefix + "BusinessLicenseId", this.BusinessLicenseId);
+            this.SetParamArraySimple(map, prefix + "AdminVerifyTypes.", this.AdminVerifyTypes);
         }
     }
 }

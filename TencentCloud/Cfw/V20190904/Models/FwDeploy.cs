@@ -35,6 +35,12 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? Width{ get; set; }
 
         /// <summary>
+        /// 若为cdc防火墙时填充该id
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CdcId")]
+        public string CdcId{ get; set; }
+
+        /// <summary>
         /// 异地灾备 1：使用异地灾备；0：不使用异地灾备；为空则默认不使用异地灾备
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CrossAZone")]
@@ -52,12 +58,6 @@ namespace TencentCloud.Cfw.V20190904.Models
         [Newtonsoft.Json.JsonProperty("ZoneBak")]
         public string ZoneBak{ get; set; }
 
-        /// <summary>
-        /// 若为cdc防火墙时填充该id
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("CdcId")]
-        public string CdcId{ get; set; }
-
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -66,10 +66,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         {
             this.SetParamSimple(map, prefix + "DeployRegion", this.DeployRegion);
             this.SetParamSimple(map, prefix + "Width", this.Width);
+            this.SetParamSimple(map, prefix + "CdcId", this.CdcId);
             this.SetParamSimple(map, prefix + "CrossAZone", this.CrossAZone);
             this.SetParamSimple(map, prefix + "Zone", this.Zone);
             this.SetParamSimple(map, prefix + "ZoneBak", this.ZoneBak);
-            this.SetParamSimple(map, prefix + "CdcId", this.CdcId);
         }
     }
 }

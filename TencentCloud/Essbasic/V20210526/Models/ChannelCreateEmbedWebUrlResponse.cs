@@ -23,7 +23,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
     {
         
         /// <summary>
-        /// <p>嵌入的web链接，5分钟有效</p>
+        /// <p>嵌入的web链接，24小时有效</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WebUrl")]
         public string WebUrl{ get; set; }

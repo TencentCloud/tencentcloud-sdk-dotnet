@@ -23,16 +23,16 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 规则列表
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Rules")]
-        public IocListData[] Rules{ get; set; }
-
-        /// <summary>
         /// 规则类型，1封禁，2放通，不支持域名封禁
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleType")]
         public long? RuleType{ get; set; }
+
+        /// <summary>
+        /// 规则列表
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Rules")]
+        public IocListData[] Rules{ get; set; }
 
 
         /// <summary>
@@ -40,8 +40,8 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamArrayObj(map, prefix + "Rules.", this.Rules);
             this.SetParamSimple(map, prefix + "RuleType", this.RuleType);
+            this.SetParamArrayObj(map, prefix + "Rules.", this.Rules);
         }
     }
 }

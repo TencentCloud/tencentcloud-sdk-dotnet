@@ -23,16 +23,10 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// <p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
+        /// <p>接入的实例列表</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("SwitchMode")]
-        public long? SwitchMode{ get; set; }
-
-        /// <summary>
-        /// <p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("RoutingMode")]
-        public long? RoutingMode{ get; set; }
+        [Newtonsoft.Json.JsonProperty("AccessInstanceList")]
+        public AccessInstanceInfo[] AccessInstanceList{ get; set; }
 
         /// <summary>
         /// <p>Bypass状态，0-关闭，1-开启</p><p>枚举值：</p><ul><li>0： 关闭</li><li>1： 开启</li></ul>
@@ -47,10 +41,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string CcnId{ get; set; }
 
         /// <summary>
-        /// <p>接入的实例列表</p>
+        /// <p>引流路由方法，0-多路由表，1-策略路由</p><p>枚举值：</p><ul><li>0： 多路由表</li><li>1： 策略路由</li></ul>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("AccessInstanceList")]
-        public AccessInstanceInfo[] AccessInstanceList{ get; set; }
+        [Newtonsoft.Json.JsonProperty("RoutingMode")]
+        public long? RoutingMode{ get; set; }
+
+        /// <summary>
+        /// <p>开关接入模式，1-自动接入，2-手动接入</p><p>枚举值：</p><ul><li>1： 自动接入</li><li>2： 手动接入</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SwitchMode")]
+        public long? SwitchMode{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -64,11 +64,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "SwitchMode", this.SwitchMode);
-            this.SetParamSimple(map, prefix + "RoutingMode", this.RoutingMode);
+            this.SetParamArrayObj(map, prefix + "AccessInstanceList.", this.AccessInstanceList);
             this.SetParamSimple(map, prefix + "Bypass", this.Bypass);
             this.SetParamSimple(map, prefix + "CcnId", this.CcnId);
-            this.SetParamArrayObj(map, prefix + "AccessInstanceList.", this.AccessInstanceList);
+            this.SetParamSimple(map, prefix + "RoutingMode", this.RoutingMode);
+            this.SetParamSimple(map, prefix + "SwitchMode", this.SwitchMode);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

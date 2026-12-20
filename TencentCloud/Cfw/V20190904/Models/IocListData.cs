@@ -23,16 +23,16 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 待处置IP地址，IP/Domain字段二选一
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("IP")]
-        public string IP{ get; set; }
-
-        /// <summary>
         /// 只能为0或者1   0代表出站 1代表入站
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Direction")]
         public long? Direction{ get; set; }
+
+        /// <summary>
+        /// 待处置IP地址，IP/Domain字段二选一
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IP")]
+        public string IP{ get; set; }
 
         /// <summary>
         /// 待处置域名，IP/Domain字段二选一
@@ -46,8 +46,8 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "IP", this.IP);
             this.SetParamSimple(map, prefix + "Direction", this.Direction);
+            this.SetParamSimple(map, prefix + "IP", this.IP);
             this.SetParamSimple(map, prefix + "Domain", this.Domain);
         }
     }

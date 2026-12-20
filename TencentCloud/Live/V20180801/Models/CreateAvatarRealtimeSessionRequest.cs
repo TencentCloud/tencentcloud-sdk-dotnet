@@ -35,19 +35,25 @@ namespace TencentCloud.Live.V20180801.Models
         public string ImageUrl{ get; set; }
 
         /// <summary>
-        /// <p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p>
+        /// <p>实时会话模型</p><p>枚举值：</p><ul><li>V-avatar-s2： avatar-s2</li><li>V-avatar-s3： avatar-s3</li></ul><p>默认值：V-avatar-s2</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Model")]
+        public string Model{ get; set; }
+
+        /// <summary>
+        /// <p>创建的实时会话，是否支持动作设置</p><p>枚举值：</p><ul><li>true： 支持</li><li>false： 不支持</li></ul><p>默认值：true</p><p>只V-avatar-s2支持</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ActionEnabled")]
         public bool? ActionEnabled{ get; set; }
 
         /// <summary>
-        /// <p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p>
+        /// <p>动作库ID，其中0个系统自带动作库</p><p>默认值：0</p><p>只V-avatar-s2模型支持</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ActionLibraryId")]
         public string ActionLibraryId{ get; set; }
 
         /// <summary>
-        /// <p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p>
+        /// <p>内容安全审核</p><p>枚举值：</p><ul><li>disabled： 不审核</li><li>strict： 开启审核</li></ul><p>默认值：disabled</p><p>只V-avatar-s2模型支持</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Moderation")]
         public string Moderation{ get; set; }
@@ -64,6 +70,12 @@ namespace TencentCloud.Live.V20180801.Models
         [Newtonsoft.Json.JsonProperty("PublishCdnUrl")]
         public string PublishCdnUrl{ get; set; }
 
+        /// <summary>
+        /// <p>实时会话数字人人设</p><p>只有V-avatar-s3模型支持</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Persona")]
+        public string Persona{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -72,11 +84,13 @@ namespace TencentCloud.Live.V20180801.Models
         {
             this.SetParamSimple(map, prefix + "ChannelId", this.ChannelId);
             this.SetParamSimple(map, prefix + "ImageUrl", this.ImageUrl);
+            this.SetParamSimple(map, prefix + "Model", this.Model);
             this.SetParamSimple(map, prefix + "ActionEnabled", this.ActionEnabled);
             this.SetParamSimple(map, prefix + "ActionLibraryId", this.ActionLibraryId);
             this.SetParamSimple(map, prefix + "Moderation", this.Moderation);
             this.SetParamSimple(map, prefix + "IdleMotionEnabled", this.IdleMotionEnabled);
             this.SetParamSimple(map, prefix + "PublishCdnUrl", this.PublishCdnUrl);
+            this.SetParamSimple(map, prefix + "Persona", this.Persona);
         }
     }
 }

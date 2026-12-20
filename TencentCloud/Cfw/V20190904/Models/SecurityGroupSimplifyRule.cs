@@ -35,7 +35,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// instance：资产实例(ins-123456)
         /// resourcegroup：资产分组(/全部分组/分组1/子分组1)
         /// tag：资源标签({"Key":"标签key值","Value":"标签Value值"})
-        /// region：地域(ap-gaungzhou)
+        /// region：地域(ap-guangzhou)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DestContent")]
         public string DestContent{ get; set; }
@@ -71,7 +71,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// instance：资产实例(ins-123456)
         /// resourcegroup：资产分组(/全部分组/分组1/子分组1)
         /// tag：资源标签({"Key":"标签key值","Value":"标签Value值"})
-        /// region：地域(ap-gaungzhou)
+        /// region：地域(ap-guangzhou)
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SourceContent")]
         public string SourceContent{ get; set; }

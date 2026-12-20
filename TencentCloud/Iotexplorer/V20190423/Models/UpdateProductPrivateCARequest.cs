@@ -34,6 +34,12 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         [Newtonsoft.Json.JsonProperty("CertName")]
         public string CertName{ get; set; }
 
+        /// <summary>
+        /// <p>实例 ID，选填。长度不超过 64 个字符。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
+        public string InstanceId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -42,6 +48,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
         {
             this.SetParamSimple(map, prefix + "ProductId", this.ProductId);
             this.SetParamSimple(map, prefix + "CertName", this.CertName);
+            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
         }
     }
 }

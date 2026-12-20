@@ -25,7 +25,7 @@ namespace TencentCloud.Cfw.V20190904
 
        private const string endpoint = "cfw.tencentcloudapi.com";
        private const string version = "2019-09-04";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1556";
 
         /// <summary>
         /// Client constructor.
@@ -1441,7 +1441,7 @@ namespace TencentCloud.Cfw.V20190904
         }
 
         /// <summary>
-        /// 串行防火墙IP开关列表
+        /// 串行防火墙开关列表
         /// </summary>
         /// <param name="req"><see cref="DescribeFwEdgeIpsRequest"/></param>
         /// <returns><see cref="DescribeFwEdgeIpsResponse"/></returns>
@@ -1451,7 +1451,7 @@ namespace TencentCloud.Cfw.V20190904
         }
 
         /// <summary>
-        /// 串行防火墙IP开关列表
+        /// 串行防火墙开关列表
         /// </summary>
         /// <param name="req"><see cref="DescribeFwEdgeIpsRequest"/></param>
         /// <returns><see cref="DescribeFwEdgeIpsResponse"/></returns>
@@ -2599,7 +2599,7 @@ namespace TencentCloud.Cfw.V20190904
         /// 支持对封禁列表、放通列表如下操作：
         /// 批量增加封禁IP、放通IP/域名
         /// 批量删除封禁IP、放通IP/域名
-        /// 批量修改封禁IP、放通IP/域名生效事件
+        /// 批量修改封禁IP、放通IP/域名生效时间
         /// </summary>
         /// <param name="req"><see cref="ModifyBlockIgnoreListRequest"/></param>
         /// <returns><see cref="ModifyBlockIgnoreListResponse"/></returns>
@@ -2612,7 +2612,7 @@ namespace TencentCloud.Cfw.V20190904
         /// 支持对封禁列表、放通列表如下操作：
         /// 批量增加封禁IP、放通IP/域名
         /// 批量删除封禁IP、放通IP/域名
-        /// 批量修改封禁IP、放通IP/域名生效事件
+        /// 批量修改封禁IP、放通IP/域名生效时间
         /// </summary>
         /// <param name="req"><see cref="ModifyBlockIgnoreListRequest"/></param>
         /// <returns><see cref="ModifyBlockIgnoreListResponse"/></returns>

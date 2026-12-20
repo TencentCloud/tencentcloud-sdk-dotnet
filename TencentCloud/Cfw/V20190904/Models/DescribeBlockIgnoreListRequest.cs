@@ -23,6 +23,18 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
+        /// 排序列：EndTime结束时间，StartTime开始时间，MatchTimes命中次数
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("By")]
+        public string By{ get; set; }
+
+        /// <summary>
+        /// 方向：1互联网入站，0互联网出站，3内网，空 全部方向
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Direction")]
+        public string Direction{ get; set; }
+
+        /// <summary>
         /// 单页数量
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
@@ -35,29 +47,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// 方向：1互联网入站，0互联网出站，3内网，空 全部方向
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Direction")]
-        public string Direction{ get; set; }
-
-        /// <summary>
         /// 排序类型：desc降序，asc正序
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// 排序列：EndTime结束时间，StartTime开始时间，MatchTimes命中次数
+        /// 规则类型：1封禁，2放通
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("By")]
-        public string By{ get; set; }
-
-        /// <summary>
-        /// blocklist 封禁列表
-        /// whitelist 白名单列表
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("ShowType")]
-        public string ShowType{ get; set; }
+        [Newtonsoft.Json.JsonProperty("RuleType")]
+        public ulong? RuleType{ get; set; }
 
         /// <summary>
         /// 搜索参数，json格式字符串，空则传"{}"，域名：domain，危险等级：level，放通原因：ignore_reason，安全事件来源：rule_source，地理位置：address，模糊搜索：common
@@ -66,10 +65,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string SearchValue{ get; set; }
 
         /// <summary>
-        /// 规则类型：1封禁，2放通
+        /// blocklist 封禁列表
+        /// whitelist 白名单列表
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("RuleType")]
-        public ulong? RuleType{ get; set; }
+        [Newtonsoft.Json.JsonProperty("ShowType")]
+        public string ShowType{ get; set; }
 
 
         /// <summary>
@@ -77,14 +77,14 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "By", this.By);
+            this.SetParamSimple(map, prefix + "Direction", this.Direction);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
-            this.SetParamSimple(map, prefix + "Direction", this.Direction);
             this.SetParamSimple(map, prefix + "Order", this.Order);
-            this.SetParamSimple(map, prefix + "By", this.By);
-            this.SetParamSimple(map, prefix + "ShowType", this.ShowType);
-            this.SetParamSimple(map, prefix + "SearchValue", this.SearchValue);
             this.SetParamSimple(map, prefix + "RuleType", this.RuleType);
+            this.SetParamSimple(map, prefix + "SearchValue", this.SearchValue);
+            this.SetParamSimple(map, prefix + "ShowType", this.ShowType);
         }
     }
 }

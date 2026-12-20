@@ -23,10 +23,10 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 扫描范围：1端口, 2端口+漏扫
+        /// 扫描类型：1立即扫描 2 周期任务
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("ScanRange")]
-        public long? ScanRange{ get; set; }
+        [Newtonsoft.Json.JsonProperty("RangeType")]
+        public long? RangeType{ get; set; }
 
         /// <summary>
         /// 扫描深度：'heavy', 'medium', 'light'
@@ -35,22 +35,22 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string ScanDeep{ get; set; }
 
         /// <summary>
-        /// 扫描类型：1立即扫描 2 周期任务
+        /// 扫描范围：1端口, 2端口+漏扫
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("RangeType")]
-        public long? RangeType{ get; set; }
-
-        /// <summary>
-        /// RangeType为2 是必须添加，定时任务时间
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("ScanPeriod")]
-        public string ScanPeriod{ get; set; }
+        [Newtonsoft.Json.JsonProperty("ScanRange")]
+        public long? ScanRange{ get; set; }
 
         /// <summary>
         /// 立即扫描这个字段传过滤的扫描集合
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScanFilterIp")]
         public string[] ScanFilterIp{ get; set; }
+
+        /// <summary>
+        /// RangeType为2 时必须添加，定时任务时间
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScanPeriod")]
+        public string ScanPeriod{ get; set; }
 
         /// <summary>
         /// 1全量2单个
@@ -64,11 +64,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "ScanRange", this.ScanRange);
-            this.SetParamSimple(map, prefix + "ScanDeep", this.ScanDeep);
             this.SetParamSimple(map, prefix + "RangeType", this.RangeType);
-            this.SetParamSimple(map, prefix + "ScanPeriod", this.ScanPeriod);
+            this.SetParamSimple(map, prefix + "ScanDeep", this.ScanDeep);
+            this.SetParamSimple(map, prefix + "ScanRange", this.ScanRange);
             this.SetParamArraySimple(map, prefix + "ScanFilterIp.", this.ScanFilterIp);
+            this.SetParamSimple(map, prefix + "ScanPeriod", this.ScanPeriod);
             this.SetParamSimple(map, prefix + "ScanType", this.ScanType);
         }
     }

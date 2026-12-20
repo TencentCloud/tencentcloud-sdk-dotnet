@@ -100,6 +100,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("ClusterCaMd5")]
         public string ClusterCaMd5{ get; set; }
 
+        /// <summary>
+        /// <p>容器资产状态</p><p>枚举值：</p><ul><li>Running： 运行中</li><li>Unknown： 未知</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ContainerStatus")]
+        public string ContainerStatus{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -119,6 +125,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "Cmd", this.Cmd);
             this.SetParamSimple(map, prefix + "PodId", this.PodId);
             this.SetParamSimple(map, prefix + "ClusterCaMd5", this.ClusterCaMd5);
+            this.SetParamSimple(map, prefix + "ContainerStatus", this.ContainerStatus);
         }
     }
 }

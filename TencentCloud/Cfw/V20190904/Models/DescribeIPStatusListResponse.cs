@@ -23,12 +23,6 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// IP状态信息
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("StatusList")]
-        public IPDefendStatus[] StatusList{ get; set; }
-
-        /// <summary>
         /// 状态码
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReturnCode")]
@@ -39,6 +33,12 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReturnMsg")]
         public string ReturnMsg{ get; set; }
+
+        /// <summary>
+        /// IP状态信息
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StatusList")]
+        public IPDefendStatus[] StatusList{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -52,9 +52,9 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamArrayObj(map, prefix + "StatusList.", this.StatusList);
             this.SetParamSimple(map, prefix + "ReturnCode", this.ReturnCode);
             this.SetParamSimple(map, prefix + "ReturnMsg", this.ReturnMsg);
+            this.SetParamArrayObj(map, prefix + "StatusList.", this.StatusList);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

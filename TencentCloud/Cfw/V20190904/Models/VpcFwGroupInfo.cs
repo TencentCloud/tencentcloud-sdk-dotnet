@@ -23,59 +23,10 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 防火墙(组)ID
+        /// 云联网模式下，实例关联的云联网id
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwGroupId")]
-        public string FwGroupId{ get; set; }
-
-        /// <summary>
-        /// 防火墙(组)名称
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwGroupName")]
-        public string FwGroupName{ get; set; }
-
-        /// <summary>
-        /// 防火墙组涉及到的开关个数
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwSwitchNum")]
-        public long? FwSwitchNum{ get; set; }
-
-        /// <summary>
-        /// 防火墙(组)部署的地域
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("RegionLst")]
-        public string[] RegionLst{ get; set; }
-
-        /// <summary>
-        /// 模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Mode")]
-        public long? Mode{ get; set; }
-
-        /// <summary>
-        /// 防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("SwitchMode")]
-        public long? SwitchMode{ get; set; }
-
-        /// <summary>
-        /// VPC防火墙实例卡片信息数组
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwInstanceLst")]
-        public VpcFwInstanceInfo[] FwInstanceLst{ get; set; }
-
-        /// <summary>
-        /// 防火墙(状态) 0：正常 1: 初始化或操作中
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Status")]
-        public long? Status{ get; set; }
-
-        /// <summary>
-        /// auto :自动选择
-        /// 如果为网段，则为用户自定义 192.168.0.0/20 
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwVpcCidr")]
-        public string FwVpcCidr{ get; set; }
+        [Newtonsoft.Json.JsonProperty("CcnId")]
+        public string CcnId{ get; set; }
 
         /// <summary>
         /// cdc专用集群场景时表示部署所属的cdc
@@ -96,16 +47,65 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string CrossUserMode{ get; set; }
 
         /// <summary>
+        /// 防火墙(组)ID
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwGroupId")]
+        public string FwGroupId{ get; set; }
+
+        /// <summary>
+        /// 防火墙(组)名称
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwGroupName")]
+        public string FwGroupName{ get; set; }
+
+        /// <summary>
+        /// VPC防火墙实例卡片信息数组
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwInstanceLst")]
+        public VpcFwInstanceInfo[] FwInstanceLst{ get; set; }
+
+        /// <summary>
+        /// 防火墙组涉及到的开关个数
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwSwitchNum")]
+        public long? FwSwitchNum{ get; set; }
+
+        /// <summary>
+        /// auto :自动选择
+        /// 如果为网段，则为用户自定义 192.168.0.0/20 
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwVpcCidr")]
+        public string FwVpcCidr{ get; set; }
+
+        /// <summary>
+        /// 模式 1：CCN云联网模式；0：私有网络模式 2: sase 模式 3：ccn 高级模式 4: 私有网络(跨租户单边模式)
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Mode")]
+        public long? Mode{ get; set; }
+
+        /// <summary>
         /// 云联网模式下，当前实例是否需要开启重叠路由开关，1：需要开启，0：不需要开启
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NeedSwitchCcnOverlap")]
         public long? NeedSwitchCcnOverlap{ get; set; }
 
         /// <summary>
-        /// 云联网模式下，实例关联的云联网id
+        /// 防火墙(组)部署的地域
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("CcnId")]
-        public string CcnId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("RegionLst")]
+        public string[] RegionLst{ get; set; }
+
+        /// <summary>
+        /// 防火墙(状态) 0：正常 1: 初始化或操作中
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public long? Status{ get; set; }
+
+        /// <summary>
+        /// 防火墙实例的开关模式 1: 单点互通 2: 多点互通 3: 全互通 4: 自定义路由
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SwitchMode")]
+        public long? SwitchMode{ get; set; }
 
 
         /// <summary>
@@ -113,20 +113,20 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "FwGroupId", this.FwGroupId);
-            this.SetParamSimple(map, prefix + "FwGroupName", this.FwGroupName);
-            this.SetParamSimple(map, prefix + "FwSwitchNum", this.FwSwitchNum);
-            this.SetParamArraySimple(map, prefix + "RegionLst.", this.RegionLst);
-            this.SetParamSimple(map, prefix + "Mode", this.Mode);
-            this.SetParamSimple(map, prefix + "SwitchMode", this.SwitchMode);
-            this.SetParamArrayObj(map, prefix + "FwInstanceLst.", this.FwInstanceLst);
-            this.SetParamSimple(map, prefix + "Status", this.Status);
-            this.SetParamSimple(map, prefix + "FwVpcCidr", this.FwVpcCidr);
+            this.SetParamSimple(map, prefix + "CcnId", this.CcnId);
             this.SetParamSimple(map, prefix + "CdcId", this.CdcId);
             this.SetParamSimple(map, prefix + "CdcName", this.CdcName);
             this.SetParamSimple(map, prefix + "CrossUserMode", this.CrossUserMode);
+            this.SetParamSimple(map, prefix + "FwGroupId", this.FwGroupId);
+            this.SetParamSimple(map, prefix + "FwGroupName", this.FwGroupName);
+            this.SetParamArrayObj(map, prefix + "FwInstanceLst.", this.FwInstanceLst);
+            this.SetParamSimple(map, prefix + "FwSwitchNum", this.FwSwitchNum);
+            this.SetParamSimple(map, prefix + "FwVpcCidr", this.FwVpcCidr);
+            this.SetParamSimple(map, prefix + "Mode", this.Mode);
             this.SetParamSimple(map, prefix + "NeedSwitchCcnOverlap", this.NeedSwitchCcnOverlap);
-            this.SetParamSimple(map, prefix + "CcnId", this.CcnId);
+            this.SetParamArraySimple(map, prefix + "RegionLst.", this.RegionLst);
+            this.SetParamSimple(map, prefix + "Status", this.Status);
+            this.SetParamSimple(map, prefix + "SwitchMode", this.SwitchMode);
         }
     }
 }

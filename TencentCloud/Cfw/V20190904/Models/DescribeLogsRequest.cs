@@ -23,6 +23,12 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
+        /// 筛选结束时间
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EndTime")]
+        public string EndTime{ get; set; }
+
+        /// <summary>
         /// 日志类型标识
         /// 流量日志：互联网边界防火墙netflow_border，NAT边界防火墙netflow_nat，VPC间防火墙vpcnetflow，内网流量日志netflow_fl，流量分析日志netflow_nta
         /// 入侵防御日志rule_threatinfo
@@ -51,12 +57,6 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// 筛选结束时间
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("EndTime")]
-        public string EndTime{ get; set; }
-
-        /// <summary>
         /// 过滤条件组合，各数组元素间为AND关系，查询字段名Name参考文档https://cloud.tencent.com/document/product/1132/87894，数值类型字段不支持模糊匹配
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
@@ -68,11 +68,11 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
             this.SetParamSimple(map, prefix + "Index", this.Index);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
             this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
-            this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
             this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
         }
     }

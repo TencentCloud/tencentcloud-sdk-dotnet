@@ -23,28 +23,10 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// 公网IP
+        /// 地域
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("PublicIp")]
-        public string PublicIp{ get; set; }
-
-        /// <summary>
-        /// 内网IP
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("IntranetIp")]
-        public string IntranetIp{ get; set; }
-
-        /// <summary>
-        /// 实例名
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("InstanceName")]
-        public string InstanceName{ get; set; }
-
-        /// <summary>
-        /// 实例ID
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("InstanceId")]
-        public string InstanceId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Area")]
+        public string Area{ get; set; }
 
         /// <summary>
         /// 资产类型
@@ -53,28 +35,34 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string AssetType{ get; set; }
 
         /// <summary>
-        /// 地域
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Area")]
-        public string Area{ get; set; }
-
-        /// <summary>
-        /// 防火墙开关
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Switch")]
-        public long? Switch{ get; set; }
-
-        /// <summary>
         /// id值
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public ulong? Id{ get; set; }
 
         /// <summary>
-        /// 公网 IP 类型
+        /// 实例ID
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("PublicIpType")]
-        public ulong? PublicIpType{ get; set; }
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
+        public string InstanceId{ get; set; }
+
+        /// <summary>
+        /// 实例名
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceName")]
+        public string InstanceName{ get; set; }
+
+        /// <summary>
+        /// 内网IP
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IntranetIp")]
+        public string IntranetIp{ get; set; }
+
+        /// <summary>
+        /// 最近扫描时间
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LastTime")]
+        public string LastTime{ get; set; }
 
         /// <summary>
         /// 风险端口数
@@ -83,10 +71,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public ulong? PortTimes{ get; set; }
 
         /// <summary>
-        /// 最近扫描时间
+        /// 公网IP
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("LastTime")]
-        public string LastTime{ get; set; }
+        [Newtonsoft.Json.JsonProperty("PublicIp")]
+        public string PublicIp{ get; set; }
+
+        /// <summary>
+        /// 公网 IP 类型
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PublicIpType")]
+        public ulong? PublicIpType{ get; set; }
 
         /// <summary>
         /// 扫描深度
@@ -100,25 +94,31 @@ namespace TencentCloud.Cfw.V20190904.Models
         [Newtonsoft.Json.JsonProperty("ScanStatus")]
         public ulong? ScanStatus{ get; set; }
 
+        /// <summary>
+        /// 防火墙开关
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Switch")]
+        public long? Switch{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "PublicIp", this.PublicIp);
-            this.SetParamSimple(map, prefix + "IntranetIp", this.IntranetIp);
-            this.SetParamSimple(map, prefix + "InstanceName", this.InstanceName);
-            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
-            this.SetParamSimple(map, prefix + "AssetType", this.AssetType);
             this.SetParamSimple(map, prefix + "Area", this.Area);
-            this.SetParamSimple(map, prefix + "Switch", this.Switch);
+            this.SetParamSimple(map, prefix + "AssetType", this.AssetType);
             this.SetParamSimple(map, prefix + "Id", this.Id);
-            this.SetParamSimple(map, prefix + "PublicIpType", this.PublicIpType);
-            this.SetParamSimple(map, prefix + "PortTimes", this.PortTimes);
+            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
+            this.SetParamSimple(map, prefix + "InstanceName", this.InstanceName);
+            this.SetParamSimple(map, prefix + "IntranetIp", this.IntranetIp);
             this.SetParamSimple(map, prefix + "LastTime", this.LastTime);
+            this.SetParamSimple(map, prefix + "PortTimes", this.PortTimes);
+            this.SetParamSimple(map, prefix + "PublicIp", this.PublicIp);
+            this.SetParamSimple(map, prefix + "PublicIpType", this.PublicIpType);
             this.SetParamSimple(map, prefix + "ScanMode", this.ScanMode);
             this.SetParamSimple(map, prefix + "ScanStatus", this.ScanStatus);
+            this.SetParamSimple(map, prefix + "Switch", this.Switch);
         }
     }
 }

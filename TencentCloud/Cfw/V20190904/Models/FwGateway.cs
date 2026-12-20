@@ -29,16 +29,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string GatewayId{ get; set; }
 
         /// <summary>
-        /// 网关所属vpc id
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("VpcId")]
-        public string VpcId{ get; set; }
-
-        /// <summary>
         /// 网关ip地址
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IpAddress")]
         public string IpAddress{ get; set; }
+
+        /// <summary>
+        /// 网关所属vpc id
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VpcId")]
+        public string VpcId{ get; set; }
 
 
         /// <summary>
@@ -47,8 +47,8 @@ namespace TencentCloud.Cfw.V20190904.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "GatewayId", this.GatewayId);
-            this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
             this.SetParamSimple(map, prefix + "IpAddress", this.IpAddress);
+            this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
         }
     }
 }

@@ -29,16 +29,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string FwInsId{ get; set; }
 
         /// <summary>
+        /// 防火墙CVM带宽值，单位：Mbps
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BandWidth")]
+        public long? BandWidth{ get; set; }
+
+        /// <summary>
         /// CVM所在地域
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
-
-        /// <summary>
-        /// CVM所在地域中文
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("RegionZh")]
-        public string RegionZh{ get; set; }
 
         /// <summary>
         /// CVM所在地域详情
@@ -47,22 +47,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string RegionDetail{ get; set; }
 
         /// <summary>
-        /// 主机所在可用区
+        /// CVM所在地域中文
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("ZoneZh")]
-        public string ZoneZh{ get; set; }
-
-        /// <summary>
-        /// 备机所在可用区
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("ZoneZhBack")]
-        public string ZoneZhBack{ get; set; }
-
-        /// <summary>
-        /// 防火墙CVM带宽值
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("BandWidth")]
-        public long? BandWidth{ get; set; }
+        [Newtonsoft.Json.JsonProperty("RegionZh")]
+        public string RegionZh{ get; set; }
 
         /// <summary>
         /// 实例主机所在可用区
@@ -76,6 +64,18 @@ namespace TencentCloud.Cfw.V20190904.Models
         [Newtonsoft.Json.JsonProperty("ZoneBak")]
         public string ZoneBak{ get; set; }
 
+        /// <summary>
+        /// 主机所在可用区
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ZoneZh")]
+        public string ZoneZh{ get; set; }
+
+        /// <summary>
+        /// 备机所在可用区
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ZoneZhBack")]
+        public string ZoneZhBack{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -83,14 +83,14 @@ namespace TencentCloud.Cfw.V20190904.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "FwInsId", this.FwInsId);
-            this.SetParamSimple(map, prefix + "Region", this.Region);
-            this.SetParamSimple(map, prefix + "RegionZh", this.RegionZh);
-            this.SetParamSimple(map, prefix + "RegionDetail", this.RegionDetail);
-            this.SetParamSimple(map, prefix + "ZoneZh", this.ZoneZh);
-            this.SetParamSimple(map, prefix + "ZoneZhBack", this.ZoneZhBack);
             this.SetParamSimple(map, prefix + "BandWidth", this.BandWidth);
+            this.SetParamSimple(map, prefix + "Region", this.Region);
+            this.SetParamSimple(map, prefix + "RegionDetail", this.RegionDetail);
+            this.SetParamSimple(map, prefix + "RegionZh", this.RegionZh);
             this.SetParamSimple(map, prefix + "Zone", this.Zone);
             this.SetParamSimple(map, prefix + "ZoneBak", this.ZoneBak);
+            this.SetParamSimple(map, prefix + "ZoneZh", this.ZoneZh);
+            this.SetParamSimple(map, prefix + "ZoneZhBack", this.ZoneZhBack);
         }
     }
 }

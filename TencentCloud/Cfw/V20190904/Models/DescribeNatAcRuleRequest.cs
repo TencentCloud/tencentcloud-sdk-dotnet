@@ -35,22 +35,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public ulong? Offset{ get; set; }
 
         /// <summary>
-        /// <p>需要查询的索引，特定场景使用，可不填</p>
+        /// <p>排序所用到的字段，默认为sequence</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Index")]
-        public string Index{ get; set; }
-
-        /// <summary>
-        /// <p>过滤条件组合，Direction 为0时表述查询出向规则，为1时表示查询入向规则</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Filters")]
-        public CommonFilter[] Filters{ get; set; }
-
-        /// <summary>
-        /// <p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("StartTime")]
-        public string StartTime{ get; set; }
+        [Newtonsoft.Json.JsonProperty("By")]
+        public string By{ get; set; }
 
         /// <summary>
         /// <p>检索的截止时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
@@ -59,16 +47,28 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string EndTime{ get; set; }
 
         /// <summary>
+        /// <p>过滤条件组合，Direction 为0时表示查询出向规则，为1时表示查询入向规则</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Filters")]
+        public CommonFilter[] Filters{ get; set; }
+
+        /// <summary>
+        /// <p>需要查询的索引，特定场景使用，可不填</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Index")]
+        public string Index{ get; set; }
+
+        /// <summary>
         /// <p>desc：降序；asc：升序。根据By字段的值进行排序，这里传参的话则By也必须有值，默认为asc</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Order")]
         public string Order{ get; set; }
 
         /// <summary>
-        /// <p>排序所用到的字段，默认为sequence</p>
+        /// <p>检索的起始时间，规则创建时间，可不传</p><p>参数格式：2022-07-27 16:00:00</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("By")]
-        public string By{ get; set; }
+        [Newtonsoft.Json.JsonProperty("StartTime")]
+        public string StartTime{ get; set; }
 
 
         /// <summary>
@@ -78,12 +78,12 @@ namespace TencentCloud.Cfw.V20190904.Models
         {
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
-            this.SetParamSimple(map, prefix + "Index", this.Index);
-            this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
-            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
-            this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
-            this.SetParamSimple(map, prefix + "Order", this.Order);
             this.SetParamSimple(map, prefix + "By", this.By);
+            this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
+            this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
+            this.SetParamSimple(map, prefix + "Index", this.Index);
+            this.SetParamSimple(map, prefix + "Order", this.Order);
+            this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
         }
     }
 }

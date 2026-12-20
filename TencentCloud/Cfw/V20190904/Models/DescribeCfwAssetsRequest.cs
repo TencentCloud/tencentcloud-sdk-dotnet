@@ -29,34 +29,22 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string AssetType{ get; set; }
 
         /// <summary>
-        /// <p>IP 地址过滤。可选，支持部分匹配；适用于 host。</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Ip")]
-        public string Ip{ get; set; }
-
-        /// <summary>
-        /// <p>实例 ID 过滤。可选，适用于 host。</p>
+        /// <p>实例 ID 过滤。可选，适用于 host；可通过不传此过滤条件调用本接口 DescribeCfwAssets 查询纳管资产列表获取，或通过对应云产品列表接口（如 CVM 的 DescribeInstances）及控制台查看。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
-
-        /// <summary>
-        /// <p>VPC ID 过滤。可选，适用于 host、vpc、subnet。</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("VpcId")]
-        public string VpcId{ get; set; }
-
-        /// <summary>
-        /// <p>子网 ID 过滤。可选，适用于 host、subnet。</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("SubnetId")]
-        public string SubnetId{ get; set; }
 
         /// <summary>
         /// <p>实例类型过滤。可选，适用于 host；常见值包括 CVM、CLB、ENI、POD、MYSQL、REDIS、MARIADB、NAT、VPN、HAVIP、NATFW、GAAP、DC。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
+
+        /// <summary>
+        /// <p>IP 地址过滤。可选，支持部分匹配；适用于 host。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Ip")]
+        public string Ip{ get; set; }
 
         /// <summary>
         /// <p>最大返回资产数。可选，默认 100，最大 1000。</p>
@@ -70,6 +58,18 @@ namespace TencentCloud.Cfw.V20190904.Models
         [Newtonsoft.Json.JsonProperty("NextToken")]
         public string NextToken{ get; set; }
 
+        /// <summary>
+        /// <p>子网 ID 过滤。可选，适用于 host、subnet；可通过私有网络 DescribeSubnets 接口查询获取，或在私有网络控制台子网页查看。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
+        public string SubnetId{ get; set; }
+
+        /// <summary>
+        /// <p>VPC ID 过滤。可选，适用于 host、vpc、subnet；可通过私有网络 DescribeVpcs 接口查询获取，或在私有网络控制台查看。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VpcId")]
+        public string VpcId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -77,13 +77,13 @@ namespace TencentCloud.Cfw.V20190904.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "AssetType", this.AssetType);
-            this.SetParamSimple(map, prefix + "Ip", this.Ip);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
-            this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
-            this.SetParamSimple(map, prefix + "SubnetId", this.SubnetId);
             this.SetParamSimple(map, prefix + "InstanceType", this.InstanceType);
+            this.SetParamSimple(map, prefix + "Ip", this.Ip);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "NextToken", this.NextToken);
+            this.SetParamSimple(map, prefix + "SubnetId", this.SubnetId);
+            this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
         }
     }
 }

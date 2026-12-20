@@ -30,7 +30,7 @@ namespace TencentCloud.Cfw.V20190904.Models
         public CfwInsStatus[] CfwInsStatus{ get; set; }
 
         /// <summary>
-        /// <p>0</p>
+        /// <p>符合条件的防火墙实例运行状态总条数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }

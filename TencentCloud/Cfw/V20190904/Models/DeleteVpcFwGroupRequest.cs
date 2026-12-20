@@ -23,16 +23,16 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
-        /// <p>防火墙(组)Id</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("FwGroupId")]
-        public string FwGroupId{ get; set; }
-
-        /// <summary>
         /// <p>是否删除整个防火墙(组)<br>0：不删除防火墙(组)，只删除单独实例<br>1：删除整个防火墙(组)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeleteFwGroup")]
         public long? DeleteFwGroup{ get; set; }
+
+        /// <summary>
+        /// <p>防火墙(组)Id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FwGroupId")]
+        public string FwGroupId{ get; set; }
 
         /// <summary>
         /// <p>待删除的防火墙实例数组</p>
@@ -46,8 +46,8 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "FwGroupId", this.FwGroupId);
             this.SetParamSimple(map, prefix + "DeleteFwGroup", this.DeleteFwGroup);
+            this.SetParamSimple(map, prefix + "FwGroupId", this.FwGroupId);
             this.SetParamArraySimple(map, prefix + "VpcFwInsList.", this.VpcFwInsList);
         }
     }

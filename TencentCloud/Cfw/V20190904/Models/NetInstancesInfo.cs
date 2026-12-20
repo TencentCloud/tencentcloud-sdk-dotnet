@@ -23,6 +23,12 @@ namespace TencentCloud.Cfw.V20190904.Models
     {
         
         /// <summary>
+        /// 网络cidr (多段以逗号分隔)
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceCidr")]
+        public string InstanceCidr{ get; set; }
+
+        /// <summary>
         /// 网络实例ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
@@ -33,12 +39,6 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
-
-        /// <summary>
-        /// 网络cidr (多段以逗号分隔)
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("InstanceCidr")]
-        public string InstanceCidr{ get; set; }
 
         /// <summary>
         /// 网络实例所在地域
@@ -52,9 +52,9 @@ namespace TencentCloud.Cfw.V20190904.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "InstanceCidr", this.InstanceCidr);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
             this.SetParamSimple(map, prefix + "InstanceName", this.InstanceName);
-            this.SetParamSimple(map, prefix + "InstanceCidr", this.InstanceCidr);
             this.SetParamSimple(map, prefix + "Region", this.Region);
         }
     }

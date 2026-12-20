@@ -29,10 +29,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public EdgeIpInfo[] Data{ get; set; }
 
         /// <summary>
-        /// <p>ip 开关列表个数</p>
+        /// <p>实例类型列表</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Total")]
-        public long? Total{ get; set; }
+        [Newtonsoft.Json.JsonProperty("InstanceTypeLst")]
+        public string[] InstanceTypeLst{ get; set; }
 
         /// <summary>
         /// <p>地域列表</p>
@@ -41,16 +41,16 @@ namespace TencentCloud.Cfw.V20190904.Models
         public string[] RegionLst{ get; set; }
 
         /// <summary>
-        /// <p>实例类型列表</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("InstanceTypeLst")]
-        public string[] InstanceTypeLst{ get; set; }
-
-        /// <summary>
         /// <p>串行模式开关个数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SerilCount")]
         public long? SerilCount{ get; set; }
+
+        /// <summary>
+        /// <p>ip 开关列表个数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Total")]
+        public long? Total{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -65,10 +65,10 @@ namespace TencentCloud.Cfw.V20190904.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArrayObj(map, prefix + "Data.", this.Data);
-            this.SetParamSimple(map, prefix + "Total", this.Total);
-            this.SetParamArraySimple(map, prefix + "RegionLst.", this.RegionLst);
             this.SetParamArraySimple(map, prefix + "InstanceTypeLst.", this.InstanceTypeLst);
+            this.SetParamArraySimple(map, prefix + "RegionLst.", this.RegionLst);
             this.SetParamSimple(map, prefix + "SerilCount", this.SerilCount);
+            this.SetParamSimple(map, prefix + "Total", this.Total);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }
