@@ -184,6 +184,12 @@ namespace TencentCloud.Rce.V20260130.Models
         [Newtonsoft.Json.JsonProperty("AccountSecurity")]
         public AccountSecurityEvent AccountSecurity{ get; set; }
 
+        /// <summary>
+        /// <p>激活</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Activate")]
+        public Activate Activate{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -217,6 +223,7 @@ namespace TencentCloud.Rce.V20260130.Models
             this.SetParamObj(map, prefix + "Search.", this.Search);
             this.SetParamObj(map, prefix + "Booking.", this.Booking);
             this.SetParamObj(map, prefix + "AccountSecurity.", this.AccountSecurity);
+            this.SetParamObj(map, prefix + "Activate.", this.Activate);
         }
     }
 }

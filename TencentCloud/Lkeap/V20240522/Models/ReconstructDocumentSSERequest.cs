@@ -23,48 +23,37 @@ namespace TencentCloud.Lkeap.V20240522.Models
     {
         
         /// <summary>
-        /// 支持解析的文件类型。**支持的文件类型**：WPS、PDF、DOC、DOCX、PPT、PPTX、MD、TXT、XLS、XLSX、CSV、PNG、JPG、JPEG、BMP、GIF、WEBP、HEIC、EPS、ICNS、IM、PCX、PPM、TIFF、XBM、HEIF、JP2**支持的文件大小**：- WPS、PDF、DOC、DOCX、PPT、PPTX 支持100M- MD、TXT、XLS、XLSX、CSV 支持10M- 其他支持20M
+        /// <p>支持解析的文件类型。<strong>支持的文件类型</strong>：WPS、PDF、DOC、DOCX、PPT、PPTX、MD、TXT、XLS、XLSX、CSV、PNG、JPG、JPEG、BMP、GIF、WEBP、HEIC、TIFF、HEIF <strong>支持的文件大小</strong>：- WPS、PDF、DOC、DOCX、PPT、PPTX 支持100M- MD、TXT、XLS、XLSX、CSV 支持10M- 其他支持20M</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileType")]
         public string FileType{ get; set; }
 
         /// <summary>
-        /// 文件的 URL 地址。文件存储于腾讯云的 URL 可保障更高的下载速度和稳定性，建议文件存储于腾讯云。 非腾讯云存储的 URL 速度和稳定性可能受一定影响。文件的 FileUrl、FileBase64 必须提供一个，如果都提供，只使用 FileUrl。
-        /// 参考：[腾讯云COS文档](https://cloud.tencent.com/document/product/436/7749)
-        /// 
-        /// 默认值：无
+        /// <p>文件的 URL 地址。文件存储于腾讯云的 URL 可保障更高的下载速度和稳定性，建议文件存储于腾讯云。 非腾讯云存储的 URL 速度和稳定性可能受一定影响。文件的 FileUrl、FileBase64 必须提供一个，如果都提供，只使用 FileUrl。<br>参考：<a href="https://cloud.tencent.com/document/product/436/7749">腾讯云COS文档</a></p><p>默认值：无</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileUrl")]
         public string FileUrl{ get; set; }
 
         /// <summary>
-        /// 说明：文件的 Base64 值。
-        /// 备注：支持的文件大小：所下载文件经Base64编码后不超过 8M。文件下载时间不超过 3 秒。
-        /// 支持的图片像素：单边介于20-10000px之间。文件的 FileUrl、FileBase64 必须提供一个，如果都提供，只使用 FileUrl。
-        /// 
-        /// 默认值：无
+        /// <p>说明：文件的 Base64 值。<br>备注：支持的文件大小：所下载文件经Base64编码后不超过 8M。文件下载时间不超过 3 秒。<br>支持的图片像素：单边介于20-10000px之间。文件的 FileUrl、FileBase64 必须提供一个，如果都提供，只使用 FileUrl。</p><p>默认值：无</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileBase64")]
         public string FileBase64{ get; set; }
 
         /// <summary>
-        /// 说明：文档的起始页码。
-        /// 备注：当传入文件是PDF、PDF、PPT、PPTX、DOC类型时，用来指定识别的起始页码，识别的页码包含当前值。
-        /// 默认值：无
+        /// <p>说明：文档的起始页码。<br>备注：当传入文件是PDF、PDF、PPT、PPTX、DOC类型时，用来指定识别的起始页码，识别的页码包含当前值。<br>默认值：无</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileStartPageNumber")]
         public long? FileStartPageNumber{ get; set; }
 
         /// <summary>
-        /// 说明：文档的结束页码。备注：当传入文件是PDF、PDF、PPT、PPTX、DOC类型时，用来指定识别的结束页码，识别的页码包含当前值，文档页码大于100页建议使用异步解析接入。默认值：无
+        /// <p>说明：文档的结束页码。备注：当传入文件是PDF、PDF、PPT、PPTX、DOC类型时，用来指定识别的结束页码，识别的页码包含当前值，文档页码大于100页建议使用异步解析接入。默认值：无</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileEndPageNumber")]
         public long? FileEndPageNumber{ get; set; }
 
         /// <summary>
-        /// 说明：文档解析配置信息	
-        /// 备注：可设置返回markdown结果的格式
-        /// 默认值：无
+        /// <p>说明：文档解析配置信息<br>备注：可设置返回markdown结果的格式<br>默认值：无</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Config")]
         public ReconstructDocumentSSEConfig Config{ get; set; }

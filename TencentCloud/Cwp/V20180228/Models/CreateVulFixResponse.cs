@@ -23,7 +23,7 @@ namespace TencentCloud.Cwp.V20180228.Models
     {
         
         /// <summary>
-        /// 任务id
+        /// <p>任务id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FixId")]
         public ulong? FixId{ get; set; }

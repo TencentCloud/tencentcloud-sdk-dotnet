@@ -29,10 +29,16 @@ namespace TencentCloud.Waf.V20180125.Models
         public string ServiceId{ get; set; }
 
         /// <summary>
-        /// <p>zip压缩包base64编码后的数据</p>
+        /// <p>zip压缩包base64编码后的数据（大小不超过10MB），与FileUrl二选一互斥；超过10MB请使用FileUrl传入COS公网下载链接</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FileData")]
         public string FileData{ get; set; }
+
+        /// <summary>
+        /// <p>腾讯云COS公网HTTPS预签名下载链接，与FileData二选一互斥</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FileUrl")]
+        public string FileUrl{ get; set; }
 
         /// <summary>
         /// <p>skills文件压缩之后的文件名，.zip结尾</p>
@@ -48,6 +54,7 @@ namespace TencentCloud.Waf.V20180125.Models
         {
             this.SetParamSimple(map, prefix + "ServiceId", this.ServiceId);
             this.SetParamSimple(map, prefix + "FileData", this.FileData);
+            this.SetParamSimple(map, prefix + "FileUrl", this.FileUrl);
             this.SetParamSimple(map, prefix + "FileName", this.FileName);
         }
     }

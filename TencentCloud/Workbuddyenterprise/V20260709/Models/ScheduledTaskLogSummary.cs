@@ -106,6 +106,13 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         [Newtonsoft.Json.JsonProperty("Result")]
         public string Result{ get; set; }
 
+        /// <summary>
+        /// <p>日志所属任务的创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Creator")]
+        public string Creator{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -124,6 +131,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamSimple(map, prefix + "ErrorMessage", this.ErrorMessage);
             this.SetParamSimple(map, prefix + "SessionName", this.SessionName);
             this.SetParamSimple(map, prefix + "Result", this.Result);
+            this.SetParamSimple(map, prefix + "Creator", this.Creator);
         }
     }
 }

@@ -23,13 +23,13 @@ namespace TencentCloud.Waf.V20180125.Models
     {
         
         /// <summary>
-        /// <p>服务ID</p>
+        /// <p>服务ID，可通过查询大模型SDK接入列表接口（DescribeLLMSdkAccess）获取或在控制台查看</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
         /// <summary>
-        /// <p>ZIP 文件的 SHA256 哈希值，格式为 sha256:hex_digest，请严格遵循文档中的zip打包规范</p>
+        /// <p>上传接口 UploadSkillSecScan 返回的检测任务唯一标识</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ContentHash")]
         public string ContentHash{ get; set; }

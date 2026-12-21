@@ -41,7 +41,7 @@ namespace TencentCloud.Ags.V20250920.Models
         public string ImageRegistryType{ get; set; }
 
         /// <summary>
-        /// <p>镜像预热ID</p>
+        /// <p>预热资源 ID。普通镜像以 pcimg- 开头，镜像卷以 pcvol- 开头。</p><p>使用此 ID 调用 DescribePreCacheImageTask 查询进度。查询镜像卷时，同时指定 PreCacheType 为 image_volume。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PreCacheImageId")]
         public string PreCacheImageId{ get; set; }

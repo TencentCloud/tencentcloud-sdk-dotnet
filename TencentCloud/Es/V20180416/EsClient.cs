@@ -25,7 +25,7 @@ namespace TencentCloud.Es.V20180416
 
        private const string endpoint = "es.tencentcloudapi.com";
        private const string version = "2018-04-16";
-       private const string sdkVersion = "SDK_NET_3.0.1554";
+       private const string sdkVersion = "SDK_NET_3.0.1557";
 
         /// <summary>
         /// Client constructor.
@@ -257,6 +257,27 @@ namespace TencentCloud.Es.V20180416
         public CreateServerlessInstanceResponse CreateServerlessInstanceSync(CreateServerlessInstanceRequest req)
         {
             return InternalRequestAsync<CreateServerlessInstanceResponse>(req, "CreateServerlessInstance")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建Serverless空间子用户
+        /// </summary>
+        /// <param name="req"><see cref="CreateServerlessSpaceUserRequest"/></param>
+        /// <returns><see cref="CreateServerlessSpaceUserResponse"/></returns>
+        public Task<CreateServerlessSpaceUserResponse> CreateServerlessSpaceUser(CreateServerlessSpaceUserRequest req)
+        {
+            return InternalRequestAsync<CreateServerlessSpaceUserResponse>(req, "CreateServerlessSpaceUser");
+        }
+
+        /// <summary>
+        /// 创建Serverless空间子用户
+        /// </summary>
+        /// <param name="req"><see cref="CreateServerlessSpaceUserRequest"/></param>
+        /// <returns><see cref="CreateServerlessSpaceUserResponse"/></returns>
+        public CreateServerlessSpaceUserResponse CreateServerlessSpaceUserSync(CreateServerlessSpaceUserRequest req)
+        {
+            return InternalRequestAsync<CreateServerlessSpaceUserResponse>(req, "CreateServerlessSpaceUser")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

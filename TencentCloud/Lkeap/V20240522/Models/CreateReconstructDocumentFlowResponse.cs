@@ -23,7 +23,7 @@ namespace TencentCloud.Lkeap.V20240522.Models
     {
         
         /// <summary>
-        /// 任务唯一id。30天内可以通过GetReconstructDocumentResult接口查询TaskId对应的处理结果。
+        /// <p>任务唯一id。30天内可以通过GetReconstructDocumentResult接口查询TaskId对应的处理结果。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }

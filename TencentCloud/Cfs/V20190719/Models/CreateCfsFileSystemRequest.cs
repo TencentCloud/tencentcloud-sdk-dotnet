@@ -154,6 +154,12 @@ namespace TencentCloud.Cfs.V20190719.Models
         [Newtonsoft.Json.JsonProperty("Scenario")]
         public string Scenario{ get; set; }
 
+        /// <summary>
+        /// <p>容量型文件系统的缓存（NVMe）容量，单位 GiB。仅 StorageType=TVOL 时生效，其余类型传入将被忽略。起售 80TiB（81920 GiB），步长 40TiB（40960 GiB）。不传时按起售值 81920 创建。示例值：81920</p><p>单位：GiB</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CacheSize")]
+        public ulong? CacheSize{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -182,6 +188,7 @@ namespace TencentCloud.Cfs.V20190719.Models
             this.SetParamSimple(map, prefix + "CfsVersion", this.CfsVersion);
             this.SetParamSimple(map, prefix + "MetaType", this.MetaType);
             this.SetParamSimple(map, prefix + "Scenario", this.Scenario);
+            this.SetParamSimple(map, prefix + "CacheSize", this.CacheSize);
         }
     }
 }

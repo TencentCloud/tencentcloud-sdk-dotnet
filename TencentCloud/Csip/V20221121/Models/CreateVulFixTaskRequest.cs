@@ -29,6 +29,12 @@ namespace TencentCloud.Csip.V20221121.Models
         public VulFixItem[] FixItems{ get; set; }
 
         /// <summary>
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
+
+        /// <summary>
         /// <p>最大修复时间<br>单位：秒<br>默认值：3600</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timeout")]
@@ -53,10 +59,10 @@ namespace TencentCloud.Csip.V20221121.Models
         public long? SaveDays{ get; set; }
 
         /// <summary>
-        /// 集团账号的成员id
+        /// <p>不打快照的实例ID</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("MemberId")]
-        public string[] MemberId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("SkipSnapshotInstanceIds")]
+        public string[] SkipSnapshotInstanceIds{ get; set; }
 
 
         /// <summary>
@@ -65,11 +71,12 @@ namespace TencentCloud.Csip.V20221121.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArrayObj(map, prefix + "FixItems.", this.FixItems);
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
             this.SetParamSimple(map, prefix + "Timeout", this.Timeout);
             this.SetParamSimple(map, prefix + "CreateSnapshot", this.CreateSnapshot);
             this.SetParamSimple(map, prefix + "SnapshotName", this.SnapshotName);
             this.SetParamSimple(map, prefix + "SaveDays", this.SaveDays);
-            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
+            this.SetParamArraySimple(map, prefix + "SkipSnapshotInstanceIds.", this.SkipSnapshotInstanceIds);
         }
     }
 }

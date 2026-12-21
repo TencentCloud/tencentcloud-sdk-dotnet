@@ -25,7 +25,7 @@ namespace TencentCloud.Rce.V20250425
 
        private const string endpoint = "rce.tencentcloudapi.com";
        private const string version = "2025-04-25";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1557";
 
         /// <summary>
         /// Client constructor.

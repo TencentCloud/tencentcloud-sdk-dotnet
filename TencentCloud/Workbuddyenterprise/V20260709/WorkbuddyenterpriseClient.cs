@@ -25,7 +25,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
 
        private const string endpoint = "workbuddyenterprise.tencentcloudapi.com";
        private const string version = "2026-07-09";
-       private const string sdkVersion = "SDK_NET_3.0.1554";
+       private const string sdkVersion = "SDK_NET_3.0.1557";
 
         /// <summary>
         /// Client constructor.
@@ -914,6 +914,27 @@ namespace TencentCloud.Workbuddyenterprise.V20260709
         public ModifyAgentRoutingResponse ModifyAgentRoutingSync(ModifyAgentRoutingRequest req)
         {
             return InternalRequestAsync<ModifyAgentRoutingResponse>(req, "ModifyAgentRouting")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改会话名称、更新会话级配置，或两者同时进行。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentSessionRequest"/></param>
+        /// <returns><see cref="ModifyAgentSessionResponse"/></returns>
+        public Task<ModifyAgentSessionResponse> ModifyAgentSession(ModifyAgentSessionRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentSessionResponse>(req, "ModifyAgentSession");
+        }
+
+        /// <summary>
+        /// 修改会话名称、更新会话级配置，或两者同时进行。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentSessionRequest"/></param>
+        /// <returns><see cref="ModifyAgentSessionResponse"/></returns>
+        public ModifyAgentSessionResponse ModifyAgentSessionSync(ModifyAgentSessionRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentSessionResponse>(req, "ModifyAgentSession")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

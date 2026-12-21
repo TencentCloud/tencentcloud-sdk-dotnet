@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{F0564498-7F3D-381A-922E-7C32C8AFCB36}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1556</VersionPrefix>
+    <VersionPrefix>3.0.1557</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -163,6 +163,8 @@
     <Compile Include="V20221121\Models\BatchModifyImageVulWhitelistResponse.cs" />
     <Compile Include="V20221121\Models\BehaviorInfo.cs" />
     <Compile Include="V20221121\Models\BehaviorSummary.cs" />
+    <Compile Include="V20221121\Models\BruteAttackConfigRuleEDR.cs" />
+    <Compile Include="V20221121\Models\BruteAttackConfigRuleEDRInput.cs" />
     <Compile Include="V20221121\Models\BruteAttackRule.cs" />
     <Compile Include="V20221121\Models\BruteAttackRuleList.cs" />
     <Compile Include="V20221121\Models\BugInfoDetail.cs" />
@@ -724,6 +726,8 @@
     <Compile Include="V20221121\Models\DescribeBaselineUserOtherConfResponse.cs" />
     <Compile Include="V20221121\Models\DescribeBaselineUserWeakPasswordConfRequest.cs" />
     <Compile Include="V20221121\Models\DescribeBaselineUserWeakPasswordConfResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeBruteAttackConfigEDRRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeBruteAttackConfigEDRResponse.cs" />
     <Compile Include="V20221121\Models\DescribeBruteAttackRulesRequest.cs" />
     <Compile Include="V20221121\Models\DescribeBruteAttackRulesResponse.cs" />
     <Compile Include="V20221121\Models\DescribeBucketInvokeIpListRequest.cs" />
@@ -1336,6 +1340,8 @@
     <Compile Include="V20221121\Models\DescribeRiskDetailListResponse.cs" />
     <Compile Include="V20221121\Models\DescribeRiskItemListRequest.cs" />
     <Compile Include="V20221121\Models\DescribeRiskItemListResponse.cs" />
+    <Compile Include="V20221121\Models\DescribeRiskLoginDetectConfigEDRRequest.cs" />
+    <Compile Include="V20221121\Models\DescribeRiskLoginDetectConfigEDRResponse.cs" />
     <Compile Include="V20221121\Models\DescribeRiskRuleDetailRequest.cs" />
     <Compile Include="V20221121\Models\DescribeRiskRuleDetailResponse.cs" />
     <Compile Include="V20221121\Models\DescribeRiskRulesRequest.cs" />
@@ -1769,6 +1775,8 @@
     <Compile Include="V20221121\Models\ModifyBaselineUserWeakPasswordConfResponse.cs" />
     <Compile Include="V20221121\Models\ModifyBruteAttackBanStatusRequest.cs" />
     <Compile Include="V20221121\Models\ModifyBruteAttackBanStatusResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyBruteAttackConfigEDRRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyBruteAttackConfigEDRResponse.cs" />
     <Compile Include="V20221121\Models\ModifyBruteAttackRulesRequest.cs" />
     <Compile Include="V20221121\Models\ModifyBruteAttackRulesResponse.cs" />
     <Compile Include="V20221121\Models\ModifyCSIPLicenseBindsRequest.cs" />
@@ -1946,6 +1954,8 @@
     <Compile Include="V20221121\Models\ModifyRiskCenterRiskStatusResponse.cs" />
     <Compile Include="V20221121\Models\ModifyRiskCenterScanTaskRequest.cs" />
     <Compile Include="V20221121\Models\ModifyRiskCenterScanTaskResponse.cs" />
+    <Compile Include="V20221121\Models\ModifyRiskLoginDetectConfigEDRRequest.cs" />
+    <Compile Include="V20221121\Models\ModifyRiskLoginDetectConfigEDRResponse.cs" />
     <Compile Include="V20221121\Models\ModifyRiskScanCronConfigRequest.cs" />
     <Compile Include="V20221121\Models\ModifyRiskScanCronConfigResponse.cs" />
     <Compile Include="V20221121\Models\ModifyRuleItem.cs" />

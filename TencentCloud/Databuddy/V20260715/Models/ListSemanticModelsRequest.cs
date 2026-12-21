@@ -38,6 +38,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// <p>【已废弃，请改用 Keyword】为兼容存量调用方保留，与 Keyword 同时传时以 Keyword 为准</p><p>关键词</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KeyWord")]
+        [System.Obsolete]
         public string KeyWord{ get; set; }
 
         /// <summary>

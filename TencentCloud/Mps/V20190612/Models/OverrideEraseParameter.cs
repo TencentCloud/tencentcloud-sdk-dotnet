@@ -50,6 +50,7 @@ namespace TencentCloud.Mps.V20190612.Models
         /// <p>擦除压制字幕模板id。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubtitleEmbedId")]
+        [System.Obsolete]
         public long? SubtitleEmbedId{ get; set; }
 
 

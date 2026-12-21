@@ -29,7 +29,7 @@ namespace TencentCloud.Ags.V20250920.Models
         public string Image{ get; set; }
 
         /// <summary>
-        /// <p>镜像仓库配置</p>
+        /// <p>镜像摘要。按镜像参数定位时，请使用创建预热任务返回的 ImageDigest。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageDigest")]
         public string ImageDigest{ get; set; }
@@ -41,10 +41,16 @@ namespace TencentCloud.Ags.V20250920.Models
         public string ImageRegistryType{ get; set; }
 
         /// <summary>
-        /// <p>镜像预热ID</p>
+        /// <p>预热资源 ID。普通镜像以 pcimg- 开头，镜像卷以 pcvol- 开头。</p><p>按 ID 卸载镜像卷须同时指定 PreCacheType 为 image_volume。也可改用 Image、ImageDigest 和 ImageRegistryType 三个参数定位，两种方式互斥。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PreCacheImageId")]
         public string PreCacheImageId{ get; set; }
+
+        /// <summary>
+        /// <p>预热资源类型</p><p>枚举值：</p><ul><li>image： 普通镜像</li><li>image_volume： 镜像卷</li></ul><p>默认值：image</p><p>卸载镜像卷时请指定 image_volume。仅卸载当前账号的预热记录，保留底层镜像卷，资源被引用时不能卸载。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PreCacheType")]
+        public string PreCacheType{ get; set; }
 
 
         /// <summary>
@@ -56,6 +62,7 @@ namespace TencentCloud.Ags.V20250920.Models
             this.SetParamSimple(map, prefix + "ImageDigest", this.ImageDigest);
             this.SetParamSimple(map, prefix + "ImageRegistryType", this.ImageRegistryType);
             this.SetParamSimple(map, prefix + "PreCacheImageId", this.PreCacheImageId);
+            this.SetParamSimple(map, prefix + "PreCacheType", this.PreCacheType);
         }
     }
 }

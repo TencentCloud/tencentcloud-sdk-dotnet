@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1556";
+       private const string sdkVersion = "SDK_NET_3.0.1557";
 
         /// <summary>
         /// Client constructor.
@@ -5098,6 +5098,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeBaselineUserWeakPasswordConfResponse DescribeBaselineUserWeakPasswordConfSync(DescribeBaselineUserWeakPasswordConfRequest req)
         {
             return InternalRequestAsync<DescribeBaselineUserWeakPasswordConfResponse>(req, "DescribeBaselineUserWeakPasswordConf")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询密码破解配置，包含判定规则、三个阻断开关、阻断时长以及自定义规则与内置规则各自的生效资产范围；租户未保存过判定规则时返回默认规则（未落库，IsDefault=true）
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBruteAttackConfigEDRRequest"/></param>
+        /// <returns><see cref="DescribeBruteAttackConfigEDRResponse"/></returns>
+        public Task<DescribeBruteAttackConfigEDRResponse> DescribeBruteAttackConfigEDR(DescribeBruteAttackConfigEDRRequest req)
+        {
+            return InternalRequestAsync<DescribeBruteAttackConfigEDRResponse>(req, "DescribeBruteAttackConfigEDR");
+        }
+
+        /// <summary>
+        /// 查询密码破解配置，包含判定规则、三个阻断开关、阻断时长以及自定义规则与内置规则各自的生效资产范围；租户未保存过判定规则时返回默认规则（未落库，IsDefault=true）
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBruteAttackConfigEDRRequest"/></param>
+        /// <returns><see cref="DescribeBruteAttackConfigEDRResponse"/></returns>
+        public DescribeBruteAttackConfigEDRResponse DescribeBruteAttackConfigEDRSync(DescribeBruteAttackConfigEDRRequest req)
+        {
+            return InternalRequestAsync<DescribeBruteAttackConfigEDRResponse>(req, "DescribeBruteAttackConfigEDR")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -11519,6 +11540,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 查询异常登录检测设置；租户无配置记录时返回按付费等级构造的默认配置（不落库）
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskLoginDetectConfigEDRRequest"/></param>
+        /// <returns><see cref="DescribeRiskLoginDetectConfigEDRResponse"/></returns>
+        public Task<DescribeRiskLoginDetectConfigEDRResponse> DescribeRiskLoginDetectConfigEDR(DescribeRiskLoginDetectConfigEDRRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskLoginDetectConfigEDRResponse>(req, "DescribeRiskLoginDetectConfigEDR");
+        }
+
+        /// <summary>
+        /// 查询异常登录检测设置；租户无配置记录时返回按付费等级构造的默认配置（不落库）
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskLoginDetectConfigEDRRequest"/></param>
+        /// <returns><see cref="DescribeRiskLoginDetectConfigEDRResponse"/></returns>
+        public DescribeRiskLoginDetectConfigEDRResponse DescribeRiskLoginDetectConfigEDRSync(DescribeRiskLoginDetectConfigEDRRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskLoginDetectConfigEDRResponse>(req, "DescribeRiskLoginDetectConfigEDR")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询风险规则详情示例
         /// </summary>
         /// <param name="req"><see cref="DescribeRiskRuleDetailRequest"/></param>
@@ -13769,6 +13811,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 修改密码破解配置，按AppId全量覆盖保存；判定规则支持1-5条，按5档全量覆盖、未使用档位置0；支持按安全中心标签选择资产范围，Scope=0时标签与对应Quuids为或关系
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBruteAttackConfigEDRRequest"/></param>
+        /// <returns><see cref="ModifyBruteAttackConfigEDRResponse"/></returns>
+        public Task<ModifyBruteAttackConfigEDRResponse> ModifyBruteAttackConfigEDR(ModifyBruteAttackConfigEDRRequest req)
+        {
+            return InternalRequestAsync<ModifyBruteAttackConfigEDRResponse>(req, "ModifyBruteAttackConfigEDR");
+        }
+
+        /// <summary>
+        /// 修改密码破解配置，按AppId全量覆盖保存；判定规则支持1-5条，按5档全量覆盖、未使用档位置0；支持按安全中心标签选择资产范围，Scope=0时标签与对应Quuids为或关系
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBruteAttackConfigEDRRequest"/></param>
+        /// <returns><see cref="ModifyBruteAttackConfigEDRResponse"/></returns>
+        public ModifyBruteAttackConfigEDRResponse ModifyBruteAttackConfigEDRSync(ModifyBruteAttackConfigEDRRequest req)
+        {
+            return InternalRequestAsync<ModifyBruteAttackConfigEDRResponse>(req, "ModifyBruteAttackConfigEDR")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改暴力破解规则
         /// </summary>
         /// <param name="req"><see cref="ModifyBruteAttackRulesRequest"/></param>
@@ -15610,6 +15673,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyRiskCenterScanTaskResponse ModifyRiskCenterScanTaskSync(ModifyRiskCenterScanTaskRequest req)
         {
             return InternalRequestAsync<ModifyRiskCenterScanTaskResponse>(req, "ModifyRiskCenterScanTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改异常登录检测设置，按AppId全量覆盖保存配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRiskLoginDetectConfigEDRRequest"/></param>
+        /// <returns><see cref="ModifyRiskLoginDetectConfigEDRResponse"/></returns>
+        public Task<ModifyRiskLoginDetectConfigEDRResponse> ModifyRiskLoginDetectConfigEDR(ModifyRiskLoginDetectConfigEDRRequest req)
+        {
+            return InternalRequestAsync<ModifyRiskLoginDetectConfigEDRResponse>(req, "ModifyRiskLoginDetectConfigEDR");
+        }
+
+        /// <summary>
+        /// 修改异常登录检测设置，按AppId全量覆盖保存配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRiskLoginDetectConfigEDRRequest"/></param>
+        /// <returns><see cref="ModifyRiskLoginDetectConfigEDRResponse"/></returns>
+        public ModifyRiskLoginDetectConfigEDRResponse ModifyRiskLoginDetectConfigEDRSync(ModifyRiskLoginDetectConfigEDRRequest req)
+        {
+            return InternalRequestAsync<ModifyRiskLoginDetectConfigEDRResponse>(req, "ModifyRiskLoginDetectConfigEDR")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

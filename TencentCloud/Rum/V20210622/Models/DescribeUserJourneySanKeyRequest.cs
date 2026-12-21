@@ -82,6 +82,12 @@ namespace TencentCloud.Rum.V20210622.Models
         [Newtonsoft.Json.JsonProperty("HasStruggle")]
         public bool? HasStruggle{ get; set; }
 
+        /// <summary>
+        /// <p>是否仅返回全局统计数据</p><p>枚举值：</p><ul><li>true： 不返回节点、连线及步骤明细</li><li>false： 返回全量数据</li></ul><p>默认值：false</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StatsOnly")]
+        public bool? StatsOnly{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -98,6 +104,7 @@ namespace TencentCloud.Rum.V20210622.Models
             this.SetParamSimple(map, prefix + "StartPage", this.StartPage);
             this.SetParamSimple(map, prefix + "EndPage", this.EndPage);
             this.SetParamSimple(map, prefix + "HasStruggle", this.HasStruggle);
+            this.SetParamSimple(map, prefix + "StatsOnly", this.StatsOnly);
         }
     }
 }

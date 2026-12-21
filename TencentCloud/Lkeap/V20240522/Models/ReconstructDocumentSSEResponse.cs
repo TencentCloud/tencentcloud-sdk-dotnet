@@ -23,49 +23,49 @@ namespace TencentCloud.Lkeap.V20240522.Models
     {
         
         /// <summary>
-        /// 任务ID。本次请求的唯一标识
+        /// <p>任务ID。本次请求的唯一标识</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskId")]
         public string TaskId{ get; set; }
 
         /// <summary>
-        /// 响应类型。1：返回进度信息， 2：返回解析结果
+        /// <p>响应类型。1：返回进度信息， 2：返回解析结果</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResponseType")]
         public string ResponseType{ get; set; }
 
         /// <summary>
-        /// 进度。0~100
+        /// <p>进度。0~100</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Progress")]
         public string Progress{ get; set; }
 
         /// <summary>
-        /// 进度信息。
+        /// <p>进度信息。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProgressMessage")]
         public string ProgressMessage{ get; set; }
 
         /// <summary>
-        /// 文档解析结果的临时下载地址。文件类型为zip压缩包，下载链接有效期30分钟。压缩包内包含*.md、*.json以及images文件夹。
+        /// <p>文档解析结果的临时下载地址。文件类型为zip压缩包，下载链接有效期30分钟。压缩包内包含<em>.md、</em>.json以及images文件夹。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DocumentRecognizeResultUrl")]
         public string DocumentRecognizeResultUrl{ get; set; }
 
         /// <summary>
-        /// 文档解析失败的页码。
+        /// <p>文档解析失败的页码。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FailedPages")]
         public ReconstructDocumentFailedPage[] FailedPages{ get; set; }
 
         /// <summary>
-        /// 文档解析失败页数
+        /// <p>文档解析失败页数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FailPageNum")]
         public long? FailPageNum{ get; set; }
 
         /// <summary>
-        /// 文档解析成功页数
+        /// <p>文档解析成功页数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SuccessPageNum")]
         public long? SuccessPageNum{ get; set; }

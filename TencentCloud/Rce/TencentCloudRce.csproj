@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{E523CF0C-FC92-3F06-9926-ECC75CD44DD0}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1557</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -119,6 +119,7 @@
     <Compile Include="V20201103\Models\WeChatAccountInfo.cs" />
     <Compile Include="V20260130\RceClient.cs" />
     <Compile Include="V20260130\Models\AccountSecurityEvent.cs" />
+    <Compile Include="V20260130\Models\Activate.cs" />
     <Compile Include="V20260130\Models\AddFriendEvent.cs" />
     <Compile Include="V20260130\Models\AddPromotionEvent.cs" />
     <Compile Include="V20260130\Models\Address.cs" />

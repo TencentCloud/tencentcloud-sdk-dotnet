@@ -125,6 +125,20 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         public DeliveryTarget[] DeliveryTargetSet{ get; set; }
 
         /// <summary>
+        /// <p>调度类型：CRON（周期）/ ONCE（单次）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FrequencyType")]
+        public string FrequencyType{ get; set; }
+
+        /// <summary>
+        /// <p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleDesc")]
+        public string ScheduleDesc{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -151,6 +165,8 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamSimple(map, prefix + "EffectiveStart", this.EffectiveStart);
             this.SetParamSimple(map, prefix + "EffectiveEnd", this.EffectiveEnd);
             this.SetParamArrayObj(map, prefix + "DeliveryTargetSet.", this.DeliveryTargetSet);
+            this.SetParamSimple(map, prefix + "FrequencyType", this.FrequencyType);
+            this.SetParamSimple(map, prefix + "ScheduleDesc", this.ScheduleDesc);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

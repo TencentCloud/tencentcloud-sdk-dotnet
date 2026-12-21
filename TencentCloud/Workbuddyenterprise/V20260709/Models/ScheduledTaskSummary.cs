@@ -92,6 +92,34 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         [Newtonsoft.Json.JsonProperty("AgentConfig")]
         public AgentConfig AgentConfig{ get; set; }
 
+        /// <summary>
+        /// <p>任务描述，与 DescribeScheduledTask 详情同源；有描述返回原文，无描述返回空字符串并保留该键，最长 2000 字符</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Description")]
+        public string Description{ get; set; }
+
+        /// <summary>
+        /// <p>调度类型：CRON（周期）/ ONCE（单次）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FrequencyType")]
+        public string FrequencyType{ get; set; }
+
+        /// <summary>
+        /// <p>人类可读的调度描述，按请求语言本地化（如 每天 09:00 / Daily at 09:00）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleDesc")]
+        public string ScheduleDesc{ get; set; }
+
+        /// <summary>
+        /// <p>任务创建者（内部用户 UUID，与过滤条件 UserId 同源）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Creator")]
+        public string Creator{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -108,6 +136,10 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamSimple(map, prefix + "NextRunTime", this.NextRunTime);
             this.SetParamSimple(map, prefix + "CreatedTime", this.CreatedTime);
             this.SetParamObj(map, prefix + "AgentConfig.", this.AgentConfig);
+            this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamSimple(map, prefix + "FrequencyType", this.FrequencyType);
+            this.SetParamSimple(map, prefix + "ScheduleDesc", this.ScheduleDesc);
+            this.SetParamSimple(map, prefix + "Creator", this.Creator);
         }
     }
 }

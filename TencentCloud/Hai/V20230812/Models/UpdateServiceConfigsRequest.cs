@@ -40,6 +40,12 @@ namespace TencentCloud.Hai.V20230812.Models
         [Newtonsoft.Json.JsonProperty("DeploymentConfigs")]
         public DeploymentConfig[] DeploymentConfigs{ get; set; }
 
+        /// <summary>
+        /// <p>服务名称</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServiceName")]
+        public string ServiceName{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -49,6 +55,7 @@ namespace TencentCloud.Hai.V20230812.Models
             this.SetParamSimple(map, prefix + "ServiceId", this.ServiceId);
             this.SetParamSimple(map, prefix + "TargetReplicas", this.TargetReplicas);
             this.SetParamArrayObj(map, prefix + "DeploymentConfigs.", this.DeploymentConfigs);
+            this.SetParamSimple(map, prefix + "ServiceName", this.ServiceName);
         }
     }
 }

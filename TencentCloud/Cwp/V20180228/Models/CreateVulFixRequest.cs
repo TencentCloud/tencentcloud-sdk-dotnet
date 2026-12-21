@@ -23,22 +23,28 @@ namespace TencentCloud.Cwp.V20180228.Models
     {
         
         /// <summary>
-        /// 漏洞对应要修复的主机列表
+        /// <p>漏洞对应要修复的主机列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateVulFixTaskQuuids")]
         public CreateVulFixTaskQuuids[] CreateVulFixTaskQuuids{ get; set; }
 
         /// <summary>
-        /// 快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复
+        /// <p>快照保存天数，  0 天表示不创建快照。24小时没有快照的主机必须要创建快照才能修复</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SaveDays")]
         public ulong? SaveDays{ get; set; }
 
         /// <summary>
-        /// 快照名称
+        /// <p>快照名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SnapshotName")]
         public string SnapshotName{ get; set; }
+
+        /// <summary>
+        /// <p>主机跳过快照并直接修复</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SnapshotExceptionQuuids")]
+        public string[] SnapshotExceptionQuuids{ get; set; }
 
 
         /// <summary>
@@ -49,6 +55,7 @@ namespace TencentCloud.Cwp.V20180228.Models
             this.SetParamArrayObj(map, prefix + "CreateVulFixTaskQuuids.", this.CreateVulFixTaskQuuids);
             this.SetParamSimple(map, prefix + "SaveDays", this.SaveDays);
             this.SetParamSimple(map, prefix + "SnapshotName", this.SnapshotName);
+            this.SetParamArraySimple(map, prefix + "SnapshotExceptionQuuids.", this.SnapshotExceptionQuuids);
         }
     }
 }

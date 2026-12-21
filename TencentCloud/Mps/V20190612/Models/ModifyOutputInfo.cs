@@ -23,102 +23,107 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 需要修改的Output的Id。
+        /// <p>需要修改的Output的Id。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutputId")]
         public string OutputId{ get; set; }
 
         /// <summary>
-        /// 输出的名称。
+        /// <p>输出的名称。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutputName")]
         public string OutputName{ get; set; }
 
         /// <summary>
-        /// 输出的描述。
+        /// <p>输出的描述。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 输出的转推协议，支持SRT|RTP|RTMP|RTMP_PULL|RTSP_PULL|RIST。
+        /// <p>输出的转推协议，支持SRT|RTP|RTMP|RTMP_PULL|RTSP_PULL|RIST。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Protocol")]
         public string Protocol{ get; set; }
 
         /// <summary>
-        /// 输出模块类型，包括Pinpoint（单点输出，最多支持四路并发输出）；MultiMesh（多路输出，支持大于四路的并发输出，目前可以达到200路）。默认类型为 Pinpoint 输出。对于单个 Flow 一个区域最多只能有一个 MultiMesh 输出。
+        /// <p>输出模块类型，包括Pinpoint（单点输出，最多支持四路并发输出）；MultiMesh（多路输出，支持大于四路的并发输出，目前可以达到200路）。默认类型为 Pinpoint 输出。对于单个 Flow 一个区域最多只能有一个 MultiMesh 输出。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutputKind")]
         public string OutputKind{ get; set; }
 
         /// <summary>
-        /// 转推SRT的配置。
+        /// <p>转推SRT的配置。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SRTSettings")]
         public CreateOutputSRTSettings SRTSettings{ get; set; }
 
         /// <summary>
-        /// 转推RTP的配置。
+        /// <p>转推RTP的配置。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RTPSettings")]
         public CreateOutputInfoRTPSettings RTPSettings{ get; set; }
 
         /// <summary>
-        /// 转推RTMP的配置。
+        /// <p>转推RTMP的配置。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RTMPSettings")]
         public CreateOutputRTMPSettings RTMPSettings{ get; set; }
 
         /// <summary>
-        /// IP白名单列表，格式为CIDR，如0.0.0.0/0。
-        /// 当Protocol为RTMP_PULL有效，为空代表不限制客户端IP。
+        /// <p>IP白名单列表，格式为CIDR，如0.0.0.0/0。<br>当Protocol为RTMP_PULL有效，为空代表不限制客户端IP。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowIpList")]
         public string[] AllowIpList{ get; set; }
 
         /// <summary>
-        /// 最大拉流并发数，最大4，默认4。
+        /// <p>最大拉流并发数，最大4，默认4。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MaxConcurrent")]
         public ulong? MaxConcurrent{ get; set; }
 
         /// <summary>
-        /// 绑定的安全组 ID。 仅支持关联一组安全组。	
+        /// <p>绑定的安全组 ID。 仅支持关联一组安全组。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
 
         /// <summary>
-        /// 可用区
+        /// <p>可用区</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Zones")]
         public string[] Zones{ get; set; }
 
         /// <summary>
-        /// 转推RIST的配置。
+        /// <p>转推RIST的配置。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RISTSettings")]
         public CreateOutputRistSettings RISTSettings{ get; set; }
 
         /// <summary>
-        /// 输出类型：Internet/TencentCSS/StreamLive
+        /// <p>输出类型：Internet/TencentCSS/StreamLive</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OutputType")]
         public string OutputType{ get; set; }
 
         /// <summary>
-        /// 对于含有多个音/视频轨的流，可以指定需要使用的轨道
+        /// <p>对于含有多个音/视频轨的流，可以指定需要使用的轨道</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PidSelector")]
         [System.Obsolete]
         public PidSelector PidSelector{ get; set; }
 
         /// <summary>
-        /// 对于含有多个音/视频轨的流，可以指定需要使用的轨道
+        /// <p>对于含有多个音/视频轨的流，可以指定需要使用的轨道</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StreamSelector")]
         public StreamSelector StreamSelector{ get; set; }
+
+        /// <summary>
+        /// <p>描述当前输出是禁用状态还是启用状态</p><p>枚举值：</p><ul><li>ENABLED： 启用</li><li>DISABLED： 禁用</li></ul><p>默认值：ENABLED</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("State")]
+        public string State{ get; set; }
 
 
         /// <summary>
@@ -142,6 +147,7 @@ namespace TencentCloud.Mps.V20190612.Models
             this.SetParamSimple(map, prefix + "OutputType", this.OutputType);
             this.SetParamObj(map, prefix + "PidSelector.", this.PidSelector);
             this.SetParamObj(map, prefix + "StreamSelector.", this.StreamSelector);
+            this.SetParamSimple(map, prefix + "State", this.State);
         }
     }
 }

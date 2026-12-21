@@ -23,7 +23,7 @@ namespace TencentCloud.Ags.V20250920.Models
     {
         
         /// <summary>
-        /// <p>查询过滤条件。支持 Image, ImageDigest, ImageRegistryType, Status, SourceType；不同 Filter 之间为 AND，同一 Filter 的 Values 之间为 OR。</p>
+        /// <p>查询过滤条件。支持 pre-cache-image-id、image、image-digest、image-registry-type、status 和 source-type。</p><p>入参限制：最多传入 10 项。仅普通镜像支持 pre-cache-image-repository-id，镜像卷不支持该条件。</p><p>不同条件之间为“且”，同一条件的多个取值之间为“或”。image 按前缀匹配，不传 status 时返回所有状态。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public Filter[] Filters{ get; set; }
@@ -53,10 +53,16 @@ namespace TencentCloud.Ags.V20250920.Models
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// <p>偏移量</p><p>默认值：0</p>
+        /// <p>普通分页的起始偏移量</p><p>默认值：0</p><p>取值为非负整数，查询镜像卷时最大为 20000。与 Limit 配合使用，不能与 MaxResults 或 NextToken 同时使用。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
+
+        /// <summary>
+        /// <p>预热资源类型</p><p>枚举值：</p><ul><li>image： 普通镜像</li><li>image_volume： 镜像卷</li></ul><p>默认值：image</p><p>查询镜像卷时请指定 image_volume。一次仅查询一种资源。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PreCacheType")]
+        public string PreCacheType{ get; set; }
 
 
         /// <summary>
@@ -70,6 +76,7 @@ namespace TencentCloud.Ags.V20250920.Models
             this.SetParamSimple(map, prefix + "NeedTotalCount", this.NeedTotalCount);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
+            this.SetParamSimple(map, prefix + "PreCacheType", this.PreCacheType);
         }
     }
 }

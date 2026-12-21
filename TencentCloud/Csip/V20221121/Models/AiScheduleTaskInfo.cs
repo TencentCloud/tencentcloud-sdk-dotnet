@@ -111,6 +111,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("Prompts")]
         public string Prompts{ get; set; }
 
+        /// <summary>
+        /// <p>任务类型</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li><li>SELFDEF： 自定义定时任务</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
+        public string ScheduleType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -130,6 +136,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamSimple(map, prefix + "TaskName", this.TaskName);
             this.SetParamSimple(map, prefix + "Prompts", this.Prompts);
+            this.SetParamSimple(map, prefix + "ScheduleType", this.ScheduleType);
         }
     }
 }

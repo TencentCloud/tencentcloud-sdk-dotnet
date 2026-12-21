@@ -25,7 +25,7 @@ namespace TencentCloud.Ags.V20250920
 
        private const string endpoint = "ags.tencentcloudapi.com";
        private const string version = "2025-09-20";
-       private const string sdkVersion = "SDK_NET_3.0.1554";
+       private const string sdkVersion = "SDK_NET_3.0.1557";
 
         /// <summary>
         /// Client constructor.
@@ -225,7 +225,7 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
-        /// 创建镜像预热任务
+        /// 创建普通镜像或镜像卷预热任务。默认预热普通镜像，预热镜像卷请将 PreCacheType 设为 image_volume。请求成功表示任务已受理，可使用返回的 PreCacheImageId 查询预热进度。
         /// </summary>
         /// <param name="req"><see cref="CreatePreCacheImageTaskRequest"/></param>
         /// <returns><see cref="CreatePreCacheImageTaskResponse"/></returns>
@@ -235,7 +235,7 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
-        /// 创建镜像预热任务
+        /// 创建普通镜像或镜像卷预热任务。默认预热普通镜像，预热镜像卷请将 PreCacheType 设为 image_volume。请求成功表示任务已受理，可使用返回的 PreCacheImageId 查询预热进度。
         /// </summary>
         /// <param name="req"><see cref="CreatePreCacheImageTaskRequest"/></param>
         /// <returns><see cref="CreatePreCacheImageTaskResponse"/></returns>
@@ -485,7 +485,7 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
-        /// 删除预热镜像
+        /// 删除当前账号的普通镜像预热记录或卸载镜像卷。卸载镜像卷时，请将 PreCacheType 设为 image_volume，并指定卷 ID 或完整的镜像地址、摘要和仓库类型。被工具、实例或模板引用的卷不能卸载。卸载仅移除预热记录，保留底层镜像卷。
         /// </summary>
         /// <param name="req"><see cref="DeletePreCacheImageRequest"/></param>
         /// <returns><see cref="DeletePreCacheImageResponse"/></returns>
@@ -495,7 +495,7 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
-        /// 删除预热镜像
+        /// 删除当前账号的普通镜像预热记录或卸载镜像卷。卸载镜像卷时，请将 PreCacheType 设为 image_volume，并指定卷 ID 或完整的镜像地址、摘要和仓库类型。被工具、实例或模板引用的卷不能卸载。卸载仅移除预热记录，保留底层镜像卷。
         /// </summary>
         /// <param name="req"><see cref="DeletePreCacheImageRequest"/></param>
         /// <returns><see cref="DeletePreCacheImageResponse"/></returns>
@@ -892,7 +892,7 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
-        /// 查询镜像预热列表
+        /// 查询当前账号的普通镜像或镜像卷预热列表。默认查询普通镜像，查询镜像卷请将 PreCacheType 设为 image_volume。列表包含主动预热和按需挂载后自动登记的资源。游标分页与偏移量分页不能混用。
         /// </summary>
         /// <param name="req"><see cref="DescribePreCacheImageListRequest"/></param>
         /// <returns><see cref="DescribePreCacheImageListResponse"/></returns>
@@ -902,7 +902,7 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
-        /// 查询镜像预热列表
+        /// 查询当前账号的普通镜像或镜像卷预热列表。默认查询普通镜像，查询镜像卷请将 PreCacheType 设为 image_volume。列表包含主动预热和按需挂载后自动登记的资源。游标分页与偏移量分页不能混用。
         /// </summary>
         /// <param name="req"><see cref="DescribePreCacheImageListRequest"/></param>
         /// <returns><see cref="DescribePreCacheImageListResponse"/></returns>
@@ -913,7 +913,7 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
-        /// 查询镜像预热任务信息
+        /// 查询普通镜像或镜像卷的预热状态。查询镜像卷请将 PreCacheType 设为 image_volume。可按预热资源 ID 或镜像参数查询，两种方式互斥。
         /// </summary>
         /// <param name="req"><see cref="DescribePreCacheImageTaskRequest"/></param>
         /// <returns><see cref="DescribePreCacheImageTaskResponse"/></returns>
@@ -923,7 +923,7 @@ namespace TencentCloud.Ags.V20250920
         }
 
         /// <summary>
-        /// 查询镜像预热任务信息
+        /// 查询普通镜像或镜像卷的预热状态。查询镜像卷请将 PreCacheType 设为 image_volume。可按预热资源 ID 或镜像参数查询，两种方式互斥。
         /// </summary>
         /// <param name="req"><see cref="DescribePreCacheImageTaskRequest"/></param>
         /// <returns><see cref="DescribePreCacheImageTaskResponse"/></returns>

@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{38CD7696-3B38-3CEA-932D-D1E86BA7D17A}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1554</VersionPrefix>
+    <VersionPrefix>3.0.1557</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -164,6 +164,8 @@
     <Compile Include="V20260709\Models\ModifyAgentResponse.cs" />
     <Compile Include="V20260709\Models\ModifyAgentRoutingRequest.cs" />
     <Compile Include="V20260709\Models\ModifyAgentRoutingResponse.cs" />
+    <Compile Include="V20260709\Models\ModifyAgentSessionRequest.cs" />
+    <Compile Include="V20260709\Models\ModifyAgentSessionResponse.cs" />
     <Compile Include="V20260709\Models\ModifyAgentVersionRequest.cs" />
     <Compile Include="V20260709\Models\ModifyAgentVersionResponse.cs" />
     <Compile Include="V20260709\Models\ModifyScheduledTaskRequest.cs" />

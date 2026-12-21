@@ -23,19 +23,20 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>需要修复的主机实例ID列表<br>入参限制：单项最多1000个实例ID</p>
+        /// 需要修复的主机实例ID列表
+        /// 入参限制：单项最多3000个实例ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceIds")]
         public string[] InstanceIds{ get; set; }
 
         /// <summary>
-        /// <p>漏洞ID，VulId和KBId二选一</p>
+        /// 漏洞ID，与KBId二选一
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VulId")]
         public long? VulId{ get; set; }
 
         /// <summary>
-        /// <p>KB补丁ID，VulId和KBId二选一</p>
+        /// KB补丁ID，与VulId二选一
         /// </summary>
         [Newtonsoft.Json.JsonProperty("KBId")]
         public long? KBId{ get; set; }

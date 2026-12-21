@@ -25,7 +25,7 @@ namespace TencentCloud.Vod.V20180717
 
        private const string endpoint = "vod.tencentcloudapi.com";
        private const string version = "2018-07-17";
-       private const string sdkVersion = "SDK_NET_3.0.1554";
+       private const string sdkVersion = "SDK_NET_3.0.1557";
 
         /// <summary>
         /// Client constructor.
@@ -93,6 +93,27 @@ namespace TencentCloud.Vod.V20180717
         public AttachMediaSubtitlesResponse AttachMediaSubtitlesSync(AttachMediaSubtitlesRequest req)
         {
             return InternalRequestAsync<AttachMediaSubtitlesResponse>(req, "AttachMediaSubtitles")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建爆款复刻任务。
+        /// </summary>
+        /// <param name="req"><see cref="CloneViralRequest"/></param>
+        /// <returns><see cref="CloneViralResponse"/></returns>
+        public Task<CloneViralResponse> CloneViral(CloneViralRequest req)
+        {
+            return InternalRequestAsync<CloneViralResponse>(req, "CloneViral");
+        }
+
+        /// <summary>
+        /// 创建爆款复刻任务。
+        /// </summary>
+        /// <param name="req"><see cref="CloneViralRequest"/></param>
+        /// <returns><see cref="CloneViralResponse"/></returns>
+        public CloneViralResponse CloneViralSync(CloneViralRequest req)
+        {
+            return InternalRequestAsync<CloneViralResponse>(req, "CloneViral")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

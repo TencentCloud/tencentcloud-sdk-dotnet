@@ -23,7 +23,7 @@ namespace TencentCloud.Waf.V20180125.Models
     {
         
         /// <summary>
-        /// <p>文件的 SHA256 Hash，用于轮询查询接口</p>
+        /// <p>检测任务唯一标识，用于轮询查询接口 DescribeSkillSecScanResult</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ContentHash")]
         public string ContentHash{ get; set; }

@@ -29,7 +29,7 @@ namespace TencentCloud.Rce.V20260130.Models
         public string EventCode{ get; set; }
 
         /// <summary>
-        /// <p>事件的发生时间</p><p>参数格式：符合ISO 8601标准的带UTC时区的毫秒级时间</p>
+        /// <p>事件的发生时间</p><p>参数格式：符合ISO 8601标准的带相对UTC时区偏移的毫秒级时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EventTime")]
         public string EventTime{ get; set; }

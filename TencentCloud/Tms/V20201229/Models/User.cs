@@ -33,6 +33,7 @@ namespace TencentCloud.Tms.V20201229.Models
         /// 该字段表示业务用户对应的账号昵称信息。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Nickname")]
+        [System.Obsolete]
         public string Nickname{ get; set; }
 
         /// <summary>
@@ -40,6 +41,7 @@ namespace TencentCloud.Tms.V20201229.Models
         /// 该字段与账号ID参数（UserId）配合使用可确定唯一账号。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccountType")]
+        [System.Obsolete]
         public long? AccountType{ get; set; }
 
         /// <summary>
@@ -47,6 +49,7 @@ namespace TencentCloud.Tms.V20201229.Models
         /// 取值：**0**（默认值，代表性别未知）、**1**（男性）、**2**（女性）。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Gender")]
+        [System.Obsolete]
         public long? Gender{ get; set; }
 
         /// <summary>
@@ -54,6 +57,7 @@ namespace TencentCloud.Tms.V20201229.Models
         /// 取值：**0**（默认值，代表年龄未知）-（**自定义年龄上限**）之间的整数。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Age")]
+        [System.Obsolete]
         public long? Age{ get; set; }
 
         /// <summary>
@@ -61,6 +65,7 @@ namespace TencentCloud.Tms.V20201229.Models
         /// 取值：**0**（默认值，代表等级未知）、**1**（等级较低）、**2**（等级中等）、**3**（等级较高），目前**暂不支持自定义等级**。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Level")]
+        [System.Obsolete]
         public long? Level{ get; set; }
 
         /// <summary>
@@ -68,6 +73,7 @@ namespace TencentCloud.Tms.V20201229.Models
         /// 备注：请保持手机号格式的统一，如区号格式（086/+86）等。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Phone")]
+        [System.Obsolete]
         public string Phone{ get; set; }
 
         /// <summary>
@@ -75,30 +81,35 @@ namespace TencentCloud.Tms.V20201229.Models
         /// 备注：头像图片大小不超过5MB，建议分辨率不低于256x256；图片下载时间限制为3秒，超过则会返回下载超时。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HeadUrl")]
+        [System.Obsolete]
         public string HeadUrl{ get; set; }
 
         /// <summary>
         /// 该字段表示业务用户的简介信息，支持汉字、英文及特殊符号，长度不超过5000个汉字字符。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Desc")]
+        [System.Obsolete]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 该字段表示业务群聊场景时的房间ID。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RoomId")]
+        [System.Obsolete]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 该字段表示消息接受者ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReceiverId")]
+        [System.Obsolete]
         public string ReceiverId{ get; set; }
 
         /// <summary>
         /// 消息生成时间，精确到毫秒
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SendTime")]
+        [System.Obsolete]
         public long? SendTime{ get; set; }
 
 

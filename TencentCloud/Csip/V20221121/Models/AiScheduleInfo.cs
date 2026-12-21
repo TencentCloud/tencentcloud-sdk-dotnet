@@ -94,6 +94,18 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("Identity")]
         public AIScheduleUserIdentity Identity{ get; set; }
 
+        /// <summary>
+        /// <p>定时任务类型：HUNT=狩猎分析定时任务；普通任务不返回该字段（缺省按普通任务处理）</p><p>枚举值：</p><ul><li>HUNT： 狩猎分析定时任务</li></ul><p>默认值：GENERAL</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleType")]
+        public string ScheduleType{ get; set; }
+
+        /// <summary>
+        /// <p>狩猎分析定时任务的配置主键，仅 ScheduleType=HUNT 时返回；供编辑态回显与修改任务定位配置记录</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConfigId")]
+        public string ConfigId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -112,6 +124,8 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamObj(map, prefix + "Identity.", this.Identity);
+            this.SetParamSimple(map, prefix + "ScheduleType", this.ScheduleType);
+            this.SetParamSimple(map, prefix + "ConfigId", this.ConfigId);
         }
     }
 }

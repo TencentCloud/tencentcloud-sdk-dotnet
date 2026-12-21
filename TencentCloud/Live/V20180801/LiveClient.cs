@@ -25,7 +25,7 @@ namespace TencentCloud.Live.V20180801
 
        private const string endpoint = "live.tencentcloudapi.com";
        private const string version = "2018-08-01";
-       private const string sdkVersion = "SDK_NET_3.0.1556";
+       private const string sdkVersion = "SDK_NET_3.0.1557";
 
         /// <summary>
         /// Client constructor.
@@ -5783,6 +5783,27 @@ namespace TencentCloud.Live.V20180801
         public ResumeLiveStreamResponse ResumeLiveStreamSync(ResumeLiveStreamRequest req)
         {
             return InternalRequestAsync<ResumeLiveStreamResponse>(req, "ResumeLiveStream")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，用于临时驱动数字人播报。
+        /// </summary>
+        /// <param name="req"><see cref="SendAvatarRealtimeCommandRequest"/></param>
+        /// <returns><see cref="SendAvatarRealtimeCommandResponse"/></returns>
+        public Task<SendAvatarRealtimeCommandResponse> SendAvatarRealtimeCommand(SendAvatarRealtimeCommandRequest req)
+        {
+            return InternalRequestAsync<SendAvatarRealtimeCommandResponse>(req, "SendAvatarRealtimeCommand");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于临时驱动数字人播报。
+        /// </summary>
+        /// <param name="req"><see cref="SendAvatarRealtimeCommandRequest"/></param>
+        /// <returns><see cref="SendAvatarRealtimeCommandResponse"/></returns>
+        public SendAvatarRealtimeCommandResponse SendAvatarRealtimeCommandSync(SendAvatarRealtimeCommandRequest req)
+        {
+            return InternalRequestAsync<SendAvatarRealtimeCommandResponse>(req, "SendAvatarRealtimeCommand")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
