@@ -208,9 +208,10 @@ namespace TencentCloud.Common
 
             if (response.StatusCode != HttpStatusCode.OK)
             {
+                string body = await response.Content.ReadAsStringAsync().ConfigureAwait(false);
                 response.Dispose();
                 throw new TencentCloudSDKException(
-                    $"invalid http status: {response.StatusCode}, body: {await response.Content.ReadAsStringAsync().ConfigureAwait(false)}");
+                    $"invalid http status: {response.StatusCode}, body: {body}");
             }
 
             if (response.Content.Headers.TryGetValues("Content-Type", out var cts) &&
