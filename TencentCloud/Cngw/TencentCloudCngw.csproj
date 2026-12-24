@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{5926007E-BC61-30BC-96D2-7B18B8113F0A}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1555</VersionPrefix>
+    <VersionPrefix>3.0.1558</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -215,6 +215,8 @@
     <Compile Include="V20230418\Models\CreateAIGWCustomGuardrailPolicyRequest.cs" />
     <Compile Include="V20230418\Models\CreateAIGWCustomGuardrailPolicyResponse.cs" />
     <Compile Include="V20230418\Models\CreateAIGWCustomGuardrailPolicyResult.cs" />
+    <Compile Include="V20230418\Models\CreateAIGWLLMAutoRouteRecommendationRequest.cs" />
+    <Compile Include="V20230418\Models\CreateAIGWLLMAutoRouteRecommendationResponse.cs" />
     <Compile Include="V20230418\Models\CreateAIGWMAGRequest.cs" />
     <Compile Include="V20230418\Models\CreateAIGWMAGResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayAIQuotaRequest.cs" />
@@ -275,6 +277,8 @@
     <Compile Include="V20230418\Models\DeleteAIGWCustomGuardrailPolicyRequest.cs" />
     <Compile Include="V20230418\Models\DeleteAIGWCustomGuardrailPolicyResponse.cs" />
     <Compile Include="V20230418\Models\DeleteAIGWCustomGuardrailPolicyResult.cs" />
+    <Compile Include="V20230418\Models\DeleteAIGWLLMCustomModelRequest.cs" />
+    <Compile Include="V20230418\Models\DeleteAIGWLLMCustomModelResponse.cs" />
     <Compile Include="V20230418\Models\DeleteAIGWMAGRequest.cs" />
     <Compile Include="V20230418\Models\DeleteAIGWMAGResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayAIQuotaRequest.cs" />

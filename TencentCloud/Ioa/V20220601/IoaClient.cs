@@ -25,7 +25,7 @@ namespace TencentCloud.Ioa.V20220601
 
        private const string endpoint = "ioa.tencentcloudapi.com";
        private const string version = "2022-06-01";
-       private const string sdkVersion = "SDK_NET_3.0.1554";
+       private const string sdkVersion = "SDK_NET_3.0.1558";
 
         /// <summary>
         /// Client constructor.
@@ -93,7 +93,7 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// 创建业务资源
+        /// 创建业务资源，会对一些必填参数进行校验和参数合法性校验，创建业务资源时，先调用下校验相同业务资源接口，看资源是不是有冲突。创建时也会做校验，但没有返回对应的异常信息
         /// </summary>
         /// <param name="req"><see cref="CreateBusinessResourceRequest"/></param>
         /// <returns><see cref="CreateBusinessResourceResponse"/></returns>
@@ -103,7 +103,7 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// 创建业务资源
+        /// 创建业务资源，会对一些必填参数进行校验和参数合法性校验，创建业务资源时，先调用下校验相同业务资源接口，看资源是不是有冲突。创建时也会做校验，但没有返回对应的异常信息
         /// </summary>
         /// <param name="req"><see cref="CreateBusinessResourceRequest"/></param>
         /// <returns><see cref="CreateBusinessResourceResponse"/></returns>
@@ -215,6 +215,27 @@ namespace TencentCloud.Ioa.V20220601
         public CreateDeviceVirtualGroupResponse CreateDeviceVirtualGroupSync(CreateDeviceVirtualGroupRequest req)
         {
             return InternalRequestAsync<CreateDeviceVirtualGroupResponse>(req, "CreateDeviceVirtualGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建网络设备
+        /// </summary>
+        /// <param name="req"><see cref="CreateINacNetDevRequest"/></param>
+        /// <returns><see cref="CreateINacNetDevResponse"/></returns>
+        public Task<CreateINacNetDevResponse> CreateINacNetDev(CreateINacNetDevRequest req)
+        {
+            return InternalRequestAsync<CreateINacNetDevResponse>(req, "CreateINacNetDev");
+        }
+
+        /// <summary>
+        /// 创建网络设备
+        /// </summary>
+        /// <param name="req"><see cref="CreateINacNetDevRequest"/></param>
+        /// <returns><see cref="CreateINacNetDevResponse"/></returns>
+        public CreateINacNetDevResponse CreateINacNetDevSync(CreateINacNetDevRequest req)
+        {
+            return InternalRequestAsync<CreateINacNetDevResponse>(req, "CreateINacNetDev")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -366,7 +387,28 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// 以分页的方式查询账号分组列表，私有化调用path为：/capi/Assets/DescribeAccountGroups
+        /// 删除网络设备
+        /// </summary>
+        /// <param name="req"><see cref="DeleteINacNetDevRequest"/></param>
+        /// <returns><see cref="DeleteINacNetDevResponse"/></returns>
+        public Task<DeleteINacNetDevResponse> DeleteINacNetDev(DeleteINacNetDevRequest req)
+        {
+            return InternalRequestAsync<DeleteINacNetDevResponse>(req, "DeleteINacNetDev");
+        }
+
+        /// <summary>
+        /// 删除网络设备
+        /// </summary>
+        /// <param name="req"><see cref="DeleteINacNetDevRequest"/></param>
+        /// <returns><see cref="DeleteINacNetDevResponse"/></returns>
+        public DeleteINacNetDevResponse DeleteINacNetDevSync(DeleteINacNetDevRequest req)
+        {
+            return InternalRequestAsync<DeleteINacNetDevResponse>(req, "DeleteINacNetDev")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 以分页的方式查询账号分组列表
         /// </summary>
         /// <param name="req"><see cref="DescribeAccountGroupsRequest"/></param>
         /// <returns><see cref="DescribeAccountGroupsResponse"/></returns>
@@ -376,7 +418,7 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// 以分页的方式查询账号分组列表，私有化调用path为：/capi/Assets/DescribeAccountGroups
+        /// 以分页的方式查询账号分组列表
         /// </summary>
         /// <param name="req"><see cref="DescribeAccountGroupsRequest"/></param>
         /// <returns><see cref="DescribeAccountGroupsResponse"/></returns>
@@ -811,6 +853,27 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
+        /// 获取网络设备列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeINacNetDeviceListRequest"/></param>
+        /// <returns><see cref="DescribeINacNetDeviceListResponse"/></returns>
+        public Task<DescribeINacNetDeviceListResponse> DescribeINacNetDeviceList(DescribeINacNetDeviceListRequest req)
+        {
+            return InternalRequestAsync<DescribeINacNetDeviceListResponse>(req, "DescribeINacNetDeviceList");
+        }
+
+        /// <summary>
+        /// 获取网络设备列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeINacNetDeviceListRequest"/></param>
+        /// <returns><see cref="DescribeINacNetDeviceListResponse"/></returns>
+        public DescribeINacNetDeviceListResponse DescribeINacNetDeviceListSync(DescribeINacNetDeviceListRequest req)
+        {
+            return InternalRequestAsync<DescribeINacNetDeviceListResponse>(req, "DescribeINacNetDeviceList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 获取账号列表，支持分页，模糊搜索，私有化调用path为：/capi/Assets/Account/DescribeLocalAccounts
         /// </summary>
         /// <param name="req"><see cref="DescribeLocalAccountsRequest"/></param>
@@ -1000,7 +1063,7 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// 列表虚拟组的账户，私有化调用path为：/capi/Assets/AccountVirtualGroup/DescribeVirtualAccounts，从7.x版本开始支持
+        /// 列表虚拟组的账户
         /// </summary>
         /// <param name="req"><see cref="DescribeVirtualAccountsRequest"/></param>
         /// <returns><see cref="DescribeVirtualAccountsResponse"/></returns>
@@ -1010,7 +1073,7 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// 列表虚拟组的账户，私有化调用path为：/capi/Assets/AccountVirtualGroup/DescribeVirtualAccounts，从7.x版本开始支持
+        /// 列表虚拟组的账户
         /// </summary>
         /// <param name="req"><see cref="DescribeVirtualAccountsRequest"/></param>
         /// <returns><see cref="DescribeVirtualAccountsResponse"/></returns>
@@ -1147,7 +1210,7 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// 修改业务资源
+        /// 修改业务资源，会对一些必填参数进行校验和参数合法性校验，修改业务资源时，先调用下校验相同业务资源接口，看资源是不是有冲突。修改时也会做校验，但没有返回对应的异常信息
         /// </summary>
         /// <param name="req"><see cref="ModifyBusinessResourceRequest"/></param>
         /// <returns><see cref="ModifyBusinessResourceResponse"/></returns>
@@ -1157,7 +1220,7 @@ namespace TencentCloud.Ioa.V20220601
         }
 
         /// <summary>
-        /// 修改业务资源
+        /// 修改业务资源，会对一些必填参数进行校验和参数合法性校验，修改业务资源时，先调用下校验相同业务资源接口，看资源是不是有冲突。修改时也会做校验，但没有返回对应的异常信息
         /// </summary>
         /// <param name="req"><see cref="ModifyBusinessResourceRequest"/></param>
         /// <returns><see cref="ModifyBusinessResourceResponse"/></returns>
@@ -1248,6 +1311,27 @@ namespace TencentCloud.Ioa.V20220601
         public ModifyDeviceTrustStatusResponse ModifyDeviceTrustStatusSync(ModifyDeviceTrustStatusRequest req)
         {
             return InternalRequestAsync<ModifyDeviceTrustStatusResponse>(req, "ModifyDeviceTrustStatus")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改网络设备配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyINacNetDevConfigRequest"/></param>
+        /// <returns><see cref="ModifyINacNetDevConfigResponse"/></returns>
+        public Task<ModifyINacNetDevConfigResponse> ModifyINacNetDevConfig(ModifyINacNetDevConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyINacNetDevConfigResponse>(req, "ModifyINacNetDevConfig");
+        }
+
+        /// <summary>
+        /// 修改网络设备配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyINacNetDevConfigRequest"/></param>
+        /// <returns><see cref="ModifyINacNetDevConfigResponse"/></returns>
+        public ModifyINacNetDevConfigResponse ModifyINacNetDevConfigSync(ModifyINacNetDevConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyINacNetDevConfigResponse>(req, "ModifyINacNetDevConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

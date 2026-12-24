@@ -192,6 +192,18 @@ namespace TencentCloud.Tke.V20180525.Models
         [Newtonsoft.Json.JsonProperty("SecurityModeConfig")]
         public SecurityModeConfig SecurityModeConfig{ get; set; }
 
+        /// <summary>
+        /// <p>集群核心安全组</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MasterUSG")]
+        public string MasterUSG{ get; set; }
+
+        /// <summary>
+        /// <p>负载均衡Id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ClbId")]
+        public string ClbId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -226,6 +238,8 @@ namespace TencentCloud.Tke.V20180525.Models
             this.SetParamSimple(map, prefix + "IsHighAvailability", this.IsHighAvailability);
             this.SetParamSimple(map, prefix + "ClusterCategory", this.ClusterCategory);
             this.SetParamObj(map, prefix + "SecurityModeConfig.", this.SecurityModeConfig);
+            this.SetParamSimple(map, prefix + "MasterUSG", this.MasterUSG);
+            this.SetParamSimple(map, prefix + "ClbId", this.ClbId);
         }
     }
 }

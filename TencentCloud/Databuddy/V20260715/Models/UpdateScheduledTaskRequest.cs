@@ -40,6 +40,36 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("Files")]
         public ScheduledTaskFile[] Files{ get; set; }
 
+        /// <summary>
+        /// <p>标准时区</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Timezone")]
+        public string Timezone{ get; set; }
+
+        /// <summary>
+        /// <p>失败告警开关</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AlarmEnabled")]
+        public bool? AlarmEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>告警渠道</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AlarmChannels")]
+        public string AlarmChannels{ get; set; }
+
+        /// <summary>
+        /// <p>结构化提示词块（PATCH：非空数组=块模式全量替换并按块引用重算附件；空/未传=不更新；与 Prompt 互斥）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Prompts")]
+        public ScheduledTaskPromptBlock[] Prompts{ get; set; }
+
+        /// <summary>
+        /// <p>分析空间 ID（不传=保持原值；传空串=解除绑定，数据分析任务解除后执行时默认使用隐藏智能体；非空=改为该分析空间，须为当前工作空间下存在的分析空间）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AnalysisSpaceId")]
+        public string AnalysisSpaceId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -49,6 +79,11 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
             this.SetParamSimple(map, prefix + "ScheduledTaskId", this.ScheduledTaskId);
             this.SetParamArrayObj(map, prefix + "Files.", this.Files);
+            this.SetParamSimple(map, prefix + "Timezone", this.Timezone);
+            this.SetParamSimple(map, prefix + "AlarmEnabled", this.AlarmEnabled);
+            this.SetParamSimple(map, prefix + "AlarmChannels", this.AlarmChannels);
+            this.SetParamArrayObj(map, prefix + "Prompts.", this.Prompts);
+            this.SetParamSimple(map, prefix + "AnalysisSpaceId", this.AnalysisSpaceId);
         }
     }
 }

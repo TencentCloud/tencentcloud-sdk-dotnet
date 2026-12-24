@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{84400F10-9E05-36FF-873D-21C952C381E6}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1558</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -48,6 +48,8 @@
 
   <ItemGroup>
     <Compile Include="V20180416\TbaasClient.cs" />
+    <Compile Include="V20180416\Models\AllocateGrouptoMemberRequest.cs" />
+    <Compile Include="V20180416\Models\AllocateGrouptoMemberResponse.cs" />
     <Compile Include="V20180416\Models\ApplyChainMakerBatchUserCertRequest.cs" />
     <Compile Include="V20180416\Models\ApplyChainMakerBatchUserCertResponse.cs" />
     <Compile Include="V20180416\Models\ApplyUserCertRequest.cs" />
@@ -62,6 +64,8 @@
     <Compile Include="V20180416\Models\DownloadUserCertRequest.cs" />
     <Compile Include="V20180416\Models\DownloadUserCertResponse.cs" />
     <Compile Include="V20180416\Models\EndorserGroup.cs" />
+    <Compile Include="V20180416\Models\ExportCrossRegionLocalConfigFileRequest.cs" />
+    <Compile Include="V20180416\Models\ExportCrossRegionLocalConfigFileResponse.cs" />
     <Compile Include="V20180416\Models\GetBlockListRequest.cs" />
     <Compile Include="V20180416\Models\GetBlockListResponse.cs" />
     <Compile Include="V20180416\Models\GetBlockTransactionListForUserRequest.cs" />
@@ -74,6 +78,10 @@
     <Compile Include="V20180416\Models\GetLatestTransactionListResponse.cs" />
     <Compile Include="V20180416\Models\GetTransactionDetailForUserRequest.cs" />
     <Compile Include="V20180416\Models\GetTransactionDetailForUserResponse.cs" />
+    <Compile Include="V20180416\Models\InviteConsortiumMemberJoinFabricChannelRequest.cs" />
+    <Compile Include="V20180416\Models\InviteConsortiumMemberJoinFabricChannelResponse.cs" />
+    <Compile Include="V20180416\Models\InviteExternalMemberJoinFabricChannelRequest.cs" />
+    <Compile Include="V20180416\Models\InviteExternalMemberJoinFabricChannelResponse.cs" />
     <Compile Include="V20180416\Models\InvokeChainMakerContractRequest.cs" />
     <Compile Include="V20180416\Models\InvokeChainMakerContractResponse.cs" />
     <Compile Include="V20180416\Models\InvokeChainMakerDemoContractRequest.cs" />

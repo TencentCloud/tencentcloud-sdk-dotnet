@@ -23,13 +23,13 @@ namespace TencentCloud.Tione.V20211111.Models
     {
         
         /// <summary>
-        /// 标签键
+        /// <p>标签键</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
-        /// 多个标签值
+        /// <p>多个标签值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagValues")]
         public string[] TagValues{ get; set; }

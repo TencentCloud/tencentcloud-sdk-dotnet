@@ -35,16 +35,28 @@ namespace TencentCloud.Kms.V20190118.Models
         public string EncryptionContext{ get; set; }
 
         /// <summary>
-        /// <p>PEM 格式公钥字符串，支持 RSA2048，RSA3072，RSA4096 和 SM2 公钥，用于对返回数据中的 Plaintext 值进行加密。若为空，则不对 Plaintext 值加密。</p>
+        /// <p>PEM 格式公钥字符串，如果是ML-KEM算法的公钥则为原始 ML-KEM 公钥字节的 RFC 4648 标准 Base64，支持 RSA2048，RSA3072，RSA4096 ，ML_KEM_768，ML_KEM_1024 和 SM2 公钥，用于对返回数据中的 Plaintext 值进行加密。若为空，则不对 Plaintext 值加密。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EncryptionPublicKey")]
         public string EncryptionPublicKey{ get; set; }
 
         /// <summary>
-        /// <p>非对称加密算法，配合 EncryptionPublicKey 对返回数据进行加密。目前支持：SM2（以 C1C3C2 格式返回密文），SM2_C1C3C2_ASN1 （以 C1C3C2 ASN1 格式返回密文），RSAES_PKCS1_V1_5，RSAES_OAEP_SHA_1，RSAES_OAEP_SHA_256。若为空，则默认为 SM2。</p>
+        /// <p>非对称加密算法，配合 EncryptionPublicKey 对返回数据进行加密。目前支持：SM2（以 C1C3C2 格式返回密文），SM2_C1C3C2_ASN1 （以 C1C3C2 ASN1 格式返回密文），RSAES_PKCS1_V1_5，RSAES_OAEP_SHA_1，RSAES_OAEP_SHA_256，ML_KEM_768，ML_KEM_1024。若为空，则默认为 SM2。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EncryptionAlgorithm")]
         public string EncryptionAlgorithm{ get; set; }
+
+        /// <summary>
+        /// <p>使用的密钥派生算法，只对ML-KEM算法场景有效，可选；仅支持 HKDF-SHA256，未指定时默认使用该算法。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("KemKdf")]
+        public string KemKdf{ get; set; }
+
+        /// <summary>
+        /// <p>保护解密结果的算法，只对ML-KEM算法场景有效，可选 AES_256_GCM 或 SM4_GCM；未指定时默认 AES_256_GCM。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DekWrapAlgorithm")]
+        public string DekWrapAlgorithm{ get; set; }
 
 
         /// <summary>
@@ -56,6 +68,8 @@ namespace TencentCloud.Kms.V20190118.Models
             this.SetParamSimple(map, prefix + "EncryptionContext", this.EncryptionContext);
             this.SetParamSimple(map, prefix + "EncryptionPublicKey", this.EncryptionPublicKey);
             this.SetParamSimple(map, prefix + "EncryptionAlgorithm", this.EncryptionAlgorithm);
+            this.SetParamSimple(map, prefix + "KemKdf", this.KemKdf);
+            this.SetParamSimple(map, prefix + "DekWrapAlgorithm", this.DekWrapAlgorithm);
         }
     }
 }

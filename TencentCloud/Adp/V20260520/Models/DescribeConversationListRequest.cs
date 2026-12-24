@@ -83,10 +83,16 @@ namespace TencentCloud.Adp.V20260520.Models
         public string UserId{ get; set; }
 
         /// <summary>
-        /// <p>用户端 AgentId，当需要查询基于用户端 AgentId 创建的会话时使用</p>
+        /// <p>用户端 AgentId，当需要查询基于用户端 AgentId 创建的会话时使用。传空表示查默认配置下的会话</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
+
+        /// <summary>
+        /// <p>是否使用AgentId筛选会话</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IgnoreAgentId")]
+        public bool? IgnoreAgentId{ get; set; }
 
 
         /// <summary>
@@ -105,6 +111,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "ShareCode", this.ShareCode);
             this.SetParamSimple(map, prefix + "UserId", this.UserId);
             this.SetParamSimple(map, prefix + "AgentId", this.AgentId);
+            this.SetParamSimple(map, prefix + "IgnoreAgentId", this.IgnoreAgentId);
         }
     }
 }

@@ -23,32 +23,39 @@ namespace TencentCloud.Tione.V20211111.Models
     {
         
         /// <summary>
-        /// 是否开启暴露容器服务端口
+        /// <p>是否开启暴露容器服务端口</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Enable")]
         public bool? Enable{ get; set; }
 
         /// <summary>
-        /// vpc id
+        /// <p>vpc id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// clb id
+        /// <p>clb id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClbId")]
         public string ClbId{ get; set; }
 
         /// <summary>
-        /// clb domain
+        /// <p>clb domain</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClbHost")]
         public string ClbHost{ get; set; }
+
+        /// <summary>
+        /// <p>单条暴露端口信息</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PortElements")]
+        public PortElement[] PortElements{ get; set; }
 
 
         /// <summary>
@@ -60,6 +67,7 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
             this.SetParamSimple(map, prefix + "ClbId", this.ClbId);
             this.SetParamSimple(map, prefix + "ClbHost", this.ClbHost);
+            this.SetParamArrayObj(map, prefix + "PortElements.", this.PortElements);
         }
     }
 }

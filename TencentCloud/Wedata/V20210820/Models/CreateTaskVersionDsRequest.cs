@@ -88,6 +88,12 @@ namespace TencentCloud.Wedata.V20210820.Models
         [Newtonsoft.Json.JsonProperty("MissingInstanceStrategy")]
         public string MissingInstanceStrategy{ get; set; }
 
+        /// <summary>
+        /// foreach 任务本次要提交的子任务ID。不传表示提交全部子任务（与历史行为一致）；空数组表示只提交父任务（start/end 恒定提交）
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SelectedSonTaskIds")]
+        public string[] SelectedSonTaskIds{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -105,6 +111,7 @@ namespace TencentCloud.Wedata.V20210820.Models
             this.SetParamSimple(map, prefix + "EnableMakeUp", this.EnableMakeUp);
             this.SetParamArraySimple(map, prefix + "AssignApprovalList.", this.AssignApprovalList);
             this.SetParamSimple(map, prefix + "MissingInstanceStrategy", this.MissingInstanceStrategy);
+            this.SetParamArraySimple(map, prefix + "SelectedSonTaskIds.", this.SelectedSonTaskIds);
         }
     }
 }

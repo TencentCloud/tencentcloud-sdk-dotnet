@@ -15,20 +15,18 @@
  * under the License.
  */
 
-namespace TencentCloud.Ess.V20201111.Models
+namespace TencentCloud.Ckafka.V20190819.Models
 {
     using System.Collections.Generic;
 
-    public class RenewAutoSignLicenseResponse : TencentCloud.Common.AbstractModel
+    public class CreateSystemMaintenanceTimeResponse : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 续期成功后新的自动签许可到期时间。当且仅当已通过许可开通自动签时有值。
-        /// 
-        /// 值为unix时间戳,单位为秒。
+        /// <p>返回结果集</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("LicenseTo")]
-        public long? LicenseTo{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Result")]
+        public JgwOperateResponse Result{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -42,7 +40,7 @@ namespace TencentCloud.Ess.V20201111.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "LicenseTo", this.LicenseTo);
+            this.SetParamObj(map, prefix + "Result.", this.Result);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

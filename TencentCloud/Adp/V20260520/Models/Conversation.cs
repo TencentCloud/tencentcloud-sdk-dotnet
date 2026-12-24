@@ -64,6 +64,12 @@ namespace TencentCloud.Adp.V20260520.Models
         [Newtonsoft.Json.JsonProperty("AgentId")]
         public string AgentId{ get; set; }
 
+        /// <summary>
+        /// <p>最后一次消息时间</p><p>参数格式：YYYY-MM-DD hh:mm:ss</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LastMessageTime")]
+        public string LastMessageTime{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -77,6 +83,7 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamSimple(map, prefix + "Title", this.Title);
             this.SetParamSimple(map, prefix + "AgentId", this.AgentId);
+            this.SetParamSimple(map, prefix + "LastMessageTime", this.LastMessageTime);
         }
     }
 }

@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{9115A16B-9113-36A9-B012-EC4DEE4AC422}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1558</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -50,6 +50,7 @@
     <Compile Include="V20260401\EdgezoneClient.cs" />
     <Compile Include="V20260401\Models\ApplyPublicIpsRequest.cs" />
     <Compile Include="V20260401\Models\ApplyPublicIpsResponse.cs" />
+    <Compile Include="V20260401\Models\BgpNeighborAddress.cs" />
     <Compile Include="V20260401\Models\CreateEdgeNodeServiceRequest.cs" />
     <Compile Include="V20260401\Models\CreateEdgeNodeServiceResponse.cs" />
     <Compile Include="V20260401\Models\CreateInstancesRequest.cs" />

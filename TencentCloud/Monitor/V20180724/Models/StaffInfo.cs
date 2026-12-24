@@ -29,6 +29,13 @@ namespace TencentCloud.Monitor.V20180724.Models
         [Newtonsoft.Json.JsonProperty("StaffIDs")]
         public string[] StaffIDs{ get; set; }
 
+        /// <summary>
+        /// 班次持续天数，仅 RotationType 为 custom 时生效，取值 1-365
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ShiftDays")]
+        public long? ShiftDays{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -36,6 +43,7 @@ namespace TencentCloud.Monitor.V20180724.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArraySimple(map, prefix + "StaffIDs.", this.StaffIDs);
+            this.SetParamSimple(map, prefix + "ShiftDays", this.ShiftDays);
         }
     }
 }

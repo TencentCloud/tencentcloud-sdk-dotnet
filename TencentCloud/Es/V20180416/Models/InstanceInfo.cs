@@ -741,6 +741,12 @@ namespace TencentCloud.Es.V20180416.Models
         [Newtonsoft.Json.JsonProperty("LvmSwitchFlowId")]
         public long? LvmSwitchFlowId{ get; set; }
 
+        /// <summary>
+        /// <p>TLS版本</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TlsVersion")]
+        public string TlsVersion{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -857,6 +863,7 @@ namespace TencentCloud.Es.V20180416.Models
             this.SetParamSimple(map, prefix + "NeedOfflineOldNodesNotify", this.NeedOfflineOldNodesNotify);
             this.SetParamSimple(map, prefix + "LvmStatus", this.LvmStatus);
             this.SetParamSimple(map, prefix + "LvmSwitchFlowId", this.LvmSwitchFlowId);
+            this.SetParamSimple(map, prefix + "TlsVersion", this.TlsVersion);
         }
     }
 }

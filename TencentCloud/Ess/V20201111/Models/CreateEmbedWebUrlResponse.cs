@@ -23,7 +23,7 @@ namespace TencentCloud.Ess.V20201111.Models
     {
         
         /// <summary>
-        /// <p>嵌入的web链接，有效期：5分钟<br>链接仅能使用一次<br>建议：每次都用接口生成链接，保证链接的有效性<br><br>EmbedType=PREVIEW_CC_FLOW，该url为h5链接</p>
+        /// <p>嵌入的web链接，有效期：24小时<br>链接仅能使用一次<br>建议：每次都用接口生成链接，保证链接的有效性<br><br>EmbedType=PREVIEW_CC_FLOW，该url为h5链接<br><br>EmbedType=CREATE_CONTRACT_DRAFT_COOPEDIT，该url有效期：5分钟</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WebUrl")]
         public string WebUrl{ get; set; }

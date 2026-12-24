@@ -25,7 +25,7 @@ namespace TencentCloud.Edgezone.V20260401
 
        private const string endpoint = "edgezone.tencentcloudapi.com";
        private const string version = "2026-04-01";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1558";
 
         /// <summary>
         /// Client constructor.

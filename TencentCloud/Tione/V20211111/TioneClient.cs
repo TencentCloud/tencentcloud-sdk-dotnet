@@ -25,7 +25,7 @@ namespace TencentCloud.Tione.V20211111
 
        private const string endpoint = "tione.tencentcloudapi.com";
        private const string version = "2021-11-11";
-       private const string sdkVersion = "SDK_NET_3.0.1557";
+       private const string sdkVersion = "SDK_NET_3.0.1558";
 
         /// <summary>
         /// Client constructor.
@@ -116,6 +116,115 @@ namespace TencentCloud.Tione.V20211111
         public CreateBaselineResponse CreateBaselineSync(CreateBaselineRequest req)
         {
             return InternalRequestAsync<CreateBaselineResponse>(req, "CreateBaseline")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建纳管预检查任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingInstanceSemiCheckTaskRequest"/></param>
+        /// <returns><see cref="CreateBillingInstanceSemiCheckTaskResponse"/></returns>
+        public Task<CreateBillingInstanceSemiCheckTaskResponse> CreateBillingInstanceSemiCheckTask(CreateBillingInstanceSemiCheckTaskRequest req)
+        {
+            return InternalRequestAsync<CreateBillingInstanceSemiCheckTaskResponse>(req, "CreateBillingInstanceSemiCheckTask");
+        }
+
+        /// <summary>
+        /// 创建纳管预检查任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingInstanceSemiCheckTaskRequest"/></param>
+        /// <returns><see cref="CreateBillingInstanceSemiCheckTaskResponse"/></returns>
+        public CreateBillingInstanceSemiCheckTaskResponse CreateBillingInstanceSemiCheckTaskSync(CreateBillingInstanceSemiCheckTaskRequest req)
+        {
+            return InternalRequestAsync<CreateBillingInstanceSemiCheckTaskResponse>(req, "CreateBillingInstanceSemiCheckTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建按量计费的资源组纳管节点
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingPostpaidSWInstancesRequest"/></param>
+        /// <returns><see cref="CreateBillingPostpaidSWInstancesResponse"/></returns>
+        public Task<CreateBillingPostpaidSWInstancesResponse> CreateBillingPostpaidSWInstances(CreateBillingPostpaidSWInstancesRequest req)
+        {
+            return InternalRequestAsync<CreateBillingPostpaidSWInstancesResponse>(req, "CreateBillingPostpaidSWInstances");
+        }
+
+        /// <summary>
+        /// 创建按量计费的资源组纳管节点
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingPostpaidSWInstancesRequest"/></param>
+        /// <returns><see cref="CreateBillingPostpaidSWInstancesResponse"/></returns>
+        public CreateBillingPostpaidSWInstancesResponse CreateBillingPostpaidSWInstancesSync(CreateBillingPostpaidSWInstancesRequest req)
+        {
+            return InternalRequestAsync<CreateBillingPostpaidSWInstancesResponse>(req, "CreateBillingPostpaidSWInstances")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建资源组
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingResourceGroupRequest"/></param>
+        /// <returns><see cref="CreateBillingResourceGroupResponse"/></returns>
+        public Task<CreateBillingResourceGroupResponse> CreateBillingResourceGroup(CreateBillingResourceGroupRequest req)
+        {
+            return InternalRequestAsync<CreateBillingResourceGroupResponse>(req, "CreateBillingResourceGroup");
+        }
+
+        /// <summary>
+        /// 创建资源组
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingResourceGroupRequest"/></param>
+        /// <returns><see cref="CreateBillingResourceGroupResponse"/></returns>
+        public CreateBillingResourceGroupResponse CreateBillingResourceGroupSync(CreateBillingResourceGroupRequest req)
+        {
+            return InternalRequestAsync<CreateBillingResourceGroupResponse>(req, "CreateBillingResourceGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 真实下单购买节点请至控制台！
+        /// 此接口仅用于校验子账号添加资源组节点资格(CAM鉴权)；
+        /// 支持场景(资源组添加节点);
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingResourceInstanceRequest"/></param>
+        /// <returns><see cref="CreateBillingResourceInstanceResponse"/></returns>
+        public Task<CreateBillingResourceInstanceResponse> CreateBillingResourceInstance(CreateBillingResourceInstanceRequest req)
+        {
+            return InternalRequestAsync<CreateBillingResourceInstanceResponse>(req, "CreateBillingResourceInstance");
+        }
+
+        /// <summary>
+        /// 真实下单购买节点请至控制台！
+        /// 此接口仅用于校验子账号添加资源组节点资格(CAM鉴权)；
+        /// 支持场景(资源组添加节点);
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingResourceInstanceRequest"/></param>
+        /// <returns><see cref="CreateBillingResourceInstanceResponse"/></returns>
+        public CreateBillingResourceInstanceResponse CreateBillingResourceInstanceSync(CreateBillingResourceInstanceRequest req)
+        {
+            return InternalRequestAsync<CreateBillingResourceInstanceResponse>(req, "CreateBillingResourceInstance")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建资源组节点健康检测任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingResourceInstanceHealthCheckTaskRequest"/></param>
+        /// <returns><see cref="CreateBillingResourceInstanceHealthCheckTaskResponse"/></returns>
+        public Task<CreateBillingResourceInstanceHealthCheckTaskResponse> CreateBillingResourceInstanceHealthCheckTask(CreateBillingResourceInstanceHealthCheckTaskRequest req)
+        {
+            return InternalRequestAsync<CreateBillingResourceInstanceHealthCheckTaskResponse>(req, "CreateBillingResourceInstanceHealthCheckTask");
+        }
+
+        /// <summary>
+        /// 创建资源组节点健康检测任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateBillingResourceInstanceHealthCheckTaskRequest"/></param>
+        /// <returns><see cref="CreateBillingResourceInstanceHealthCheckTaskResponse"/></returns>
+        public CreateBillingResourceInstanceHealthCheckTaskResponse CreateBillingResourceInstanceHealthCheckTaskSync(CreateBillingResourceInstanceHealthCheckTaskRequest req)
+        {
+            return InternalRequestAsync<CreateBillingResourceInstanceHealthCheckTaskResponse>(req, "CreateBillingResourceInstanceHealthCheckTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1195,6 +1304,27 @@ namespace TencentCloud.Tione.V20211111
         }
 
         /// <summary>
+        /// 获取可纳管实例
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAvailableSWInstancesRequest"/></param>
+        /// <returns><see cref="DescribeAvailableSWInstancesResponse"/></returns>
+        public Task<DescribeAvailableSWInstancesResponse> DescribeAvailableSWInstances(DescribeAvailableSWInstancesRequest req)
+        {
+            return InternalRequestAsync<DescribeAvailableSWInstancesResponse>(req, "DescribeAvailableSWInstances");
+        }
+
+        /// <summary>
+        /// 获取可纳管实例
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAvailableSWInstancesRequest"/></param>
+        /// <returns><see cref="DescribeAvailableSWInstancesResponse"/></returns>
+        public DescribeAvailableSWInstancesResponse DescribeAvailableSWInstancesSync(DescribeAvailableSWInstancesRequest req)
+        {
+            return InternalRequestAsync<DescribeAvailableSWInstancesResponse>(req, "DescribeAvailableSWInstances")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 按已选基线查询可对比的评测项、指标选项和基线指标值；任一基线不存在、无权限或类别为 CAPABILITY 时整体失败，不返回部分结果
         /// </summary>
         /// <param name="req"><see cref="DescribeBaselineComparisonDataRequest"/></param>
@@ -1258,6 +1388,27 @@ namespace TencentCloud.Tione.V20211111
         }
 
         /// <summary>
+        /// 获取有权限的资源组
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBillingPermissionResourceGroupsRequest"/></param>
+        /// <returns><see cref="DescribeBillingPermissionResourceGroupsResponse"/></returns>
+        public Task<DescribeBillingPermissionResourceGroupsResponse> DescribeBillingPermissionResourceGroups(DescribeBillingPermissionResourceGroupsRequest req)
+        {
+            return InternalRequestAsync<DescribeBillingPermissionResourceGroupsResponse>(req, "DescribeBillingPermissionResourceGroups");
+        }
+
+        /// <summary>
+        /// 获取有权限的资源组
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBillingPermissionResourceGroupsRequest"/></param>
+        /// <returns><see cref="DescribeBillingPermissionResourceGroupsResponse"/></returns>
+        public DescribeBillingPermissionResourceGroupsResponse DescribeBillingPermissionResourceGroupsSync(DescribeBillingPermissionResourceGroupsRequest req)
+        {
+            return InternalRequestAsync<DescribeBillingPermissionResourceGroupsResponse>(req, "DescribeBillingPermissionResourceGroups")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询资源组节点列表
         /// </summary>
         /// <param name="req"><see cref="DescribeBillingResourceGroupRequest"/></param>
@@ -1300,6 +1451,27 @@ namespace TencentCloud.Tione.V20211111
         }
 
         /// <summary>
+        /// 查询资源组运行中的任务
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBillingResourceGroupRunningJobsRequest"/></param>
+        /// <returns><see cref="DescribeBillingResourceGroupRunningJobsResponse"/></returns>
+        public Task<DescribeBillingResourceGroupRunningJobsResponse> DescribeBillingResourceGroupRunningJobs(DescribeBillingResourceGroupRunningJobsRequest req)
+        {
+            return InternalRequestAsync<DescribeBillingResourceGroupRunningJobsResponse>(req, "DescribeBillingResourceGroupRunningJobs");
+        }
+
+        /// <summary>
+        /// 查询资源组运行中的任务
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBillingResourceGroupRunningJobsRequest"/></param>
+        /// <returns><see cref="DescribeBillingResourceGroupRunningJobsResponse"/></returns>
+        public DescribeBillingResourceGroupRunningJobsResponse DescribeBillingResourceGroupRunningJobsSync(DescribeBillingResourceGroupRunningJobsRequest req)
+        {
+            return InternalRequestAsync<DescribeBillingResourceGroupRunningJobsResponse>(req, "DescribeBillingResourceGroupRunningJobs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询资源组列表
         /// </summary>
         /// <param name="req"><see cref="DescribeBillingResourceGroupsRequest"/></param>
@@ -1338,6 +1510,27 @@ namespace TencentCloud.Tione.V20211111
         public DescribeBillingResourceInstanceRunningJobsResponse DescribeBillingResourceInstanceRunningJobsSync(DescribeBillingResourceInstanceRunningJobsRequest req)
         {
             return InternalRequestAsync<DescribeBillingResourceInstanceRunningJobsResponse>(req, "DescribeBillingResourceInstanceRunningJobs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询资源组节点状态统计
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBillingResourceInstanceStatusStatisticRequest"/></param>
+        /// <returns><see cref="DescribeBillingResourceInstanceStatusStatisticResponse"/></returns>
+        public Task<DescribeBillingResourceInstanceStatusStatisticResponse> DescribeBillingResourceInstanceStatusStatistic(DescribeBillingResourceInstanceStatusStatisticRequest req)
+        {
+            return InternalRequestAsync<DescribeBillingResourceInstanceStatusStatisticResponse>(req, "DescribeBillingResourceInstanceStatusStatistic");
+        }
+
+        /// <summary>
+        /// 查询资源组节点状态统计
+        /// </summary>
+        /// <param name="req"><see cref="DescribeBillingResourceInstanceStatusStatisticRequest"/></param>
+        /// <returns><see cref="DescribeBillingResourceInstanceStatusStatisticResponse"/></returns>
+        public DescribeBillingResourceInstanceStatusStatisticResponse DescribeBillingResourceInstanceStatusStatisticSync(DescribeBillingResourceInstanceStatusStatisticRequest req)
+        {
+            return InternalRequestAsync<DescribeBillingResourceInstanceStatusStatisticResponse>(req, "DescribeBillingResourceInstanceStatusStatistic")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1401,6 +1594,27 @@ namespace TencentCloud.Tione.V20211111
         public DescribeBuildInImagesResponse DescribeBuildInImagesSync(DescribeBuildInImagesRequest req)
         {
             return InternalRequestAsync<DescribeBuildInImagesResponse>(req, "DescribeBuildInImages")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 在纳管CVM节点前，检查CVM节点的配置是否符合纳管要求
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCVMSemiPrecheckRequest"/></param>
+        /// <returns><see cref="DescribeCVMSemiPrecheckResponse"/></returns>
+        public Task<DescribeCVMSemiPrecheckResponse> DescribeCVMSemiPrecheck(DescribeCVMSemiPrecheckRequest req)
+        {
+            return InternalRequestAsync<DescribeCVMSemiPrecheckResponse>(req, "DescribeCVMSemiPrecheck");
+        }
+
+        /// <summary>
+        /// 在纳管CVM节点前，检查CVM节点的配置是否符合纳管要求
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCVMSemiPrecheckRequest"/></param>
+        /// <returns><see cref="DescribeCVMSemiPrecheckResponse"/></returns>
+        public DescribeCVMSemiPrecheckResponse DescribeCVMSemiPrecheckSync(DescribeCVMSemiPrecheckRequest req)
+        {
+            return InternalRequestAsync<DescribeCVMSemiPrecheckResponse>(req, "DescribeCVMSemiPrecheck")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -3801,6 +4015,195 @@ namespace TencentCloud.Tione.V20211111
         }
 
         /// <summary>
+        /// 更新资源组名称以及标签绑定
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupResponse"/></returns>
+        public Task<ModifyBillingResourceGroupResponse> ModifyBillingResourceGroup(ModifyBillingResourceGroupRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupResponse>(req, "ModifyBillingResourceGroup");
+        }
+
+        /// <summary>
+        /// 更新资源组名称以及标签绑定
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupResponse"/></returns>
+        public ModifyBillingResourceGroupResponse ModifyBillingResourceGroupSync(ModifyBillingResourceGroupRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupResponse>(req, "ModifyBillingResourceGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改资源组关联的工作空间列表
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupAttachedWorkspacesRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupAttachedWorkspacesResponse"/></returns>
+        public Task<ModifyBillingResourceGroupAttachedWorkspacesResponse> ModifyBillingResourceGroupAttachedWorkspaces(ModifyBillingResourceGroupAttachedWorkspacesRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupAttachedWorkspacesResponse>(req, "ModifyBillingResourceGroupAttachedWorkspaces");
+        }
+
+        /// <summary>
+        /// 修改资源组关联的工作空间列表
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupAttachedWorkspacesRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupAttachedWorkspacesResponse"/></returns>
+        public ModifyBillingResourceGroupAttachedWorkspacesResponse ModifyBillingResourceGroupAttachedWorkspacesSync(ModifyBillingResourceGroupAttachedWorkspacesRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupAttachedWorkspacesResponse>(req, "ModifyBillingResourceGroupAttachedWorkspaces")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新第三方资源组独立容器网络配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupContainerNetworkRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupContainerNetworkResponse"/></returns>
+        public Task<ModifyBillingResourceGroupContainerNetworkResponse> ModifyBillingResourceGroupContainerNetwork(ModifyBillingResourceGroupContainerNetworkRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupContainerNetworkResponse>(req, "ModifyBillingResourceGroupContainerNetwork");
+        }
+
+        /// <summary>
+        /// 更新第三方资源组独立容器网络配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupContainerNetworkRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupContainerNetworkResponse"/></returns>
+        public ModifyBillingResourceGroupContainerNetworkResponse ModifyBillingResourceGroupContainerNetworkSync(ModifyBillingResourceGroupContainerNetworkRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupContainerNetworkResponse>(req, "ModifyBillingResourceGroupContainerNetwork")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新资源组可用模块
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupEnableModelsRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupEnableModelsResponse"/></returns>
+        public Task<ModifyBillingResourceGroupEnableModelsResponse> ModifyBillingResourceGroupEnableModels(ModifyBillingResourceGroupEnableModelsRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupEnableModelsResponse>(req, "ModifyBillingResourceGroupEnableModels");
+        }
+
+        /// <summary>
+        /// 更新资源组可用模块
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupEnableModelsRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupEnableModelsResponse"/></returns>
+        public ModifyBillingResourceGroupEnableModelsResponse ModifyBillingResourceGroupEnableModelsSync(ModifyBillingResourceGroupEnableModelsRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupEnableModelsResponse>(req, "ModifyBillingResourceGroupEnableModels")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新是否热备资源组
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupHotBackupRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupHotBackupResponse"/></returns>
+        public Task<ModifyBillingResourceGroupHotBackupResponse> ModifyBillingResourceGroupHotBackup(ModifyBillingResourceGroupHotBackupRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupHotBackupResponse>(req, "ModifyBillingResourceGroupHotBackup");
+        }
+
+        /// <summary>
+        /// 更新是否热备资源组
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupHotBackupRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupHotBackupResponse"/></returns>
+        public ModifyBillingResourceGroupHotBackupResponse ModifyBillingResourceGroupHotBackupSync(ModifyBillingResourceGroupHotBackupRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupHotBackupResponse>(req, "ModifyBillingResourceGroupHotBackup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新资源组预设资源
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupPresetResourceRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupPresetResourceResponse"/></returns>
+        public Task<ModifyBillingResourceGroupPresetResourceResponse> ModifyBillingResourceGroupPresetResource(ModifyBillingResourceGroupPresetResourceRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupPresetResourceResponse>(req, "ModifyBillingResourceGroupPresetResource");
+        }
+
+        /// <summary>
+        /// 更新资源组预设资源
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupPresetResourceRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupPresetResourceResponse"/></returns>
+        public ModifyBillingResourceGroupPresetResourceResponse ModifyBillingResourceGroupPresetResourceSync(ModifyBillingResourceGroupPresetResourceRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupPresetResourceResponse>(req, "ModifyBillingResourceGroupPresetResource")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改资源组配额
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupQuotaRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupQuotaResponse"/></returns>
+        public Task<ModifyBillingResourceGroupQuotaResponse> ModifyBillingResourceGroupQuota(ModifyBillingResourceGroupQuotaRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupQuotaResponse>(req, "ModifyBillingResourceGroupQuota");
+        }
+
+        /// <summary>
+        /// 修改资源组配额
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupQuotaRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupQuotaResponse"/></returns>
+        public ModifyBillingResourceGroupQuotaResponse ModifyBillingResourceGroupQuotaSync(ModifyBillingResourceGroupQuotaRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupQuotaResponse>(req, "ModifyBillingResourceGroupQuota")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 更新资源组资源出借范围、调度策略、回收策略
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupScheduleStrategyRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupScheduleStrategyResponse"/></returns>
+        public Task<ModifyBillingResourceGroupScheduleStrategyResponse> ModifyBillingResourceGroupScheduleStrategy(ModifyBillingResourceGroupScheduleStrategyRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupScheduleStrategyResponse>(req, "ModifyBillingResourceGroupScheduleStrategy");
+        }
+
+        /// <summary>
+        /// 更新资源组资源出借范围、调度策略、回收策略
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupScheduleStrategyRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupScheduleStrategyResponse"/></returns>
+        public ModifyBillingResourceGroupScheduleStrategyResponse ModifyBillingResourceGroupScheduleStrategySync(ModifyBillingResourceGroupScheduleStrategyRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupScheduleStrategyResponse>(req, "ModifyBillingResourceGroupScheduleStrategy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改资源组空间内编辑开关
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupSpaceEditEnabledRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupSpaceEditEnabledResponse"/></returns>
+        public Task<ModifyBillingResourceGroupSpaceEditEnabledResponse> ModifyBillingResourceGroupSpaceEditEnabled(ModifyBillingResourceGroupSpaceEditEnabledRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupSpaceEditEnabledResponse>(req, "ModifyBillingResourceGroupSpaceEditEnabled");
+        }
+
+        /// <summary>
+        /// 修改资源组空间内编辑开关
+        /// </summary>
+        /// <param name="req"><see cref="ModifyBillingResourceGroupSpaceEditEnabledRequest"/></param>
+        /// <returns><see cref="ModifyBillingResourceGroupSpaceEditEnabledResponse"/></returns>
+        public ModifyBillingResourceGroupSpaceEditEnabledResponse ModifyBillingResourceGroupSpaceEditEnabledSync(ModifyBillingResourceGroupSpaceEditEnabledRequest req)
+        {
+            return InternalRequestAsync<ModifyBillingResourceGroupSpaceEditEnabledResponse>(req, "ModifyBillingResourceGroupSpaceEditEnabled")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 编辑待评测模型服务配置；按供应商编辑与单独编辑模型互斥，Supplier 与 ModelInfo 必须且只能填写一个
         /// </summary>
         /// <param name="req"><see cref="ModifyEvaluationModelInfoRequest"/></param>
@@ -4322,6 +4725,27 @@ namespace TencentCloud.Tione.V20211111
         public PushTrainingMetricsResponse PushTrainingMetricsSync(PushTrainingMetricsRequest req)
         {
             return InternalRequestAsync<PushTrainingMetricsResponse>(req, "PushTrainingMetrics")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 释放按量计费的纳管节点
+        /// </summary>
+        /// <param name="req"><see cref="ReleaseBillingPostpaidSWInstancesRequest"/></param>
+        /// <returns><see cref="ReleaseBillingPostpaidSWInstancesResponse"/></returns>
+        public Task<ReleaseBillingPostpaidSWInstancesResponse> ReleaseBillingPostpaidSWInstances(ReleaseBillingPostpaidSWInstancesRequest req)
+        {
+            return InternalRequestAsync<ReleaseBillingPostpaidSWInstancesResponse>(req, "ReleaseBillingPostpaidSWInstances");
+        }
+
+        /// <summary>
+        /// 释放按量计费的纳管节点
+        /// </summary>
+        /// <param name="req"><see cref="ReleaseBillingPostpaidSWInstancesRequest"/></param>
+        /// <returns><see cref="ReleaseBillingPostpaidSWInstancesResponse"/></returns>
+        public ReleaseBillingPostpaidSWInstancesResponse ReleaseBillingPostpaidSWInstancesSync(ReleaseBillingPostpaidSWInstancesRequest req)
+        {
+            return InternalRequestAsync<ReleaseBillingPostpaidSWInstancesResponse>(req, "ReleaseBillingPostpaidSWInstances")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

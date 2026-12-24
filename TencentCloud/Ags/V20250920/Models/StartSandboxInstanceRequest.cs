@@ -100,6 +100,12 @@ namespace TencentCloud.Ags.V20250920.Models
         [Newtonsoft.Json.JsonProperty("ComputerConfiguration")]
         public ComputerConfiguration ComputerConfiguration{ get; set; }
 
+        /// <summary>
+        /// <p>指定配额组</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("QuotaGroupId")]
+        public string QuotaGroupId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -119,6 +125,7 @@ namespace TencentCloud.Ags.V20250920.Models
             this.SetParamArrayObj(map, prefix + "StorageMounts.", this.StorageMounts);
             this.SetParamSimple(map, prefix + "StartMode", this.StartMode);
             this.SetParamObj(map, prefix + "ComputerConfiguration.", this.ComputerConfiguration);
+            this.SetParamSimple(map, prefix + "QuotaGroupId", this.QuotaGroupId);
         }
     }
 }

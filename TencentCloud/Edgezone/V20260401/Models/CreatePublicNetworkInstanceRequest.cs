@@ -70,6 +70,24 @@ namespace TencentCloud.Edgezone.V20260401.Models
         [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
+        /// <summary>
+        /// <p>OSPF Area ID，十进制整数。下发时转成点分格式（如 100 → 0.0.0.100），用于 OSPFv2/OSPFv3 接口的 area 配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OspfAreaId")]
+        public ulong? OspfAreaId{ get; set; }
+
+        /// <summary>
+        /// <p>OSPF hello 报文间隔（秒）。dead 间隔不单独入参，由它派生：dead = hello × 10</p><p>默认值：1</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OspfHelloInterval")]
+        public ulong? OspfHelloInterval{ get; set; }
+
+        /// <summary>
+        /// <p>OSPF 接口 MD5 认证密码</p><p>入参限制：只能用于 OSPF 模式，可打印非空白 ASCII（码值 33 到 126），不能含空格和 &lt; &gt; &amp; &#39; &quot;  空字符串在 OSPF 模式内视同未设置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OspfMd5Password")]
+        public string OspfMd5Password{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +102,9 @@ namespace TencentCloud.Edgezone.V20260401.Models
             this.SetParamSimple(map, prefix + "BgpAsNumber", this.BgpAsNumber);
             this.SetParamSimple(map, prefix + "BgpPassword", this.BgpPassword);
             this.SetParamSimple(map, prefix + "InstanceType", this.InstanceType);
+            this.SetParamSimple(map, prefix + "OspfAreaId", this.OspfAreaId);
+            this.SetParamSimple(map, prefix + "OspfHelloInterval", this.OspfHelloInterval);
+            this.SetParamSimple(map, prefix + "OspfMd5Password", this.OspfMd5Password);
         }
     }
 }

@@ -23,7 +23,7 @@ namespace TencentCloud.Ams.V20201229.Models
     {
         
         /// <summary>
-        /// 该字段用于返回任务创建的结果，具体输出内容请参见TaskResult数据结构的详细描述。
+        /// <p>该字段用于返回任务创建的结果，具体输出内容请参见TaskResult数据结构的详细描述。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Results")]
         public TaskResult[] Results{ get; set; }

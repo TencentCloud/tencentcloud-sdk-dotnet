@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{D933AA85-E7D3-3DE8-9FCE-E5A1DFE73BAD}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1558</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -55,6 +55,8 @@
     <Compile Include="V20220325\Models\CreateEtcdSnapshotPolicyResponse.cs" />
     <Compile Include="V20220325\Models\CreateEtcdSnapshotRequest.cs" />
     <Compile Include="V20220325\Models\CreateEtcdSnapshotResponse.cs" />
+    <Compile Include="V20220325\Models\DeleteEtcdInstanceRequest.cs" />
+    <Compile Include="V20220325\Models\DeleteEtcdInstanceResponse.cs" />
     <Compile Include="V20220325\Models\DescribeEtcdAvailableVersionsRequest.cs" />
     <Compile Include="V20220325\Models\DescribeEtcdAvailableVersionsResponse.cs" />
     <Compile Include="V20220325\Models\DescribeEtcdCreatingProgressRequest.cs" />

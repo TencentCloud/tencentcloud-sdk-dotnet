@@ -47,6 +47,12 @@ namespace TencentCloud.Es.V20180416.Models
         public long? PrivilegeType{ get; set; }
 
         /// <summary>
+        /// <p>子用户角色类型</p><p>枚举值：</p><ul><li>0： 指定索引 / 部分索引（用户设置）</li><li>1： 所有索引（当前及未来创建的，用户设置）</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RoleType")]
+        public long? RoleType{ get; set; }
+
+        /// <summary>
         /// <p>索引名称数组</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IndicesScope")]
@@ -62,6 +68,7 @@ namespace TencentCloud.Es.V20180416.Models
             this.SetParamSimple(map, prefix + "Username", this.Username);
             this.SetParamSimple(map, prefix + "Password", this.Password);
             this.SetParamSimple(map, prefix + "PrivilegeType", this.PrivilegeType);
+            this.SetParamSimple(map, prefix + "RoleType", this.RoleType);
             this.SetParamArraySimple(map, prefix + "IndicesScope.", this.IndicesScope);
         }
     }

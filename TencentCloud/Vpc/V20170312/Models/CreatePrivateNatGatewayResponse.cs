@@ -23,13 +23,13 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// 私网网关对象。
+        /// <p>私网网关对象。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PrivateNatGatewaySet")]
         public PrivateNatGateway[] PrivateNatGatewaySet{ get; set; }
 
         /// <summary>
-        /// 创建实例个数
+        /// <p>创建实例个数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

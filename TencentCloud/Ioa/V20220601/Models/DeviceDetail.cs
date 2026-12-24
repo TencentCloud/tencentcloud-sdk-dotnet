@@ -317,6 +317,18 @@ namespace TencentCloud.Ioa.V20220601.Models
         public long? AccountGroupId{ get; set; }
 
         /// <summary>
+        /// <p>活跃状态 ，1： 活跃、 0： 不活跃</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ActiveStatus")]
+        public long? ActiveStatus{ get; set; }
+
+        /// <summary>
+        /// <p>最新登录时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LatestLoginTime")]
+        public string LatestLoginTime{ get; set; }
+
+        /// <summary>
         /// <p>是否开启录屏权限，仅macOS， 0： 未开启 、1： 开启</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScreenRecordingPermission")]
@@ -401,6 +413,8 @@ namespace TencentCloud.Ioa.V20220601.Models
             this.SetParamSimple(map, prefix + "AccountGroupName", this.AccountGroupName);
             this.SetParamSimple(map, prefix + "AccountName", this.AccountName);
             this.SetParamSimple(map, prefix + "AccountGroupId", this.AccountGroupId);
+            this.SetParamSimple(map, prefix + "ActiveStatus", this.ActiveStatus);
+            this.SetParamSimple(map, prefix + "LatestLoginTime", this.LatestLoginTime);
             this.SetParamSimple(map, prefix + "ScreenRecordingPermission", this.ScreenRecordingPermission);
             this.SetParamSimple(map, prefix + "DiskAccessPermission", this.DiskAccessPermission);
             this.SetParamSimple(map, prefix + "InstallationStatus", this.InstallationStatus);

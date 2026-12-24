@@ -35,12 +35,6 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>任务提示词</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Prompt")]
-        public string Prompt{ get; set; }
-
-        /// <summary>
         /// <p>六段 cron 表达式</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Schedule")]
@@ -59,7 +53,13 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public long? ScheduleType{ get; set; }
 
         /// <summary>
-        /// <p>数据分析任务关联的分析空间 ID（通过listAnalysisSpaces接口获取）</p>
+        /// <p>任务提示词（与 Prompts 二选一——结构化块模式下可不传本字段）</p><p>任务提示词</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Prompt")]
+        public string Prompt{ get; set; }
+
+        /// <summary>
+        /// <p>分析空间 ID（可选，含数据分析任务；通过 listAnalysisSpaces 接口获取）。不传时，执行前由后端默认创建隐藏智能体；传了则必须是当前工作空间下存在的分析空间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AnalysisSpaceId")]
         public string AnalysisSpaceId{ get; set; }
@@ -100,6 +100,36 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("Files")]
         public ScheduledTaskFile[] Files{ get; set; }
 
+        /// <summary>
+        /// <p>标准时区，如 <code>Asia/Shanghai</code></p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Timezone")]
+        public string Timezone{ get; set; }
+
+        /// <summary>
+        /// <p>是否开启失败告警</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AlarmEnabled")]
+        public bool? AlarmEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>告警渠道</p><p>参数格式：<code>AlarmEnabled=true</code> 时必填且必须是合法 JSON 数组（元素含 <code>notificationId</code>），≤512 字符</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AlarmChannels")]
+        public string AlarmChannels{ get; set; }
+
+        /// <summary>
+        /// <p>结构化提示词块（与 ChatDataClaw prompt[] 对齐；与 Prompt 互斥，同传报错；文件类块的临时 URL 不可持久化，按 Name 与 Files 匹配转稳定引用）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Prompts")]
+        public ScheduledTaskPromptBlock[] Prompts{ get; set; }
+
+        /// <summary>
+        /// <p>模板 Tags，英文逗号分隔，整体最多 256 字符；不传表示无标签。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tags")]
+        public string Tags{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -108,10 +138,10 @@ namespace TencentCloud.Databuddy.V20260715.Models
         {
             this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
             this.SetParamSimple(map, prefix + "Name", this.Name);
-            this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
             this.SetParamSimple(map, prefix + "Schedule", this.Schedule);
             this.SetParamSimple(map, prefix + "SessionType", this.SessionType);
             this.SetParamSimple(map, prefix + "ScheduleType", this.ScheduleType);
+            this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
             this.SetParamSimple(map, prefix + "AnalysisSpaceId", this.AnalysisSpaceId);
             this.SetParamSimple(map, prefix + "SkillIds", this.SkillIds);
             this.SetParamSimple(map, prefix + "ModelId", this.ModelId);
@@ -119,6 +149,11 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "EndTime", this.EndTime);
             this.SetParamSimple(map, prefix + "MCPIds", this.MCPIds);
             this.SetParamArrayObj(map, prefix + "Files.", this.Files);
+            this.SetParamSimple(map, prefix + "Timezone", this.Timezone);
+            this.SetParamSimple(map, prefix + "AlarmEnabled", this.AlarmEnabled);
+            this.SetParamSimple(map, prefix + "AlarmChannels", this.AlarmChannels);
+            this.SetParamArrayObj(map, prefix + "Prompts.", this.Prompts);
+            this.SetParamSimple(map, prefix + "Tags", this.Tags);
         }
     }
 }

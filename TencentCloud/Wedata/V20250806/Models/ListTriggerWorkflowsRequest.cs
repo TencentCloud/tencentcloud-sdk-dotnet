@@ -88,6 +88,18 @@ namespace TencentCloud.Wedata.V20250806.Models
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string[] CreateTime{ get; set; }
 
+        /// <summary>
+        /// <p>标签Key ID列表，与LabelValueIds之间、元素之间均为OR，最多20个</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LabelKeyIds")]
+        public long?[] LabelKeyIds{ get; set; }
+
+        /// <summary>
+        /// <p>标签Value ID列表，语义同LabelKeyIds，最多50个</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LabelValueIds")]
+        public long?[] LabelValueIds{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -105,6 +117,8 @@ namespace TencentCloud.Wedata.V20250806.Models
             this.SetParamSimple(map, prefix + "ExecuteUserUin", this.ExecuteUserUin);
             this.SetParamArraySimple(map, prefix + "ModifyTime.", this.ModifyTime);
             this.SetParamArraySimple(map, prefix + "CreateTime.", this.CreateTime);
+            this.SetParamArraySimple(map, prefix + "LabelKeyIds.", this.LabelKeyIds);
+            this.SetParamArraySimple(map, prefix + "LabelValueIds.", this.LabelValueIds);
         }
     }
 }

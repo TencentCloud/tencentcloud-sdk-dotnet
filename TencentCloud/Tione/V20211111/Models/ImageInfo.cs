@@ -76,6 +76,13 @@ namespace TencentCloud.Tione.V20211111.Models
         [Newtonsoft.Json.JsonProperty("ImageSecret")]
         public ImageSecret ImageSecret{ get; set; }
 
+        /// <summary>
+        /// <p>镜像ID</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImageId")]
+        public string ImageId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -90,6 +97,7 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "ImageName", this.ImageName);
             this.SetParamSimple(map, prefix + "SupportDataPipeline", this.SupportDataPipeline);
             this.SetParamObj(map, prefix + "ImageSecret.", this.ImageSecret);
+            this.SetParamSimple(map, prefix + "ImageId", this.ImageId);
         }
     }
 }

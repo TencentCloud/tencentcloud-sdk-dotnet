@@ -302,6 +302,13 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("FileArrivalConfig")]
         public FileArrivalConfig FileArrivalConfig{ get; set; }
 
+        /// <summary>
+        /// <p>任务输出参数（JSON 字符串）。物理任务来自执行平台 BatchDescribeJobMetaData 的 ParamJson，质量任务取 RunResult。</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("OutputParams")]
+        public string OutputParams{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -348,6 +355,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamObj(map, prefix + "InnerWorkflowTaskRun.", this.InnerWorkflowTaskRun);
             this.SetParamSimple(map, prefix + "ScheduledTime", this.ScheduledTime);
             this.SetParamObj(map, prefix + "FileArrivalConfig.", this.FileArrivalConfig);
+            this.SetParamSimple(map, prefix + "OutputParams", this.OutputParams);
         }
     }
 }

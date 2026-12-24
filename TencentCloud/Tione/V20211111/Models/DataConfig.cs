@@ -112,6 +112,18 @@ namespace TencentCloud.Tione.V20211111.Models
         public PublicDataSourceFS PublicDataSource{ get; set; }
 
         /// <summary>
+        /// <p>预加载文件</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PreloadFileSource")]
+        public PreloadFileSource PreloadFileSource{ get; set; }
+
+        /// <summary>
+        /// <p>goosefsx client id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GooseFSxClientClusterId")]
+        public string GooseFSxClientClusterId{ get; set; }
+
+        /// <summary>
         /// <p>是否是只读存储</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReadOnly")]
@@ -136,6 +148,8 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamObj(map, prefix + "CBSSource.", this.CBSSource);
             this.SetParamObj(map, prefix + "HostPathSource.", this.HostPathSource);
             this.SetParamObj(map, prefix + "PublicDataSource.", this.PublicDataSource);
+            this.SetParamObj(map, prefix + "PreloadFileSource.", this.PreloadFileSource);
+            this.SetParamSimple(map, prefix + "GooseFSxClientClusterId", this.GooseFSxClientClusterId);
             this.SetParamSimple(map, prefix + "ReadOnly", this.ReadOnly);
         }
     }

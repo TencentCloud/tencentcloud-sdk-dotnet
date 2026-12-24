@@ -85,6 +85,12 @@ namespace TencentCloud.Wedata.V20250806.Models
         [Newtonsoft.Json.JsonProperty("ExecuteUserUin")]
         public string ExecuteUserUin{ get; set; }
 
+        /// <summary>
+        /// <p>工作流标签列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WorkflowLabels")]
+        public WorkflowLabel[] WorkflowLabels{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -100,6 +106,7 @@ namespace TencentCloud.Wedata.V20250806.Models
             this.SetParamSimple(map, prefix + "WorkflowDesc", this.WorkflowDesc);
             this.SetParamSimple(map, prefix + "CreateUserUin", this.CreateUserUin);
             this.SetParamSimple(map, prefix + "ExecuteUserUin", this.ExecuteUserUin);
+            this.SetParamArrayObj(map, prefix + "WorkflowLabels.", this.WorkflowLabels);
         }
     }
 }

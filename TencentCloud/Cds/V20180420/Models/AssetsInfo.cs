@@ -161,7 +161,7 @@ namespace TencentCloud.Cds.V20180420.Models
         public string Available{ get; set; }
 
         /// <summary>
-        /// <p>cdbOn</p>
+        /// <p>是否开启 CDB 资产接入，1-开启，0-关闭</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CdbOn")]
         public ulong? CdbOn{ get; set; }
@@ -237,6 +237,12 @@ namespace TencentCloud.Cds.V20180420.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DsgcBindingInfo")]
         public DsgcBindingInfo DsgcBindingInfo{ get; set; }
+
+        /// <summary>
+        /// <p>云原生审计开通失败/超时原因（cdb_on=0 且本字段非空表示上次开通失败/超时）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CdbOnMsg")]
+        public string CdbOnMsg{ get; set; }
 
         /// <summary>
         /// <p>绑定的规则Ids</p>
@@ -334,6 +340,7 @@ namespace TencentCloud.Cds.V20180420.Models
             this.SetParamSimple(map, prefix + "AgentBound", this.AgentBound);
             this.SetParamSimple(map, prefix + "CdbErrorMsg", this.CdbErrorMsg);
             this.SetParamObj(map, prefix + "DsgcBindingInfo.", this.DsgcBindingInfo);
+            this.SetParamSimple(map, prefix + "CdbOnMsg", this.CdbOnMsg);
             this.SetParamArrayObj(map, prefix + "BindingRules.", this.BindingRules);
             this.SetParamArrayObj(map, prefix + "BindingModels.", this.BindingModels);
             this.SetParamSimple(map, prefix + "GroupName", this.GroupName);

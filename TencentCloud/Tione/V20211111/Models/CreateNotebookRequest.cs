@@ -173,10 +173,40 @@ namespace TencentCloud.Tione.V20211111.Models
         public GooseFS VolumeSourceGooseFS{ get; set; }
 
         /// <summary>
+        /// <p>自定义环境变量</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Envs")]
+        public EnvVar[] Envs{ get; set; }
+
+        /// <summary>
+        /// <p>暴露开发机服务端口信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExposePortConfig")]
+        public ExposePortConfig ExposePortConfig{ get; set; }
+
+        /// <summary>
+        /// <p>系统盘信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SystemDiskConfig")]
+        public SystemDiskConfig SystemDiskConfig{ get; set; }
+
+        /// <summary>
         /// <p>描述</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
+
+        /// <summary>
+        /// <p>Isaac Sim GUI 配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsaacSimConfig")]
+        public IsaacSimConfig IsaacSimConfig{ get; set; }
+
+        /// <summary>
+        /// <p>开发机 worker 配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WorkerConfig")]
+        public WorkerConfig WorkerConfig{ get; set; }
 
         /// <summary>
         /// <p>资源供应属性</p>
@@ -221,7 +251,12 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "ImageType", this.ImageType);
             this.SetParamObj(map, prefix + "SSHConfig.", this.SSHConfig);
             this.SetParamObj(map, prefix + "VolumeSourceGooseFS.", this.VolumeSourceGooseFS);
+            this.SetParamArrayObj(map, prefix + "Envs.", this.Envs);
+            this.SetParamObj(map, prefix + "ExposePortConfig.", this.ExposePortConfig);
+            this.SetParamObj(map, prefix + "SystemDiskConfig.", this.SystemDiskConfig);
             this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamObj(map, prefix + "IsaacSimConfig.", this.IsaacSimConfig);
+            this.SetParamObj(map, prefix + "WorkerConfig.", this.WorkerConfig);
             this.SetParamObj(map, prefix + "ResourceSupplyAttribute.", this.ResourceSupplyAttribute);
             this.SetParamArraySimple(map, prefix + "Queues.", this.Queues);
         }

@@ -25,7 +25,7 @@ namespace TencentCloud.Wedata.V20250806
 
        private const string endpoint = "wedata.tencentcloudapi.com";
        private const string version = "2025-08-06";
-       private const string sdkVersion = "SDK_NET_3.0.1556";
+       private const string sdkVersion = "SDK_NET_3.0.1558";
 
         /// <summary>
         /// Client constructor.

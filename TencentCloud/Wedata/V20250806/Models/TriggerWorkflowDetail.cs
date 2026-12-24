@@ -107,7 +107,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         public WorkflowRunConfig TriggerWorkflowRunConfiguration{ get; set; }
 
         /// <summary>
-        /// <p>触发方式：定时触发：TIME_TRIGGER 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li></ul>
+        /// <p>触发方式：定时触发：TIME_TRIGGER ，持续运行：CONTINUE_RUN 。这里配置之后，内部的触发方式可不填，否则需要保持一致</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TriggerMode")]
@@ -126,6 +126,13 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WorkflowLabels")]
         public WorkflowLabel[] WorkflowLabels{ get; set; }
+
+        /// <summary>
+        /// <p>工作流级统一重试模式</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RetryConfig")]
+        public WorkflowRetryConfig RetryConfig{ get; set; }
 
 
         /// <summary>
@@ -148,6 +155,7 @@ namespace TencentCloud.Wedata.V20250806.Models
             this.SetParamSimple(map, prefix + "TriggerMode", this.TriggerMode);
             this.SetParamSimple(map, prefix + "ExecuteUserUin", this.ExecuteUserUin);
             this.SetParamArrayObj(map, prefix + "WorkflowLabels.", this.WorkflowLabels);
+            this.SetParamObj(map, prefix + "RetryConfig.", this.RetryConfig);
         }
     }
 }

@@ -120,6 +120,12 @@ namespace TencentCloud.Thpc.V20230321.Models
         [Newtonsoft.Json.JsonProperty("PrivateIpAddresses")]
         public string[] PrivateIpAddresses{ get; set; }
 
+        /// <summary>
+        /// <p>竞价工作空间实例回收的时间</p><p>参数格式：2026-12-02 17:46:11</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SpotTerminationTime")]
+        public string SpotTerminationTime{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -142,6 +148,7 @@ namespace TencentCloud.Thpc.V20230321.Models
             this.SetParamSimple(map, prefix + "LatestOperation", this.LatestOperation);
             this.SetParamSimple(map, prefix + "LatestOperationState", this.LatestOperationState);
             this.SetParamArraySimple(map, prefix + "PrivateIpAddresses.", this.PrivateIpAddresses);
+            this.SetParamSimple(map, prefix + "SpotTerminationTime", this.SpotTerminationTime);
         }
     }
 }

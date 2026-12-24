@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{FCDD1411-50DD-3C7B-8F8A-53C30B20D920}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1557</VersionPrefix>
+    <VersionPrefix>3.0.1558</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -69,6 +69,7 @@
     <Compile Include="V20211111\Models\BuiltInEvaluationDataset.cs" />
     <Compile Include="V20211111\Models\BuiltInEvaluationDatasetItem.cs" />
     <Compile Include="V20211111\Models\CBSConfig.cs" />
+    <Compile Include="V20211111\Models\CBSDisk.cs" />
     <Compile Include="V20211111\Models\CFSConfig.cs" />
     <Compile Include="V20211111\Models\CFSTurbo.cs" />
     <Compile Include="V20211111\Models\CamTag.cs" />
@@ -112,12 +113,24 @@
     <Compile Include="V20211111\Models\ComparisonTemplateBrief.cs" />
     <Compile Include="V20211111\Models\ConcurrencyTestConfig.cs" />
     <Compile Include="V20211111\Models\Container.cs" />
+    <Compile Include="V20211111\Models\ContainerCidrConfig.cs" />
+    <Compile Include="V20211111\Models\ContainerNetworkConfig.cs" />
     <Compile Include="V20211111\Models\ContainerStatus.cs" />
     <Compile Include="V20211111\Models\CosPathInfo.cs" />
     <Compile Include="V20211111\Models\CreateAggregatedMetricConfigRequest.cs" />
     <Compile Include="V20211111\Models\CreateAggregatedMetricConfigResponse.cs" />
     <Compile Include="V20211111\Models\CreateBaselineRequest.cs" />
     <Compile Include="V20211111\Models\CreateBaselineResponse.cs" />
+    <Compile Include="V20211111\Models\CreateBillingInstanceSemiCheckTaskRequest.cs" />
+    <Compile Include="V20211111\Models\CreateBillingInstanceSemiCheckTaskResponse.cs" />
+    <Compile Include="V20211111\Models\CreateBillingPostpaidSWInstancesRequest.cs" />
+    <Compile Include="V20211111\Models\CreateBillingPostpaidSWInstancesResponse.cs" />
+    <Compile Include="V20211111\Models\CreateBillingResourceGroupRequest.cs" />
+    <Compile Include="V20211111\Models\CreateBillingResourceGroupResponse.cs" />
+    <Compile Include="V20211111\Models\CreateBillingResourceInstanceHealthCheckTaskRequest.cs" />
+    <Compile Include="V20211111\Models\CreateBillingResourceInstanceHealthCheckTaskResponse.cs" />
+    <Compile Include="V20211111\Models\CreateBillingResourceInstanceRequest.cs" />
+    <Compile Include="V20211111\Models\CreateBillingResourceInstanceResponse.cs" />
     <Compile Include="V20211111\Models\CreateDataSourceRequest.cs" />
     <Compile Include="V20211111\Models\CreateDataSourceResponse.cs" />
     <Compile Include="V20211111\Models\CreateDatasetRequest.cs" />
@@ -235,26 +248,36 @@
     <Compile Include="V20211111\Models\DescribeAggregatedMetricsOutputFileResponse.cs" />
     <Compile Include="V20211111\Models\DescribeAnnotatedTaskListRequest.cs" />
     <Compile Include="V20211111\Models\DescribeAnnotatedTaskListResponse.cs" />
+    <Compile Include="V20211111\Models\DescribeAvailableSWInstancesRequest.cs" />
+    <Compile Include="V20211111\Models\DescribeAvailableSWInstancesResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBaselineComparisonDataRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBaselineComparisonDataResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBaselineComparisonOverviewRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBaselineComparisonOverviewResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBaselineListRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBaselineListResponse.cs" />
+    <Compile Include="V20211111\Models\DescribeBillingPermissionResourceGroupsRequest.cs" />
+    <Compile Include="V20211111\Models\DescribeBillingPermissionResourceGroupsResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBillingResourceGroupAttachedWorkspacesRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBillingResourceGroupAttachedWorkspacesResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBillingResourceGroupRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBillingResourceGroupResponse.cs" />
+    <Compile Include="V20211111\Models\DescribeBillingResourceGroupRunningJobsRequest.cs" />
+    <Compile Include="V20211111\Models\DescribeBillingResourceGroupRunningJobsResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBillingResourceGroupsRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBillingResourceGroupsResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBillingResourceInstanceRunningJobsRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBillingResourceInstanceRunningJobsResponse.cs" />
+    <Compile Include="V20211111\Models\DescribeBillingResourceInstanceStatusStatisticRequest.cs" />
+    <Compile Include="V20211111\Models\DescribeBillingResourceInstanceStatusStatisticResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBillingSpecsPriceRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBillingSpecsPriceResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBillingSpecsRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBillingSpecsResponse.cs" />
     <Compile Include="V20211111\Models\DescribeBuildInImagesRequest.cs" />
     <Compile Include="V20211111\Models\DescribeBuildInImagesResponse.cs" />
+    <Compile Include="V20211111\Models\DescribeCVMSemiPrecheckRequest.cs" />
+    <Compile Include="V20211111\Models\DescribeCVMSemiPrecheckResponse.cs" />
     <Compile Include="V20211111\Models\DescribeComparisonResultsRequest.cs" />
     <Compile Include="V20211111\Models\DescribeComparisonResultsResponse.cs" />
     <Compile Include="V20211111\Models\DescribeComparisonsOutputsRequest.cs" />
@@ -494,7 +517,9 @@
     <Compile Include="V20211111\Models\InferredResultsAsModel.cs" />
     <Compile Include="V20211111\Models\IngressPrivateLinkInfo.cs" />
     <Compile Include="V20211111\Models\Instance.cs" />
+    <Compile Include="V20211111\Models\InstanceStatusStatistic.cs" />
     <Compile Include="V20211111\Models\IntranetCallInfo.cs" />
+    <Compile Include="V20211111\Models\IsaacSimConfig.cs" />
     <Compile Include="V20211111\Models\JudgeModel.cs" />
     <Compile Include="V20211111\Models\JudgeModelDetail.cs" />
     <Compile Include="V20211111\Models\JudgeTemplateHint.cs" />
@@ -530,6 +555,24 @@
     <Compile Include="V20211111\Models\ModelSource.cs" />
     <Compile Include="V20211111\Models\ModifyBaselineRequest.cs" />
     <Compile Include="V20211111\Models\ModifyBaselineResponse.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupAttachedWorkspacesRequest.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupAttachedWorkspacesResponse.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupContainerNetworkRequest.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupContainerNetworkResponse.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupEnableModelsRequest.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupEnableModelsResponse.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupHotBackupRequest.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupHotBackupResponse.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupPresetResourceRequest.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupPresetResourceResponse.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupQuotaRequest.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupQuotaResponse.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupRequest.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupResponse.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupScheduleStrategyRequest.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupScheduleStrategyResponse.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupSpaceEditEnabledRequest.cs" />
+    <Compile Include="V20211111\Models\ModifyBillingResourceGroupSpaceEditEnabledResponse.cs" />
     <Compile Include="V20211111\Models\ModifyEvaluationModelInfoRequest.cs" />
     <Compile Include="V20211111\Models\ModifyEvaluationModelInfoResponse.cs" />
     <Compile Include="V20211111\Models\ModifyEvaluationSetRequest.cs" />
@@ -608,8 +651,10 @@
     <Compile Include="V20211111\Models\Pod.cs" />
     <Compile Include="V20211111\Models\PodInfo.cs" />
     <Compile Include="V20211111\Models\PodSSHInfo.cs" />
+    <Compile Include="V20211111\Models\PortElement.cs" />
     <Compile Include="V20211111\Models\PostProcessDetail.cs" />
     <Compile Include="V20211111\Models\PreProcessDetail.cs" />
+    <Compile Include="V20211111\Models\PreloadFileSource.cs" />
     <Compile Include="V20211111\Models\PresetImageInfo.cs" />
     <Compile Include="V20211111\Models\PrivateLinkInfo.cs" />
     <Compile Include="V20211111\Models\Probe.cs" />
@@ -620,6 +665,8 @@
     <Compile Include="V20211111\Models\PushTrainingMetricsRequest.cs" />
     <Compile Include="V20211111\Models\PushTrainingMetricsResponse.cs" />
     <Compile Include="V20211111\Models\RDMAConfig.cs" />
+    <Compile Include="V20211111\Models\ReleaseBillingPostpaidSWInstancesRequest.cs" />
+    <Compile Include="V20211111\Models\ReleaseBillingPostpaidSWInstancesResponse.cs" />
     <Compile Include="V20211111\Models\RepairTaskInfo.cs" />
     <Compile Include="V20211111\Models\ReplayComparison.cs" />
     <Compile Include="V20211111\Models\ResourceConf.cs" />
@@ -627,6 +674,7 @@
     <Compile Include="V20211111\Models\ResourceGroup.cs" />
     <Compile Include="V20211111\Models\ResourceGroupInWorkspace.cs" />
     <Compile Include="V20211111\Models\ResourceGroupInfo.cs" />
+    <Compile Include="V20211111\Models\ResourceGroupJobInfo.cs" />
     <Compile Include="V20211111\Models\ResourceInfo.cs" />
     <Compile Include="V20211111\Models\ResourceInstanceRunningJobInfo.cs" />
     <Compile Include="V20211111\Models\ResourcePermission.cs" />
@@ -691,10 +739,12 @@
     <Compile Include="V20211111\Models\SubmitEvaluationScoreRequest.cs" />
     <Compile Include="V20211111\Models\SubmitEvaluationScoreResponse.cs" />
     <Compile Include="V20211111\Models\Supplier.cs" />
+    <Compile Include="V20211111\Models\SystemDiskConfig.cs" />
     <Compile Include="V20211111\Models\TCPSocketAction.cs" />
     <Compile Include="V20211111\Models\TJCallInfo.cs" />
     <Compile Include="V20211111\Models\Tag.cs" />
     <Compile Include="V20211111\Models\TagFilter.cs" />
+    <Compile Include="V20211111\Models\TaskResourceInfo.cs" />
     <Compile Include="V20211111\Models\ThirdPartyAPIInfo.cs" />
     <Compile Include="V20211111\Models\TrainParam.cs" />
     <Compile Include="V20211111\Models\TrainToolConfig.cs" />
@@ -718,8 +768,10 @@
     <Compile Include="V20211111\Models\WeightOfMetric.cs" />
     <Compile Include="V20211111\Models\WeightsOfDataset.cs" />
     <Compile Include="V20211111\Models\WhichModel.cs" />
+    <Compile Include="V20211111\Models\WorkerConfig.cs" />
     <Compile Include="V20211111\Models\WorkloadStatus.cs" />
     <Compile Include="V20211111\Models\Workspace.cs" />
+    <Compile Include="V20211111\Models\WorkspaceBriefInfo.cs" />
     <Compile Include="V20211111\Models\WorkspaceTaskInfo.cs" />
     <Compile Include="V20191022\TioneClient.cs" />
     <Compile Include="V20191022\Models\AlgorithmSpecification.cs" />

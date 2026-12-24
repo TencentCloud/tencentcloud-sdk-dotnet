@@ -23,16 +23,23 @@ namespace TencentCloud.Edgezone.V20260401.Models
     {
         
         /// <summary>
-        /// 网段Cidr
+        /// <p>网段Cidr</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Cidr")]
         public string Cidr{ get; set; }
 
         /// <summary>
-        /// 网关Ip
+        /// <p>网关Ip</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Gateway")]
         public string Gateway{ get; set; }
+
+        /// <summary>
+        /// <p>VlanId</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VlanId")]
+        public long? VlanId{ get; set; }
 
 
         /// <summary>
@@ -42,6 +49,7 @@ namespace TencentCloud.Edgezone.V20260401.Models
         {
             this.SetParamSimple(map, prefix + "Cidr", this.Cidr);
             this.SetParamSimple(map, prefix + "Gateway", this.Gateway);
+            this.SetParamSimple(map, prefix + "VlanId", this.VlanId);
         }
     }
 }

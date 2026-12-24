@@ -23,67 +23,67 @@ namespace TencentCloud.Databuddy.V20260715.Models
     {
         
         /// <summary>
-        /// 版本号
+        /// <p>版本号</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
-        /// 模型版本uri
+        /// <p>模型版本uri</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uri")]
         public string Uri{ get; set; }
 
         /// <summary>
-        /// 描述信息
+        /// <p>描述信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Comment")]
         public string Comment{ get; set; }
 
         /// <summary>
-        /// 扩展参数
+        /// <p>扩展参数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Properties")]
         public KVPair[] Properties{ get; set; }
 
         /// <summary>
-        /// 别名
+        /// <p>别名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Aliases")]
         public string[] Aliases{ get; set; }
 
         /// <summary>
-        /// 审计信息
+        /// <p>审计信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Audit")]
         public Audit Audit{ get; set; }
 
         /// <summary>
-        /// Catalog Name
+        /// <p>数据目录名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CatalogName")]
         public string CatalogName{ get; set; }
 
         /// <summary>
-        /// Schema Name
+        /// <p>Schema名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SchemaName")]
         public string SchemaName{ get; set; }
 
         /// <summary>
-        /// Model Name
+        /// <p>模型名字</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ModelName")]
         public string ModelName{ get; set; }
 
         /// <summary>
-        /// 标签列表
+        /// <p>标签列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public AssetTagVote[] Tags{ get; set; }
 
         /// <summary>
-        /// 资产全局唯一ID
+        /// <p>资产全局唯一ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssetGuid")]
         public string AssetGuid{ get; set; }

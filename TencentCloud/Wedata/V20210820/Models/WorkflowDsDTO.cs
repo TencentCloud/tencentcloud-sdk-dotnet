@@ -176,6 +176,13 @@ namespace TencentCloud.Wedata.V20210820.Models
         [Newtonsoft.Json.JsonProperty("WorkflowLabels")]
         public WorkflowLabel[] WorkflowLabels{ get; set; }
 
+        /// <summary>
+        /// <p>工作流调度触发方式</p><p>枚举值：</p><ul><li>TIME_TRIGGER： 定时触发</li><li>CONTINUE_RUN： 持续运行</li></ul>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TriggerMode")]
+        public string TriggerMode{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -204,6 +211,7 @@ namespace TencentCloud.Wedata.V20210820.Models
             this.SetParamSimple(map, prefix + "ExecuteUserName", this.ExecuteUserName);
             this.SetParamSimple(map, prefix + "Privilege", this.Privilege);
             this.SetParamArrayObj(map, prefix + "WorkflowLabels.", this.WorkflowLabels);
+            this.SetParamSimple(map, prefix + "TriggerMode", this.TriggerMode);
         }
     }
 }

@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{47A61FC9-E9D0-3AAD-8FAF-66A21019BE5C}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1557</VersionPrefix>
+    <VersionPrefix>3.0.1558</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -214,6 +214,8 @@
     <Compile Include="V20250920\Models\GetSkillPackageUploadURLResponse.cs" />
     <Compile Include="V20250920\Models\HarnessVersionReference.cs" />
     <Compile Include="V20250920\Models\HttpGetAction.cs" />
+    <Compile Include="V20250920\Models\ImageRegistryConfig.cs" />
+    <Compile Include="V20250920\Models\ImageRegistryNetworkConfig.cs" />
     <Compile Include="V20250920\Models\ImageStorageSource.cs" />
     <Compile Include="V20250920\Models\InitScript.cs" />
     <Compile Include="V20250920\Models\InlineDataInfo.cs" />

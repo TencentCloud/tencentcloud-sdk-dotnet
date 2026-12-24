@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{D9BE3E44-5D04-3386-82E0-CF29DE79C052}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1554</VersionPrefix>
+    <VersionPrefix>3.0.1558</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -75,6 +75,9 @@
     <Compile Include="V20220601\Models\CreateDeviceVirtualGroupRequest.cs" />
     <Compile Include="V20220601\Models\CreateDeviceVirtualGroupResponse.cs" />
     <Compile Include="V20220601\Models\CreateDeviceVirtualGroupRspData.cs" />
+    <Compile Include="V20220601\Models\CreateINacNetDevData.cs" />
+    <Compile Include="V20220601\Models\CreateINacNetDevRequest.cs" />
+    <Compile Include="V20220601\Models\CreateINacNetDevResponse.cs" />
     <Compile Include="V20220601\Models\CreatePrivilegeCodeRequest.cs" />
     <Compile Include="V20220601\Models\CreatePrivilegeCodeResponse.cs" />
     <Compile Include="V20220601\Models\CreatePrivilegeCodeRspData.cs" />
@@ -90,6 +93,8 @@
     <Compile Include="V20220601\Models\DeleteDeliveryStrategyResponse.cs" />
     <Compile Include="V20220601\Models\DeleteDeviceVirtualGroupRequest.cs" />
     <Compile Include="V20220601\Models\DeleteDeviceVirtualGroupResponse.cs" />
+    <Compile Include="V20220601\Models\DeleteINacNetDevRequest.cs" />
+    <Compile Include="V20220601\Models\DeleteINacNetDevResponse.cs" />
     <Compile Include="V20220601\Models\DeleteResourceData.cs" />
     <Compile Include="V20220601\Models\DeliverServerItem.cs" />
     <Compile Include="V20220601\Models\DeliveryStrategyData.cs" />
@@ -163,6 +168,9 @@
     <Compile Include="V20220601\Models\DescribeDevicesResponse.cs" />
     <Compile Include="V20220601\Models\DescribeDirectAccountGroupResourcesRequest.cs" />
     <Compile Include="V20220601\Models\DescribeDirectAccountGroupResourcesResponse.cs" />
+    <Compile Include="V20220601\Models\DescribeINacNetDeviceListData.cs" />
+    <Compile Include="V20220601\Models\DescribeINacNetDeviceListRequest.cs" />
+    <Compile Include="V20220601\Models\DescribeINacNetDeviceListResponse.cs" />
     <Compile Include="V20220601\Models\DescribeLocalAccountAccountGroupsData.cs" />
     <Compile Include="V20220601\Models\DescribeLocalAccountsData.cs" />
     <Compile Include="V20220601\Models\DescribeLocalAccountsPage.cs" />
@@ -244,9 +252,13 @@
     <Compile Include="V20220601\Models\ModifyDeliveryStrategyResponse.cs" />
     <Compile Include="V20220601\Models\ModifyDeviceTrustStatusRequest.cs" />
     <Compile Include="V20220601\Models\ModifyDeviceTrustStatusResponse.cs" />
+    <Compile Include="V20220601\Models\ModifyINacNetDevConfigRequest.cs" />
+    <Compile Include="V20220601\Models\ModifyINacNetDevConfigResponse.cs" />
     <Compile Include="V20220601\Models\ModifyVirtualDeviceGroupsReqItem.cs" />
     <Compile Include="V20220601\Models\ModifyVirtualDeviceGroupsRequest.cs" />
     <Compile Include="V20220601\Models\ModifyVirtualDeviceGroupsResponse.cs" />
+    <Compile Include="V20220601\Models\NetDevRadiusInfo.cs" />
+    <Compile Include="V20220601\Models\NetDeviceDetail.cs" />
     <Compile Include="V20220601\Models\OptionsItem.cs" />
     <Compile Include="V20220601\Models\Paging.cs" />
     <Compile Include="V20220601\Models\ProfileFieldItem.cs" />

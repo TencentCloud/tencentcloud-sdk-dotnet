@@ -25,7 +25,7 @@ namespace TencentCloud.Cngw.V20230418
 
        private const string endpoint = "cngw.tencentcloudapi.com";
        private const string version = "2023-04-18";
-       private const string sdkVersion = "SDK_NET_3.0.1555";
+       private const string sdkVersion = "SDK_NET_3.0.1558";
 
         /// <summary>
         /// Client constructor.
@@ -244,6 +244,27 @@ namespace TencentCloud.Cngw.V20230418
         public CreateAIGWCustomGuardrailPolicyResponse CreateAIGWCustomGuardrailPolicySync(CreateAIGWCustomGuardrailPolicyRequest req)
         {
             return InternalRequestAsync<CreateAIGWCustomGuardrailPolicyResponse>(req, "CreateAIGWCustomGuardrailPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建指定网关实例的 AUTO 路由推荐。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAIGWLLMAutoRouteRecommendationRequest"/></param>
+        /// <returns><see cref="CreateAIGWLLMAutoRouteRecommendationResponse"/></returns>
+        public Task<CreateAIGWLLMAutoRouteRecommendationResponse> CreateAIGWLLMAutoRouteRecommendation(CreateAIGWLLMAutoRouteRecommendationRequest req)
+        {
+            return InternalRequestAsync<CreateAIGWLLMAutoRouteRecommendationResponse>(req, "CreateAIGWLLMAutoRouteRecommendation");
+        }
+
+        /// <summary>
+        /// 创建指定网关实例的 AUTO 路由推荐。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAIGWLLMAutoRouteRecommendationRequest"/></param>
+        /// <returns><see cref="CreateAIGWLLMAutoRouteRecommendationResponse"/></returns>
+        public CreateAIGWLLMAutoRouteRecommendationResponse CreateAIGWLLMAutoRouteRecommendationSync(CreateAIGWLLMAutoRouteRecommendationRequest req)
+        {
+            return InternalRequestAsync<CreateAIGWLLMAutoRouteRecommendationResponse>(req, "CreateAIGWLLMAutoRouteRecommendation")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -552,6 +573,27 @@ namespace TencentCloud.Cngw.V20230418
         public DeleteAIGWCustomGuardrailPolicyResponse DeleteAIGWCustomGuardrailPolicySync(DeleteAIGWCustomGuardrailPolicyRequest req)
         {
             return InternalRequestAsync<DeleteAIGWCustomGuardrailPolicyResponse>(req, "DeleteAIGWCustomGuardrailPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除指定网关实例下的自定义模型。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAIGWLLMCustomModelRequest"/></param>
+        /// <returns><see cref="DeleteAIGWLLMCustomModelResponse"/></returns>
+        public Task<DeleteAIGWLLMCustomModelResponse> DeleteAIGWLLMCustomModel(DeleteAIGWLLMCustomModelRequest req)
+        {
+            return InternalRequestAsync<DeleteAIGWLLMCustomModelResponse>(req, "DeleteAIGWLLMCustomModel");
+        }
+
+        /// <summary>
+        /// 删除指定网关实例下的自定义模型。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAIGWLLMCustomModelRequest"/></param>
+        /// <returns><see cref="DeleteAIGWLLMCustomModelResponse"/></returns>
+        public DeleteAIGWLLMCustomModelResponse DeleteAIGWLLMCustomModelSync(DeleteAIGWLLMCustomModelRequest req)
+        {
+            return InternalRequestAsync<DeleteAIGWLLMCustomModelResponse>(req, "DeleteAIGWLLMCustomModel")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

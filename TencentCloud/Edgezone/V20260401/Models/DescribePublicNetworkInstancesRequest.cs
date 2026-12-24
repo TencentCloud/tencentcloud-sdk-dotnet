@@ -23,31 +23,31 @@ namespace TencentCloud.Edgezone.V20260401.Models
     {
         
         /// <summary>
-        /// 公网实例ID
+        /// <p>公网实例ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NetworkInstanceId")]
         public string NetworkInstanceId{ get; set; }
 
         /// <summary>
-        /// 公网实例名称
+        /// <p>公网实例名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NetworkInstanceName")]
         public string NetworkInstanceName{ get; set; }
 
         /// <summary>
-        /// 可用区Id
+        /// <p>可用区ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// 分页偏移量，默认 0
+        /// <p>分页偏移量，默认 0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// 每页数量，默认 20，最大 100
+        /// <p>每页数量，默认 20，最大 100</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }

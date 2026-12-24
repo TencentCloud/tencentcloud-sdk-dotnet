@@ -35,6 +35,24 @@ namespace TencentCloud.Kms.V20190118.Models
         public string Plaintext{ get; set; }
 
         /// <summary>
+        /// <p>ML-KEM 封装密文的 Base64 编码，用于接收方解封装共享密钥。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("KemCiphertext")]
+        public string KemCiphertext{ get; set; }
+
+        /// <summary>
+        /// <p>实际使用的 ML-KEM 算法（ML_KEM_768 或 ML_KEM_1024）。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("KemAlgorithm")]
+        public string KemAlgorithm{ get; set; }
+
+        /// <summary>
+        /// <p>ML-KEM 交付时实际用于加密返回数据的算法（AES_256_GCM 或 SM4_GCM）。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DekWrapAlgorithm")]
+        public string DekWrapAlgorithm{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -48,6 +66,9 @@ namespace TencentCloud.Kms.V20190118.Models
         {
             this.SetParamSimple(map, prefix + "KeyId", this.KeyId);
             this.SetParamSimple(map, prefix + "Plaintext", this.Plaintext);
+            this.SetParamSimple(map, prefix + "KemCiphertext", this.KemCiphertext);
+            this.SetParamSimple(map, prefix + "KemAlgorithm", this.KemAlgorithm);
+            this.SetParamSimple(map, prefix + "DekWrapAlgorithm", this.DekWrapAlgorithm);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

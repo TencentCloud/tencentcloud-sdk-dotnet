@@ -25,7 +25,7 @@ namespace TencentCloud.Cetcd.V20220325
 
        private const string endpoint = "cetcd.tencentcloudapi.com";
        private const string version = "2022-03-25";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1558";
 
         /// <summary>
         /// Client constructor.
@@ -110,6 +110,27 @@ namespace TencentCloud.Cetcd.V20220325
         public CreateEtcdSnapshotPolicyResponse CreateEtcdSnapshotPolicySync(CreateEtcdSnapshotPolicyRequest req)
         {
             return InternalRequestAsync<CreateEtcdSnapshotPolicyResponse>(req, "CreateEtcdSnapshotPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除etcd实例
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEtcdInstanceRequest"/></param>
+        /// <returns><see cref="DeleteEtcdInstanceResponse"/></returns>
+        public Task<DeleteEtcdInstanceResponse> DeleteEtcdInstance(DeleteEtcdInstanceRequest req)
+        {
+            return InternalRequestAsync<DeleteEtcdInstanceResponse>(req, "DeleteEtcdInstance");
+        }
+
+        /// <summary>
+        /// 删除etcd实例
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEtcdInstanceRequest"/></param>
+        /// <returns><see cref="DeleteEtcdInstanceResponse"/></returns>
+        public DeleteEtcdInstanceResponse DeleteEtcdInstanceSync(DeleteEtcdInstanceRequest req)
+        {
+            return InternalRequestAsync<DeleteEtcdInstanceResponse>(req, "DeleteEtcdInstance")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

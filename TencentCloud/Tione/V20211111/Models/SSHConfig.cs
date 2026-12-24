@@ -65,6 +65,12 @@ namespace TencentCloud.Tione.V20211111.Models
         public PodSSHInfo PodSSHInfo{ get; set; }
 
         /// <summary>
+        /// <p>SSH凭证列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserCredentialIdList")]
+        public string[] UserCredentialIdList{ get; set; }
+
+        /// <summary>
         /// <p>是否关闭 SSH 共享公网访问。仅在 SSHConfig.Enable=true 时生效。false 或未传表示使用共享公网入口；true 表示只开启任务 SSH，不申请共享公网入口。</p><p>默认值：false</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DisableSharedPublicAccess")]
@@ -82,6 +88,7 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "LoginCommand", this.LoginCommand);
             this.SetParamSimple(map, prefix + "IsAddressChanged", this.IsAddressChanged);
             this.SetParamObj(map, prefix + "PodSSHInfo.", this.PodSSHInfo);
+            this.SetParamArraySimple(map, prefix + "UserCredentialIdList.", this.UserCredentialIdList);
             this.SetParamSimple(map, prefix + "DisableSharedPublicAccess", this.DisableSharedPublicAccess);
         }
     }

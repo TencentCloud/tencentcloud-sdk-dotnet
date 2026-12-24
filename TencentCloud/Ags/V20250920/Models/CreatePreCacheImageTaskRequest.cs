@@ -35,6 +35,12 @@ namespace TencentCloud.Ags.V20250920.Models
         public string ImageRegistryType{ get; set; }
 
         /// <summary>
+        /// <p>镜像仓库配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImageRegistryConfig")]
+        public ImageRegistryConfig ImageRegistryConfig{ get; set; }
+
+        /// <summary>
         /// <p>镜像预热类型</p><p>枚举值：</p><ul><li>image： 镜像预热</li><li>image_volume： 镜像卷预热</li></ul><p>默认值：image</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PreCacheType")]
@@ -54,6 +60,7 @@ namespace TencentCloud.Ags.V20250920.Models
         {
             this.SetParamSimple(map, prefix + "Image", this.Image);
             this.SetParamSimple(map, prefix + "ImageRegistryType", this.ImageRegistryType);
+            this.SetParamObj(map, prefix + "ImageRegistryConfig.", this.ImageRegistryConfig);
             this.SetParamSimple(map, prefix + "PreCacheType", this.PreCacheType);
             this.SetParamSimple(map, prefix + "IdleTTL", this.IdleTTL);
         }

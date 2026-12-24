@@ -70,6 +70,18 @@ namespace TencentCloud.Postgres.V20170312.Models
         [Newtonsoft.Json.JsonProperty("OrderByType")]
         public string OrderByType{ get; set; }
 
+        /// <summary>
+        /// <p>按任务类型过滤</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/409/116177">DescribeTasks</a> 返回值 <code>TaskSet</code></p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TaskType")]
+        public string[] TaskType{ get; set; }
+
+        /// <summary>
+        /// <p>按任务状态过滤</p><p>取值参考：Initial-初始状态<br>Running-运行中<br>Success-成功<br>WaitSwitch-等待切换<br>Fail-失败</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public string[] Status{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +96,8 @@ namespace TencentCloud.Postgres.V20170312.Models
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
             this.SetParamSimple(map, prefix + "OrderBy", this.OrderBy);
             this.SetParamSimple(map, prefix + "OrderByType", this.OrderByType);
+            this.SetParamArraySimple(map, prefix + "TaskType.", this.TaskType);
+            this.SetParamArraySimple(map, prefix + "Status.", this.Status);
         }
     }
 }

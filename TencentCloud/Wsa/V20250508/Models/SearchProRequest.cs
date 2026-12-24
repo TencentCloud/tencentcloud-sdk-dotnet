@@ -47,13 +47,13 @@ namespace TencentCloud.Wsa.V20250508.Models
         public long? Cnt{ get; set; }
 
         /// <summary>
-        /// <p>垂直领域搜索。（<strong>通用版不支持该参数</strong>）</p><p>枚举值：</p><ul><li>gov： 政府</li><li>news： 新闻</li><li>acad： 学术</li><li>finance： 财经</li></ul>
+        /// <p>垂直领域搜索。（<strong>仅旗舰版支持该参数</strong>）</p><p>枚举值：</p><ul><li>gov： 政府</li><li>news： 新闻</li><li>acad： 学术</li><li>finance： 财经</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Industry")]
         public string Industry{ get; set; }
 
         /// <summary>
-        /// <p>取值为open_summary 时，passage摘要字段升级为模型友好摘要，提供经过模型提炼的与query更加相关的内容片段</p>
+        /// <p>大模型友好摘要开关字段</p><p>枚举值：</p><ul><li>open_summary： 【<strong>默认开启</strong>】passage 摘要升级为模型友好摘要，模型根据 query 相关性，从原文中抽取最相关的片段组成摘要，内容均来自原文，更简洁、更相关、更省 token。</li><li>close_summary： passage 摘要关闭模型提炼抽取，回退为原始摘要，可节省约 30ms 耗时。</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
@@ -76,6 +76,18 @@ namespace TencentCloud.Wsa.V20250508.Models
         [Newtonsoft.Json.JsonProperty("NeedContent")]
         public bool? NeedContent{ get; set; }
 
+        /// <summary>
+        /// <p>请求版本</p><p>枚举值：</p><ul><li>general： 通用版</li><li>flagship： 旗舰版</li></ul><p>默认值：不传时使用账号在控制台设置的默认版本</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VersionID")]
+        public string VersionID{ get; set; }
+
+        /// <summary>
+        /// <p>信源范围控制</p><p>枚举值：</p><ul><li>global_acc： 召回境内+境外低风险站点</li><li>cn_only： 只召回境内站点，过滤全部境外站点</li><li>icp_only： 只召回境内有ICP备案站点</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SourceScope")]
+        public string SourceScope{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -91,6 +103,8 @@ namespace TencentCloud.Wsa.V20250508.Models
             this.SetParamSimple(map, prefix + "Freshness", this.Freshness);
             this.SetParamSimple(map, prefix + "Deeplinks", this.Deeplinks);
             this.SetParamSimple(map, prefix + "NeedContent", this.NeedContent);
+            this.SetParamSimple(map, prefix + "VersionID", this.VersionID);
+            this.SetParamSimple(map, prefix + "SourceScope", this.SourceScope);
         }
     }
 }

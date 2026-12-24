@@ -130,6 +130,36 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("MCPIds")]
         public string MCPIds{ get; set; }
 
+        /// <summary>
+        /// <p>标准时区</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Timezone")]
+        public string Timezone{ get; set; }
+
+        /// <summary>
+        /// <p>失败告警开关</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AlarmEnabled")]
+        public bool? AlarmEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>告警渠道</p><p>参数格式：合法 JSON 数组（元素含 <code>notificationId</code>），≤512 字符</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AlarmChannels")]
+        public string AlarmChannels{ get; set; }
+
+        /// <summary>
+        /// 结构化提示词块（块模式返回原始存储态：resource_link/image 块 Uri 为空、展示靠 Name/MimeType/MetaJson；外链块 Uri 为原值；string 模式不返回）
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Prompts")]
+        public ScheduledTaskPromptBlock[] Prompts{ get; set; }
+
+        /// <summary>
+        /// <p>任务标签，英文逗号分隔；无标签时为空。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tags")]
+        public string Tags{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -154,6 +184,11 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "ScheduleType", this.ScheduleType);
             this.SetParamSimple(map, prefix + "UpdateUserUin", this.UpdateUserUin);
             this.SetParamSimple(map, prefix + "MCPIds", this.MCPIds);
+            this.SetParamSimple(map, prefix + "Timezone", this.Timezone);
+            this.SetParamSimple(map, prefix + "AlarmEnabled", this.AlarmEnabled);
+            this.SetParamSimple(map, prefix + "AlarmChannels", this.AlarmChannels);
+            this.SetParamArrayObj(map, prefix + "Prompts.", this.Prompts);
+            this.SetParamSimple(map, prefix + "Tags", this.Tags);
         }
     }
 }

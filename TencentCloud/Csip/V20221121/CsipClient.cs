@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1557";
+       private const string sdkVersion = "SDK_NET_3.0.1558";
 
         /// <summary>
         /// Client constructor.
@@ -4220,6 +4220,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 返回客户端自定义运行参数和业务优先、安全优先、自定义三组主机的独立分页列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentRunModePolicyRequest"/></param>
+        /// <returns><see cref="DescribeAgentRunModePolicyResponse"/></returns>
+        public Task<DescribeAgentRunModePolicyResponse> DescribeAgentRunModePolicy(DescribeAgentRunModePolicyRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentRunModePolicyResponse>(req, "DescribeAgentRunModePolicy");
+        }
+
+        /// <summary>
+        /// 返回客户端自定义运行参数和业务优先、安全优先、自定义三组主机的独立分页列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentRunModePolicyRequest"/></param>
+        /// <returns><see cref="DescribeAgentRunModePolicyResponse"/></returns>
+        public DescribeAgentRunModePolicyResponse DescribeAgentRunModePolicySync(DescribeAgentRunModePolicyRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentRunModePolicyResponse>(req, "DescribeAgentRunModePolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询客户端运行策略（策略组），从DescribeAgentRunMode拆分出的独立接口
         /// </summary>
         /// <param name="req"><see cref="DescribeAgentRunPolicyRequest"/></param>
@@ -4237,6 +4258,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeAgentRunPolicyResponse DescribeAgentRunPolicySync(DescribeAgentRunPolicyRequest req)
         {
             return InternalRequestAsync<DescribeAgentRunPolicyResponse>(req, "DescribeAgentRunPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询 CSC 独立客户端配置和日志采集资产范围，与 ModifyAgentSecurityConfig 配套使用。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentSecurityConfigRequest"/></param>
+        /// <returns><see cref="DescribeAgentSecurityConfigResponse"/></returns>
+        public Task<DescribeAgentSecurityConfigResponse> DescribeAgentSecurityConfig(DescribeAgentSecurityConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentSecurityConfigResponse>(req, "DescribeAgentSecurityConfig");
+        }
+
+        /// <summary>
+        /// 查询 CSC 独立客户端配置和日志采集资产范围，与 ModifyAgentSecurityConfig 配套使用。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAgentSecurityConfigRequest"/></param>
+        /// <returns><see cref="DescribeAgentSecurityConfigResponse"/></returns>
+        public DescribeAgentSecurityConfigResponse DescribeAgentSecurityConfigSync(DescribeAgentSecurityConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeAgentSecurityConfigResponse>(req, "DescribeAgentSecurityConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -5165,6 +5207,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 云资源配置风险按处置分类统计趋势
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCFGRiskClassifyTrendRequest"/></param>
+        /// <returns><see cref="DescribeCFGRiskClassifyTrendResponse"/></returns>
+        public Task<DescribeCFGRiskClassifyTrendResponse> DescribeCFGRiskClassifyTrend(DescribeCFGRiskClassifyTrendRequest req)
+        {
+            return InternalRequestAsync<DescribeCFGRiskClassifyTrendResponse>(req, "DescribeCFGRiskClassifyTrend");
+        }
+
+        /// <summary>
+        /// 云资源配置风险按处置分类统计趋势
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCFGRiskClassifyTrendRequest"/></param>
+        /// <returns><see cref="DescribeCFGRiskClassifyTrendResponse"/></returns>
+        public DescribeCFGRiskClassifyTrendResponse DescribeCFGRiskClassifyTrendSync(DescribeCFGRiskClassifyTrendRequest req)
+        {
+            return InternalRequestAsync<DescribeCFGRiskClassifyTrendResponse>(req, "DescribeCFGRiskClassifyTrend")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 云资源配置检查报告风险统计
         /// </summary>
         /// <param name="req"><see cref="DescribeCFGRiskReportStatisticsRequest"/></param>
@@ -5266,6 +5329,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeCLSLogListV3Response DescribeCLSLogListV3Sync(DescribeCLSLogListV3Request req)
         {
             return InternalRequestAsync<DescribeCLSLogListV3Response>(req, "DescribeCLSLogListV3")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取cls地域信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCLSRegionsRequest"/></param>
+        /// <returns><see cref="DescribeCLSRegionsResponse"/></returns>
+        public Task<DescribeCLSRegionsResponse> DescribeCLSRegions(DescribeCLSRegionsRequest req)
+        {
+            return InternalRequestAsync<DescribeCLSRegionsResponse>(req, "DescribeCLSRegions");
+        }
+
+        /// <summary>
+        /// 获取cls地域信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCLSRegionsRequest"/></param>
+        /// <returns><see cref="DescribeCLSRegionsResponse"/></returns>
+        public DescribeCLSRegionsResponse DescribeCLSRegionsSync(DescribeCLSRegionsRequest req)
+        {
+            return InternalRequestAsync<DescribeCLSRegionsResponse>(req, "DescribeCLSRegions")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -10364,6 +10448,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 查询当前集团的日志存储配置自动同步策略。开启后，源账号的日志接入与存储配置将自动同步给存量及新纳管的集团成员账号。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessAutoSyncConfigRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessAutoSyncConfigResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessAutoSyncConfigResponse> DescribeLogAnalysisAccessAutoSyncConfig(DescribeLogAnalysisAccessAutoSyncConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessAutoSyncConfigResponse>(req, "DescribeLogAnalysisAccessAutoSyncConfig");
+        }
+
+        /// <summary>
+        /// 查询当前集团的日志存储配置自动同步策略。开启后，源账号的日志接入与存储配置将自动同步给存量及新纳管的集团成员账号。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessAutoSyncConfigRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessAutoSyncConfigResponse"/></returns>
+        public DescribeLogAnalysisAccessAutoSyncConfigResponse DescribeLogAnalysisAccessAutoSyncConfigSync(DescribeLogAnalysisAccessAutoSyncConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessAutoSyncConfigResponse>(req, "DescribeLogAnalysisAccessAutoSyncConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询日志接入概览信息列表。返回当前版本配置、检索页的 V1 栏，以及存储页和投递页使用的可配置产品列表。
         /// </summary>
         /// <param name="req"><see cref="DescribeLogAnalysisAccessConfigRequest"/></param>
@@ -10381,6 +10486,279 @@ namespace TencentCloud.Csip.V20221121
         public DescribeLogAnalysisAccessConfigResponse DescribeLogAnalysisAccessConfigSync(DescribeLogAnalysisAccessConfigRequest req)
         {
             return InternalRequestAsync<DescribeLogAnalysisAccessConfigResponse>(req, "DescribeLogAnalysisAccessConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询管理员管辖的集团成员日志接入配置。集团管理员查看整个集团，委派管理员只查看其管辖账号。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessOrganizationRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessOrganizationResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessOrganizationResponse> DescribeLogAnalysisAccessOrganization(DescribeLogAnalysisAccessOrganizationRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessOrganizationResponse>(req, "DescribeLogAnalysisAccessOrganization");
+        }
+
+        /// <summary>
+        /// 查询管理员管辖的集团成员日志接入配置。集团管理员查看整个集团，委派管理员只查看其管辖账号。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessOrganizationRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessOrganizationResponse"/></returns>
+        public DescribeLogAnalysisAccessOrganizationResponse DescribeLogAnalysisAccessOrganizationSync(DescribeLogAnalysisAccessOrganizationRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessOrganizationResponse>(req, "DescribeLogAnalysisAccessOrganization")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询可同步日志接入配置的管辖账号，不包含公共参数 MemberAppIDs 的第一个账号。集团管理员查看整个集团，委派管理员只查看其管辖账号。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessSyncListRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessSyncListResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessSyncListResponse> DescribeLogAnalysisAccessSyncList(DescribeLogAnalysisAccessSyncListRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessSyncListResponse>(req, "DescribeLogAnalysisAccessSyncList");
+        }
+
+        /// <summary>
+        /// 查询可同步日志接入配置的管辖账号，不包含公共参数 MemberAppIDs 的第一个账号。集团管理员查看整个集团，委派管理员只查看其管辖账号。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessSyncListRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessSyncListResponse"/></returns>
+        public DescribeLogAnalysisAccessSyncListResponse DescribeLogAnalysisAccessSyncListSync(DescribeLogAnalysisAccessSyncListRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessSyncListResponse>(req, "DescribeLogAnalysisAccessSyncList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询当前运行中的日志接入配置同步任务。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。没有运行中任务时返回空结果。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessSyncTaskRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessSyncTaskResponse"/></returns>
+        public Task<DescribeLogAnalysisAccessSyncTaskResponse> DescribeLogAnalysisAccessSyncTask(DescribeLogAnalysisAccessSyncTaskRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessSyncTaskResponse>(req, "DescribeLogAnalysisAccessSyncTask");
+        }
+
+        /// <summary>
+        /// 查询当前运行中的日志接入配置同步任务。仅管理员或委派管理员可调用，否则返回 UnauthorizedOperation。没有运行中任务时返回空结果。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisAccessSyncTaskRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisAccessSyncTaskResponse"/></returns>
+        public DescribeLogAnalysisAccessSyncTaskResponse DescribeLogAnalysisAccessSyncTaskSync(DescribeLogAnalysisAccessSyncTaskRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisAccessSyncTaskResponse>(req, "DescribeLogAnalysisAccessSyncTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询 CLS 日志投递配置，按日志分类聚合，规则组嵌在分类下。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisCLSDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisCLSDeliveryResponse"/></returns>
+        public Task<DescribeLogAnalysisCLSDeliveryResponse> DescribeLogAnalysisCLSDelivery(DescribeLogAnalysisCLSDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisCLSDeliveryResponse>(req, "DescribeLogAnalysisCLSDelivery");
+        }
+
+        /// <summary>
+        /// 查询 CLS 日志投递配置，按日志分类聚合，规则组嵌在分类下。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisCLSDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisCLSDeliveryResponse"/></returns>
+        public DescribeLogAnalysisCLSDeliveryResponse DescribeLogAnalysisCLSDeliverySync(DescribeLogAnalysisCLSDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisCLSDeliveryResponse>(req, "DescribeLogAnalysisCLSDelivery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询日志类型
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisCategoryTreeRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisCategoryTreeResponse"/></returns>
+        public Task<DescribeLogAnalysisCategoryTreeResponse> DescribeLogAnalysisCategoryTree(DescribeLogAnalysisCategoryTreeRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisCategoryTreeResponse>(req, "DescribeLogAnalysisCategoryTree");
+        }
+
+        /// <summary>
+        /// 查询日志类型
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisCategoryTreeRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisCategoryTreeResponse"/></returns>
+        public DescribeLogAnalysisCategoryTreeResponse DescribeLogAnalysisCategoryTreeSync(DescribeLogAnalysisCategoryTreeRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisCategoryTreeResponse>(req, "DescribeLogAnalysisCategoryTree")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询 Kafka 日志投递配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaDeliveryResponse"/></returns>
+        public Task<DescribeLogAnalysisKafkaDeliveryResponse> DescribeLogAnalysisKafkaDelivery(DescribeLogAnalysisKafkaDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaDeliveryResponse>(req, "DescribeLogAnalysisKafkaDelivery");
+        }
+
+        /// <summary>
+        /// 查询 Kafka 日志投递配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaDeliveryResponse"/></returns>
+        public DescribeLogAnalysisKafkaDeliveryResponse DescribeLogAnalysisKafkaDeliverySync(DescribeLogAnalysisKafkaDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaDeliveryResponse>(req, "DescribeLogAnalysisKafkaDelivery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询当前账号下运行中的 CKafka 实例列表，结果覆盖 CKafka 支持的多个地域。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaInstancesRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaInstancesResponse"/></returns>
+        public Task<DescribeLogAnalysisKafkaInstancesResponse> DescribeLogAnalysisKafkaInstances(DescribeLogAnalysisKafkaInstancesRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaInstancesResponse>(req, "DescribeLogAnalysisKafkaInstances");
+        }
+
+        /// <summary>
+        /// 查询当前账号下运行中的 CKafka 实例列表，结果覆盖 CKafka 支持的多个地域。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaInstancesRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaInstancesResponse"/></returns>
+        public DescribeLogAnalysisKafkaInstancesResponse DescribeLogAnalysisKafkaInstancesSync(DescribeLogAnalysisKafkaInstancesRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaInstancesResponse>(req, "DescribeLogAnalysisKafkaInstances")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询指定地域 CKafka 实例的路由配置，并按接入方式返回接入地址及认证信息。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaRoutersRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaRoutersResponse"/></returns>
+        public Task<DescribeLogAnalysisKafkaRoutersResponse> DescribeLogAnalysisKafkaRouters(DescribeLogAnalysisKafkaRoutersRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaRoutersResponse>(req, "DescribeLogAnalysisKafkaRouters");
+        }
+
+        /// <summary>
+        /// 查询指定地域 CKafka 实例的路由配置，并按接入方式返回接入地址及认证信息。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaRoutersRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaRoutersResponse"/></returns>
+        public DescribeLogAnalysisKafkaRoutersResponse DescribeLogAnalysisKafkaRoutersSync(DescribeLogAnalysisKafkaRoutersRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaRoutersResponse>(req, "DescribeLogAnalysisKafkaRouters")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询指定地域 CKafka 实例中的 Topic 列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaTopicsRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaTopicsResponse"/></returns>
+        public Task<DescribeLogAnalysisKafkaTopicsResponse> DescribeLogAnalysisKafkaTopics(DescribeLogAnalysisKafkaTopicsRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaTopicsResponse>(req, "DescribeLogAnalysisKafkaTopics");
+        }
+
+        /// <summary>
+        /// 查询指定地域 CKafka 实例中的 Topic 列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisKafkaTopicsRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisKafkaTopicsResponse"/></returns>
+        public DescribeLogAnalysisKafkaTopicsResponse DescribeLogAnalysisKafkaTopicsSync(DescribeLogAnalysisKafkaTopicsRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisKafkaTopicsResponse>(req, "DescribeLogAnalysisKafkaTopics")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询日志分析的整体权益信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisPayInfoRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisPayInfoResponse"/></returns>
+        public Task<DescribeLogAnalysisPayInfoResponse> DescribeLogAnalysisPayInfo(DescribeLogAnalysisPayInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisPayInfoResponse>(req, "DescribeLogAnalysisPayInfo");
+        }
+
+        /// <summary>
+        /// 查询日志分析的整体权益信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisPayInfoRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisPayInfoResponse"/></returns>
+        public DescribeLogAnalysisPayInfoResponse DescribeLogAnalysisPayInfoSync(DescribeLogAnalysisPayInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisPayInfoResponse>(req, "DescribeLogAnalysisPayInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取当前账号的 SPLUNK 投递配置（仅目标地址类配置）及投递的日志类型开关
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisSplunkDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisSplunkDeliveryResponse"/></returns>
+        public Task<DescribeLogAnalysisSplunkDeliveryResponse> DescribeLogAnalysisSplunkDelivery(DescribeLogAnalysisSplunkDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisSplunkDeliveryResponse>(req, "DescribeLogAnalysisSplunkDelivery");
+        }
+
+        /// <summary>
+        /// 获取当前账号的 SPLUNK 投递配置（仅目标地址类配置）及投递的日志类型开关
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisSplunkDeliveryRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisSplunkDeliveryResponse"/></returns>
+        public DescribeLogAnalysisSplunkDeliveryResponse DescribeLogAnalysisSplunkDeliverySync(DescribeLogAnalysisSplunkDeliveryRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisSplunkDeliveryResponse>(req, "DescribeLogAnalysisSplunkDelivery")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询日志中心存储语言配置列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisStorageLanguageRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisStorageLanguageResponse"/></returns>
+        public Task<DescribeLogAnalysisStorageLanguageResponse> DescribeLogAnalysisStorageLanguage(DescribeLogAnalysisStorageLanguageRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisStorageLanguageResponse>(req, "DescribeLogAnalysisStorageLanguage");
+        }
+
+        /// <summary>
+        /// 查询日志中心存储语言配置列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisStorageLanguageRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisStorageLanguageResponse"/></returns>
+        public DescribeLogAnalysisStorageLanguageResponse DescribeLogAnalysisStorageLanguageSync(DescribeLogAnalysisStorageLanguageRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisStorageLanguageResponse>(req, "DescribeLogAnalysisStorageLanguage")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 获取用户日志存储地域
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisStoreRegionRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisStoreRegionResponse"/></returns>
+        public Task<DescribeLogAnalysisStoreRegionResponse> DescribeLogAnalysisStoreRegion(DescribeLogAnalysisStoreRegionRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisStoreRegionResponse>(req, "DescribeLogAnalysisStoreRegion");
+        }
+
+        /// <summary>
+        /// 获取用户日志存储地域
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisStoreRegionRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisStoreRegionResponse"/></returns>
+        public DescribeLogAnalysisStoreRegionResponse DescribeLogAnalysisStoreRegionSync(DescribeLogAnalysisStoreRegionRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisStoreRegionResponse>(req, "DescribeLogAnalysisStoreRegion")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -10763,6 +11141,48 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 网络扫描用户配额信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeNetScanQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeNetScanQuotaInfoResponse"/></returns>
+        public Task<DescribeNetScanQuotaInfoResponse> DescribeNetScanQuotaInfo(DescribeNetScanQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeNetScanQuotaInfoResponse>(req, "DescribeNetScanQuotaInfo");
+        }
+
+        /// <summary>
+        /// 网络扫描用户配额信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeNetScanQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeNetScanQuotaInfoResponse"/></returns>
+        public DescribeNetScanQuotaInfoResponse DescribeNetScanQuotaInfoSync(DescribeNetScanQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeNetScanQuotaInfoResponse>(req, "DescribeNetScanQuotaInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询单条漏洞风险详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeNetScanVulRiskDetailRequest"/></param>
+        /// <returns><see cref="DescribeNetScanVulRiskDetailResponse"/></returns>
+        public Task<DescribeNetScanVulRiskDetailResponse> DescribeNetScanVulRiskDetail(DescribeNetScanVulRiskDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeNetScanVulRiskDetailResponse>(req, "DescribeNetScanVulRiskDetail");
+        }
+
+        /// <summary>
+        /// 查询单条漏洞风险详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeNetScanVulRiskDetailRequest"/></param>
+        /// <returns><see cref="DescribeNetScanVulRiskDetailResponse"/></returns>
+        public DescribeNetScanVulRiskDetailResponse DescribeNetScanVulRiskDetailSync(DescribeNetScanVulRiskDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeNetScanVulRiskDetailResponse>(req, "DescribeNetScanVulRiskDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询客户端离线时长
         /// </summary>
         /// <param name="req"><see cref="DescribeNotifyAgentOfflineDurationRequest"/></param>
@@ -10864,6 +11284,43 @@ namespace TencentCloud.Csip.V20221121
         public DescribeNotifySettingAlertResponse DescribeNotifySettingAlertSync(DescribeNotifySettingAlertRequest req)
         {
             return InternalRequestAsync<DescribeNotifySettingAlertResponse>(req, "DescribeNotifySettingAlert")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询当前账号所属集团的自动共享配置，用于「集团自动共享」配置弹窗回显。
+        /// 
+        /// 返回自动共享开关、作为共享来源的订单账号、共享账号范围，以及统一共享模块的开启状态与可选的订单账号列表。共享配额的配额数值与共享关系请调用 DescribeShareQuotaInfo 查询。
+        /// 
+        /// 补充说明：
+        /// 1. 仅管理员或委派管理员可调用，普通成员调用返回操作无权限；当前账号未加入任何集团时返回参数错误；
+        /// 2. 配置归属集团由当前登录账号定位，无需传入成员；
+        /// 3. 未保存过配置时不报错，返回关闭状态及以当前账号为订单账号的默认配置，查询不会创建配置记录；
+        /// 4. 已保存的订单账号退出集团或不再是管理员时，OwnerInvalidReason 返回失效原因，自动共享暂停执行，原配置照常回显，需重新选择订单账号后保存。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeOrganizationAutoShareConfigRequest"/></param>
+        /// <returns><see cref="DescribeOrganizationAutoShareConfigResponse"/></returns>
+        public Task<DescribeOrganizationAutoShareConfigResponse> DescribeOrganizationAutoShareConfig(DescribeOrganizationAutoShareConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeOrganizationAutoShareConfigResponse>(req, "DescribeOrganizationAutoShareConfig");
+        }
+
+        /// <summary>
+        /// 查询当前账号所属集团的自动共享配置，用于「集团自动共享」配置弹窗回显。
+        /// 
+        /// 返回自动共享开关、作为共享来源的订单账号、共享账号范围，以及统一共享模块的开启状态与可选的订单账号列表。共享配额的配额数值与共享关系请调用 DescribeShareQuotaInfo 查询。
+        /// 
+        /// 补充说明：
+        /// 1. 仅管理员或委派管理员可调用，普通成员调用返回操作无权限；当前账号未加入任何集团时返回参数错误；
+        /// 2. 配置归属集团由当前登录账号定位，无需传入成员；
+        /// 3. 未保存过配置时不报错，返回关闭状态及以当前账号为订单账号的默认配置，查询不会创建配置记录；
+        /// 4. 已保存的订单账号退出集团或不再是管理员时，OwnerInvalidReason 返回失效原因，自动共享暂停执行，原配置照常回显，需重新选择订单账号后保存。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeOrganizationAutoShareConfigRequest"/></param>
+        /// <returns><see cref="DescribeOrganizationAutoShareConfigResponse"/></returns>
+        public DescribeOrganizationAutoShareConfigResponse DescribeOrganizationAutoShareConfigSync(DescribeOrganizationAutoShareConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeOrganizationAutoShareConfigResponse>(req, "DescribeOrganizationAutoShareConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -11435,6 +11892,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 风险中心周期扫描计划
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskCenterScanPlansRequest"/></param>
+        /// <returns><see cref="DescribeRiskCenterScanPlansResponse"/></returns>
+        public Task<DescribeRiskCenterScanPlansResponse> DescribeRiskCenterScanPlans(DescribeRiskCenterScanPlansRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskCenterScanPlansResponse>(req, "DescribeRiskCenterScanPlans");
+        }
+
+        /// <summary>
+        /// 风险中心周期扫描计划
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskCenterScanPlansRequest"/></param>
+        /// <returns><see cref="DescribeRiskCenterScanPlansResponse"/></returns>
+        public DescribeRiskCenterScanPlansResponse DescribeRiskCenterScanPlansSync(DescribeRiskCenterScanPlansRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskCenterScanPlansResponse>(req, "DescribeRiskCenterScanPlans")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 获取风险服务列表
         /// </summary>
         /// <param name="req"><see cref="DescribeRiskCenterServerRiskListRequest"/></param>
@@ -11578,6 +12056,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeRiskRuleDetailResponse DescribeRiskRuleDetailSync(DescribeRiskRuleDetailRequest req)
         {
             return InternalRequestAsync<DescribeRiskRuleDetailResponse>(req, "DescribeRiskRuleDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询风险规则自定义阈值表单及所选账号的当前配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskRuleParamsRequest"/></param>
+        /// <returns><see cref="DescribeRiskRuleParamsResponse"/></returns>
+        public Task<DescribeRiskRuleParamsResponse> DescribeRiskRuleParams(DescribeRiskRuleParamsRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskRuleParamsResponse>(req, "DescribeRiskRuleParams");
+        }
+
+        /// <summary>
+        /// 查询风险规则自定义阈值表单及所选账号的当前配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRiskRuleParamsRequest"/></param>
+        /// <returns><see cref="DescribeRiskRuleParamsResponse"/></returns>
+        public DescribeRiskRuleParamsResponse DescribeRiskRuleParamsSync(DescribeRiskRuleParamsRequest req)
+        {
+            return InternalRequestAsync<DescribeRiskRuleParamsResponse>(req, "DescribeRiskRuleParams")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12023,6 +12522,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 获取指定扫描任务ID对应任务信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeScanTaskStatusRequest"/></param>
+        /// <returns><see cref="DescribeScanTaskStatusResponse"/></returns>
+        public Task<DescribeScanTaskStatusResponse> DescribeScanTaskStatus(DescribeScanTaskStatusRequest req)
+        {
+            return InternalRequestAsync<DescribeScanTaskStatusResponse>(req, "DescribeScanTaskStatus");
+        }
+
+        /// <summary>
+        /// 获取指定扫描任务ID对应任务信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeScanTaskStatusRequest"/></param>
+        /// <returns><see cref="DescribeScanTaskStatusResponse"/></returns>
+        public DescribeScanTaskStatusResponse DescribeScanTaskStatusSync(DescribeScanTaskStatusRequest req)
+        {
+            return InternalRequestAsync<DescribeScanTaskStatusResponse>(req, "DescribeScanTaskStatus")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询腾讯云SCF自定义域名端点列表
         /// </summary>
         /// <param name="req"><see cref="DescribeScfCustomDomainEndpointsRequest"/></param>
@@ -12061,6 +12581,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeSearchBugInfoResponse DescribeSearchBugInfoSync(DescribeSearchBugInfoRequest req)
         {
             return InternalRequestAsync<DescribeSearchBugInfoResponse>(req, "DescribeSearchBugInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 根据安全组ID查询绑定了该安全组的云服务器（CVM）实例ID列表，用于安全组详情展示“关联实例”场景。仅支持腾讯云，结果按当前账号（含集团账号成员）可见范围过滤，单次最多返回2000个实例ID。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSecurityGroupBindCVMsRequest"/></param>
+        /// <returns><see cref="DescribeSecurityGroupBindCVMsResponse"/></returns>
+        public Task<DescribeSecurityGroupBindCVMsResponse> DescribeSecurityGroupBindCVMs(DescribeSecurityGroupBindCVMsRequest req)
+        {
+            return InternalRequestAsync<DescribeSecurityGroupBindCVMsResponse>(req, "DescribeSecurityGroupBindCVMs");
+        }
+
+        /// <summary>
+        /// 根据安全组ID查询绑定了该安全组的云服务器（CVM）实例ID列表，用于安全组详情展示“关联实例”场景。仅支持腾讯云，结果按当前账号（含集团账号成员）可见范围过滤，单次最多返回2000个实例ID。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSecurityGroupBindCVMsRequest"/></param>
+        /// <returns><see cref="DescribeSecurityGroupBindCVMsResponse"/></returns>
+        public DescribeSecurityGroupBindCVMsResponse DescribeSecurityGroupBindCVMsSync(DescribeSecurityGroupBindCVMsRequest req)
+        {
+            return InternalRequestAsync<DescribeSecurityGroupBindCVMsResponse>(req, "DescribeSecurityGroupBindCVMs")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12632,6 +13173,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 获取账号安全湖信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserSecurityLakeInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserSecurityLakeInfoListResponse"/></returns>
+        public Task<DescribeUserSecurityLakeInfoListResponse> DescribeUserSecurityLakeInfoList(DescribeUserSecurityLakeInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserSecurityLakeInfoListResponse>(req, "DescribeUserSecurityLakeInfoList");
+        }
+
+        /// <summary>
+        /// 获取账号安全湖信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserSecurityLakeInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserSecurityLakeInfoListResponse"/></returns>
+        public DescribeUserSecurityLakeInfoListResponse DescribeUserSecurityLakeInfoListSync(DescribeUserSecurityLakeInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserSecurityLakeInfoListResponse>(req, "DescribeUserSecurityLakeInfoList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 新安全中心风险中心-漏洞列表
         /// </summary>
         /// <param name="req"><see cref="DescribeVULListRequest"/></param>
@@ -12796,6 +13358,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeVulFixRecommendListResponse DescribeVulFixRecommendListSync(DescribeVulFixRecommendListRequest req)
         {
             return InternalRequestAsync<DescribeVulFixRecommendListResponse>(req, "DescribeVulFixRecommendList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 在提交漏洞修复任务前，检查所选LH主机的快照套餐能力、主账号共享快照配额及近期可复用快照。CVM不做快照数量配额检查。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVulFixSnapshotPreCheckRequest"/></param>
+        /// <returns><see cref="DescribeVulFixSnapshotPreCheckResponse"/></returns>
+        public Task<DescribeVulFixSnapshotPreCheckResponse> DescribeVulFixSnapshotPreCheck(DescribeVulFixSnapshotPreCheckRequest req)
+        {
+            return InternalRequestAsync<DescribeVulFixSnapshotPreCheckResponse>(req, "DescribeVulFixSnapshotPreCheck");
+        }
+
+        /// <summary>
+        /// 在提交漏洞修复任务前，检查所选LH主机的快照套餐能力、主账号共享快照配额及近期可复用快照。CVM不做快照数量配额检查。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeVulFixSnapshotPreCheckRequest"/></param>
+        /// <returns><see cref="DescribeVulFixSnapshotPreCheckResponse"/></returns>
+        public DescribeVulFixSnapshotPreCheckResponse DescribeVulFixSnapshotPreCheckSync(DescribeVulFixSnapshotPreCheckRequest req)
+        {
+            return InternalRequestAsync<DescribeVulFixSnapshotPreCheckResponse>(req, "DescribeVulFixSnapshotPreCheck")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -13496,6 +14079,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 按需修改自定义参数和两类模式的机器归属；四组 实例 ID 合计去重后最多 3000 台。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentRunModePolicyRequest"/></param>
+        /// <returns><see cref="ModifyAgentRunModePolicyResponse"/></returns>
+        public Task<ModifyAgentRunModePolicyResponse> ModifyAgentRunModePolicy(ModifyAgentRunModePolicyRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentRunModePolicyResponse>(req, "ModifyAgentRunModePolicy");
+        }
+
+        /// <summary>
+        /// 按需修改自定义参数和两类模式的机器归属；四组 实例 ID 合计去重后最多 3000 台。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentRunModePolicyRequest"/></param>
+        /// <returns><see cref="ModifyAgentRunModePolicyResponse"/></returns>
+        public ModifyAgentRunModePolicyResponse ModifyAgentRunModePolicySync(ModifyAgentRunModePolicyRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentRunModePolicyResponse>(req, "ModifyAgentRunModePolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改客户端运行策略（策略组），支持设置自定义策略及关联机器列表
         /// </summary>
         /// <param name="req"><see cref="ModifyAgentRunPolicyRequest"/></param>
@@ -13513,6 +14117,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyAgentRunPolicyResponse ModifyAgentRunPolicySync(ModifyAgentRunPolicyRequest req)
         {
             return InternalRequestAsync<ModifyAgentRunPolicyResponse>(req, "ModifyAgentRunPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 按需修改 CSC 独立客户端配置和日志采集资产范围，与 DescribeAgentSecurityConfig 配套使用。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentSecurityConfigRequest"/></param>
+        /// <returns><see cref="ModifyAgentSecurityConfigResponse"/></returns>
+        public Task<ModifyAgentSecurityConfigResponse> ModifyAgentSecurityConfig(ModifyAgentSecurityConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentSecurityConfigResponse>(req, "ModifyAgentSecurityConfig");
+        }
+
+        /// <summary>
+        /// 按需修改 CSC 独立客户端配置和日志采集资产范围，与 DescribeAgentSecurityConfig 配套使用。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAgentSecurityConfigRequest"/></param>
+        /// <returns><see cref="ModifyAgentSecurityConfigResponse"/></returns>
+        public ModifyAgentSecurityConfigResponse ModifyAgentSecurityConfigSync(ModifyAgentSecurityConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyAgentSecurityConfigResponse>(req, "ModifyAgentSecurityConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -14101,6 +14726,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyCspmShardConfigResponse ModifyCspmShardConfigSync(ModifyCspmShardConfigRequest req)
         {
             return InternalRequestAsync<ModifyCspmShardConfigResponse>(req, "ModifyCspmShardConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 编辑sdl共享账号
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDisableShareSecurityLakeRequest"/></param>
+        /// <returns><see cref="ModifyDisableShareSecurityLakeResponse"/></returns>
+        public Task<ModifyDisableShareSecurityLakeResponse> ModifyDisableShareSecurityLake(ModifyDisableShareSecurityLakeRequest req)
+        {
+            return InternalRequestAsync<ModifyDisableShareSecurityLakeResponse>(req, "ModifyDisableShareSecurityLake");
+        }
+
+        /// <summary>
+        /// 编辑sdl共享账号
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDisableShareSecurityLakeRequest"/></param>
+        /// <returns><see cref="ModifyDisableShareSecurityLakeResponse"/></returns>
+        public ModifyDisableShareSecurityLakeResponse ModifyDisableShareSecurityLakeSync(ModifyDisableShareSecurityLakeRequest req)
+        {
+            return InternalRequestAsync<ModifyDisableShareSecurityLakeResponse>(req, "ModifyDisableShareSecurityLake")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -14903,6 +15549,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 编辑sdl共享账号
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEnableShareSecurityLakeRequest"/></param>
+        /// <returns><see cref="ModifyEnableShareSecurityLakeResponse"/></returns>
+        public Task<ModifyEnableShareSecurityLakeResponse> ModifyEnableShareSecurityLake(ModifyEnableShareSecurityLakeRequest req)
+        {
+            return InternalRequestAsync<ModifyEnableShareSecurityLakeResponse>(req, "ModifyEnableShareSecurityLake");
+        }
+
+        /// <summary>
+        /// 编辑sdl共享账号
+        /// </summary>
+        /// <param name="req"><see cref="ModifyEnableShareSecurityLakeRequest"/></param>
+        /// <returns><see cref="ModifyEnableShareSecurityLakeResponse"/></returns>
+        public ModifyEnableShareSecurityLakeResponse ModifyEnableShareSecurityLakeSync(ModifyEnableShareSecurityLakeRequest req)
+        {
+            return InternalRequestAsync<ModifyEnableShareSecurityLakeResponse>(req, "ModifyEnableShareSecurityLake")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 云边界自动打标-更新规则
         /// </summary>
         /// <param name="req"><see cref="ModifyExposureAutoTagRuleRequest"/></param>
@@ -15092,6 +15759,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 开启、修改或关闭当前集团的日志存储配置自动同步策略。开启后，除对当前符合条件的成员账号执行同步外，后续新纳管进集团的账号也将由后台定时任务自动同步源账号配置。关闭时仅需传入 Enabled=false。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisAccessAutoSyncConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisAccessAutoSyncConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisAccessAutoSyncConfigResponse> ModifyLogAnalysisAccessAutoSyncConfig(ModifyLogAnalysisAccessAutoSyncConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisAccessAutoSyncConfigResponse>(req, "ModifyLogAnalysisAccessAutoSyncConfig");
+        }
+
+        /// <summary>
+        /// 开启、修改或关闭当前集团的日志存储配置自动同步策略。开启后，除对当前符合条件的成员账号执行同步外，后续新纳管进集团的账号也将由后台定时任务自动同步源账号配置。关闭时仅需传入 Enabled=false。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisAccessAutoSyncConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisAccessAutoSyncConfigResponse"/></returns>
+        public ModifyLogAnalysisAccessAutoSyncConfigResponse ModifyLogAnalysisAccessAutoSyncConfigSync(ModifyLogAnalysisAccessAutoSyncConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisAccessAutoSyncConfigResponse>(req, "ModifyLogAnalysisAccessAutoSyncConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改日志接入概览信息
         /// </summary>
         /// <param name="req"><see cref="ModifyLogAnalysisAccessConfigRequest"/></param>
@@ -15113,6 +15801,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 保存CLS接入配置，只写接入账号；未接入时按当前用户建接入配置（即首次接入），已接入时更新member_appids
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisCLSDeliveryConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisCLSDeliveryConfigResponse> ModifyLogAnalysisCLSDeliveryConfig(ModifyLogAnalysisCLSDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryConfigResponse>(req, "ModifyLogAnalysisCLSDeliveryConfig");
+        }
+
+        /// <summary>
+        /// 保存CLS接入配置，只写接入账号；未接入时按当前用户建接入配置（即首次接入），已接入时更新member_appids
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisCLSDeliveryConfigResponse"/></returns>
+        public ModifyLogAnalysisCLSDeliveryConfigResponse ModifyLogAnalysisCLSDeliveryConfigSync(ModifyLogAnalysisCLSDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryConfigResponse>(req, "ModifyLogAnalysisCLSDeliveryConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 保存CLS投递规则
         /// </summary>
         /// <param name="req"><see cref="ModifyLogAnalysisCLSDeliveryDetailRequest"/></param>
@@ -15130,6 +15839,111 @@ namespace TencentCloud.Csip.V20221121
         public ModifyLogAnalysisCLSDeliveryDetailResponse ModifyLogAnalysisCLSDeliveryDetailSync(ModifyLogAnalysisCLSDeliveryDetailRequest req)
         {
             return InternalRequestAsync<ModifyLogAnalysisCLSDeliveryDetailResponse>(req, "ModifyLogAnalysisCLSDeliveryDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改日志分类的投递开关（kafka / cls / splunk），每个分类下全部投递规则组一起生效。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisDeliverySwitchRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisDeliverySwitchResponse"/></returns>
+        public Task<ModifyLogAnalysisDeliverySwitchResponse> ModifyLogAnalysisDeliverySwitch(ModifyLogAnalysisDeliverySwitchRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisDeliverySwitchResponse>(req, "ModifyLogAnalysisDeliverySwitch");
+        }
+
+        /// <summary>
+        /// 修改日志分类的投递开关（kafka / cls / splunk），每个分类下全部投递规则组一起生效。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisDeliverySwitchRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisDeliverySwitchResponse"/></returns>
+        public ModifyLogAnalysisDeliverySwitchResponse ModifyLogAnalysisDeliverySwitchSync(ModifyLogAnalysisDeliverySwitchRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisDeliverySwitchResponse>(req, "ModifyLogAnalysisDeliverySwitch")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 保存Kafka接入配置及投递规则
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisKafkaDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisKafkaDeliveryConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisKafkaDeliveryConfigResponse> ModifyLogAnalysisKafkaDeliveryConfig(ModifyLogAnalysisKafkaDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisKafkaDeliveryConfigResponse>(req, "ModifyLogAnalysisKafkaDeliveryConfig");
+        }
+
+        /// <summary>
+        /// 保存Kafka接入配置及投递规则
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisKafkaDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisKafkaDeliveryConfigResponse"/></returns>
+        public ModifyLogAnalysisKafkaDeliveryConfigResponse ModifyLogAnalysisKafkaDeliveryConfigSync(ModifyLogAnalysisKafkaDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisKafkaDeliveryConfigResponse>(req, "ModifyLogAnalysisKafkaDeliveryConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 保存Kafka投递规则
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisKafkaDeliveryDetailRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisKafkaDeliveryDetailResponse"/></returns>
+        public Task<ModifyLogAnalysisKafkaDeliveryDetailResponse> ModifyLogAnalysisKafkaDeliveryDetail(ModifyLogAnalysisKafkaDeliveryDetailRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisKafkaDeliveryDetailResponse>(req, "ModifyLogAnalysisKafkaDeliveryDetail");
+        }
+
+        /// <summary>
+        /// 保存Kafka投递规则
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisKafkaDeliveryDetailRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisKafkaDeliveryDetailResponse"/></returns>
+        public ModifyLogAnalysisKafkaDeliveryDetailResponse ModifyLogAnalysisKafkaDeliveryDetailSync(ModifyLogAnalysisKafkaDeliveryDetailRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisKafkaDeliveryDetailResponse>(req, "ModifyLogAnalysisKafkaDeliveryDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 保存 SPLUNK 投递配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisSplunkDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisSplunkDeliveryConfigResponse"/></returns>
+        public Task<ModifyLogAnalysisSplunkDeliveryConfigResponse> ModifyLogAnalysisSplunkDeliveryConfig(ModifyLogAnalysisSplunkDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisSplunkDeliveryConfigResponse>(req, "ModifyLogAnalysisSplunkDeliveryConfig");
+        }
+
+        /// <summary>
+        /// 保存 SPLUNK 投递配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisSplunkDeliveryConfigRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisSplunkDeliveryConfigResponse"/></returns>
+        public ModifyLogAnalysisSplunkDeliveryConfigResponse ModifyLogAnalysisSplunkDeliveryConfigSync(ModifyLogAnalysisSplunkDeliveryConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisSplunkDeliveryConfigResponse>(req, "ModifyLogAnalysisSplunkDeliveryConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改日志中心存储语言配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisStorageLanguageRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisStorageLanguageResponse"/></returns>
+        public Task<ModifyLogAnalysisStorageLanguageResponse> ModifyLogAnalysisStorageLanguage(ModifyLogAnalysisStorageLanguageRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisStorageLanguageResponse>(req, "ModifyLogAnalysisStorageLanguage");
+        }
+
+        /// <summary>
+        /// 修改日志中心存储语言配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLogAnalysisStorageLanguageRequest"/></param>
+        /// <returns><see cref="ModifyLogAnalysisStorageLanguageResponse"/></returns>
+        public ModifyLogAnalysisStorageLanguageResponse ModifyLogAnalysisStorageLanguageSync(ModifyLogAnalysisStorageLanguageRequest req)
+        {
+            return InternalRequestAsync<ModifyLogAnalysisStorageLanguageResponse>(req, "ModifyLogAnalysisStorageLanguage")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -15512,6 +16326,51 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 保存当前账号所属集团的自动共享配置，用于「集团自动共享」配置弹窗提交。
+        /// 
+        /// 开启或修改后，由后台按配置将指定订单账号的模块配额自动共享给范围内的集团成员账号；关闭仅停止后续自动共享，不撤销已产生的共享。
+        /// 
+        /// 补充说明：
+        /// 1. 仅管理员或委派管理员可调用，普通成员调用返回操作无权限；当前账号未加入任何集团时返回参数错误；
+        /// 2. 配置归属集团由当前登录账号定位，无需传入成员；
+        /// 3. 关闭时仅传入 Enabled=false，已保存的共享范围与模块配置会保留，重复关闭返回成功；
+        /// 4. 开启或修改时，OwnerAppID 需为当前集团的管理员或委派管理员账号，且可管理全部集团成员，仅管理部分成员的委派管理员返回操作无权限；AccountScope 为 ALL 时共享给全部集团账号，为 ADMIN 时仅共享给管理员和委派管理员；
+        /// 5. 提交的配置与已保存配置完全一致时不重复保存，直接返回成功；修改配置按提交内容整体生效，不追溯处理已产生的共享；
+        /// 6. 同一集团的配置同时被多个管理员修改时，后提交的请求可能因配置已被其他管理员修改而失败，请重新查询后再提交；
+        /// 7. 保存成功仅表示配置已保存，自动共享按配置逐步执行；再次调用 DescribeOrganizationAutoShareConfig 可确认最新配置；
+        /// 8. 仅支持上述统一共享模块，不支持 COS_AUDIT；请求包含不支持的模块时整体返回参数错误，不保存任何配置。COS 审计共享请通过 ModifyCosAuditMonitorAccount 接口维护。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyOrganizationAutoShareConfigRequest"/></param>
+        /// <returns><see cref="ModifyOrganizationAutoShareConfigResponse"/></returns>
+        public Task<ModifyOrganizationAutoShareConfigResponse> ModifyOrganizationAutoShareConfig(ModifyOrganizationAutoShareConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyOrganizationAutoShareConfigResponse>(req, "ModifyOrganizationAutoShareConfig");
+        }
+
+        /// <summary>
+        /// 保存当前账号所属集团的自动共享配置，用于「集团自动共享」配置弹窗提交。
+        /// 
+        /// 开启或修改后，由后台按配置将指定订单账号的模块配额自动共享给范围内的集团成员账号；关闭仅停止后续自动共享，不撤销已产生的共享。
+        /// 
+        /// 补充说明：
+        /// 1. 仅管理员或委派管理员可调用，普通成员调用返回操作无权限；当前账号未加入任何集团时返回参数错误；
+        /// 2. 配置归属集团由当前登录账号定位，无需传入成员；
+        /// 3. 关闭时仅传入 Enabled=false，已保存的共享范围与模块配置会保留，重复关闭返回成功；
+        /// 4. 开启或修改时，OwnerAppID 需为当前集团的管理员或委派管理员账号，且可管理全部集团成员，仅管理部分成员的委派管理员返回操作无权限；AccountScope 为 ALL 时共享给全部集团账号，为 ADMIN 时仅共享给管理员和委派管理员；
+        /// 5. 提交的配置与已保存配置完全一致时不重复保存，直接返回成功；修改配置按提交内容整体生效，不追溯处理已产生的共享；
+        /// 6. 同一集团的配置同时被多个管理员修改时，后提交的请求可能因配置已被其他管理员修改而失败，请重新查询后再提交；
+        /// 7. 保存成功仅表示配置已保存，自动共享按配置逐步执行；再次调用 DescribeOrganizationAutoShareConfig 可确认最新配置；
+        /// 8. 仅支持上述统一共享模块，不支持 COS_AUDIT；请求包含不支持的模块时整体返回参数错误，不保存任何配置。COS 审计共享请通过 ModifyCosAuditMonitorAccount 接口维护。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyOrganizationAutoShareConfigRequest"/></param>
+        /// <returns><see cref="ModifyOrganizationAutoShareConfigResponse"/></returns>
+        public ModifyOrganizationAutoShareConfigResponse ModifyOrganizationAutoShareConfigSync(ModifyOrganizationAutoShareConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyOrganizationAutoShareConfigResponse>(req, "ModifyOrganizationAutoShareConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改自动扩容配置（多模块可扩展，本期仅主机安全模块）。
         /// 
         /// 「自动扩容」为面向用户的对外概念，等价于底层自动加购(auto_repurchase)：当账号有新增资产时，自动加购所需授权。
@@ -15698,6 +16557,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 修改风险规则自定义阈值
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRiskRuleParamsRequest"/></param>
+        /// <returns><see cref="ModifyRiskRuleParamsResponse"/></returns>
+        public Task<ModifyRiskRuleParamsResponse> ModifyRiskRuleParams(ModifyRiskRuleParamsRequest req)
+        {
+            return InternalRequestAsync<ModifyRiskRuleParamsResponse>(req, "ModifyRiskRuleParams");
+        }
+
+        /// <summary>
+        /// 修改风险规则自定义阈值
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRiskRuleParamsRequest"/></param>
+        /// <returns><see cref="ModifyRiskRuleParamsResponse"/></returns>
+        public ModifyRiskRuleParamsResponse ModifyRiskRuleParamsSync(ModifyRiskRuleParamsRequest req)
+        {
+            return InternalRequestAsync<ModifyRiskRuleParamsResponse>(req, "ModifyRiskRuleParams")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 更新周期扫描计划
         /// </summary>
         /// <param name="req"><see cref="ModifyRiskScanCronConfigRequest"/></param>
@@ -15778,6 +16658,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifySandboxAlertStatusResponse ModifySandboxAlertStatusSync(ModifySandboxAlertStatusRequest req)
         {
             return InternalRequestAsync<ModifySandboxAlertStatusResponse>(req, "ModifySandboxAlertStatus")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量设置主机 AI Agent 的沙箱 hook 自动注入开关，控制策略是否下发启用 hook 的配置。
+        /// </summary>
+        /// <param name="req"><see cref="ModifySandboxAutoHookSwitchRequest"/></param>
+        /// <returns><see cref="ModifySandboxAutoHookSwitchResponse"/></returns>
+        public Task<ModifySandboxAutoHookSwitchResponse> ModifySandboxAutoHookSwitch(ModifySandboxAutoHookSwitchRequest req)
+        {
+            return InternalRequestAsync<ModifySandboxAutoHookSwitchResponse>(req, "ModifySandboxAutoHookSwitch");
+        }
+
+        /// <summary>
+        /// 批量设置主机 AI Agent 的沙箱 hook 自动注入开关，控制策略是否下发启用 hook 的配置。
+        /// </summary>
+        /// <param name="req"><see cref="ModifySandboxAutoHookSwitchRequest"/></param>
+        /// <returns><see cref="ModifySandboxAutoHookSwitchResponse"/></returns>
+        public ModifySandboxAutoHookSwitchResponse ModifySandboxAutoHookSwitchSync(ModifySandboxAutoHookSwitchRequest req)
+        {
+            return InternalRequestAsync<ModifySandboxAutoHookSwitchResponse>(req, "ModifySandboxAutoHookSwitch")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -16702,6 +17603,27 @@ namespace TencentCloud.Csip.V20221121
         public SyncImageRegistryResponse SyncImageRegistrySync(SyncImageRegistryRequest req)
         {
             return InternalRequestAsync<SyncImageRegistryResponse>(req, "SyncImageRegistry")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 同步日志接入配置
+        /// </summary>
+        /// <param name="req"><see cref="SyncLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="SyncLogAnalysisAccessConfigResponse"/></returns>
+        public Task<SyncLogAnalysisAccessConfigResponse> SyncLogAnalysisAccessConfig(SyncLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<SyncLogAnalysisAccessConfigResponse>(req, "SyncLogAnalysisAccessConfig");
+        }
+
+        /// <summary>
+        /// 同步日志接入配置
+        /// </summary>
+        /// <param name="req"><see cref="SyncLogAnalysisAccessConfigRequest"/></param>
+        /// <returns><see cref="SyncLogAnalysisAccessConfigResponse"/></returns>
+        public SyncLogAnalysisAccessConfigResponse SyncLogAnalysisAccessConfigSync(SyncLogAnalysisAccessConfigRequest req)
+        {
+            return InternalRequestAsync<SyncLogAnalysisAccessConfigResponse>(req, "SyncLogAnalysisAccessConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

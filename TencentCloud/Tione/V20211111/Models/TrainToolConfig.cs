@@ -40,6 +40,12 @@ namespace TencentCloud.Tione.V20211111.Models
         [Newtonsoft.Json.JsonProperty("LogHangTimeoutInMinute")]
         public ulong? LogHangTimeoutInMinute{ get; set; }
 
+        /// <summary>
+        /// <p>是否开启训练诊断</p><p>默认值：false</p><p>只能在创建任务时指定，运行中不可修改；任务重启沿用创建时的值。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EnableProfiling")]
+        public bool? EnableProfiling{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -49,6 +55,7 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "EnableHangMonitor", this.EnableHangMonitor);
             this.SetParamArraySimple(map, prefix + "HangMonitorNodes.", this.HangMonitorNodes);
             this.SetParamSimple(map, prefix + "LogHangTimeoutInMinute", this.LogHangTimeoutInMinute);
+            this.SetParamSimple(map, prefix + "EnableProfiling", this.EnableProfiling);
         }
     }
 }

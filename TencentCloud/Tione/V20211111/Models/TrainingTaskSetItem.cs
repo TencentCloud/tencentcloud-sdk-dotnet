@@ -211,6 +211,12 @@ namespace TencentCloud.Tione.V20211111.Models
         [Newtonsoft.Json.JsonProperty("LatestOperatorInfo")]
         public OperatorInfo LatestOperatorInfo{ get; set; }
 
+        /// <summary>
+        /// <p>训练任务最新实例ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LatestInstanceId")]
+        public string LatestInstanceId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -246,6 +252,7 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "AppId", this.AppId);
             this.SetParamArrayObj(map, prefix + "Envs.", this.Envs);
             this.SetParamObj(map, prefix + "LatestOperatorInfo.", this.LatestOperatorInfo);
+            this.SetParamSimple(map, prefix + "LatestInstanceId", this.LatestInstanceId);
         }
     }
 }

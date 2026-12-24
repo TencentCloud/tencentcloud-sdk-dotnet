@@ -33,78 +33,91 @@ namespace TencentCloud.Vm.V20210922.Models
         /// 该字段与账号ID参数（UserId）配合使用可确定唯一账号。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccountType")]
+        [System.Obsolete]
         public string AccountType{ get; set; }
 
         /// <summary>
         /// 用户昵称
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Nickname")]
+        [System.Obsolete]
         public string Nickname{ get; set; }
 
         /// <summary>
         /// 性别 默认0 未知 1 男性 2 女性
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Gender")]
+        [System.Obsolete]
         public ulong? Gender{ get; set; }
 
         /// <summary>
         /// 年龄 默认0 未知
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Age")]
+        [System.Obsolete]
         public ulong? Age{ get; set; }
 
         /// <summary>
         /// 用户等级，默认0 未知 1 低 2 中 3 高
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Level")]
+        [System.Obsolete]
         public ulong? Level{ get; set; }
 
         /// <summary>
         /// 手机号
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Phone")]
+        [System.Obsolete]
         public string Phone{ get; set; }
 
         /// <summary>
         /// 用户简介，长度不超过5000字
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Desc")]
+        [System.Obsolete]
         public string Desc{ get; set; }
 
         /// <summary>
         /// 用户头像图片链接
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HeadUrl")]
+        [System.Obsolete]
         public string HeadUrl{ get; set; }
 
         /// <summary>
         /// 群聊场景房间ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RoomId")]
+        [System.Obsolete]
         public string RoomId{ get; set; }
 
         /// <summary>
         /// 群聊场景群ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GroupId")]
+        [System.Obsolete]
         public string GroupId{ get; set; }
 
         /// <summary>
         /// 群聊场景群用户数
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GroupSize")]
+        [System.Obsolete]
         public long? GroupSize{ get; set; }
 
         /// <summary>
         /// 消息接收者ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReceiverId")]
+        [System.Obsolete]
         public string ReceiverId{ get; set; }
 
         /// <summary>
         /// 消息生成时间，毫秒
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SendTime")]
+        [System.Obsolete]
         public string SendTime{ get; set; }
 
 

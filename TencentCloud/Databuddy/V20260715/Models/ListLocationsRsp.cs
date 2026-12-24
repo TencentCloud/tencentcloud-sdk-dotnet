@@ -46,6 +46,18 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("Items")]
         public ListLocationItem[] Items{ get; set; }
 
+        /// <summary>
+        /// 当前页码，与请求 PageNumber 一致，从1开始；请求未设置时回填默认值1
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PageNumber")]
+        public long? PageNumber{ get; set; }
+
+        /// <summary>
+        /// 当前页大小，与请求 PageSize 一致；请求未设置时回填默认值10
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PageSize")]
+        public long? PageSize{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -56,6 +68,8 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "TotalCount", this.TotalCount);
             this.SetParamSimple(map, prefix + "SnapshotId", this.SnapshotId);
             this.SetParamArrayObj(map, prefix + "Items.", this.Items);
+            this.SetParamSimple(map, prefix + "PageNumber", this.PageNumber);
+            this.SetParamSimple(map, prefix + "PageSize", this.PageSize);
         }
     }
 }

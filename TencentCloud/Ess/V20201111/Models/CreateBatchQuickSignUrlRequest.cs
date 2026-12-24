@@ -124,6 +124,12 @@ namespace TencentCloud.Ess.V20201111.Models
         [Newtonsoft.Json.JsonProperty("ExpiredOn")]
         public long? ExpiredOn{ get; set; }
 
+        /// <summary>
+        /// <p>批量签署场景下，是否跳过列表页，直接展示合同详情页。<br> <ul><li>false：(默认) 展示列表页 </li> <li>true : 跳过列表页。</li></ul></p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("JumpToDetail")]
+        public bool? JumpToDetail{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -147,6 +153,7 @@ namespace TencentCloud.Ess.V20201111.Models
             this.SetParamObj(map, prefix + "PresetApproverInfo.", this.PresetApproverInfo);
             this.SetParamSimple(map, prefix + "CanSkipReadFlow", this.CanSkipReadFlow);
             this.SetParamSimple(map, prefix + "ExpiredOn", this.ExpiredOn);
+            this.SetParamSimple(map, prefix + "JumpToDetail", this.JumpToDetail);
         }
     }
 }

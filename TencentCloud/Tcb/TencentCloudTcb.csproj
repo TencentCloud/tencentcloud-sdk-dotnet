@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{595222B7-5CB7-3D99-999E-AB13EC4D4012}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1555</VersionPrefix>
+    <VersionPrefix>3.0.1558</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -246,6 +246,8 @@
     <Compile Include="V20180608\Models\DescribeMySQLClusterDetailResponse.cs" />
     <Compile Include="V20180608\Models\DescribeMySQLTaskStatusRequest.cs" />
     <Compile Include="V20180608\Models\DescribeMySQLTaskStatusResponse.cs" />
+    <Compile Include="V20180608\Models\DescribePGRealtimeSettingsRequest.cs" />
+    <Compile Include="V20180608\Models\DescribePGRealtimeSettingsResponse.cs" />
     <Compile Include="V20180608\Models\DescribePGUserMigrationRequest.cs" />
     <Compile Include="V20180608\Models\DescribePGUserMigrationResponse.cs" />
     <Compile Include="V20180608\Models\DescribePlatformAccountCircleRequest.cs" />
@@ -400,6 +402,8 @@
     <Compile Include="V20180608\Models\ModifyLoginConfigResponse.cs" />
     <Compile Include="V20180608\Models\ModifyPGInstanceSpecRequest.cs" />
     <Compile Include="V20180608\Models\ModifyPGInstanceSpecResponse.cs" />
+    <Compile Include="V20180608\Models\ModifyPGRealtimeSettingsRequest.cs" />
+    <Compile Include="V20180608\Models\ModifyPGRealtimeSettingsResponse.cs" />
     <Compile Include="V20180608\Models\ModifyPlatformEnvRequest.cs" />
     <Compile Include="V20180608\Models\ModifyPlatformEnvResponse.cs" />
     <Compile Include="V20180608\Models\ModifyPlatformHTTPServiceRouteRequest.cs" />

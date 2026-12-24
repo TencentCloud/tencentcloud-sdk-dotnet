@@ -64,6 +64,18 @@ namespace TencentCloud.Ess.V20201111.Models
         [Newtonsoft.Json.JsonProperty("AuthorizeTime")]
         public long? AuthorizeTime{ get; set; }
 
+        /// <summary>
+        /// <p>授权印章id（仅当授权方式为印章授权时有值）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SealIds")]
+        public string[] SealIds{ get; set; }
+
+        /// <summary>
+        /// <p>授权印章类型（仅当授权方式为印章类型授权时有值）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SealTypes")]
+        public string[] SealTypes{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -77,6 +89,8 @@ namespace TencentCloud.Ess.V20201111.Models
             this.SetParamSimple(map, prefix + "TemplateId", this.TemplateId);
             this.SetParamSimple(map, prefix + "TemplateName", this.TemplateName);
             this.SetParamSimple(map, prefix + "AuthorizeTime", this.AuthorizeTime);
+            this.SetParamArraySimple(map, prefix + "SealIds.", this.SealIds);
+            this.SetParamArraySimple(map, prefix + "SealTypes.", this.SealTypes);
         }
     }
 }

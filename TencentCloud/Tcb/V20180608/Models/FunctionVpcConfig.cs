@@ -34,6 +34,12 @@ namespace TencentCloud.Tcb.V20180608.Models
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
+        /// <summary>
+        /// <p>安全组的 id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SecurityGroupId")]
+        public string SecurityGroupId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -42,6 +48,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         {
             this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
             this.SetParamSimple(map, prefix + "SubnetId", this.SubnetId);
+            this.SetParamSimple(map, prefix + "SecurityGroupId", this.SecurityGroupId);
         }
     }
 }

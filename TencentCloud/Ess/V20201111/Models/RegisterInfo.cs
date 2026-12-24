@@ -23,13 +23,13 @@ namespace TencentCloud.Ess.V20201111.Models
     {
         
         /// <summary>
-        /// 法人姓名
+        /// <p>法人姓名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LegalName")]
         public string LegalName{ get; set; }
 
         /// <summary>
-        /// 社会统一信用代码
+        /// <p>社会统一信用代码</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uscc")]
@@ -37,71 +37,53 @@ namespace TencentCloud.Ess.V20201111.Models
         public string Uscc{ get; set; }
 
         /// <summary>
-        /// 社会统一信用代码
+        /// <p>社会统一信用代码</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UnifiedSocialCreditCode")]
         public string UnifiedSocialCreditCode{ get; set; }
 
         /// <summary>
-        /// 组织机构企业注册地址。 请确认该企业注册地址与企业营业执照中注册的地址一致。
+        /// <p>组织机构企业注册地址。 请确认该企业注册地址与企业营业执照中注册的地址一致。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OrganizationAddress")]
         public string OrganizationAddress{ get; set; }
 
         /// <summary>
-        /// 指定企业认证的授权方式 支持多选:
-        /// 
-        /// <ul>
-        /// <li><strong>2</strong>: 法人授权方式</li>
-        /// <li><strong>5</strong>: 授权书+对公打款方式</li>
-        /// </ul>
+        /// <p>指定企业认证的授权方式 支持多选:</p><ul><li><strong>2</strong>: 法人授权方式</li><li><strong>5</strong>: 授权书+对公打款方式</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuthorizationTypes")]
         public ulong?[] AuthorizationTypes{ get; set; }
 
         /// <summary>
-        /// 指定企业认证的授权方式:
-        /// 
-        /// <ul>
-        /// <li><strong>2</strong>: 法人授权方式</li>
-        /// <li><strong>5</strong>: 授权书+对公打款方式</li>
-        /// </ul>
+        /// <p>指定企业认证的授权方式:</p><ul><li><strong>2</strong>: 法人授权方式</li><li><strong>5</strong>: 授权书+对公打款方式</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuthorizationType")]
         [System.Obsolete]
         public long? AuthorizationType{ get; set; }
 
         /// <summary>
-        /// 指定企业认证的授权方式 支持多选:
-        /// 
-        /// <ul>
-        /// <li><strong>1</strong>: 上传营业执照</li>
-        /// <li><strong>2</strong>: 腾讯云快速认证</li>
-        /// <li><strong>3</strong>: 腾讯商户号授权<font color="red">（仅支持小程序端）</font></li>
-        /// </ul>
+        /// <p>指定企业认证的授权方式 支持多选:</p><ul><li><strong>1</strong>: 上传营业执照</li><li><strong>2</strong>: 腾讯云快速认证</li><li><strong>3</strong>: 腾讯商户号授权<font color="red">（仅支持小程序端）</font></li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuthorizationMethods")]
         public ulong?[] AuthorizationMethods{ get; set; }
 
         /// <summary>
-        /// 企业证照类型：
-        /// 
-        /// USCC :(默认)工商组织营业执照
-        /// PRACTICELICENSEOFMEDICALINSTITUTION :医疗机构执业许可证
-        /// CLINICFILLINGCERTIFICATE:诊所备案证
+        /// <p>企业证照类型：</p><p>USCC :(默认)工商组织营业执照<br>PRACTICELICENSEOFMEDICALINSTITUTION :医疗机构执业许可证<br>CLINICFILLINGCERTIFICATE:诊所备案证</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OrganizationIdCardType")]
         public string OrganizationIdCardType{ get; set; }
 
         /// <summary>
-        /// 企业创建时候的个性化参数。
-        /// 其中，包括一下内容：
-        /// LegalNameSame  是否可以编辑法人。
-        /// UnifiedSocialCreditCodeSame  是否可以编辑证件号码。
-        /// OrganizationIdCardTypeSame  是否可以更改证照类型。
+        /// <p>企业创建时候的个性化参数。<br>其中，包括一下内容：<br>LegalNameSame  是否可以编辑法人。<br>UnifiedSocialCreditCodeSame  是否可以编辑证件号码。<br>OrganizationIdCardTypeSame  是否可以更改证照类型。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegisterInfoOption")]
         public RegisterInfoOption RegisterInfoOption{ get; set; }
+
+        /// <summary>
+        /// <p>指定企业认证时超管（经办人）的实名认证方式，支持多选:<br>注： 数组的第一位表示默认认证方式，如果失败会让用户选择设置的认证方式</p><p><img src="https://qcloudimg.tencent-cloud.cn/raw/afd9aae15cbb94f9e6096f2080d4c403.png" alt="image"></p><p>枚举值：</p><ul><li>1： 人脸认证</li><li>11：  微信授权认证（仅微信小程序端支持）</li><li>3： 运营商三要素，需到运营商处比对手机号实名信息（名字、手机号、证件号）校验一致才能成功进行实名认证。（如果是港澳台客户，不支持该参数）</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AdminVerifyTypes")]
+        public ulong?[] AdminVerifyTypes{ get; set; }
 
 
         /// <summary>
@@ -118,6 +100,7 @@ namespace TencentCloud.Ess.V20201111.Models
             this.SetParamArraySimple(map, prefix + "AuthorizationMethods.", this.AuthorizationMethods);
             this.SetParamSimple(map, prefix + "OrganizationIdCardType", this.OrganizationIdCardType);
             this.SetParamObj(map, prefix + "RegisterInfoOption.", this.RegisterInfoOption);
+            this.SetParamArraySimple(map, prefix + "AdminVerifyTypes.", this.AdminVerifyTypes);
         }
     }
 }

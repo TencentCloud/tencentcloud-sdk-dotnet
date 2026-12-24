@@ -86,7 +86,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         public string TriggerType{ get; set; }
 
         /// <summary>
-        /// <p>等待时长，单位秒</p>
+        /// <p>等待时长，单位毫秒</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WaitTime")]
@@ -436,7 +436,7 @@ namespace TencentCloud.Wedata.V20250806.Models
         public string ScheduleRunType{ get; set; }
 
         /// <summary>
-        /// <p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSION： 无权限</li></ul>
+        /// <p>权限</p><p>枚举值：</p><ul><li>CAN_MANAGE： 可管理</li><li>CAN_VIEW： 可见</li><li>NO_PERMISSIONS： 无权限</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Privilege")]
@@ -448,6 +448,27 @@ namespace TencentCloud.Wedata.V20250806.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TriggerTableUpdateRecords")]
         public TriggerTableUpdateRecord[] TriggerTableUpdateRecords{ get; set; }
+
+        /// <summary>
+        /// <p>Serverless 资源规格（CU）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerlessResourceSpec")]
+        public string ServerlessResourceSpec{ get; set; }
+
+        /// <summary>
+        /// <p>Serverless 镜像 ID</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerlessImageId")]
+        public string ServerlessImageId{ get; set; }
+
+        /// <summary>
+        /// <p>Serverless 镜像名称，按镜像 ID 查询执行平台最新值</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerlessImageName")]
+        public string ServerlessImageName{ get; set; }
 
 
         /// <summary>
@@ -516,6 +537,9 @@ namespace TencentCloud.Wedata.V20250806.Models
             this.SetParamSimple(map, prefix + "ScheduleRunType", this.ScheduleRunType);
             this.SetParamSimple(map, prefix + "Privilege", this.Privilege);
             this.SetParamArrayObj(map, prefix + "TriggerTableUpdateRecords.", this.TriggerTableUpdateRecords);
+            this.SetParamSimple(map, prefix + "ServerlessResourceSpec", this.ServerlessResourceSpec);
+            this.SetParamSimple(map, prefix + "ServerlessImageId", this.ServerlessImageId);
+            this.SetParamSimple(map, prefix + "ServerlessImageName", this.ServerlessImageName);
         }
     }
 }

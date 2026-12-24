@@ -23,13 +23,13 @@ namespace TencentCloud.Edgezone.V20260401.Models
     {
         
         /// <summary>
-        /// 公网实例总数
+        /// <p>公网实例总数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }
 
         /// <summary>
-        /// 公网实例集合
+        /// <p>公网实例集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublicNetworkInstanceSet")]
         public PublicNetworkInstanceInfo[] PublicNetworkInstanceSet{ get; set; }

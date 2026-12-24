@@ -23,13 +23,13 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// NAT网关对象数组。
+        /// <p>NAT网关对象数组。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NatGatewaySet")]
         public NatGateway[] NatGatewaySet{ get; set; }
 
         /// <summary>
-        /// 符合条件的 NAT网关对象数量。
+        /// <p>符合条件的 NAT网关对象数量。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

@@ -25,7 +25,7 @@ namespace TencentCloud.Tbaas.V20180416
 
        private const string endpoint = "tbaas.tencentcloudapi.com";
        private const string version = "2018-04-16";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1558";
 
         /// <summary>
         /// Client constructor.
@@ -48,6 +48,27 @@ namespace TencentCloud.Tbaas.V20180416
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
+        }
+
+        /// <summary>
+        /// 为联盟成员分配组织
+        /// </summary>
+        /// <param name="req"><see cref="AllocateGrouptoMemberRequest"/></param>
+        /// <returns><see cref="AllocateGrouptoMemberResponse"/></returns>
+        public Task<AllocateGrouptoMemberResponse> AllocateGrouptoMember(AllocateGrouptoMemberRequest req)
+        {
+            return InternalRequestAsync<AllocateGrouptoMemberResponse>(req, "AllocateGrouptoMember");
+        }
+
+        /// <summary>
+        /// 为联盟成员分配组织
+        /// </summary>
+        /// <param name="req"><see cref="AllocateGrouptoMemberRequest"/></param>
+        /// <returns><see cref="AllocateGrouptoMemberResponse"/></returns>
+        public AllocateGrouptoMemberResponse AllocateGrouptoMemberSync(AllocateGrouptoMemberRequest req)
+        {
+            return InternalRequestAsync<AllocateGrouptoMemberResponse>(req, "AllocateGrouptoMember")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
         /// <summary>
@@ -152,6 +173,27 @@ namespace TencentCloud.Tbaas.V20180416
         public DownloadUserCertResponse DownloadUserCertSync(DownloadUserCertRequest req)
         {
             return InternalRequestAsync<DownloadUserCertResponse>(req, "DownloadUserCert")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 导出跨域互联本地配置文件
+        /// </summary>
+        /// <param name="req"><see cref="ExportCrossRegionLocalConfigFileRequest"/></param>
+        /// <returns><see cref="ExportCrossRegionLocalConfigFileResponse"/></returns>
+        public Task<ExportCrossRegionLocalConfigFileResponse> ExportCrossRegionLocalConfigFile(ExportCrossRegionLocalConfigFileRequest req)
+        {
+            return InternalRequestAsync<ExportCrossRegionLocalConfigFileResponse>(req, "ExportCrossRegionLocalConfigFile");
+        }
+
+        /// <summary>
+        /// 导出跨域互联本地配置文件
+        /// </summary>
+        /// <param name="req"><see cref="ExportCrossRegionLocalConfigFileRequest"/></param>
+        /// <returns><see cref="ExportCrossRegionLocalConfigFileResponse"/></returns>
+        public ExportCrossRegionLocalConfigFileResponse ExportCrossRegionLocalConfigFileSync(ExportCrossRegionLocalConfigFileRequest req)
+        {
+            return InternalRequestAsync<ExportCrossRegionLocalConfigFileResponse>(req, "ExportCrossRegionLocalConfigFile")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -278,6 +320,48 @@ namespace TencentCloud.Tbaas.V20180416
         public GetTransactionDetailForUserResponse GetTransactionDetailForUserSync(GetTransactionDetailForUserRequest req)
         {
             return InternalRequestAsync<GetTransactionDetailForUserResponse>(req, "GetTransactionDetailForUser")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 邀请联盟成员加入Fabric通道
+        /// </summary>
+        /// <param name="req"><see cref="InviteConsortiumMemberJoinFabricChannelRequest"/></param>
+        /// <returns><see cref="InviteConsortiumMemberJoinFabricChannelResponse"/></returns>
+        public Task<InviteConsortiumMemberJoinFabricChannelResponse> InviteConsortiumMemberJoinFabricChannel(InviteConsortiumMemberJoinFabricChannelRequest req)
+        {
+            return InternalRequestAsync<InviteConsortiumMemberJoinFabricChannelResponse>(req, "InviteConsortiumMemberJoinFabricChannel");
+        }
+
+        /// <summary>
+        /// 邀请联盟成员加入Fabric通道
+        /// </summary>
+        /// <param name="req"><see cref="InviteConsortiumMemberJoinFabricChannelRequest"/></param>
+        /// <returns><see cref="InviteConsortiumMemberJoinFabricChannelResponse"/></returns>
+        public InviteConsortiumMemberJoinFabricChannelResponse InviteConsortiumMemberJoinFabricChannelSync(InviteConsortiumMemberJoinFabricChannelRequest req)
+        {
+            return InternalRequestAsync<InviteConsortiumMemberJoinFabricChannelResponse>(req, "InviteConsortiumMemberJoinFabricChannel")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 邀请外部成员加入Fabric通道
+        /// </summary>
+        /// <param name="req"><see cref="InviteExternalMemberJoinFabricChannelRequest"/></param>
+        /// <returns><see cref="InviteExternalMemberJoinFabricChannelResponse"/></returns>
+        public Task<InviteExternalMemberJoinFabricChannelResponse> InviteExternalMemberJoinFabricChannel(InviteExternalMemberJoinFabricChannelRequest req)
+        {
+            return InternalRequestAsync<InviteExternalMemberJoinFabricChannelResponse>(req, "InviteExternalMemberJoinFabricChannel");
+        }
+
+        /// <summary>
+        /// 邀请外部成员加入Fabric通道
+        /// </summary>
+        /// <param name="req"><see cref="InviteExternalMemberJoinFabricChannelRequest"/></param>
+        /// <returns><see cref="InviteExternalMemberJoinFabricChannelResponse"/></returns>
+        public InviteExternalMemberJoinFabricChannelResponse InviteExternalMemberJoinFabricChannelSync(InviteExternalMemberJoinFabricChannelRequest req)
+        {
+            return InternalRequestAsync<InviteExternalMemberJoinFabricChannelResponse>(req, "InviteExternalMemberJoinFabricChannel")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

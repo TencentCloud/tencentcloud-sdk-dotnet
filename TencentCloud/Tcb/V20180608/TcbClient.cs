@@ -25,7 +25,7 @@ namespace TencentCloud.Tcb.V20180608
 
        private const string endpoint = "tcb.tencentcloudapi.com";
        private const string version = "2018-06-08";
-       private const string sdkVersion = "SDK_NET_3.0.1555";
+       private const string sdkVersion = "SDK_NET_3.0.1558";
 
         /// <summary>
         /// Client constructor.
@@ -1861,6 +1861,27 @@ namespace TencentCloud.Tcb.V20180608
         }
 
         /// <summary>
+        /// 查询 Realtime 配置信息，包括冻结状态，连接数量、消息频率、消息大小等设置
+        /// </summary>
+        /// <param name="req"><see cref="DescribePGRealtimeSettingsRequest"/></param>
+        /// <returns><see cref="DescribePGRealtimeSettingsResponse"/></returns>
+        public Task<DescribePGRealtimeSettingsResponse> DescribePGRealtimeSettings(DescribePGRealtimeSettingsRequest req)
+        {
+            return InternalRequestAsync<DescribePGRealtimeSettingsResponse>(req, "DescribePGRealtimeSettings");
+        }
+
+        /// <summary>
+        /// 查询 Realtime 配置信息，包括冻结状态，连接数量、消息频率、消息大小等设置
+        /// </summary>
+        /// <param name="req"><see cref="DescribePGRealtimeSettingsRequest"/></param>
+        /// <returns><see cref="DescribePGRealtimeSettingsResponse"/></returns>
+        public DescribePGRealtimeSettingsResponse DescribePGRealtimeSettingsSync(DescribePGRealtimeSettingsRequest req)
+        {
+            return InternalRequestAsync<DescribePGRealtimeSettingsResponse>(req, "DescribePGRealtimeSettings")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口（DescribePGUserMigration）用于查询目标环境指定 migration 详情。
         /// </summary>
         /// <param name="req"><see cref="DescribePGUserMigrationRequest"/></param>
@@ -2882,6 +2903,35 @@ namespace TencentCloud.Tcb.V20180608
         public ModifyPGInstanceSpecResponse ModifyPGInstanceSpecSync(ModifyPGInstanceSpecRequest req)
         {
             return InternalRequestAsync<ModifyPGInstanceSpecResponse>(req, "ModifyPGInstanceSpec")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改 Realtime 配置信息，可开启/关闭 Realtime 能力，关闭后断开所有已有连接。可更改 连接数、消息频率、消息体积等限制。
+        /// 
+        /// 使用时可配合 DescribePGRealtimeSettings 获取目前配置，基于当前配置可按需增量调整。
+        /// 
+        /// 资源描述六段式为 `qcs::tcb:${Region}:uin/:env/${EnvId}`
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPGRealtimeSettingsRequest"/></param>
+        /// <returns><see cref="ModifyPGRealtimeSettingsResponse"/></returns>
+        public Task<ModifyPGRealtimeSettingsResponse> ModifyPGRealtimeSettings(ModifyPGRealtimeSettingsRequest req)
+        {
+            return InternalRequestAsync<ModifyPGRealtimeSettingsResponse>(req, "ModifyPGRealtimeSettings");
+        }
+
+        /// <summary>
+        /// 修改 Realtime 配置信息，可开启/关闭 Realtime 能力，关闭后断开所有已有连接。可更改 连接数、消息频率、消息体积等限制。
+        /// 
+        /// 使用时可配合 DescribePGRealtimeSettings 获取目前配置，基于当前配置可按需增量调整。
+        /// 
+        /// 资源描述六段式为 `qcs::tcb:${Region}:uin/:env/${EnvId}`
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPGRealtimeSettingsRequest"/></param>
+        /// <returns><see cref="ModifyPGRealtimeSettingsResponse"/></returns>
+        public ModifyPGRealtimeSettingsResponse ModifyPGRealtimeSettingsSync(ModifyPGRealtimeSettingsRequest req)
+        {
+            return InternalRequestAsync<ModifyPGRealtimeSettingsResponse>(req, "ModifyPGRealtimeSettings")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

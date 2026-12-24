@@ -24,7 +24,6 @@ namespace TencentCloud.Ioa.V20220601.Models
         
         /// <summary>
         /// <p>创建业务资源响应的数据</p>
-        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public CreateBusinessResourceData Data{ get; set; }
