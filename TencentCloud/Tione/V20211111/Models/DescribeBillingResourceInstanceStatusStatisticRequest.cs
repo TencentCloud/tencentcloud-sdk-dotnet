@@ -34,6 +34,12 @@ namespace TencentCloud.Tione.V20211111.Models
         [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
+        /// <summary>
+        /// 是否用在现实历史节点
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HistoryInstances")]
+        public bool? HistoryInstances{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -42,6 +48,7 @@ namespace TencentCloud.Tione.V20211111.Models
         {
             this.SetParamSimple(map, prefix + "ResourceGroupId", this.ResourceGroupId);
             this.SetParamSimple(map, prefix + "TiProjectId", this.TiProjectId);
+            this.SetParamSimple(map, prefix + "HistoryInstances", this.HistoryInstances);
         }
     }
 }

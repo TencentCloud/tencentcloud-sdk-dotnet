@@ -25,7 +25,7 @@ namespace TencentCloud.Tbaas.V20180416
 
        private const string endpoint = "tbaas.tencentcloudapi.com";
        private const string version = "2018-04-16";
-       private const string sdkVersion = "SDK_NET_3.0.1558";
+       private const string sdkVersion = "SDK_NET_3.0.1559";
 
         /// <summary>
         /// Client constructor.
@@ -261,6 +261,27 @@ namespace TencentCloud.Tbaas.V20180416
         }
 
         /// <summary>
+        /// 获取成员认证信息
+        /// </summary>
+        /// <param name="req"><see cref="GetConsortiumMemberAuthDataRequest"/></param>
+        /// <returns><see cref="GetConsortiumMemberAuthDataResponse"/></returns>
+        public Task<GetConsortiumMemberAuthDataResponse> GetConsortiumMemberAuthData(GetConsortiumMemberAuthDataRequest req)
+        {
+            return InternalRequestAsync<GetConsortiumMemberAuthDataResponse>(req, "GetConsortiumMemberAuthData");
+        }
+
+        /// <summary>
+        /// 获取成员认证信息
+        /// </summary>
+        /// <param name="req"><see cref="GetConsortiumMemberAuthDataRequest"/></param>
+        /// <returns><see cref="GetConsortiumMemberAuthDataResponse"/></returns>
+        public GetConsortiumMemberAuthDataResponse GetConsortiumMemberAuthDataSync(GetConsortiumMemberAuthDataRequest req)
+        {
+            return InternalRequestAsync<GetConsortiumMemberAuthDataResponse>(req, "GetConsortiumMemberAuthData")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// Invoke异步调用结果查询
         /// </summary>
         /// <param name="req"><see cref="GetInvokeTxRequest"/></param>
@@ -320,6 +341,27 @@ namespace TencentCloud.Tbaas.V20180416
         public GetTransactionDetailForUserResponse GetTransactionDetailForUserSync(GetTransactionDetailForUserRequest req)
         {
             return InternalRequestAsync<GetTransactionDetailForUserResponse>(req, "GetTransactionDetailForUser")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 邀请成员加入联盟
+        /// </summary>
+        /// <param name="req"><see cref="InviteConsortiumMemberRequest"/></param>
+        /// <returns><see cref="InviteConsortiumMemberResponse"/></returns>
+        public Task<InviteConsortiumMemberResponse> InviteConsortiumMember(InviteConsortiumMemberRequest req)
+        {
+            return InternalRequestAsync<InviteConsortiumMemberResponse>(req, "InviteConsortiumMember");
+        }
+
+        /// <summary>
+        /// 邀请成员加入联盟
+        /// </summary>
+        /// <param name="req"><see cref="InviteConsortiumMemberRequest"/></param>
+        /// <returns><see cref="InviteConsortiumMemberResponse"/></returns>
+        public InviteConsortiumMemberResponse InviteConsortiumMemberSync(InviteConsortiumMemberRequest req)
+        {
+            return InternalRequestAsync<InviteConsortiumMemberResponse>(req, "InviteConsortiumMember")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -40,6 +40,12 @@ namespace TencentCloud.Vpc.V20170312.Models
         [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
+        /// <summary>
+        /// 忽略删除保护。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SkipTerminationProtection")]
+        public bool? SkipTerminationProtection{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -49,6 +55,7 @@ namespace TencentCloud.Vpc.V20170312.Models
             this.SetParamSimple(map, prefix + "NetworkInterfaceId", this.NetworkInterfaceId);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
             this.SetParamSimple(map, prefix + "ClientToken", this.ClientToken);
+            this.SetParamSimple(map, prefix + "SkipTerminationProtection", this.SkipTerminationProtection);
         }
     }
 }

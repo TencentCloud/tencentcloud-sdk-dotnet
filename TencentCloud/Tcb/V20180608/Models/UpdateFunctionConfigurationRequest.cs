@@ -71,6 +71,12 @@ namespace TencentCloud.Tcb.V20180608.Models
         public FunctionPublicNetConfig PublicNetConfig{ get; set; }
 
         /// <summary>
+        /// <p>单实例多并发配置。只支持Web函数。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceConcurrencyConfig")]
+        public InstanceConcurrencyConfig InstanceConcurrencyConfig{ get; set; }
+
+        /// <summary>
         /// <p>函数运行环境，创建时指定，目前不支持修改。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Runtime")]
@@ -119,10 +125,28 @@ namespace TencentCloud.Tcb.V20180608.Models
         public FunctionLayer[] Layers{ get; set; }
 
         /// <summary>
+        /// <p>函数关联的死信队列信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeadLetterConfig")]
+        public DeadLetterConfig DeadLetterConfig{ get; set; }
+
+        /// <summary>
+        /// <p>文件系统配置入参，用于云函数绑定CFS文件系统</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CfsConfig")]
+        public CfsConfig CfsConfig{ get; set; }
+
+        /// <summary>
         /// <p>函数初始化执行超时时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InitTimeout")]
         public long? InitTimeout{ get; set; }
+
+        /// <summary>
+        /// <p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ProtocolParams")]
+        public ProtocolParams ProtocolParams{ get; set; }
 
         /// <summary>
         /// <p>是否开启Dns缓存能力。只支持EVENT函数。</p><p>默认值：FALSE</p>
@@ -131,10 +155,28 @@ namespace TencentCloud.Tcb.V20180608.Models
         public string DnsCache{ get; set; }
 
         /// <summary>
+        /// <p>内网访问配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IntranetConfig")]
+        public IntranetConfigIn IntranetConfig{ get; set; }
+
+        /// <summary>
         /// <p>忽略系统日志上报</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IgnoreSysLog")]
         public string IgnoreSysLog{ get; set; }
+
+        /// <summary>
+        /// <p>session源配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SessionSourceConfig")]
+        public SessionSourceInfo[] SessionSourceConfig{ get; set; }
+
+        /// <summary>
+        /// <p>请求类型</p><p>枚举值：</p><ul><li>Session-Based： 基于会话</li><li>Request-Based： 基于请求</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RequestType")]
+        public string RequestType{ get; set; }
 
 
         /// <summary>
@@ -150,6 +192,7 @@ namespace TencentCloud.Tcb.V20180608.Models
             this.SetParamObj(map, prefix + "Environment.", this.Environment);
             this.SetParamObj(map, prefix + "VpcConfig.", this.VpcConfig);
             this.SetParamObj(map, prefix + "PublicNetConfig.", this.PublicNetConfig);
+            this.SetParamObj(map, prefix + "InstanceConcurrencyConfig.", this.InstanceConcurrencyConfig);
             this.SetParamSimple(map, prefix + "Runtime", this.Runtime);
             this.SetParamSimple(map, prefix + "Role", this.Role);
             this.SetParamSimple(map, prefix + "InstallDependency", this.InstallDependency);
@@ -158,9 +201,15 @@ namespace TencentCloud.Tcb.V20180608.Models
             this.SetParamSimple(map, prefix + "Publish", this.Publish);
             this.SetParamSimple(map, prefix + "L5Enable", this.L5Enable);
             this.SetParamArrayObj(map, prefix + "Layers.", this.Layers);
+            this.SetParamObj(map, prefix + "DeadLetterConfig.", this.DeadLetterConfig);
+            this.SetParamObj(map, prefix + "CfsConfig.", this.CfsConfig);
             this.SetParamSimple(map, prefix + "InitTimeout", this.InitTimeout);
+            this.SetParamObj(map, prefix + "ProtocolParams.", this.ProtocolParams);
             this.SetParamSimple(map, prefix + "DnsCache", this.DnsCache);
+            this.SetParamObj(map, prefix + "IntranetConfig.", this.IntranetConfig);
             this.SetParamSimple(map, prefix + "IgnoreSysLog", this.IgnoreSysLog);
+            this.SetParamArrayObj(map, prefix + "SessionSourceConfig.", this.SessionSourceConfig);
+            this.SetParamSimple(map, prefix + "RequestType", this.RequestType);
         }
     }
 }

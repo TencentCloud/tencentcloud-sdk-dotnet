@@ -131,10 +131,22 @@ namespace TencentCloud.Tcb.V20180608.Models
         public FunctionEnvironment Environment{ get; set; }
 
         /// <summary>
+        /// <p>单实例多并发配置。只支持Web函数。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceConcurrencyConfig")]
+        public InstanceConcurrencyConfig InstanceConcurrencyConfig{ get; set; }
+
+        /// <summary>
         /// <p>函数初始化超时时间，默认 65s，镜像部署函数默认 90s。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InitTimeout")]
         public long? InitTimeout{ get; set; }
+
+        /// <summary>
+        /// <p>HTTP函数配置ProtocolType访问协议，当前协议可配置的参数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ProtocolParams")]
+        public ProtocolParams ProtocolParams{ get; set; }
 
         /// <summary>
         /// <p>代码来源，支持ZipFile, Cos, Demo 其中之一</p>
@@ -155,10 +167,22 @@ namespace TencentCloud.Tcb.V20180608.Models
         public FunctionLayer[] Layers{ get; set; }
 
         /// <summary>
+        /// <p>死信队列参数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeadLetterConfig")]
+        public DeadLetterConfig DeadLetterConfig{ get; set; }
+
+        /// <summary>
         /// <p>公网访问配置</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PublicNetConfig")]
         public FunctionPublicNetConfig PublicNetConfig{ get; set; }
+
+        /// <summary>
+        /// <p>文件系统配置参数，用于云函数挂载文件系统</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CfsConfig")]
+        public CfsConfig CfsConfig{ get; set; }
 
         /// <summary>
         /// <p>是否开启异步属性，TRUE 为开启，FALSE为关闭</p>
@@ -191,6 +215,12 @@ namespace TencentCloud.Tcb.V20180608.Models
         public string DnsCache{ get; set; }
 
         /// <summary>
+        /// <p>内网访问配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IntranetConfig")]
+        public IntranetConfigIn IntranetConfig{ get; set; }
+
+        /// <summary>
         /// <p>EipConfig固定ip配置</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EipConfig")]
@@ -220,16 +250,21 @@ namespace TencentCloud.Tcb.V20180608.Models
             this.SetParamSimple(map, prefix + "Type", this.Type);
             this.SetParamSimple(map, prefix + "ProtocolType", this.ProtocolType);
             this.SetParamObj(map, prefix + "Environment.", this.Environment);
+            this.SetParamObj(map, prefix + "InstanceConcurrencyConfig.", this.InstanceConcurrencyConfig);
             this.SetParamSimple(map, prefix + "InitTimeout", this.InitTimeout);
+            this.SetParamObj(map, prefix + "ProtocolParams.", this.ProtocolParams);
             this.SetParamSimple(map, prefix + "CodeSource", this.CodeSource);
             this.SetParamObj(map, prefix + "VpcConfig.", this.VpcConfig);
             this.SetParamArrayObj(map, prefix + "Layers.", this.Layers);
+            this.SetParamObj(map, prefix + "DeadLetterConfig.", this.DeadLetterConfig);
             this.SetParamObj(map, prefix + "PublicNetConfig.", this.PublicNetConfig);
+            this.SetParamObj(map, prefix + "CfsConfig.", this.CfsConfig);
             this.SetParamSimple(map, prefix + "AsyncRunEnable", this.AsyncRunEnable);
             this.SetParamSimple(map, prefix + "TraceEnable", this.TraceEnable);
             this.SetParamSimple(map, prefix + "AutoCreateClsTopic", this.AutoCreateClsTopic);
             this.SetParamSimple(map, prefix + "AutoDeployClsTopicIndex", this.AutoDeployClsTopicIndex);
             this.SetParamSimple(map, prefix + "DnsCache", this.DnsCache);
+            this.SetParamObj(map, prefix + "IntranetConfig.", this.IntranetConfig);
             this.SetParamObj(map, prefix + "EipConfig.", this.EipConfig);
         }
     }

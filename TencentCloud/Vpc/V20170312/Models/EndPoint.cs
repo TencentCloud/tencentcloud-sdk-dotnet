@@ -112,6 +112,18 @@ namespace TencentCloud.Vpc.V20170312.Models
         [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
+        /// <summary>
+        /// 删除保护。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TerminationProtection")]
+        public bool? TerminationProtection{ get; set; }
+
+        /// <summary>
+        /// 流量保护。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TrafficProtection")]
+        public bool? TrafficProtection{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -133,6 +145,8 @@ namespace TencentCloud.Vpc.V20170312.Models
             this.SetParamSimple(map, prefix + "ServiceName", this.ServiceName);
             this.SetParamSimple(map, prefix + "CdcId", this.CdcId);
             this.SetParamArrayObj(map, prefix + "TagSet.", this.TagSet);
+            this.SetParamSimple(map, prefix + "TerminationProtection", this.TerminationProtection);
+            this.SetParamSimple(map, prefix + "TrafficProtection", this.TrafficProtection);
         }
     }
 }

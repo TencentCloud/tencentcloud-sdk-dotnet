@@ -23,46 +23,52 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// 限额包 ID。
+        /// <p>限额包 ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PkgId")]
         public string PkgId{ get; set; }
 
         /// <summary>
-        /// 限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。
+        /// <p>限额包状态。取值：1（正常）、3（已耗尽）、4（已销毁）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// 限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。
+        /// <p>限额周期。取值：d（按日）、m（按月）、lifetime（总额度，不重置）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleUnit")]
         public string CycleUnit{ get; set; }
 
         /// <summary>
-        /// 维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。
+        /// <p>维度当期限额总量（Token 数）。使用字符串避免大数精度丢失。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleCredits")]
         public string CycleCredits{ get; set; }
 
         /// <summary>
-        /// 维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。
+        /// <p>维度当期已使用量（Token 数）。使用字符串避免大数精度丢失。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleUsed")]
         public string CycleUsed{ get; set; }
 
         /// <summary>
-        /// 限额生效起始时间。
+        /// <p>限额生效起始时间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// 限额过期时间。
+        /// <p>限额过期时间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
+
+        /// <summary>
+        /// <p>月度重置日，1–31；仅月度周期返回。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MonthStartDay")]
+        public long? MonthStartDay{ get; set; }
 
 
         /// <summary>
@@ -77,6 +83,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
             this.SetParamSimple(map, prefix + "CycleUsed", this.CycleUsed);
             this.SetParamSimple(map, prefix + "StartTime", this.StartTime);
             this.SetParamSimple(map, prefix + "ExpireTime", this.ExpireTime);
+            this.SetParamSimple(map, prefix + "MonthStartDay", this.MonthStartDay);
         }
     }
 }

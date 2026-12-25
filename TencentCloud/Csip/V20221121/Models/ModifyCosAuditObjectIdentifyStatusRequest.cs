@@ -40,6 +40,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("ImageIdentifyStatus")]
         public long? ImageIdentifyStatus{ get; set; }
 
+        /// <summary>
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -49,6 +55,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "ResourceId", this.ResourceId);
             this.SetParamSimple(map, prefix + "TextIdentifyStatus", this.TextIdentifyStatus);
             this.SetParamSimple(map, prefix + "ImageIdentifyStatus", this.ImageIdentifyStatus);
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
         }
     }
 }

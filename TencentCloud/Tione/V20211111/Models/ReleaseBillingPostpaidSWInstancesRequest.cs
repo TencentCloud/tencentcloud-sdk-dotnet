@@ -23,6 +23,18 @@ namespace TencentCloud.Tione.V20211111.Models
     {
         
         /// <summary>
+        /// 资源组ID
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
+        public string ResourceGroupId{ get; set; }
+
+        /// <summary>
+        /// 纳管节点列表
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceIds")]
+        public string[] InstanceIds{ get; set; }
+
+        /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TiProjectId")]
@@ -34,6 +46,8 @@ namespace TencentCloud.Tione.V20211111.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "ResourceGroupId", this.ResourceGroupId);
+            this.SetParamArraySimple(map, prefix + "InstanceIds.", this.InstanceIds);
             this.SetParamSimple(map, prefix + "TiProjectId", this.TiProjectId);
         }
     }

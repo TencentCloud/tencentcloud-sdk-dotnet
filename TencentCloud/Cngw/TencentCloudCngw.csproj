@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{5926007E-BC61-30BC-96D2-7B18B8113F0A}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1558</VersionPrefix>
+    <VersionPrefix>3.0.1559</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -77,6 +77,7 @@
     <Compile Include="V20230418\Models\AIGWForwardDesensitizeConfig.cs" />
     <Compile Include="V20230418\Models\AIGWGatewayVerifyConfig.cs" />
     <Compile Include="V20230418\Models\AIGWGatewayVerifyOAuthConfig.cs" />
+    <Compile Include="V20230418\Models\AIGWGroupToolItem.cs" />
     <Compile Include="V20230418\Models\AIGWHeaderRule.cs" />
     <Compile Include="V20230418\Models\AIGWHealthCheckSetting.cs" />
     <Compile Include="V20230418\Models\AIGWIntentRoute.cs" />
@@ -100,6 +101,10 @@
     <Compile Include="V20230418\Models\AIGWLLMModelPriceProvider.cs" />
     <Compile Include="V20230418\Models\AIGWLLMModelPriceTier.cs" />
     <Compile Include="V20230418\Models\AIGWLLMModelServiceSubRoute.cs" />
+    <Compile Include="V20230418\Models\AIGWLLMParamRewriteAction.cs" />
+    <Compile Include="V20230418\Models\AIGWLLMParamRewriteCondition.cs" />
+    <Compile Include="V20230418\Models\AIGWLLMParamRewriteConfigV2.cs" />
+    <Compile Include="V20230418\Models\AIGWLLMParamRewriteRuleV2.cs" />
     <Compile Include="V20230418\Models\AIGWLLMQuotaFallbackTrigger.cs" />
     <Compile Include="V20230418\Models\AIGWLLMQuotaLimit.cs" />
     <Compile Include="V20230418\Models\AIGWLLMResourceDimension.cs" />
@@ -168,14 +173,24 @@
     <Compile Include="V20230418\Models\AIGWTimeWindowRule.cs" />
     <Compile Include="V20230418\Models\AIGWTokenLengthRoute.cs" />
     <Compile Include="V20230418\Models\AIGWTokenLengthRouteRule.cs" />
+    <Compile Include="V20230418\Models\AIGWToolGroup.cs" />
+    <Compile Include="V20230418\Models\AIGWToolGroupToolListResult.cs" />
     <Compile Include="V20230418\Models\AIGWTopConsumersItem.cs" />
     <Compile Include="V20230418\Models\AIGWUpstreamTLSConfig.cs" />
     <Compile Include="V20230418\Models\AIGWVDBConfig.cs" />
     <Compile Include="V20230418\Models\APIKeyValidity.cs" />
+    <Compile Include="V20230418\Models\AddAIGWAuthResourceToConsumerRequest.cs" />
+    <Compile Include="V20230418\Models\AddAIGWAuthResourceToConsumerResponse.cs" />
+    <Compile Include="V20230418\Models\AddAIGWConsumerAuthToResourceRequest.cs" />
+    <Compile Include="V20230418\Models\AddAIGWConsumerAuthToResourceResponse.cs" />
+    <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayAuthResourceToConsumerGroupRequest.cs" />
+    <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayAuthResourceToConsumerGroupResponse.cs" />
     <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayConsumerGroupAuthRequest.cs" />
     <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayConsumerGroupAuthResponse.cs" />
     <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayConsumerInGroupRequest.cs" />
     <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayConsumerInGroupResponse.cs" />
+    <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayToolsToMCPToolGroupRequest.cs" />
+    <Compile Include="V20230418\Models\AddCloudNativeAPIGatewayToolsToMCPToolGroupResponse.cs" />
     <Compile Include="V20230418\Models\ApplyCloudNativeAPIGatewayLLMCacheRequest.cs" />
     <Compile Include="V20230418\Models\ApplyCloudNativeAPIGatewayLLMCacheResponse.cs" />
     <Compile Include="V20230418\Models\AutoSecretKey.cs" />
@@ -187,6 +202,8 @@
     <Compile Include="V20230418\Models\CNAPIGwAIServiceSourceList.cs" />
     <Compile Include="V20230418\Models\CNAPIGwConsumer.cs" />
     <Compile Include="V20230418\Models\CNAPIGwConsumerGroup.cs" />
+    <Compile Include="V20230418\Models\CNAPIGwConsumerGroupList.cs" />
+    <Compile Include="V20230418\Models\CNAPIGwConsumerList.cs" />
     <Compile Include="V20230418\Models\CNAPIGwCreateCommonResult.cs" />
     <Compile Include="V20230418\Models\CNAPIGwMCPTool.cs" />
     <Compile Include="V20230418\Models\CNAPIGwMCPToolImportResult.cs" />
@@ -197,6 +214,7 @@
     <Compile Include="V20230418\Models\CNAPIGwParseMCPToolsResult.cs" />
     <Compile Include="V20230418\Models\CNAPIGwSecretKey.cs" />
     <Compile Include="V20230418\Models\CNAPIGwSecretKeyList.cs" />
+    <Compile Include="V20230418\Models\CertificateInfo.cs" />
     <Compile Include="V20230418\Models\CheckCloudNativeAPIGatewayAIQuotaConflictRequest.cs" />
     <Compile Include="V20230418\Models\CheckCloudNativeAPIGatewayAIQuotaConflictResponse.cs" />
     <Compile Include="V20230418\Models\CheckCloudNativeAPIGatewayMCPRouteMatchRequest.cs" />
@@ -210,6 +228,8 @@
     <Compile Include="V20230418\Models\CloudNativeAPIGatewayLLMModelServiceRoute.cs" />
     <Compile Include="V20230418\Models\CloudNativeAPIGatewayLLMModelServiceRouteModelNameStrategy.cs" />
     <Compile Include="V20230418\Models\CloudNativeAPIGatewayLLMModelServiceRouteWeightedStrategy.cs" />
+    <Compile Include="V20230418\Models\CloudNativeAPIGatewayNodeConfig.cs" />
+    <Compile Include="V20230418\Models\CloudNativeAPIGatewayVpcConfig.cs" />
     <Compile Include="V20230418\Models\CompareCloudNativeAPIGatewayMCPToolVersionRequest.cs" />
     <Compile Include="V20230418\Models\CompareCloudNativeAPIGatewayMCPToolVersionResponse.cs" />
     <Compile Include="V20230418\Models\CreateAIGWCustomGuardrailPolicyRequest.cs" />
@@ -223,10 +243,14 @@
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayAIQuotaResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayAIServiceSourceRequest.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayAIServiceSourceResponse.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayCertificateRequest.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayCertificateResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayConsumerGroupRequest.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayConsumerGroupResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayConsumerRequest.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayConsumerResponse.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayLLMModelAPIRequest.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayLLMModelAPIResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayLLMModelPriceRequest.cs" />
@@ -237,8 +261,13 @@
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayMCPRouteResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayMCPServerRequest.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayMCPServerResponse.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayMCPToolGroupRequest.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayMCPToolGroupResponse.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayMCPToolRequest.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayMCPToolResponse.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayRequest.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayResponse.cs" />
+    <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewayResult.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewaySecretKeyRequest.cs" />
     <Compile Include="V20230418\Models\CreateCloudNativeAPIGatewaySecretKeyResponse.cs" />
     <Compile Include="V20230418\Models\CreateOrModifyCloudNativeAPIGatewayIPRestrictionRequest.cs" />
@@ -285,6 +314,8 @@
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayAIQuotaResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayAIServiceSourceRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayAIServiceSourceResponse.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayCertificateRequest.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayCertificateResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayConsumerGroupRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayConsumerGroupResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayConsumerRequest.cs" />
@@ -293,6 +324,8 @@
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayIPRestrictionResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMCacheRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMCacheResponse.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMModelAPIRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMModelAPIResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayLLMModelPriceRequest.cs" />
@@ -303,10 +336,15 @@
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPRouteResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPServerRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPServerResponse.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPToolGroupRequest.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPToolGroupResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPToolRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPToolResponse.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPToolVersionRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayMCPToolVersionResponse.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayRequest.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayResponse.cs" />
+    <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewayResult.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewaySecretKeyRequest.cs" />
     <Compile Include="V20230418\Models\DeleteCloudNativeAPIGatewaySecretKeyResponse.cs" />
     <Compile Include="V20230418\Models\DescribeAIGWConsumerGroupAIQuotaAllocationRequest.cs" />
@@ -344,8 +382,16 @@
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayAIQuotaResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayAIServiceSourceListRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayAIServiceSourceListResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayCertificateDetailsRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayCertificateDetailsResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayCertificatesRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayCertificatesResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayConsumerGroupListRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayConsumerGroupListResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayConsumerGroupRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayConsumerGroupResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayConsumerListRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayConsumerListResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayConsumerRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayConsumerResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayIPRestrictionRequest.cs" />
@@ -366,6 +412,8 @@
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMModelServiceResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMModelServicesRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMModelServicesResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMParamRewritesV2Request.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMParamRewritesV2Response.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMTokenUsageListRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMTokenUsageListResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayLLMTokenUsageStatisticsRequest.cs" />
@@ -382,6 +430,10 @@
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPServerResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolACLListRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolACLListResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolGroupRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolGroupResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolGroupToolListRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolGroupToolListResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolImportTaskRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolImportTaskResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolListRequest.cs" />
@@ -394,6 +446,9 @@
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolVersionResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolsFromFileRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayMCPToolsFromFileResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayRequest.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayResponse.cs" />
+    <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewayResult.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewaySecretKeyListRequest.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewaySecretKeyListResponse.cs" />
     <Compile Include="V20230418\Models\DescribeCloudNativeAPIGatewaySecretKeyRequest.cs" />
@@ -405,8 +460,14 @@
     <Compile Include="V20230418\Models\ExportAIGWCustomGuardrailHitsResponse.cs" />
     <Compile Include="V20230418\Models\ExportAIGWCustomGuardrailHitsResult.cs" />
     <Compile Include="V20230418\Models\Filter.cs" />
+    <Compile Include="V20230418\Models\InstancePort.cs" />
+    <Compile Include="V20230418\Models\InstanceTagInfo.cs" />
+    <Compile Include="V20230418\Models\InternetConfig.cs" />
     <Compile Include="V20230418\Models\KVMapping.cs" />
     <Compile Include="V20230418\Models\KeyValue.cs" />
+    <Compile Include="V20230418\Models\KongCertificate.cs" />
+    <Compile Include="V20230418\Models\KongCertificatesList.cs" />
+    <Compile Include="V20230418\Models\KongCertificatesPreview.cs" />
     <Compile Include="V20230418\Models\KongRoutePreview.cs" />
     <Compile Include="V20230418\Models\KongServicePreview.cs" />
     <Compile Include="V20230418\Models\KongServiceRoute.cs" />
@@ -428,6 +489,8 @@
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayAIQuotaResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayAIServiceSourceRequest.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayAIServiceSourceResponse.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayCertificateRequest.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayCertificateResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayConsumerGroupRequest.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayConsumerGroupResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayConsumerRequest.cs" />
@@ -438,6 +501,8 @@
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayLLMModelPriceResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayLLMModelServiceRequest.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayLLMModelServiceResponse.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayLLMParamRewritesV2Request.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayLLMParamRewritesV2Response.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPRouteRequest.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPRouteResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPRouteStatusRequest.cs" />
@@ -452,16 +517,28 @@
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPServerStatusResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPToolACLRequest.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPToolACLResponse.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPToolGroupRequest.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPToolGroupResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPToolRequest.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPToolResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPToolStatusRequest.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayMCPToolStatusResponse.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayRequest.cs" />
+    <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewayResponse.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewaySecretKeyRequest.cs" />
     <Compile Include="V20230418\Models\ModifyCloudNativeAPIGatewaySecretKeyResponse.cs" />
+    <Compile Include="V20230418\Models\RemoveAIGWAuthResourceFromConsumerRequest.cs" />
+    <Compile Include="V20230418\Models\RemoveAIGWAuthResourceFromConsumerResponse.cs" />
+    <Compile Include="V20230418\Models\RemoveAIGWConsumerAuthFromResourceRequest.cs" />
+    <Compile Include="V20230418\Models\RemoveAIGWConsumerAuthFromResourceResponse.cs" />
+    <Compile Include="V20230418\Models\RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupRequest.cs" />
+    <Compile Include="V20230418\Models\RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupResponse.cs" />
     <Compile Include="V20230418\Models\RemoveCloudNativeAPIGatewayConsumerGroupAuthRequest.cs" />
     <Compile Include="V20230418\Models\RemoveCloudNativeAPIGatewayConsumerGroupAuthResponse.cs" />
     <Compile Include="V20230418\Models\RemoveCloudNativeAPIGatewayConsumerInGroupRequest.cs" />
     <Compile Include="V20230418\Models\RemoveCloudNativeAPIGatewayConsumerInGroupResponse.cs" />
+    <Compile Include="V20230418\Models\RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupRequest.cs" />
+    <Compile Include="V20230418\Models\RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupResponse.cs" />
     <Compile Include="V20230418\Models\RollbackCloudNativeAPIGatewayMCPToolVersionRequest.cs" />
     <Compile Include="V20230418\Models\RollbackCloudNativeAPIGatewayMCPToolVersionResponse.cs" />
     <Compile Include="V20230418\Models\UnbindCloudNativeAPIGatewaySecretKeyRequest.cs" />

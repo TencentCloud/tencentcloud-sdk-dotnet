@@ -23,145 +23,145 @@ namespace TencentCloud.Cdb.V20170320.Models
     {
         
         /// <summary>
-        /// RO组对应的主实例的ID
+        /// <p>RO组对应的主实例的ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MasterInstanceId")]
         public string MasterInstanceId{ get; set; }
 
         /// <summary>
-        /// RO实例在RO组内的状态，可能的值：online-在线，offline-下线
+        /// <p>RO实例在RO组内的状态，可能的值：online-在线，offline-下线</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RoStatus")]
         public string RoStatus{ get; set; }
 
         /// <summary>
-        /// RO实例在RO组内上一次下线的时间
+        /// <p>RO实例在RO组内上一次下线的时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OfflineTime")]
         public string OfflineTime{ get; set; }
 
         /// <summary>
-        /// RO实例在RO组内的权重
+        /// <p>RO实例在RO组内的权重</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Weight")]
         public long? Weight{ get; set; }
 
         /// <summary>
-        /// RO实例所在区域名称，如ap-shanghai
+        /// <p>RO实例所在区域名称，如ap-shanghai</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// RO可用区的正式名称，如 ap-shanghai-2
+        /// <p>RO可用区的正式名称，如 ap-shanghai-2</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
-        /// RO实例ID，格式如：cdbro-c1nl9rpv
+        /// <p>RO实例ID，格式如：cdbro-c1nl9rpv</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中
+        /// <p>RO实例状态，可能返回值：0-创建中，1-运行中，3-异地RO（仅在使用DescribeDBInstances查询主实例信息时，返回值中异地RO的状态恒等于3，其他场景下无此值），4-删除中</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
 
         /// <summary>
-        /// 实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例
+        /// <p>实例类型，可能返回值：1-主实例，2-灾备实例，3-只读实例</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceType")]
         public long? InstanceType{ get; set; }
 
         /// <summary>
-        /// RO实例名称
+        /// <p>RO实例名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
-        /// 按量计费状态，可能的取值：1-正常，2-欠费
+        /// <p>按量计费状态，可能的取值：1-正常，2-欠费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HourFeeStatus")]
         public long? HourFeeStatus{ get; set; }
 
         /// <summary>
-        /// RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中
+        /// <p>RO实例任务状态，可能返回值：<br>0-没有任务<br>1-升级中<br>2-数据导入中<br>3-开放Slave中<br>4-外网访问开通中<br>5-批量操作执行中<br>6-回档中<br>7-外网访问关闭中<br>8-密码修改中<br>9-实例名修改中<br>10-重启中<br>12-自建迁移中<br>13-删除库表中<br>14-灾备实例创建同步中</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TaskStatus")]
         public long? TaskStatus{ get; set; }
 
         /// <summary>
-        /// RO实例内存大小，单位：MB
+        /// <p>RO实例内存大小，单位：MB</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
-        /// RO实例硬盘大小，单位：GB
+        /// <p>RO实例硬盘大小，单位：GB</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Volume")]
         public long? Volume{ get; set; }
 
         /// <summary>
-        /// 每次查询数量
+        /// <p>每次查询数量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Qps")]
         public long? Qps{ get; set; }
 
         /// <summary>
-        /// RO实例的内网IP地址
+        /// <p>RO实例的内网IP地址</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
-        /// RO实例访问端口
+        /// <p>RO实例访问端口</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
-        /// RO实例所在私有网络ID
+        /// <p>RO实例所在私有网络ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public long? VpcId{ get; set; }
 
         /// <summary>
-        /// RO实例所在私有网络子网ID
+        /// <p>RO实例所在私有网络子网ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public long? SubnetId{ get; set; }
 
         /// <summary>
-        /// RO实例规格描述，目前可取值 CUSTOM
+        /// <p>RO实例规格描述，目前可取值 CUSTOM</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }
 
         /// <summary>
-        /// RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0
+        /// <p>RO实例数据库引擎版本，可能返回值：5.1、5.5、5.6、5.7、8.0</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EngineVersion")]
         public string EngineVersion{ get; set; }
 
         /// <summary>
-        /// RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00
+        /// <p>RO实例到期时间，时间格式：yyyy-mm-dd hh:mm:ss，如实例为按量计费模式，则此字段值为0000-00-00 00:00:00</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeadlineTime")]
         public string DeadlineTime{ get; set; }
 
         /// <summary>
-        /// RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结
+        /// <p>RO实例计费类型，可能返回值：0-包年包月，1-按量计费，2-后付费月结</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PayType")]
         public long? PayType{ get; set; }
 
         /// <summary>
-        /// RO延迟复制状态。
+        /// <p>RO延迟复制状态。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReplicationStatus")]
         public string ReplicationStatus{ get; set; }

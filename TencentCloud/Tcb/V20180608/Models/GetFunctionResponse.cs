@@ -190,16 +190,44 @@ namespace TencentCloud.Tcb.V20180608.Models
         public string L5Enable{ get; set; }
 
         /// <summary>
+        /// <p>关联的 Layer（注意：文档字段名为 Layers）</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Layers")]
+        public LayerVersionInfo[] Layers{ get; set; }
+
+        /// <summary>
+        /// <p>死信队列</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeadLetterConfig")]
+        public DeadLetterConfig DeadLetterConfig{ get; set; }
+
+        /// <summary>
         /// <p>函数创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AddTime")]
         public string AddTime{ get; set; }
 
         /// <summary>
+        /// <p>公网访问配置</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PublicNetConfig")]
+        public PublicNetConfig PublicNetConfig{ get; set; }
+
+        /// <summary>
         /// <p>对应scf.GetFunction接口的OnsEnable，是否启用 Ons (&quot;TRUE&quot;/&quot;FALSE&quot;)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OnsEnable")]
         public string OnsEnable{ get; set; }
+
+        /// <summary>
+        /// <p>对应scf.GetFunction接口的CfsConfig，文件系统配置</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CfsConfig")]
+        public CfsConfig CfsConfig{ get; set; }
 
         /// <summary>
         /// <p>计费状态 (&quot;Available&quot; 等)</p>
@@ -237,6 +265,39 @@ namespace TencentCloud.Tcb.V20180608.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageConfig")]
         public AgentRuntimeCodeImageConfig ImageConfig{ get; set; }
+
+        /// <summary>
+        /// <p>HTTP 协议类型（如 &quot;WebSockets&quot;）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ProtocolType")]
+        public string ProtocolType{ get; set; }
+
+        /// <summary>
+        /// <p>协议参数</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ProtocolParams")]
+        public ProtocolParams ProtocolParams{ get; set; }
+
+        /// <summary>
+        /// <p>单实例并发</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceConcurrencyConfig")]
+        public InstanceConcurrencyConfig InstanceConcurrencyConfig{ get; set; }
+
+        /// <summary>
+        /// <p>是否开启 DNS 缓存 (&quot;TRUE&quot;/&quot;FALSE&quot;)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DnsCache")]
+        public string DnsCache{ get; set; }
+
+        /// <summary>
+        /// <p>内网访问配置</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IntranetConfig")]
+        public IntranetConfigOut IntranetConfig{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -277,14 +338,23 @@ namespace TencentCloud.Tcb.V20180608.Models
             this.SetParamObj(map, prefix + "EipConfig.", this.EipConfig);
             this.SetParamSimple(map, prefix + "Type", this.Type);
             this.SetParamSimple(map, prefix + "L5Enable", this.L5Enable);
+            this.SetParamArrayObj(map, prefix + "Layers.", this.Layers);
+            this.SetParamObj(map, prefix + "DeadLetterConfig.", this.DeadLetterConfig);
             this.SetParamSimple(map, prefix + "AddTime", this.AddTime);
+            this.SetParamObj(map, prefix + "PublicNetConfig.", this.PublicNetConfig);
             this.SetParamSimple(map, prefix + "OnsEnable", this.OnsEnable);
+            this.SetParamObj(map, prefix + "CfsConfig.", this.CfsConfig);
             this.SetParamSimple(map, prefix + "AvailableStatus", this.AvailableStatus);
             this.SetParamSimple(map, prefix + "Qualifier", this.Qualifier);
             this.SetParamSimple(map, prefix + "InitTimeout", this.InitTimeout);
             this.SetParamSimple(map, prefix + "AsyncRunEnable", this.AsyncRunEnable);
             this.SetParamSimple(map, prefix + "TraceEnable", this.TraceEnable);
             this.SetParamObj(map, prefix + "ImageConfig.", this.ImageConfig);
+            this.SetParamSimple(map, prefix + "ProtocolType", this.ProtocolType);
+            this.SetParamObj(map, prefix + "ProtocolParams.", this.ProtocolParams);
+            this.SetParamObj(map, prefix + "InstanceConcurrencyConfig.", this.InstanceConcurrencyConfig);
+            this.SetParamSimple(map, prefix + "DnsCache", this.DnsCache);
+            this.SetParamObj(map, prefix + "IntranetConfig.", this.IntranetConfig);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

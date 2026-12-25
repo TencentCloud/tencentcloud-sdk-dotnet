@@ -89,17 +89,17 @@ namespace TencentCloud.Adp.V20260520.Models
         public float? Temperature{ get; set; }
 
         /// <summary>
+        /// <p>top_k</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TopK")]
+        public long? TopK{ get; set; }
+
+        /// <summary>
         /// <p>top_p</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopP")]
         public float? TopP{ get; set; }
-
-        /// <summary>
-        /// <p>top_k</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("TopK")]
-        public long? TopK{ get; set; }
 
 
         /// <summary>
@@ -117,8 +117,8 @@ namespace TencentCloud.Adp.V20260520.Models
             this.SetParamSimple(map, prefix + "Seed", this.Seed);
             this.SetParamArraySimple(map, prefix + "StopSequenceList.", this.StopSequenceList);
             this.SetParamSimple(map, prefix + "Temperature", this.Temperature);
-            this.SetParamSimple(map, prefix + "TopP", this.TopP);
             this.SetParamSimple(map, prefix + "TopK", this.TopK);
+            this.SetParamSimple(map, prefix + "TopP", this.TopP);
         }
     }
 }

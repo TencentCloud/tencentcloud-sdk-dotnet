@@ -89,6 +89,42 @@ namespace TencentCloud.Dlc.V20210125.Models
         public string SubAccountUin{ get; set; }
 
         /// <summary>
+        /// <p>负载类型编号</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WorkloadId")]
+        public string WorkloadId{ get; set; }
+
+        /// <summary>
+        /// <p>apikey 过期时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExpiresAt")]
+        public long? ExpiresAt{ get; set; }
+
+        /// <summary>
+        /// <p>通道类型</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TunnelUrl")]
+        public string TunnelUrl{ get; set; }
+
+        /// <summary>
+        /// <p>Lab 上 SSH 服务的主机公钥</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HostKey")]
+        public string HostKey{ get; set; }
+
+        /// <summary>
+        /// <p>用户名称</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("User")]
+        public string User{ get; set; }
+
+        /// <summary>
+        /// <p>访问地址</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DashboardUrl")]
+        public string DashboardUrl{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -111,6 +147,12 @@ namespace TencentCloud.Dlc.V20210125.Models
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
             this.SetParamSimple(map, prefix + "SubAccountUin", this.SubAccountUin);
+            this.SetParamSimple(map, prefix + "WorkloadId", this.WorkloadId);
+            this.SetParamSimple(map, prefix + "ExpiresAt", this.ExpiresAt);
+            this.SetParamSimple(map, prefix + "TunnelUrl", this.TunnelUrl);
+            this.SetParamSimple(map, prefix + "HostKey", this.HostKey);
+            this.SetParamSimple(map, prefix + "User", this.User);
+            this.SetParamSimple(map, prefix + "DashboardUrl", this.DashboardUrl);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

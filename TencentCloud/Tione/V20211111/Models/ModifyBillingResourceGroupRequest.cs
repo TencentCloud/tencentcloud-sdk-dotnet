@@ -52,6 +52,78 @@ namespace TencentCloud.Tione.V20211111.Models
         [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
+        /// <summary>
+        /// <p>资源组调度策略</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleStrategy")]
+        public string ScheduleStrategy{ get; set; }
+
+        /// <summary>
+        /// <p>是否限制GPU按比例申请资源</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GpuPackageEnabled")]
+        public bool? GpuPackageEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>更多配置开启模块</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("EnableModels")]
+        public string[] EnableModels{ get; set; }
+
+        /// <summary>
+        /// <p>规格模版</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SpecTemps")]
+        public SpecTemp[] SpecTemps{ get; set; }
+
+        /// <summary>
+        /// <p>预设资源开关：枚举值： CLOSE,GPU.TEMPLATE</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PresetResourceSwitch")]
+        public string PresetResourceSwitch{ get; set; }
+
+        /// <summary>
+        /// <p>是否可修改预设资源</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsCanModifyPreset")]
+        public bool? IsCanModifyPreset{ get; set; }
+
+        /// <summary>
+        /// <p>资源组负责人</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SupervisorUins")]
+        public string[] SupervisorUins{ get; set; }
+
+        /// <summary>
+        /// <p>资源出借范围</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResourceLendingScopes")]
+        public string[] ResourceLendingScopes{ get; set; }
+
+        /// <summary>
+        /// <p>源组回收策略，取值范围：unified-scheduling（统一调度）或 force-reclaim（强制回收）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ReclaimPolicy")]
+        public string ReclaimPolicy{ get; set; }
+
+        /// <summary>
+        /// <p>是否启用空间编辑, true-启用，false-禁用</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SpaceEditEnabled")]
+        public bool? SpaceEditEnabled{ get; set; }
+
+        /// <summary>
+        /// <p>调度策略模式</p><p>枚举值：</p><ul><li>form： 表单模式</li><li>json： JSON模式</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleStrategyMode")]
+        public string ScheduleStrategyMode{ get; set; }
+
+        /// <summary>
+        /// <p>表单模式调度策略参数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScheduleStrategyForm")]
+        public ScheduleStrategyForm ScheduleStrategyForm{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -63,6 +135,18 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "TiProjectId", this.TiProjectId);
             this.SetParamSimple(map, prefix + "Type", this.Type);
             this.SetParamArrayObj(map, prefix + "TagSet.", this.TagSet);
+            this.SetParamSimple(map, prefix + "ScheduleStrategy", this.ScheduleStrategy);
+            this.SetParamSimple(map, prefix + "GpuPackageEnabled", this.GpuPackageEnabled);
+            this.SetParamArraySimple(map, prefix + "EnableModels.", this.EnableModels);
+            this.SetParamArrayObj(map, prefix + "SpecTemps.", this.SpecTemps);
+            this.SetParamSimple(map, prefix + "PresetResourceSwitch", this.PresetResourceSwitch);
+            this.SetParamSimple(map, prefix + "IsCanModifyPreset", this.IsCanModifyPreset);
+            this.SetParamArraySimple(map, prefix + "SupervisorUins.", this.SupervisorUins);
+            this.SetParamArraySimple(map, prefix + "ResourceLendingScopes.", this.ResourceLendingScopes);
+            this.SetParamSimple(map, prefix + "ReclaimPolicy", this.ReclaimPolicy);
+            this.SetParamSimple(map, prefix + "SpaceEditEnabled", this.SpaceEditEnabled);
+            this.SetParamSimple(map, prefix + "ScheduleStrategyMode", this.ScheduleStrategyMode);
+            this.SetParamObj(map, prefix + "ScheduleStrategyForm.", this.ScheduleStrategyForm);
         }
     }
 }

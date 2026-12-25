@@ -23,6 +23,12 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
+
+        /// <summary>
         /// <p>存储桶资产id集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BucketIdSet")]
@@ -52,6 +58,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
             this.SetParamArraySimple(map, prefix + "BucketIdSet.", this.BucketIdSet);
             this.SetParamArraySimple(map, prefix + "SampleRateSet.", this.SampleRateSet);
             this.SetParamSimple(map, prefix + "TargetAppId", this.TargetAppId);

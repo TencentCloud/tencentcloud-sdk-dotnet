@@ -172,6 +172,24 @@ namespace TencentCloud.Redis.V20180412.Models
         [Newtonsoft.Json.JsonProperty("ProductVersion")]
         public string ProductVersion{ get; set; }
 
+        /// <summary>
+        /// <p>是否同步自定义账号和权限</p><p>默认值：false</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CloneCustomAccounts")]
+        public bool? CloneCustomAccounts{ get; set; }
+
+        /// <summary>
+        /// <p>密码模式：inherit（继承源密码）或 reset（统一重置）</p><p>枚举值：</p><ul><li>inherit： 继承源密码</li><li>reset： 统一重置</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CustomAccountPasswordMode")]
+        public string CustomAccountPasswordMode{ get; set; }
+
+        /// <summary>
+        /// <p>逐账号密码配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CustomAccountPasswordConfigs")]
+        public CloneCustomAccountPasswordConfig[] CustomAccountPasswordConfigs{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -203,6 +221,9 @@ namespace TencentCloud.Redis.V20180412.Models
             this.SetParamSimple(map, prefix + "EnableSSL", this.EnableSSL);
             this.SetParamSimple(map, prefix + "SSLBindPrivateIPv4", this.SSLBindPrivateIPv4);
             this.SetParamSimple(map, prefix + "ProductVersion", this.ProductVersion);
+            this.SetParamSimple(map, prefix + "CloneCustomAccounts", this.CloneCustomAccounts);
+            this.SetParamSimple(map, prefix + "CustomAccountPasswordMode", this.CustomAccountPasswordMode);
+            this.SetParamArrayObj(map, prefix + "CustomAccountPasswordConfigs.", this.CustomAccountPasswordConfigs);
         }
     }
 }

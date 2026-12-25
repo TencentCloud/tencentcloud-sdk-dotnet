@@ -23,10 +23,34 @@ namespace TencentCloud.Tione.V20211111.Models
     {
         
         /// <summary>
+        /// 资源组ID
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
+        public string ResourceGroupId{ get; set; }
+
+        /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
+
+        /// <summary>
+        /// 纳管的CVM节点列表
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CVMInstanceIds")]
+        public string[] CVMInstanceIds{ get; set; }
+
+        /// <summary>
+        /// 第三方节点
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExternalNodes")]
+        public ExternalNode[] ExternalNodes{ get; set; }
+
+        /// <summary>
+        /// 竞价资源购买节点
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SpotPaidNodes")]
+        public SpotPaidNode[] SpotPaidNodes{ get; set; }
 
 
         /// <summary>
@@ -34,7 +58,11 @@ namespace TencentCloud.Tione.V20211111.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "ResourceGroupId", this.ResourceGroupId);
             this.SetParamSimple(map, prefix + "TiProjectId", this.TiProjectId);
+            this.SetParamArraySimple(map, prefix + "CVMInstanceIds.", this.CVMInstanceIds);
+            this.SetParamArrayObj(map, prefix + "ExternalNodes.", this.ExternalNodes);
+            this.SetParamArrayObj(map, prefix + "SpotPaidNodes.", this.SpotPaidNodes);
         }
     }
 }

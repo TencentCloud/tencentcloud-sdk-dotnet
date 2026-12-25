@@ -22,12 +22,19 @@ namespace TencentCloud.Csip.V20221121.Models
     public class DescribeCosAuditPayInfoRequest : TencentCloud.Common.AbstractModel
     {
         
+        /// <summary>
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
         }
     }
 }

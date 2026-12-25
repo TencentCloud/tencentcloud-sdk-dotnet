@@ -95,6 +95,12 @@ namespace TencentCloud.Tione.V20211111.Models
         public string SubUinName{ get; set; }
 
         /// <summary>
+        /// <p>资源组节点信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceSet")]
+        public ResourceInstanceInfo[] InstanceSet{ get; set; }
+
+        /// <summary>
         /// <p>标签信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
@@ -136,6 +142,7 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "Uin", this.Uin);
             this.SetParamSimple(map, prefix + "SubUin", this.SubUin);
             this.SetParamSimple(map, prefix + "SubUinName", this.SubUinName);
+            this.SetParamArrayObj(map, prefix + "InstanceSet.", this.InstanceSet);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
             this.SetParamObj(map, prefix + "WorkspaceBriefInfo.", this.WorkspaceBriefInfo);
             this.SetParamSimple(map, prefix + "OriginalTaskId", this.OriginalTaskId);

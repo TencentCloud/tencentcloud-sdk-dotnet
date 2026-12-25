@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{50082A07-4E5E-30DC-A824-787273FE6B94}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1551</VersionPrefix>
+    <VersionPrefix>3.0.1559</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -193,6 +193,7 @@
     <Compile Include="V20260330\Models\DisasterRecoveryOverview.cs" />
     <Compile Include="V20260330\Models\DiskCopyPairForCvm.cs" />
     <Compile Include="V20260330\Models\DiskInfo.cs" />
+    <Compile Include="V20260330\Models\DiskKmsInfo.cs" />
     <Compile Include="V20260330\Models\DiskModel.cs" />
     <Compile Include="V20260330\Models\DrillPair.cs" />
     <Compile Include="V20260330\Models\DrillPairDeniedAction.cs" />

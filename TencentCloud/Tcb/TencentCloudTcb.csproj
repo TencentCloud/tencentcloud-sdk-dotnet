@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{595222B7-5CB7-3D99-999E-AB13EC4D4012}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1558</VersionPrefix>
+    <VersionPrefix>3.0.1559</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -79,6 +79,8 @@
     <Compile Include="V20180608\Models\BuildSource.cs" />
     <Compile Include="V20180608\Models\BuildStep.cs" />
     <Compile Include="V20180608\Models\BuildStepStatus.cs" />
+    <Compile Include="V20180608\Models\CfsConfig.cs" />
+    <Compile Include="V20180608\Models\CfsIns.cs" />
     <Compile Include="V20180608\Models\CheckTcbServiceRequest.cs" />
     <Compile Include="V20180608\Models\CheckTcbServiceResponse.cs" />
     <Compile Include="V20180608\Models\CloudAppFilter.cs" />
@@ -142,6 +144,7 @@
     <Compile Include="V20180608\Models\DailyUsageList.cs" />
     <Compile Include="V20180608\Models\DatabasesInfo.cs" />
     <Compile Include="V20180608\Models\DbInstance.cs" />
+    <Compile Include="V20180608\Models\DeadLetterConfig.cs" />
     <Compile Include="V20180608\Models\DeleteAIModelRequest.cs" />
     <Compile Include="V20180608\Models\DeleteAIModelResponse.cs" />
     <Compile Include="V20180608\Models\DeleteApiKeyRequest.cs" />
@@ -294,6 +297,7 @@
     <Compile Include="V20180608\Models\DownloadFunctionRequest.cs" />
     <Compile Include="V20180608\Models\DownloadFunctionResponse.cs" />
     <Compile Include="V20180608\Models\DropIndex.cs" />
+    <Compile Include="V20180608\Models\EipConfig.cs" />
     <Compile Include="V20180608\Models\EipOutConfig.cs" />
     <Compile Include="V20180608\Models\EmailProviderConfig.cs" />
     <Compile Include="V20180608\Models\EmailSmtpConfig.cs" />
@@ -302,6 +306,7 @@
     <Compile Include="V20180608\Models\EnablePGDocumentExtResponse.cs" />
     <Compile Include="V20180608\Models\EnvBillingInfoItem.cs" />
     <Compile Include="V20180608\Models\EnvInfo.cs" />
+    <Compile Include="V20180608\Models\EnvInfoInner.cs" />
     <Compile Include="V20180608\Models\EnvPkgCreditsUsage.cs" />
     <Compile Include="V20180608\Models\EnvironmentOut.cs" />
     <Compile Include="V20180608\Models\ExecutePGSqlRequest.cs" />
@@ -346,7 +351,11 @@
     <Compile Include="V20180608\Models\IndexAccesses.cs" />
     <Compile Include="V20180608\Models\IndexInfo.cs" />
     <Compile Include="V20180608\Models\Indexkey.cs" />
+    <Compile Include="V20180608\Models\InstanceConcurrencyConfig.cs" />
+    <Compile Include="V20180608\Models\IntranetConfigIn.cs" />
+    <Compile Include="V20180608\Models\IntranetConfigOut.cs" />
     <Compile Include="V20180608\Models\KVPair.cs" />
+    <Compile Include="V20180608\Models\LayerVersionInfo.cs" />
     <Compile Include="V20180608\Models\ListFunctionsRequest.cs" />
     <Compile Include="V20180608\Models\ListFunctionsResponse.cs" />
     <Compile Include="V20180608\Models\ListPGUserMigrationsRequest.cs" />
@@ -372,6 +381,7 @@
     <Compile Include="V20180608\Models\MigrationInput.cs" />
     <Compile Include="V20180608\Models\MigrationPlanItem.cs" />
     <Compile Include="V20180608\Models\MigrationSummary.cs" />
+    <Compile Include="V20180608\Models\MixNodeConfig.cs" />
     <Compile Include="V20180608\Models\ModifyAIModelStatusRequest.cs" />
     <Compile Include="V20180608\Models\ModifyAIModelStatusResponse.cs" />
     <Compile Include="V20180608\Models\ModifyAuthConfigRequest.cs" />
@@ -444,10 +454,12 @@
     <Compile Include="V20180608\Models\PreviewPGUserMigrationsRequest.cs" />
     <Compile Include="V20180608\Models\PreviewPGUserMigrationsResponse.cs" />
     <Compile Include="V20180608\Models\PrivateConfig.cs" />
+    <Compile Include="V20180608\Models\ProtocolParams.cs" />
     <Compile Include="V20180608\Models\Provider.cs" />
     <Compile Include="V20180608\Models\ProviderConfig.cs" />
     <Compile Include="V20180608\Models\ProviderRequestParametersMap.cs" />
     <Compile Include="V20180608\Models\ProviderResponseParametersMap.cs" />
+    <Compile Include="V20180608\Models\PublicNetConfig.cs" />
     <Compile Include="V20180608\Models\PurgeHTTPServiceCacheRequest.cs" />
     <Compile Include="V20180608\Models\PurgeHTTPServiceCacheResponse.cs" />
     <Compile Include="V20180608\Models\PurgePlatformHTTPServiceCacheRequest.cs" />
@@ -473,6 +485,8 @@
     <Compile Include="V20180608\Models\SMSTemplateParams.cs" />
     <Compile Include="V20180608\Models\SearchClsLogRequest.cs" />
     <Compile Include="V20180608\Models\SearchClsLogResponse.cs" />
+    <Compile Include="V20180608\Models\SessionConfig.cs" />
+    <Compile Include="V20180608\Models\SessionSourceInfo.cs" />
     <Compile Include="V20180608\Models\StaticCmd.cs" />
     <Compile Include="V20180608\Models\StaticConfig.cs" />
     <Compile Include="V20180608\Models\StaticEnvironment.cs" />
@@ -508,6 +522,7 @@
     <Compile Include="V20180608\Models\VerifyHTTPServiceRouteResponse.cs" />
     <Compile Include="V20180608\Models\VerifyPlatformHTTPServiceRouteRequest.cs" />
     <Compile Include="V20180608\Models\VerifyPlatformHTTPServiceRouteResponse.cs" />
+    <Compile Include="V20180608\Models\WSParams.cs" />
     <Compile Include="V20180608\Models\WxGatewayCustomConfig.cs" />
   </ItemGroup>
 </Project>

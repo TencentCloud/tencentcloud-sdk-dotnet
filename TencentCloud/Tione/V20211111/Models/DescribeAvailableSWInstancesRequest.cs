@@ -28,6 +28,36 @@ namespace TencentCloud.Tione.V20211111.Models
         [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
+        /// <summary>
+        /// 资源组ID
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
+        public string ResourceGroupId{ get; set; }
+
+        /// <summary>
+        /// 节点计费类型，可选值为PREPAID和POSTPAID_BY_HOUR，默认值为PREPAID
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
+        public string ChargeType{ get; set; }
+
+        /// <summary>
+        /// 分页的Marker
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Marker")]
+        public string Marker{ get; set; }
+
+        /// <summary>
+        /// 过滤条件
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Filters")]
+        public Filter[] Filters{ get; set; }
+
+        /// <summary>
+        /// 标签过滤条件
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TagFilters")]
+        public TagFilter[] TagFilters{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -35,6 +65,11 @@ namespace TencentCloud.Tione.V20211111.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "TiProjectId", this.TiProjectId);
+            this.SetParamSimple(map, prefix + "ResourceGroupId", this.ResourceGroupId);
+            this.SetParamSimple(map, prefix + "ChargeType", this.ChargeType);
+            this.SetParamSimple(map, prefix + "Marker", this.Marker);
+            this.SetParamArrayObj(map, prefix + "Filters.", this.Filters);
+            this.SetParamArrayObj(map, prefix + "TagFilters.", this.TagFilters);
         }
     }
 }

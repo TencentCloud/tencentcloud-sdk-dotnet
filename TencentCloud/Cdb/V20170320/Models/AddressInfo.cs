@@ -23,43 +23,43 @@ namespace TencentCloud.Cdb.V20170320.Models
     {
         
         /// <summary>
-        /// 地址的资源id标识。
+        /// <p>地址的资源id标识。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
-        /// 地址所在的vpc。
+        /// <p>地址所在的vpc。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
-        /// 地址所在的子网。
+        /// <p>地址所在的子网。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
-        /// 地址的vip。
+        /// <p>地址的vip。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
-        /// 地址的端口。
+        /// <p>地址的端口。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VPort")]
         public long? VPort{ get; set; }
 
         /// <summary>
-        /// 外网地址域名。
+        /// <p>外网地址域名。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
-        /// 外网地址端口。
+        /// <p>外网地址端口。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WanPort")]
         public long? WanPort{ get; set; }

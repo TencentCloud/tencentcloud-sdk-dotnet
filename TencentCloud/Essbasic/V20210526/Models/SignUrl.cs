@@ -23,19 +23,19 @@ namespace TencentCloud.Essbasic.V20210526.Models
     {
         
         /// <summary>
-        /// 跳转至电子签名小程序签署的链接地址。 适用于客户端APP及小程序直接唤起电子签名小程序。	
+        /// <p>跳转至电子签名小程序签署的链接地址。 适用于客户端APP及小程序直接唤起电子签名小程序。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppSignUrl")]
         public string AppSignUrl{ get; set; }
 
         /// <summary>
-        /// 签署链接有效时间，格式类似"2022-08-05 15:55:01"	
+        /// <p>签署链接有效时间，格式类似&quot;2022-08-05 15:55:01&quot;</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EffectiveTime")]
         public string EffectiveTime{ get; set; }
 
         /// <summary>
-        /// 跳转至电子签名小程序签署的链接地址，格式类似于https://essurl.cn/xxx。 打开此链接将会展示H5中间页面，随后唤起电子签名小程序以进行合同签署。	
+        /// <p>跳转至电子签名小程序签署的链接地址，格式类似于https://res.ess.tencent.cn/cdn/xxxx。 打开此链接将会展示H5中间页面，随后唤起电子签名小程序以进行合同签署。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HttpSignUrl")]
         public string HttpSignUrl{ get; set; }

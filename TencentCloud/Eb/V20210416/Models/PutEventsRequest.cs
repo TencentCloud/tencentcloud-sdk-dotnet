@@ -23,13 +23,13 @@ namespace TencentCloud.Eb.V20210416.Models
     {
         
         /// <summary>
-        /// 事件列表
+        /// <p>事件列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EventList")]
         public Event[] EventList{ get; set; }
 
         /// <summary>
-        /// 事件集ID
+        /// <p>事件集ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EventBusId")]
         public string EventBusId{ get; set; }

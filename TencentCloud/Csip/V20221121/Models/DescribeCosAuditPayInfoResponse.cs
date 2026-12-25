@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// cos审计支付信息
+        /// <p>cos审计支付信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CosAuditPayInfo")]
         public CosAuditPayInfo CosAuditPayInfo{ get; set; }

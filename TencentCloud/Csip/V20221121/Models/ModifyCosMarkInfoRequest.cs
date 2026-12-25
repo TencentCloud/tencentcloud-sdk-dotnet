@@ -23,16 +23,22 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 需要修改的存储桶列表
+        /// <p>需要修改的存储桶列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BucketNameSet")]
         public CosBucketInfo[] BucketNameSet{ get; set; }
 
         /// <summary>
-        /// 备注信息
+        /// <p>备注信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MarkInfo")]
         public string MarkInfo{ get; set; }
+
+        /// <summary>
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
 
 
         /// <summary>
@@ -42,6 +48,7 @@ namespace TencentCloud.Csip.V20221121.Models
         {
             this.SetParamArrayObj(map, prefix + "BucketNameSet.", this.BucketNameSet);
             this.SetParamSimple(map, prefix + "MarkInfo", this.MarkInfo);
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
         }
     }
 }

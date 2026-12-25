@@ -23,10 +23,16 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 要删除的cos ak集合
+        /// <p>要删除的cos ak集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CosAkSet")]
         public CosAkSet[] CosAkSet{ get; set; }
+
+        /// <summary>
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
 
 
         /// <summary>
@@ -35,6 +41,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArrayObj(map, prefix + "CosAkSet.", this.CosAkSet);
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
         }
     }
 }

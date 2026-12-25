@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{B9887456-D090-35D3-9EFC-3D27B86D0C97}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1558</VersionPrefix>
+    <VersionPrefix>3.0.1559</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -53,6 +53,8 @@
     <Compile Include="V20210526\Models\ApproverComponentLimitType.cs" />
     <Compile Include="V20210526\Models\ApproverItem.cs" />
     <Compile Include="V20210526\Models\ApproverOption.cs" />
+    <Compile Include="V20210526\Models\ApproverPinCode.cs" />
+    <Compile Include="V20210526\Models\ApproverPinUpdateResult.cs" />
     <Compile Include="V20210526\Models\ApproverRestriction.cs" />
     <Compile Include="V20210526\Models\ArchiveDynamicFlowRequest.cs" />
     <Compile Include="V20210526\Models\ArchiveDynamicFlowResponse.cs" />
@@ -267,6 +269,7 @@
     <Compile Include="V20210526\Models\FlowApproverDetail.cs" />
     <Compile Include="V20210526\Models\FlowApproverInfo.cs" />
     <Compile Include="V20210526\Models\FlowApproverItem.cs" />
+    <Compile Include="V20210526\Models\FlowApproverPinCodeInfo.cs" />
     <Compile Include="V20210526\Models\FlowApproverUrlInfo.cs" />
     <Compile Include="V20210526\Models\FlowBatchApproverInfo.cs" />
     <Compile Include="V20210526\Models\FlowBatchUrlInfo.cs" />
@@ -280,6 +283,7 @@
     <Compile Include="V20210526\Models\FlowGroupUrlInfo.cs" />
     <Compile Include="V20210526\Models\FlowInfo.cs" />
     <Compile Include="V20210526\Models\FlowOperateLimit.cs" />
+    <Compile Include="V20210526\Models\FlowPinUpdateResult.cs" />
     <Compile Include="V20210526\Models\FlowResourceUrlInfo.cs" />
     <Compile Include="V20210526\Models\FormField.cs" />
     <Compile Include="V20210526\Models\GetDownloadFlowUrlRequest.cs" />
@@ -295,6 +299,8 @@
     <Compile Include="V20210526\Models\JumpEvent.cs" />
     <Compile Include="V20210526\Models\ModifyExtendedServiceRequest.cs" />
     <Compile Include="V20210526\Models\ModifyExtendedServiceResponse.cs" />
+    <Compile Include="V20210526\Models\ModifyFlowApproverPinCodesRequest.cs" />
+    <Compile Include="V20210526\Models\ModifyFlowApproverPinCodesResponse.cs" />
     <Compile Include="V20210526\Models\ModifyFlowDeadlineRequest.cs" />
     <Compile Include="V20210526\Models\ModifyFlowDeadlineResponse.cs" />
     <Compile Include="V20210526\Models\ModifyOrganizationBusinessInfoRequest.cs" />

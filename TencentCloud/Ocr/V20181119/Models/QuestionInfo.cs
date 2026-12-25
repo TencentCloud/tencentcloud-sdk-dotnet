@@ -83,6 +83,12 @@ namespace TencentCloud.Ocr.V20181119.Models
         [Newtonsoft.Json.JsonProperty("PageIndex")]
         public long? PageIndex{ get; set; }
 
+        /// <summary>
+        /// <p>单张试卷维度的个人信息，json结构返回</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExamineeInfo")]
+        public string ExamineeInfo{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -99,6 +105,7 @@ namespace TencentCloud.Ocr.V20181119.Models
             this.SetParamSimple(map, prefix + "ReturnImageUrl", this.ReturnImageUrl);
             this.SetParamSimple(map, prefix + "ClassName", this.ClassName);
             this.SetParamSimple(map, prefix + "PageIndex", this.PageIndex);
+            this.SetParamSimple(map, prefix + "ExamineeInfo", this.ExamineeInfo);
         }
     }
 }

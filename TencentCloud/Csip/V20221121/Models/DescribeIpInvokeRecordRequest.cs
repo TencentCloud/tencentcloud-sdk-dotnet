@@ -23,7 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 过滤条件
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
+
+        /// <summary>
+        /// <p>过滤条件</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filter")]
         public Filter Filter{ get; set; }
@@ -34,6 +40,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
             this.SetParamObj(map, prefix + "Filter.", this.Filter);
         }
     }

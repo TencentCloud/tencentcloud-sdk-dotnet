@@ -25,7 +25,7 @@ namespace TencentCloud.Ags.V20250920
 
        private const string endpoint = "ags.tencentcloudapi.com";
        private const string version = "2025-09-20";
-       private const string sdkVersion = "SDK_NET_3.0.1558";
+       private const string sdkVersion = "SDK_NET_3.0.1559";
 
         /// <summary>
         /// Client constructor.
@@ -716,6 +716,27 @@ namespace TencentCloud.Ags.V20250920
         public DescribeAPIKeyListResponse DescribeAPIKeyListSync(DescribeAPIKeyListRequest req)
         {
             return InternalRequestAsync<DescribeAPIKeyListResponse>(req, "DescribeAPIKeyList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 通用异步任务查询接口，用于查询指定异步任务的相关信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAsyncTaskRequest"/></param>
+        /// <returns><see cref="DescribeAsyncTaskResponse"/></returns>
+        public Task<DescribeAsyncTaskResponse> DescribeAsyncTask(DescribeAsyncTaskRequest req)
+        {
+            return InternalRequestAsync<DescribeAsyncTaskResponse>(req, "DescribeAsyncTask");
+        }
+
+        /// <summary>
+        /// 通用异步任务查询接口，用于查询指定异步任务的相关信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAsyncTaskRequest"/></param>
+        /// <returns><see cref="DescribeAsyncTaskResponse"/></returns>
+        public DescribeAsyncTaskResponse DescribeAsyncTaskSync(DescribeAsyncTaskRequest req)
+        {
+            return InternalRequestAsync<DescribeAsyncTaskResponse>(req, "DescribeAsyncTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1486,6 +1507,27 @@ namespace TencentCloud.Ags.V20250920
         public RejectRegistryRecordResponse RejectRegistryRecordSync(RejectRegistryRecordRequest req)
         {
             return InternalRequestAsync<RejectRegistryRecordResponse>(req, "RejectRegistryRecord")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 沙箱实例资源升降配
+        /// </summary>
+        /// <param name="req"><see cref="ResizeSandboxInstanceRequest"/></param>
+        /// <returns><see cref="ResizeSandboxInstanceResponse"/></returns>
+        public Task<ResizeSandboxInstanceResponse> ResizeSandboxInstance(ResizeSandboxInstanceRequest req)
+        {
+            return InternalRequestAsync<ResizeSandboxInstanceResponse>(req, "ResizeSandboxInstance");
+        }
+
+        /// <summary>
+        /// 沙箱实例资源升降配
+        /// </summary>
+        /// <param name="req"><see cref="ResizeSandboxInstanceRequest"/></param>
+        /// <returns><see cref="ResizeSandboxInstanceResponse"/></returns>
+        public ResizeSandboxInstanceResponse ResizeSandboxInstanceSync(ResizeSandboxInstanceRequest req)
+        {
+            return InternalRequestAsync<ResizeSandboxInstanceResponse>(req, "ResizeSandboxInstance")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

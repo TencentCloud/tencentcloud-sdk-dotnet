@@ -23,19 +23,19 @@ namespace TencentCloud.Bdrc.V20260330.Models
     {
         
         /// <summary>
-        /// 云盘类型
+        /// <p>云盘类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DiskType")]
         public string DiskType{ get; set; }
 
         /// <summary>
-        /// 云盘大小（单位GB，范围 (0, 32000]）
+        /// <p>云盘大小（单位GB，范围 (0, 32000]）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DiskSize")]
         public long? DiskSize{ get; set; }
 
         /// <summary>
-        /// 是否随实例删除（仅 DataDisks 元素能传）
+        /// <p>是否随实例删除（仅 DataDisks 元素能传）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeleteWithInstance")]
         public bool? DeleteWithInstance{ get; set; }

@@ -23,10 +23,28 @@ namespace TencentCloud.Tione.V20211111.Models
     {
         
         /// <summary>
+        /// 资源组id
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResourceGroupId")]
+        public string ResourceGroupId{ get; set; }
+
+        /// <summary>
         /// <p>TI工作空间ID</p><p>使用非默认空间必须填写工作空间ID，使用默认空间无需填写工作空间ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
+
+        /// <summary>
+        /// 计费类型
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ChargeType")]
+        public string ChargeType{ get; set; }
+
+        /// <summary>
+        /// cvm实例id
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CVMInstanceIds")]
+        public string[] CVMInstanceIds{ get; set; }
 
 
         /// <summary>
@@ -34,7 +52,10 @@ namespace TencentCloud.Tione.V20211111.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "ResourceGroupId", this.ResourceGroupId);
             this.SetParamSimple(map, prefix + "TiProjectId", this.TiProjectId);
+            this.SetParamSimple(map, prefix + "ChargeType", this.ChargeType);
+            this.SetParamArraySimple(map, prefix + "CVMInstanceIds.", this.CVMInstanceIds);
         }
     }
 }

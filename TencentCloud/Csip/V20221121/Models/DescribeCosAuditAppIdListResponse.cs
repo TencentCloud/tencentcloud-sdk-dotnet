@@ -23,7 +23,7 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 已购买appid集合
+        /// <p>已购买appid集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public long?[] Data{ get; set; }

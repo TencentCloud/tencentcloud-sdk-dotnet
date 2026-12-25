@@ -23,6 +23,13 @@ namespace TencentCloud.Tione.V20211111.Models
     {
         
         /// <summary>
+        /// <p>资源组运行中的任务信息</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResourceGroupRunningJobInfos")]
+        public ResourceGroupRunningJobInfo[] ResourceGroupRunningJobInfos{ get; set; }
+
+        /// <summary>
         /// <p>资源组中调度的任务信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceGroupJobInfos")]
@@ -40,6 +47,7 @@ namespace TencentCloud.Tione.V20211111.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamArrayObj(map, prefix + "ResourceGroupRunningJobInfos.", this.ResourceGroupRunningJobInfos);
             this.SetParamArrayObj(map, prefix + "ResourceGroupJobInfos.", this.ResourceGroupJobInfos);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }

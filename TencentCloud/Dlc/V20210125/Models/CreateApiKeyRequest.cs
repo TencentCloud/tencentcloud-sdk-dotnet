@@ -34,6 +34,18 @@ namespace TencentCloud.Dlc.V20210125.Models
         [Newtonsoft.Json.JsonProperty("ServiceId")]
         public string ServiceId{ get; set; }
 
+        /// <summary>
+        /// <p>负载类型编号</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WorkloadId")]
+        public string WorkloadId{ get; set; }
+
+        /// <summary>
+        /// <p>lab 公钥</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PublicKey")]
+        public string PublicKey{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -42,6 +54,8 @@ namespace TencentCloud.Dlc.V20210125.Models
         {
             this.SetParamSimple(map, prefix + "Name", this.Name);
             this.SetParamSimple(map, prefix + "ServiceId", this.ServiceId);
+            this.SetParamSimple(map, prefix + "WorkloadId", this.WorkloadId);
+            this.SetParamSimple(map, prefix + "PublicKey", this.PublicKey);
         }
     }
 }

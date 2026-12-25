@@ -23,22 +23,28 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 告警或者风险id
+        /// <p>告警或者风险id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlarmRiskIdSet")]
         public CosAlarmRiskIdInfo[] AlarmRiskIdSet{ get; set; }
 
         /// <summary>
-        /// 风险或告警状态  1 告警 2风险
+        /// <p>风险或告警状态  1 告警 2风险</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlarmRiskType")]
         public long? AlarmRiskType{ get; set; }
 
         /// <summary>
-        /// 处置状态
+        /// <p>处置状态</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HandleStatus")]
         public long? HandleStatus{ get; set; }
+
+        /// <summary>
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
 
 
         /// <summary>
@@ -49,6 +55,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamArrayObj(map, prefix + "AlarmRiskIdSet.", this.AlarmRiskIdSet);
             this.SetParamSimple(map, prefix + "AlarmRiskType", this.AlarmRiskType);
             this.SetParamSimple(map, prefix + "HandleStatus", this.HandleStatus);
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
         }
     }
 }

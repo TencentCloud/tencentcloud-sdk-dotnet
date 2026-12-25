@@ -25,7 +25,7 @@ namespace TencentCloud.Makers.V20261113
 
        private const string endpoint = "makers.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1555";
+       private const string sdkVersion = "SDK_NET_3.0.1559";
 
         /// <summary>
         /// Client constructor.
@@ -404,6 +404,27 @@ namespace TencentCloud.Makers.V20261113
         public DeleteKVRecordResponse DeleteKVRecordSync(DeleteKVRecordRequest req)
         {
             return InternalRequestAsync<DeleteKVRecordResponse>(req, "DeleteKVRecord")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除平台请求中间件
+        /// </summary>
+        /// <param name="req"><see cref="DeletePlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="DeletePlatformMiddlewareResponse"/></returns>
+        public Task<DeletePlatformMiddlewareResponse> DeletePlatformMiddleware(DeletePlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<DeletePlatformMiddlewareResponse>(req, "DeletePlatformMiddleware");
+        }
+
+        /// <summary>
+        /// 删除平台请求中间件
+        /// </summary>
+        /// <param name="req"><see cref="DeletePlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="DeletePlatformMiddlewareResponse"/></returns>
+        public DeletePlatformMiddlewareResponse DeletePlatformMiddlewareSync(DeletePlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<DeletePlatformMiddlewareResponse>(req, "DeletePlatformMiddleware")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -870,6 +891,48 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 查询平台请求中间件。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareResponse"/></returns>
+        public Task<DescribePlatformMiddlewareResponse> DescribePlatformMiddleware(DescribePlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareResponse>(req, "DescribePlatformMiddleware");
+        }
+
+        /// <summary>
+        /// 查询平台请求中间件。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareResponse"/></returns>
+        public DescribePlatformMiddlewareResponse DescribePlatformMiddlewareSync(DescribePlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareResponse>(req, "DescribePlatformMiddleware")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询平台中间件上传Token。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareTokenRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareTokenResponse"/></returns>
+        public Task<DescribePlatformMiddlewareTokenResponse> DescribePlatformMiddlewareToken(DescribePlatformMiddlewareTokenRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareTokenResponse>(req, "DescribePlatformMiddlewareToken");
+        }
+
+        /// <summary>
+        /// 查询平台中间件上传Token。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareTokenRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareTokenResponse"/></returns>
+        public DescribePlatformMiddlewareTokenResponse DescribePlatformMiddlewareTokenSync(DescribePlatformMiddlewareTokenRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareTokenResponse>(req, "DescribePlatformMiddlewareToken")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 列出某项目已绑定的库，按绑定时间降序。已删除的库不出现。
         /// </summary>
         /// <param name="req"><see cref="DescribeProjectDatabasesRequest"/></param>
@@ -1118,6 +1181,41 @@ namespace TencentCloud.Makers.V20261113
         public ModifyEventSubscriptionsResponse ModifyEventSubscriptionsSync(ModifyEventSubscriptionsRequest req)
         {
             return InternalRequestAsync<ModifyEventSubscriptionsResponse>(req, "ModifyEventSubscriptions")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改平台请求中间件。
+        /// 此接口无法直接上传文件或上传代码内容，正确步骤如下：
+        /// 
+        /// 1. 先使用DescribePlatformMiddlewareToken查询腾讯云COS临时秘钥
+        /// 2. 使用第一步的临时秘钥将中间件内容传至平台COS桶。
+        /// 3. 调用此接口传入DescribePlatformMiddlewareToken返回的SourceKey和FileName。
+        /// 
+        /// 否则此接口会报错。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareResponse"/></returns>
+        public Task<ModifyPlatformMiddlewareResponse> ModifyPlatformMiddleware(ModifyPlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareResponse>(req, "ModifyPlatformMiddleware");
+        }
+
+        /// <summary>
+        /// 修改平台请求中间件。
+        /// 此接口无法直接上传文件或上传代码内容，正确步骤如下：
+        /// 
+        /// 1. 先使用DescribePlatformMiddlewareToken查询腾讯云COS临时秘钥
+        /// 2. 使用第一步的临时秘钥将中间件内容传至平台COS桶。
+        /// 3. 调用此接口传入DescribePlatformMiddlewareToken返回的SourceKey和FileName。
+        /// 
+        /// 否则此接口会报错。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareResponse"/></returns>
+        public ModifyPlatformMiddlewareResponse ModifyPlatformMiddlewareSync(ModifyPlatformMiddlewareRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareResponse>(req, "ModifyPlatformMiddleware")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

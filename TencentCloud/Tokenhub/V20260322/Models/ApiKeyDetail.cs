@@ -23,112 +23,118 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// API 密钥 ID。
+        /// <p>API 密钥 ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
-        /// 名称。
+        /// <p>名称。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// API 密钥值。接口返回脱敏值
+        /// <p>API 密钥值。接口返回脱敏值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }
 
         /// <summary>
-        /// 备注。
+        /// <p>备注。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
 
         /// <summary>
-        /// 平台类型。当前支持填值：maas
+        /// <p>平台类型。当前支持填值：maas</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
-        /// 主账号。
+        /// <p>主账号。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
-        /// 子账号。
+        /// <p>子账号。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubUin")]
         public string SubUin{ get; set; }
 
         /// <summary>
-        /// 状态。取值：enable（启用）、disable（禁用）。
+        /// <p>状态。取值：enable（启用）、disable（禁用）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 绑定类型。取值：all（全部模型和服务）、model_all_endpoint_custom（全部模型+自定义服务）、model_custom_endpoint_all（自定义模型+全部服务）、model_custom_endpoint_custom（自定义模型+自定义服务）。
+        /// <p>绑定类型。取值：all（全部模型和服务）、model_all_endpoint_custom（全部模型+自定义服务）、model_custom_endpoint_all（自定义模型+全部服务）、model_custom_endpoint_custom（自定义模型+自定义服务）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindType")]
         public string BindType{ get; set; }
 
         /// <summary>
-        /// 创建时间。格式：YYYY-MM-DD HH:mm:ss。
+        /// <p>创建时间。格式：YYYY-MM-DD HH:mm:ss。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 更新时间。格式：YYYY-MM-DD HH:mm:ss。
+        /// <p>更新时间。格式：YYYY-MM-DD HH:mm:ss。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// 应用 ID。
+        /// <p>应用 ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
-        /// 是否可编辑。true 表示可编辑，false 表示不可编辑。
+        /// <p>是否可编辑。true 表示可编辑，false 表示不可编辑。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Editable")]
         public bool? Editable{ get; set; }
 
         /// <summary>
-        /// 绑定资源列表，区分 endpoint 和 model 类型。
+        /// <p>绑定资源列表，区分 endpoint 和 model 类型。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindingItems")]
         public BindingItem[] BindingItems{ get; set; }
 
         /// <summary>
-        /// IP 白名单列表。支持 IPv4 和 CIDR 格式。空数组表示不限制 IP。
+        /// <p>IP 白名单列表。支持 IPv4 和 CIDR 格式。空数组表示不限制 IP。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IpWhitelist")]
         public string[] IpWhitelist{ get; set; }
 
         /// <summary>
-        /// 当Platform为maas时该字段为空
+        /// <p>当Platform为maas时该字段为空</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Creator")]
         public string Creator{ get; set; }
 
         /// <summary>
-        /// Token 限额信息多维度列表。未配置限额时不返回该字段。
+        /// <p>Token 限额信息多维度列表。未配置限额时不返回该字段。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QuotaSet")]
         public QuotaInfo[] QuotaSet{ get; set; }
 
         /// <summary>
-        /// Token 限额状态。空字符串表示未配置任何限额包；active 表示已配置且当前可用；inactive 表示已配置但额度耗尽
+        /// <p>Token 限额状态。空字符串表示未配置任何限额包；active 表示已配置且当前可用；inactive 表示已配置但额度耗尽</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QuotaStatus")]
         public string QuotaStatus{ get; set; }
+
+        /// <summary>
+        /// <p>所属企业空间 ID。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WorkspaceId")]
+        public string WorkspaceId{ get; set; }
 
 
         /// <summary>
@@ -154,6 +160,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
             this.SetParamSimple(map, prefix + "Creator", this.Creator);
             this.SetParamArrayObj(map, prefix + "QuotaSet.", this.QuotaSet);
             this.SetParamSimple(map, prefix + "QuotaStatus", this.QuotaStatus);
+            this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
         }
     }
 }

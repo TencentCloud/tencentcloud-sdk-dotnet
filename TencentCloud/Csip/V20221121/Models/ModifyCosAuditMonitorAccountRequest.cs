@@ -23,19 +23,25 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 资源id
+        /// <p>资源id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
 
         /// <summary>
-        /// 需要监测的appid信息
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
+
+        /// <summary>
+        /// <p>需要监测的appid信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MonitorAppIdSet")]
         public ulong?[] MonitorAppIdSet{ get; set; }
 
         /// <summary>
-        /// 选择存储桶映射关系
+        /// <p>选择存储桶映射关系</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindBucket")]
         public CosBucketId[] BindBucket{ get; set; }
@@ -47,6 +53,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "ResourceId", this.ResourceId);
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
             this.SetParamArraySimple(map, prefix + "MonitorAppIdSet.", this.MonitorAppIdSet);
             this.SetParamArrayObj(map, prefix + "BindBucket.", this.BindBucket);
         }

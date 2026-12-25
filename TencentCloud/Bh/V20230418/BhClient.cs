@@ -25,7 +25,7 @@ namespace TencentCloud.Bh.V20230418
 
        private const string endpoint = "bh.tencentcloudapi.com";
        private const string version = "2023-04-18";
-       private const string sdkVersion = "SDK_NET_3.0.1553";
+       private const string sdkVersion = "SDK_NET_3.0.1559";
 
         /// <summary>
         /// Client constructor.

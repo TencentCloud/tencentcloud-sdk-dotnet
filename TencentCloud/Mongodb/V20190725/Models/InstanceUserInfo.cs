@@ -76,6 +76,12 @@ namespace TencentCloud.Mongodb.V20190725.Models
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
+        /// <summary>
+        /// <p>账号状态：LOCKED、UNLOCKED</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AccountStatus")]
+        public string AccountStatus{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -91,6 +97,7 @@ namespace TencentCloud.Mongodb.V20190725.Models
             this.SetParamSimple(map, prefix + "ConsolePassUpdateTime", this.ConsolePassUpdateTime);
             this.SetParamSimple(map, prefix + "EnablePasswordRotation", this.EnablePasswordRotation);
             this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamSimple(map, prefix + "AccountStatus", this.AccountStatus);
         }
     }
 }

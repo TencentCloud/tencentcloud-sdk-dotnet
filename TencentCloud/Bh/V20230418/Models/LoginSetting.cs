@@ -23,7 +23,7 @@ namespace TencentCloud.Bh.V20230418.Models
     {
         
         /// <summary>
-        /// <p>登录会话超时，10分钟，20分钟，30分钟，默认20分钟</p>
+        /// <p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p><p>该字段准备废弃，推荐使用Timeout</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TimeOut")]
         public ulong? TimeOut{ get; set; }
@@ -58,6 +58,12 @@ namespace TencentCloud.Bh.V20230418.Models
         [Newtonsoft.Json.JsonProperty("EnableDeviceFingerprintVerify")]
         public ulong? EnableDeviceFingerprintVerify{ get; set; }
 
+        /// <summary>
+        /// <p>登录会话超时时间</p><p>取值范围：[10, 1440]</p><p>单位：分</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Timeout")]
+        public ulong? Timeout{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -70,6 +76,7 @@ namespace TencentCloud.Bh.V20230418.Models
             this.SetParamSimple(map, prefix + "InactiveUserLock", this.InactiveUserLock);
             this.SetParamSimple(map, prefix + "EnableSingleLogin", this.EnableSingleLogin);
             this.SetParamSimple(map, prefix + "EnableDeviceFingerprintVerify", this.EnableDeviceFingerprintVerify);
+            this.SetParamSimple(map, prefix + "Timeout", this.Timeout);
         }
     }
 }

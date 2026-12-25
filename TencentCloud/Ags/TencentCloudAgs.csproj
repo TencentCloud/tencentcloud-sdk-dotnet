@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{47A61FC9-E9D0-3AAD-8FAF-66A21019BE5C}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1558</VersionPrefix>
+    <VersionPrefix>3.0.1559</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -62,6 +62,10 @@
     <Compile Include="V20250920\Models\AppendEventResponse.cs" />
     <Compile Include="V20250920\Models\ApproveRegistryRecordRequest.cs" />
     <Compile Include="V20250920\Models\ApproveRegistryRecordResponse.cs" />
+    <Compile Include="V20250920\Models\AsyncTask.cs" />
+    <Compile Include="V20250920\Models\AsyncTaskDetails.cs" />
+    <Compile Include="V20250920\Models\AsyncTaskError.cs" />
+    <Compile Include="V20250920\Models\AsyncTaskResizeDetails.cs" />
     <Compile Include="V20250920\Models\CLSConfig.cs" />
     <Compile Include="V20250920\Models\CancelRegistryRecordRequest.cs" />
     <Compile Include="V20250920\Models\CancelRegistryRecordResponse.cs" />
@@ -141,6 +145,8 @@
     <Compile Include="V20250920\Models\Deployment.cs" />
     <Compile Include="V20250920\Models\DescribeAPIKeyListRequest.cs" />
     <Compile Include="V20250920\Models\DescribeAPIKeyListResponse.cs" />
+    <Compile Include="V20250920\Models\DescribeAsyncTaskRequest.cs" />
+    <Compile Include="V20250920\Models\DescribeAsyncTaskResponse.cs" />
     <Compile Include="V20250920\Models\DescribeDeploymentListRequest.cs" />
     <Compile Include="V20250920\Models\DescribeDeploymentListResponse.cs" />
     <Compile Include="V20250920\Models\DescribeDeploymentRequest.cs" />
@@ -248,6 +254,9 @@
     <Compile Include="V20250920\Models\QuotaResourceInfo.cs" />
     <Compile Include="V20250920\Models\RejectRegistryRecordRequest.cs" />
     <Compile Include="V20250920\Models\RejectRegistryRecordResponse.cs" />
+    <Compile Include="V20250920\Models\ResizeResources.cs" />
+    <Compile Include="V20250920\Models\ResizeSandboxInstanceRequest.cs" />
+    <Compile Include="V20250920\Models\ResizeSandboxInstanceResponse.cs" />
     <Compile Include="V20250920\Models\Resolution.cs" />
     <Compile Include="V20250920\Models\ResourceConfiguration.cs" />
     <Compile Include="V20250920\Models\RestartConfiguration.cs" />

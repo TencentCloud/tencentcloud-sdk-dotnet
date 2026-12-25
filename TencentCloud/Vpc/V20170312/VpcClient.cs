@@ -25,7 +25,7 @@ namespace TencentCloud.Vpc.V20170312
 
        private const string endpoint = "vpc.tencentcloudapi.com";
        private const string version = "2017-03-12";
-       private const string sdkVersion = "SDK_NET_3.0.1558";
+       private const string sdkVersion = "SDK_NET_3.0.1559";
 
         /// <summary>
         /// Client constructor.
@@ -9526,7 +9526,7 @@ namespace TencentCloud.Vpc.V20170312
         }
 
         /// <summary>
-        /// 本接口（ReplaceRoutes）根据路由策略ID（RouteId）修改指定的路由策略（Route），支持批量修改。
+        /// 本接口（ReplaceRoutesWithRoutePolicy）根据路由策略ID（RouteId）修改指定的路由策略（Route），支持批量修改。
         /// </summary>
         /// <param name="req"><see cref="ReplaceRoutesWithRoutePolicyRequest"/></param>
         /// <returns><see cref="ReplaceRoutesWithRoutePolicyResponse"/></returns>
@@ -9536,7 +9536,7 @@ namespace TencentCloud.Vpc.V20170312
         }
 
         /// <summary>
-        /// 本接口（ReplaceRoutes）根据路由策略ID（RouteId）修改指定的路由策略（Route），支持批量修改。
+        /// 本接口（ReplaceRoutesWithRoutePolicy）根据路由策略ID（RouteId）修改指定的路由策略（Route），支持批量修改。
         /// </summary>
         /// <param name="req"><see cref="ReplaceRoutesWithRoutePolicyRequest"/></param>
         /// <returns><see cref="ReplaceRoutesWithRoutePolicyResponse"/></returns>

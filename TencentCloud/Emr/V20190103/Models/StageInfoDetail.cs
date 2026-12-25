@@ -121,13 +121,13 @@ namespace TencentCloud.Emr.V20190103.Models
         public long? Id{ get; set; }
 
         /// <summary>
-        /// <p>开始时间</p>
+        /// <p>结束时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }
 
         /// <summary>
-        /// <p>结束时间</p>
+        /// <p>开始时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }

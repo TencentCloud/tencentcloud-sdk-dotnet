@@ -34,6 +34,12 @@ namespace TencentCloud.Vpc.V20170312.Models
         [Newtonsoft.Json.JsonProperty("IpAddressType")]
         public string IpAddressType{ get; set; }
 
+        /// <summary>
+        /// 忽略删除保护。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SkipTerminationProtection")]
+        public bool? SkipTerminationProtection{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -42,6 +48,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         {
             this.SetParamSimple(map, prefix + "EndPointId", this.EndPointId);
             this.SetParamSimple(map, prefix + "IpAddressType", this.IpAddressType);
+            this.SetParamSimple(map, prefix + "SkipTerminationProtection", this.SkipTerminationProtection);
         }
     }
 }

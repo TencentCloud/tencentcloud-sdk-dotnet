@@ -28,6 +28,12 @@ namespace TencentCloud.Tione.V20211111.Models
         [Newtonsoft.Json.JsonProperty("TiProjectId")]
         public string TiProjectId{ get; set; }
 
+        /// <summary>
+        /// <p>资源组id列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResourceGroupIds")]
+        public string[] ResourceGroupIds{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -35,6 +41,7 @@ namespace TencentCloud.Tione.V20211111.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "TiProjectId", this.TiProjectId);
+            this.SetParamArraySimple(map, prefix + "ResourceGroupIds.", this.ResourceGroupIds);
         }
     }
 }

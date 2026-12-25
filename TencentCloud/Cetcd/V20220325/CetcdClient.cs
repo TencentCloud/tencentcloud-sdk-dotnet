@@ -25,7 +25,7 @@ namespace TencentCloud.Cetcd.V20220325
 
        private const string endpoint = "cetcd.tencentcloudapi.com";
        private const string version = "2022-03-25";
-       private const string sdkVersion = "SDK_NET_3.0.1558";
+       private const string sdkVersion = "SDK_NET_3.0.1559";
 
         /// <summary>
         /// Client constructor.
@@ -131,6 +131,48 @@ namespace TencentCloud.Cetcd.V20220325
         public DeleteEtcdInstanceResponse DeleteEtcdInstanceSync(DeleteEtcdInstanceRequest req)
         {
             return InternalRequestAsync<DeleteEtcdInstanceResponse>(req, "DeleteEtcdInstance")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除etcd快照
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEtcdSnapshotRequest"/></param>
+        /// <returns><see cref="DeleteEtcdSnapshotResponse"/></returns>
+        public Task<DeleteEtcdSnapshotResponse> DeleteEtcdSnapshot(DeleteEtcdSnapshotRequest req)
+        {
+            return InternalRequestAsync<DeleteEtcdSnapshotResponse>(req, "DeleteEtcdSnapshot");
+        }
+
+        /// <summary>
+        /// 删除etcd快照
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEtcdSnapshotRequest"/></param>
+        /// <returns><see cref="DeleteEtcdSnapshotResponse"/></returns>
+        public DeleteEtcdSnapshotResponse DeleteEtcdSnapshotSync(DeleteEtcdSnapshotRequest req)
+        {
+            return InternalRequestAsync<DeleteEtcdSnapshotResponse>(req, "DeleteEtcdSnapshot")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除etcd快照策略
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEtcdSnapshotPolicyRequest"/></param>
+        /// <returns><see cref="DeleteEtcdSnapshotPolicyResponse"/></returns>
+        public Task<DeleteEtcdSnapshotPolicyResponse> DeleteEtcdSnapshotPolicy(DeleteEtcdSnapshotPolicyRequest req)
+        {
+            return InternalRequestAsync<DeleteEtcdSnapshotPolicyResponse>(req, "DeleteEtcdSnapshotPolicy");
+        }
+
+        /// <summary>
+        /// 删除etcd快照策略
+        /// </summary>
+        /// <param name="req"><see cref="DeleteEtcdSnapshotPolicyRequest"/></param>
+        /// <returns><see cref="DeleteEtcdSnapshotPolicyResponse"/></returns>
+        public DeleteEtcdSnapshotPolicyResponse DeleteEtcdSnapshotPolicySync(DeleteEtcdSnapshotPolicyRequest req)
+        {
+            return InternalRequestAsync<DeleteEtcdSnapshotPolicyResponse>(req, "DeleteEtcdSnapshotPolicy")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -23,16 +23,22 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 策略id集合
+        /// <p>策略id集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PolicyIdSet")]
         public long?[] PolicyIdSet{ get; set; }
 
         /// <summary>
-        /// 状态值
+        /// <p>状态值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
+
+        /// <summary>
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
 
 
         /// <summary>
@@ -42,6 +48,7 @@ namespace TencentCloud.Csip.V20221121.Models
         {
             this.SetParamArraySimple(map, prefix + "PolicyIdSet.", this.PolicyIdSet);
             this.SetParamSimple(map, prefix + "Status", this.Status);
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
         }
     }
 }

@@ -70,6 +70,18 @@ namespace TencentCloud.Vpc.V20170312.Models
         [Newtonsoft.Json.JsonProperty("IpAddressType")]
         public string IpAddressType{ get; set; }
 
+        /// <summary>
+        /// 删除保护。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TerminationProtection")]
+        public bool? TerminationProtection{ get; set; }
+
+        /// <summary>
+        /// 流量保护。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TrafficProtection")]
+        public bool? TrafficProtection{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +96,8 @@ namespace TencentCloud.Vpc.V20170312.Models
             this.SetParamSimple(map, prefix + "SecurityGroupId", this.SecurityGroupId);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
             this.SetParamSimple(map, prefix + "IpAddressType", this.IpAddressType);
+            this.SetParamSimple(map, prefix + "TerminationProtection", this.TerminationProtection);
+            this.SetParamSimple(map, prefix + "TrafficProtection", this.TrafficProtection);
         }
     }
 }

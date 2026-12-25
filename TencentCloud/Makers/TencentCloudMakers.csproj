@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{1AEFB0D3-6703-37E6-BC4F-5313F4E8E46F}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1555</VersionPrefix>
+    <VersionPrefix>3.0.1559</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -108,6 +108,8 @@
     <Compile Include="V20261113\Models\DeleteKVNamespaceResponse.cs" />
     <Compile Include="V20261113\Models\DeleteKVRecordRequest.cs" />
     <Compile Include="V20261113\Models\DeleteKVRecordResponse.cs" />
+    <Compile Include="V20261113\Models\DeletePlatformMiddlewareRequest.cs" />
+    <Compile Include="V20261113\Models\DeletePlatformMiddlewareResponse.cs" />
     <Compile Include="V20261113\Models\DeleteProjectCustomDomainsRequest.cs" />
     <Compile Include="V20261113\Models\DeleteProjectCustomDomainsResponse.cs" />
     <Compile Include="V20261113\Models\DeleteProjectEnvsRequest.cs" />
@@ -154,6 +156,10 @@
     <Compile Include="V20261113\Models\DescribeKVNamespacesResponse.cs" />
     <Compile Include="V20261113\Models\DescribeKVRecordRequest.cs" />
     <Compile Include="V20261113\Models\DescribeKVRecordResponse.cs" />
+    <Compile Include="V20261113\Models\DescribePlatformMiddlewareRequest.cs" />
+    <Compile Include="V20261113\Models\DescribePlatformMiddlewareResponse.cs" />
+    <Compile Include="V20261113\Models\DescribePlatformMiddlewareTokenRequest.cs" />
+    <Compile Include="V20261113\Models\DescribePlatformMiddlewareTokenResponse.cs" />
     <Compile Include="V20261113\Models\DescribeProjectDatabasesRequest.cs" />
     <Compile Include="V20261113\Models\DescribeProjectDatabasesResponse.cs" />
     <Compile Include="V20261113\Models\DescribeProjectEnvsRequest.cs" />
@@ -186,12 +192,15 @@
     <Compile Include="V20261113\Models\KVNamespaceItem.cs" />
     <Compile Include="V20261113\Models\L7AnalysisDataItem.cs" />
     <Compile Include="V20261113\Models\MetricTypeValue.cs" />
+    <Compile Include="V20261113\Models\MiddlewareScript.cs" />
     <Compile Include="V20261113\Models\ModifyDatabaseBindingRequest.cs" />
     <Compile Include="V20261113\Models\ModifyDatabaseBindingResponse.cs" />
     <Compile Include="V20261113\Models\ModifyEnvironmentRequest.cs" />
     <Compile Include="V20261113\Models\ModifyEnvironmentResponse.cs" />
     <Compile Include="V20261113\Models\ModifyEventSubscriptionsRequest.cs" />
     <Compile Include="V20261113\Models\ModifyEventSubscriptionsResponse.cs" />
+    <Compile Include="V20261113\Models\ModifyPlatformMiddlewareRequest.cs" />
+    <Compile Include="V20261113\Models\ModifyPlatformMiddlewareResponse.cs" />
     <Compile Include="V20261113\Models\ModifyProjectEnvsRequest.cs" />
     <Compile Include="V20261113\Models\ModifyProjectEnvsResponse.cs" />
     <Compile Include="V20261113\Models\ModifyProjectRequest.cs" />

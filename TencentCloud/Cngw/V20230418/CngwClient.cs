@@ -25,7 +25,7 @@ namespace TencentCloud.Cngw.V20230418
 
        private const string endpoint = "cngw.tencentcloudapi.com";
        private const string version = "2023-04-18";
-       private const string sdkVersion = "SDK_NET_3.0.1558";
+       private const string sdkVersion = "SDK_NET_3.0.1559";
 
         /// <summary>
         /// Client constructor.
@@ -48,6 +48,69 @@ namespace TencentCloud.Cngw.V20230418
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
+        }
+
+        /// <summary>
+        /// 批量授权指定消费者可访问的资源列表
+        /// </summary>
+        /// <param name="req"><see cref="AddAIGWAuthResourceToConsumerRequest"/></param>
+        /// <returns><see cref="AddAIGWAuthResourceToConsumerResponse"/></returns>
+        public Task<AddAIGWAuthResourceToConsumerResponse> AddAIGWAuthResourceToConsumer(AddAIGWAuthResourceToConsumerRequest req)
+        {
+            return InternalRequestAsync<AddAIGWAuthResourceToConsumerResponse>(req, "AddAIGWAuthResourceToConsumer");
+        }
+
+        /// <summary>
+        /// 批量授权指定消费者可访问的资源列表
+        /// </summary>
+        /// <param name="req"><see cref="AddAIGWAuthResourceToConsumerRequest"/></param>
+        /// <returns><see cref="AddAIGWAuthResourceToConsumerResponse"/></returns>
+        public AddAIGWAuthResourceToConsumerResponse AddAIGWAuthResourceToConsumerSync(AddAIGWAuthResourceToConsumerRequest req)
+        {
+            return InternalRequestAsync<AddAIGWAuthResourceToConsumerResponse>(req, "AddAIGWAuthResourceToConsumer")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 将消费者（Consumer）授权到指定资源，实现消费者维度认证。
+        /// </summary>
+        /// <param name="req"><see cref="AddAIGWConsumerAuthToResourceRequest"/></param>
+        /// <returns><see cref="AddAIGWConsumerAuthToResourceResponse"/></returns>
+        public Task<AddAIGWConsumerAuthToResourceResponse> AddAIGWConsumerAuthToResource(AddAIGWConsumerAuthToResourceRequest req)
+        {
+            return InternalRequestAsync<AddAIGWConsumerAuthToResourceResponse>(req, "AddAIGWConsumerAuthToResource");
+        }
+
+        /// <summary>
+        /// 将消费者（Consumer）授权到指定资源，实现消费者维度认证。
+        /// </summary>
+        /// <param name="req"><see cref="AddAIGWConsumerAuthToResourceRequest"/></param>
+        /// <returns><see cref="AddAIGWConsumerAuthToResourceResponse"/></returns>
+        public AddAIGWConsumerAuthToResourceResponse AddAIGWConsumerAuthToResourceSync(AddAIGWConsumerAuthToResourceRequest req)
+        {
+            return InternalRequestAsync<AddAIGWConsumerAuthToResourceResponse>(req, "AddAIGWConsumerAuthToResource")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 消费者组添加授权资源
+        /// </summary>
+        /// <param name="req"><see cref="AddCloudNativeAPIGatewayAuthResourceToConsumerGroupRequest"/></param>
+        /// <returns><see cref="AddCloudNativeAPIGatewayAuthResourceToConsumerGroupResponse"/></returns>
+        public Task<AddCloudNativeAPIGatewayAuthResourceToConsumerGroupResponse> AddCloudNativeAPIGatewayAuthResourceToConsumerGroup(AddCloudNativeAPIGatewayAuthResourceToConsumerGroupRequest req)
+        {
+            return InternalRequestAsync<AddCloudNativeAPIGatewayAuthResourceToConsumerGroupResponse>(req, "AddCloudNativeAPIGatewayAuthResourceToConsumerGroup");
+        }
+
+        /// <summary>
+        /// 消费者组添加授权资源
+        /// </summary>
+        /// <param name="req"><see cref="AddCloudNativeAPIGatewayAuthResourceToConsumerGroupRequest"/></param>
+        /// <returns><see cref="AddCloudNativeAPIGatewayAuthResourceToConsumerGroupResponse"/></returns>
+        public AddCloudNativeAPIGatewayAuthResourceToConsumerGroupResponse AddCloudNativeAPIGatewayAuthResourceToConsumerGroupSync(AddCloudNativeAPIGatewayAuthResourceToConsumerGroupRequest req)
+        {
+            return InternalRequestAsync<AddCloudNativeAPIGatewayAuthResourceToConsumerGroupResponse>(req, "AddCloudNativeAPIGatewayAuthResourceToConsumerGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
         /// <summary>
@@ -89,6 +152,27 @@ namespace TencentCloud.Cngw.V20230418
         public AddCloudNativeAPIGatewayConsumerInGroupResponse AddCloudNativeAPIGatewayConsumerInGroupSync(AddCloudNativeAPIGatewayConsumerInGroupRequest req)
         {
             return InternalRequestAsync<AddCloudNativeAPIGatewayConsumerInGroupResponse>(req, "AddCloudNativeAPIGatewayConsumerInGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 添加Tools到MCP Tool分组
+        /// </summary>
+        /// <param name="req"><see cref="AddCloudNativeAPIGatewayToolsToMCPToolGroupRequest"/></param>
+        /// <returns><see cref="AddCloudNativeAPIGatewayToolsToMCPToolGroupResponse"/></returns>
+        public Task<AddCloudNativeAPIGatewayToolsToMCPToolGroupResponse> AddCloudNativeAPIGatewayToolsToMCPToolGroup(AddCloudNativeAPIGatewayToolsToMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<AddCloudNativeAPIGatewayToolsToMCPToolGroupResponse>(req, "AddCloudNativeAPIGatewayToolsToMCPToolGroup");
+        }
+
+        /// <summary>
+        /// 添加Tools到MCP Tool分组
+        /// </summary>
+        /// <param name="req"><see cref="AddCloudNativeAPIGatewayToolsToMCPToolGroupRequest"/></param>
+        /// <returns><see cref="AddCloudNativeAPIGatewayToolsToMCPToolGroupResponse"/></returns>
+        public AddCloudNativeAPIGatewayToolsToMCPToolGroupResponse AddCloudNativeAPIGatewayToolsToMCPToolGroupSync(AddCloudNativeAPIGatewayToolsToMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<AddCloudNativeAPIGatewayToolsToMCPToolGroupResponse>(req, "AddCloudNativeAPIGatewayToolsToMCPToolGroup")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -290,6 +374,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 创建云原生API网关实例
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayResponse"/></returns>
+        public Task<CreateCloudNativeAPIGatewayResponse> CreateCloudNativeAPIGateway(CreateCloudNativeAPIGatewayRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayResponse>(req, "CreateCloudNativeAPIGateway");
+        }
+
+        /// <summary>
+        /// 创建云原生API网关实例
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayResponse"/></returns>
+        public CreateCloudNativeAPIGatewayResponse CreateCloudNativeAPIGatewaySync(CreateCloudNativeAPIGatewayRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayResponse>(req, "CreateCloudNativeAPIGateway")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 创建AI网关配额
         /// 
         /// 支持消费者和消费者组配额。组配额要求网关版本不低于 3.9.8、组处于 active 且不是系统未分组节点；允许超过上下级预算建议保存。
@@ -332,6 +437,27 @@ namespace TencentCloud.Cngw.V20230418
         public CreateCloudNativeAPIGatewayAIServiceSourceResponse CreateCloudNativeAPIGatewayAIServiceSourceSync(CreateCloudNativeAPIGatewayAIServiceSourceRequest req)
         {
             return InternalRequestAsync<CreateCloudNativeAPIGatewayAIServiceSourceResponse>(req, "CreateCloudNativeAPIGatewayAIServiceSource")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建云原生网关证书
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayCertificateRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayCertificateResponse"/></returns>
+        public Task<CreateCloudNativeAPIGatewayCertificateResponse> CreateCloudNativeAPIGatewayCertificate(CreateCloudNativeAPIGatewayCertificateRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayCertificateResponse>(req, "CreateCloudNativeAPIGatewayCertificate");
+        }
+
+        /// <summary>
+        /// 创建云原生网关证书
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayCertificateRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayCertificateResponse"/></returns>
+        public CreateCloudNativeAPIGatewayCertificateResponse CreateCloudNativeAPIGatewayCertificateSync(CreateCloudNativeAPIGatewayCertificateRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayCertificateResponse>(req, "CreateCloudNativeAPIGatewayCertificate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -397,6 +523,27 @@ namespace TencentCloud.Cngw.V20230418
         public CreateCloudNativeAPIGatewayLLMModelAPIResponse CreateCloudNativeAPIGatewayLLMModelAPISync(CreateCloudNativeAPIGatewayLLMModelAPIRequest req)
         {
             return InternalRequestAsync<CreateCloudNativeAPIGatewayLLMModelAPIResponse>(req, "CreateCloudNativeAPIGatewayLLMModelAPI")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建模型 API 和模型服务的关联关系
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse"/></returns>
+        public Task<CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse> CreateCloudNativeAPIGatewayLLMModelAPIBindModelService(CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse>(req, "CreateCloudNativeAPIGatewayLLMModelAPIBindModelService");
+        }
+
+        /// <summary>
+        /// 创建模型 API 和模型服务的关联关系
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse"/></returns>
+        public CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceSync(CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse>(req, "CreateCloudNativeAPIGatewayLLMModelAPIBindModelService")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -502,6 +649,27 @@ namespace TencentCloud.Cngw.V20230418
         public CreateCloudNativeAPIGatewayMCPToolResponse CreateCloudNativeAPIGatewayMCPToolSync(CreateCloudNativeAPIGatewayMCPToolRequest req)
         {
             return InternalRequestAsync<CreateCloudNativeAPIGatewayMCPToolResponse>(req, "CreateCloudNativeAPIGatewayMCPTool")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建MCP Tool分组
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayMCPToolGroupRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayMCPToolGroupResponse"/></returns>
+        public Task<CreateCloudNativeAPIGatewayMCPToolGroupResponse> CreateCloudNativeAPIGatewayMCPToolGroup(CreateCloudNativeAPIGatewayMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayMCPToolGroupResponse>(req, "CreateCloudNativeAPIGatewayMCPToolGroup");
+        }
+
+        /// <summary>
+        /// 创建MCP Tool分组
+        /// </summary>
+        /// <param name="req"><see cref="CreateCloudNativeAPIGatewayMCPToolGroupRequest"/></param>
+        /// <returns><see cref="CreateCloudNativeAPIGatewayMCPToolGroupResponse"/></returns>
+        public CreateCloudNativeAPIGatewayMCPToolGroupResponse CreateCloudNativeAPIGatewayMCPToolGroupSync(CreateCloudNativeAPIGatewayMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<CreateCloudNativeAPIGatewayMCPToolGroupResponse>(req, "CreateCloudNativeAPIGatewayMCPToolGroup")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -619,6 +787,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 删除云原生API网关实例
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayResponse"/></returns>
+        public Task<DeleteCloudNativeAPIGatewayResponse> DeleteCloudNativeAPIGateway(DeleteCloudNativeAPIGatewayRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayResponse>(req, "DeleteCloudNativeAPIGateway");
+        }
+
+        /// <summary>
+        /// 删除云原生API网关实例
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayResponse"/></returns>
+        public DeleteCloudNativeAPIGatewayResponse DeleteCloudNativeAPIGatewaySync(DeleteCloudNativeAPIGatewayRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayResponse>(req, "DeleteCloudNativeAPIGateway")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除AI网关配额
         /// 
         /// 按规则 Id 删除 Consumer 或 ConsumerGroup 配额；组织失效后仍可删除其规则。成功无业务 Result 字段。
@@ -661,6 +850,27 @@ namespace TencentCloud.Cngw.V20230418
         public DeleteCloudNativeAPIGatewayAIServiceSourceResponse DeleteCloudNativeAPIGatewayAIServiceSourceSync(DeleteCloudNativeAPIGatewayAIServiceSourceRequest req)
         {
             return InternalRequestAsync<DeleteCloudNativeAPIGatewayAIServiceSourceResponse>(req, "DeleteCloudNativeAPIGatewayAIServiceSource")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除云原生网关证书
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayCertificateRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayCertificateResponse"/></returns>
+        public Task<DeleteCloudNativeAPIGatewayCertificateResponse> DeleteCloudNativeAPIGatewayCertificate(DeleteCloudNativeAPIGatewayCertificateRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayCertificateResponse>(req, "DeleteCloudNativeAPIGatewayCertificate");
+        }
+
+        /// <summary>
+        /// 删除云原生网关证书
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayCertificateRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayCertificateResponse"/></returns>
+        public DeleteCloudNativeAPIGatewayCertificateResponse DeleteCloudNativeAPIGatewayCertificateSync(DeleteCloudNativeAPIGatewayCertificateRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayCertificateResponse>(req, "DeleteCloudNativeAPIGatewayCertificate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -774,6 +984,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 删除模型 API 和模型服务的关联关系
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse"/></returns>
+        public Task<DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse> DeleteCloudNativeAPIGatewayLLMModelAPIBindModelService(DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse>(req, "DeleteCloudNativeAPIGatewayLLMModelAPIBindModelService");
+        }
+
+        /// <summary>
+        /// 删除模型 API 和模型服务的关联关系
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse"/></returns>
+        public DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceSync(DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayLLMModelAPIBindModelServiceResponse>(req, "DeleteCloudNativeAPIGatewayLLMModelAPIBindModelService")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除AI网关LLM模型单价配置
         /// </summary>
         /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayLLMModelPriceRequest"/></param>
@@ -875,6 +1106,27 @@ namespace TencentCloud.Cngw.V20230418
         public DeleteCloudNativeAPIGatewayMCPToolResponse DeleteCloudNativeAPIGatewayMCPToolSync(DeleteCloudNativeAPIGatewayMCPToolRequest req)
         {
             return InternalRequestAsync<DeleteCloudNativeAPIGatewayMCPToolResponse>(req, "DeleteCloudNativeAPIGatewayMCPTool")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除MCP Tool 分组
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayMCPToolGroupRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayMCPToolGroupResponse"/></returns>
+        public Task<DeleteCloudNativeAPIGatewayMCPToolGroupResponse> DeleteCloudNativeAPIGatewayMCPToolGroup(DeleteCloudNativeAPIGatewayMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayMCPToolGroupResponse>(req, "DeleteCloudNativeAPIGatewayMCPToolGroup");
+        }
+
+        /// <summary>
+        /// 删除MCP Tool 分组
+        /// </summary>
+        /// <param name="req"><see cref="DeleteCloudNativeAPIGatewayMCPToolGroupRequest"/></param>
+        /// <returns><see cref="DeleteCloudNativeAPIGatewayMCPToolGroupResponse"/></returns>
+        public DeleteCloudNativeAPIGatewayMCPToolGroupResponse DeleteCloudNativeAPIGatewayMCPToolGroupSync(DeleteCloudNativeAPIGatewayMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<DeleteCloudNativeAPIGatewayMCPToolGroupResponse>(req, "DeleteCloudNativeAPIGatewayMCPToolGroup")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1201,6 +1453,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 获取云原生API网关实例信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayResponse> DescribeCloudNativeAPIGateway(DescribeCloudNativeAPIGatewayRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayResponse>(req, "DescribeCloudNativeAPIGateway");
+        }
+
+        /// <summary>
+        /// 获取云原生API网关实例信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayResponse DescribeCloudNativeAPIGatewaySync(DescribeCloudNativeAPIGatewayRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayResponse>(req, "DescribeCloudNativeAPIGateway")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询AI网关配额
         /// 
         /// 支持 ConsumerGroup 配额，返回 ConsumerGroupPath、ConsumerGroupActive 及实际用量；失效组的规则仍可查询。
@@ -1272,6 +1545,48 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 查询云原生网关单个证书详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayCertificateDetailsRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayCertificateDetailsResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayCertificateDetailsResponse> DescribeCloudNativeAPIGatewayCertificateDetails(DescribeCloudNativeAPIGatewayCertificateDetailsRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayCertificateDetailsResponse>(req, "DescribeCloudNativeAPIGatewayCertificateDetails");
+        }
+
+        /// <summary>
+        /// 查询云原生网关单个证书详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayCertificateDetailsRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayCertificateDetailsResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayCertificateDetailsResponse DescribeCloudNativeAPIGatewayCertificateDetailsSync(DescribeCloudNativeAPIGatewayCertificateDetailsRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayCertificateDetailsResponse>(req, "DescribeCloudNativeAPIGatewayCertificateDetails")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询云原生网关证书列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayCertificatesRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayCertificatesResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayCertificatesResponse> DescribeCloudNativeAPIGatewayCertificates(DescribeCloudNativeAPIGatewayCertificatesRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayCertificatesResponse>(req, "DescribeCloudNativeAPIGatewayCertificates");
+        }
+
+        /// <summary>
+        /// 查询云原生网关证书列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayCertificatesRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayCertificatesResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayCertificatesResponse DescribeCloudNativeAPIGatewayCertificatesSync(DescribeCloudNativeAPIGatewayCertificatesRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayCertificatesResponse>(req, "DescribeCloudNativeAPIGatewayCertificates")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询云原生消费者详情
         /// 
         /// 组织架构扩展：保留原消费者详情与完整字段，ConsumerGroups 补齐对应组织成员关系；同步成员保持目录归属隔离。
@@ -1318,6 +1633,52 @@ namespace TencentCloud.Cngw.V20230418
         public DescribeCloudNativeAPIGatewayConsumerGroupResponse DescribeCloudNativeAPIGatewayConsumerGroupSync(DescribeCloudNativeAPIGatewayConsumerGroupRequest req)
         {
             return InternalRequestAsync<DescribeCloudNativeAPIGatewayConsumerGroupResponse>(req, "DescribeCloudNativeAPIGatewayConsumerGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询消费者组平铺列表。普通查询在 GatewayVersion≥3.9.8 的 AI 网关中合并存量组、自定义部门和已配置同步源的部门（含暂停源）；其他网关保留原查询。默认排除系统根、未归属、软删除及旧组的重复投影，Status=soft_deleted 可显式查询暂留部门。UseToBind=true 或指定 ResourceId 时仍只查询原授权消费者组。统一分页顺序：存量组原 id 倒序、自定义部门、按 SourceId 字典序的同步部门；各来源内按 Name、ExternalId、ID 升序。组织变化导致本次查询无法一致读取时返回 OperationDenied（OrganizationSnapshotChanged），应重试本次请求。不新增 Revision 或跨请求快照保证。新行为需配套发布管控及 Kong common 插件。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayConsumerGroupListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayConsumerGroupListResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayConsumerGroupListResponse> DescribeCloudNativeAPIGatewayConsumerGroupList(DescribeCloudNativeAPIGatewayConsumerGroupListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayConsumerGroupListResponse>(req, "DescribeCloudNativeAPIGatewayConsumerGroupList");
+        }
+
+        /// <summary>
+        /// 查询消费者组平铺列表。普通查询在 GatewayVersion≥3.9.8 的 AI 网关中合并存量组、自定义部门和已配置同步源的部门（含暂停源）；其他网关保留原查询。默认排除系统根、未归属、软删除及旧组的重复投影，Status=soft_deleted 可显式查询暂留部门。UseToBind=true 或指定 ResourceId 时仍只查询原授权消费者组。统一分页顺序：存量组原 id 倒序、自定义部门、按 SourceId 字典序的同步部门；各来源内按 Name、ExternalId、ID 升序。组织变化导致本次查询无法一致读取时返回 OperationDenied（OrganizationSnapshotChanged），应重试本次请求。不新增 Revision 或跨请求快照保证。新行为需配套发布管控及 Kong common 插件。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayConsumerGroupListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayConsumerGroupListResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayConsumerGroupListResponse DescribeCloudNativeAPIGatewayConsumerGroupListSync(DescribeCloudNativeAPIGatewayConsumerGroupListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayConsumerGroupListResponse>(req, "DescribeCloudNativeAPIGatewayConsumerGroupList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询消费者列表。
+        /// 
+        /// 组织架构扩展：支持 SyncSourceId、WithoutSyncSource、Origin、Status；Origin 使用 manual/sync，Status 使用 active/disabled/soft_deleted。保留原筛选、分页、返回模型及字段。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayConsumerListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayConsumerListResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayConsumerListResponse> DescribeCloudNativeAPIGatewayConsumerList(DescribeCloudNativeAPIGatewayConsumerListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayConsumerListResponse>(req, "DescribeCloudNativeAPIGatewayConsumerList");
+        }
+
+        /// <summary>
+        /// 查询消费者列表。
+        /// 
+        /// 组织架构扩展：支持 SyncSourceId、WithoutSyncSource、Origin、Status；Origin 使用 manual/sync，Status 使用 active/disabled/soft_deleted。保留原筛选、分页、返回模型及字段。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayConsumerListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayConsumerListResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayConsumerListResponse DescribeCloudNativeAPIGatewayConsumerListSync(DescribeCloudNativeAPIGatewayConsumerListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayConsumerListResponse>(req, "DescribeCloudNativeAPIGatewayConsumerList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1511,6 +1872,31 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 查询指定模型 API 或模型服务的有序参数改写规则。
+        /// 
+        /// 资源上仍是旧结构时，本次响应转换成有序规则返回，不会改写已保存的配置。未配置或配置不可读时不返回 Result。Schema 为 v2。Legacy 为 true 表示该配置或动作来自旧结构。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMParamRewritesV2Request"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMParamRewritesV2Response"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayLLMParamRewritesV2Response> DescribeCloudNativeAPIGatewayLLMParamRewritesV2(DescribeCloudNativeAPIGatewayLLMParamRewritesV2Request req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMParamRewritesV2Response>(req, "DescribeCloudNativeAPIGatewayLLMParamRewritesV2");
+        }
+
+        /// <summary>
+        /// 查询指定模型 API 或模型服务的有序参数改写规则。
+        /// 
+        /// 资源上仍是旧结构时，本次响应转换成有序规则返回，不会改写已保存的配置。未配置或配置不可读时不返回 Result。Schema 为 v2。Legacy 为 true 表示该配置或动作来自旧结构。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMParamRewritesV2Request"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayLLMParamRewritesV2Response"/></returns>
+        public DescribeCloudNativeAPIGatewayLLMParamRewritesV2Response DescribeCloudNativeAPIGatewayLLMParamRewritesV2Sync(DescribeCloudNativeAPIGatewayLLMParamRewritesV2Request req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayLLMParamRewritesV2Response>(req, "DescribeCloudNativeAPIGatewayLLMParamRewritesV2")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询 AI 网关 Token 用量列表。网关版本不低于 3.9.8 且 Dimension=ConsumerGroup 时，未指定节点筛选则列出 Kong CP 当前目录的全部真实节点，包含同步、自定义、禁用及保留中的软删节点，排除合成展示节点。按当前名称、节点 UUID 升序，先分页节点再查询历史指标；无调用节点仍返回，Token 与请求数补零。节点指标包含历史下属，同一请求可计入多个组行，不能逐行相加作为网关总量。 网关版本不低于 3.9.8 时，所有支持维度的消费者组筛选统一为 ConsumerGroupId / ConsumerGroupName，均按历史归属查询；旧 OrganizationNodeId / OrganizationNodeName 筛选不再接受。
         /// </summary>
         /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayLLMTokenUsageListRequest"/></param>
@@ -1696,6 +2082,48 @@ namespace TencentCloud.Cngw.V20230418
         public DescribeCloudNativeAPIGatewayMCPToolACLListResponse DescribeCloudNativeAPIGatewayMCPToolACLListSync(DescribeCloudNativeAPIGatewayMCPToolACLListRequest req)
         {
             return InternalRequestAsync<DescribeCloudNativeAPIGatewayMCPToolACLListResponse>(req, "DescribeCloudNativeAPIGatewayMCPToolACLList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询MCP Tool分组的详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayMCPToolGroupRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayMCPToolGroupResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayMCPToolGroupResponse> DescribeCloudNativeAPIGatewayMCPToolGroup(DescribeCloudNativeAPIGatewayMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayMCPToolGroupResponse>(req, "DescribeCloudNativeAPIGatewayMCPToolGroup");
+        }
+
+        /// <summary>
+        /// 查询MCP Tool分组的详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayMCPToolGroupRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayMCPToolGroupResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayMCPToolGroupResponse DescribeCloudNativeAPIGatewayMCPToolGroupSync(DescribeCloudNativeAPIGatewayMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayMCPToolGroupResponse>(req, "DescribeCloudNativeAPIGatewayMCPToolGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询MCP Tool分组内 Tool 列表（分页）
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayMCPToolGroupToolListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayMCPToolGroupToolListResponse"/></returns>
+        public Task<DescribeCloudNativeAPIGatewayMCPToolGroupToolListResponse> DescribeCloudNativeAPIGatewayMCPToolGroupToolList(DescribeCloudNativeAPIGatewayMCPToolGroupToolListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayMCPToolGroupToolListResponse>(req, "DescribeCloudNativeAPIGatewayMCPToolGroupToolList");
+        }
+
+        /// <summary>
+        /// 查询MCP Tool分组内 Tool 列表（分页）
+        /// </summary>
+        /// <param name="req"><see cref="DescribeCloudNativeAPIGatewayMCPToolGroupToolListRequest"/></param>
+        /// <returns><see cref="DescribeCloudNativeAPIGatewayMCPToolGroupToolListResponse"/></returns>
+        public DescribeCloudNativeAPIGatewayMCPToolGroupToolListResponse DescribeCloudNativeAPIGatewayMCPToolGroupToolListSync(DescribeCloudNativeAPIGatewayMCPToolGroupToolListRequest req)
+        {
+            return InternalRequestAsync<DescribeCloudNativeAPIGatewayMCPToolGroupToolListResponse>(req, "DescribeCloudNativeAPIGatewayMCPToolGroupToolList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1970,6 +2398,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 修改云原生API网关实例基础信息
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayResponse"/></returns>
+        public Task<ModifyCloudNativeAPIGatewayResponse> ModifyCloudNativeAPIGateway(ModifyCloudNativeAPIGatewayRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayResponse>(req, "ModifyCloudNativeAPIGateway");
+        }
+
+        /// <summary>
+        /// 修改云原生API网关实例基础信息
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayResponse"/></returns>
+        public ModifyCloudNativeAPIGatewayResponse ModifyCloudNativeAPIGatewaySync(ModifyCloudNativeAPIGatewayRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayResponse>(req, "ModifyCloudNativeAPIGateway")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改AI网关配额
         /// 
         /// 根据规则 Id 修改，不能更换资源绑定。除 GatewayId、Id 外均可选；仅停用时可清理失效组规则。ConsumerGroup 只支持 Reject，修改规则不强校验上下级分配预算。
@@ -2012,6 +2461,35 @@ namespace TencentCloud.Cngw.V20230418
         public ModifyCloudNativeAPIGatewayAIServiceSourceResponse ModifyCloudNativeAPIGatewayAIServiceSourceSync(ModifyCloudNativeAPIGatewayAIServiceSourceRequest req)
         {
             return InternalRequestAsync<ModifyCloudNativeAPIGatewayAIServiceSourceResponse>(req, "ModifyCloudNativeAPIGatewayAIServiceSource")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口用于更新云原生API网关中的SSL/TLS证书。支持两种证书来源：
+        /// - SSL平台证书（ssl）：通过指定CertId更新，证书由SSL证书平台统一管理
+        /// - 自定义证书（native）：通过直接上传证书私钥（Key）和证书PEM内容（Crt）进行更新
+        /// 
+        /// 更新证书后，网关会自动加载新证书配置，已有路由的HTTPS配置不受影响。如需修改证书的绑定域名或名称，请使用UpdateCloudNativeAPIGatewayCertificateInfo接口。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayCertificateRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayCertificateResponse"/></returns>
+        public Task<ModifyCloudNativeAPIGatewayCertificateResponse> ModifyCloudNativeAPIGatewayCertificate(ModifyCloudNativeAPIGatewayCertificateRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayCertificateResponse>(req, "ModifyCloudNativeAPIGatewayCertificate");
+        }
+
+        /// <summary>
+        /// 本接口用于更新云原生API网关中的SSL/TLS证书。支持两种证书来源：
+        /// - SSL平台证书（ssl）：通过指定CertId更新，证书由SSL证书平台统一管理
+        /// - 自定义证书（native）：通过直接上传证书私钥（Key）和证书PEM内容（Crt）进行更新
+        /// 
+        /// 更新证书后，网关会自动加载新证书配置，已有路由的HTTPS配置不受影响。如需修改证书的绑定域名或名称，请使用UpdateCloudNativeAPIGatewayCertificateInfo接口。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayCertificateRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayCertificateResponse"/></returns>
+        public ModifyCloudNativeAPIGatewayCertificateResponse ModifyCloudNativeAPIGatewayCertificateSync(ModifyCloudNativeAPIGatewayCertificateRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayCertificateResponse>(req, "ModifyCloudNativeAPIGatewayCertificate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2117,6 +2595,27 @@ namespace TencentCloud.Cngw.V20230418
         public ModifyCloudNativeAPIGatewayLLMModelServiceResponse ModifyCloudNativeAPIGatewayLLMModelServiceSync(ModifyCloudNativeAPIGatewayLLMModelServiceRequest req)
         {
             return InternalRequestAsync<ModifyCloudNativeAPIGatewayLLMModelServiceResponse>(req, "ModifyCloudNativeAPIGatewayLLMModelService")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 编辑配置参数改写规则
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayLLMParamRewritesV2Request"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayLLMParamRewritesV2Response"/></returns>
+        public Task<ModifyCloudNativeAPIGatewayLLMParamRewritesV2Response> ModifyCloudNativeAPIGatewayLLMParamRewritesV2(ModifyCloudNativeAPIGatewayLLMParamRewritesV2Request req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayLLMParamRewritesV2Response>(req, "ModifyCloudNativeAPIGatewayLLMParamRewritesV2");
+        }
+
+        /// <summary>
+        /// 编辑配置参数改写规则
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayLLMParamRewritesV2Request"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayLLMParamRewritesV2Response"/></returns>
+        public ModifyCloudNativeAPIGatewayLLMParamRewritesV2Response ModifyCloudNativeAPIGatewayLLMParamRewritesV2Sync(ModifyCloudNativeAPIGatewayLLMParamRewritesV2Request req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayLLMParamRewritesV2Response>(req, "ModifyCloudNativeAPIGatewayLLMParamRewritesV2")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2289,6 +2788,27 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 修改MCP Tool分组的信息
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayMCPToolGroupRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayMCPToolGroupResponse"/></returns>
+        public Task<ModifyCloudNativeAPIGatewayMCPToolGroupResponse> ModifyCloudNativeAPIGatewayMCPToolGroup(ModifyCloudNativeAPIGatewayMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayMCPToolGroupResponse>(req, "ModifyCloudNativeAPIGatewayMCPToolGroup");
+        }
+
+        /// <summary>
+        /// 修改MCP Tool分组的信息
+        /// </summary>
+        /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayMCPToolGroupRequest"/></param>
+        /// <returns><see cref="ModifyCloudNativeAPIGatewayMCPToolGroupResponse"/></returns>
+        public ModifyCloudNativeAPIGatewayMCPToolGroupResponse ModifyCloudNativeAPIGatewayMCPToolGroupSync(ModifyCloudNativeAPIGatewayMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<ModifyCloudNativeAPIGatewayMCPToolGroupResponse>(req, "ModifyCloudNativeAPIGatewayMCPToolGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// AI网关修改MCP Tool上下线状态
         /// </summary>
         /// <param name="req"><see cref="ModifyCloudNativeAPIGatewayMCPToolStatusRequest"/></param>
@@ -2335,6 +2855,69 @@ namespace TencentCloud.Cngw.V20230418
         }
 
         /// <summary>
+        /// 批量解除消费者与资源的授权关系
+        /// </summary>
+        /// <param name="req"><see cref="RemoveAIGWAuthResourceFromConsumerRequest"/></param>
+        /// <returns><see cref="RemoveAIGWAuthResourceFromConsumerResponse"/></returns>
+        public Task<RemoveAIGWAuthResourceFromConsumerResponse> RemoveAIGWAuthResourceFromConsumer(RemoveAIGWAuthResourceFromConsumerRequest req)
+        {
+            return InternalRequestAsync<RemoveAIGWAuthResourceFromConsumerResponse>(req, "RemoveAIGWAuthResourceFromConsumer");
+        }
+
+        /// <summary>
+        /// 批量解除消费者与资源的授权关系
+        /// </summary>
+        /// <param name="req"><see cref="RemoveAIGWAuthResourceFromConsumerRequest"/></param>
+        /// <returns><see cref="RemoveAIGWAuthResourceFromConsumerResponse"/></returns>
+        public RemoveAIGWAuthResourceFromConsumerResponse RemoveAIGWAuthResourceFromConsumerSync(RemoveAIGWAuthResourceFromConsumerRequest req)
+        {
+            return InternalRequestAsync<RemoveAIGWAuthResourceFromConsumerResponse>(req, "RemoveAIGWAuthResourceFromConsumer")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 解除消费者与指定资源的认证授权关系。
+        /// </summary>
+        /// <param name="req"><see cref="RemoveAIGWConsumerAuthFromResourceRequest"/></param>
+        /// <returns><see cref="RemoveAIGWConsumerAuthFromResourceResponse"/></returns>
+        public Task<RemoveAIGWConsumerAuthFromResourceResponse> RemoveAIGWConsumerAuthFromResource(RemoveAIGWConsumerAuthFromResourceRequest req)
+        {
+            return InternalRequestAsync<RemoveAIGWConsumerAuthFromResourceResponse>(req, "RemoveAIGWConsumerAuthFromResource");
+        }
+
+        /// <summary>
+        /// 解除消费者与指定资源的认证授权关系。
+        /// </summary>
+        /// <param name="req"><see cref="RemoveAIGWConsumerAuthFromResourceRequest"/></param>
+        /// <returns><see cref="RemoveAIGWConsumerAuthFromResourceResponse"/></returns>
+        public RemoveAIGWConsumerAuthFromResourceResponse RemoveAIGWConsumerAuthFromResourceSync(RemoveAIGWConsumerAuthFromResourceRequest req)
+        {
+            return InternalRequestAsync<RemoveAIGWConsumerAuthFromResourceResponse>(req, "RemoveAIGWConsumerAuthFromResource")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 消费者组移除授权资源
+        /// </summary>
+        /// <param name="req"><see cref="RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupRequest"/></param>
+        /// <returns><see cref="RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupResponse"/></returns>
+        public Task<RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupResponse> RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroup(RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupRequest req)
+        {
+            return InternalRequestAsync<RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupResponse>(req, "RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroup");
+        }
+
+        /// <summary>
+        /// 消费者组移除授权资源
+        /// </summary>
+        /// <param name="req"><see cref="RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupRequest"/></param>
+        /// <returns><see cref="RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupResponse"/></returns>
+        public RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupResponse RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupSync(RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupRequest req)
+        {
+            return InternalRequestAsync<RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroupResponse>(req, "RemoveCloudNativeAPIGatewayAuthResourceFromConsumerGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 从资源（模型 API / MCP Server）移除消费者组授权。
         /// </summary>
         /// <param name="req"><see cref="RemoveCloudNativeAPIGatewayConsumerGroupAuthRequest"/></param>
@@ -2373,6 +2956,27 @@ namespace TencentCloud.Cngw.V20230418
         public RemoveCloudNativeAPIGatewayConsumerInGroupResponse RemoveCloudNativeAPIGatewayConsumerInGroupSync(RemoveCloudNativeAPIGatewayConsumerInGroupRequest req)
         {
             return InternalRequestAsync<RemoveCloudNativeAPIGatewayConsumerInGroupResponse>(req, "RemoveCloudNativeAPIGatewayConsumerInGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 移除MCP Tool分组的Tools
+        /// </summary>
+        /// <param name="req"><see cref="RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupRequest"/></param>
+        /// <returns><see cref="RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupResponse"/></returns>
+        public Task<RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupResponse> RemoveCloudNativeAPIGatewayToolsFromMCPToolGroup(RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupResponse>(req, "RemoveCloudNativeAPIGatewayToolsFromMCPToolGroup");
+        }
+
+        /// <summary>
+        /// 移除MCP Tool分组的Tools
+        /// </summary>
+        /// <param name="req"><see cref="RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupRequest"/></param>
+        /// <returns><see cref="RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupResponse"/></returns>
+        public RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupResponse RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupSync(RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupRequest req)
+        {
+            return InternalRequestAsync<RemoveCloudNativeAPIGatewayToolsFromMCPToolGroupResponse>(req, "RemoveCloudNativeAPIGatewayToolsFromMCPToolGroup")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

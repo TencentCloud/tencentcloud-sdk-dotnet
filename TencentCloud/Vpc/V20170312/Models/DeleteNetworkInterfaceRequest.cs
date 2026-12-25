@@ -28,6 +28,12 @@ namespace TencentCloud.Vpc.V20170312.Models
         [Newtonsoft.Json.JsonProperty("NetworkInterfaceId")]
         public string NetworkInterfaceId{ get; set; }
 
+        /// <summary>
+        /// 忽略删除保护。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SkipTerminationProtection")]
+        public bool? SkipTerminationProtection{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -35,6 +41,7 @@ namespace TencentCloud.Vpc.V20170312.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "NetworkInterfaceId", this.NetworkInterfaceId);
+            this.SetParamSimple(map, prefix + "SkipTerminationProtection", this.SkipTerminationProtection);
         }
     }
 }

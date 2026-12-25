@@ -23,31 +23,31 @@ namespace TencentCloud.Cdb.V20170320.Models
     {
         
         /// <summary>
-        /// 只读vip状态
+        /// <p>只读vip状态</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RoVipStatus")]
         public long? RoVipStatus{ get; set; }
 
         /// <summary>
-        /// 只读vip的子网
+        /// <p>只读vip的子网</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RoSubnetId")]
         public long? RoSubnetId{ get; set; }
 
         /// <summary>
-        /// 只读vip的私有网络
+        /// <p>只读vip的私有网络</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RoVpcId")]
         public long? RoVpcId{ get; set; }
 
         /// <summary>
-        /// 只读vip的端口号
+        /// <p>只读vip的端口号</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RoVport")]
         public long? RoVport{ get; set; }
 
         /// <summary>
-        /// 只读vip
+        /// <p>只读vip</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RoVip")]
         public string RoVip{ get; set; }

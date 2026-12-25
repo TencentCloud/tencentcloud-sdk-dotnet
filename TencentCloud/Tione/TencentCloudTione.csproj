@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{FCDD1411-50DD-3C7B-8F8A-53C30B20D920}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1558</VersionPrefix>
+    <VersionPrefix>3.0.1559</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -72,6 +72,7 @@
     <Compile Include="V20211111\Models\CBSDisk.cs" />
     <Compile Include="V20211111\Models\CFSConfig.cs" />
     <Compile Include="V20211111\Models\CFSTurbo.cs" />
+    <Compile Include="V20211111\Models\CVMInstanceWithSpec.cs" />
     <Compile Include="V20211111\Models\CamTag.cs" />
     <Compile Include="V20211111\Models\CapacityProbingConfig.cs" />
     <Compile Include="V20211111\Models\ChatCompletionRequest.cs" />
@@ -94,6 +95,7 @@
     <Compile Include="V20211111\Models\ClsTag.cs" />
     <Compile Include="V20211111\Models\ClsTopicExtendInfo.cs" />
     <Compile Include="V20211111\Models\ClsTopicInfo.cs" />
+    <Compile Include="V20211111\Models\ClusterRoomInfo.cs" />
     <Compile Include="V20211111\Models\CodeRepoConfig.cs" />
     <Compile Include="V20211111\Models\ComparisonCurrentTaskSelection.cs" />
     <Compile Include="V20211111\Models\ComparisonEvaluationSetKey.cs" />
@@ -179,6 +181,7 @@
     <Compile Include="V20211111\Models\CrossAccountConfig.cs" />
     <Compile Include="V20211111\Models\CrossTenantENIInfo.cs" />
     <Compile Include="V20211111\Models\DataConfig.cs" />
+    <Compile Include="V20211111\Models\DataDisk.cs" />
     <Compile Include="V20211111\Models\DataPoint.cs" />
     <Compile Include="V20211111\Models\DataSetConfig.cs" />
     <Compile Include="V20211111\Models\DataSourceBrief.cs" />
@@ -494,6 +497,8 @@
     <Compile Include="V20211111\Models\ExecutionRecord.cs" />
     <Compile Include="V20211111\Models\ExposeNetworkConfig.cs" />
     <Compile Include="V20211111\Models\ExposePortConfig.cs" />
+    <Compile Include="V20211111\Models\ExternalNode.cs" />
+    <Compile Include="V20211111\Models\FailedPostpaidSWInstance.cs" />
     <Compile Include="V20211111\Models\Filter.cs" />
     <Compile Include="V20211111\Models\GatewayConfig.cs" />
     <Compile Include="V20211111\Models\GooseFS.cs" />
@@ -517,9 +522,12 @@
     <Compile Include="V20211111\Models\InferredResultsAsModel.cs" />
     <Compile Include="V20211111\Models\IngressPrivateLinkInfo.cs" />
     <Compile Include="V20211111\Models\Instance.cs" />
+    <Compile Include="V20211111\Models\InstanceMarketOptions.cs" />
     <Compile Include="V20211111\Models\InstanceStatusStatistic.cs" />
+    <Compile Include="V20211111\Models\InternetAccessible.cs" />
     <Compile Include="V20211111\Models\IntranetCallInfo.cs" />
     <Compile Include="V20211111\Models\IsaacSimConfig.cs" />
+    <Compile Include="V20211111\Models\JobBrief.cs" />
     <Compile Include="V20211111\Models\JudgeModel.cs" />
     <Compile Include="V20211111\Models\JudgeModelDetail.cs" />
     <Compile Include="V20211111\Models\JudgeTemplateHint.cs" />
@@ -529,6 +537,7 @@
     <Compile Include="V20211111\Models\JudgedMetricAndWeight.cs" />
     <Compile Include="V20211111\Models\LabelValue.cs" />
     <Compile Include="V20211111\Models\LocalDisk.cs" />
+    <Compile Include="V20211111\Models\LocalDiskType.cs" />
     <Compile Include="V20211111\Models\LogConfig.cs" />
     <Compile Include="V20211111\Models\LogIdentity.cs" />
     <Compile Include="V20211111\Models\LogParam.cs" />
@@ -644,9 +653,11 @@
     <Compile Include="V20211111\Models\PerformanceModelMetrics.cs" />
     <Compile Include="V20211111\Models\PerformanceStageMetrics.cs" />
     <Compile Include="V20211111\Models\PerformanceTimeSeriesPoint.cs" />
+    <Compile Include="V20211111\Models\PermissionResourceGroup.cs" />
     <Compile Include="V20211111\Models\PipelineDetailedResults.cs" />
     <Compile Include="V20211111\Models\PipelineItem.cs" />
     <Compile Include="V20211111\Models\PipelineItemResult.cs" />
+    <Compile Include="V20211111\Models\Placement.cs" />
     <Compile Include="V20211111\Models\PlatformImageInfo.cs" />
     <Compile Include="V20211111\Models\Pod.cs" />
     <Compile Include="V20211111\Models\PodInfo.cs" />
@@ -654,6 +665,7 @@
     <Compile Include="V20211111\Models\PortElement.cs" />
     <Compile Include="V20211111\Models\PostProcessDetail.cs" />
     <Compile Include="V20211111\Models\PreProcessDetail.cs" />
+    <Compile Include="V20211111\Models\PrecheckResult.cs" />
     <Compile Include="V20211111\Models\PreloadFileSource.cs" />
     <Compile Include="V20211111\Models\PresetImageInfo.cs" />
     <Compile Include="V20211111\Models\PrivateLinkInfo.cs" />
@@ -665,6 +677,7 @@
     <Compile Include="V20211111\Models\PushTrainingMetricsRequest.cs" />
     <Compile Include="V20211111\Models\PushTrainingMetricsResponse.cs" />
     <Compile Include="V20211111\Models\RDMAConfig.cs" />
+    <Compile Include="V20211111\Models\RejectedInfo.cs" />
     <Compile Include="V20211111\Models\ReleaseBillingPostpaidSWInstancesRequest.cs" />
     <Compile Include="V20211111\Models\ReleaseBillingPostpaidSWInstancesResponse.cs" />
     <Compile Include="V20211111\Models\RepairTaskInfo.cs" />
@@ -672,10 +685,13 @@
     <Compile Include="V20211111\Models\ResourceConf.cs" />
     <Compile Include="V20211111\Models\ResourceConfigInfo.cs" />
     <Compile Include="V20211111\Models\ResourceGroup.cs" />
+    <Compile Include="V20211111\Models\ResourceGroupAttachedWorkspace.cs" />
     <Compile Include="V20211111\Models\ResourceGroupInWorkspace.cs" />
     <Compile Include="V20211111\Models\ResourceGroupInfo.cs" />
     <Compile Include="V20211111\Models\ResourceGroupJobInfo.cs" />
+    <Compile Include="V20211111\Models\ResourceGroupRunningJobInfo.cs" />
     <Compile Include="V20211111\Models\ResourceInfo.cs" />
+    <Compile Include="V20211111\Models\ResourceInstanceInfo.cs" />
     <Compile Include="V20211111\Models\ResourceInstanceRunningJobInfo.cs" />
     <Compile Include="V20211111\Models\ResourcePermission.cs" />
     <Compile Include="V20211111\Models\ResourceReservationConfig.cs" />
@@ -688,6 +704,7 @@
     <Compile Include="V20211111\Models\RuntimeLib.cs" />
     <Compile Include="V20211111\Models\SSHConfig.cs" />
     <Compile Include="V20211111\Models\SchedulePolicy.cs" />
+    <Compile Include="V20211111\Models\ScheduleStrategyForm.cs" />
     <Compile Include="V20211111\Models\ScheduledAction.cs" />
     <Compile Include="V20211111\Models\SchedulingPolicy.cs" />
     <Compile Include="V20211111\Models\SchemaInfo.cs" />
@@ -709,7 +726,10 @@
     <Compile Include="V20211111\Models\SmartRouterResourceSpec.cs" />
     <Compile Include="V20211111\Models\Spec.cs" />
     <Compile Include="V20211111\Models\SpecPrice.cs" />
+    <Compile Include="V20211111\Models\SpecTemp.cs" />
     <Compile Include="V20211111\Models\SpecUnit.cs" />
+    <Compile Include="V20211111\Models\SpotOptions.cs" />
+    <Compile Include="V20211111\Models\SpotPaidNode.cs" />
     <Compile Include="V20211111\Models\StartCmdInfo.cs" />
     <Compile Include="V20211111\Models\StartNotebookRequest.cs" />
     <Compile Include="V20211111\Models\StartNotebookResponse.cs" />
@@ -739,6 +759,7 @@
     <Compile Include="V20211111\Models\SubmitEvaluationScoreRequest.cs" />
     <Compile Include="V20211111\Models\SubmitEvaluationScoreResponse.cs" />
     <Compile Include="V20211111\Models\Supplier.cs" />
+    <Compile Include="V20211111\Models\SystemDisk.cs" />
     <Compile Include="V20211111\Models\SystemDiskConfig.cs" />
     <Compile Include="V20211111\Models\TCPSocketAction.cs" />
     <Compile Include="V20211111\Models\TJCallInfo.cs" />
@@ -761,6 +782,8 @@
     <Compile Include="V20211111\Models\UserBriefInfo.cs" />
     <Compile Include="V20211111\Models\UserLogConfig.cs" />
     <Compile Include="V20211111\Models\UserRoleInfo.cs" />
+    <Compile Include="V20211111\Models\VPCInfo.cs" />
+    <Compile Include="V20211111\Models\VirtualPrivateCloud.cs" />
     <Compile Include="V20211111\Models\VolumeMount.cs" />
     <Compile Include="V20211111\Models\WarmupConfig.cs" />
     <Compile Include="V20211111\Models\WarmupDataset.cs" />
@@ -773,6 +796,7 @@
     <Compile Include="V20211111\Models\Workspace.cs" />
     <Compile Include="V20211111\Models\WorkspaceBriefInfo.cs" />
     <Compile Include="V20211111\Models\WorkspaceTaskInfo.cs" />
+    <Compile Include="V20211111\Models\ZoneInfo.cs" />
     <Compile Include="V20191022\TioneClient.cs" />
     <Compile Include="V20191022\Models\AlgorithmSpecification.cs" />
     <Compile Include="V20191022\Models\BillingLabel.cs" />

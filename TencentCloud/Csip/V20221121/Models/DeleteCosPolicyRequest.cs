@@ -23,13 +23,19 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// 要删除的策略集合
+        /// <p>集团账号的成员id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MemberId")]
+        public string[] MemberId{ get; set; }
+
+        /// <summary>
+        /// <p>要删除的策略集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PolicyIdSet")]
         public long?[] PolicyIdSet{ get; set; }
 
         /// <summary>
-        /// 是否删除所有
+        /// <p>是否删除所有</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsDeleteAll")]
         public long? IsDeleteAll{ get; set; }
@@ -40,6 +46,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamArraySimple(map, prefix + "MemberId.", this.MemberId);
             this.SetParamArraySimple(map, prefix + "PolicyIdSet.", this.PolicyIdSet);
             this.SetParamSimple(map, prefix + "IsDeleteAll", this.IsDeleteAll);
         }
