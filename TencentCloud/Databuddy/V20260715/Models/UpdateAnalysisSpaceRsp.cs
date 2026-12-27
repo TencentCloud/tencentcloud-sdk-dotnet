@@ -28,6 +28,13 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("AnalysisSpaceId")]
         public string AnalysisSpaceId{ get; set; }
 
+        /// <summary>
+        /// 仅提交模型策略时返回更新后的版本。
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PolicyRevision")]
+        public string PolicyRevision{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -35,6 +42,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "AnalysisSpaceId", this.AnalysisSpaceId);
+            this.SetParamSimple(map, prefix + "PolicyRevision", this.PolicyRevision);
         }
     }
 }

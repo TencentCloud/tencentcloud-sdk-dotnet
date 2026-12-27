@@ -23,7 +23,7 @@ namespace TencentCloud.Postgres.V20170312.Models
     {
         
         /// <summary>
-        /// 参数模板ID，用于唯一确认参数模板
+        /// <p>参数模板ID，用于唯一确认参数模板</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TemplateId")]
         public string TemplateId{ get; set; }

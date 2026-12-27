@@ -25,7 +25,7 @@ namespace TencentCloud.Dbdc.V20201029
 
        private const string endpoint = "dbdc.tencentcloudapi.com";
        private const string version = "2020-10-29";
-       private const string sdkVersion = "SDK_NET_3.0.1552";
+       private const string sdkVersion = "SDK_NET_3.0.1560";
 
         /// <summary>
         /// Client constructor.
@@ -48,6 +48,27 @@ namespace TencentCloud.Dbdc.V20201029
             : base(endpoint, version, credential, region, profile)
         {
             SdkVersion = sdkVersion;
+        }
+
+        /// <summary>
+        /// 该接口（AddDBCustomClusterContainerSubnets）用于增加 DB Custom 集群的容器子网。
+        /// </summary>
+        /// <param name="req"><see cref="AddDBCustomClusterContainerSubnetsRequest"/></param>
+        /// <returns><see cref="AddDBCustomClusterContainerSubnetsResponse"/></returns>
+        public Task<AddDBCustomClusterContainerSubnetsResponse> AddDBCustomClusterContainerSubnets(AddDBCustomClusterContainerSubnetsRequest req)
+        {
+            return InternalRequestAsync<AddDBCustomClusterContainerSubnetsResponse>(req, "AddDBCustomClusterContainerSubnets");
+        }
+
+        /// <summary>
+        /// 该接口（AddDBCustomClusterContainerSubnets）用于增加 DB Custom 集群的容器子网。
+        /// </summary>
+        /// <param name="req"><see cref="AddDBCustomClusterContainerSubnetsRequest"/></param>
+        /// <returns><see cref="AddDBCustomClusterContainerSubnetsResponse"/></returns>
+        public AddDBCustomClusterContainerSubnetsResponse AddDBCustomClusterContainerSubnetsSync(AddDBCustomClusterContainerSubnetsRequest req)
+        {
+            return InternalRequestAsync<AddDBCustomClusterContainerSubnetsResponse>(req, "AddDBCustomClusterContainerSubnets")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
         /// <summary>
@@ -194,6 +215,69 @@ namespace TencentCloud.Dbdc.V20201029
         public DeleteDBCustomNodesDisasterRecoverGroupResponse DeleteDBCustomNodesDisasterRecoverGroupSync(DeleteDBCustomNodesDisasterRecoverGroupRequest req)
         {
             return InternalRequestAsync<DeleteDBCustomNodesDisasterRecoverGroupResponse>(req, "DeleteDBCustomNodesDisasterRecoverGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 该接口（DescribeDBCustomAddons）用于查询 DB Custom 支持的组件列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDBCustomAddonsRequest"/></param>
+        /// <returns><see cref="DescribeDBCustomAddonsResponse"/></returns>
+        public Task<DescribeDBCustomAddonsResponse> DescribeDBCustomAddons(DescribeDBCustomAddonsRequest req)
+        {
+            return InternalRequestAsync<DescribeDBCustomAddonsResponse>(req, "DescribeDBCustomAddons");
+        }
+
+        /// <summary>
+        /// 该接口（DescribeDBCustomAddons）用于查询 DB Custom 支持的组件列表。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDBCustomAddonsRequest"/></param>
+        /// <returns><see cref="DescribeDBCustomAddonsResponse"/></returns>
+        public DescribeDBCustomAddonsResponse DescribeDBCustomAddonsSync(DescribeDBCustomAddonsRequest req)
+        {
+            return InternalRequestAsync<DescribeDBCustomAddonsResponse>(req, "DescribeDBCustomAddons")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 该接口（DescribeDBCustomClusterAddonConfig）用于查询 DB Custom 集群中组件的配置。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDBCustomClusterAddonConfigRequest"/></param>
+        /// <returns><see cref="DescribeDBCustomClusterAddonConfigResponse"/></returns>
+        public Task<DescribeDBCustomClusterAddonConfigResponse> DescribeDBCustomClusterAddonConfig(DescribeDBCustomClusterAddonConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeDBCustomClusterAddonConfigResponse>(req, "DescribeDBCustomClusterAddonConfig");
+        }
+
+        /// <summary>
+        /// 该接口（DescribeDBCustomClusterAddonConfig）用于查询 DB Custom 集群中组件的配置。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDBCustomClusterAddonConfigRequest"/></param>
+        /// <returns><see cref="DescribeDBCustomClusterAddonConfigResponse"/></returns>
+        public DescribeDBCustomClusterAddonConfigResponse DescribeDBCustomClusterAddonConfigSync(DescribeDBCustomClusterAddonConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeDBCustomClusterAddonConfigResponse>(req, "DescribeDBCustomClusterAddonConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 该接口（DescribeDBCustomClusterAddons）用于查询 DB Custom 集群的组件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDBCustomClusterAddonsRequest"/></param>
+        /// <returns><see cref="DescribeDBCustomClusterAddonsResponse"/></returns>
+        public Task<DescribeDBCustomClusterAddonsResponse> DescribeDBCustomClusterAddons(DescribeDBCustomClusterAddonsRequest req)
+        {
+            return InternalRequestAsync<DescribeDBCustomClusterAddonsResponse>(req, "DescribeDBCustomClusterAddons");
+        }
+
+        /// <summary>
+        /// 该接口（DescribeDBCustomClusterAddons）用于查询 DB Custom 集群的组件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDBCustomClusterAddonsRequest"/></param>
+        /// <returns><see cref="DescribeDBCustomClusterAddonsResponse"/></returns>
+        public DescribeDBCustomClusterAddonsResponse DescribeDBCustomClusterAddonsSync(DescribeDBCustomClusterAddonsRequest req)
+        {
+            return InternalRequestAsync<DescribeDBCustomClusterAddonsResponse>(req, "DescribeDBCustomClusterAddons")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -698,6 +782,27 @@ namespace TencentCloud.Dbdc.V20201029
         public IsolateDBCustomNodeResponse IsolateDBCustomNodeSync(IsolateDBCustomNodeRequest req)
         {
             return InternalRequestAsync<IsolateDBCustomNodeResponse>(req, "IsolateDBCustomNode")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 该接口（ModifyDBCustomClusterAddon）用于修改 DB Custom 集群中组件的配置。包括：开启/关闭集群中的某个组件，或者修改组件的运行配置。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDBCustomClusterAddonRequest"/></param>
+        /// <returns><see cref="ModifyDBCustomClusterAddonResponse"/></returns>
+        public Task<ModifyDBCustomClusterAddonResponse> ModifyDBCustomClusterAddon(ModifyDBCustomClusterAddonRequest req)
+        {
+            return InternalRequestAsync<ModifyDBCustomClusterAddonResponse>(req, "ModifyDBCustomClusterAddon");
+        }
+
+        /// <summary>
+        /// 该接口（ModifyDBCustomClusterAddon）用于修改 DB Custom 集群中组件的配置。包括：开启/关闭集群中的某个组件，或者修改组件的运行配置。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDBCustomClusterAddonRequest"/></param>
+        /// <returns><see cref="ModifyDBCustomClusterAddonResponse"/></returns>
+        public ModifyDBCustomClusterAddonResponse ModifyDBCustomClusterAddonSync(ModifyDBCustomClusterAddonRequest req)
+        {
+            return InternalRequestAsync<ModifyDBCustomClusterAddonResponse>(req, "ModifyDBCustomClusterAddon")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

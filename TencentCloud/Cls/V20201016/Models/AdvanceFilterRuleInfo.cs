@@ -23,19 +23,19 @@ namespace TencentCloud.Cls.V20201016.Models
     {
         
         /// <summary>
-        /// 过滤字段
+        /// 用于过滤日志的字段名。自建 Kubernetes 采集配置中不能为空，且仅允许字母、数字及 _、.、/、@、-。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Key")]
         public string Key{ get; set; }
 
         /// <summary>
-        /// 过滤规则，0:等于，1:字段存在，2:字段不存在
+        /// 过滤规则：0 表示等于，1 表示字段存在，2 表示字段不存在。自建 Kubernetes 采集配置还支持 3，表示不等于。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Rule")]
         public ulong? Rule{ get; set; }
 
         /// <summary>
-        /// 过滤值
+        /// 过滤匹配值。自建 Kubernetes 采集配置中，Rule 为 0（等于）或 3（不等于）时按此值匹配，允许空字符串；Rule 为 1 或 2 时按字段是否存在过滤，无需传入 Value。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }

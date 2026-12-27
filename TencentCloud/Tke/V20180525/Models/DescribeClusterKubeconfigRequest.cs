@@ -23,13 +23,13 @@ namespace TencentCloud.Tke.V20180525.Models
     {
         
         /// <summary>
-        /// 集群ID
+        /// <p>集群ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }
 
         /// <summary>
-        /// 默认false 获取内网，是否获取外网访问的kubeconfig
+        /// <p>默认false 获取内网，是否获取外网访问的kubeconfig</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsExtranet")]
         public bool? IsExtranet{ get; set; }

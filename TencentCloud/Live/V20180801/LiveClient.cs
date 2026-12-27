@@ -25,7 +25,7 @@ namespace TencentCloud.Live.V20180801
 
        private const string endpoint = "live.tencentcloudapi.com";
        private const string version = "2018-08-01";
-       private const string sdkVersion = "SDK_NET_3.0.1557";
+       private const string sdkVersion = "SDK_NET_3.0.1560";
 
         /// <summary>
         /// Client constructor.
@@ -433,7 +433,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// 调用该接口，用于创建数字人直播间。
+        /// 调用该接口，用于创建实时编辑。
         /// </summary>
         /// <param name="req"><see cref="CreateAvatarEditingLiveRequest"/></param>
         /// <returns><see cref="CreateAvatarEditingLiveResponse"/></returns>
@@ -443,7 +443,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// 调用该接口，用于创建数字人直播间。
+        /// 调用该接口，用于创建实时编辑。
         /// </summary>
         /// <param name="req"><see cref="CreateAvatarEditingLiveRequest"/></param>
         /// <returns><see cref="CreateAvatarEditingLiveResponse"/></returns>
@@ -2369,7 +2369,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// 调用该接口，查询数字人直播间信息列表。
+        /// 调用该接口，查询实时编辑视频流状态。
         /// </summary>
         /// <param name="req"><see cref="DescribeAvatarEditingLiveRequest"/></param>
         /// <returns><see cref="DescribeAvatarEditingLiveResponse"/></returns>
@@ -2379,7 +2379,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// 调用该接口，查询数字人直播间信息列表。
+        /// 调用该接口，查询实时编辑视频流状态。
         /// </summary>
         /// <param name="req"><see cref="DescribeAvatarEditingLiveRequest"/></param>
         /// <returns><see cref="DescribeAvatarEditingLiveResponse"/></returns>
@@ -5955,7 +5955,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// 调用该接口，用于停止数字人直播间。
+        /// 调用该接口，用于停止实时编辑。
         /// </summary>
         /// <param name="req"><see cref="StopAvatarEditingLiveRequest"/></param>
         /// <returns><see cref="StopAvatarEditingLiveResponse"/></returns>
@@ -5965,7 +5965,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// 调用该接口，用于停止数字人直播间。
+        /// 调用该接口，用于停止实时编辑。
         /// </summary>
         /// <param name="req"><see cref="StopAvatarEditingLiveRequest"/></param>
         /// <returns><see cref="StopAvatarEditingLiveResponse"/></returns>
@@ -6188,7 +6188,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// 调用该接口，用于临时驱动数字人播报。
+        /// 调用该接口，用于切换实时编辑场景。
         /// </summary>
         /// <param name="req"><see cref="SwitchAvatarEditingSceneRequest"/></param>
         /// <returns><see cref="SwitchAvatarEditingSceneResponse"/></returns>
@@ -6198,7 +6198,7 @@ namespace TencentCloud.Live.V20180801
         }
 
         /// <summary>
-        /// 调用该接口，用于临时驱动数字人播报。
+        /// 调用该接口，用于切换实时编辑场景。
         /// </summary>
         /// <param name="req"><see cref="SwitchAvatarEditingSceneRequest"/></param>
         /// <returns><see cref="SwitchAvatarEditingSceneResponse"/></returns>

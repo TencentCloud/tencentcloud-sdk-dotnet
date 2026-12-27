@@ -59,9 +59,7 @@ namespace TencentCloud.Cls.V20201016.Models
         public ContainerFileInfo ContainerFile{ get; set; }
 
         /// <summary>
-        /// 自建k8s-容器标准输出信息，包括容器、命名空间等，
-        /// 
-        /// - 详情参考 [ContainerStdoutInfo]( https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo) 文档
+        /// 自建 Kubernetes 容器标准输出配置。不传此对象则保留原配置；传入时整体替换，须同时提供需要保留的容器选择条件。详见 [ContainerStdoutInfo](https://cloud.tencent.com/document/api/614/56471#ContainerStdoutInfo)。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ContainerStdout")]
         public ContainerStdoutInfo ContainerStdout{ get; set; }
@@ -89,7 +87,7 @@ namespace TencentCloud.Cls.V20201016.Models
         public string LogFormat{ get; set; }
 
         /// <summary>
-        /// 提取规则，如果设置了ExtractRule，则必须设置LogType。
+        /// 日志提取规则。不传则保留原规则；传入时整体替换，包括其中的 AdvanceFilterRules。要清除高级过滤，可在新的提取规则中省略 AdvanceFilterRules 或传入空数组；请保留当前日志类型要求的其他提取字段。未同时传入 LogType 时，按配置已有的日志类型校验。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExtractRule")]
         public ExtractRuleInfo ExtractRule{ get; set; }

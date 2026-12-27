@@ -25,7 +25,7 @@ namespace TencentCloud.Mps.V20190612
 
        private const string endpoint = "mps.tencentcloudapi.com";
        private const string version = "2019-06-12";
-       private const string sdkVersion = "SDK_NET_3.0.1557";
+       private const string sdkVersion = "SDK_NET_3.0.1560";
 
         /// <summary>
         /// Client constructor.
@@ -4768,6 +4768,27 @@ namespace TencentCloud.Mps.V20190612
         }
 
         /// <summary>
+        /// 查询混元 3D 任务结果。传入 SubmitHunyuan3DTask 返回的 TaskId 轮询任务状态：WAIT（排队或等待）、RUN（执行中）、DONE（成功，ResultFile3Ds 有值）、FAIL（失败，ErrorCode / ErrorMessage 有值）。任务执行失败走平铺 ErrorCode / ErrorMessage；接口调用本身的错误（如 TaskId 不存在）走 Response.Error 错误信封。
+        /// </summary>
+        /// <param name="req"><see cref="QueryHunyuan3DTaskRequest"/></param>
+        /// <returns><see cref="QueryHunyuan3DTaskResponse"/></returns>
+        public Task<QueryHunyuan3DTaskResponse> QueryHunyuan3DTask(QueryHunyuan3DTaskRequest req)
+        {
+            return InternalRequestAsync<QueryHunyuan3DTaskResponse>(req, "QueryHunyuan3DTask");
+        }
+
+        /// <summary>
+        /// 查询混元 3D 任务结果。传入 SubmitHunyuan3DTask 返回的 TaskId 轮询任务状态：WAIT（排队或等待）、RUN（执行中）、DONE（成功，ResultFile3Ds 有值）、FAIL（失败，ErrorCode / ErrorMessage 有值）。任务执行失败走平铺 ErrorCode / ErrorMessage；接口调用本身的错误（如 TaskId 不存在）走 Response.Error 错误信封。
+        /// </summary>
+        /// <param name="req"><see cref="QueryHunyuan3DTaskRequest"/></param>
+        /// <returns><see cref="QueryHunyuan3DTaskResponse"/></returns>
+        public QueryHunyuan3DTaskResponse QueryHunyuan3DTaskSync(QueryHunyuan3DTaskRequest req)
+        {
+            return InternalRequestAsync<QueryHunyuan3DTaskResponse>(req, "QueryHunyuan3DTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 剧集项目查询
         /// </summary>
         /// <param name="req"><see cref="QueryProjectRequest"/></param>
@@ -4932,6 +4953,27 @@ namespace TencentCloud.Mps.V20190612
         public StopStreamPackageLinearAssemblyChannelResponse StopStreamPackageLinearAssemblyChannelSync(StopStreamPackageLinearAssemblyChannelRequest req)
         {
             return InternalRequestAsync<StopStreamPackageLinearAssemblyChannelResponse>(req, "StopStreamPackageLinearAssemblyChannel")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 提交混元 3D 任务。支持 ModelVersion=3.1 / 3.6 / 3.6-flash，并按输入维度（Prompt / ImageUrl / MultiViewImages）与 GenerateType 路由到 8 类下游模型。任务异步执行，成功后返回 TaskId，请调用 QueryHunyuan3DTask 轮询结果。参数合法性主要由下游模型校验，网关仅校验 GenerateType 枚举与请求格式；不适用的参数可能被忽略或导致下游返回错误。
+        /// </summary>
+        /// <param name="req"><see cref="SubmitHunyuan3DTaskRequest"/></param>
+        /// <returns><see cref="SubmitHunyuan3DTaskResponse"/></returns>
+        public Task<SubmitHunyuan3DTaskResponse> SubmitHunyuan3DTask(SubmitHunyuan3DTaskRequest req)
+        {
+            return InternalRequestAsync<SubmitHunyuan3DTaskResponse>(req, "SubmitHunyuan3DTask");
+        }
+
+        /// <summary>
+        /// 提交混元 3D 任务。支持 ModelVersion=3.1 / 3.6 / 3.6-flash，并按输入维度（Prompt / ImageUrl / MultiViewImages）与 GenerateType 路由到 8 类下游模型。任务异步执行，成功后返回 TaskId，请调用 QueryHunyuan3DTask 轮询结果。参数合法性主要由下游模型校验，网关仅校验 GenerateType 枚举与请求格式；不适用的参数可能被忽略或导致下游返回错误。
+        /// </summary>
+        /// <param name="req"><see cref="SubmitHunyuan3DTaskRequest"/></param>
+        /// <returns><see cref="SubmitHunyuan3DTaskResponse"/></returns>
+        public SubmitHunyuan3DTaskResponse SubmitHunyuan3DTaskSync(SubmitHunyuan3DTaskRequest req)
+        {
+            return InternalRequestAsync<SubmitHunyuan3DTaskResponse>(req, "SubmitHunyuan3DTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

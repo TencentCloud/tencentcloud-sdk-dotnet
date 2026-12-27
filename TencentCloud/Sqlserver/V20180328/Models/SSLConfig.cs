@@ -23,46 +23,67 @@ namespace TencentCloud.Sqlserver.V20180328.Models
     {
         
         /// <summary>
-        /// SSL加密状态，
-        /// enable-已开启
-        /// disable-未开启
-        /// enable_doing-开启中
-        /// disable_doing-关闭中
-        /// renew_doing-更新中
-        /// wait_doing-等待维护时间内执行
+        /// <p>SSL加密状态，<br>enable-已开启<br>disable-未开启<br>enable_doing-开启中<br>disable_doing-关闭中<br>renew_doing-更新中<br>wait_doing-等待维护时间内执行</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Encryption")]
         public string Encryption{ get; set; }
 
         /// <summary>
-        /// SSL证书有效期，时间格式 YYYY-MM-DD HH:MM:SS
+        /// <p>SSL证书有效期，时间格式 YYYY-MM-DD HH:MM:SS</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SSLValidityPeriod")]
         public string SSLValidityPeriod{ get; set; }
 
         /// <summary>
-        /// SSL证书有效性，0-无效，1-有效
+        /// <p>SSL证书有效性，0-无效，1-有效</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SSLValidity")]
         public ulong? SSLValidity{ get; set; }
 
         /// <summary>
-        /// 是否是KMS的CMK证书
+        /// <p>是否是KMS的CMK证书</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsKMS")]
         public long? IsKMS{ get; set; }
 
         /// <summary>
-        /// KMS中购买的用户主密钥ID（CMK）
+        /// <p>KMS中购买的用户主密钥ID（CMK）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CMKId")]
         public string CMKId{ get; set; }
 
         /// <summary>
-        /// CMK所属的地域，不同地域的CMK数据不互通
+        /// <p>CMK所属的地域，不同地域的CMK数据不互通</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CMKRegion")]
         public string CMKRegion{ get; set; }
+
+        /// <summary>
+        /// <p>SSL证书来源（云端/自定义）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CertificateSource")]
+        public string CertificateSource{ get; set; }
+
+        /// <summary>
+        /// <p>自定义SSL证书ID</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CertificateName")]
+        public string CertificateName{ get; set; }
+
+        /// <summary>
+        /// <p>自定义SSL证书中携带的SAN信息</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubjectAltName")]
+        public string[] SubjectAltName{ get; set; }
+
+        /// <summary>
+        /// <p>自定义SSL证书生效日期</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CertBeginTime")]
+        public string CertBeginTime{ get; set; }
 
 
         /// <summary>
@@ -76,6 +97,10 @@ namespace TencentCloud.Sqlserver.V20180328.Models
             this.SetParamSimple(map, prefix + "IsKMS", this.IsKMS);
             this.SetParamSimple(map, prefix + "CMKId", this.CMKId);
             this.SetParamSimple(map, prefix + "CMKRegion", this.CMKRegion);
+            this.SetParamSimple(map, prefix + "CertificateSource", this.CertificateSource);
+            this.SetParamSimple(map, prefix + "CertificateName", this.CertificateName);
+            this.SetParamArraySimple(map, prefix + "SubjectAltName.", this.SubjectAltName);
+            this.SetParamSimple(map, prefix + "CertBeginTime", this.CertBeginTime);
         }
     }
 }

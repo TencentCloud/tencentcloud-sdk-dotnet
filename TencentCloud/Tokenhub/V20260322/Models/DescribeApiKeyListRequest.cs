@@ -23,31 +23,31 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// 平台类型。当前支持填值：maas
+        /// <p>平台类型。当前支持填值：maas</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
-        /// 返回数量，默认为 20，最大值为 100。
+        /// <p>返回数量，默认为 20，最大值为 100。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Limit")]
         public long? Limit{ get; set; }
 
         /// <summary>
-        /// 偏移量，默认为 0。
+        /// <p>偏移量，默认为 0。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Offset")]
         public long? Offset{ get; set; }
 
         /// <summary>
-        /// 过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。
+        /// <p>过滤条件列表。支持的过滤字段：apikeyId（API 密钥 ID）、apiKeyName（名称）、platform（平台类型）、status（状态）、bindType（绑定类型）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public RequestFilter[] Filters{ get; set; }
 
         /// <summary>
-        /// 排序条件列表。支持的排序字段：apiKeyName
+        /// <p>排序条件列表。支持的排序字段：apiKeyName</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Sorts")]
         public RequestSort[] Sorts{ get; set; }

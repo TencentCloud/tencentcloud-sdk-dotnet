@@ -23,46 +23,46 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// 插件配置
+        /// <p>插件配置</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Config")]
         public PluginConfig Config{ get; set; }
 
         /// <summary>
-        /// 创建时间，unix时间戳
+        /// <p>创建时间，unix时间戳</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 插件运营管理信息
+        /// <p>插件运营管理信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Operation")]
         public PluginOperation Operation{ get; set; }
 
         /// <summary>
-        /// 插件id
+        /// <p>插件id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PluginId")]
         public string PluginId{ get; set; }
 
         /// <summary>
-        /// 插件版本号
+        /// <p>插件版本号</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PluginVersion")]
         public long? PluginVersion{ get; set; }
 
         /// <summary>
-        /// 插件基础信息
+        /// <p>插件基础信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Profile")]
         public PluginProfile Profile{ get; set; }
 
         /// <summary>
-        /// 插件统计信息
+        /// <p>插件统计信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Statistics")]
@@ -75,20 +75,20 @@ namespace TencentCloud.Adp.V20260520.Models
         public long? Status{ get; set; }
 
         /// <summary>
-        /// 工具列表
+        /// <p>工具列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ToolList")]
         public Tool[] ToolList{ get; set; }
 
         /// <summary>
-        /// 更新时间，Unix时间戳
+        /// <p>更新时间，Unix时间戳</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateTime")]
         public string UpdateTime{ get; set; }
 
         /// <summary>
-        /// 用户维度的插件状态信息
+        /// <p>用户维度的插件状态信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserState")]

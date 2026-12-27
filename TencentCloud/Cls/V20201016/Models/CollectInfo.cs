@@ -23,17 +23,17 @@ namespace TencentCloud.Cls.V20201016.Models
     {
         
         /// <summary>
-        /// 采集类型，必填字段。
-        /// <li>0：元数据配置。</li>
-        /// <li>1：指定Pod Label。</li>
+        /// 采集类型，必填。同一采集配置中每种类型最多出现一次。0：Pod 元数据；1：Pod Label；2：节点元数据；3：指定 Node Label。2 和 3 仅适用于容器标准输出（container_stdout）和容器文件（container_file）采集，不支持主机文件（host_file）采集。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public ulong? Type{ get; set; }
 
         /// <summary>
-        /// 指定采集类型的采集配置信息。
-        /// <li>当Type为0时，CollectConfigs不允许为空。</li>
-        /// <li>当Type为1时，CollectConfigs为空时，表示选择所有Pod Label；否则CollectConfigs为指定Pod Label。</li>
+        /// 该类型要采集的配置项，同一类型中的 Name 不可重复。
+        /// - Type=0：指定 Pod 元数据，列表不能为空。
+        /// - Type=1：空列表表示选择所有 Pod Label；按名称指定时最多 10 个。
+        /// - Type=2：选择 1～3 项节点元数据。
+        /// - Type=3：指定 1～30 个 Node Label Key，不支持以空列表表示选择全部。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CollectConfigs")]
         public CollectConfig[] CollectConfigs{ get; set; }

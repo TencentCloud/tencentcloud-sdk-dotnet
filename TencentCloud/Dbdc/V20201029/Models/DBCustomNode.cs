@@ -103,6 +103,12 @@ namespace TencentCloud.Dbdc.V20201029.Models
         public string ImageId{ get; set; }
 
         /// <summary>
+        /// <p>镜像类型</p><p>枚举值：</p><ul><li>PUBLIC_IMAGE： 公共镜像</li><li>PRIVATE_IMAGE： 私有镜像</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImageType")]
+        public string ImageType{ get; set; }
+
+        /// <summary>
         /// <p>节点SSH Endpoint 所属的VPC ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
@@ -231,6 +237,7 @@ namespace TencentCloud.Dbdc.V20201029.Models
             this.SetParamArrayObj(map, prefix + "DataDisks.", this.DataDisks);
             this.SetParamSimple(map, prefix + "OsName", this.OsName);
             this.SetParamSimple(map, prefix + "ImageId", this.ImageId);
+            this.SetParamSimple(map, prefix + "ImageType", this.ImageType);
             this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
             this.SetParamSimple(map, prefix + "SubnetId", this.SubnetId);
             this.SetParamSimple(map, prefix + "Status", this.Status);

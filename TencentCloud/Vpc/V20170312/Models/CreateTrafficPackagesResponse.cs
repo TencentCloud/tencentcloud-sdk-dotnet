@@ -23,7 +23,7 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// 创建的流量包ID列表。
+        /// <p>创建的流量包ID列表。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrafficPackageSet")]
         public string[] TrafficPackageSet{ get; set; }

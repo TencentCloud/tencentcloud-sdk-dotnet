@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{50461850-F9C3-3A53-AD7B-51584C3A8A40}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1552</VersionPrefix>
+    <VersionPrefix>3.0.1560</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -48,6 +48,8 @@
 
   <ItemGroup>
     <Compile Include="V20201029\DbdcClient.cs" />
+    <Compile Include="V20201029\Models\AddDBCustomClusterContainerSubnetsRequest.cs" />
+    <Compile Include="V20201029\Models\AddDBCustomClusterContainerSubnetsResponse.cs" />
     <Compile Include="V20201029\Models\AddNodesToDBCustomClusterRequest.cs" />
     <Compile Include="V20201029\Models\AddNodesToDBCustomClusterResponse.cs" />
     <Compile Include="V20201029\Models\ApiServerNetwork.cs" />
@@ -60,7 +62,10 @@
     <Compile Include="V20201029\Models\CreateDBCustomDisasterRecoverGroupResponse.cs" />
     <Compile Include="V20201029\Models\CreateDBCustomNodesRequest.cs" />
     <Compile Include="V20201029\Models\CreateDBCustomNodesResponse.cs" />
+    <Compile Include="V20201029\Models\DBCustomAddon.cs" />
+    <Compile Include="V20201029\Models\DBCustomAddonSpec.cs" />
     <Compile Include="V20201029\Models\DBCustomCluster.cs" />
+    <Compile Include="V20201029\Models\DBCustomClusterAddon.cs" />
     <Compile Include="V20201029\Models\DBCustomClusterNode.cs" />
     <Compile Include="V20201029\Models\DBCustomClusterNodeConfig.cs" />
     <Compile Include="V20201029\Models\DBCustomClusterNodeResource.cs" />
@@ -73,6 +78,12 @@
     <Compile Include="V20201029\Models\DeleteDBCustomDisasterRecoverGroupsResponse.cs" />
     <Compile Include="V20201029\Models\DeleteDBCustomNodesDisasterRecoverGroupRequest.cs" />
     <Compile Include="V20201029\Models\DeleteDBCustomNodesDisasterRecoverGroupResponse.cs" />
+    <Compile Include="V20201029\Models\DescribeDBCustomAddonsRequest.cs" />
+    <Compile Include="V20201029\Models\DescribeDBCustomAddonsResponse.cs" />
+    <Compile Include="V20201029\Models\DescribeDBCustomClusterAddonConfigRequest.cs" />
+    <Compile Include="V20201029\Models\DescribeDBCustomClusterAddonConfigResponse.cs" />
+    <Compile Include="V20201029\Models\DescribeDBCustomClusterAddonsRequest.cs" />
+    <Compile Include="V20201029\Models\DescribeDBCustomClusterAddonsResponse.cs" />
     <Compile Include="V20201029\Models\DescribeDBCustomClusterDetailRequest.cs" />
     <Compile Include="V20201029\Models\DescribeDBCustomClusterDetailResponse.cs" />
     <Compile Include="V20201029\Models\DescribeDBCustomClusterKubeconfigRequest.cs" />
@@ -132,6 +143,8 @@
     <Compile Include="V20201029\Models\Label.cs" />
     <Compile Include="V20201029\Models\LoginSettings.cs" />
     <Compile Include="V20201029\Models\MetaResource.cs" />
+    <Compile Include="V20201029\Models\ModifyDBCustomClusterAddonRequest.cs" />
+    <Compile Include="V20201029\Models\ModifyDBCustomClusterAddonResponse.cs" />
     <Compile Include="V20201029\Models\ModifyDBCustomClusterAttributesRequest.cs" />
     <Compile Include="V20201029\Models\ModifyDBCustomClusterAttributesResponse.cs" />
     <Compile Include="V20201029\Models\ModifyDBCustomClusterNodeConfigRequest.cs" />

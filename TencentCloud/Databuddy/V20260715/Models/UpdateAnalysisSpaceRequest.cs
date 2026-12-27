@@ -94,6 +94,12 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("ReportStyle")]
         public string ReportStyle{ get; set; }
 
+        /// <summary>
+        /// <p>未传不修改模型策略。提交时须携带版本及至少一项变更。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelPolicyPatch")]
+        public AnalysisAgentModelPolicyPatch ModelPolicyPatch{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -112,6 +118,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "ShowSql", this.ShowSql);
             this.SetParamSimple(map, prefix + "Avatar", this.Avatar);
             this.SetParamSimple(map, prefix + "ReportStyle", this.ReportStyle);
+            this.SetParamObj(map, prefix + "ModelPolicyPatch.", this.ModelPolicyPatch);
         }
     }
 }

@@ -23,21 +23,19 @@ namespace TencentCloud.Mps.V20190612.Models
     {
         
         /// <summary>
-        /// 存储至 cos 的 bucket 桶名称。需要cos存储时，该值必填。 示例值：bucket。
+        /// 存储至 COS 的 bucket 桶名称（含 appid 后缀）。需要转存至客户 COS 时必填。示例值：bucket-1250000000。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CosBucketName")]
         public string CosBucketName{ get; set; }
 
         /// <summary>
-        /// 存储至 cos 的 bucket 区域。与bucket所属区域相同，上传cos时必填。 示例值：ap-guangzhou
+        /// 存储至 COS 的 bucket 区域，需与 bucket 所属区域一致。需要转存至客户 COS 时必填。示例值：ap-guangzhou。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CosBucketRegion")]
         public string CosBucketRegion{ get; set; }
 
         /// <summary>
-        /// 存储至 cos 的 bucket 路径。
-        /// 可选。
-        /// 示例值：my_file
+        /// 存储至 COS 的 bucket 路径前缀，可选。为空时按任务 ID 命名；以 / 结尾时作为目录前缀；否则作为文件名前缀。示例值：my_file。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CosBucketPath")]
         public string CosBucketPath{ get; set; }

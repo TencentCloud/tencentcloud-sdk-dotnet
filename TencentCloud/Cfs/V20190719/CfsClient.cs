@@ -25,7 +25,7 @@ namespace TencentCloud.Cfs.V20190719
 
        private const string endpoint = "cfs.tencentcloudapi.com";
        private const string version = "2019-07-19";
-       private const string sdkVersion = "SDK_NET_3.0.1557";
+       private const string sdkVersion = "SDK_NET_3.0.1560";
 
         /// <summary>
         /// Client constructor.
@@ -1283,7 +1283,7 @@ namespace TencentCloud.Cfs.V20190719
         }
 
         /// <summary>
-        /// 该接口用于对turbo 文件系统扩容使用,该接口只支持扩容不支持缩容。turbo标准型扩容步长是10240GIB，turbo性能型扩容步长是5120GIB
+        /// 该接口用于 Turbo系列文件系统扩容，Turbo系列文件系统仅支持扩容，不支持缩容。Turbo标准型扩容步长是10240GIB（10TiB），Turbo性能型扩容步长是5120GIB（5TiB）
         /// </summary>
         /// <param name="req"><see cref="ScaleUpFileSystemRequest"/></param>
         /// <returns><see cref="ScaleUpFileSystemResponse"/></returns>
@@ -1293,7 +1293,7 @@ namespace TencentCloud.Cfs.V20190719
         }
 
         /// <summary>
-        /// 该接口用于对turbo 文件系统扩容使用,该接口只支持扩容不支持缩容。turbo标准型扩容步长是10240GIB，turbo性能型扩容步长是5120GIB
+        /// 该接口用于 Turbo系列文件系统扩容，Turbo系列文件系统仅支持扩容，不支持缩容。Turbo标准型扩容步长是10240GIB（10TiB），Turbo性能型扩容步长是5120GIB（5TiB）
         /// </summary>
         /// <param name="req"><see cref="ScaleUpFileSystemRequest"/></param>
         /// <returns><see cref="ScaleUpFileSystemResponse"/></returns>

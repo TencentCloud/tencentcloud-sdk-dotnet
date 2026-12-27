@@ -23,13 +23,13 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// API 密钥列表。
+        /// <p>API 密钥列表。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKeySet")]
         public ApiKeyDetail[] ApiKeySet{ get; set; }
 
         /// <summary>
-        /// 符合条件的 API 密钥总数。
+        /// <p>符合条件的 API 密钥总数。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public long? TotalCount{ get; set; }

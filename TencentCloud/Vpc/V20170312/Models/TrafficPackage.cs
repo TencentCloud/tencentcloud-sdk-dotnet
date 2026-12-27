@@ -23,61 +23,61 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// 流量包唯一ID
+        /// <p>流量包唯一ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrafficPackageId")]
         public string TrafficPackageId{ get; set; }
 
         /// <summary>
-        /// 流量包名称
+        /// <p>流量包名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrafficPackageName")]
         public string TrafficPackageName{ get; set; }
 
         /// <summary>
-        /// 流量包总量，单位GB
+        /// <p>流量包总量，单位GB</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalAmount")]
         public float? TotalAmount{ get; set; }
 
         /// <summary>
-        /// 流量包剩余量，单位GB
+        /// <p>流量包剩余量，单位GB</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RemainingAmount")]
         public float? RemainingAmount{ get; set; }
 
         /// <summary>
-        /// 流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除
+        /// <p>流量包状态，可能的值有: AVAILABLE-可用状态， EXPIRED-已过期， EXHAUSTED-已用完， REFUNDED-已退还， DELETED-已删除</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 流量包创建时间
+        /// <p>流量包创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
-        /// 流量包截止时间
+        /// <p>流量包截止时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }
 
         /// <summary>
-        /// 已使用的流量，单位GB
+        /// <p>已使用的流量，单位GB</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UsedAmount")]
         public float? UsedAmount{ get; set; }
 
         /// <summary>
-        /// 流量包标签
+        /// <p>流量包标签</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagSet")]
         public Tag[] TagSet{ get; set; }
 
         /// <summary>
-        /// 区分闲时流量包与全时流量包
+        /// <p>区分闲时流量包与全时流量包</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeductType")]
         public string DeductType{ get; set; }

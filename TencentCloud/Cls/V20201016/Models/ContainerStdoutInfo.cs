@@ -29,6 +29,12 @@ namespace TencentCloud.Cls.V20201016.Models
         public bool? AllContainers{ get; set; }
 
         /// <summary>
+        /// 选择采集的容器标准流，仅在采集配置 Type 为 container_stdout 时可设置。all：同时采集标准输出和标准错误；stdout：仅采集标准输出；stderr：仅采集标准错误。未配置时按 all 采集，查询时不返回此字段。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ContainerSource")]
+        public string ContainerSource{ get; set; }
+
+        /// <summary>
         /// container为空表所有的，不为空采集指定的容器
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Container")]
@@ -81,6 +87,7 @@ namespace TencentCloud.Cls.V20201016.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "AllContainers", this.AllContainers);
+            this.SetParamSimple(map, prefix + "ContainerSource", this.ContainerSource);
             this.SetParamSimple(map, prefix + "Container", this.Container);
             this.SetParamSimple(map, prefix + "Namespace", this.Namespace);
             this.SetParamArraySimple(map, prefix + "IncludeLabels.", this.IncludeLabels);

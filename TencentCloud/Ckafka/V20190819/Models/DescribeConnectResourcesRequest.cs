@@ -52,6 +52,12 @@ namespace TencentCloud.Ckafka.V20190819.Models
         [Newtonsoft.Json.JsonProperty("ResourceRegion")]
         public string ResourceRegion{ get; set; }
 
+        /// <summary>
+        /// <p>自建连接过滤标识 true:过滤自建连接 false:不过滤自建连接</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SelfBuilt")]
+        public bool? SelfBuilt{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -63,6 +69,7 @@ namespace TencentCloud.Ckafka.V20190819.Models
             this.SetParamSimple(map, prefix + "Offset", this.Offset);
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "ResourceRegion", this.ResourceRegion);
+            this.SetParamSimple(map, prefix + "SelfBuilt", this.SelfBuilt);
         }
     }
 }

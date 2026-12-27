@@ -53,6 +53,12 @@ namespace TencentCloud.Dbdc.V20201029.Models
         public Tag[] Tags{ get; set; }
 
         /// <summary>
+        /// <p>组件配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Addons")]
+        public DBCustomAddonSpec[] Addons{ get; set; }
+
+        /// <summary>
         /// <p>客户端Token</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClientToken")]
@@ -81,6 +87,7 @@ namespace TencentCloud.Dbdc.V20201029.Models
             this.SetParamObj(map, prefix + "ApiServerNetwork.", this.ApiServerNetwork);
             this.SetParamSimple(map, prefix + "ClusterDescription", this.ClusterDescription);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
+            this.SetParamArrayObj(map, prefix + "Addons.", this.Addons);
             this.SetParamSimple(map, prefix + "ClientToken", this.ClientToken);
             this.SetParamSimple(map, prefix + "DryRun", this.DryRun);
             this.SetParamSimple(map, prefix + "DeletionProtection", this.DeletionProtection);

@@ -23,19 +23,19 @@ namespace TencentCloud.Tokenhub.V20260322.Models
     {
         
         /// <summary>
-        /// 平台类型。当前支持填值：maas
+        /// <p>平台类型。当前支持填值：maas</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Platform")]
         public string Platform{ get; set; }
 
         /// <summary>
-        /// API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。
+        /// <p>API 密钥 ID，与 ApiKey 至少需传入其一，优先使用 ApiKeyId。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKeyId")]
         public string ApiKeyId{ get; set; }
 
         /// <summary>
-        /// API 密钥明文，与 ApiKeyId 至少需传入其一。
+        /// <p>API 密钥明文，与 ApiKeyId 至少需传入其一。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApiKey")]
         public string ApiKey{ get; set; }

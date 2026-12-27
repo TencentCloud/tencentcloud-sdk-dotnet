@@ -41,19 +41,19 @@ namespace TencentCloud.Ckafka.V20190819.Models
         public string Description{ get; set; }
 
         /// <summary>
-        /// <p>任务并发上限</p>
+        /// <p>任务并发上限，数据同步限流生效值，内网约一个并发20MB/s</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TasksMax")]
         public long? TasksMax{ get; set; }
 
         /// <summary>
-        /// <p>数据同步限流值上限</p>单位：MB/s
+        /// <p>数据同步限流值上限,根据TasksMax参数预估参考值，可不传，实际不生效，内网约为一个并发20MB/s</p><p>单位：MB/s</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SyncThrottleLimit")]
         public long? SyncThrottleLimit{ get; set; }
 
         /// <summary>
-        /// <p>开启自动扩容</p>枚举值：<ul><li> true： 自动扩容</li><li> false： 手动扩容</li></ul>
+        /// <p>开启自动扩容</p><p>枚举值：</p><ul><li>true： 自动扩容</li><li>false： 手动扩容</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AutoExpandFlag")]
         public bool? AutoExpandFlag{ get; set; }

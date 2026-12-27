@@ -23,7 +23,7 @@ namespace TencentCloud.Adp.V20260520.Models
     {
         
         /// <summary>
-        /// skill详情
+        /// <p>skill详情</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SkillDetail")]
         public SkillDetail SkillDetail{ get; set; }

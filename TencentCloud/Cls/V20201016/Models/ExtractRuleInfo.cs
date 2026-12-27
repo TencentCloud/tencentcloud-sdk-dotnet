@@ -184,6 +184,18 @@ namespace TencentCloud.Cls.V20201016.Models
         [Newtonsoft.Json.JsonProperty("KeysFlag")]
         public long?[] KeysFlag{ get; set; }
 
+        /// <summary>
+        /// <p>默认抽样比例</p><p>取值范围：[0.01, 100]</p><p>最多两位小数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SampleRate")]
+        public float? SampleRate{ get; set; }
+
+        /// <summary>
+        /// <p>抽样规则</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SampleRules")]
+        public SampleRuleInfo[] SampleRules{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -216,6 +228,8 @@ namespace TencentCloud.Cls.V20201016.Models
             this.SetParamSimple(map, prefix + "UseJournalTime", this.UseJournalTime);
             this.SetParamArraySimple(map, prefix + "KeysDelimiter.", this.KeysDelimiter);
             this.SetParamArraySimple(map, prefix + "KeysFlag.", this.KeysFlag);
+            this.SetParamSimple(map, prefix + "SampleRate", this.SampleRate);
+            this.SetParamArrayObj(map, prefix + "SampleRules.", this.SampleRules);
         }
     }
 }

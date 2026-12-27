@@ -360,6 +360,12 @@ namespace TencentCloud.Sqlserver.V20180328.Models
         [Newtonsoft.Json.JsonProperty("ThroughputPerformance")]
         public long? ThroughputPerformance{ get; set; }
 
+        /// <summary>
+        /// <p>是否开启强密码策略</p><p>枚举值：</p><ul><li>0： 未开启</li><li>1： 开启中</li><li>2： 已开启</li><li>3： 开启失败</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PasswordPolicyStatus")]
+        public long? PasswordPolicyStatus{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -422,6 +428,7 @@ namespace TencentCloud.Sqlserver.V20180328.Models
             this.SetParamSimple(map, prefix + "Style", this.Style);
             this.SetParamArrayObj(map, prefix + "MultiSlaveZones.", this.MultiSlaveZones);
             this.SetParamSimple(map, prefix + "ThroughputPerformance", this.ThroughputPerformance);
+            this.SetParamSimple(map, prefix + "PasswordPolicyStatus", this.PasswordPolicyStatus);
         }
     }
 }

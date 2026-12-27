@@ -23,34 +23,19 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// 流量包规格。可选值:
-        /// <li>10: 10GB流量，有效期一个月</li>
-        /// <li>50: 50GB流量，有效期一个月</li>
-        /// <li>512: 512GB流量，有效期一个月</li>
-        /// <li>1024: 1TB流量，有效期一个月</li>
-        /// <li>5120: 5TB流量，有效期一个月</li>
-        /// <li>51200: 50TB流量，有效期一个月</li>
-        /// <li>60: 60GB流量，有效期半年</li>
-        /// <li>300: 300GB流量，有效期半年</li>
-        /// <li>3072: 3TB流量，有效期半年</li>
-        /// <li>6144: 6TB流量，有效期半年</li>
-        /// <li>30720: 30TB流量，有效期半年</li>
-        /// <li>61440: 60TB流量，有效期半年</li>
-        /// <li>307200: 300TB流量，有效期半年</li>
+        /// <p>流量包规格。可选值:</p><li>10: 10GB流量，有效期一个月</li><li>50: 50GB流量，有效期一个月</li><li>512: 512GB流量，有效期一个月</li><li>1024: 1TB流量，有效期一个月</li><li>5120: 5TB流量，有效期一个月</li><li>51200: 50TB流量，有效期一个月</li><li>60: 60GB流量，有效期半年</li><li>300: 300GB流量，有效期半年</li><li>3072: 3TB流量，有效期半年</li><li>6144: 6TB流量，有效期半年</li><li>30720: 30TB流量，有效期半年</li><li>61440: 60TB流量，有效期半年</li><li>307200: 300TB流量，有效期半年</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrafficAmount")]
         public ulong? TrafficAmount{ get; set; }
 
         /// <summary>
-        /// 流量包数量，可选范围 1~20。
+        /// <p>流量包数量，可选范围 1~20。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TrafficPackageCount")]
         public ulong? TrafficPackageCount{ get; set; }
 
         /// <summary>
-        /// 抵扣类型，默认为 FULL_TIME，可选值: 
-        /// <li>FULL_TIME: 全时流量包</li>
-        /// <li>IDLE_TIME: 闲时流量包</li>
+        /// <p>抵扣类型，默认为 FULL_TIME，可选值: </p><li>FULL_TIME: 全时流量包</li><li>IDLE_TIME: 闲时流量包</li>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeductType")]
         public string DeductType{ get; set; }

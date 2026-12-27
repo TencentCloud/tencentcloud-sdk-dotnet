@@ -23,6 +23,30 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
+        /// <p>多账号场景下数据来源成员AppId列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SourceAppIds")]
+        public long?[] SourceAppIds{ get; set; }
+
+        /// <summary>
+        /// <p>CLS接入配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CLSConfig")]
+        public CLSConfigDetailV2 CLSConfig{ get; set; }
+
+        /// <summary>
+        /// <p>按日志分类聚合的投递配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DeliveryCategories")]
+        public LogAnalysisDeliveryCategory[] DeliveryCategories{ get; set; }
+
+        /// <summary>
+        /// <p>投递配置总数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TotalCount")]
+        public long? TotalCount{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -34,6 +58,10 @@ namespace TencentCloud.Csip.V20221121.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamArraySimple(map, prefix + "SourceAppIds.", this.SourceAppIds);
+            this.SetParamObj(map, prefix + "CLSConfig.", this.CLSConfig);
+            this.SetParamArrayObj(map, prefix + "DeliveryCategories.", this.DeliveryCategories);
+            this.SetParamSimple(map, prefix + "TotalCount", this.TotalCount);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

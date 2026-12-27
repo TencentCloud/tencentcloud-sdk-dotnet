@@ -23,55 +23,55 @@ namespace TencentCloud.Dbbrain.V20210527.Models
     {
         
         /// <summary>
-        /// 慢日志开始时间，格式: "yyyy-MM-dd HH:mm:ss"
+        /// <p>慢日志记录时间，当product=mysql时，如果数据库版本&lt;=8.0.14 记录的是慢sql完成时间，否则记录的是开始执行时间，格式: &quot;yyyy-MM-dd HH:mm:ss&quot;</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timestamp")]
         public string Timestamp{ get; set; }
 
         /// <summary>
-        /// sql语句
+        /// <p>sql语句</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SqlText")]
         public string SqlText{ get; set; }
 
         /// <summary>
-        /// 数据库
+        /// <p>数据库</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Database")]
         public string Database{ get; set; }
 
         /// <summary>
-        /// User来源
+        /// <p>User来源</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserName")]
         public string UserName{ get; set; }
 
         /// <summary>
-        /// IP来源
+        /// <p>IP来源</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserHost")]
         public string UserHost{ get; set; }
 
         /// <summary>
-        /// 执行时间,单位秒
+        /// <p>执行时间,单位秒</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("QueryTime")]
         public float? QueryTime{ get; set; }
 
         /// <summary>
-        /// 锁时间,单位秒
+        /// <p>锁时间,单位秒</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LockTime")]
         public float? LockTime{ get; set; }
 
         /// <summary>
-        /// 扫描行数
+        /// <p>扫描行数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RowsExamined")]
         public long? RowsExamined{ get; set; }
 
         /// <summary>
-        /// 返回行数
+        /// <p>返回行数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RowsSent")]
         public long? RowsSent{ get; set; }

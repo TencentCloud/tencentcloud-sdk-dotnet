@@ -25,7 +25,7 @@ namespace TencentCloud.Postgres.V20170312
 
        private const string endpoint = "postgres.tencentcloudapi.com";
        private const string version = "2017-03-12";
-       private const string sdkVersion = "SDK_NET_3.0.1558";
+       private const string sdkVersion = "SDK_NET_3.0.1560";
 
         /// <summary>
         /// Client constructor.
@@ -412,7 +412,11 @@ namespace TencentCloud.Postgres.V20170312
         }
 
         /// <summary>
-        /// 本接口 (CreateParameterTemplate) 用于创建参数模板。
+        /// 本接口（CreateParameterTemplate）用于创建参数模板。可直接新建模板，也可复制已有模板或将实例当前的参数配置另存为模板。
+        /// 
+        /// - 复制模板时，传入 SourceTemplateId。
+        /// - 从实例另存时，传入 SourceInstanceId 和源实例所在的地域 Region。
+        /// - SourceTemplateId 和 SourceInstanceId 不能同时传入。以上三种方式均可通过 ParamList 指定参数值。
         /// </summary>
         /// <param name="req"><see cref="CreateParameterTemplateRequest"/></param>
         /// <returns><see cref="CreateParameterTemplateResponse"/></returns>
@@ -422,7 +426,11 @@ namespace TencentCloud.Postgres.V20170312
         }
 
         /// <summary>
-        /// 本接口 (CreateParameterTemplate) 用于创建参数模板。
+        /// 本接口（CreateParameterTemplate）用于创建参数模板。可直接新建模板，也可复制已有模板或将实例当前的参数配置另存为模板。
+        /// 
+        /// - 复制模板时，传入 SourceTemplateId。
+        /// - 从实例另存时，传入 SourceInstanceId 和源实例所在的地域 Region。
+        /// - SourceTemplateId 和 SourceInstanceId 不能同时传入。以上三种方式均可通过 ParamList 指定参数值。
         /// </summary>
         /// <param name="req"><see cref="CreateParameterTemplateRequest"/></param>
         /// <returns><see cref="CreateParameterTemplateResponse"/></returns>
