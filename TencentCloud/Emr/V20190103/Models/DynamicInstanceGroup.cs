@@ -187,6 +187,18 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("RayStartParams")]
         public string RayStartParams{ get; set; }
 
+        /// <summary>
+        /// <p>gpu算力</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PodGpuCore")]
+        public ulong? PodGpuCore{ get; set; }
+
+        /// <summary>
+        /// <p>显存</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PodGpuMemory")]
+        public ulong? PodGpuMemory{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -217,6 +229,8 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamArrayObj(map, prefix + "GooseFSVolumes.", this.GooseFSVolumes);
             this.SetParamSimple(map, prefix + "PreStartCommand", this.PreStartCommand);
             this.SetParamSimple(map, prefix + "RayStartParams", this.RayStartParams);
+            this.SetParamSimple(map, prefix + "PodGpuCore", this.PodGpuCore);
+            this.SetParamSimple(map, prefix + "PodGpuMemory", this.PodGpuMemory);
         }
     }
 }

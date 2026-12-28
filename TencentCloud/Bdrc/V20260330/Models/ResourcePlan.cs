@@ -35,7 +35,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string[] BackupPaths{ get; set; }
 
         /// <summary>
-        /// <p>包含文件类型，[0,20]</p>
+        /// <p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IncludeFileTypes")]
         public string[] IncludeFileTypes{ get; set; }

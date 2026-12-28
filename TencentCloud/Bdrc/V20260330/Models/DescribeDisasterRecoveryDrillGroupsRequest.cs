@@ -35,7 +35,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string[] DrillGroupIds{ get; set; }
 
         /// <summary>
-        /// 过滤条件，详见定期快照过滤条件表。
+        /// <p>过滤条件。</p><ul><li>disaster-recovery-drill-group-id - Array of String - 是否必填：否 - 按演练组ID过滤，取值格式为 dg-xxxxxxxx，格式非法将报错。</li><li>disaster-recovery-drill-group-name - Array of String - 是否必填：否 - 按演练组名称过滤，模糊匹配，多个取值之间为“或”关系。</li><li>disaster-recovery-drill-group-state - Array of String - 是否必填：否 - 按演练组状态过滤，取值：NORMAL（可用）。已删除的演练组不会返回。</li><li>disaster-recovery-site-pair-id - Array of String - 是否必填：否 - 按容灾站点对ID过滤，取值格式为 sitepair-xxxxxxxx，格式非法将报错。</li><li>disaster-recovery-protect-group-id - Array of String - 是否必填：否 - 按容灾保护组ID过滤，取值格式为 pg-xxxxxxxx，格式非法将报错。</li></ul><p>说明：单个过滤条件的 Values 数量上限为 100，超出将返回 InvalidParameterValue.LimitExceeded。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterModel[] Filters{ get; set; }

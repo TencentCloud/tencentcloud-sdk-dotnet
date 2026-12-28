@@ -29,7 +29,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string BackupId{ get; set; }
 
         /// <summary>
-        /// 备份的名称。
+        /// <p>备份的名称，最长128个字符</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BackupName")]
         public string BackupName{ get; set; }
@@ -41,7 +41,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
-        /// 备份到期时间。
+        /// 备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }

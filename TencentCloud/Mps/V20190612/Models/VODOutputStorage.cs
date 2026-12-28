@@ -46,6 +46,12 @@ namespace TencentCloud.Mps.V20190612.Models
         [Newtonsoft.Json.JsonProperty("VodBasic")]
         public long? VodBasic{ get; set; }
 
+        /// <summary>
+        /// <p>vod区域。<br>注意：对vod区域没有特殊要求的可以不填</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AccessRegion")]
+        public string AccessRegion{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -56,6 +62,7 @@ namespace TencentCloud.Mps.V20190612.Models
             this.SetParamSimple(map, prefix + "Region", this.Region);
             this.SetParamSimple(map, prefix + "SubAppId", this.SubAppId);
             this.SetParamSimple(map, prefix + "VodBasic", this.VodBasic);
+            this.SetParamSimple(map, prefix + "AccessRegion", this.AccessRegion);
         }
     }
 }

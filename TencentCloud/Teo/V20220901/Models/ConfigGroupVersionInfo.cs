@@ -41,7 +41,7 @@ namespace TencentCloud.Teo.V20220901.Models
         public string SourceVersion{ get; set; }
 
         /// <summary>
-        /// <p>版本归属的配置组类型。</p><p>枚举值：</p><ul><li>l7_acceleration： 七层加速配置组</li><li>edge_functions： 边缘函数配置组</li><li>web_security： Web 防护配置组</li></ul>
+        /// <p>版本归属的配置组类型。</p><p>枚举值：</p><ul><li>l7_acceleration： 七层加速配置组</li><li>edge_functions： 原边缘函数触发规则配置组，已废弃，现使用 edge_function_triggers。</li><li>web_security： Web 防护配置组</li><li>edge_function_lists： 边缘函数代码配置组</li><li>edge_function_triggers： 边缘函数触发规则配置组</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GroupType")]
         public string GroupType{ get; set; }

@@ -25,7 +25,7 @@ namespace TencentCloud.Makers.V20261113
 
        private const string endpoint = "makers.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1559";
+       private const string sdkVersion = "SDK_NET_3.0.1561";
 
         /// <summary>
         /// Client constructor.
@@ -1139,6 +1139,27 @@ namespace TencentCloud.Makers.V20261113
         public ModifyDatabaseBindingResponse ModifyDatabaseBindingSync(ModifyDatabaseBindingRequest req)
         {
             return InternalRequestAsync<ModifyDatabaseBindingResponse>(req, "ModifyDatabaseBinding")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改域名的 HTTP 配置，包括 IPv6、HTTP/2、OCSP 装订、强制 HTTPS 跳转与 HSTS。未传的配置项保持原值。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDomainHttpConfigRequest"/></param>
+        /// <returns><see cref="ModifyDomainHttpConfigResponse"/></returns>
+        public Task<ModifyDomainHttpConfigResponse> ModifyDomainHttpConfig(ModifyDomainHttpConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyDomainHttpConfigResponse>(req, "ModifyDomainHttpConfig");
+        }
+
+        /// <summary>
+        /// 修改域名的 HTTP 配置，包括 IPv6、HTTP/2、OCSP 装订、强制 HTTPS 跳转与 HSTS。未传的配置项保持原值。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDomainHttpConfigRequest"/></param>
+        /// <returns><see cref="ModifyDomainHttpConfigResponse"/></returns>
+        public ModifyDomainHttpConfigResponse ModifyDomainHttpConfigSync(ModifyDomainHttpConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyDomainHttpConfigResponse>(req, "ModifyDomainHttpConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

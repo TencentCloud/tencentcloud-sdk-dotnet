@@ -23,7 +23,7 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// 导出的配置的具体内容。以 JSON 格式返回，按照 UTF-8 方式进行编码。配置内容可参考下方示例。
+        /// <p>导出的配置内容，仅当导出配置文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，按照 UTF-8 方式进行编码，配置内容可参考下方示例。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }

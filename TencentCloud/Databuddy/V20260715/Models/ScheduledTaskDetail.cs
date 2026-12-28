@@ -134,6 +134,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// <p>标准时区</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timezone")]
+        [System.Obsolete]
         public string Timezone{ get; set; }
 
         /// <summary>
@@ -159,6 +160,12 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public string Tags{ get; set; }
+
+        /// <summary>
+        /// <p>实际生效的调度时区（IANA，如 Asia/Shanghai）。兼容期内与 Timezone 返回同值。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
+        public string TimeZone{ get; set; }
 
 
         /// <summary>
@@ -189,6 +196,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "AlarmChannels", this.AlarmChannels);
             this.SetParamArrayObj(map, prefix + "Prompts.", this.Prompts);
             this.SetParamSimple(map, prefix + "Tags", this.Tags);
+            this.SetParamSimple(map, prefix + "TimeZone", this.TimeZone);
         }
     }
 }

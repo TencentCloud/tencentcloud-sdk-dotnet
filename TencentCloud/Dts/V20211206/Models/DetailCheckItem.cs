@@ -35,7 +35,7 @@ namespace TencentCloud.Dts.V20211206.Models
         public string Description{ get; set; }
 
         /// <summary>
-        /// pass(通过)，failed(失败), warning(校验有警告，但仍通过)
+        /// <p>检查项结果</p><p>枚举值：</p><ul><li>pass： 通过</li><li>failed： 失败</li><li>warning： 校验有警告，但仍通过</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>notStarted： 未执行</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CheckResult")]
         public string CheckResult{ get; set; }
@@ -70,6 +70,24 @@ namespace TencentCloud.Dts.V20211206.Models
         [Newtonsoft.Json.JsonProperty("SkipInfo")]
         public string SkipInfo{ get; set; }
 
+        /// <summary>
+        /// <p>检查项 ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CheckItemId")]
+        public long? CheckItemId{ get; set; }
+
+        /// <summary>
+        /// <p>conductor 检查类型</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CheckItemType")]
+        public string CheckItemType{ get; set; }
+
+        /// <summary>
+        /// <p>是否允许跳过</p><p>仅 true 时输出</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Skippable")]
+        public bool? Skippable{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +102,9 @@ namespace TencentCloud.Dts.V20211206.Models
             this.SetParamArraySimple(map, prefix + "ErrorLog.", this.ErrorLog);
             this.SetParamArraySimple(map, prefix + "HelpDoc.", this.HelpDoc);
             this.SetParamSimple(map, prefix + "SkipInfo", this.SkipInfo);
+            this.SetParamSimple(map, prefix + "CheckItemId", this.CheckItemId);
+            this.SetParamSimple(map, prefix + "CheckItemType", this.CheckItemType);
+            this.SetParamSimple(map, prefix + "Skippable", this.Skippable);
         }
     }
 }

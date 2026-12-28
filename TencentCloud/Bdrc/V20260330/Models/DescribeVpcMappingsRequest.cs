@@ -29,7 +29,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string SitePairId{ get; set; }
 
         /// <summary>
-        /// 过滤条件。支持: source-vpc-id, target-vpc-id, source-subnet-id, target-subnet-id
+        /// <p>过滤条件。</p><ul><li>source-vpc-id - Array of String - 是否必填：否 - 按源端私有网络ID过滤，精确匹配，多个取值之间为“或”关系。</li><li>target-vpc-id - Array of String - 是否必填：否 - 按目标端私有网络ID过滤，精确匹配，多个取值之间为“或”关系。</li><li>source-subnet-id - Array of String - 是否必填：否 - 按源端子网ID过滤，精确匹配，多个取值之间为“或”关系。</li><li>target-subnet-id - Array of String - 是否必填：否 - 按目标端子网ID过滤，精确匹配，多个取值之间为“或”关系。</li></ul><p>说明：单个过滤条件的 Values 数量上限为 100，超出将返回 InvalidParameterValue.LimitExceeded。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterModel[] Filters{ get; set; }

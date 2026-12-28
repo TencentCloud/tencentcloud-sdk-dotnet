@@ -268,6 +268,18 @@ namespace TencentCloud.Cwp.V20180228.Models
         [Newtonsoft.Json.JsonProperty("BashType")]
         public string BashType{ get; set; }
 
+        /// <summary>
+        /// <p>完整版执行命令</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LargeCmd")]
+        public string LargeCmd{ get; set; }
+
+        /// <summary>
+        /// <p>完整版执行命令(解码后)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LargeCmdDecoded")]
+        public string LargeCmdDecoded{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -315,6 +327,8 @@ namespace TencentCloud.Cwp.V20180228.Models
             this.SetParamSimple(map, prefix + "FilePermission", this.FilePermission);
             this.SetParamSimple(map, prefix + "FileAccessTime", this.FileAccessTime);
             this.SetParamSimple(map, prefix + "BashType", this.BashType);
+            this.SetParamSimple(map, prefix + "LargeCmd", this.LargeCmd);
+            this.SetParamSimple(map, prefix + "LargeCmdDecoded", this.LargeCmdDecoded);
         }
     }
 }

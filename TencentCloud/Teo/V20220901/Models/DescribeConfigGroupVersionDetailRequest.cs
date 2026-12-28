@@ -23,13 +23,13 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// 站点 ID。
+        /// <p>站点 ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public string ZoneId{ get; set; }
 
         /// <summary>
-        /// 版本 ID。
+        /// <p>版本 ID。VersionId 在创建版本接口（CreateConfigGroupVersion）的出参中会返回。也可通过查询配置组版本列表接口（DescribeConfigGroupVersions）获取。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VersionId")]
         public string VersionId{ get; set; }

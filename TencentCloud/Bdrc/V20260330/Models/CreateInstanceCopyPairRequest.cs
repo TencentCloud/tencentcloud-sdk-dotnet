@@ -23,31 +23,31 @@ namespace TencentCloud.Bdrc.V20260330.Models
     {
         
         /// <summary>
-        /// 所属保护组
+        /// <p>所属保护组</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProtectGroupId")]
         public string ProtectGroupId{ get; set; }
 
         /// <summary>
-        /// 目标端CVM创建参数列表（1~10 个）
+        /// <p>目标端CVM创建参数列表（1~10 个）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTargetInstanceParameters")]
         public CreateInstanceModel[] CreateTargetInstanceParameters{ get; set; }
 
         /// <summary>
-        /// 复制对名称，不传则新名称为"未命名"
+        /// <p>复制对名称，不传则新名称为&quot;未命名&quot;</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceCopyPairName")]
         public string InstanceCopyPairName{ get; set; }
 
         /// <summary>
-        /// 用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性
+        /// <p>用于保证请求幂等性的字符串。该字符串由客户生成，需保证不同请求之间唯一，最大值不超过64个ASCII字符。若不指定该参数，则无法保证请求的幂等性</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClientToken")]
         public string ClientToken{ get; set; }
 
         /// <summary>
-        /// 用户期望的RPO，单位分钟，目前仅支持15分钟
+        /// <p>用户期望的RPO，单位分钟，目前仅支持15分钟</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RecoveryPointObjective")]
         public long? RecoveryPointObjective{ get; set; }

@@ -59,6 +59,12 @@ namespace TencentCloud.Vod.V20180717.Models
         public AigcAudioReferenceAudioInfo[] AudioInfos{ get; set; }
 
         /// <summary>
+        /// <p>参考图片信息。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ImageInfos")]
+        public AigcAudioReferenceImageInfo[] ImageInfos{ get; set; }
+
+        /// <summary>
         /// <p>参考视频信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VideoInfos")]
@@ -94,6 +100,7 @@ namespace TencentCloud.Vod.V20180717.Models
             this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
             this.SetParamSimple(map, prefix + "NegativePrompt", this.NegativePrompt);
             this.SetParamArrayObj(map, prefix + "AudioInfos.", this.AudioInfos);
+            this.SetParamArrayObj(map, prefix + "ImageInfos.", this.ImageInfos);
             this.SetParamArrayObj(map, prefix + "VideoInfos.", this.VideoInfos);
             this.SetParamSimple(map, prefix + "EnhancePrompt", this.EnhancePrompt);
             this.SetParamObj(map, prefix + "OutputConfig.", this.OutputConfig);

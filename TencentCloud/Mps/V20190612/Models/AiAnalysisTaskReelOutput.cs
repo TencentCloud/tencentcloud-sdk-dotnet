@@ -29,16 +29,34 @@ namespace TencentCloud.Mps.V20190612.Models
         public string VideoPath{ get; set; }
 
         /// <summary>
+        /// <p>解说视频FileId。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VideoFileId")]
+        public string VideoFileId{ get; set; }
+
+        /// <summary>
         /// <p>解说视频路径列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoPath</code>返回一个文件路径，<code>VideoPaths</code>也会填充同样路径的一个元素。</li><li>当返回多个文件时，<code>VideoPath</code>返回为空字符串，<code>VideoPaths</code>返回多文件路径列表。</li></ol>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VideoPaths")]
         public string[] VideoPaths{ get; set; }
 
         /// <summary>
+        /// <p>解说视频FileId列表。</p><p><strong>注意</strong>：</p><ol><li>当返回一个文件时，<code>VideoFileId</code>返回一个文件FileId，<code>VideoFileIds</code>也会填充同样FileId的一个元素。</li><li>当返回多个文件时，<code>VideoFileId</code>返回为空字符串，<code>VideoFileIds</code>返回多文件FileId列表。</li></ol>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VideoFileIds")]
+        public string[] VideoFileIds{ get; set; }
+
+        /// <summary>
         /// <p>脚本文件路径</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ScriptPath")]
         public string ScriptPath{ get; set; }
+
+        /// <summary>
+        /// <p>脚本文件FileId。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ScriptFileId")]
+        public string ScriptFileId{ get; set; }
 
         /// <summary>
         /// <p>多个脚本文件路径</p>
@@ -71,8 +89,11 @@ namespace TencentCloud.Mps.V20190612.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "VideoPath", this.VideoPath);
+            this.SetParamSimple(map, prefix + "VideoFileId", this.VideoFileId);
             this.SetParamArraySimple(map, prefix + "VideoPaths.", this.VideoPaths);
+            this.SetParamArraySimple(map, prefix + "VideoFileIds.", this.VideoFileIds);
             this.SetParamSimple(map, prefix + "ScriptPath", this.ScriptPath);
+            this.SetParamSimple(map, prefix + "ScriptFileId", this.ScriptFileId);
             this.SetParamArraySimple(map, prefix + "ScriptPaths.", this.ScriptPaths);
             this.SetParamObj(map, prefix + "OutputStorage.", this.OutputStorage);
             this.SetParamSimple(map, prefix + "OutputSubtitlePath", this.OutputSubtitlePath);

@@ -46,6 +46,18 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("WorkspaceId")]
         public string WorkspaceId{ get; set; }
 
+        /// <summary>
+        /// 数据源连接ID，可选（融合版新增字段）；分析版 catalog 不支持删除视图，传入非空（或 CatalogSource=CONNECTION）时返回 CATALOG_SOURCE_NOT_SUPPORTED。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
+        public string ConnectionId{ get; set; }
+
+        /// <summary>
+        /// 数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum；仅 METALAKE 支持删除视图，其它取值一律返回不支持错误。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
+        public string CatalogSource{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -56,6 +68,8 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "SchemaName", this.SchemaName);
             this.SetParamSimple(map, prefix + "ViewName", this.ViewName);
             this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
+            this.SetParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
+            this.SetParamSimple(map, prefix + "CatalogSource", this.CatalogSource);
         }
     }
 }

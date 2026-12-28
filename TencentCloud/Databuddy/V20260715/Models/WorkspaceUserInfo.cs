@@ -88,6 +88,18 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("Tags")]
         public UserTagInfo[] Tags{ get; set; }
 
+        /// <summary>
+        /// <p>CAM用户绑定的手机号</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PhoneNum")]
+        public string PhoneNum{ get; set; }
+
+        /// <summary>
+        /// <p>CAM用户绑定的邮箱地址</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Email")]
+        public string Email{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -105,6 +117,8 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "UserTag", this.UserTag);
             this.SetParamSimple(map, prefix + "IsAdmin", this.IsAdmin);
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
+            this.SetParamSimple(map, prefix + "PhoneNum", this.PhoneNum);
+            this.SetParamSimple(map, prefix + "Email", this.Email);
         }
     }
 }

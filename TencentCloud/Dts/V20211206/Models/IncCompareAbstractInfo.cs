@@ -23,34 +23,52 @@ namespace TencentCloud.Dts.V20211206.Models
     {
         
         /// <summary>
-        /// 增量起始位点
+        /// <p>增量起始位点</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartPosition")]
         public string StartPosition{ get; set; }
 
         /// <summary>
-        /// 增量当前位点
+        /// <p>增量当前位点</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CurrentPosition")]
         public string CurrentPosition{ get; set; }
 
         /// <summary>
-        /// 已校验行数
+        /// <p>已校验行数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CheckedRecord")]
         public ulong? CheckedRecord{ get; set; }
 
         /// <summary>
-        /// 不一致行数
+        /// <p>不一致行数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DiffRecord")]
         public ulong? DiffRecord{ get; set; }
 
         /// <summary>
-        /// 不一致表的数量
+        /// <p>不一致表的数量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DiffTable")]
         public ulong? DiffTable{ get; set; }
+
+        /// <summary>
+        /// <p>时间范围增量校验起始时间，Unix 秒级时间戳</p><p>单位：秒</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StartPositionTime")]
+        public long? StartPositionTime{ get; set; }
+
+        /// <summary>
+        /// <p>时间范围增量校验当前进度时间，Unix 秒级时间戳</p><p>单位：秒</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CurrentPositionTime")]
+        public long? CurrentPositionTime{ get; set; }
+
+        /// <summary>
+        /// <p>跳过校验记录数：无主键表等场景未校验的记录数</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UnavailableRecord")]
+        public long? UnavailableRecord{ get; set; }
 
 
         /// <summary>
@@ -63,6 +81,9 @@ namespace TencentCloud.Dts.V20211206.Models
             this.SetParamSimple(map, prefix + "CheckedRecord", this.CheckedRecord);
             this.SetParamSimple(map, prefix + "DiffRecord", this.DiffRecord);
             this.SetParamSimple(map, prefix + "DiffTable", this.DiffTable);
+            this.SetParamSimple(map, prefix + "StartPositionTime", this.StartPositionTime);
+            this.SetParamSimple(map, prefix + "CurrentPositionTime", this.CurrentPositionTime);
+            this.SetParamSimple(map, prefix + "UnavailableRecord", this.UnavailableRecord);
         }
     }
 }

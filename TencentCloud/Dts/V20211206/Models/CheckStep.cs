@@ -41,7 +41,7 @@ namespace TencentCloud.Dts.V20211206.Models
         public string StepName{ get; set; }
 
         /// <summary>
-        /// 此检查步骤的结果，pass(校验通过)、failed(校验失败)、notStarted(校验还未开始进行)、blocked(检验阻塞)、warning(校验有告警，但仍通过)
+        /// <p>检查步骤结果</p><p>枚举值：</p><ul><li>pass： 校验通过</li><li>failed： 校验失败</li><li>warning： 校验有告警，但仍通过</li><li>notStarted： 校验还未开始进行</li><li>blocked： 检验阻塞</li><li>error： 执行出错</li><li>skipped： 已跳过</li><li>running： 执行中</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StepStatus")]
         public string StepStatus{ get; set; }

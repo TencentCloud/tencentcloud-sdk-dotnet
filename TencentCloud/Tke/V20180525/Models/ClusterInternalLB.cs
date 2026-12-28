@@ -23,13 +23,13 @@ namespace TencentCloud.Tke.V20180525.Models
     {
         
         /// <summary>
-        /// 是否开启内网访问LB
+        /// <p>是否开启内网访问LB</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
-        /// 内网访问LB关联的子网Id
+        /// <p>内网访问LB关联的子网Id</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]

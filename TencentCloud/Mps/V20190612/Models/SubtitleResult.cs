@@ -52,6 +52,12 @@ namespace TencentCloud.Mps.V20190612.Models
         [Newtonsoft.Json.JsonProperty("SubtitleFileId")]
         public string SubtitleFileId{ get; set; }
 
+        /// <summary>
+        /// <p>字幕压制视频FileId。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubtitleEmbedFileId")]
+        public string SubtitleEmbedFileId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -63,6 +69,7 @@ namespace TencentCloud.Mps.V20190612.Models
             this.SetParamSimple(map, prefix + "Path", this.Path);
             this.SetParamSimple(map, prefix + "SubtitleEmbedPath", this.SubtitleEmbedPath);
             this.SetParamSimple(map, prefix + "SubtitleFileId", this.SubtitleFileId);
+            this.SetParamSimple(map, prefix + "SubtitleEmbedFileId", this.SubtitleEmbedFileId);
         }
     }
 }

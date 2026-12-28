@@ -35,7 +35,7 @@ namespace TencentCloud.Teo.V20220901.Models
         public string GroupId{ get; set; }
 
         /// <summary>
-        /// <p>待导入的配置内容。要求采用 JSON 格式，按照 UTF-8 方式进行编码。配置文件内容可参考下方示例和 <a href="https://cloud.tencent.com/document/product/1552/125342">配置组语法说明</a>。</p>
+        /// <p>待提交的版本配置内容。要求采用 JSON 格式，按照 UTF-8 方式进行编码。配置文件内容可参考下方示例和 <a href="https://cloud.tencent.com/document/product/1552/125342">配置组语法说明</a>。注意：当 InputType 为 Content（或不传）时本参数必填，且配置内容大小不能超过 10 MB；当 InputType 为 UploadId 时本参数不能传入。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }

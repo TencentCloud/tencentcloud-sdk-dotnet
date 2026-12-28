@@ -76,6 +76,12 @@ namespace TencentCloud.Trtc.V20190722.Models
         [Newtonsoft.Json.JsonProperty("LanguageCode")]
         public string LanguageCode{ get; set; }
 
+        /// <summary>
+        /// <p>文本归一化模式，0表示快速的规则归一化，1表示LLM+规则的归一化，更准确，但会增加一定的延迟</p><p>默认值：0</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TextNormMode")]
+        public ulong? TextNormMode{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -91,6 +97,7 @@ namespace TencentCloud.Trtc.V20190722.Models
             this.SetParamArrayObj(map, prefix + "PronunciationDict.", this.PronunciationDict);
             this.SetParamSimple(map, prefix + "AlignmentMode", this.AlignmentMode);
             this.SetParamSimple(map, prefix + "LanguageCode", this.LanguageCode);
+            this.SetParamSimple(map, prefix + "TextNormMode", this.TextNormMode);
         }
     }
 }

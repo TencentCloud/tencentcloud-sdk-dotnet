@@ -54,7 +54,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string ResourceId{ get; set; }
 
         /// <summary>
-        /// <p>备份状态，取值如下：<br>0 备份完成<br>1 创建中（备份进行中）<br>2 部分成功（指定的备份路径中部分目录不存在）<br>3 恢复中（该备份点正在被恢复任务使用）<br>92  已取消<br>98 创建失败<br>99 已删除<br>100 删除中</p>
+        /// <p>备份状态，取值如下：<br>0 备份完成<br>1 创建中（备份进行中）<br>2 部分成功（指定的备份路径中部分目录不存在）<br>3 恢复中（该备份点正在被恢复任务使用）<br>92  已取消<br>98 创建失败<br>99 已删除<br>100 删除中<br>101 待回收（欠费隔离，由 life_state=isolated 派生，仅对外展示不落库）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
@@ -223,14 +223,14 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string CloudResourceId{ get; set; }
 
         /// <summary>
-        /// <p>产品存储类型。CFS 资源返回文件系统存储类型；非 CFS 资源无存储类型，返回资源类型标识。</p><p>枚举值：</p><ul><li>SD： 文件系统通用标准型存储</li><li>HP： 文件系统通用性能性存储</li><li>TB： 文件系统Turbo标准型存储</li><li>TP： 文件系统Turbo性能型存储</li><li>THP： 文件系统Turbo吞吐型存储</li><li>CVM_AGENT： CVM 资源（非 CFS 资源时返回）</li><li>COS_AGENT： COS 资源（非 CFS 资源时返回）</li></ul>
+        /// <p>产品存储类型。CFS 资源返回文件系统存储类型；非 CFS 资源无存储类型，返回资源类型标识。</p><p>枚举值：</p><ul><li>SD： 文件系统通用标准型存储</li><li>HP： 文件系统通用性能性存储</li><li>TB： 文件系统Turbo标准型存储</li><li>TP： 文件系统Turbo性能型存储</li><li>THP： 文件系统Turbo吞吐型存储</li><li>CVM_AGENT： CVM 资源（非 CFS 资源时返回）</li><li>COS_AGENT： COS 资源（非 CFS 资源时返回）</li><li>LOCAL_CVM_AGENT： 云下本地虚拟机/物理机备份（非 CFS 资源时返回）</li><li>LOCAL_CFS_AGENT： 云下本地NAS备份（非 CFS 资源时返回）</li><li>LOCAL_COS_AGENT： 云下/第三方对象存储备份（非 CFS 资源时返回）</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProductType")]
         public string ProductType{ get; set; }
 
         /// <summary>
-        /// <p>备份完成量</p><p>单位：MB</p>
+        /// <p>备份完成量（归档阶段实际完成的数据量 archive.bytes_done），与 ScannedSize 同量纲。旧备份点（上线前）该值为 0。</p><p>单位：字节（B），未做 MB 换算</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BackupCompletedSize")]

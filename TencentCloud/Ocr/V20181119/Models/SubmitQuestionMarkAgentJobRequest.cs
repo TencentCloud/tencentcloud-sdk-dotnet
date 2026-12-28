@@ -80,7 +80,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         public string[] ImageUrlList{ get; set; }
 
         /// <summary>
-        /// <p>辅助批改类型，默认0</p><p>枚举值：</p><ul><li>0： 无辅助批改，直接模型批改</li><li>1： 单题文本辅助批改，配合AnswerAssistMap使用</li><li>2： 整页辅助批改，待批改试卷使用ImageUrl/ImageBase64，答案部分使用ImageBase64List.N/ImageUrlList.N</li><li>3： 答题卡批改模式支持「答题卡+参考试卷（含答案/不含答案）」与「待批改试卷+标准答案试卷」两种组合：ImageUrl/ImageBase64 用于传入待批改答题卡（支持多页），ImageBase64List.N/ImageUrlList.N 用于传入参考试卷，且每一项仅支持单份参考试卷文件（支持多页）。</li></ul>
+        /// <p>辅助批改类型，默认0</p><p>枚举值：</p><ul><li>0： 无辅助批改，直接模型批改</li><li>1： 单题文本辅助批改，配合AnswerAssistMap使用</li><li>2： 整页辅助批改，待批改试卷使用ImageUrl/ImageBase64，答案部分使用ImageBase64List.N/ImageUrlList.N</li><li>3： 答题卡批改模式。支持「答题卡 + 参考试卷（含答案/不含答案）」与「待批改试卷 + 标准答案试卷」多种组合。其中 ImageUrl / ImageBase64 传入参考试卷（支持多页），ImageBase64List.N / ImageUrlList.N 传入答题卡（最多 50 份，每份支持多页）。<strong>该模式当前仅支持按题计费，后续将支持按页计费（按答题卡与参考试卷总页数结算）</strong>。</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AssistMarkType")]
         public long? AssistMarkType{ get; set; }

@@ -41,7 +41,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public bool? IsPermanent{ get; set; }
 
         /// <summary>
-        /// 备份到期时间。
+        /// <p>备份到期时间，ISO 8601 格式字符串，如 2026-01-01T00:00:00+08:00。</p><p><b>注意</b>：COS / CSP 类型备份不支持修改到期时间——传入该值后不会生效，备份仍按永久保留处理。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Deadline")]
         public string Deadline{ get; set; }

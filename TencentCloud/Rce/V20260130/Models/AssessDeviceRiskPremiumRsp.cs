@@ -47,6 +47,12 @@ namespace TencentCloud.Rce.V20260130.Models
         [Newtonsoft.Json.JsonProperty("Environment")]
         public Environment Environment{ get; set; }
 
+        /// <summary>
+        /// <p>额外信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExtraInfo")]
+        public Cust[] ExtraInfo{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -57,6 +63,7 @@ namespace TencentCloud.Rce.V20260130.Models
             this.SetParamObj(map, prefix + "Score.", this.Score);
             this.SetParamObj(map, prefix + "Device.", this.Device);
             this.SetParamObj(map, prefix + "Environment.", this.Environment);
+            this.SetParamArrayObj(map, prefix + "ExtraInfo.", this.ExtraInfo);
         }
     }
 }

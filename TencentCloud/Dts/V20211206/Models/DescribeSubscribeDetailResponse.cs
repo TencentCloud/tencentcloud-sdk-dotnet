@@ -53,7 +53,7 @@ namespace TencentCloud.Dts.V20211206.Models
         public string InstanceStatus{ get; set; }
 
         /// <summary>
-        /// <p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng, 待支付 pendingPayment</p>
+        /// <p>订阅任务计费状态，可能值为：正常normal, 隔离中isolating, 已隔离isolated, 下线中offlining, 按量转包年包月中 post2PrePayIng</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
@@ -265,6 +265,12 @@ namespace TencentCloud.Dts.V20211206.Models
         public bool? HasUnpaidOrder{ get; set; }
 
         /// <summary>
+        /// <p>消费接入点安全组 ids</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConsumerSecurityGroupIds")]
+        public string[] ConsumerSecurityGroupIds{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -315,6 +321,7 @@ namespace TencentCloud.Dts.V20211206.Models
             this.SetParamSimple(map, prefix + "PurchaseMode", this.PurchaseMode);
             this.SetParamSimple(map, prefix + "PendingPaymentExpireTime", this.PendingPaymentExpireTime);
             this.SetParamSimple(map, prefix + "HasUnpaidOrder", this.HasUnpaidOrder);
+            this.SetParamArraySimple(map, prefix + "ConsumerSecurityGroupIds.", this.ConsumerSecurityGroupIds);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

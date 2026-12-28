@@ -23,13 +23,13 @@ namespace TencentCloud.Vpc.V20170312.Models
     {
         
         /// <summary>
-        /// 合规化审批单列表。
+        /// <p>合规化审批单列表。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CrossBorderComplianceSet")]
         public CrossBorderCompliance[] CrossBorderComplianceSet{ get; set; }
 
         /// <summary>
-        /// 合规化审批单总数。
+        /// <p>合规化审批单总数。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCount")]
         public ulong? TotalCount{ get; set; }

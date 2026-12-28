@@ -78,6 +78,12 @@ namespace TencentCloud.Trtc.V20190722.Models
         public ulong? AlignmentMode{ get; set; }
 
         /// <summary>
+        /// <p>文本归一化模式，0表示快速的规则归一化，1表示LLM+规则的归一化，更准确，但会增加一定的延迟</p><p>默认值：0</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TextNormMode")]
+        public ulong? TextNormMode{ get; set; }
+
+        /// <summary>
         /// <p>json字符串，用于拓展用法</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExtraParams")]
@@ -98,6 +104,7 @@ namespace TencentCloud.Trtc.V20190722.Models
             this.SetParamSimple(map, prefix + "Language", this.Language);
             this.SetParamArrayObj(map, prefix + "PronunciationDict.", this.PronunciationDict);
             this.SetParamSimple(map, prefix + "AlignmentMode", this.AlignmentMode);
+            this.SetParamSimple(map, prefix + "TextNormMode", this.TextNormMode);
             this.SetParamSimple(map, prefix + "ExtraParams", this.ExtraParams);
         }
     }

@@ -44,6 +44,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         /// <p>标准时区</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Timezone")]
+        [System.Obsolete]
         public string Timezone{ get; set; }
 
         /// <summary>
@@ -70,6 +71,18 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("AnalysisSpaceId")]
         public string AnalysisSpaceId{ get; set; }
 
+        /// <summary>
+        /// <p>调度时区（IANA，如 Asia/Shanghai）。不传保持原值，空串恢复部署地域默认时区；与 Timezone 同传时必须同值。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TimeZone")]
+        public string TimeZone{ get; set; }
+
+        /// <summary>
+        /// <p>任务标签（英文逗号分隔，最多 256 字符，不含控制字符；不传保留，空串清空，非空覆盖）。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Tags")]
+        public string Tags{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +97,8 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "AlarmChannels", this.AlarmChannels);
             this.SetParamArrayObj(map, prefix + "Prompts.", this.Prompts);
             this.SetParamSimple(map, prefix + "AnalysisSpaceId", this.AnalysisSpaceId);
+            this.SetParamSimple(map, prefix + "TimeZone", this.TimeZone);
+            this.SetParamSimple(map, prefix + "Tags", this.Tags);
         }
     }
 }

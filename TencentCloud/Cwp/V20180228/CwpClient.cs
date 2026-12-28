@@ -25,7 +25,7 @@ namespace TencentCloud.Cwp.V20180228
 
        private const string endpoint = "cwp.tencentcloudapi.com";
        private const string version = "2018-02-28";
-       private const string sdkVersion = "SDK_NET_3.0.1557";
+       private const string sdkVersion = "SDK_NET_3.0.1561";
 
         /// <summary>
         /// Client constructor.
@@ -5685,6 +5685,27 @@ namespace TencentCloud.Cwp.V20180228
         }
 
         /// <summary>
+        /// 查询新增资产自动开启应用防护配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRaspAutoOpenConfigRequest"/></param>
+        /// <returns><see cref="DescribeRaspAutoOpenConfigResponse"/></returns>
+        public Task<DescribeRaspAutoOpenConfigResponse> DescribeRaspAutoOpenConfig(DescribeRaspAutoOpenConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeRaspAutoOpenConfigResponse>(req, "DescribeRaspAutoOpenConfig");
+        }
+
+        /// <summary>
+        /// 查询新增资产自动开启应用防护配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeRaspAutoOpenConfigRequest"/></param>
+        /// <returns><see cref="DescribeRaspAutoOpenConfigResponse"/></returns>
+        public DescribeRaspAutoOpenConfigResponse DescribeRaspAutoOpenConfigSync(DescribeRaspAutoOpenConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeRaspAutoOpenConfigResponse>(req, "DescribeRaspAutoOpenConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 应用防护事件列表接口
         /// </summary>
         /// <param name="req"><see cref="DescribeRaspEventCWPRequest"/></param>
@@ -10196,6 +10217,27 @@ namespace TencentCloud.Cwp.V20180228
         public ModifyRansomDefenseStrategyStatusResponse ModifyRansomDefenseStrategyStatusSync(ModifyRansomDefenseStrategyStatusRequest req)
         {
             return InternalRequestAsync<ModifyRansomDefenseStrategyStatusResponse>(req, "ModifyRansomDefenseStrategyStatus")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 新增或修改新增资产自动开启应用防护的开关与防护配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRaspAutoOpenConfigRequest"/></param>
+        /// <returns><see cref="ModifyRaspAutoOpenConfigResponse"/></returns>
+        public Task<ModifyRaspAutoOpenConfigResponse> ModifyRaspAutoOpenConfig(ModifyRaspAutoOpenConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyRaspAutoOpenConfigResponse>(req, "ModifyRaspAutoOpenConfig");
+        }
+
+        /// <summary>
+        /// 新增或修改新增资产自动开启应用防护的开关与防护配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyRaspAutoOpenConfigRequest"/></param>
+        /// <returns><see cref="ModifyRaspAutoOpenConfigResponse"/></returns>
+        public ModifyRaspAutoOpenConfigResponse ModifyRaspAutoOpenConfigSync(ModifyRaspAutoOpenConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyRaspAutoOpenConfigResponse>(req, "ModifyRaspAutoOpenConfig")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

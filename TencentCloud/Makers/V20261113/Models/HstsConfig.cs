@@ -23,28 +23,28 @@ namespace TencentCloud.Makers.V20261113.Models
     {
         
         /// <summary>
-        /// <p>on 或 off</p>
+        /// on 或 off
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Switch")]
         public string Switch{ get; set; }
 
         /// <summary>
-        /// <p>有效期，秒</p>
+        /// 有效期，秒
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MaxAge")]
         public long? MaxAge{ get; set; }
 
         /// <summary>
-        /// <p>on 或 off</p>
+        /// on 或 off
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IncludeSubDomains")]
         public string IncludeSubDomains{ get; set; }
 
         /// <summary>
-        /// <p>on 或 off</p>
+        /// on 或 off
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Preload")]

@@ -23,13 +23,13 @@ namespace TencentCloud.Csip.V20221121.Models
     {
         
         /// <summary>
-        /// <p>海外IP登录开关：0-关 1-开</p>
+        /// <p>境外IP登录开关：0-关 1-开</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OverseasIPEnable")]
         public ulong? OverseasIPEnable{ get; set; }
 
         /// <summary>
-        /// <p>海外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
+        /// <p>境外IP登录告警等级：0高危，1提示，2中危，3低危 </p><p>枚举值：</p><ul><li>0： 高危</li><li>1： 提示</li><li>2： 中危</li><li>3： 低危</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OverseasIPLevel")]
         public ulong? OverseasIPLevel{ get; set; }

@@ -130,6 +130,24 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("RayStartParams")]
         public string RayStartParams{ get; set; }
 
+        /// <summary>
+        /// <p>gpu算力</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GpuCore")]
+        public long? GpuCore{ get; set; }
+
+        /// <summary>
+        /// <p>显存</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GpuMemory")]
+        public long? GpuMemory{ get; set; }
+
+        /// <summary>
+        /// <p>类型</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GpuShareScheme")]
+        public string GpuShareScheme{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -154,6 +172,9 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamObj(map, prefix + "PersistentVolume.", this.PersistentVolume);
             this.SetParamSimple(map, prefix + "PreStartCommand", this.PreStartCommand);
             this.SetParamSimple(map, prefix + "RayStartParams", this.RayStartParams);
+            this.SetParamSimple(map, prefix + "GpuCore", this.GpuCore);
+            this.SetParamSimple(map, prefix + "GpuMemory", this.GpuMemory);
+            this.SetParamSimple(map, prefix + "GpuShareScheme", this.GpuShareScheme);
         }
     }
 }

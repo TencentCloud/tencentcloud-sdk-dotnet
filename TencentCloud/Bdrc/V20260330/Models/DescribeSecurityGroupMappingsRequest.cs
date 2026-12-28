@@ -29,7 +29,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string SitePairId{ get; set; }
 
         /// <summary>
-        /// 过滤条件。支持的Name：src-security-group-id、target-security-group-id
+        /// <p>过滤条件。</p><ul><li>src-security-group-id - Array of String - 是否必填：否 - 按源端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li><li>target-security-group-id - Array of String - 是否必填：否 - 按目标端安全组ID过滤，精确匹配，多个取值之间为“或”关系。</li></ul><p>说明：单个过滤条件的 Values 数量上限为 100，超出将返回 InvalidParameterValue.LimitExceeded。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Filters")]
         public FilterModel[] Filters{ get; set; }

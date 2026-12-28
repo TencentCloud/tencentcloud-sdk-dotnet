@@ -29,7 +29,7 @@ namespace TencentCloud.Kms.V20190118.Models
         public string KeyId{ get; set; }
 
         /// <summary>
-        /// <p>指定加密密钥材料的算法，目前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+        /// <p>指定加密密钥材料的算法，目前支持RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WrappingAlgorithm")]
         public string WrappingAlgorithm{ get; set; }

@@ -52,6 +52,18 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("FetchOption")]
         public FetchOption FetchOption{ get; set; }
 
+        /// <summary>
+        /// 数据源连接ID，可选（融合版新增字段）；非空 → 走分析版路径（CONNECTION），从直连数据源实时查询 view 详情；空 / 缺省 → 由 CatalogSource 决定路由，未传 CatalogSource 时默认走专业版 TCLake（METALAKE）路径
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
+        public string ConnectionId{ get; set; }
+
+        /// <summary>
+        /// 数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum：METALAKE / CONNECTION / SETATS；路由优先级：显式非空 CatalogSource > 非空 ConnectionId（视为 CONNECTION）> 默认 METALAKE；说明：CatalogSource 非空时，ConnectionId 将被忽略，仅当 CatalogSource 为空且 ConnectionId 非空时才按 CONNECTION 兜底路由。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
+        public string CatalogSource{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -63,6 +75,8 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "ViewName", this.ViewName);
             this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
             this.SetParamObj(map, prefix + "FetchOption.", this.FetchOption);
+            this.SetParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
+            this.SetParamSimple(map, prefix + "CatalogSource", this.CatalogSource);
         }
     }
 }

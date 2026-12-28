@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{2307E4EA-035A-39F3-B9A5-B4AA2A71E20D}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1560</VersionPrefix>
+    <VersionPrefix>3.0.1561</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -222,6 +222,10 @@
     <Compile Include="V20180328\Models\DescribeInstanceTradeParameterResponse.cs" />
     <Compile Include="V20180328\Models\DescribeLogInstanceListRequest.cs" />
     <Compile Include="V20180328\Models\DescribeLogInstanceListResponse.cs" />
+    <Compile Include="V20180328\Models\DescribeLoginEventHistoryRequest.cs" />
+    <Compile Include="V20180328\Models\DescribeLoginEventHistoryResponse.cs" />
+    <Compile Include="V20180328\Models\DescribeLoginEventStatisticsRequest.cs" />
+    <Compile Include="V20180328\Models\DescribeLoginEventStatisticsResponse.cs" />
     <Compile Include="V20180328\Models\DescribeLogsRequest.cs" />
     <Compile Include="V20180328\Models\DescribeLogsResponse.cs" />
     <Compile Include="V20180328\Models\DescribeMaintenanceSpanRequest.cs" />
@@ -298,6 +302,9 @@
     <Compile Include="V20180328\Models\LogFilter.cs" />
     <Compile Include="V20180328\Models\LogInstance.cs" />
     <Compile Include="V20180328\Models\LogResult.cs" />
+    <Compile Include="V20180328\Models\LoginEventOverall.cs" />
+    <Compile Include="V20180328\Models\LoginEventPerLogin.cs" />
+    <Compile Include="V20180328\Models\LoginEventRecord.cs" />
     <Compile Include="V20180328\Models\MigrateDB.cs" />
     <Compile Include="V20180328\Models\MigrateDetail.cs" />
     <Compile Include="V20180328\Models\MigrateSource.cs" />
@@ -329,6 +336,8 @@
     <Compile Include="V20180328\Models\ModifyDBInstanceNetworkResponse.cs" />
     <Compile Include="V20180328\Models\ModifyDBInstanceNoteRequest.cs" />
     <Compile Include="V20180328\Models\ModifyDBInstanceNoteResponse.cs" />
+    <Compile Include="V20180328\Models\ModifyDBInstancePasswordPolicyRequest.cs" />
+    <Compile Include="V20180328\Models\ModifyDBInstancePasswordPolicyResponse.cs" />
     <Compile Include="V20180328\Models\ModifyDBInstanceProjectRequest.cs" />
     <Compile Include="V20180328\Models\ModifyDBInstanceProjectResponse.cs" />
     <Compile Include="V20180328\Models\ModifyDBInstanceRenewFlagRequest.cs" />
@@ -362,6 +371,8 @@
     <Compile Include="V20180328\Models\ModifyInstanceParamResponse.cs" />
     <Compile Include="V20180328\Models\ModifyLogRequest.cs" />
     <Compile Include="V20180328\Models\ModifyLogResponse.cs" />
+    <Compile Include="V20180328\Models\ModifyLoginStatusRequest.cs" />
+    <Compile Include="V20180328\Models\ModifyLoginStatusResponse.cs" />
     <Compile Include="V20180328\Models\ModifyMaintenanceSpanRequest.cs" />
     <Compile Include="V20180328\Models\ModifyMaintenanceSpanResponse.cs" />
     <Compile Include="V20180328\Models\ModifyMigrationRequest.cs" />

@@ -86,6 +86,12 @@ namespace TencentCloud.Emr.V20190103.Models
         public COSVolume[] COSVolumes{ get; set; }
 
         /// <summary>
+        /// <p>已存在的存储卷</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExistingPVCVolumes")]
+        public ExistingPVCVolume[] ExistingPVCVolumes{ get; set; }
+
+        /// <summary>
         /// <p>挂载卷列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
@@ -168,6 +174,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamArrayObj(map, prefix + "CBSVolumes.", this.CBSVolumes);
             this.SetParamArrayObj(map, prefix + "CFSVolumes.", this.CFSVolumes);
             this.SetParamArrayObj(map, prefix + "COSVolumes.", this.COSVolumes);
+            this.SetParamArrayObj(map, prefix + "ExistingPVCVolumes.", this.ExistingPVCVolumes);
             this.SetParamArrayObj(map, prefix + "VolumeMounts.", this.VolumeMounts);
             this.SetParamArrayObj(map, prefix + "Labels.", this.Labels);
             this.SetParamArrayObj(map, prefix + "Tolerations.", this.Tolerations);

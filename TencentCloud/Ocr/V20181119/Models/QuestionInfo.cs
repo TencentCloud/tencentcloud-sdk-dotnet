@@ -84,7 +84,7 @@ namespace TencentCloud.Ocr.V20181119.Models
         public long? PageIndex{ get; set; }
 
         /// <summary>
-        /// <p>单张试卷维度的个人信息，json结构返回</p>
+        /// <p>【批改 API 专属特性】单张试卷维度的个人信息，json结构字符串返回<br>当AssistMarkType=3时，会返回 &quot;{"nameIndex": "待批改学生文件序号1"}&quot; 作为多个学生答题卡批改的文件序号标识<br>当AssistMarkType!=3时，会根据开关PaperStudentInfo抽取学生相关信息返回</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExamineeInfo")]
         public string ExamineeInfo{ get; set; }

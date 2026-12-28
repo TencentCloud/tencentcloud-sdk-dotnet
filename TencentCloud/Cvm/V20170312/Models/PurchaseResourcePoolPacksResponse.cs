@@ -23,7 +23,7 @@ namespace TencentCloud.Cvm.V20170312.Models
     {
         
         /// <summary>
-        /// 创建的实例资源池ID列表。形如：rpp-39kj2fsb。
+        /// <p>创建的实例资源池ID列表。形如：rpp-39kj2fsb。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DedicatedResourcePackIdSet")]
         public string[] DedicatedResourcePackIdSet{ get; set; }

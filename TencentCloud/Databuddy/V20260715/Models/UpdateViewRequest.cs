@@ -58,6 +58,18 @@ namespace TencentCloud.Databuddy.V20260715.Models
         [Newtonsoft.Json.JsonProperty("NewComment")]
         public string NewComment{ get; set; }
 
+        /// <summary>
+        /// 数据源连接ID，可选（融合版新增字段）
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConnectionId")]
+        public string ConnectionId{ get; set; }
+
+        /// <summary>
+        /// 数据目录来源，可选（Setats 融合新增字段）；取值参考 CatalogSourceEnum：METALAKE / CONNECTION / SETATS；路由优先级：显式非空 CatalogSource > 非空 ConnectionId（视为 CONNECTION）> 默认 METALAKE；行为说明：METALAKE 下发 tcLake 引擎（支持改视图名+描述）；CONNECTION 外接直连数据源不支持修改视图，一律返回 CATALOG_SOURCE_NOT_SUPPORTED；SETATS 待支持。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CatalogSource")]
+        public string CatalogSource{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -70,6 +82,8 @@ namespace TencentCloud.Databuddy.V20260715.Models
             this.SetParamSimple(map, prefix + "WorkspaceId", this.WorkspaceId);
             this.SetParamSimple(map, prefix + "NewName", this.NewName);
             this.SetParamSimple(map, prefix + "NewComment", this.NewComment);
+            this.SetParamSimple(map, prefix + "ConnectionId", this.ConnectionId);
+            this.SetParamSimple(map, prefix + "CatalogSource", this.CatalogSource);
         }
     }
 }

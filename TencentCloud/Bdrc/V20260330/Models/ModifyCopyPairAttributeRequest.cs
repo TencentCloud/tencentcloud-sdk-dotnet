@@ -70,6 +70,12 @@ namespace TencentCloud.Bdrc.V20260330.Models
         [Newtonsoft.Json.JsonProperty("UseDefaultPassword")]
         public bool? UseDefaultPassword{ get; set; }
 
+        /// <summary>
+        /// <p>容灾端 CVM Host Name，传空字符串代表改为默认生成（仅容灾端CVM未创建时可修改）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HostName")]
+        public string HostName{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -84,6 +90,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
             this.SetParamSimple(map, prefix + "UseDefaultPrivateIp", this.UseDefaultPrivateIp);
             this.SetParamObj(map, prefix + "LoginSettings.", this.LoginSettings);
             this.SetParamSimple(map, prefix + "UseDefaultPassword", this.UseDefaultPassword);
+            this.SetParamSimple(map, prefix + "HostName", this.HostName);
         }
     }
 }

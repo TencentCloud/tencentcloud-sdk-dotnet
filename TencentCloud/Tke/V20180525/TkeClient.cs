@@ -25,7 +25,7 @@ namespace TencentCloud.Tke.V20180525
 
        private const string endpoint = "tke.tencentcloudapi.com";
        private const string version = "2018-05-25";
-       private const string sdkVersion = "SDK_NET_3.0.1560";
+       private const string sdkVersion = "SDK_NET_3.0.1561";
 
         /// <summary>
         /// Client constructor.
@@ -5464,6 +5464,27 @@ namespace TencentCloud.Tke.V20180525
         public SwitchClusterEndpointResponse SwitchClusterEndpointSync(SwitchClusterEndpointRequest req)
         {
             return InternalRequestAsync<SwitchClusterEndpointResponse>(req, "SwitchClusterEndpoint")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改独占CLB绑定的自定义安全组
+        /// </summary>
+        /// <param name="req"><see cref="SyncClusterSecurityGroupVpcCIDRsRequest"/></param>
+        /// <returns><see cref="SyncClusterSecurityGroupVpcCIDRsResponse"/></returns>
+        public Task<SyncClusterSecurityGroupVpcCIDRsResponse> SyncClusterSecurityGroupVpcCIDRs(SyncClusterSecurityGroupVpcCIDRsRequest req)
+        {
+            return InternalRequestAsync<SyncClusterSecurityGroupVpcCIDRsResponse>(req, "SyncClusterSecurityGroupVpcCIDRs");
+        }
+
+        /// <summary>
+        /// 修改独占CLB绑定的自定义安全组
+        /// </summary>
+        /// <param name="req"><see cref="SyncClusterSecurityGroupVpcCIDRsRequest"/></param>
+        /// <returns><see cref="SyncClusterSecurityGroupVpcCIDRsResponse"/></returns>
+        public SyncClusterSecurityGroupVpcCIDRsResponse SyncClusterSecurityGroupVpcCIDRsSync(SyncClusterSecurityGroupVpcCIDRsRequest req)
+        {
+            return InternalRequestAsync<SyncClusterSecurityGroupVpcCIDRsResponse>(req, "SyncClusterSecurityGroupVpcCIDRs")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

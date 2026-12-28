@@ -59,7 +59,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public long? SaveDays{ get; set; }
 
         /// <summary>
-        /// <p>不打快照的实例ID</p>
+        /// <p>不保留快照的实例ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SkipSnapshotInstanceIds")]
         public string[] SkipSnapshotInstanceIds{ get; set; }

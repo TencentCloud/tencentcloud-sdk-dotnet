@@ -25,7 +25,7 @@ namespace TencentCloud.Csip.V20221121
 
        private const string endpoint = "csip.tencentcloudapi.com";
        private const string version = "2022-11-21";
-       private const string sdkVersion = "SDK_NET_3.0.1560";
+       private const string sdkVersion = "SDK_NET_3.0.1561";
 
         /// <summary>
         /// Client constructor.
@@ -198,6 +198,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 批量修改容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyImageBuildRiskWhitelistResponse"/></returns>
+        public Task<BatchModifyImageBuildRiskWhitelistResponse> BatchModifyImageBuildRiskWhitelist(BatchModifyImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyImageBuildRiskWhitelistResponse>(req, "BatchModifyImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 批量修改容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyImageBuildRiskWhitelistResponse"/></returns>
+        public BatchModifyImageBuildRiskWhitelistResponse BatchModifyImageBuildRiskWhitelistSync(BatchModifyImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyImageBuildRiskWhitelistResponse>(req, "BatchModifyImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 批量修改镜像仓库定时扫描任务配置
         /// </summary>
         /// <param name="req"><see cref="BatchModifyImageRegistryTimedScanTaskConfigRequest"/></param>
@@ -215,6 +236,27 @@ namespace TencentCloud.Csip.V20221121
         public BatchModifyImageRegistryTimedScanTaskConfigResponse BatchModifyImageRegistryTimedScanTaskConfigSync(BatchModifyImageRegistryTimedScanTaskConfigRequest req)
         {
             return InternalRequestAsync<BatchModifyImageRegistryTimedScanTaskConfigResponse>(req, "BatchModifyImageRegistryTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量修改容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<BatchModifyImageSensitiveFileWhitelistResponse> BatchModifyImageSensitiveFileWhitelist(BatchModifyImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyImageSensitiveFileWhitelistResponse>(req, "BatchModifyImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 批量修改容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyImageSensitiveFileWhitelistResponse"/></returns>
+        public BatchModifyImageSensitiveFileWhitelistResponse BatchModifyImageSensitiveFileWhitelistSync(BatchModifyImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyImageSensitiveFileWhitelistResponse>(req, "BatchModifyImageSensitiveFileWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -278,6 +320,111 @@ namespace TencentCloud.Csip.V20221121
         public BatchModifyImageVulWhitelistResponse BatchModifyImageVulWhitelistSync(BatchModifyImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<BatchModifyImageVulWhitelistResponse>(req, "BatchModifyImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<BatchModifyLocalImageBuildRiskWhitelistResponse> BatchModifyLocalImageBuildRiskWhitelist(BatchModifyLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageBuildRiskWhitelistResponse>(req, "BatchModifyLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageBuildRiskWhitelistResponse"/></returns>
+        public BatchModifyLocalImageBuildRiskWhitelistResponse BatchModifyLocalImageBuildRiskWhitelistSync(BatchModifyLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageBuildRiskWhitelistResponse>(req, "BatchModifyLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<BatchModifyLocalImageSensitiveFileWhitelistResponse> BatchModifyLocalImageSensitiveFileWhitelist(BatchModifyLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageSensitiveFileWhitelistResponse>(req, "BatchModifyLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public BatchModifyLocalImageSensitiveFileWhitelistResponse BatchModifyLocalImageSensitiveFileWhitelistSync(BatchModifyLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageSensitiveFileWhitelistResponse>(req, "BatchModifyLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像定时扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<BatchModifyLocalImageTimedScanTaskConfigResponse> BatchModifyLocalImageTimedScanTaskConfig(BatchModifyLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageTimedScanTaskConfigResponse>(req, "BatchModifyLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像定时扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageTimedScanTaskConfigResponse"/></returns>
+        public BatchModifyLocalImageTimedScanTaskConfigResponse BatchModifyLocalImageTimedScanTaskConfigSync(BatchModifyLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageTimedScanTaskConfigResponse>(req, "BatchModifyLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageVirusWhitelistResponse"/></returns>
+        public Task<BatchModifyLocalImageVirusWhitelistResponse> BatchModifyLocalImageVirusWhitelist(BatchModifyLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageVirusWhitelistResponse>(req, "BatchModifyLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageVirusWhitelistResponse"/></returns>
+        public BatchModifyLocalImageVirusWhitelistResponse BatchModifyLocalImageVirusWhitelistSync(BatchModifyLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageVirusWhitelistResponse>(req, "BatchModifyLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageVulWhitelistResponse"/></returns>
+        public Task<BatchModifyLocalImageVulWhitelistResponse> BatchModifyLocalImageVulWhitelist(BatchModifyLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageVulWhitelistResponse>(req, "BatchModifyLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// 批量修改本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="BatchModifyLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="BatchModifyLocalImageVulWhitelistResponse"/></returns>
+        public BatchModifyLocalImageVulWhitelistResponse BatchModifyLocalImageVulWhitelistSync(BatchModifyLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<BatchModifyLocalImageVulWhitelistResponse>(req, "BatchModifyLocalImageVulWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1819,6 +1966,90 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 创建镜像关联超级节点导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageAssociatedSuperNodeListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageAssociatedSuperNodeListExportJobResponse"/></returns>
+        public Task<CreateImageAssociatedSuperNodeListExportJobResponse> CreateImageAssociatedSuperNodeListExportJob(CreateImageAssociatedSuperNodeListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageAssociatedSuperNodeListExportJobResponse>(req, "CreateImageAssociatedSuperNodeListExportJob");
+        }
+
+        /// <summary>
+        /// 创建镜像关联超级节点导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageAssociatedSuperNodeListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageAssociatedSuperNodeListExportJobResponse"/></returns>
+        public CreateImageAssociatedSuperNodeListExportJobResponse CreateImageAssociatedSuperNodeListExportJobSync(CreateImageAssociatedSuperNodeListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageAssociatedSuperNodeListExportJobResponse>(req, "CreateImageAssociatedSuperNodeListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建镜像构建指令风险导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageBuildRiskListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageBuildRiskListExportJobResponse"/></returns>
+        public Task<CreateImageBuildRiskListExportJobResponse> CreateImageBuildRiskListExportJob(CreateImageBuildRiskListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageBuildRiskListExportJobResponse>(req, "CreateImageBuildRiskListExportJob");
+        }
+
+        /// <summary>
+        /// 创建镜像构建指令风险导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageBuildRiskListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageBuildRiskListExportJobResponse"/></returns>
+        public CreateImageBuildRiskListExportJobResponse CreateImageBuildRiskListExportJobSync(CreateImageBuildRiskListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageBuildRiskListExportJobResponse>(req, "CreateImageBuildRiskListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="CreateImageBuildRiskWhitelistResponse"/></returns>
+        public Task<CreateImageBuildRiskWhitelistResponse> CreateImageBuildRiskWhitelist(CreateImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateImageBuildRiskWhitelistResponse>(req, "CreateImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 创建容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="CreateImageBuildRiskWhitelistResponse"/></returns>
+        public CreateImageBuildRiskWhitelistResponse CreateImageBuildRiskWhitelistSync(CreateImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateImageBuildRiskWhitelistResponse>(req, "CreateImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建镜像扫描CICD访问Token
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="CreateImageCICDAccessTokenResponse"/></returns>
+        public Task<CreateImageCICDAccessTokenResponse> CreateImageCICDAccessToken(CreateImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<CreateImageCICDAccessTokenResponse>(req, "CreateImageCICDAccessToken");
+        }
+
+        /// <summary>
+        /// 创建镜像扫描CICD访问Token
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="CreateImageCICDAccessTokenResponse"/></returns>
+        public CreateImageCICDAccessTokenResponse CreateImageCICDAccessTokenSync(CreateImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<CreateImageCICDAccessTokenResponse>(req, "CreateImageCICDAccessToken")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 创建镜像组件列表导出任务
         /// </summary>
         /// <param name="req"><see cref="CreateImageComponentListExportJobRequest"/></param>
@@ -1941,6 +2172,48 @@ namespace TencentCloud.Csip.V20221121
         public CreateImageRegistryTimedScanTaskConfigResponse CreateImageRegistryTimedScanTaskConfigSync(CreateImageRegistryTimedScanTaskConfigRequest req)
         {
             return InternalRequestAsync<CreateImageRegistryTimedScanTaskConfigResponse>(req, "CreateImageRegistryTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建镜像敏感文件列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageSensitiveFileListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageSensitiveFileListExportJobResponse"/></returns>
+        public Task<CreateImageSensitiveFileListExportJobResponse> CreateImageSensitiveFileListExportJob(CreateImageSensitiveFileListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageSensitiveFileListExportJobResponse>(req, "CreateImageSensitiveFileListExportJob");
+        }
+
+        /// <summary>
+        /// 创建镜像敏感文件列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageSensitiveFileListExportJobRequest"/></param>
+        /// <returns><see cref="CreateImageSensitiveFileListExportJobResponse"/></returns>
+        public CreateImageSensitiveFileListExportJobResponse CreateImageSensitiveFileListExportJobSync(CreateImageSensitiveFileListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateImageSensitiveFileListExportJobResponse>(req, "CreateImageSensitiveFileListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="CreateImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<CreateImageSensitiveFileWhitelistResponse> CreateImageSensitiveFileWhitelist(CreateImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateImageSensitiveFileWhitelistResponse>(req, "CreateImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 创建容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="CreateImageSensitiveFileWhitelistResponse"/></returns>
+        public CreateImageSensitiveFileWhitelistResponse CreateImageSensitiveFileWhitelistSync(CreateImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateImageSensitiveFileWhitelistResponse>(req, "CreateImageSensitiveFileWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2088,6 +2361,426 @@ namespace TencentCloud.Csip.V20221121
         public CreateImageVulWhitelistResponse CreateImageVulWhitelistSync(CreateImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<CreateImageVulWhitelistResponse>(req, "CreateImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像资产中组件列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetComponentListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetComponentListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssetComponentListExportJobResponse> CreateLocalImageAssetComponentListExportJob(CreateLocalImageAssetComponentListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetComponentListExportJobResponse>(req, "CreateLocalImageAssetComponentListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像资产中组件列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetComponentListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetComponentListExportJobResponse"/></returns>
+        public CreateLocalImageAssetComponentListExportJobResponse CreateLocalImageAssetComponentListExportJobSync(CreateLocalImageAssetComponentListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetComponentListExportJobResponse>(req, "CreateLocalImageAssetComponentListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像组件关联镜像列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetComponentRelatedImageListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetComponentRelatedImageListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssetComponentRelatedImageListExportJobResponse> CreateLocalImageAssetComponentRelatedImageListExportJob(CreateLocalImageAssetComponentRelatedImageListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetComponentRelatedImageListExportJobResponse>(req, "CreateLocalImageAssetComponentRelatedImageListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像组件关联镜像列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetComponentRelatedImageListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetComponentRelatedImageListExportJobResponse"/></returns>
+        public CreateLocalImageAssetComponentRelatedImageListExportJobResponse CreateLocalImageAssetComponentRelatedImageListExportJobSync(CreateLocalImageAssetComponentRelatedImageListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetComponentRelatedImageListExportJobResponse>(req, "CreateLocalImageAssetComponentRelatedImageListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像资产列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssetListExportJobResponse> CreateLocalImageAssetListExportJob(CreateLocalImageAssetListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetListExportJobResponse>(req, "CreateLocalImageAssetListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像资产列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssetListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssetListExportJobResponse"/></returns>
+        public CreateLocalImageAssetListExportJobResponse CreateLocalImageAssetListExportJobSync(CreateLocalImageAssetListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssetListExportJobResponse>(req, "CreateLocalImageAssetListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像关联集群信息导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedClusterListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedClusterListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssociatedClusterListExportJobResponse> CreateLocalImageAssociatedClusterListExportJob(CreateLocalImageAssociatedClusterListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedClusterListExportJobResponse>(req, "CreateLocalImageAssociatedClusterListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像关联集群信息导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedClusterListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedClusterListExportJobResponse"/></returns>
+        public CreateLocalImageAssociatedClusterListExportJobResponse CreateLocalImageAssociatedClusterListExportJobSync(CreateLocalImageAssociatedClusterListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedClusterListExportJobResponse>(req, "CreateLocalImageAssociatedClusterListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像关联容器资产导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedContainerListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedContainerListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssociatedContainerListExportJobResponse> CreateLocalImageAssociatedContainerListExportJob(CreateLocalImageAssociatedContainerListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedContainerListExportJobResponse>(req, "CreateLocalImageAssociatedContainerListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像关联容器资产导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedContainerListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedContainerListExportJobResponse"/></returns>
+        public CreateLocalImageAssociatedContainerListExportJobResponse CreateLocalImageAssociatedContainerListExportJobSync(CreateLocalImageAssociatedContainerListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedContainerListExportJobResponse>(req, "CreateLocalImageAssociatedContainerListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像关联主机资产列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedHostListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedHostListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssociatedHostListExportJobResponse> CreateLocalImageAssociatedHostListExportJob(CreateLocalImageAssociatedHostListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedHostListExportJobResponse>(req, "CreateLocalImageAssociatedHostListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像关联主机资产列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedHostListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedHostListExportJobResponse"/></returns>
+        public CreateLocalImageAssociatedHostListExportJobResponse CreateLocalImageAssociatedHostListExportJobSync(CreateLocalImageAssociatedHostListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedHostListExportJobResponse>(req, "CreateLocalImageAssociatedHostListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像关联超级节点导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedSuperNodeListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedSuperNodeListExportJobResponse"/></returns>
+        public Task<CreateLocalImageAssociatedSuperNodeListExportJobResponse> CreateLocalImageAssociatedSuperNodeListExportJob(CreateLocalImageAssociatedSuperNodeListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedSuperNodeListExportJobResponse>(req, "CreateLocalImageAssociatedSuperNodeListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像关联超级节点导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageAssociatedSuperNodeListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageAssociatedSuperNodeListExportJobResponse"/></returns>
+        public CreateLocalImageAssociatedSuperNodeListExportJobResponse CreateLocalImageAssociatedSuperNodeListExportJobSync(CreateLocalImageAssociatedSuperNodeListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageAssociatedSuperNodeListExportJobResponse>(req, "CreateLocalImageAssociatedSuperNodeListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像构建指令风险列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageBuildRiskListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageBuildRiskListExportJobResponse"/></returns>
+        public Task<CreateLocalImageBuildRiskListExportJobResponse> CreateLocalImageBuildRiskListExportJob(CreateLocalImageBuildRiskListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageBuildRiskListExportJobResponse>(req, "CreateLocalImageBuildRiskListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像构建指令风险列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageBuildRiskListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageBuildRiskListExportJobResponse"/></returns>
+        public CreateLocalImageBuildRiskListExportJobResponse CreateLocalImageBuildRiskListExportJobSync(CreateLocalImageBuildRiskListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageBuildRiskListExportJobResponse>(req, "CreateLocalImageBuildRiskListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<CreateLocalImageBuildRiskWhitelistResponse> CreateLocalImageBuildRiskWhitelist(CreateLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageBuildRiskWhitelistResponse>(req, "CreateLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 创建本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageBuildRiskWhitelistResponse"/></returns>
+        public CreateLocalImageBuildRiskWhitelistResponse CreateLocalImageBuildRiskWhitelistSync(CreateLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageBuildRiskWhitelistResponse>(req, "CreateLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像组件列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageComponentListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageComponentListExportJobResponse"/></returns>
+        public Task<CreateLocalImageComponentListExportJobResponse> CreateLocalImageComponentListExportJob(CreateLocalImageComponentListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageComponentListExportJobResponse>(req, "CreateLocalImageComponentListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像组件列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageComponentListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageComponentListExportJobResponse"/></returns>
+        public CreateLocalImageComponentListExportJobResponse CreateLocalImageComponentListExportJobSync(CreateLocalImageComponentListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageComponentListExportJobResponse>(req, "CreateLocalImageComponentListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像扫描任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="CreateLocalImageScanTaskResponse"/></returns>
+        public Task<CreateLocalImageScanTaskResponse> CreateLocalImageScanTask(CreateLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageScanTaskResponse>(req, "CreateLocalImageScanTask");
+        }
+
+        /// <summary>
+        /// 创建本地镜像扫描任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="CreateLocalImageScanTaskResponse"/></returns>
+        public CreateLocalImageScanTaskResponse CreateLocalImageScanTaskSync(CreateLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageScanTaskResponse>(req, "CreateLocalImageScanTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像敏感文件列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSensitiveFileListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSensitiveFileListExportJobResponse"/></returns>
+        public Task<CreateLocalImageSensitiveFileListExportJobResponse> CreateLocalImageSensitiveFileListExportJob(CreateLocalImageSensitiveFileListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSensitiveFileListExportJobResponse>(req, "CreateLocalImageSensitiveFileListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像敏感文件列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSensitiveFileListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSensitiveFileListExportJobResponse"/></returns>
+        public CreateLocalImageSensitiveFileListExportJobResponse CreateLocalImageSensitiveFileListExportJobSync(CreateLocalImageSensitiveFileListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSensitiveFileListExportJobResponse>(req, "CreateLocalImageSensitiveFileListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<CreateLocalImageSensitiveFileWhitelistResponse> CreateLocalImageSensitiveFileWhitelist(CreateLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSensitiveFileWhitelistResponse>(req, "CreateLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 创建本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public CreateLocalImageSensitiveFileWhitelistResponse CreateLocalImageSensitiveFileWhitelistSync(CreateLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSensitiveFileWhitelistResponse>(req, "CreateLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像同步任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSyncTaskRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSyncTaskResponse"/></returns>
+        public Task<CreateLocalImageSyncTaskResponse> CreateLocalImageSyncTask(CreateLocalImageSyncTaskRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSyncTaskResponse>(req, "CreateLocalImageSyncTask");
+        }
+
+        /// <summary>
+        /// 创建本地镜像同步任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageSyncTaskRequest"/></param>
+        /// <returns><see cref="CreateLocalImageSyncTaskResponse"/></returns>
+        public CreateLocalImageSyncTaskResponse CreateLocalImageSyncTaskSync(CreateLocalImageSyncTaskRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageSyncTaskResponse>(req, "CreateLocalImageSyncTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="CreateLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<CreateLocalImageTimedScanTaskConfigResponse> CreateLocalImageTimedScanTaskConfig(CreateLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageTimedScanTaskConfigResponse>(req, "CreateLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// 创建本地镜像扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="CreateLocalImageTimedScanTaskConfigResponse"/></returns>
+        public CreateLocalImageTimedScanTaskConfigResponse CreateLocalImageTimedScanTaskConfigSync(CreateLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageTimedScanTaskConfigResponse>(req, "CreateLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像木马病毒列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVirusListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVirusListExportJobResponse"/></returns>
+        public Task<CreateLocalImageVirusListExportJobResponse> CreateLocalImageVirusListExportJob(CreateLocalImageVirusListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVirusListExportJobResponse>(req, "CreateLocalImageVirusListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像木马病毒列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVirusListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVirusListExportJobResponse"/></returns>
+        public CreateLocalImageVirusListExportJobResponse CreateLocalImageVirusListExportJobSync(CreateLocalImageVirusListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVirusListExportJobResponse>(req, "CreateLocalImageVirusListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVirusWhitelistResponse"/></returns>
+        public Task<CreateLocalImageVirusWhitelistResponse> CreateLocalImageVirusWhitelist(CreateLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVirusWhitelistResponse>(req, "CreateLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// 创建本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVirusWhitelistResponse"/></returns>
+        public CreateLocalImageVirusWhitelistResponse CreateLocalImageVirusWhitelistSync(CreateLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVirusWhitelistResponse>(req, "CreateLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像漏洞列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulListExportJobResponse"/></returns>
+        public Task<CreateLocalImageVulListExportJobResponse> CreateLocalImageVulListExportJob(CreateLocalImageVulListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulListExportJobResponse>(req, "CreateLocalImageVulListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像漏洞列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulListExportJobResponse"/></returns>
+        public CreateLocalImageVulListExportJobResponse CreateLocalImageVulListExportJobSync(CreateLocalImageVulListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulListExportJobResponse>(req, "CreateLocalImageVulListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像漏洞概览列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulSummaryListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulSummaryListExportJobResponse"/></returns>
+        public Task<CreateLocalImageVulSummaryListExportJobResponse> CreateLocalImageVulSummaryListExportJob(CreateLocalImageVulSummaryListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulSummaryListExportJobResponse>(req, "CreateLocalImageVulSummaryListExportJob");
+        }
+
+        /// <summary>
+        /// 创建本地镜像漏洞概览列表导出任务
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulSummaryListExportJobRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulSummaryListExportJobResponse"/></returns>
+        public CreateLocalImageVulSummaryListExportJobResponse CreateLocalImageVulSummaryListExportJobSync(CreateLocalImageVulSummaryListExportJobRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulSummaryListExportJobResponse>(req, "CreateLocalImageVulSummaryListExportJob")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulWhitelistResponse"/></returns>
+        public Task<CreateLocalImageVulWhitelistResponse> CreateLocalImageVulWhitelist(CreateLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulWhitelistResponse>(req, "CreateLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// 创建本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="CreateLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="CreateLocalImageVulWhitelistResponse"/></returns>
+        public CreateLocalImageVulWhitelistResponse CreateLocalImageVulWhitelistSync(CreateLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<CreateLocalImageVulWhitelistResponse>(req, "CreateLocalImageVulWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -3188,6 +3881,48 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 删除容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteImageBuildRiskWhitelistResponse"/></returns>
+        public Task<DeleteImageBuildRiskWhitelistResponse> DeleteImageBuildRiskWhitelist(DeleteImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteImageBuildRiskWhitelistResponse>(req, "DeleteImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 删除容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteImageBuildRiskWhitelistResponse"/></returns>
+        public DeleteImageBuildRiskWhitelistResponse DeleteImageBuildRiskWhitelistSync(DeleteImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteImageBuildRiskWhitelistResponse>(req, "DeleteImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除镜像扫描CICD访问token
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="DeleteImageCICDAccessTokenResponse"/></returns>
+        public Task<DeleteImageCICDAccessTokenResponse> DeleteImageCICDAccessToken(DeleteImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<DeleteImageCICDAccessTokenResponse>(req, "DeleteImageCICDAccessToken");
+        }
+
+        /// <summary>
+        /// 删除镜像扫描CICD访问token
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="DeleteImageCICDAccessTokenResponse"/></returns>
+        public DeleteImageCICDAccessTokenResponse DeleteImageCICDAccessTokenSync(DeleteImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<DeleteImageCICDAccessTokenResponse>(req, "DeleteImageCICDAccessToken")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除镜像仓库信息
         /// </summary>
         /// <param name="req"><see cref="DeleteImageRegistryRequest"/></param>
@@ -3251,6 +3986,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 删除容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<DeleteImageSensitiveFileWhitelistResponse> DeleteImageSensitiveFileWhitelist(DeleteImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteImageSensitiveFileWhitelistResponse>(req, "DeleteImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 删除容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteImageSensitiveFileWhitelistResponse"/></returns>
+        public DeleteImageSensitiveFileWhitelistResponse DeleteImageSensitiveFileWhitelistSync(DeleteImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteImageSensitiveFileWhitelistResponse>(req, "DeleteImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 删除容器镜像敏感信息白名单
         /// </summary>
         /// <param name="req"><see cref="DeleteImageSensitiveWhitelistRequest"/></param>
@@ -3310,6 +4066,132 @@ namespace TencentCloud.Csip.V20221121
         public DeleteImageVulWhitelistResponse DeleteImageVulWhitelistSync(DeleteImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<DeleteImageVulWhitelistResponse>(req, "DeleteImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<DeleteLocalImageBuildRiskWhitelistResponse> DeleteLocalImageBuildRiskWhitelist(DeleteLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageBuildRiskWhitelistResponse>(req, "DeleteLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 删除本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageBuildRiskWhitelistResponse"/></returns>
+        public DeleteLocalImageBuildRiskWhitelistResponse DeleteLocalImageBuildRiskWhitelistSync(DeleteLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageBuildRiskWhitelistResponse>(req, "DeleteLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除本地镜像扫描任务
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageScanTaskResponse"/></returns>
+        public Task<DeleteLocalImageScanTaskResponse> DeleteLocalImageScanTask(DeleteLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageScanTaskResponse>(req, "DeleteLocalImageScanTask");
+        }
+
+        /// <summary>
+        /// 删除本地镜像扫描任务
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageScanTaskResponse"/></returns>
+        public DeleteLocalImageScanTaskResponse DeleteLocalImageScanTaskSync(DeleteLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageScanTaskResponse>(req, "DeleteLocalImageScanTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<DeleteLocalImageSensitiveFileWhitelistResponse> DeleteLocalImageSensitiveFileWhitelist(DeleteLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageSensitiveFileWhitelistResponse>(req, "DeleteLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 删除本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public DeleteLocalImageSensitiveFileWhitelistResponse DeleteLocalImageSensitiveFileWhitelistSync(DeleteLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageSensitiveFileWhitelistResponse>(req, "DeleteLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除本地镜像定时扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<DeleteLocalImageTimedScanTaskConfigResponse> DeleteLocalImageTimedScanTaskConfig(DeleteLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageTimedScanTaskConfigResponse>(req, "DeleteLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// 删除本地镜像定时扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageTimedScanTaskConfigResponse"/></returns>
+        public DeleteLocalImageTimedScanTaskConfigResponse DeleteLocalImageTimedScanTaskConfigSync(DeleteLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageTimedScanTaskConfigResponse>(req, "DeleteLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageVirusWhitelistResponse"/></returns>
+        public Task<DeleteLocalImageVirusWhitelistResponse> DeleteLocalImageVirusWhitelist(DeleteLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageVirusWhitelistResponse>(req, "DeleteLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// 删除本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageVirusWhitelistResponse"/></returns>
+        public DeleteLocalImageVirusWhitelistResponse DeleteLocalImageVirusWhitelistSync(DeleteLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageVirusWhitelistResponse>(req, "DeleteLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageVulWhitelistResponse"/></returns>
+        public Task<DeleteLocalImageVulWhitelistResponse> DeleteLocalImageVulWhitelist(DeleteLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageVulWhitelistResponse>(req, "DeleteLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// 删除本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="DeleteLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="DeleteLocalImageVulWhitelistResponse"/></returns>
+        public DeleteLocalImageVulWhitelistResponse DeleteLocalImageVulWhitelistSync(DeleteLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<DeleteLocalImageVulWhitelistResponse>(req, "DeleteLocalImageVulWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -6498,6 +7380,45 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 查询集群防护额度信息，用于开启容器防护前展示各账号可用的主机旗舰版授权与容器防护核数。
+        /// 
+        /// 按额度来源分组返回：共用同一主机旗舰版授权池与同一容器防护核数池的账号归为一组，每组返回两类额度的订单账号、购买量、用量、剩余量及共享账号列表。
+        /// 
+        /// 补充说明：
+        /// 1. 账号自身有有效订单时使用自身订单额度，否则使用共享给该账号的订单额度；主机旗舰版授权与容器防护核数分别共享，同一账号的两类额度可能来自不同订单账号；
+        /// 2. 用量为订单账号与全部共享账号的合计，与开启集群防护时的额度校验口径一致；
+        /// 3. 两类额度均无有效订单的账号各自单独成组，HasOrder 返回 false；
+        /// 4. AppIDList 中存在当前账号无权访问的账号时，返回 InvalidParameter 错误；
+        /// 5. 两类额度分别回显订单弹性扩容是否开启（ElasticEnabled），与计费方式无关（主机取自动扩容总开关，容器取容器弹性扩容开关），true 仅表示订单已开启该开关，超额部分是否可继续使用及是否按量计费还取决于订单状态、到期时间与后付费资源开通情况，由开启防护的额度校验与计费链路判定。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeClusterDefendQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeClusterDefendQuotaInfoResponse"/></returns>
+        public Task<DescribeClusterDefendQuotaInfoResponse> DescribeClusterDefendQuotaInfo(DescribeClusterDefendQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeClusterDefendQuotaInfoResponse>(req, "DescribeClusterDefendQuotaInfo");
+        }
+
+        /// <summary>
+        /// 查询集群防护额度信息，用于开启容器防护前展示各账号可用的主机旗舰版授权与容器防护核数。
+        /// 
+        /// 按额度来源分组返回：共用同一主机旗舰版授权池与同一容器防护核数池的账号归为一组，每组返回两类额度的订单账号、购买量、用量、剩余量及共享账号列表。
+        /// 
+        /// 补充说明：
+        /// 1. 账号自身有有效订单时使用自身订单额度，否则使用共享给该账号的订单额度；主机旗舰版授权与容器防护核数分别共享，同一账号的两类额度可能来自不同订单账号；
+        /// 2. 用量为订单账号与全部共享账号的合计，与开启集群防护时的额度校验口径一致；
+        /// 3. 两类额度均无有效订单的账号各自单独成组，HasOrder 返回 false；
+        /// 4. AppIDList 中存在当前账号无权访问的账号时，返回 InvalidParameter 错误；
+        /// 5. 两类额度分别回显订单弹性扩容是否开启（ElasticEnabled），与计费方式无关（主机取自动扩容总开关，容器取容器弹性扩容开关），true 仅表示订单已开启该开关，超额部分是否可继续使用及是否按量计费还取决于订单状态、到期时间与后付费资源开通情况，由开启防护的额度校验与计费链路判定。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeClusterDefendQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeClusterDefendQuotaInfoResponse"/></returns>
+        public DescribeClusterDefendQuotaInfoResponse DescribeClusterDefendQuotaInfoSync(DescribeClusterDefendQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeClusterDefendQuotaInfoResponse>(req, "DescribeClusterDefendQuotaInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询集群详情
         /// </summary>
         /// <param name="req"><see cref="DescribeClusterDetailRequest"/></param>
@@ -9503,6 +10424,27 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 查询本地镜像列表，返回镜像基础信息和关联容器/主机统计。ClusterCaMD5 为空时查全量镜像（不富化风险信息），不为空时按集群过滤并富化扫描状态+漏洞/木马/敏感信息计数+扫描时间。Filter 支持 4 类过滤：Host / ImageId / ImageName / HasRunningContainer。排序字段白名单：CreateTime / ContainerCount / HostCount / ImageName。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeHostImageListRequest"/></param>
+        /// <returns><see cref="DescribeHostImageListResponse"/></returns>
+        public Task<DescribeHostImageListResponse> DescribeHostImageList(DescribeHostImageListRequest req)
+        {
+            return InternalRequestAsync<DescribeHostImageListResponse>(req, "DescribeHostImageList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像列表，返回镜像基础信息和关联容器/主机统计。ClusterCaMD5 为空时查全量镜像（不富化风险信息），不为空时按集群过滤并富化扫描状态+漏洞/木马/敏感信息计数+扫描时间。Filter 支持 4 类过滤：Host / ImageId / ImageName / HasRunningContainer。排序字段白名单：CreateTime / ContainerCount / HostCount / ImageName。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeHostImageListRequest"/></param>
+        /// <returns><see cref="DescribeHostImageListResponse"/></returns>
+        public DescribeHostImageListResponse DescribeHostImageListSync(DescribeHostImageListRequest req)
+        {
+            return InternalRequestAsync<DescribeHostImageListResponse>(req, "DescribeHostImageList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 获取主机kb风险列表
         /// </summary>
         /// <param name="req"><see cref="DescribeHostKBRiskListRequest"/></param>
@@ -9818,6 +10760,111 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 查询镜像关联超级节点
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageAssociatedSuperNodeListRequest"/></param>
+        /// <returns><see cref="DescribeImageAssociatedSuperNodeListResponse"/></returns>
+        public Task<DescribeImageAssociatedSuperNodeListResponse> DescribeImageAssociatedSuperNodeList(DescribeImageAssociatedSuperNodeListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageAssociatedSuperNodeListResponse>(req, "DescribeImageAssociatedSuperNodeList");
+        }
+
+        /// <summary>
+        /// 查询镜像关联超级节点
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageAssociatedSuperNodeListRequest"/></param>
+        /// <returns><see cref="DescribeImageAssociatedSuperNodeListResponse"/></returns>
+        public DescribeImageAssociatedSuperNodeListResponse DescribeImageAssociatedSuperNodeListSync(DescribeImageAssociatedSuperNodeListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageAssociatedSuperNodeListResponse>(req, "DescribeImageAssociatedSuperNodeList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询镜像构建指令风险详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskDetailRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskDetailResponse"/></returns>
+        public Task<DescribeImageBuildRiskDetailResponse> DescribeImageBuildRiskDetail(DescribeImageBuildRiskDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskDetailResponse>(req, "DescribeImageBuildRiskDetail");
+        }
+
+        /// <summary>
+        /// 查询镜像构建指令风险详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskDetailRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskDetailResponse"/></returns>
+        public DescribeImageBuildRiskDetailResponse DescribeImageBuildRiskDetailSync(DescribeImageBuildRiskDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskDetailResponse>(req, "DescribeImageBuildRiskDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询镜像构建指令风险列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskListRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskListResponse"/></returns>
+        public Task<DescribeImageBuildRiskListResponse> DescribeImageBuildRiskList(DescribeImageBuildRiskListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskListResponse>(req, "DescribeImageBuildRiskList");
+        }
+
+        /// <summary>
+        /// 查询镜像构建指令风险列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskListRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskListResponse"/></returns>
+        public DescribeImageBuildRiskListResponse DescribeImageBuildRiskListSync(DescribeImageBuildRiskListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskListResponse>(req, "DescribeImageBuildRiskList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskWhitelistResponse"/></returns>
+        public Task<DescribeImageBuildRiskWhitelistResponse> DescribeImageBuildRiskWhitelist(DescribeImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskWhitelistResponse>(req, "DescribeImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 查询容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeImageBuildRiskWhitelistResponse"/></returns>
+        public DescribeImageBuildRiskWhitelistResponse DescribeImageBuildRiskWhitelistSync(DescribeImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeImageBuildRiskWhitelistResponse>(req, "DescribeImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询镜像扫描CICD访问token列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageCICDAccessTokenListRequest"/></param>
+        /// <returns><see cref="DescribeImageCICDAccessTokenListResponse"/></returns>
+        public Task<DescribeImageCICDAccessTokenListResponse> DescribeImageCICDAccessTokenList(DescribeImageCICDAccessTokenListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageCICDAccessTokenListResponse>(req, "DescribeImageCICDAccessTokenList");
+        }
+
+        /// <summary>
+        /// 查询镜像扫描CICD访问token列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageCICDAccessTokenListRequest"/></param>
+        /// <returns><see cref="DescribeImageCICDAccessTokenListResponse"/></returns>
+        public DescribeImageCICDAccessTokenListResponse DescribeImageCICDAccessTokenListSync(DescribeImageCICDAccessTokenListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageCICDAccessTokenListResponse>(req, "DescribeImageCICDAccessTokenList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询镜像组件列表
         /// </summary>
         /// <param name="req"><see cref="DescribeImageComponentListRequest"/></param>
@@ -10066,6 +11113,90 @@ namespace TencentCloud.Csip.V20221121
         public DescribeImageRegistryTimedScanTaskPreviewResponse DescribeImageRegistryTimedScanTaskPreviewSync(DescribeImageRegistryTimedScanTaskPreviewRequest req)
         {
             return InternalRequestAsync<DescribeImageRegistryTimedScanTaskPreviewResponse>(req, "DescribeImageRegistryTimedScanTaskPreview")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询镜像敏感文件分类列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileCategoryListRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileCategoryListResponse"/></returns>
+        public Task<DescribeImageSensitiveFileCategoryListResponse> DescribeImageSensitiveFileCategoryList(DescribeImageSensitiveFileCategoryListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileCategoryListResponse>(req, "DescribeImageSensitiveFileCategoryList");
+        }
+
+        /// <summary>
+        /// 查询镜像敏感文件分类列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileCategoryListRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileCategoryListResponse"/></returns>
+        public DescribeImageSensitiveFileCategoryListResponse DescribeImageSensitiveFileCategoryListSync(DescribeImageSensitiveFileCategoryListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileCategoryListResponse>(req, "DescribeImageSensitiveFileCategoryList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询镜像敏感文件详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileDetailRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileDetailResponse"/></returns>
+        public Task<DescribeImageSensitiveFileDetailResponse> DescribeImageSensitiveFileDetail(DescribeImageSensitiveFileDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileDetailResponse>(req, "DescribeImageSensitiveFileDetail");
+        }
+
+        /// <summary>
+        /// 查询镜像敏感文件详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileDetailRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileDetailResponse"/></returns>
+        public DescribeImageSensitiveFileDetailResponse DescribeImageSensitiveFileDetailSync(DescribeImageSensitiveFileDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileDetailResponse>(req, "DescribeImageSensitiveFileDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询镜像敏感文件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileListRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileListResponse"/></returns>
+        public Task<DescribeImageSensitiveFileListResponse> DescribeImageSensitiveFileList(DescribeImageSensitiveFileListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileListResponse>(req, "DescribeImageSensitiveFileList");
+        }
+
+        /// <summary>
+        /// 查询镜像敏感文件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileListRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileListResponse"/></returns>
+        public DescribeImageSensitiveFileListResponse DescribeImageSensitiveFileListSync(DescribeImageSensitiveFileListRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileListResponse>(req, "DescribeImageSensitiveFileList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<DescribeImageSensitiveFileWhitelistResponse> DescribeImageSensitiveFileWhitelist(DescribeImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileWhitelistResponse>(req, "DescribeImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 查询容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeImageSensitiveFileWhitelistResponse"/></returns>
+        public DescribeImageSensitiveFileWhitelistResponse DescribeImageSensitiveFileWhitelistSync(DescribeImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeImageSensitiveFileWhitelistResponse>(req, "DescribeImageSensitiveFileWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -10448,6 +11579,573 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 查询本地镜像资产中组件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetComponentListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetComponentListResponse"/></returns>
+        public Task<DescribeLocalImageAssetComponentListResponse> DescribeLocalImageAssetComponentList(DescribeLocalImageAssetComponentListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetComponentListResponse>(req, "DescribeLocalImageAssetComponentList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像资产中组件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetComponentListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetComponentListResponse"/></returns>
+        public DescribeLocalImageAssetComponentListResponse DescribeLocalImageAssetComponentListSync(DescribeLocalImageAssetComponentListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetComponentListResponse>(req, "DescribeLocalImageAssetComponentList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像组件关联镜像列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetComponentRelatedImageListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetComponentRelatedImageListResponse"/></returns>
+        public Task<DescribeLocalImageAssetComponentRelatedImageListResponse> DescribeLocalImageAssetComponentRelatedImageList(DescribeLocalImageAssetComponentRelatedImageListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetComponentRelatedImageListResponse>(req, "DescribeLocalImageAssetComponentRelatedImageList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像组件关联镜像列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetComponentRelatedImageListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetComponentRelatedImageListResponse"/></returns>
+        public DescribeLocalImageAssetComponentRelatedImageListResponse DescribeLocalImageAssetComponentRelatedImageListSync(DescribeLocalImageAssetComponentRelatedImageListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetComponentRelatedImageListResponse>(req, "DescribeLocalImageAssetComponentRelatedImageList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像资产详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetDetailRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetDetailResponse"/></returns>
+        public Task<DescribeLocalImageAssetDetailResponse> DescribeLocalImageAssetDetail(DescribeLocalImageAssetDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetDetailResponse>(req, "DescribeLocalImageAssetDetail");
+        }
+
+        /// <summary>
+        /// 查询本地镜像资产详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetDetailRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetDetailResponse"/></returns>
+        public DescribeLocalImageAssetDetailResponse DescribeLocalImageAssetDetailSync(DescribeLocalImageAssetDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetDetailResponse>(req, "DescribeLocalImageAssetDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像资产列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetListResponse"/></returns>
+        public Task<DescribeLocalImageAssetListResponse> DescribeLocalImageAssetList(DescribeLocalImageAssetListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetListResponse>(req, "DescribeLocalImageAssetList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像资产列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetListResponse"/></returns>
+        public DescribeLocalImageAssetListResponse DescribeLocalImageAssetListSync(DescribeLocalImageAssetListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetListResponse>(req, "DescribeLocalImageAssetList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像资产总览
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetOverviewRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetOverviewResponse"/></returns>
+        public Task<DescribeLocalImageAssetOverviewResponse> DescribeLocalImageAssetOverview(DescribeLocalImageAssetOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetOverviewResponse>(req, "DescribeLocalImageAssetOverview");
+        }
+
+        /// <summary>
+        /// 查询本地镜像资产总览
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssetOverviewRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssetOverviewResponse"/></returns>
+        public DescribeLocalImageAssetOverviewResponse DescribeLocalImageAssetOverviewSync(DescribeLocalImageAssetOverviewRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssetOverviewResponse>(req, "DescribeLocalImageAssetOverview")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联资产数
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedAssetCountRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedAssetCountResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedAssetCountResponse> DescribeLocalImageAssociatedAssetCount(DescribeLocalImageAssociatedAssetCountRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedAssetCountResponse>(req, "DescribeLocalImageAssociatedAssetCount");
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联资产数
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedAssetCountRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedAssetCountResponse"/></returns>
+        public DescribeLocalImageAssociatedAssetCountResponse DescribeLocalImageAssociatedAssetCountSync(DescribeLocalImageAssociatedAssetCountRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedAssetCountResponse>(req, "DescribeLocalImageAssociatedAssetCount")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联集群信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedClusterListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedClusterListResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedClusterListResponse> DescribeLocalImageAssociatedClusterList(DescribeLocalImageAssociatedClusterListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedClusterListResponse>(req, "DescribeLocalImageAssociatedClusterList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联集群信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedClusterListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedClusterListResponse"/></returns>
+        public DescribeLocalImageAssociatedClusterListResponse DescribeLocalImageAssociatedClusterListSync(DescribeLocalImageAssociatedClusterListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedClusterListResponse>(req, "DescribeLocalImageAssociatedClusterList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联容器资产
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedContainerListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedContainerListResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedContainerListResponse> DescribeLocalImageAssociatedContainerList(DescribeLocalImageAssociatedContainerListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedContainerListResponse>(req, "DescribeLocalImageAssociatedContainerList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联容器资产
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedContainerListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedContainerListResponse"/></returns>
+        public DescribeLocalImageAssociatedContainerListResponse DescribeLocalImageAssociatedContainerListSync(DescribeLocalImageAssociatedContainerListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedContainerListResponse>(req, "DescribeLocalImageAssociatedContainerList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联主机资产列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedHostListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedHostListResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedHostListResponse> DescribeLocalImageAssociatedHostList(DescribeLocalImageAssociatedHostListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedHostListResponse>(req, "DescribeLocalImageAssociatedHostList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联主机资产列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedHostListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedHostListResponse"/></returns>
+        public DescribeLocalImageAssociatedHostListResponse DescribeLocalImageAssociatedHostListSync(DescribeLocalImageAssociatedHostListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedHostListResponse>(req, "DescribeLocalImageAssociatedHostList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联超级节点
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedSuperNodeListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedSuperNodeListResponse"/></returns>
+        public Task<DescribeLocalImageAssociatedSuperNodeListResponse> DescribeLocalImageAssociatedSuperNodeList(DescribeLocalImageAssociatedSuperNodeListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedSuperNodeListResponse>(req, "DescribeLocalImageAssociatedSuperNodeList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像关联超级节点
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageAssociatedSuperNodeListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageAssociatedSuperNodeListResponse"/></returns>
+        public DescribeLocalImageAssociatedSuperNodeListResponse DescribeLocalImageAssociatedSuperNodeListSync(DescribeLocalImageAssociatedSuperNodeListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageAssociatedSuperNodeListResponse>(req, "DescribeLocalImageAssociatedSuperNodeList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像构建指令风险列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageBuildRiskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageBuildRiskListResponse"/></returns>
+        public Task<DescribeLocalImageBuildRiskListResponse> DescribeLocalImageBuildRiskList(DescribeLocalImageBuildRiskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageBuildRiskListResponse>(req, "DescribeLocalImageBuildRiskList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像构建指令风险列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageBuildRiskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageBuildRiskListResponse"/></returns>
+        public DescribeLocalImageBuildRiskListResponse DescribeLocalImageBuildRiskListSync(DescribeLocalImageBuildRiskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageBuildRiskListResponse>(req, "DescribeLocalImageBuildRiskList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<DescribeLocalImageBuildRiskWhitelistResponse> DescribeLocalImageBuildRiskWhitelist(DescribeLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageBuildRiskWhitelistResponse>(req, "DescribeLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 查询本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageBuildRiskWhitelistResponse"/></returns>
+        public DescribeLocalImageBuildRiskWhitelistResponse DescribeLocalImageBuildRiskWhitelistSync(DescribeLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageBuildRiskWhitelistResponse>(req, "DescribeLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像组件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageComponentListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageComponentListResponse"/></returns>
+        public Task<DescribeLocalImageComponentListResponse> DescribeLocalImageComponentList(DescribeLocalImageComponentListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageComponentListResponse>(req, "DescribeLocalImageComponentList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像组件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageComponentListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageComponentListResponse"/></returns>
+        public DescribeLocalImageComponentListResponse DescribeLocalImageComponentListSync(DescribeLocalImageComponentListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageComponentListResponse>(req, "DescribeLocalImageComponentList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像最后同步时间
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageLastSyncTimeRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageLastSyncTimeResponse"/></returns>
+        public Task<DescribeLocalImageLastSyncTimeResponse> DescribeLocalImageLastSyncTime(DescribeLocalImageLastSyncTimeRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageLastSyncTimeResponse>(req, "DescribeLocalImageLastSyncTime");
+        }
+
+        /// <summary>
+        /// 查询本地镜像最后同步时间
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageLastSyncTimeRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageLastSyncTimeResponse"/></returns>
+        public DescribeLocalImageLastSyncTimeResponse DescribeLocalImageLastSyncTimeSync(DescribeLocalImageLastSyncTimeRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageLastSyncTimeResponse>(req, "DescribeLocalImageLastSyncTime")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像层信息列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageLayerListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageLayerListResponse"/></returns>
+        public Task<DescribeLocalImageLayerListResponse> DescribeLocalImageLayerList(DescribeLocalImageLayerListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageLayerListResponse>(req, "DescribeLocalImageLayerList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像层信息列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageLayerListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageLayerListResponse"/></returns>
+        public DescribeLocalImageLayerListResponse DescribeLocalImageLayerListSync(DescribeLocalImageLayerListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageLayerListResponse>(req, "DescribeLocalImageLayerList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像扫描子任务信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageScanSubTaskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageScanSubTaskListResponse"/></returns>
+        public Task<DescribeLocalImageScanSubTaskListResponse> DescribeLocalImageScanSubTaskList(DescribeLocalImageScanSubTaskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageScanSubTaskListResponse>(req, "DescribeLocalImageScanSubTaskList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像扫描子任务信息
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageScanSubTaskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageScanSubTaskListResponse"/></returns>
+        public DescribeLocalImageScanSubTaskListResponse DescribeLocalImageScanSubTaskListSync(DescribeLocalImageScanSubTaskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageScanSubTaskListResponse>(req, "DescribeLocalImageScanSubTaskList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像扫描任务列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageScanTaskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageScanTaskListResponse"/></returns>
+        public Task<DescribeLocalImageScanTaskListResponse> DescribeLocalImageScanTaskList(DescribeLocalImageScanTaskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageScanTaskListResponse>(req, "DescribeLocalImageScanTaskList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像扫描任务列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageScanTaskListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageScanTaskListResponse"/></returns>
+        public DescribeLocalImageScanTaskListResponse DescribeLocalImageScanTaskListSync(DescribeLocalImageScanTaskListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageScanTaskListResponse>(req, "DescribeLocalImageScanTaskList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像敏感文件详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileDetailRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileDetailResponse"/></returns>
+        public Task<DescribeLocalImageSensitiveFileDetailResponse> DescribeLocalImageSensitiveFileDetail(DescribeLocalImageSensitiveFileDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileDetailResponse>(req, "DescribeLocalImageSensitiveFileDetail");
+        }
+
+        /// <summary>
+        /// 查询本地镜像敏感文件详情
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileDetailRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileDetailResponse"/></returns>
+        public DescribeLocalImageSensitiveFileDetailResponse DescribeLocalImageSensitiveFileDetailSync(DescribeLocalImageSensitiveFileDetailRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileDetailResponse>(req, "DescribeLocalImageSensitiveFileDetail")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像敏感文件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileListResponse"/></returns>
+        public Task<DescribeLocalImageSensitiveFileListResponse> DescribeLocalImageSensitiveFileList(DescribeLocalImageSensitiveFileListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileListResponse>(req, "DescribeLocalImageSensitiveFileList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像敏感文件列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileListResponse"/></returns>
+        public DescribeLocalImageSensitiveFileListResponse DescribeLocalImageSensitiveFileListSync(DescribeLocalImageSensitiveFileListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileListResponse>(req, "DescribeLocalImageSensitiveFileList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<DescribeLocalImageSensitiveFileWhitelistResponse> DescribeLocalImageSensitiveFileWhitelist(DescribeLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileWhitelistResponse>(req, "DescribeLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 查询本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public DescribeLocalImageSensitiveFileWhitelistResponse DescribeLocalImageSensitiveFileWhitelistSync(DescribeLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageSensitiveFileWhitelistResponse>(req, "DescribeLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查看本地镜像定时扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<DescribeLocalImageTimedScanTaskConfigResponse> DescribeLocalImageTimedScanTaskConfig(DescribeLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageTimedScanTaskConfigResponse>(req, "DescribeLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// 查看本地镜像定时扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageTimedScanTaskConfigResponse"/></returns>
+        public DescribeLocalImageTimedScanTaskConfigResponse DescribeLocalImageTimedScanTaskConfigSync(DescribeLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageTimedScanTaskConfigResponse>(req, "DescribeLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像定时扫描任务预览
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageTimedScanTaskPreviewRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageTimedScanTaskPreviewResponse"/></returns>
+        public Task<DescribeLocalImageTimedScanTaskPreviewResponse> DescribeLocalImageTimedScanTaskPreview(DescribeLocalImageTimedScanTaskPreviewRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageTimedScanTaskPreviewResponse>(req, "DescribeLocalImageTimedScanTaskPreview");
+        }
+
+        /// <summary>
+        /// 查询本地镜像定时扫描任务预览
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageTimedScanTaskPreviewRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageTimedScanTaskPreviewResponse"/></returns>
+        public DescribeLocalImageTimedScanTaskPreviewResponse DescribeLocalImageTimedScanTaskPreviewSync(DescribeLocalImageTimedScanTaskPreviewRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageTimedScanTaskPreviewResponse>(req, "DescribeLocalImageTimedScanTaskPreview")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像木马病毒列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVirusListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVirusListResponse"/></returns>
+        public Task<DescribeLocalImageVirusListResponse> DescribeLocalImageVirusList(DescribeLocalImageVirusListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVirusListResponse>(req, "DescribeLocalImageVirusList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像木马病毒列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVirusListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVirusListResponse"/></returns>
+        public DescribeLocalImageVirusListResponse DescribeLocalImageVirusListSync(DescribeLocalImageVirusListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVirusListResponse>(req, "DescribeLocalImageVirusList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVirusWhitelistResponse"/></returns>
+        public Task<DescribeLocalImageVirusWhitelistResponse> DescribeLocalImageVirusWhitelist(DescribeLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVirusWhitelistResponse>(req, "DescribeLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// 查询本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVirusWhitelistResponse"/></returns>
+        public DescribeLocalImageVirusWhitelistResponse DescribeLocalImageVirusWhitelistSync(DescribeLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVirusWhitelistResponse>(req, "DescribeLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像漏洞列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulListResponse"/></returns>
+        public Task<DescribeLocalImageVulListResponse> DescribeLocalImageVulList(DescribeLocalImageVulListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulListResponse>(req, "DescribeLocalImageVulList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像漏洞列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulListResponse"/></returns>
+        public DescribeLocalImageVulListResponse DescribeLocalImageVulListSync(DescribeLocalImageVulListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulListResponse>(req, "DescribeLocalImageVulList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像漏洞概览列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulSummaryListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulSummaryListResponse"/></returns>
+        public Task<DescribeLocalImageVulSummaryListResponse> DescribeLocalImageVulSummaryList(DescribeLocalImageVulSummaryListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulSummaryListResponse>(req, "DescribeLocalImageVulSummaryList");
+        }
+
+        /// <summary>
+        /// 查询本地镜像漏洞概览列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulSummaryListRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulSummaryListResponse"/></returns>
+        public DescribeLocalImageVulSummaryListResponse DescribeLocalImageVulSummaryListSync(DescribeLocalImageVulSummaryListRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulSummaryListResponse>(req, "DescribeLocalImageVulSummaryList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulWhitelistResponse"/></returns>
+        public Task<DescribeLocalImageVulWhitelistResponse> DescribeLocalImageVulWhitelist(DescribeLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulWhitelistResponse>(req, "DescribeLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// 查询本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="DescribeLocalImageVulWhitelistResponse"/></returns>
+        public DescribeLocalImageVulWhitelistResponse DescribeLocalImageVulWhitelistSync(DescribeLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<DescribeLocalImageVulWhitelistResponse>(req, "DescribeLocalImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询当前集团的日志存储配置自动同步策略。开启后，源账号的日志接入与存储配置将自动同步给存量及新纳管的集团成员账号。
         /// </summary>
         /// <param name="req"><see cref="DescribeLogAnalysisAccessAutoSyncConfigRequest"/></param>
@@ -10696,6 +12394,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeLogAnalysisPayInfoResponse DescribeLogAnalysisPayInfoSync(DescribeLogAnalysisPayInfoRequest req)
         {
             return InternalRequestAsync<DescribeLogAnalysisPayInfoResponse>(req, "DescribeLogAnalysisPayInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 日志分析检索接口v3
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisSearchRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisSearchResponse"/></returns>
+        public Task<DescribeLogAnalysisSearchResponse> DescribeLogAnalysisSearch(DescribeLogAnalysisSearchRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisSearchResponse>(req, "DescribeLogAnalysisSearch");
+        }
+
+        /// <summary>
+        /// 日志分析检索接口v3
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLogAnalysisSearchRequest"/></param>
+        /// <returns><see cref="DescribeLogAnalysisSearchResponse"/></returns>
+        public DescribeLogAnalysisSearchResponse DescribeLogAnalysisSearchSync(DescribeLogAnalysisSearchRequest req)
+        {
+            return InternalRequestAsync<DescribeLogAnalysisSearchResponse>(req, "DescribeLogAnalysisSearch")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -11468,6 +13187,31 @@ namespace TencentCloud.Csip.V20221121
         public DescribePortScanTaskCountResponse DescribePortScanTaskCountSync(DescribePortScanTaskCountRequest req)
         {
             return InternalRequestAsync<DescribePortScanTaskCountResponse>(req, "DescribePortScanTaskCount")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 批量查询当前账号各后付费模块的资源状态。仅查询当前账号，不使用成员选择器，也不查询预付费额度、业务开关或用量。
+        /// 
+        /// 每个模块返回最新的正常或隔离资源，已销毁的资源视为未开通。请求中的重复模块自动去重，返回顺序与首次出现的顺序一致。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePostPayStatusRequest"/></param>
+        /// <returns><see cref="DescribePostPayStatusResponse"/></returns>
+        public Task<DescribePostPayStatusResponse> DescribePostPayStatus(DescribePostPayStatusRequest req)
+        {
+            return InternalRequestAsync<DescribePostPayStatusResponse>(req, "DescribePostPayStatus");
+        }
+
+        /// <summary>
+        /// 批量查询当前账号各后付费模块的资源状态。仅查询当前账号，不使用成员选择器，也不查询预付费额度、业务开关或用量。
+        /// 
+        /// 每个模块返回最新的正常或隔离资源，已销毁的资源视为未开通。请求中的重复模块自动去重，返回顺序与首次出现的顺序一致。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePostPayStatusRequest"/></param>
+        /// <returns><see cref="DescribePostPayStatusResponse"/></returns>
+        public DescribePostPayStatusResponse DescribePostPayStatusSync(DescribePostPayStatusRequest req)
+        {
+            return InternalRequestAsync<DescribePostPayStatusResponse>(req, "DescribePostPayStatus")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -12690,6 +14434,45 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 查询当前账号各计费模块的共享配额信息，用于「编辑共享配额」弹窗回显。
+        /// 
+        /// 返回各模块当前已共享的账号列表、可共享给所选账号的账号集合、所选账号的账号信息，以及单账号场景下该账号不能共享的原因。配额数值（总量、已用量）请调用 DescribeCSCPayInfo 查询。
+        /// 
+        /// 补充说明：
+        /// 1. 仅管理员或委派管理员可调用，普通成员调用返回参数错误；
+        /// 2. 目标账号集合取公共参数 MemberId 转换后的集团成员账号（未传 MemberId 时退化为当前登录账号自身），用于计算各模块可共享账号集合，需在组织成员范围内；
+        /// 3. 可共享账号已排除操作者自身、已自行购买该模块配额的账号、已被其他账号共享该模块配额的账号；
+        /// 4. 操作者无有效订单的模块，HasOrder 返回 false，该模块不可共享（前端置灰），且不计算可共享账号集合；
+        /// 5. 目标账号为单个成员时，NonShareableReason 返回该账号不能共享到对应模块的原因（NO_ORDER/SELF/SELF_BOUGHT/SHARED_BY_OTHER），可共享时为空字符串；目标账号为多个成员时不返回逐账号原因，该字段为空字符串。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeShareQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeShareQuotaInfoResponse"/></returns>
+        public Task<DescribeShareQuotaInfoResponse> DescribeShareQuotaInfo(DescribeShareQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeShareQuotaInfoResponse>(req, "DescribeShareQuotaInfo");
+        }
+
+        /// <summary>
+        /// 查询当前账号各计费模块的共享配额信息，用于「编辑共享配额」弹窗回显。
+        /// 
+        /// 返回各模块当前已共享的账号列表、可共享给所选账号的账号集合、所选账号的账号信息，以及单账号场景下该账号不能共享的原因。配额数值（总量、已用量）请调用 DescribeCSCPayInfo 查询。
+        /// 
+        /// 补充说明：
+        /// 1. 仅管理员或委派管理员可调用，普通成员调用返回参数错误；
+        /// 2. 目标账号集合取公共参数 MemberId 转换后的集团成员账号（未传 MemberId 时退化为当前登录账号自身），用于计算各模块可共享账号集合，需在组织成员范围内；
+        /// 3. 可共享账号已排除操作者自身、已自行购买该模块配额的账号、已被其他账号共享该模块配额的账号；
+        /// 4. 操作者无有效订单的模块，HasOrder 返回 false，该模块不可共享（前端置灰），且不计算可共享账号集合；
+        /// 5. 目标账号为单个成员时，NonShareableReason 返回该账号不能共享到对应模块的原因（NO_ORDER/SELF/SELF_BOUGHT/SHARED_BY_OTHER），可共享时为空字符串；目标账号为多个成员时不返回逐账号原因，该字段为空字符串。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeShareQuotaInfoRequest"/></param>
+        /// <returns><see cref="DescribeShareQuotaInfoResponse"/></returns>
+        public DescribeShareQuotaInfoResponse DescribeShareQuotaInfoSync(DescribeShareQuotaInfoRequest req)
+        {
+            return InternalRequestAsync<DescribeShareQuotaInfoResponse>(req, "DescribeShareQuotaInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询 Skill 安全检测告警详情，包含本地告警信息和引擎实时检测数据
         /// </summary>
         /// <param name="req"><see cref="DescribeSkillScanAlertDetailRequest"/></param>
@@ -12791,6 +14574,27 @@ namespace TencentCloud.Csip.V20221121
         public DescribeSkillScanTaskListResponse DescribeSkillScanTaskListSync(DescribeSkillScanTaskListRequest req)
         {
             return InternalRequestAsync<DescribeSkillScanTaskListResponse>(req, "DescribeSkillScanTaskList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 统计指定时间段内 Skill 扫描任务的用量总和，返回总消耗次数、预付费消耗次数与后付费消耗次数。默认统计本月数据，可通过 StartTime / EndTime 指定时间范围。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSkillScanUsageStatRequest"/></param>
+        /// <returns><see cref="DescribeSkillScanUsageStatResponse"/></returns>
+        public Task<DescribeSkillScanUsageStatResponse> DescribeSkillScanUsageStat(DescribeSkillScanUsageStatRequest req)
+        {
+            return InternalRequestAsync<DescribeSkillScanUsageStatResponse>(req, "DescribeSkillScanUsageStat");
+        }
+
+        /// <summary>
+        /// 统计指定时间段内 Skill 扫描任务的用量总和，返回总消耗次数、预付费消耗次数与后付费消耗次数。默认统计本月数据，可通过 StartTime / EndTime 指定时间范围。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeSkillScanUsageStatRequest"/></param>
+        /// <returns><see cref="DescribeSkillScanUsageStatResponse"/></returns>
+        public DescribeSkillScanUsageStatResponse DescribeSkillScanUsageStatSync(DescribeSkillScanUsageStatRequest req)
+        {
+            return InternalRequestAsync<DescribeSkillScanUsageStatResponse>(req, "DescribeSkillScanUsageStat")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -13152,6 +14956,47 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 查询集团成员账号的容器镜像扫描配额信息，用于多账号配额列表展示。
+        /// 
+        /// 返回各账号的配额来源（自行购买或被共享）、所属订单的配额和已使用量，以及账号信息。
+        /// 
+        /// 补充说明：
+        /// 1. 目标账号取公共参数 MemberId 转换后的集团成员账号，未传 MemberId 时为当前登录账号自身；重复的成员会去重，结果按 AppID 升序返回；
+        /// 2. 账号自行购买了容器镜像扫描（包含正式、隔离、试用中的订单）时按自行购买返回；未自行购买但被其他账号共享时按被共享返回；两者都没有时配额字段为 0；
+        /// 3. 容器镜像扫描配额按订单统一计算，不按账号拆分：ImageScanNum、UsedCount 均为账号所属订单的值，被共享账号返回共享来源订单的值，同一订单下的账号返回相同数值；
+        /// 4. 订单剩余可扫描次数 = ImageScanNum - UsedCount，试用中的订单与正式订单口径相同；
+        /// 5. TrialStatus 表示账号所属订单是否试用中：0 非试用（正式、隔离订单或无订单）、1 试用中；试用订单与正式订单的配额字段口径相同，前端据此区分试用中的账号；
+        /// 6. 账号信息获取失败时 Uin、NickName、Role、Department 返回空字符串、CloudType 返回 0，配额信息仍正常返回。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserImageScanInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserImageScanInfoListResponse"/></returns>
+        public Task<DescribeUserImageScanInfoListResponse> DescribeUserImageScanInfoList(DescribeUserImageScanInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserImageScanInfoListResponse>(req, "DescribeUserImageScanInfoList");
+        }
+
+        /// <summary>
+        /// 查询集团成员账号的容器镜像扫描配额信息，用于多账号配额列表展示。
+        /// 
+        /// 返回各账号的配额来源（自行购买或被共享）、所属订单的配额和已使用量，以及账号信息。
+        /// 
+        /// 补充说明：
+        /// 1. 目标账号取公共参数 MemberId 转换后的集团成员账号，未传 MemberId 时为当前登录账号自身；重复的成员会去重，结果按 AppID 升序返回；
+        /// 2. 账号自行购买了容器镜像扫描（包含正式、隔离、试用中的订单）时按自行购买返回；未自行购买但被其他账号共享时按被共享返回；两者都没有时配额字段为 0；
+        /// 3. 容器镜像扫描配额按订单统一计算，不按账号拆分：ImageScanNum、UsedCount 均为账号所属订单的值，被共享账号返回共享来源订单的值，同一订单下的账号返回相同数值；
+        /// 4. 订单剩余可扫描次数 = ImageScanNum - UsedCount，试用中的订单与正式订单口径相同；
+        /// 5. TrialStatus 表示账号所属订单是否试用中：0 非试用（正式、隔离订单或无订单）、1 试用中；试用订单与正式订单的配额字段口径相同，前端据此区分试用中的账号；
+        /// 6. 账号信息获取失败时 Uin、NickName、Role、Department 返回空字符串、CloudType 返回 0，配额信息仍正常返回。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserImageScanInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserImageScanInfoListResponse"/></returns>
+        public DescribeUserImageScanInfoListResponse DescribeUserImageScanInfoListSync(DescribeUserImageScanInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserImageScanInfoListResponse>(req, "DescribeUserImageScanInfoList")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 用户CSPM配额信息
         /// </summary>
         /// <param name="req"><see cref="DescribeUserInfoRequest"/></param>
@@ -13169,6 +15014,45 @@ namespace TencentCloud.Csip.V20221121
         public DescribeUserInfoResponse DescribeUserInfoSync(DescribeUserInfoRequest req)
         {
             return InternalRequestAsync<DescribeUserInfoResponse>(req, "DescribeUserInfo")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询集团成员账号的网络风险扫描配额信息，用于多账号配额列表展示。
+        /// 
+        /// 返回各账号的配额来源（自行购买或被共享）、所属订单的配额和本周期已使用量，以及账号信息。
+        /// 
+        /// 补充说明：
+        /// 1. 目标账号取公共参数 MemberId 转换后的集团成员账号，未传 MemberId 时为当前登录账号自身；重复的成员会去重，结果按 AppID 升序返回；
+        /// 2. 账号自行购买了网络风险扫描（包含正式、隔离、试用中的订单）时按自行购买返回；未自行购买但被其他账号共享时按被共享返回；两者都没有时配额字段为 0；
+        /// 3. 网络风险扫描配额按订单统一计算，不按账号拆分：NetScanNum、UsedCount 均为账号所属订单的值，被共享账号返回共享来源订单的值，同一订单下的账号返回相同数值；
+        /// 4. 试用订单的试用配额同样通过 NetScanNum 返回，订单剩余可扫描次数 = NetScanNum - UsedCount；
+        /// 5. 账号信息获取失败时 Uin、NickName、Role、Department 返回空字符串、CloudType 返回 0，配额信息仍正常返回。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserNetScanInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserNetScanInfoListResponse"/></returns>
+        public Task<DescribeUserNetScanInfoListResponse> DescribeUserNetScanInfoList(DescribeUserNetScanInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserNetScanInfoListResponse>(req, "DescribeUserNetScanInfoList");
+        }
+
+        /// <summary>
+        /// 查询集团成员账号的网络风险扫描配额信息，用于多账号配额列表展示。
+        /// 
+        /// 返回各账号的配额来源（自行购买或被共享）、所属订单的配额和本周期已使用量，以及账号信息。
+        /// 
+        /// 补充说明：
+        /// 1. 目标账号取公共参数 MemberId 转换后的集团成员账号，未传 MemberId 时为当前登录账号自身；重复的成员会去重，结果按 AppID 升序返回；
+        /// 2. 账号自行购买了网络风险扫描（包含正式、隔离、试用中的订单）时按自行购买返回；未自行购买但被其他账号共享时按被共享返回；两者都没有时配额字段为 0；
+        /// 3. 网络风险扫描配额按订单统一计算，不按账号拆分：NetScanNum、UsedCount 均为账号所属订单的值，被共享账号返回共享来源订单的值，同一订单下的账号返回相同数值；
+        /// 4. 试用订单的试用配额同样通过 NetScanNum 返回，订单剩余可扫描次数 = NetScanNum - UsedCount；
+        /// 5. 账号信息获取失败时 Uin、NickName、Role、Department 返回空字符串、CloudType 返回 0，配额信息仍正常返回。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeUserNetScanInfoListRequest"/></param>
+        /// <returns><see cref="DescribeUserNetScanInfoListResponse"/></returns>
+        public DescribeUserNetScanInfoListResponse DescribeUserNetScanInfoListSync(DescribeUserNetScanInfoListRequest req)
+        {
+            return InternalRequestAsync<DescribeUserNetScanInfoListResponse>(req, "DescribeUserNetScanInfoList")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -15654,6 +17538,48 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 修改容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyImageBuildRiskWhitelistResponse"/></returns>
+        public Task<ModifyImageBuildRiskWhitelistResponse> ModifyImageBuildRiskWhitelist(ModifyImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyImageBuildRiskWhitelistResponse>(req, "ModifyImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 修改容器镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyImageBuildRiskWhitelistResponse"/></returns>
+        public ModifyImageBuildRiskWhitelistResponse ModifyImageBuildRiskWhitelistSync(ModifyImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyImageBuildRiskWhitelistResponse>(req, "ModifyImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改镜像扫描CICD访问Token
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="ModifyImageCICDAccessTokenResponse"/></returns>
+        public Task<ModifyImageCICDAccessTokenResponse> ModifyImageCICDAccessToken(ModifyImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<ModifyImageCICDAccessTokenResponse>(req, "ModifyImageCICDAccessToken");
+        }
+
+        /// <summary>
+        /// 修改镜像扫描CICD访问Token
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageCICDAccessTokenRequest"/></param>
+        /// <returns><see cref="ModifyImageCICDAccessTokenResponse"/></returns>
+        public ModifyImageCICDAccessTokenResponse ModifyImageCICDAccessTokenSync(ModifyImageCICDAccessTokenRequest req)
+        {
+            return InternalRequestAsync<ModifyImageCICDAccessTokenResponse>(req, "ModifyImageCICDAccessToken")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 修改镜像仓库信息
         /// </summary>
         /// <param name="req"><see cref="ModifyImageRegistryRequest"/></param>
@@ -15692,6 +17618,27 @@ namespace TencentCloud.Csip.V20221121
         public ModifyImageRegistryTimedScanTaskConfigResponse ModifyImageRegistryTimedScanTaskConfigSync(ModifyImageRegistryTimedScanTaskConfigRequest req)
         {
             return InternalRequestAsync<ModifyImageRegistryTimedScanTaskConfigResponse>(req, "ModifyImageRegistryTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<ModifyImageSensitiveFileWhitelistResponse> ModifyImageSensitiveFileWhitelist(ModifyImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyImageSensitiveFileWhitelistResponse>(req, "ModifyImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 修改容器镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyImageSensitiveFileWhitelistResponse"/></returns>
+        public ModifyImageSensitiveFileWhitelistResponse ModifyImageSensitiveFileWhitelistSync(ModifyImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyImageSensitiveFileWhitelistResponse>(req, "ModifyImageSensitiveFileWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -15755,6 +17702,111 @@ namespace TencentCloud.Csip.V20221121
         public ModifyImageVulWhitelistResponse ModifyImageVulWhitelistSync(ModifyImageVulWhitelistRequest req)
         {
             return InternalRequestAsync<ModifyImageVulWhitelistResponse>(req, "ModifyImageVulWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageBuildRiskWhitelistResponse"/></returns>
+        public Task<ModifyLocalImageBuildRiskWhitelistResponse> ModifyLocalImageBuildRiskWhitelist(ModifyLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageBuildRiskWhitelistResponse>(req, "ModifyLocalImageBuildRiskWhitelist");
+        }
+
+        /// <summary>
+        /// 修改本地镜像构建指令风险白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageBuildRiskWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageBuildRiskWhitelistResponse"/></returns>
+        public ModifyLocalImageBuildRiskWhitelistResponse ModifyLocalImageBuildRiskWhitelistSync(ModifyLocalImageBuildRiskWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageBuildRiskWhitelistResponse>(req, "ModifyLocalImageBuildRiskWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public Task<ModifyLocalImageSensitiveFileWhitelistResponse> ModifyLocalImageSensitiveFileWhitelist(ModifyLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageSensitiveFileWhitelistResponse>(req, "ModifyLocalImageSensitiveFileWhitelist");
+        }
+
+        /// <summary>
+        /// 修改本地镜像敏感文件白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageSensitiveFileWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageSensitiveFileWhitelistResponse"/></returns>
+        public ModifyLocalImageSensitiveFileWhitelistResponse ModifyLocalImageSensitiveFileWhitelistSync(ModifyLocalImageSensitiveFileWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageSensitiveFileWhitelistResponse>(req, "ModifyLocalImageSensitiveFileWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改本地镜像定时扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageTimedScanTaskConfigResponse"/></returns>
+        public Task<ModifyLocalImageTimedScanTaskConfigResponse> ModifyLocalImageTimedScanTaskConfig(ModifyLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageTimedScanTaskConfigResponse>(req, "ModifyLocalImageTimedScanTaskConfig");
+        }
+
+        /// <summary>
+        /// 修改本地镜像定时扫描任务配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageTimedScanTaskConfigRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageTimedScanTaskConfigResponse"/></returns>
+        public ModifyLocalImageTimedScanTaskConfigResponse ModifyLocalImageTimedScanTaskConfigSync(ModifyLocalImageTimedScanTaskConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageTimedScanTaskConfigResponse>(req, "ModifyLocalImageTimedScanTaskConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageVirusWhitelistResponse"/></returns>
+        public Task<ModifyLocalImageVirusWhitelistResponse> ModifyLocalImageVirusWhitelist(ModifyLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageVirusWhitelistResponse>(req, "ModifyLocalImageVirusWhitelist");
+        }
+
+        /// <summary>
+        /// 修改本地镜像木马白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageVirusWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageVirusWhitelistResponse"/></returns>
+        public ModifyLocalImageVirusWhitelistResponse ModifyLocalImageVirusWhitelistSync(ModifyLocalImageVirusWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageVirusWhitelistResponse>(req, "ModifyLocalImageVirusWhitelist")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageVulWhitelistResponse"/></returns>
+        public Task<ModifyLocalImageVulWhitelistResponse> ModifyLocalImageVulWhitelist(ModifyLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageVulWhitelistResponse>(req, "ModifyLocalImageVulWhitelist");
+        }
+
+        /// <summary>
+        /// 修改本地镜像漏洞白名单
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLocalImageVulWhitelistRequest"/></param>
+        /// <returns><see cref="ModifyLocalImageVulWhitelistResponse"/></returns>
+        public ModifyLocalImageVulWhitelistResponse ModifyLocalImageVulWhitelistSync(ModifyLocalImageVulWhitelistRequest req)
+        {
+            return InternalRequestAsync<ModifyLocalImageVulWhitelistResponse>(req, "ModifyLocalImageVulWhitelist")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -16830,6 +18882,55 @@ namespace TencentCloud.Csip.V20221121
         }
 
         /// <summary>
+        /// 修改当前账号各计费模块的共享账号列表，用于「编辑共享配额」弹窗提交。
+        /// 
+        /// 按模块全量替换共享账号集合：传入某个模块最终的共享账号列表，不在列表中的账号将取消共享；传入空数组表示关闭该模块的共享。
+        /// 
+        /// 补充说明：
+        /// 1. 仅管理员或委派管理员可调用，普通成员调用返回参数错误；
+        /// 2. 共享账号需在组织成员范围内且可由订单账号管理，不要求在本次 MemberId 所选列表中，重复账号自动去重，同一模块不可重复传入；
+        /// 3. 不可管理账号及冲突账号自动剔除且不阻断请求，剔除原因如下：
+        /// SELF：共享账号包含操作者自身
+        /// NOT_MANAGED：该账号不在当前订单账号的可管理范围内
+        /// SELF_BOUGHT：该账号已自行购买本模块配额
+        /// SHARED_BY_OTHER：该账号已被其他账号共享本模块配额
+        /// 4. 各模块独立处理，单个模块失败不影响其他模块，可通过 ModuleResults 的 Status 与 Msg 判断各模块结果；
+        /// 5. 传入的账号被全部剔除时仍执行全量替换（共享列表会被置空），ModuleResults 对应项 Msg 返回 all shared appids skipped；
+        /// 6. 仅支持上述统一共享模块。请求包含 COS_AUDIT 或其他不支持的模块时整体返回参数错误，不写入任何模块；COS 审计共享请通过 ModifyCosAuditMonitorAccount 接口维护。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyShareQuotaRequest"/></param>
+        /// <returns><see cref="ModifyShareQuotaResponse"/></returns>
+        public Task<ModifyShareQuotaResponse> ModifyShareQuota(ModifyShareQuotaRequest req)
+        {
+            return InternalRequestAsync<ModifyShareQuotaResponse>(req, "ModifyShareQuota");
+        }
+
+        /// <summary>
+        /// 修改当前账号各计费模块的共享账号列表，用于「编辑共享配额」弹窗提交。
+        /// 
+        /// 按模块全量替换共享账号集合：传入某个模块最终的共享账号列表，不在列表中的账号将取消共享；传入空数组表示关闭该模块的共享。
+        /// 
+        /// 补充说明：
+        /// 1. 仅管理员或委派管理员可调用，普通成员调用返回参数错误；
+        /// 2. 共享账号需在组织成员范围内且可由订单账号管理，不要求在本次 MemberId 所选列表中，重复账号自动去重，同一模块不可重复传入；
+        /// 3. 不可管理账号及冲突账号自动剔除且不阻断请求，剔除原因如下：
+        /// SELF：共享账号包含操作者自身
+        /// NOT_MANAGED：该账号不在当前订单账号的可管理范围内
+        /// SELF_BOUGHT：该账号已自行购买本模块配额
+        /// SHARED_BY_OTHER：该账号已被其他账号共享本模块配额
+        /// 4. 各模块独立处理，单个模块失败不影响其他模块，可通过 ModuleResults 的 Status 与 Msg 判断各模块结果；
+        /// 5. 传入的账号被全部剔除时仍执行全量替换（共享列表会被置空），ModuleResults 对应项 Msg 返回 all shared appids skipped；
+        /// 6. 仅支持上述统一共享模块。请求包含 COS_AUDIT 或其他不支持的模块时整体返回参数错误，不写入任何模块；COS 审计共享请通过 ModifyCosAuditMonitorAccount 接口维护。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyShareQuotaRequest"/></param>
+        /// <returns><see cref="ModifyShareQuotaResponse"/></returns>
+        public ModifyShareQuotaResponse ModifyShareQuotaSync(ModifyShareQuotaRequest req)
+        {
+            return InternalRequestAsync<ModifyShareQuotaResponse>(req, "ModifyShareQuota")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 编辑ak监测账号
         /// </summary>
         /// <param name="req"><see cref="ModifyShareUserAKRequest"/></param>
@@ -17456,6 +19557,27 @@ namespace TencentCloud.Csip.V20221121
         public StopImageRegistryScanTaskResponse StopImageRegistryScanTaskSync(StopImageRegistryScanTaskRequest req)
         {
             return InternalRequestAsync<StopImageRegistryScanTaskResponse>(req, "StopImageRegistryScanTask")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 停止本地镜像扫描任务
+        /// </summary>
+        /// <param name="req"><see cref="StopLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="StopLocalImageScanTaskResponse"/></returns>
+        public Task<StopLocalImageScanTaskResponse> StopLocalImageScanTask(StopLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<StopLocalImageScanTaskResponse>(req, "StopLocalImageScanTask");
+        }
+
+        /// <summary>
+        /// 停止本地镜像扫描任务
+        /// </summary>
+        /// <param name="req"><see cref="StopLocalImageScanTaskRequest"/></param>
+        /// <returns><see cref="StopLocalImageScanTaskResponse"/></returns>
+        public StopLocalImageScanTaskResponse StopLocalImageScanTaskSync(StopLocalImageScanTaskRequest req)
+        {
+            return InternalRequestAsync<StopLocalImageScanTaskResponse>(req, "StopLocalImageScanTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

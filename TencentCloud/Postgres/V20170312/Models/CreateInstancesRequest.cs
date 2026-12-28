@@ -220,6 +220,18 @@ namespace TencentCloud.Postgres.V20170312.Models
         [Newtonsoft.Json.JsonProperty("StorageType")]
         public string StorageType{ get; set; }
 
+        /// <summary>
+        /// <p>自定义参数模板 ID（长度 0~64）</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
+        public string TemplateId{ get; set; }
+
+        /// <summary>
+        /// <p>此次请求是否只执行预检</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DryRun")]
+        public bool? DryRun{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -259,6 +271,8 @@ namespace TencentCloud.Postgres.V20170312.Models
             this.SetParamSimple(map, prefix + "NeedSupportIpv6", this.NeedSupportIpv6);
             this.SetParamSimple(map, prefix + "DeletionProtection", this.DeletionProtection);
             this.SetParamSimple(map, prefix + "StorageType", this.StorageType);
+            this.SetParamSimple(map, prefix + "TemplateId", this.TemplateId);
+            this.SetParamSimple(map, prefix + "DryRun", this.DryRun);
         }
     }
 }

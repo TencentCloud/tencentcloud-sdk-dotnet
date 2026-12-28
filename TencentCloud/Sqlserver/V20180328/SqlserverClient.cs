@@ -25,7 +25,7 @@ namespace TencentCloud.Sqlserver.V20180328
 
        private const string endpoint = "sqlserver.tencentcloudapi.com";
        private const string version = "2018-03-28";
-       private const string sdkVersion = "SDK_NET_3.0.1560";
+       private const string sdkVersion = "SDK_NET_3.0.1561";
 
         /// <summary>
         /// Client constructor.
@@ -1563,6 +1563,48 @@ namespace TencentCloud.Sqlserver.V20180328
         }
 
         /// <summary>
+        /// 本接口（DescribeLoginEventHistory）用于查询实例在指定时间窗口内的账号登录事件历史明细，支持按账号、事件类型过滤、分页与排序。时间窗口跨度需 < 14 天。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLoginEventHistoryRequest"/></param>
+        /// <returns><see cref="DescribeLoginEventHistoryResponse"/></returns>
+        public Task<DescribeLoginEventHistoryResponse> DescribeLoginEventHistory(DescribeLoginEventHistoryRequest req)
+        {
+            return InternalRequestAsync<DescribeLoginEventHistoryResponse>(req, "DescribeLoginEventHistory");
+        }
+
+        /// <summary>
+        /// 本接口（DescribeLoginEventHistory）用于查询实例在指定时间窗口内的账号登录事件历史明细，支持按账号、事件类型过滤、分页与排序。时间窗口跨度需 < 14 天。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLoginEventHistoryRequest"/></param>
+        /// <returns><see cref="DescribeLoginEventHistoryResponse"/></returns>
+        public DescribeLoginEventHistoryResponse DescribeLoginEventHistorySync(DescribeLoginEventHistoryRequest req)
+        {
+            return InternalRequestAsync<DescribeLoginEventHistoryResponse>(req, "DescribeLoginEventHistory")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口（DescribeLoginEventStatistics）用于查询实例在指定时间窗口内的账号登录事件统计信息，返回两类结果集：OverallSet（整体概览，通常 1 行，不受分页影响）与 PerLoginSet（按账号聚合，分页后 ≤ PageSize 行），并返回 PerLoginEventSet 符合条件的总行数 TotalCount 便于前端分页。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLoginEventStatisticsRequest"/></param>
+        /// <returns><see cref="DescribeLoginEventStatisticsResponse"/></returns>
+        public Task<DescribeLoginEventStatisticsResponse> DescribeLoginEventStatistics(DescribeLoginEventStatisticsRequest req)
+        {
+            return InternalRequestAsync<DescribeLoginEventStatisticsResponse>(req, "DescribeLoginEventStatistics");
+        }
+
+        /// <summary>
+        /// 本接口（DescribeLoginEventStatistics）用于查询实例在指定时间窗口内的账号登录事件统计信息，返回两类结果集：OverallSet（整体概览，通常 1 行，不受分页影响）与 PerLoginSet（按账号聚合，分页后 ≤ PageSize 行），并返回 PerLoginEventSet 符合条件的总行数 TotalCount 便于前端分页。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeLoginEventStatisticsRequest"/></param>
+        /// <returns><see cref="DescribeLoginEventStatisticsResponse"/></returns>
+        public DescribeLoginEventStatisticsResponse DescribeLoginEventStatisticsSync(DescribeLoginEventStatisticsRequest req)
+        {
+            return InternalRequestAsync<DescribeLoginEventStatisticsResponse>(req, "DescribeLoginEventStatistics")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询日志
         /// </summary>
         /// <param name="req"><see cref="DescribeLogsRequest"/></param>
@@ -2424,6 +2466,27 @@ namespace TencentCloud.Sqlserver.V20180328
         }
 
         /// <summary>
+        /// 为实例开启密码增强：下发 Windows 密码策略并将 SQL Server 登录的 CHECK_POLICY 置为 ON，主实例与其全部只读副本一并开启。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDBInstancePasswordPolicyRequest"/></param>
+        /// <returns><see cref="ModifyDBInstancePasswordPolicyResponse"/></returns>
+        public Task<ModifyDBInstancePasswordPolicyResponse> ModifyDBInstancePasswordPolicy(ModifyDBInstancePasswordPolicyRequest req)
+        {
+            return InternalRequestAsync<ModifyDBInstancePasswordPolicyResponse>(req, "ModifyDBInstancePasswordPolicy");
+        }
+
+        /// <summary>
+        /// 为实例开启密码增强：下发 Windows 密码策略并将 SQL Server 登录的 CHECK_POLICY 置为 ON，主实例与其全部只读副本一并开启。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDBInstancePasswordPolicyRequest"/></param>
+        /// <returns><see cref="ModifyDBInstancePasswordPolicyResponse"/></returns>
+        public ModifyDBInstancePasswordPolicyResponse ModifyDBInstancePasswordPolicySync(ModifyDBInstancePasswordPolicyRequest req)
+        {
+            return InternalRequestAsync<ModifyDBInstancePasswordPolicyResponse>(req, "ModifyDBInstancePasswordPolicy")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口（ModifyDBInstanceProject）用于修改数据库实例所属项目。
         /// </summary>
         /// <param name="req"><see cref="ModifyDBInstanceProjectRequest"/></param>
@@ -2760,6 +2823,27 @@ namespace TencentCloud.Sqlserver.V20180328
         public ModifyLogResponse ModifyLogSync(ModifyLogRequest req)
         {
             return InternalRequestAsync<ModifyLogResponse>(req, "ModifyLog")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改账号锁定状态
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLoginStatusRequest"/></param>
+        /// <returns><see cref="ModifyLoginStatusResponse"/></returns>
+        public Task<ModifyLoginStatusResponse> ModifyLoginStatus(ModifyLoginStatusRequest req)
+        {
+            return InternalRequestAsync<ModifyLoginStatusResponse>(req, "ModifyLoginStatus");
+        }
+
+        /// <summary>
+        /// 修改账号锁定状态
+        /// </summary>
+        /// <param name="req"><see cref="ModifyLoginStatusRequest"/></param>
+        /// <returns><see cref="ModifyLoginStatusResponse"/></returns>
+        public ModifyLoginStatusResponse ModifyLoginStatusSync(ModifyLoginStatusRequest req)
+        {
+            return InternalRequestAsync<ModifyLoginStatusResponse>(req, "ModifyLoginStatus")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

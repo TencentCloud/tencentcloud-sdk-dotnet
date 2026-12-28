@@ -23,10 +23,16 @@ namespace TencentCloud.Cvm.V20170312.Models
     {
         
         /// <summary>
-        /// 实例资源池ID列表，支持批量销毁。形如：rpp-6rk3550n。每次请求的实例的上限为100。
+        /// <p>实例资源池ID列表，支持批量销毁。形如：rpp-6rk3550n。每次请求的实例的上限为100。</p><p>入参限制：入参DedicatedResourcePackIds和PhysicalMachineIds至少指定其中一个</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DedicatedResourcePackIds")]
         public string[] DedicatedResourcePackIds{ get; set; }
+
+        /// <summary>
+        /// <p>专有预扣资源实例所在的物理机ID列表，每次请求的实例的上限为50。</p><p>参数格式：pm-6prezzv7</p><p>入参限制：入参DedicatedResourcePackIds和PhysicalMachineIds至少指定其中一个</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PhysicalMachineIds")]
+        public string[] PhysicalMachineIds{ get; set; }
 
 
         /// <summary>
@@ -35,6 +41,7 @@ namespace TencentCloud.Cvm.V20170312.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamArraySimple(map, prefix + "DedicatedResourcePackIds.", this.DedicatedResourcePackIds);
+            this.SetParamArraySimple(map, prefix + "PhysicalMachineIds.", this.PhysicalMachineIds);
         }
     }
 }

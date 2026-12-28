@@ -23,34 +23,34 @@ namespace TencentCloud.Tke.V20180525.Models
     {
         
         /// <summary>
-        /// 是否开启公网访问LB
+        /// <p>是否开启公网访问LB</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Enabled")]
         public bool? Enabled{ get; set; }
 
         /// <summary>
-        /// 允许访问的来源CIDR列表
+        /// <p>允许访问的来源CIDR列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllowFromCidrs")]
         public string[] AllowFromCidrs{ get; set; }
 
         /// <summary>
-        /// 安全策略放通单个IP或CIDR(例如: "192.168.1.0/24",默认为拒绝所有)
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("SecurityPolicies")]
-        public string[] SecurityPolicies{ get; set; }
-
-        /// <summary>
-        /// 外网访问相关的扩展参数，格式为json
+        /// <p>外网访问相关的扩展参数，格式为json</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExtraParam")]
         public string ExtraParam{ get; set; }
 
         /// <summary>
-        /// 新内外网功能，需要传递安全组
+        /// <p>新内外网功能，需要传递安全组</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecurityGroup")]
         public string SecurityGroup{ get; set; }
+
+        /// <summary>
+        /// <p>安全策略放通单个IP或CIDR(例如: &quot;192.168.1.0/24&quot;,默认为拒绝所有)</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SecurityPolicies")]
+        public string[] SecurityPolicies{ get; set; }
 
 
         /// <summary>
@@ -60,9 +60,9 @@ namespace TencentCloud.Tke.V20180525.Models
         {
             this.SetParamSimple(map, prefix + "Enabled", this.Enabled);
             this.SetParamArraySimple(map, prefix + "AllowFromCidrs.", this.AllowFromCidrs);
-            this.SetParamArraySimple(map, prefix + "SecurityPolicies.", this.SecurityPolicies);
             this.SetParamSimple(map, prefix + "ExtraParam", this.ExtraParam);
             this.SetParamSimple(map, prefix + "SecurityGroup", this.SecurityGroup);
+            this.SetParamArraySimple(map, prefix + "SecurityPolicies.", this.SecurityPolicies);
         }
     }
 }

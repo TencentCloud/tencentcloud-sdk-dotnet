@@ -41,6 +41,12 @@ namespace TencentCloud.Emr.V20190103.Models
         public COSVolume[] COSVolumes{ get; set; }
 
         /// <summary>
+        /// <p>已存在的存储卷</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExistingPVCVolumes")]
+        public ExistingPVCVolume[] ExistingPVCVolumes{ get; set; }
+
+        /// <summary>
         /// <p>存储卷名称（yaml 提交的没有存储卷的类型）</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StorageVolumeName")]
@@ -79,6 +85,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamArrayObj(map, prefix + "CBSVolumes.", this.CBSVolumes);
             this.SetParamArrayObj(map, prefix + "CFSVolumes.", this.CFSVolumes);
             this.SetParamArrayObj(map, prefix + "COSVolumes.", this.COSVolumes);
+            this.SetParamArrayObj(map, prefix + "ExistingPVCVolumes.", this.ExistingPVCVolumes);
             this.SetParamArraySimple(map, prefix + "StorageVolumeName.", this.StorageVolumeName);
             this.SetParamArrayObj(map, prefix + "VolumeMounts.", this.VolumeMounts);
             this.SetParamArrayObj(map, prefix + "StorageVolumeDetail.", this.StorageVolumeDetail);

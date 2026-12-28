@@ -23,10 +23,16 @@ namespace TencentCloud.Bdrc.V20260330.Models
     {
         
         /// <summary>
-        /// 备份组ID
+        /// <p>备份组ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BackupGroupId")]
         public string BackupGroupId{ get; set; }
+
+        /// <summary>
+        /// <p>公网带宽相关信息设置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InternetAccessible")]
+        public InternetAccessible InternetAccessible{ get; set; }
 
 
         /// <summary>
@@ -35,6 +41,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "BackupGroupId", this.BackupGroupId);
+            this.SetParamObj(map, prefix + "InternetAccessible.", this.InternetAccessible);
         }
     }
 }

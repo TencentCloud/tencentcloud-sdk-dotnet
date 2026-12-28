@@ -88,6 +88,12 @@ namespace TencentCloud.Dts.V20211206.Models
         [Newtonsoft.Json.JsonProperty("ConsumerSubnetId")]
         public string ConsumerSubnetId{ get; set; }
 
+        /// <summary>
+        /// <p>消费接入点安全组 ids</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConsumerSecurityGroupIds")]
+        public string[] ConsumerSecurityGroupIds{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -105,6 +111,7 @@ namespace TencentCloud.Dts.V20211206.Models
             this.SetParamArrayObj(map, prefix + "ExtraAttr.", this.ExtraAttr);
             this.SetParamSimple(map, prefix + "ConsumerVpcId", this.ConsumerVpcId);
             this.SetParamSimple(map, prefix + "ConsumerSubnetId", this.ConsumerSubnetId);
+            this.SetParamArraySimple(map, prefix + "ConsumerSecurityGroupIds.", this.ConsumerSecurityGroupIds);
         }
     }
 }

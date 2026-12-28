@@ -35,7 +35,7 @@ namespace TencentCloud.Kms.V20190118.Models
         public string Ciphertext{ get; set; }
 
         /// <summary>
-        /// <p>在使用公钥加密时对应的算法：当前支持RSAES_PKCS1_V1_5、RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
+        /// <p>在使用公钥加密时对应的算法：当前支持RSAES_OAEP_SHA_1、RSAES_OAEP_SHA_256</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Algorithm")]
         public string Algorithm{ get; set; }

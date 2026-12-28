@@ -36,19 +36,19 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string PolicyId{ get; set; }
 
         /// <summary>
-        /// <p>计划名称</p>
+        /// <p>计划名称，最长128个字符</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }
 
         /// <summary>
-        /// <p>备份路径列表，1~20 个</p>
+        /// <p>备份路径列表，0~20 个。不传表示不修改；传空数组时 CVM/CFS 计划按 ["/"]（根目录）处理，COS 计划按整桶处理；COS 计划最多 1 个对象前缀。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BackupPaths")]
         public string[] BackupPaths{ get; set; }
 
         /// <summary>
-        /// <p>包含文件类型，0~20 个</p>
+        /// <p>包含文件类型，0~20 个。每项为点开头的扩展名（如 .log、.tar.gz），最长 64 字符，仅允许字母、数字与点，不支持通配符（如 *.log 非法）。</p><p>示例值：[&quot;.log&quot;]</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IncludeFileTypes")]
         public string[] IncludeFileTypes{ get; set; }

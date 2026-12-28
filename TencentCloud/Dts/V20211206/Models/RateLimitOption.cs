@@ -95,7 +95,7 @@ namespace TencentCloud.Dts.V20211206.Models
         public long? DefaultDumpBps{ get; set; }
 
         /// <summary>
-        /// <p>增量导入RPS，目前仅支持mongodb链路</p>
+        /// <p>增量导入RPS，目前仅支持mongodb链路，注意：如果不设置或设置为0则表示保持当前值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CurrentSinkerRps")]
         public long? CurrentSinkerRps{ get; set; }
@@ -107,25 +107,25 @@ namespace TencentCloud.Dts.V20211206.Models
         public long? DefaultSinkerRps{ get; set; }
 
         /// <summary>
-        /// <p>当前导入BPS，暂时只有redis在用，单位MB/s</p>
+        /// <p>当前导入BPS，暂时只有redis在用，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CurrentLoadBps")]
         public long? CurrentLoadBps{ get; set; }
 
         /// <summary>
-        /// <p>目标库分片数，暂时只有redis在用</p>
+        /// <p>目标库分片数，暂时只有redis在用，注意：如果不设置或设置为0则表示保持当前值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CurrentDstShardCount")]
         public long? CurrentDstShardCount{ get; set; }
 
         /// <summary>
-        /// <p>全量导出BPS，目前仅支持mongodb链路，单位MB/s</p>
+        /// <p>全量导出BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CurrentDumpBps")]
         public long? CurrentDumpBps{ get; set; }
 
         /// <summary>
-        /// <p>增量导入BPS，目前仅支持mongodb链路，单位MB/s</p>
+        /// <p>增量导入BPS，目前仅支持mongodb链路，单位MB/s，注意：如果不设置或设置为0则表示保持当前值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CurrentSinkerBps")]
         public long? CurrentSinkerBps{ get; set; }

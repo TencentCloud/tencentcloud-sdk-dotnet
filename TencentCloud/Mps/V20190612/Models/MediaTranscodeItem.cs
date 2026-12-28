@@ -29,6 +29,12 @@ namespace TencentCloud.Mps.V20190612.Models
         public TaskOutputStorage OutputStorage{ get; set; }
 
         /// <summary>
+        /// <p>vod结果Fileld</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FileId")]
+        public string FileId{ get; set; }
+
+        /// <summary>
         /// <p>转码后的视频文件路径。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Path")]
@@ -114,6 +120,7 @@ namespace TencentCloud.Mps.V20190612.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamObj(map, prefix + "OutputStorage.", this.OutputStorage);
+            this.SetParamSimple(map, prefix + "FileId", this.FileId);
             this.SetParamSimple(map, prefix + "Path", this.Path);
             this.SetParamSimple(map, prefix + "Definition", this.Definition);
             this.SetParamSimple(map, prefix + "Bitrate", this.Bitrate);

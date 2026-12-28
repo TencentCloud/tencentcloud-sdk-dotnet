@@ -40,6 +40,36 @@ namespace TencentCloud.Dts.V20211206.Models
         [Newtonsoft.Json.JsonProperty("HelpDoc")]
         public string HelpDoc{ get; set; }
 
+        /// <summary>
+        /// <p>检查项 ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CheckItemId")]
+        public long? CheckItemId{ get; set; }
+
+        /// <summary>
+        /// <p>检查项名称</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CheckItemName")]
+        public string CheckItemName{ get; set; }
+
+        /// <summary>
+        /// <p>conductor 检查类型</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CheckItemType")]
+        public string CheckItemType{ get; set; }
+
+        /// <summary>
+        /// <p>检查项状态</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Status")]
+        public string Status{ get; set; }
+
+        /// <summary>
+        /// <p>是否允许跳过</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Skippable")]
+        public bool? Skippable{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -49,6 +79,11 @@ namespace TencentCloud.Dts.V20211206.Models
             this.SetParamSimple(map, prefix + "Message", this.Message);
             this.SetParamSimple(map, prefix + "Solution", this.Solution);
             this.SetParamSimple(map, prefix + "HelpDoc", this.HelpDoc);
+            this.SetParamSimple(map, prefix + "CheckItemId", this.CheckItemId);
+            this.SetParamSimple(map, prefix + "CheckItemName", this.CheckItemName);
+            this.SetParamSimple(map, prefix + "CheckItemType", this.CheckItemType);
+            this.SetParamSimple(map, prefix + "Status", this.Status);
+            this.SetParamSimple(map, prefix + "Skippable", this.Skippable);
         }
     }
 }

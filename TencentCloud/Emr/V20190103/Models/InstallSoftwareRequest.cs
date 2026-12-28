@@ -112,6 +112,30 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("MetaDBGroupInfo")]
         public CustomMetaDBInfo[] MetaDBGroupInfo{ get; set; }
 
+        /// <summary>
+        /// <p>应开启日志采集的组件全集</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LogCollectionServices")]
+        public string[] LogCollectionServices{ get; set; }
+
+        /// <summary>
+        /// <p>应开启指标采集的组件全集</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MetricsCollectionServices")]
+        public string[] MetricsCollectionServices{ get; set; }
+
+        /// <summary>
+        /// <p>prometheus实例ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PrometheusInstanceId")]
+        public string PrometheusInstanceId{ get; set; }
+
+        /// <summary>
+        /// <p>日志存储store ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LogStoreID")]
+        public string LogStoreID{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -133,6 +157,10 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamObj(map, prefix + "ContainerExtraConf.", this.ContainerExtraConf);
             this.SetParamSimple(map, prefix + "CheckServiceDeployInfo", this.CheckServiceDeployInfo);
             this.SetParamArrayObj(map, prefix + "MetaDBGroupInfo.", this.MetaDBGroupInfo);
+            this.SetParamArraySimple(map, prefix + "LogCollectionServices.", this.LogCollectionServices);
+            this.SetParamArraySimple(map, prefix + "MetricsCollectionServices.", this.MetricsCollectionServices);
+            this.SetParamSimple(map, prefix + "PrometheusInstanceId", this.PrometheusInstanceId);
+            this.SetParamSimple(map, prefix + "LogStoreID", this.LogStoreID);
         }
     }
 }

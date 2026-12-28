@@ -23,7 +23,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
     {
         
         /// <summary>
-        /// 创建的CVM复制对ID列表
+        /// <p>创建的CVM复制对ID列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CopyPairIds")]
         public string[] CopyPairIds{ get; set; }

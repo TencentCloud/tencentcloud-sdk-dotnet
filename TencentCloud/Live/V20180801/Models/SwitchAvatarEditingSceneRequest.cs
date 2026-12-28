@@ -53,16 +53,16 @@ namespace TencentCloud.Live.V20180801.Models
         public string Prompt{ get; set; }
 
         /// <summary>
-        /// <p>编辑所需要的源图片</p>
+        /// <p>编辑场景时的素材</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("ImageUrls")]
-        public string[] ImageUrls{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Images")]
+        public string[] Images{ get; set; }
 
         /// <summary>
         /// <p>表示开启提示词增强，平台先增强提示词，再开始编辑。</p><p>枚举值：</p><ul><li>true： 开启提示词增强</li><li>false： 关闭提示词增强</li></ul><p>直接使用传入的 prompt。 省略或 null 时默认为 true； 已使用增强接口返回的 prompt 时，传 false，避免重复增强</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Enhance")]
-        public string Enhance{ get; set; }
+        public bool? Enhance{ get; set; }
 
 
         /// <summary>
@@ -75,7 +75,7 @@ namespace TencentCloud.Live.V20180801.Models
             this.SetParamSimple(map, prefix + "ImageUrl", this.ImageUrl);
             this.SetParamSimple(map, prefix + "Model", this.Model);
             this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
-            this.SetParamArraySimple(map, prefix + "ImageUrls.", this.ImageUrls);
+            this.SetParamArraySimple(map, prefix + "Images.", this.Images);
             this.SetParamSimple(map, prefix + "Enhance", this.Enhance);
         }
     }

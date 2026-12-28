@@ -35,7 +35,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string BackupStorageId{ get; set; }
 
         /// <summary>
-        /// <p>计划名称</p>
+        /// <p>计划名称，最长128个字符；不传时默认为 Untitled</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PlanName")]
         public string PlanName{ get; set; }

@@ -35,7 +35,7 @@ namespace TencentCloud.Kms.V20190118.Models
         public string SignatureValue{ get; set; }
 
         /// <summary>
-        /// <p>消息原文或消息摘要。如果提供的是消息原文，则消息原文的长度（Base64编码前的长度）不超过4096字节。如果提供的是消息摘要，则消息摘要长度（Base64编码前的长度）必须等于32字节</p>
+        /// <p>消息原文或消息摘要。如果提供的是消息原文，则消息原文的长度（Base64编码前的长度）不超过4096字节。如果提供的是消息摘要，消息摘要长度（Base64编码前的长度）必须等于32字节。如果消息类型是 EXTERNAL_MU 则为64字节（Base64编码前的长度）的外部μ 签名。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Message")]
         public string Message{ get; set; }
@@ -47,7 +47,7 @@ namespace TencentCloud.Kms.V20190118.Models
         public string Algorithm{ get; set; }
 
         /// <summary>
-        /// <p>消息类型：RAW，DIGEST，如果不传，默认为RAW，表示消息原文。</p>
+        /// <p>消息类型：RAW，DIGEST，EXTERNAL_MU；其中EXTERNAL_MU为64字节的外部μ 签名，仅对ML_DSA_SHAKE_256算法有效，ML_DSA_SHAKE_256算法支持的消息类型为RAW和EXTERNAL_MU；EXTERNAL_MU计算方式如下：<br>M′ = 0x00 || 0x00 || M<br>μ = SHAKE256(SHAKE256(pk_raw, 64) || 0x00 || 0x00 || M, 64)</p><p>两个零字节分别代表域分隔符和空 context 的长度；M 为消息字节；pk_raw：FIPS 204 的 pkEncode(ρ, t1) 输出，即完整的 32 字节 ρ 与全部 t1 多项式的规范打包编码拼接。它是从 SPKI 中提取的完整原始公钥字节 || 为字节拼接，SHAKE256(X, 64) 表示输出 64 字节。如果不传，默认为RAW，表示消息原文。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MessageType")]
         public string MessageType{ get; set; }

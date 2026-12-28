@@ -93,7 +93,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// <p>创建备份组时刻实例的详情。</p>
+        /// <p>创建备份组时刻实例的详情，只包括创建备份成功的盘信息。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceDetails")]

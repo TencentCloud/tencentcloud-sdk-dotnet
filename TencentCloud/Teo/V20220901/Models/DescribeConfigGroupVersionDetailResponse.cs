@@ -23,13 +23,13 @@ namespace TencentCloud.Teo.V20220901.Models
     {
         
         /// <summary>
-        /// 版本信息。
+        /// <p>版本信息。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConfigGroupVersionInfo")]
         public ConfigGroupVersionInfo ConfigGroupVersionInfo{ get; set; }
 
         /// <summary>
-        /// 版本文件的内容。以 JSON 格式返回。
+        /// <p>版本文件的内容，仅当版本文件大小不超过 10 MB 时返回；超过 10 MB 时本参数为空，请通过出参 ContentDownloadUrl 返回的下载链接获取。以 JSON 格式返回，详情可参考 <a href="https://cloud.tencent.com/document/product/1552/125342">配置组语法说明</a>。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Content")]
         public string Content{ get; set; }

@@ -23,7 +23,7 @@ namespace TencentCloud.Bdrc.V20260330.Models
     {
         
         /// <summary>
-        /// 创建的实例ID
+        /// <p>创建的实例ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceIdSet")]
         public string[] InstanceIdSet{ get; set; }
