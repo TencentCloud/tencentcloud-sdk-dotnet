@@ -35,6 +35,12 @@ namespace TencentCloud.Fwm.V20250611.Models
         public OrganMemberItem[] Members{ get; set; }
 
         /// <summary>
+        /// <p>共享者列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WafSharerCandidates")]
+        public MemberInfo[] WafSharerCandidates{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -48,6 +54,7 @@ namespace TencentCloud.Fwm.V20250611.Models
         {
             this.SetParamSimple(map, prefix + "TotalCount", this.TotalCount);
             this.SetParamArrayObj(map, prefix + "Members.", this.Members);
+            this.SetParamArrayObj(map, prefix + "WafSharerCandidates.", this.WafSharerCandidates);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

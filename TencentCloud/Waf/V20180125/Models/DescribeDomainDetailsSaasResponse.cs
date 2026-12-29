@@ -23,7 +23,7 @@ namespace TencentCloud.Waf.V20180125.Models
     {
         
         /// <summary>
-        /// 域名详情
+        /// <p>域名详情</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DomainsPartInfo")]
         public DomainsPartInfo DomainsPartInfo{ get; set; }

@@ -36,7 +36,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string CalType{ get; set; }
 
         /// <summary>
-        /// 阈值（大于等于0）
+        /// <p>阈值（大于等于0），CalType 为 PERCENTAGE 时为百分比，CalType 为 ABS 时单位为元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ThresholdValue")]
         public string ThresholdValue{ get; set; }

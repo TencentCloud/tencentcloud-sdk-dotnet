@@ -92,6 +92,13 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
+        /// <summary>
+        /// <p>版本发布人标识</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Operator")]
+        public string Operator{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -108,6 +115,7 @@ namespace TencentCloud.Workbuddyenterprise.V20260709.Models
             this.SetParamSimple(map, prefix + "CreatedTime", this.CreatedTime);
             this.SetParamSimple(map, prefix + "ModifiedTime", this.ModifiedTime);
             this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamSimple(map, prefix + "Operator", this.Operator);
         }
     }
 }

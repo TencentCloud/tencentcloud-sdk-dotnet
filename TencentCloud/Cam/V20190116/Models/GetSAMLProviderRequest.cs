@@ -23,7 +23,7 @@ namespace TencentCloud.Cam.V20190116.Models
     {
         
         /// <summary>
-        /// SAML身份提供商名称
+        /// <p>SAML身份提供商名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }

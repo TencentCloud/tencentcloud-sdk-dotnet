@@ -15,24 +15,30 @@
  * under the License.
  */
 
-namespace TencentCloud.Gme.V20180711.Models
+namespace TencentCloud.Essbasic.V20210526.Models
 {
     using System.Collections.Generic;
 
-    public class DescribeAgeDetectTaskRequest : TencentCloud.Common.AbstractModel
+    public class StaffInfo : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 应用id
+        /// <p>指定员工姓名。</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("BizId")]
-        public long? BizId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Name")]
+        public string Name{ get; set; }
 
         /// <summary>
-        /// [创建年龄语音识别任务](https://cloud.tencent.com/document/product/607/60620)时返回的taskid
+        /// <p>指定员工手机号。</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("TaskId")]
-        public string TaskId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Mobile")]
+        public string Mobile{ get; set; }
+
+        /// <summary>
+        /// <p>指定员工证件号。</p><p>证件号码，应符合以下规则</p><p>中国大陆居民身份证号码应为18位字符串，由数字和大写字母X组成(如存在X，请大写)。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IdCardNumber")]
+        public string IdCardNumber{ get; set; }
 
 
         /// <summary>
@@ -40,8 +46,9 @@ namespace TencentCloud.Gme.V20180711.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "BizId", this.BizId);
-            this.SetParamSimple(map, prefix + "TaskId", this.TaskId);
+            this.SetParamSimple(map, prefix + "Name", this.Name);
+            this.SetParamSimple(map, prefix + "Mobile", this.Mobile);
+            this.SetParamSimple(map, prefix + "IdCardNumber", this.IdCardNumber);
         }
     }
 }

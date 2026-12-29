@@ -71,7 +71,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string PayMode{ get; set; }
 
         /// <summary>
-        /// <p>查询指定资源信息</p>
+        /// <p>资源ID，用于查询指定资源信息</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41006">DescribeCostSummaryByResource</a></p><p>可通过 DescribeCostSummaryByResource 接口返回的 Data.ResourceId 获取，或在控制台资源页查看</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }
@@ -89,7 +89,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// <p>地域ID</p>
+        /// <p>地域ID</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/41007">DescribeCostSummaryByRegion</a></p><p>可通过 DescribeCostSummaryByRegion 接口返回的 Data.RegionId 获取，或在控制台地域列表查看</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegionId")]
         public string RegionId{ get; set; }

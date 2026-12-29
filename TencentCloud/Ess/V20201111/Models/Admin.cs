@@ -23,17 +23,22 @@ namespace TencentCloud.Ess.V20201111.Models
     {
         
         /// <summary>
-        /// 超管名
+        /// <p>超管名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 超管手机号，打码显示
-        /// 示例值：138****1569
+        /// <p>超管手机号，打码显示<br>示例值：138****1569</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Mobile")]
         public string Mobile{ get; set; }
+
+        /// <summary>
+        /// <p>超管UserId</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserId")]
+        public string UserId{ get; set; }
 
 
         /// <summary>
@@ -43,6 +48,7 @@ namespace TencentCloud.Ess.V20201111.Models
         {
             this.SetParamSimple(map, prefix + "Name", this.Name);
             this.SetParamSimple(map, prefix + "Mobile", this.Mobile);
+            this.SetParamSimple(map, prefix + "UserId", this.UserId);
         }
     }
 }

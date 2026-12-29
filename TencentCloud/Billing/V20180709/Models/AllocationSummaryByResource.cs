@@ -182,7 +182,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public long? AllocationType{ get; set; }
 
         /// <summary>
-        /// 组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式
+        /// <p>组件原价，单位为元</p><p>组件原价：原价 = 组件刊例价 * 组件用量 * 使用时长（如客户享受一口价/合同价则默认不展示，退费类场景也默认不展示），指定价模式</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCost")]
         public string TotalCost{ get; set; }
@@ -194,13 +194,13 @@ namespace TencentCloud.Billing.V20180709.Models
         public string RiTimeSpan{ get; set; }
 
         /// <summary>
-        /// 预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额
+        /// <p>预留实例抵扣原价，单位为元</p><p>预留实例抵扣原价：本产品或服务使用预留实例抵扣的组件原价金额</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RiCost")]
         public string RiCost{ get; set; }
 
         /// <summary>
-        /// 优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率
+        /// <p>优惠后总价，单位为元</p><p>优惠后总价：优惠后总价 =（原价 - 预留实例抵扣原价 - 节省计划抵扣原价）* 折扣率</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
@@ -258,7 +258,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string FeeEndTime{ get; set; }
 
         /// <summary>
-        /// 节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率
+        /// <p>节省计划抵扣原价，单位为元</p><p>节省计划抵扣原价：节省计划抵扣原价 = 节省计划包抵扣面值 / 节省计划抵扣率</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SPCost")]
         public string SPCost{ get; set; }
@@ -282,7 +282,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string ComponentConfig{ get; set; }
 
         /// <summary>
-        /// SPDeduction
+        /// <p>节省计划抵扣金额</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SPDeduction")]
         public string SPDeduction{ get; set; }

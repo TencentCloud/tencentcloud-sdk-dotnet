@@ -25,7 +25,7 @@ namespace TencentCloud.Live.V20180801
 
        private const string endpoint = "live.tencentcloudapi.com";
        private const string version = "2018-08-01";
-       private const string sdkVersion = "SDK_NET_3.0.1561";
+       private const string sdkVersion = "SDK_NET_3.0.1562";
 
         /// <summary>
         /// Client constructor.
@@ -1156,6 +1156,48 @@ namespace TencentCloud.Live.V20180801
         public CreateLiveWatermarkRuleResponse CreateLiveWatermarkRuleSync(CreateLiveWatermarkRuleRequest req)
         {
             return InternalRequestAsync<CreateLiveWatermarkRuleResponse>(req, "CreateLiveWatermarkRule")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，用于创建托管实时编辑。
+        /// </summary>
+        /// <param name="req"><see cref="CreateManagedEditingLiveRequest"/></param>
+        /// <returns><see cref="CreateManagedEditingLiveResponse"/></returns>
+        public Task<CreateManagedEditingLiveResponse> CreateManagedEditingLive(CreateManagedEditingLiveRequest req)
+        {
+            return InternalRequestAsync<CreateManagedEditingLiveResponse>(req, "CreateManagedEditingLive");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于创建托管实时编辑。
+        /// </summary>
+        /// <param name="req"><see cref="CreateManagedEditingLiveRequest"/></param>
+        /// <returns><see cref="CreateManagedEditingLiveResponse"/></returns>
+        public CreateManagedEditingLiveResponse CreateManagedEditingLiveSync(CreateManagedEditingLiveRequest req)
+        {
+            return InternalRequestAsync<CreateManagedEditingLiveResponse>(req, "CreateManagedEditingLive")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，用于创建托管实时会话。
+        /// </summary>
+        /// <param name="req"><see cref="CreateManagedRealtimeSessionRequest"/></param>
+        /// <returns><see cref="CreateManagedRealtimeSessionResponse"/></returns>
+        public Task<CreateManagedRealtimeSessionResponse> CreateManagedRealtimeSession(CreateManagedRealtimeSessionRequest req)
+        {
+            return InternalRequestAsync<CreateManagedRealtimeSessionResponse>(req, "CreateManagedRealtimeSession");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于创建托管实时会话。
+        /// </summary>
+        /// <param name="req"><see cref="CreateManagedRealtimeSessionRequest"/></param>
+        /// <returns><see cref="CreateManagedRealtimeSessionResponse"/></returns>
+        public CreateManagedRealtimeSessionResponse CreateManagedRealtimeSessionSync(CreateManagedRealtimeSessionRequest req)
+        {
+            return InternalRequestAsync<CreateManagedRealtimeSessionResponse>(req, "CreateManagedRealtimeSession")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -2386,6 +2428,27 @@ namespace TencentCloud.Live.V20180801
         public DescribeAvatarEditingLiveResponse DescribeAvatarEditingLiveSync(DescribeAvatarEditingLiveRequest req)
         {
             return InternalRequestAsync<DescribeAvatarEditingLiveResponse>(req, "DescribeAvatarEditingLive")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，查询切换实时编辑场景后结果。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAvatarEditingSwitchResultRequest"/></param>
+        /// <returns><see cref="DescribeAvatarEditingSwitchResultResponse"/></returns>
+        public Task<DescribeAvatarEditingSwitchResultResponse> DescribeAvatarEditingSwitchResult(DescribeAvatarEditingSwitchResultRequest req)
+        {
+            return InternalRequestAsync<DescribeAvatarEditingSwitchResultResponse>(req, "DescribeAvatarEditingSwitchResult");
+        }
+
+        /// <summary>
+        /// 调用该接口，查询切换实时编辑场景后结果。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAvatarEditingSwitchResultRequest"/></param>
+        /// <returns><see cref="DescribeAvatarEditingSwitchResultResponse"/></returns>
+        public DescribeAvatarEditingSwitchResultResponse DescribeAvatarEditingSwitchResultSync(DescribeAvatarEditingSwitchResultRequest req)
+        {
+            return InternalRequestAsync<DescribeAvatarEditingSwitchResultResponse>(req, "DescribeAvatarEditingSwitchResult")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -4949,6 +5012,27 @@ namespace TencentCloud.Live.V20180801
         public EnableOptimalSwitchingResponse EnableOptimalSwitchingSync(EnableOptimalSwitchingRequest req)
         {
             return InternalRequestAsync<EnableOptimalSwitchingResponse>(req, "EnableOptimalSwitching")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 调用该接口，用于增强实时编辑提示词。
+        /// </summary>
+        /// <param name="req"><see cref="EnhanceAvatarEditingPromptRequest"/></param>
+        /// <returns><see cref="EnhanceAvatarEditingPromptResponse"/></returns>
+        public Task<EnhanceAvatarEditingPromptResponse> EnhanceAvatarEditingPrompt(EnhanceAvatarEditingPromptRequest req)
+        {
+            return InternalRequestAsync<EnhanceAvatarEditingPromptResponse>(req, "EnhanceAvatarEditingPrompt");
+        }
+
+        /// <summary>
+        /// 调用该接口，用于增强实时编辑提示词。
+        /// </summary>
+        /// <param name="req"><see cref="EnhanceAvatarEditingPromptRequest"/></param>
+        /// <returns><see cref="EnhanceAvatarEditingPromptResponse"/></returns>
+        public EnhanceAvatarEditingPromptResponse EnhanceAvatarEditingPromptSync(EnhanceAvatarEditingPromptRequest req)
+        {
+            return InternalRequestAsync<EnhanceAvatarEditingPromptResponse>(req, "EnhanceAvatarEditingPrompt")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

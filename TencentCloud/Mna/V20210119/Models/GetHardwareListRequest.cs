@@ -23,19 +23,19 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 页码
+        /// <p>页码</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageNumber")]
         public long? PageNumber{ get; set; }
 
         /// <summary>
-        /// 页面设备数量
+        /// <p>页面设备数量</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PageSize")]
         public long? PageSize{ get; set; }
 
         /// <summary>
-        /// 关键字
+        /// <p>关键字</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Keyword")]
         public string Keyword{ get; set; }

@@ -29,7 +29,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string ProjectId{ get; set; }
 
         /// <summary>
-        /// 默认项目
+        /// <p>项目名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProjectName")]
         public string ProjectName{ get; set; }

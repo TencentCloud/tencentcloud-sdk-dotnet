@@ -23,22 +23,28 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
     {
         
         /// <summary>
-        /// 集群ID，例如cdwch-xxxx
+        /// <p>集群ID，例如cdwch-xxxx</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 配置文件名称
+        /// <p>配置文件名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
-        /// grace_restart为优雅滚动重启 不填默认立刻重启
+        /// <p>grace_restart为优雅滚动重启 不填默认立刻重启</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
+
+        /// <summary>
+        /// <p>滚动重启摘流等待时间，支持60、120、180秒，默认60秒</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GracefulWaitingTime")]
+        public long? GracefulWaitingTime{ get; set; }
 
 
         /// <summary>
@@ -49,6 +55,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
             this.SetParamSimple(map, prefix + "ConfigName", this.ConfigName);
             this.SetParamSimple(map, prefix + "OperationType", this.OperationType);
+            this.SetParamSimple(map, prefix + "GracefulWaitingTime", this.GracefulWaitingTime);
         }
     }
 }

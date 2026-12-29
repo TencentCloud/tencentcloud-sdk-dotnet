@@ -59,25 +59,25 @@ namespace TencentCloud.Svp.V20240125.Models
         public string EndDate{ get; set; }
 
         /// <summary>
-        /// <p>节省计划覆盖金额（即节省计划支付金额）</p>
+        /// <p>节省计划覆盖金额（即节省计划支付金额）</p><p>单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SpCoveredAmount")]
         public float? SpCoveredAmount{ get; set; }
 
         /// <summary>
-        /// <p>节省计划未覆盖金额（即优惠后总价）</p>
+        /// <p>节省计划未覆盖金额（即优惠后总价）</p><p>单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SpUncoveredAmount")]
         public float? SpUncoveredAmount{ get; set; }
 
         /// <summary>
-        /// <p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p>
+        /// <p>总支出（即节省计划未覆盖金额 + 节省计划覆盖金额）</p><p>单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalRealAmount")]
         public float? TotalRealAmount{ get; set; }
 
         /// <summary>
-        /// <p>按量计费预期金额（即折前价 * 折扣）</p>
+        /// <p>按量计费预期金额（即折前价 * 折扣）</p><p>单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExpectedAmount")]
         public float? ExpectedAmount{ get; set; }

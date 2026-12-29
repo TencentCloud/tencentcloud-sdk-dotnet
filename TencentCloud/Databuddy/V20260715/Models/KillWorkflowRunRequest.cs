@@ -47,7 +47,7 @@ namespace TencentCloud.Databuddy.V20260715.Models
         public bool? KillAllRuns{ get; set; }
 
         /// <summary>
-        /// <p>是否只终止处于等待中（Pending）状态的运行。非必填，默认 false</p>
+        /// <p>是否只终止处于准备中（Pending）状态的运行，即已获得并发、任务尚未开始下发的运行；不包含排队等待并发中的运行。非必填，默认 false。仅在未指定 WorkflowRunIds 且 KillAllRuns未指定 或为 false 时生效</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OnlyKillPendingRuns")]
         public bool? OnlyKillPendingRuns{ get; set; }

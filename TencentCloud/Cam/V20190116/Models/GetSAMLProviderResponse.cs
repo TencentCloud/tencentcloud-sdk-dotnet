@@ -23,34 +23,40 @@ namespace TencentCloud.Cam.V20190116.Models
     {
         
         /// <summary>
-        /// SAML身份提供商名称
+        /// <p>SAML身份提供商名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// SAML身份提供商描述
+        /// <p>SAML身份提供商描述</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// SAML身份提供商创建时间
+        /// <p>SAML身份提供商创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// SAML身份提供商上次修改时间
+        /// <p>SAML身份提供商上次修改时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ModifyTime")]
         public string ModifyTime{ get; set; }
 
         /// <summary>
-        /// SAML身份提供商元数据文档
+        /// <p>SAML身份提供商元数据文档</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SAMLMetadata")]
         public string SAMLMetadata{ get; set; }
+
+        /// <summary>
+        /// <p>SAML身份提供商的 X.509 证书概要信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Certificates")]
+        public IdPMetadataCertificate[] Certificates{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -69,6 +75,7 @@ namespace TencentCloud.Cam.V20190116.Models
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "ModifyTime", this.ModifyTime);
             this.SetParamSimple(map, prefix + "SAMLMetadata", this.SAMLMetadata);
+            this.SetParamArrayObj(map, prefix + "Certificates.", this.Certificates);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

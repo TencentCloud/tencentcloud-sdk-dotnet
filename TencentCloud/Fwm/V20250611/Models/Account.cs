@@ -23,52 +23,58 @@ namespace TencentCloud.Fwm.V20250611.Models
     {
         
         /// <summary>
-        /// 租户appid
+        /// <p>租户appid</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AppId")]
         public string AppId{ get; set; }
 
         /// <summary>
-        /// 租户uin
+        /// <p>租户uin</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
-        /// 剩余可用额度
+        /// <p>剩余可用额度</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RemainQuota")]
         public long? RemainQuota{ get; set; }
 
         /// <summary>
-        /// 租户名称
+        /// <p>租户名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
-        /// 下发规则数
+        /// <p>下发规则数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DispatchRuleNum")]
         public long? DispatchRuleNum{ get; set; }
 
         /// <summary>
-        /// 产品已有规则数
+        /// <p>产品已有规则数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OriginRuleNum")]
         public long? OriginRuleNum{ get; set; }
 
         /// <summary>
-        /// 总额度
+        /// <p>总额度</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalQuota")]
         public long? TotalQuota{ get; set; }
 
         /// <summary>
-        /// 成员Id
+        /// <p>成员Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("MemberId")]
         public string MemberId{ get; set; }
+
+        /// <summary>
+        /// <p>成员信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Member")]
+        public MemberInfo Member{ get; set; }
 
 
         /// <summary>
@@ -84,6 +90,7 @@ namespace TencentCloud.Fwm.V20250611.Models
             this.SetParamSimple(map, prefix + "OriginRuleNum", this.OriginRuleNum);
             this.SetParamSimple(map, prefix + "TotalQuota", this.TotalQuota);
             this.SetParamSimple(map, prefix + "MemberId", this.MemberId);
+            this.SetParamObj(map, prefix + "Member.", this.Member);
         }
     }
 }

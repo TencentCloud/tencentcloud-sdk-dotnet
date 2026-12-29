@@ -23,19 +23,19 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// 过滤项。
+        /// <p>过滤项。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// 过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。
+        /// <p>过滤条件。支持以下条件： WINC-包含（分词维度）， WEXC-不包含（分词维度）, INC - 包含, EXC - 不包含, EQS - 等于, NEQ - 不等于, RA - 范围。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Compare")]
         public string Compare{ get; set; }
 
         /// <summary>
-        /// 过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系
+        /// <p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }

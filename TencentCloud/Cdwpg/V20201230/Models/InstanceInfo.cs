@@ -23,188 +23,196 @@ namespace TencentCloud.Cdwpg.V20201230.Models
     {
         
         /// <summary>
-        /// ID值
+        /// <p>ID值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ID")]
+        [System.Obsolete]
         public long? ID{ get; set; }
 
         /// <summary>
-        /// 内核版本类型
+        /// <p>Id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Id")]
+        public long? Id{ get; set; }
+
+        /// <summary>
+        /// <p>内核版本类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
-        /// 集群名字
+        /// <p>集群名字</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
-        /// 集群状态
+        /// <p>集群状态</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public string Status{ get; set; }
 
         /// <summary>
-        /// 集群状态详情
+        /// <p>集群状态详情</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StatusDesc")]
         public string StatusDesc{ get; set; }
 
         /// <summary>
-        /// 集群状态信息
+        /// <p>集群状态信息</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceStateInfo")]
         public InstanceStateInfo InstanceStateInfo{ get; set; }
 
         /// <summary>
-        /// 集群id
+        /// <p>集群id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceID")]
+        [System.Obsolete]
         public string InstanceID{ get; set; }
 
         /// <summary>
-        /// 创建时间
+        /// <p>创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 地域
+        /// <p>地域</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// 地区
+        /// <p>地区</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
-        /// 地域详情
+        /// <p>地域详情</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegionDesc")]
         public string RegionDesc{ get; set; }
 
         /// <summary>
-        /// 地区详情
+        /// <p>地区详情</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneDesc")]
         public string ZoneDesc{ get; set; }
 
         /// <summary>
-        /// 标签
+        /// <p>标签</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
-        /// 内核版本
+        /// <p>内核版本</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
-        /// 字符集
+        /// <p>字符集</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Charset")]
         public string Charset{ get; set; }
 
         /// <summary>
-        /// CN节点列表
+        /// <p>CN节点列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CNNodes")]
         public InstanceNodeGroup[] CNNodes{ get; set; }
 
         /// <summary>
-        /// DN节点列表
+        /// <p>DN节点列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DNNodes")]
         public InstanceNodeGroup[] DNNodes{ get; set; }
 
         /// <summary>
-        /// 地域id
+        /// <p>地域id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
-        /// 地区id
+        /// <p>地区id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
-        /// 私有网络
+        /// <p>私有网络</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// 子网
+        /// <p>子网</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// 过期时间
+        /// <p>过期时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
-        /// 计费方式
+        /// <p>计费方式</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
-        /// 自动续费
+        /// <p>自动续费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public bool? RenewFlag{ get; set; }
 
         /// <summary>
-        /// 集群id
+        /// <p>集群id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 访问信息
+        /// <p>访问信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccessDetails")]
         public AccessInfo[] AccessDetails{ get; set; }
 
         /// <summary>
-        /// 集群是否跨az，为0不跨az；为1跨az
+        /// <p>集群是否跨az，为0不跨az；为1跨az</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsAz")]
         public long? IsAz{ get; set; }
 
         /// <summary>
-        /// 备可用区
+        /// <p>备可用区</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecondaryZone")]
         public string SecondaryZone{ get; set; }
 
         /// <summary>
-        /// 备子网
+        /// <p>备子网</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecondarySubnet")]
         public string SecondarySubnet{ get; set; }
 
         /// <summary>
-        /// 访问信息
+        /// <p>访问信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccessInfo")]
         public string AccessInfo{ get; set; }
 
         /// <summary>
-        /// GTM节点信息
+        /// <p>GTM节点信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GTMNodes")]
         public InstanceNodeGroup[] GTMNodes{ get; set; }
@@ -216,6 +224,7 @@ namespace TencentCloud.Cdwpg.V20201230.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "ID", this.ID);
+            this.SetParamSimple(map, prefix + "Id", this.Id);
             this.SetParamSimple(map, prefix + "InstanceType", this.InstanceType);
             this.SetParamSimple(map, prefix + "InstanceName", this.InstanceName);
             this.SetParamSimple(map, prefix + "Status", this.Status);

@@ -23,13 +23,13 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
-        /// 时间粒度，单位：分钟。
+        /// <p>时间粒度，单位：分钟。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DataInterval")]
         public long? DataInterval{ get; set; }
 
         /// <summary>
-        /// CDN 统计数据。
+        /// <p>CDN 统计数据。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Data")]
         public StatDataItem[] Data{ get; set; }

@@ -50,7 +50,14 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// <p>告警通道 ID，例如：nchannel-abcd1234</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ChannelIDs")]
+        [System.Obsolete]
         public string[] ChannelIDs{ get; set; }
+
+        /// <summary>
+        /// <p>告警通道 ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ChannelIds")]
+        public string[] ChannelIds{ get; set; }
 
         /// <summary>
         /// <p>告警通道状态</p>
@@ -69,6 +76,7 @@ namespace TencentCloud.Monitor.V20180724.Models
             this.SetParamSimple(map, prefix + "Limit", this.Limit);
             this.SetParamSimple(map, prefix + "ChannelName", this.ChannelName);
             this.SetParamArraySimple(map, prefix + "ChannelIDs.", this.ChannelIDs);
+            this.SetParamArraySimple(map, prefix + "ChannelIds.", this.ChannelIds);
             this.SetParamSimple(map, prefix + "ChannelState", this.ChannelState);
         }
     }

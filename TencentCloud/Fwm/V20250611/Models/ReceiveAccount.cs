@@ -23,28 +23,34 @@ namespace TencentCloud.Fwm.V20250611.Models
     {
         
         /// <summary>
-        /// 租户 uin
+        /// <p>租户 uin</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
-        /// 租户名称
+        /// <p>租户名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Nickname")]
         public string Nickname{ get; set; }
 
         /// <summary>
-        /// 0=账号uin，1=账号组
+        /// <p>0=账号uin，1=账号组</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ReceiverType")]
         public long? ReceiverType{ get; set; }
 
         /// <summary>
-        /// 只有ReceiverType 是 1 时 才返回账号列表
+        /// <p>只有ReceiverType 是 1 时 才返回账号列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Members")]
         public MemberInfo[] Members{ get; set; }
+
+        /// <summary>
+        /// <p>用户Id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AppId")]
+        public string AppId{ get; set; }
 
 
         /// <summary>
@@ -56,6 +62,7 @@ namespace TencentCloud.Fwm.V20250611.Models
             this.SetParamSimple(map, prefix + "Nickname", this.Nickname);
             this.SetParamSimple(map, prefix + "ReceiverType", this.ReceiverType);
             this.SetParamArrayObj(map, prefix + "Members.", this.Members);
+            this.SetParamSimple(map, prefix + "AppId", this.AppId);
         }
     }
 }

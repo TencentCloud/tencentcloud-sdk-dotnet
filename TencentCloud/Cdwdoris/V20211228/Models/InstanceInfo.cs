@@ -408,6 +408,36 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
         [Newtonsoft.Json.JsonProperty("CacheDiskType")]
         public string CacheDiskType{ get; set; }
 
+        /// <summary>
+        /// <p>SSL指纹</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SslFingerprint")]
+        public string SslFingerprint{ get; set; }
+
+        /// <summary>
+        /// <p>SSL过期时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SslExpireTime")]
+        public string SslExpireTime{ get; set; }
+
+        /// <summary>
+        /// <p>SSL证书来源</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SslCertSource")]
+        public string SslCertSource{ get; set; }
+
+        /// <summary>
+        /// <p>内核升级信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("KernelUpgradeInfo")]
+        public KernelUpgradeInfo KernelUpgradeInfo{ get; set; }
+
+        /// <summary>
+        /// <p>集群是否开启内表 Ranger 鉴权</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RangerDorisEnabled")]
+        public bool? RangerDorisEnabled{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -478,6 +508,11 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
             this.SetParamSimple(map, prefix + "EnableSqlConv", this.EnableSqlConv);
             this.SetParamSimple(map, prefix + "TimeZone", this.TimeZone);
             this.SetParamSimple(map, prefix + "CacheDiskType", this.CacheDiskType);
+            this.SetParamSimple(map, prefix + "SslFingerprint", this.SslFingerprint);
+            this.SetParamSimple(map, prefix + "SslExpireTime", this.SslExpireTime);
+            this.SetParamSimple(map, prefix + "SslCertSource", this.SslCertSource);
+            this.SetParamObj(map, prefix + "KernelUpgradeInfo.", this.KernelUpgradeInfo);
+            this.SetParamSimple(map, prefix + "RangerDorisEnabled", this.RangerDorisEnabled);
         }
     }
 }

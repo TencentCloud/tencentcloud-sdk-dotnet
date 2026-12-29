@@ -41,13 +41,13 @@ namespace TencentCloud.Billing.V20180709.Models
         public string ComponentCode{ get; set; }
 
         /// <summary>
-        /// <p>可用区ID：资源所属可用区ID</p>
+        /// <p>可用区ID:资源所属可用区 ID</p><p>可通过控制台「地域与可用区」页面获取</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string ZoneIds{ get; set; }
 
         /// <summary>
-        /// <p>地域ID:资源所属地域ID</p>
+        /// <p>地域 ID:资源所属地域 ID</p><p>可通过查询接口DescribeBillDetail的RegionId字段获取或控制台「地域与可用区」页面获取</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegionIds")]
         public string RegionIds{ get; set; }

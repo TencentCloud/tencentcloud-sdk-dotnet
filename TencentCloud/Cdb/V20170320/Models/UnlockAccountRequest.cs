@@ -22,12 +22,26 @@ namespace TencentCloud.Cdb.V20170320.Models
     public class UnlockAccountRequest : TencentCloud.Common.AbstractModel
     {
         
+        /// <summary>
+        /// <p>实例ID，格式如：cdb-c1nl9rpv</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("InstanceId")]
+        public string InstanceId{ get; set; }
+
+        /// <summary>
+        /// <p>待解锁的账号列表，支持批量操作</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Accounts")]
+        public Account[] Accounts{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
+            this.SetParamArrayObj(map, prefix + "Accounts.", this.Accounts);
         }
     }
 }

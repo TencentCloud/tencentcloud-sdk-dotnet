@@ -23,7 +23,7 @@ namespace TencentCloud.Billing.V20180709.Models
     {
         
         /// <summary>
-        /// 折后总价
+        /// <p>折后总价，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }

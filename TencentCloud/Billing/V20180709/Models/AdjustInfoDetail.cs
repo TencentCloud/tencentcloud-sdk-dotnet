@@ -56,7 +56,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string AdjustCompletionTime{ get; set; }
 
         /// <summary>
-        /// 调整金额
+        /// <p>调整金额</p><p>单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AdjustAmount")]
         public float? AdjustAmount{ get; set; }

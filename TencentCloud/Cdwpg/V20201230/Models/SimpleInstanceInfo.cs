@@ -23,97 +23,118 @@ namespace TencentCloud.Cdwpg.V20201230.Models
     {
         
         /// <summary>
-        /// ID
+        /// <p>ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ID")]
+        [System.Obsolete]
         public long? ID{ get; set; }
 
         /// <summary>
-        /// 集群Id
+        /// <p>Id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Id")]
+        public long? Id{ get; set; }
+
+        /// <summary>
+        /// <p>集群Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 集群名字
+        /// <p>集群名字</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
-        /// 内核版本
+        /// <p>内核版本</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
-        /// 地域
+        /// <p>地域</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// 地区
+        /// <p>地区</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
-        /// 私有网络
+        /// <p>私有网络</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserVPCID")]
+        [System.Obsolete]
         public string UserVPCID{ get; set; }
 
         /// <summary>
-        /// 子网
+        /// <p>私有网络</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserVPCId")]
+        public string UserVPCId{ get; set; }
+
+        /// <summary>
+        /// <p>子网</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserSubnetID")]
+        [System.Obsolete]
         public string UserSubnetID{ get; set; }
 
         /// <summary>
-        /// 开始时间
+        /// <p>子网</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("UserSubnetId")]
+        public string UserSubnetId{ get; set; }
+
+        /// <summary>
+        /// <p>开始时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 到期时间
+        /// <p>到期时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
-        /// 访问地址
+        /// <p>访问地址</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccessInfo")]
         public string AccessInfo{ get; set; }
 
         /// <summary>
-        /// 自动续费开关，0为不自动续费，1为自动续费
+        /// <p>自动续费开关，0为不自动续费，1为自动续费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public long? RenewFlag{ get; set; }
 
         /// <summary>
-        /// 计费方式
+        /// <p>计费方式</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ChargeProperties")]
         public ChargeProperties ChargeProperties{ get; set; }
 
         /// <summary>
-        /// 资源集合
+        /// <p>资源集合</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Resources")]
         public ResourceInfo[] Resources{ get; set; }
 
         /// <summary>
-        /// 标签列表
+        /// <p>标签列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public Tag[] Tags{ get; set; }
 
         /// <summary>
-        /// 集群状态
+        /// <p>集群状态</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public long? Status{ get; set; }
@@ -125,13 +146,16 @@ namespace TencentCloud.Cdwpg.V20201230.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "ID", this.ID);
+            this.SetParamSimple(map, prefix + "Id", this.Id);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
             this.SetParamSimple(map, prefix + "InstanceName", this.InstanceName);
             this.SetParamSimple(map, prefix + "Version", this.Version);
             this.SetParamSimple(map, prefix + "Region", this.Region);
             this.SetParamSimple(map, prefix + "Zone", this.Zone);
             this.SetParamSimple(map, prefix + "UserVPCID", this.UserVPCID);
+            this.SetParamSimple(map, prefix + "UserVPCId", this.UserVPCId);
             this.SetParamSimple(map, prefix + "UserSubnetID", this.UserSubnetID);
+            this.SetParamSimple(map, prefix + "UserSubnetId", this.UserSubnetId);
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "ExpireTime", this.ExpireTime);
             this.SetParamSimple(map, prefix + "AccessInfo", this.AccessInfo);

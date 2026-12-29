@@ -23,13 +23,13 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
     {
         
         /// <summary>
-        /// 删除的结果代码
+        /// <p>删除的结果代码</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResultCode")]
         public string ResultCode{ get; set; }
 
         /// <summary>
-        /// 删除的结果信息
+        /// <p>删除的结果信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResultMessage")]
         public string ResultMessage{ get; set; }

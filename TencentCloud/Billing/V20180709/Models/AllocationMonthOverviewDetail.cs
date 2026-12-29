@@ -23,7 +23,7 @@ namespace TencentCloud.Billing.V20180709.Models
     {
         
         /// <summary>
-        /// 归集费用(现金)：基于归集规则直接归集到分账单元的现金
+        /// <p>归集现金支付金额，单位为元</p><p>归集费用(现金)：基于归集规则直接归集到分账单元的现金</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GatherCashPayAmount")]
         public string GatherCashPayAmount{ get; set; }
@@ -89,25 +89,25 @@ namespace TencentCloud.Billing.V20180709.Models
         public string TotalIncentivePayAmount{ get; set; }
 
         /// <summary>
-        /// 合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)
+        /// <p>转账支付总额，单位为元</p><p>合计费用(分成金)：分账单元总费用，归集费用(分成金)+分摊费用(分成金)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalTransferPayAmount")]
         public string TotalTransferPayAmount{ get; set; }
 
         /// <summary>
-        /// 归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价
+        /// <p>归集实际成本，单位为元</p><p>归集费用(折后总额)：基于归集规则直接归集到分账单元的资源优惠后总价</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GatherRealCost")]
         public string GatherRealCost{ get; set; }
 
         /// <summary>
-        /// 分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价
+        /// <p>分摊实际成本，单位为元</p><p>分摊费用(折后总额)：基于分摊规则分摊到分账单元的资源优惠后总价</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AllocateRealCost")]
         public string AllocateRealCost{ get; set; }
 
         /// <summary>
-        /// 合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)
+        /// <p>优惠后总价，单位为元</p><p>合计费用(折后总额)：分账单元总费用，归集费用(折后总额) + 分摊费用(折后总额)</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }

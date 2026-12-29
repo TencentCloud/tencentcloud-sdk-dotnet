@@ -23,14 +23,14 @@ namespace TencentCloud.Billing.V20180709.Models
     {
         
         /// <summary>
-        /// key
+        /// <p>分账标签键</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagKey")]
         public string TagKey{ get; set; }
 
         /// <summary>
-        /// value
+        /// <p>分账标签值列表</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TagValue")]

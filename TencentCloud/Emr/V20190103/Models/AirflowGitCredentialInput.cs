@@ -26,6 +26,7 @@ namespace TencentCloud.Emr.V20190103.Models
         /// <p>用户名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Username")]
+        [System.Obsolete]
         public string Username{ get; set; }
 
         /// <summary>

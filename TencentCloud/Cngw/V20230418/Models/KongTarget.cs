@@ -47,7 +47,7 @@ namespace TencentCloud.Cngw.V20230418.Models
         public string CreatedTime{ get; set; }
 
         /// <summary>
-        /// <p>CVM实例ID</p>
+        /// <p>Target 对应的 CVM 实例 ID。查询时由网关按 Target IP 在当前 VPC 反查得到；非 CVM 后端为空。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CvmInstanceId")]
         public string CvmInstanceId{ get; set; }

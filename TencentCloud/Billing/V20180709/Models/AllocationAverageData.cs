@@ -35,7 +35,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string EndMonth{ get; set; }
 
         /// <summary>
-        /// 合计费用(折后总额)平均值
+        /// <p>优惠后总价，单位为元</p><p>合计费用(折后总额)平均值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }

@@ -15,24 +15,24 @@
  * under the License.
  */
 
-namespace TencentCloud.Gme.V20180711.Models
+namespace TencentCloud.Cbs.V20170312.Models
 {
     using System.Collections.Generic;
 
-    public class AgeDetectTask : TencentCloud.Common.AbstractModel
+    public class DeleteDiskSecurityConfigurationsRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 数据唯一ID
+        /// 是否删除BindAutoSnapshotPolicy项配置， 为true时，删除
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("DataId")]
-        public string DataId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("BindAutoSnapshotPolicy")]
+        public bool? BindAutoSnapshotPolicy{ get; set; }
 
         /// <summary>
-        /// 数据文件的url，为 urlencode 编码,音频文件格式支持的类型：.wav、.m4a、.amr、.mp3、.aac、.wma、.ogg
+        /// 是否删除BackupDeleteDisk项配置， 为true时，删除
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Url")]
-        public string Url{ get; set; }
+        [Newtonsoft.Json.JsonProperty("BackupDeleteDisk")]
+        public bool? BackupDeleteDisk{ get; set; }
 
 
         /// <summary>
@@ -40,8 +40,8 @@ namespace TencentCloud.Gme.V20180711.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "DataId", this.DataId);
-            this.SetParamSimple(map, prefix + "Url", this.Url);
+            this.SetParamSimple(map, prefix + "BindAutoSnapshotPolicy", this.BindAutoSnapshotPolicy);
+            this.SetParamSimple(map, prefix + "BackupDeleteDisk", this.BackupDeleteDisk);
         }
     }
 }

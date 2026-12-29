@@ -23,77 +23,83 @@ namespace TencentCloud.Cam.V20190116.Models
     {
         
         /// <summary>
-        /// 子用户 Uid。
+        /// <p>子用户 Uid。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uid")]
         public ulong? Uid{ get; set; }
 
         /// <summary>
-        /// 子用户 Uin。
+        /// <p>子用户 Uin。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uin")]
         public ulong? Uin{ get; set; }
 
         /// <summary>
-        /// 子用户名称。
+        /// <p>子用户名称。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 手机号。
+        /// <p>手机号。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PhoneNum")]
         public string PhoneNum{ get; set; }
 
         /// <summary>
-        /// 手机区域代码。
+        /// <p>手机区域代码。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CountryCode")]
         public string CountryCode{ get; set; }
 
         /// <summary>
-        /// 是否已验证手机。0-未验证  1-验证
+        /// <p>是否已验证手机。0-未验证  1-验证</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PhoneFlag")]
         public ulong? PhoneFlag{ get; set; }
 
         /// <summary>
-        /// 邮箱地址。
+        /// <p>邮箱地址。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Email")]
         public string Email{ get; set; }
 
         /// <summary>
-        /// 是否已验证邮箱。0-未验证  1-验证
+        /// <p>是否已验证邮箱。0-未验证  1-验证</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EmailFlag")]
         public ulong? EmailFlag{ get; set; }
 
         /// <summary>
-        /// 用户类型。1-全局协作者 2-项目协作者 3-消息接收者
+        /// <p>用户类型。1-全局协作者 2-项目协作者 3-消息接收者</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserType")]
         public ulong? UserType{ get; set; }
 
         /// <summary>
-        /// 创建时间。
+        /// <p>创建时间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 是否为主消息接收人。0-否 1-是
+        /// <p>是否为主消息接收人。0-否 1-是</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IsReceiverOwner")]
         public ulong? IsReceiverOwner{ get; set; }
 
         /// <summary>
-        /// 昵称
+        /// <p>昵称</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Remark")]
         public string Remark{ get; set; }
+
+        /// <summary>
+        /// <p>用户组员添加时间。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("JoinTime")]
+        public string JoinTime{ get; set; }
 
 
         /// <summary>
@@ -113,6 +119,7 @@ namespace TencentCloud.Cam.V20190116.Models
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "IsReceiverOwner", this.IsReceiverOwner);
             this.SetParamSimple(map, prefix + "Remark", this.Remark);
+            this.SetParamSimple(map, prefix + "JoinTime", this.JoinTime);
         }
     }
 }

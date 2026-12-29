@@ -23,25 +23,25 @@ namespace TencentCloud.Billing.V20180709.Models
     {
         
         /// <summary>
-        /// 用户uin
+        /// <p>用户uin</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Uin")]
         public string Uin{ get; set; }
 
         /// <summary>
-        /// 临时额度
+        /// <p>临时额度</p><p>单位：分</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TempAmount")]
         public float? TempAmount{ get; set; }
 
         /// <summary>
-        /// 开始时间
+        /// <p>开始时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StartTime")]
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// 结束时间
+        /// <p>结束时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EndTime")]
         public string EndTime{ get; set; }

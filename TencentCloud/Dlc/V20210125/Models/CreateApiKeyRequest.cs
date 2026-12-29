@@ -46,6 +46,12 @@ namespace TencentCloud.Dlc.V20210125.Models
         [Newtonsoft.Json.JsonProperty("PublicKey")]
         public string PublicKey{ get; set; }
 
+        /// <summary>
+        /// <p>Key 用途。可选值 serve、ssh、dashboard、proxy。不传时按 serve 处理，但不能显式传 null 或空串</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Scope")]
+        public string Scope{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -56,6 +62,7 @@ namespace TencentCloud.Dlc.V20210125.Models
             this.SetParamSimple(map, prefix + "ServiceId", this.ServiceId);
             this.SetParamSimple(map, prefix + "WorkloadId", this.WorkloadId);
             this.SetParamSimple(map, prefix + "PublicKey", this.PublicKey);
+            this.SetParamSimple(map, prefix + "Scope", this.Scope);
         }
     }
 }

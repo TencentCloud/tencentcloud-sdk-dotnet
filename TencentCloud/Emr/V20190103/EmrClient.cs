@@ -25,7 +25,7 @@ namespace TencentCloud.Emr.V20190103
 
        private const string endpoint = "emr.tencentcloudapi.com";
        private const string version = "2019-01-03";
-       private const string sdkVersion = "SDK_NET_3.0.1561";
+       private const string sdkVersion = "SDK_NET_3.0.1562";
 
         /// <summary>
         /// Client constructor.

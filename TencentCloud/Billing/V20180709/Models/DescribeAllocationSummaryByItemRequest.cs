@@ -107,13 +107,13 @@ namespace TencentCloud.Billing.V20180709.Models
         public string[] ProductCodes{ get; set; }
 
         /// <summary>
-        /// <p>地域ID，用作筛选</p>
+        /// <p>地域ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Region 地域筛选列表获取，或在控制台地域列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegionIds")]
         public string[] RegionIds{ get; set; }
 
         /// <summary>
-        /// <p>可用区ID，用作筛选</p>
+        /// <p>可用区ID，用作筛选。可通过 DescribeAllocationBillConditions 接口返回的 Zone 可用区筛选列表获取，或在控制台可用区列表查看</p><p>取值参考：<a href="https://cloud.tencent.com/document/api/555/104185">DescribeAllocationBillConditions</a></p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneIds")]
         public string[] ZoneIds{ get; set; }

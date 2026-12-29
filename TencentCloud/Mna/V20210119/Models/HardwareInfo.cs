@@ -23,93 +23,118 @@ namespace TencentCloud.Mna.V20210119.Models
     {
         
         /// <summary>
-        /// 设备ID
+        /// <p>设备ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceId")]
         public string DeviceId{ get; set; }
 
         /// <summary>
-        /// 设备名称
+        /// <p>设备名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
-        /// 激活时间
+        /// <p>激活时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ActiveTime")]
         public string ActiveTime{ get; set; }
 
         /// <summary>
-        /// 最后在线时间
+        /// <p>最后在线时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LastOnlineTime")]
         public string LastOnlineTime{ get; set; }
 
         /// <summary>
-        /// 备注
+        /// <p>备注</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 厂商备注
+        /// <p>厂商备注</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VendorDescription")]
         public string VendorDescription{ get; set; }
 
         /// <summary>
-        /// license计费模式： 1，租户月付费 2，厂商月付费 3，license永久授权
-        /// 注：后续将废弃此参数，新接入请使用LicensePayMode和Payer
+        /// <p>license计费模式： 1，租户月付费 2，厂商月付费 3，license永久授权<br>注：后续将废弃此参数，新接入请使用LicensePayMode和Payer</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LicenseChargingMode")]
         public long? LicenseChargingMode{ get; set; }
 
         /// <summary>
-        /// 创建时间
+        /// <p>创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 硬件序列号
+        /// <p>硬件序列号</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SN")]
         public string SN{ get; set; }
 
         /// <summary>
-        /// license授权有效期 
-        /// 0：月度授权 
-        /// 1：永久授权
+        /// <p>license授权有效期<br>0：月度授权<br>1：永久授权</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LicensePayMode")]
         public long? LicensePayMode{ get; set; }
 
         /// <summary>
-        /// 付费方 
-        /// 0：客户付费 
-        /// 1：厂商付费
+        /// <p>付费方<br>0：客户付费<br>1：厂商付费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Payer")]
         public long? Payer{ get; set; }
 
         /// <summary>
-        /// 设备分组ID
+        /// <p>设备分组ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GroupId")]
         public string GroupId{ get; set; }
 
         /// <summary>
-        /// 设备分组名称
+        /// <p>设备分组名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("GroupName")]
         public string GroupName{ get; set; }
 
         /// <summary>
-        /// 设备无流量包处理方式，0: 按量付费，1: 截断加速	
+        /// <p>设备无流量包处理方式，0: 按量付费，1: 截断加速</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FlowTrunc")]
         public long? FlowTrunc{ get; set; }
+
+        /// <summary>
+        /// <p>厂商设备ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HardwareId")]
+        public string HardwareId{ get; set; }
+
+        /// <summary>
+        /// <p>接入环境</p><p>枚举值：</p><ul><li>0： 公有云网关</li><li>1： 自有网关</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AccessScope")]
+        public ulong? AccessScope{ get; set; }
+
+        /// <summary>
+        /// <p>生效的可接入自有网关集群 ID 列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AllowedClusterIds")]
+        public string[] AllowedClusterIds{ get; set; }
+
+        /// <summary>
+        /// <p>可接入集群配置来源</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AccessClustersSource")]
+        public string AccessClustersSource{ get; set; }
+
+        /// <summary>
+        /// <p>可接入网关地域</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AllowedRegions")]
+        public string[] AllowedRegions{ get; set; }
 
 
         /// <summary>
@@ -131,6 +156,11 @@ namespace TencentCloud.Mna.V20210119.Models
             this.SetParamSimple(map, prefix + "GroupId", this.GroupId);
             this.SetParamSimple(map, prefix + "GroupName", this.GroupName);
             this.SetParamSimple(map, prefix + "FlowTrunc", this.FlowTrunc);
+            this.SetParamSimple(map, prefix + "HardwareId", this.HardwareId);
+            this.SetParamSimple(map, prefix + "AccessScope", this.AccessScope);
+            this.SetParamArraySimple(map, prefix + "AllowedClusterIds.", this.AllowedClusterIds);
+            this.SetParamSimple(map, prefix + "AccessClustersSource", this.AccessClustersSource);
+            this.SetParamArraySimple(map, prefix + "AllowedRegions.", this.AllowedRegions);
         }
     }
 }

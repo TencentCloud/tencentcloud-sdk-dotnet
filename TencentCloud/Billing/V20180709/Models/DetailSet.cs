@@ -29,7 +29,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string Domain{ get; set; }
 
         /// <summary>
-        /// 使用数据明细
+        /// <p>使用数据明细</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DetailPoints")]
         public DetailPoint[] DetailPoints{ get; set; }

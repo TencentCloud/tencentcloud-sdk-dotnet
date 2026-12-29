@@ -35,52 +35,52 @@ namespace TencentCloud.Tse.V20201207.Models
         public string Name{ get; set; }
 
         /// <summary>
-        /// <p>无</p>
+        /// <p>HTTP 方法列表。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Methods")]
         public string[] Methods{ get; set; }
 
         /// <summary>
-        /// <p>无</p>
+        /// <p>路径列表。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Paths")]
         public string[] Paths{ get; set; }
 
         /// <summary>
-        /// <p>无</p>
+        /// <p>域名列表。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Hosts")]
         public string[] Hosts{ get; set; }
 
         /// <summary>
-        /// <p>无</p>
+        /// <p>协议列表。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Protocols")]
         public string[] Protocols{ get; set; }
 
         /// <summary>
-        /// <p>无</p>
+        /// <p>是否保留 Host 头。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PreserveHost")]
         public bool? PreserveHost{ get; set; }
 
         /// <summary>
-        /// <p>无</p>
+        /// <p>HTTPS 重定向状态码。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HttpsRedirectStatusCode")]
         public long? HttpsRedirectStatusCode{ get; set; }
 
         /// <summary>
-        /// <p>无</p>
+        /// <p>是否去除匹配的路径前缀。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StripPath")]
         public bool? StripPath{ get; set; }
 
         /// <summary>
-        /// <p>无</p>
+        /// <p>创建时间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
@@ -112,7 +112,7 @@ namespace TencentCloud.Tse.V20201207.Models
         public ulong?[] DestinationPorts{ get; set; }
 
         /// <summary>
-        /// <p>路由的Headers</p>
+        /// <p>路由匹配的 Headers 键值列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Headers")]
         public KVMapping[] Headers{ get; set; }
@@ -166,6 +166,19 @@ namespace TencentCloud.Tse.V20201207.Models
         [Newtonsoft.Json.JsonProperty("TimeoutSource")]
         public string TimeoutSource{ get; set; }
 
+        /// <summary>
+        /// <p>路由各 Host 的证书状态列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HostCerts")]
+        public HostCertStatus[] HostCerts{ get; set; }
+
+        /// <summary>
+        /// <p>熔断标识：路由 route/inherited，服务 service；空串/缺失=无标识</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BreakerBadge")]
+        public string BreakerBadge{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -195,6 +208,8 @@ namespace TencentCloud.Tse.V20201207.Models
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
             this.SetParamSimple(map, prefix + "Timeout", this.Timeout);
             this.SetParamSimple(map, prefix + "TimeoutSource", this.TimeoutSource);
+            this.SetParamArrayObj(map, prefix + "HostCerts.", this.HostCerts);
+            this.SetParamSimple(map, prefix + "BreakerBadge", this.BreakerBadge);
         }
     }
 }

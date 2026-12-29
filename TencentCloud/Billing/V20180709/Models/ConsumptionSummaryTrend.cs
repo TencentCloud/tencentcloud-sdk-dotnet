@@ -29,7 +29,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string Type{ get; set; }
 
         /// <summary>
-        /// 趋势值，Type为none是该字段值为null
+        /// <p>环比变化率，单位：%（百分比），取绝对值并保留两位小数</p><p>趋势值，Type为none时该字段值为null</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }

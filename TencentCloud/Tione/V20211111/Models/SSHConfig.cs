@@ -65,6 +65,25 @@ namespace TencentCloud.Tione.V20211111.Models
         public PodSSHInfo PodSSHInfo{ get; set; }
 
         /// <summary>
+        /// <p>VPC内访问信息</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VpcSSHInfoList")]
+        public VpcSSHInfo[] VpcSSHInfoList{ get; set; }
+
+        /// <summary>
+        /// <p>SSH登陆时系统用户名称</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SSHUserName")]
+        public string SSHUserName{ get; set; }
+
+        /// <summary>
+        /// <p>共享网关SSH登陆IP</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IP")]
+        public string IP{ get; set; }
+
+        /// <summary>
         /// <p>SSH凭证列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UserCredentialIdList")]
@@ -88,6 +107,9 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "LoginCommand", this.LoginCommand);
             this.SetParamSimple(map, prefix + "IsAddressChanged", this.IsAddressChanged);
             this.SetParamObj(map, prefix + "PodSSHInfo.", this.PodSSHInfo);
+            this.SetParamArrayObj(map, prefix + "VpcSSHInfoList.", this.VpcSSHInfoList);
+            this.SetParamSimple(map, prefix + "SSHUserName", this.SSHUserName);
+            this.SetParamSimple(map, prefix + "IP", this.IP);
             this.SetParamArraySimple(map, prefix + "UserCredentialIdList.", this.UserCredentialIdList);
             this.SetParamSimple(map, prefix + "DisableSharedPublicAccess", this.DisableSharedPublicAccess);
         }

@@ -23,11 +23,7 @@ namespace TencentCloud.Billing.V20180709.Models
     {
         
         /// <summary>
-        /// 通知周期,逗号隔开。
-        /// 枚举值:
-        /// 周一:1,
-        /// 周二:2,
-        /// 周天:7
+        /// <p>通知周期，使用数字表示星期几（1-7），多个用逗号隔开</p><p>枚举值：</p><ul><li>1： 周一</li><li>2： 周二</li><li>3： 周三</li><li>4： 周四</li><li>5： 周五</li><li>6： 周六</li><li>7： 周日</li></ul>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WeekDays")]
@@ -81,7 +77,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string StartTime{ get; set; }
 
         /// <summary>
-        /// id
+        /// <p>预算提醒配置记录 ID（唯一标识）</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]

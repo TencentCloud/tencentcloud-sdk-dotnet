@@ -125,7 +125,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public float? RemainValue{ get; set; }
 
         /// <summary>
-        /// sdkAppId
+        /// <p>应用/资源实例 ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SdkAppId")]
         public string SdkAppId{ get; set; }

@@ -23,19 +23,19 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
     {
         
         /// <summary>
-        /// 产品ID。
+        /// <p>产品ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ProductId")]
         public string ProductId{ get; set; }
 
         /// <summary>
-        /// 设备名称。
+        /// <p>设备名称。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceName")]
         public string DeviceName{ get; set; }
 
         /// <summary>
-        /// 是否删除绑定设备
+        /// <p>是否删除绑定设备</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ForceDelete")]
         public bool? ForceDelete{ get; set; }

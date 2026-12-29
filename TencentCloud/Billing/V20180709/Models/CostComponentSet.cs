@@ -59,7 +59,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string UsedAmountUnit{ get; set; }
 
         /// <summary>
-        /// <p>原价</p>
+        /// <p>原价，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Cost")]
         public string Cost{ get; set; }
@@ -71,25 +71,25 @@ namespace TencentCloud.Billing.V20180709.Models
         public string Discount{ get; set; }
 
         /// <summary>
-        /// <p>折后价</p>
+        /// <p>折后价，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealCost")]
         public string RealCost{ get; set; }
 
         /// <summary>
-        /// <p>代金券支付金额</p>
+        /// <p>代金券支付金额，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
-        /// <p>现金支付金额</p>
+        /// <p>现金支付金额，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
-        /// <p>赠送金支付金额</p>
+        /// <p>赠送金支付金额，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }

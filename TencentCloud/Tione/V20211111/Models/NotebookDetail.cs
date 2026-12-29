@@ -283,6 +283,13 @@ namespace TencentCloud.Tione.V20211111.Models
         public GooseFS VolumeSourceGooseFS{ get; set; }
 
         /// <summary>
+        /// <p>告警信息</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Warnings")]
+        public Warning[] Warnings{ get; set; }
+
+        /// <summary>
         /// <p>子用户ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubUin")]
@@ -314,6 +321,31 @@ namespace TencentCloud.Tione.V20211111.Models
         public string AppId{ get; set; }
 
         /// <summary>
+        /// <p>自定义环境变量</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Envs")]
+        public EnvVar[] Envs{ get; set; }
+
+        /// <summary>
+        /// <p>自定义端口暴露</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ExposePortConfig")]
+        public ExposePortConfig ExposePortConfig{ get; set; }
+
+        /// <summary>
+        /// <p>系统盘信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SystemDiskConfig")]
+        public SystemDiskConfig SystemDiskConfig{ get; set; }
+
+        /// <summary>
+        /// <p>项目ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TiProjectId")]
+        public string TiProjectId{ get; set; }
+
+        /// <summary>
         /// <p>描述</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
@@ -321,10 +353,64 @@ namespace TencentCloud.Tione.V20211111.Models
         public string Description{ get; set; }
 
         /// <summary>
+        /// <p>Isaac Sim GUI 配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsaacSimConfig")]
+        public IsaacSimConfig IsaacSimConfig{ get; set; }
+
+        /// <summary>
+        /// <p>运行记录列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RunRecords")]
+        public NotebookRunRecord[] RunRecords{ get; set; }
+
+        /// <summary>
         /// <p>最后操作者信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LatestOperatorInfo")]
         public OperatorInfo LatestOperatorInfo{ get; set; }
+
+        /// <summary>
+        /// <p>Worker配置</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WorkerConfig")]
+        public WorkerConfig WorkerConfig{ get; set; }
+
+        /// <summary>
+        /// <p>是否有 worker 实例</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HasWorkerInstance")]
+        public bool? HasWorkerInstance{ get; set; }
+
+        /// <summary>
+        /// <p>错误标题说明</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FailureTitle")]
+        public string FailureTitle{ get; set; }
+
+        /// <summary>
+        /// <p>发生错误的实例 ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FailureInstanceIds")]
+        public string[] FailureInstanceIds{ get; set; }
+
+        /// <summary>
+        /// <p>开发机调度策略</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SchedulePolicy")]
+        public NotebookSchedulePolicy SchedulePolicy{ get; set; }
+
+        /// <summary>
+        /// <p>开始排队时间</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("StartScheduleTime")]
+        public string StartScheduleTime{ get; set; }
+
+        /// <summary>
+        /// <p>资源供应属性</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ResourceSupplyAttribute")]
+        public ResourceSupplyAttribute ResourceSupplyAttribute{ get; set; }
 
 
         /// <summary>
@@ -371,13 +457,27 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "ImageType", this.ImageType);
             this.SetParamObj(map, prefix + "SSHConfig.", this.SSHConfig);
             this.SetParamObj(map, prefix + "VolumeSourceGooseFS.", this.VolumeSourceGooseFS);
+            this.SetParamArrayObj(map, prefix + "Warnings.", this.Warnings);
             this.SetParamSimple(map, prefix + "SubUin", this.SubUin);
             this.SetParamSimple(map, prefix + "ResourceGroupInstanceId", this.ResourceGroupInstanceId);
             this.SetParamSimple(map, prefix + "SubUinName", this.SubUinName);
             this.SetParamSimple(map, prefix + "JobCreateTime", this.JobCreateTime);
             this.SetParamSimple(map, prefix + "AppId", this.AppId);
+            this.SetParamArrayObj(map, prefix + "Envs.", this.Envs);
+            this.SetParamObj(map, prefix + "ExposePortConfig.", this.ExposePortConfig);
+            this.SetParamObj(map, prefix + "SystemDiskConfig.", this.SystemDiskConfig);
+            this.SetParamSimple(map, prefix + "TiProjectId", this.TiProjectId);
             this.SetParamSimple(map, prefix + "Description", this.Description);
+            this.SetParamObj(map, prefix + "IsaacSimConfig.", this.IsaacSimConfig);
+            this.SetParamArrayObj(map, prefix + "RunRecords.", this.RunRecords);
             this.SetParamObj(map, prefix + "LatestOperatorInfo.", this.LatestOperatorInfo);
+            this.SetParamObj(map, prefix + "WorkerConfig.", this.WorkerConfig);
+            this.SetParamSimple(map, prefix + "HasWorkerInstance", this.HasWorkerInstance);
+            this.SetParamSimple(map, prefix + "FailureTitle", this.FailureTitle);
+            this.SetParamArraySimple(map, prefix + "FailureInstanceIds.", this.FailureInstanceIds);
+            this.SetParamObj(map, prefix + "SchedulePolicy.", this.SchedulePolicy);
+            this.SetParamSimple(map, prefix + "StartScheduleTime", this.StartScheduleTime);
+            this.SetParamObj(map, prefix + "ResourceSupplyAttribute.", this.ResourceSupplyAttribute);
         }
     }
 }

@@ -23,53 +23,67 @@ namespace TencentCloud.Cngw.V20230418.Models
     {
         
         /// <summary>
-        /// 服务ID
+        /// <p>服务ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ID")]
         public string ID{ get; set; }
 
         /// <summary>
-        /// 创建时间
+        /// <p>创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreatedTime")]
         public string CreatedTime{ get; set; }
 
         /// <summary>
-        /// 是否可编辑
+        /// <p>是否可编辑</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Editable")]
         public bool? Editable{ get; set; }
 
         /// <summary>
-        /// 服务名字
+        /// <p>服务名字</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
 
         /// <summary>
-        /// 请求路径
+        /// <p>请求路径</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
         /// <summary>
-        /// 标签
+        /// <p>标签</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public string[] Tags{ get; set; }
 
         /// <summary>
-        /// 后端配置
+        /// <p>后端配置</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpstreamInfo")]
         public KongUpstreamInfo UpstreamInfo{ get; set; }
 
         /// <summary>
-        /// 后端类型
+        /// <p>后端类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpstreamType")]
         public string UpstreamType{ get; set; }
+
+        /// <summary>
+        /// <p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BreakerBadge")]
+        public string BreakerBadge{ get; set; }
+
+        /// <summary>
+        /// <p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FallbackTargetBadge")]
+        public string FallbackTargetBadge{ get; set; }
 
 
         /// <summary>
@@ -85,6 +99,8 @@ namespace TencentCloud.Cngw.V20230418.Models
             this.SetParamArraySimple(map, prefix + "Tags.", this.Tags);
             this.SetParamObj(map, prefix + "UpstreamInfo.", this.UpstreamInfo);
             this.SetParamSimple(map, prefix + "UpstreamType", this.UpstreamType);
+            this.SetParamSimple(map, prefix + "BreakerBadge", this.BreakerBadge);
+            this.SetParamSimple(map, prefix + "FallbackTargetBadge", this.FallbackTargetBadge);
         }
     }
 }

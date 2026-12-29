@@ -23,34 +23,19 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// 过滤项。目前支持以下搜索条件：
-        /// 
-        /// 包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id
-        /// 
-        /// 等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；
-        /// 
-        /// 等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；
-        /// 
-        /// 范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。
+        /// <p>过滤项。目前支持以下搜索条件：</p><p>包含、不包含、包含（分词维度）、不包含（分词维度）: sql - SQL详情；alarmLevel - 告警等级；ruleTemplateId - 规则模板Id</p><p>等于、不等于、包含、不包含： host - 客户端地址； user - 用户名； dbName - 数据库名称；</p><p>等于、不等于： sqlType - SQL类型； errCode - 错误码； threadId - 线程ID；</p><p>范围搜索（时间类型统一为微秒）： execTime - 执行时间； lockWaitTime - 执行时间； ioWaitTime - IO等待时间； trxLivingTime - 事务持续时间； cpuTime - cpu时间； checkRows - 扫描行数； affectRows - 影响行数； sentRows - 返回行数。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Type")]
         public string Type{ get; set; }
 
         /// <summary>
-        /// 过滤条件。支持以下条件：
-        /// WINC-包含（分词维度），
-        /// WEXC-不包含（分词维度）,
-        /// INC - 包含,
-        /// EXC - 不包含,
-        /// EQS - 等于,
-        /// NEQ - 不等于,
-        /// RA - 范围。
+        /// <p>过滤条件。支持以下条件：<br>WINC-包含（分词维度），<br>WEXC-不包含（分词维度）,<br>INC - 包含,<br>EXC - 不包含,<br>EQS - 等于,<br>NEQ - 不等于,<br>RA - 范围。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Compare")]
         public string Compare{ get; set; }
 
         /// <summary>
-        /// 过滤的值。反向查询时，多个值之前是且的关系，正向查询多个值是或的关系。
+        /// <p>过滤的值。反向查询时，多个值之间是且的关系；正向查询时，多个值之间是或的关系。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string[] Value{ get; set; }

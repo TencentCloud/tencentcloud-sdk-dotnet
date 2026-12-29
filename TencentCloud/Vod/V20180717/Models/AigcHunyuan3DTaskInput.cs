@@ -23,6 +23,12 @@ namespace TencentCloud.Vod.V20180717.Models
     {
         
         /// <summary>
+        /// <p>指定模型版本。</p><p>枚举值：</p><ul><li>3.1： 混元 v3.1 系列。</li><li>3.6： 混元 v3.6 旗舰版，支持 1000 至 2000000 面，纹理支持 2k/4k/8k（默认 4k）。</li><li>3.6-flash： 混元 v3.6 极速版，支持 1000 至 2000000 面，纹理支持 2k/4k（默认 2k），生成速度约为旗舰版 1/3。</li></ul><p>默认值：3.1</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ModelVersion")]
+        public string ModelVersion{ get; set; }
+
+        /// <summary>
         /// <p>生成 3D 的参考图片信息。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ImageInfos")]
@@ -94,12 +100,61 @@ namespace TencentCloud.Vod.V20180717.Models
         [Newtonsoft.Json.JsonProperty("OutputConfig")]
         public AigcHunyuan3DOutputConfig OutputConfig{ get; set; }
 
+        /// <summary>
+        /// <p>是否按 FaceCount 强制生成面数。</p><p>枚举值：</p><ul><li>Enabled： 强制。</li><li>Disabled： 不强制。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Geometry（text2geometry / image2geometry / views2geometry）场景；3.1 与 Texture 场景不生效。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FaceStrictMode")]
+        public string FaceStrictMode{ get; set; }
+
+        /// <summary>
+        /// <p>纹理贴图偏好，是否优先减少接缝。</p><p>枚举值：</p><ul><li>Enabled： 优先减少接缝。</li><li>Disabled： 优先保留细节。</li></ul><p>默认值：Disabled</p><p>支持范围：3.6 / 3.6-flash 的 Normal（text2gen / image2gen / views2gen）与 Texture（image2texture / views2texture）场景；Geometry 场景不生效。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SeamLess")]
+        public string SeamLess{ get; set; }
+
+        /// <summary>
+        /// <p>纹理贴图分辨率，可选值：2k、4k、8k。支持范围：3.6 支持 2k/4k/8k，默认 4k；3.6-flash 支持 2k/4k，默认 2k，不支持 8k。仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TexRes")]
+        public string TexRes{ get; set; }
+
+        /// <summary>
+        /// <p>纹理贴图格式，可选值：png、jpeg、jpg、webp，默认 jpeg。支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TexFmt")]
+        public string TexFmt{ get; set; }
+
+        /// <summary>
+        /// <p>是否将输入图中的光照效果烘焙到贴图。</p><p>枚举值：</p><ul><li>Enabled： 保留原图光影。</li><li>Disabled： 去除光照生成固有色贴图。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 Normal 与 Texture 场景支持；Geometry 场景不生效。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BakeLighting")]
+        public string BakeLighting{ get; set; }
+
+        /// <summary>
+        /// <p>AO（环境光遮蔽）强度。</p><p>取值范围：[0, 1]</p><p>默认值：0</p><p>支持范围：3.6 为 views2gen（Normal）与 views2texture；3.6-flash 为 text2gen / image2gen / views2gen（Normal）与 image2texture / views2texture。Geometry 及其他模型不生效。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AoStrength")]
+        public float? AoStrength{ get; set; }
+
+        /// <summary>
+        /// <p>是否额外输出 RMA 贴图。</p><p>枚举值：</p><ul><li>Enabled： 输出。</li><li>Disabled： 不输出。</li></ul><p>默认值：Disabled</p><p>支持范围：仅 3.6 / 3.6-flash 的 image2texture / views2texture 支持；其他模型不生效。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("AddRma")]
+        public string AddRma{ get; set; }
+
+        /// <summary>
+        /// <p>业务自定义水印内容，生成在图片右下角。去除换行和空格后最多 16 个字符。支持范围：3.6 / 3.6-flash 的 gen（Normal：text2gen / image2gen / views2gen）、text2geometry 及 image2texture / views2texture；image2geometry / views2geometry 不支持。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Footnote")]
+        public string Footnote{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamSimple(map, prefix + "ModelVersion", this.ModelVersion);
             this.SetParamArrayObj(map, prefix + "ImageInfos.", this.ImageInfos);
             this.SetParamArrayObj(map, prefix + "MultiViewImageInfos.", this.MultiViewImageInfos);
             this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
@@ -112,6 +167,14 @@ namespace TencentCloud.Vod.V20180717.Models
             this.SetParamSimple(map, prefix + "Seed", this.Seed);
             this.SetParamSimple(map, prefix + "Style", this.Style);
             this.SetParamObj(map, prefix + "OutputConfig.", this.OutputConfig);
+            this.SetParamSimple(map, prefix + "FaceStrictMode", this.FaceStrictMode);
+            this.SetParamSimple(map, prefix + "SeamLess", this.SeamLess);
+            this.SetParamSimple(map, prefix + "TexRes", this.TexRes);
+            this.SetParamSimple(map, prefix + "TexFmt", this.TexFmt);
+            this.SetParamSimple(map, prefix + "BakeLighting", this.BakeLighting);
+            this.SetParamSimple(map, prefix + "AoStrength", this.AoStrength);
+            this.SetParamSimple(map, prefix + "AddRma", this.AddRma);
+            this.SetParamSimple(map, prefix + "Footnote", this.Footnote);
         }
     }
 }

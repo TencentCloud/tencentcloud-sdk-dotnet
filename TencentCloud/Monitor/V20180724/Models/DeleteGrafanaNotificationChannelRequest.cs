@@ -23,16 +23,23 @@ namespace TencentCloud.Monitor.V20180724.Models
     {
         
         /// <summary>
-        /// <p>通道 ID 数组。例如：nchannel-abcd1234，通过 DescribeGrafanaChannels 获取</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("ChannelIDs")]
-        public string[] ChannelIDs{ get; set; }
-
-        /// <summary>
         /// <p>Grafana 实例 ID，例如：grafana-abcdefgh</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
+
+        /// <summary>
+        /// <p>通道 ID 数组</p><p>通过 DescribeGrafanaChannels 获取</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ChannelIDs")]
+        [System.Obsolete]
+        public string[] ChannelIDs{ get; set; }
+
+        /// <summary>
+        /// <p>通道 ID 数组</p><p>通过 DescribeGrafanaChannels 获取</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ChannelIds")]
+        public string[] ChannelIds{ get; set; }
 
 
         /// <summary>
@@ -40,8 +47,9 @@ namespace TencentCloud.Monitor.V20180724.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamArraySimple(map, prefix + "ChannelIDs.", this.ChannelIDs);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
+            this.SetParamArraySimple(map, prefix + "ChannelIDs.", this.ChannelIDs);
+            this.SetParamArraySimple(map, prefix + "ChannelIds.", this.ChannelIds);
         }
     }
 }

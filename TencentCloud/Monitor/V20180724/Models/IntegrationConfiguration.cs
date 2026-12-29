@@ -64,6 +64,20 @@ namespace TencentCloud.Monitor.V20180724.Models
         [Newtonsoft.Json.JsonProperty("GrafanaDashboardURL")]
         public string GrafanaDashboardURL{ get; set; }
 
+        /// <summary>
+        /// <p>Target名</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MonitorName")]
+        public string MonitorName{ get; set; }
+
+        /// <summary>
+        /// <p>监控类型。值包括 PodMonitor、ServiceMonitor、Probe、RawJob</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MonitorType")]
+        public string MonitorType{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -77,6 +91,8 @@ namespace TencentCloud.Monitor.V20180724.Models
             this.SetParamSimple(map, prefix + "Category", this.Category);
             this.SetParamSimple(map, prefix + "InstanceDesc", this.InstanceDesc);
             this.SetParamSimple(map, prefix + "GrafanaDashboardURL", this.GrafanaDashboardURL);
+            this.SetParamSimple(map, prefix + "MonitorName", this.MonitorName);
+            this.SetParamSimple(map, prefix + "MonitorType", this.MonitorType);
         }
     }
 }

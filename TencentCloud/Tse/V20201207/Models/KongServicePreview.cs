@@ -71,6 +71,20 @@ namespace TencentCloud.Tse.V20201207.Models
         [Newtonsoft.Json.JsonProperty("Path")]
         public string Path{ get; set; }
 
+        /// <summary>
+        /// <p>该服务是否有服务级熔断策略。service=有，前端显示 [熔断]；空字符串=无，不显示</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BreakerBadge")]
+        public string BreakerBadge{ get; set; }
+
+        /// <summary>
+        /// <p>该服务是否被别的熔断策略当作降级目标。referenced=被至少一个策略引用，前端显示 [降级目标]；空字符串=没有被引用，不显示</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FallbackTargetBadge")]
+        public string FallbackTargetBadge{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -85,6 +99,8 @@ namespace TencentCloud.Tse.V20201207.Models
             this.SetParamSimple(map, prefix + "CreatedTime", this.CreatedTime);
             this.SetParamSimple(map, prefix + "Editable", this.Editable);
             this.SetParamSimple(map, prefix + "Path", this.Path);
+            this.SetParamSimple(map, prefix + "BreakerBadge", this.BreakerBadge);
+            this.SetParamSimple(map, prefix + "FallbackTargetBadge", this.FallbackTargetBadge);
         }
     }
 }

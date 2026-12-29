@@ -23,103 +23,110 @@ namespace TencentCloud.Cdwpg.V20201230.Models
     {
         
         /// <summary>
-        /// ID
+        /// <p>ID</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ID")]
+        [System.Obsolete]
         public long? ID{ get; set; }
 
         /// <summary>
-        /// 集群Id
+        /// <p>Id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Id")]
+        public long? Id{ get; set; }
+
+        /// <summary>
+        /// <p>集群Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 集群名字
+        /// <p>集群名字</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
-        /// 内核版本
+        /// <p>内核版本</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Version")]
         public string Version{ get; set; }
 
         /// <summary>
-        /// 地域
+        /// <p>地域</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Region")]
         public string Region{ get; set; }
 
         /// <summary>
-        /// 地域Id
+        /// <p>地域Id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegionId")]
         public long? RegionId{ get; set; }
 
         /// <summary>
-        /// 地域详情
+        /// <p>地域详情</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RegionDesc")]
         public string RegionDesc{ get; set; }
 
         /// <summary>
-        /// 地区
+        /// <p>地区</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Zone")]
         public string Zone{ get; set; }
 
         /// <summary>
-        /// 地区id
+        /// <p>地区id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneId")]
         public long? ZoneId{ get; set; }
 
         /// <summary>
-        /// 地区详情
+        /// <p>地区详情</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ZoneDesc")]
         public string ZoneDesc{ get; set; }
 
         /// <summary>
-        /// 私有网络
+        /// <p>私有网络</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// 子网
+        /// <p>子网</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// 开始时间
+        /// <p>开始时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
         public string CreateTime{ get; set; }
 
         /// <summary>
-        /// 过期时间
+        /// <p>过期时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExpireTime")]
         public string ExpireTime{ get; set; }
 
         /// <summary>
-        /// 访问地址
+        /// <p>访问地址</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AccessInfo")]
         public string AccessInfo{ get; set; }
 
         /// <summary>
-        /// 计费方式
+        /// <p>计费方式</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PayMode")]
         public string PayMode{ get; set; }
 
         /// <summary>
-        /// 自动续费
+        /// <p>自动续费</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RenewFlag")]
         public bool? RenewFlag{ get; set; }
@@ -131,6 +138,7 @@ namespace TencentCloud.Cdwpg.V20201230.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "ID", this.ID);
+            this.SetParamSimple(map, prefix + "Id", this.Id);
             this.SetParamSimple(map, prefix + "InstanceId", this.InstanceId);
             this.SetParamSimple(map, prefix + "InstanceName", this.InstanceName);
             this.SetParamSimple(map, prefix + "Version", this.Version);

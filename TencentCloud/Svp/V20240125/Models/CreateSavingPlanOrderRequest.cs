@@ -35,7 +35,7 @@ namespace TencentCloud.Svp.V20240125.Models
         public long? ZoneId{ get; set; }
 
         /// <summary>
-        /// <p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预费</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
+        /// <p>预付费类型</p><p>枚举值：</p><ul><li>1： 全预付</li><li>2： 部分预付</li><li>3： 不预付</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PrePayType")]
         public string PrePayType{ get; set; }
@@ -77,7 +77,7 @@ namespace TencentCloud.Svp.V20240125.Models
         public string ClientToken{ get; set; }
 
         /// <summary>
-        /// <p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写是默认是小时结算包</p>
+        /// <p>节省计划结算类型</p><p>枚举值：</p><ul><li>1： 小时结算包</li><li>2： 日结算包</li><li>3： 月结算包</li></ul><p>默认值：1</p><p>不填写时默认为小时结算包</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CommitmentPeriod")]
         public long? CommitmentPeriod{ get; set; }

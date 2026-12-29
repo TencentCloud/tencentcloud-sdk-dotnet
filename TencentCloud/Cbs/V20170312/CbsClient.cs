@@ -25,7 +25,7 @@ namespace TencentCloud.Cbs.V20170312
 
        private const string endpoint = "cbs.tencentcloudapi.com";
        private const string version = "2017-03-12";
-       private const string sdkVersion = "SDK_NET_3.0.1558";
+       private const string sdkVersion = "SDK_NET_3.0.1562";
 
         /// <summary>
         /// Client constructor.
@@ -457,6 +457,27 @@ namespace TencentCloud.Cbs.V20170312
         }
 
         /// <summary>
+        /// 本接口(DeleteDiskSecurityConfigurations)用于删除用户云盘安全配置
+        /// </summary>
+        /// <param name="req"><see cref="DeleteDiskSecurityConfigurationsRequest"/></param>
+        /// <returns><see cref="DeleteDiskSecurityConfigurationsResponse"/></returns>
+        public Task<DeleteDiskSecurityConfigurationsResponse> DeleteDiskSecurityConfigurations(DeleteDiskSecurityConfigurationsRequest req)
+        {
+            return InternalRequestAsync<DeleteDiskSecurityConfigurationsResponse>(req, "DeleteDiskSecurityConfigurations");
+        }
+
+        /// <summary>
+        /// 本接口(DeleteDiskSecurityConfigurations)用于删除用户云盘安全配置
+        /// </summary>
+        /// <param name="req"><see cref="DeleteDiskSecurityConfigurationsRequest"/></param>
+        /// <returns><see cref="DeleteDiskSecurityConfigurationsResponse"/></returns>
+        public DeleteDiskSecurityConfigurationsResponse DeleteDiskSecurityConfigurationsSync(DeleteDiskSecurityConfigurationsRequest req)
+        {
+            return InternalRequestAsync<DeleteDiskSecurityConfigurationsResponse>(req, "DeleteDiskSecurityConfigurations")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口（DeleteSnapshotGroup）用于删除快照组，一次调用仅支持删除一个快照组。
         /// * 默认会删除快照组内的所有快照；
         /// * 如果快照组内的快照有关联镜像，则删除失败，所有快照均不会删除；如果需要同时删除快照绑定的镜像，可传入参数DeleteBindImages等于true。
@@ -622,6 +643,27 @@ namespace TencentCloud.Cbs.V20170312
         public DescribeDiskConfigQuotaResponse DescribeDiskConfigQuotaSync(DescribeDiskConfigQuotaRequest req)
         {
             return InternalRequestAsync<DescribeDiskConfigQuotaResponse>(req, "DescribeDiskConfigQuota")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口(DescribeDiskSecurityConfigurations)用来查询用户云硬盘安全配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDiskSecurityConfigurationsRequest"/></param>
+        /// <returns><see cref="DescribeDiskSecurityConfigurationsResponse"/></returns>
+        public Task<DescribeDiskSecurityConfigurationsResponse> DescribeDiskSecurityConfigurations(DescribeDiskSecurityConfigurationsRequest req)
+        {
+            return InternalRequestAsync<DescribeDiskSecurityConfigurationsResponse>(req, "DescribeDiskSecurityConfigurations");
+        }
+
+        /// <summary>
+        /// 本接口(DescribeDiskSecurityConfigurations)用来查询用户云硬盘安全配置
+        /// </summary>
+        /// <param name="req"><see cref="DescribeDiskSecurityConfigurationsRequest"/></param>
+        /// <returns><see cref="DescribeDiskSecurityConfigurationsResponse"/></returns>
+        public DescribeDiskSecurityConfigurationsResponse DescribeDiskSecurityConfigurationsSync(DescribeDiskSecurityConfigurationsRequest req)
+        {
+            return InternalRequestAsync<DescribeDiskSecurityConfigurationsResponse>(req, "DescribeDiskSecurityConfigurations")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1217,6 +1259,27 @@ namespace TencentCloud.Cbs.V20170312
         public ModifyDiskExtraPerformanceResponse ModifyDiskExtraPerformanceSync(ModifyDiskExtraPerformanceRequest req)
         {
             return InternalRequestAsync<ModifyDiskExtraPerformanceResponse>(req, "ModifyDiskExtraPerformance")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口(ModifyDiskSecurityConfigurations)用于修改云硬盘安全配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDiskSecurityConfigurationsRequest"/></param>
+        /// <returns><see cref="ModifyDiskSecurityConfigurationsResponse"/></returns>
+        public Task<ModifyDiskSecurityConfigurationsResponse> ModifyDiskSecurityConfigurations(ModifyDiskSecurityConfigurationsRequest req)
+        {
+            return InternalRequestAsync<ModifyDiskSecurityConfigurationsResponse>(req, "ModifyDiskSecurityConfigurations");
+        }
+
+        /// <summary>
+        /// 本接口(ModifyDiskSecurityConfigurations)用于修改云硬盘安全配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyDiskSecurityConfigurationsRequest"/></param>
+        /// <returns><see cref="ModifyDiskSecurityConfigurationsResponse"/></returns>
+        public ModifyDiskSecurityConfigurationsResponse ModifyDiskSecurityConfigurationsSync(ModifyDiskSecurityConfigurationsRequest req)
+        {
+            return InternalRequestAsync<ModifyDiskSecurityConfigurationsResponse>(req, "ModifyDiskSecurityConfigurations")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

@@ -23,22 +23,28 @@ namespace TencentCloud.Cam.V20190116.Models
     {
         
         /// <summary>
-        /// SAML元数据文档
+        /// <p>SAML元数据文档</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SAMLMetadata")]
         public string SAMLMetadata{ get; set; }
 
         /// <summary>
-        /// 状态：0:未设置，11:已开启，2:已禁用
+        /// <p>状态：0:未设置，11:已开启，2:已禁用</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// 辅助域名
+        /// <p>辅助域名</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AuxiliaryDomain")]
         public string AuxiliaryDomain{ get; set; }
+
+        /// <summary>
+        /// <p>SAML身份提供商的 X.509 证书概要信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Certificates")]
+        public IdPMetadataCertificate[] Certificates{ get; set; }
 
         /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
@@ -55,6 +61,7 @@ namespace TencentCloud.Cam.V20190116.Models
             this.SetParamSimple(map, prefix + "SAMLMetadata", this.SAMLMetadata);
             this.SetParamSimple(map, prefix + "Status", this.Status);
             this.SetParamSimple(map, prefix + "AuxiliaryDomain", this.AuxiliaryDomain);
+            this.SetParamArrayObj(map, prefix + "Certificates.", this.Certificates);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

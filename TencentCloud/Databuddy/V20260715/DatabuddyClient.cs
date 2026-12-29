@@ -25,7 +25,7 @@ namespace TencentCloud.Databuddy.V20260715
 
        private const string endpoint = "databuddy.tencentcloudapi.com";
        private const string version = "2026-07-15";
-       private const string sdkVersion = "SDK_NET_3.0.1561";
+       private const string sdkVersion = "SDK_NET_3.0.1562";
 
         /// <summary>
         /// Client constructor.
@@ -1617,7 +1617,7 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
-        /// 终止工作流的运行
+        /// 终止工作流的运行。WorkflowRunIds、KillAllRuns、OnlyKillPendingRuns 三者至少指定一项；同时指定时，按 WorkflowRunIds、KillAllRuns、OnlyKillPendingRuns 的顺序只取第一个生效
         /// </summary>
         /// <param name="req"><see cref="KillWorkflowRunRequest"/></param>
         /// <returns><see cref="KillWorkflowRunResponse"/></returns>
@@ -1627,7 +1627,7 @@ namespace TencentCloud.Databuddy.V20260715
         }
 
         /// <summary>
-        /// 终止工作流的运行
+        /// 终止工作流的运行。WorkflowRunIds、KillAllRuns、OnlyKillPendingRuns 三者至少指定一项；同时指定时，按 WorkflowRunIds、KillAllRuns、OnlyKillPendingRuns 的顺序只取第一个生效
         /// </summary>
         /// <param name="req"><see cref="KillWorkflowRunRequest"/></param>
         /// <returns><see cref="KillWorkflowRunResponse"/></returns>

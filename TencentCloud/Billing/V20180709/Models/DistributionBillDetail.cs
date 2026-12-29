@@ -125,7 +125,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string OperateUin{ get; set; }
 
         /// <summary>
-        /// 标签信息
+        /// <p>标签信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public BillTagInfo[] Tags{ get; set; }
@@ -161,7 +161,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public long? ProjectId{ get; set; }
 
         /// <summary>
-        /// 价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息
+        /// <p>价格属性：该组件除单价、时长外的其他影响折扣定价的属性信息</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PriceInfo")]
         public string[] PriceInfo{ get; set; }

@@ -15,32 +15,30 @@
  * under the License.
  */
 
-namespace TencentCloud.Gme.V20180711.Models
+namespace TencentCloud.Live.V20180801.Models
 {
     using System.Collections.Generic;
 
-    public class CreateAgeDetectTaskRequest : TencentCloud.Common.AbstractModel
+    public class EnhanceAvatarEditingPromptRequest : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 应用id
+        /// <p>通道ID，这里是待编辑的直播流的源ID</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("BizId")]
-        public long? BizId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("ChannelId")]
+        public string ChannelId{ get; set; }
 
         /// <summary>
-        /// 语音检测子任务列表，列表最多支持100个检测子任务。结构体中包含：
-        /// <li>DataId：数据的唯一ID</li>
-        /// <li>Url：数据文件的url，为 urlencode 编码，流式则为拉流地址</li>
+        /// <p>用户写的原始、口语化的编辑要求（自然语言），不是增强后的结果</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Tasks")]
-        public AgeDetectTask[] Tasks{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Prompt")]
+        public string Prompt{ get; set; }
 
         /// <summary>
-        /// 任务结束时gme后台会自动触发回调
+        /// <p>需要提示词增强的图片</p><p>最大只能支持两张</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Callback")]
-        public string Callback{ get; set; }
+        [Newtonsoft.Json.JsonProperty("ImageUrls")]
+        public string[] ImageUrls{ get; set; }
 
 
         /// <summary>
@@ -48,9 +46,9 @@ namespace TencentCloud.Gme.V20180711.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "BizId", this.BizId);
-            this.SetParamArrayObj(map, prefix + "Tasks.", this.Tasks);
-            this.SetParamSimple(map, prefix + "Callback", this.Callback);
+            this.SetParamSimple(map, prefix + "ChannelId", this.ChannelId);
+            this.SetParamSimple(map, prefix + "Prompt", this.Prompt);
+            this.SetParamArraySimple(map, prefix + "ImageUrls.", this.ImageUrls);
         }
     }
 }

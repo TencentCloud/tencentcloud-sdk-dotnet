@@ -29,10 +29,16 @@ namespace TencentCloud.Tcb.V20180608.Models
         public string EnvId{ get; set; }
 
         /// <summary>
-        /// <p>本次要设置的来源集合</p><p>入参限制：SourceType = PUBLIC 时，标识操作公网开关SourceType = VPC 时，通过配置 VPCWhiteList，开启/关闭 VPC 白名单</p>
+        /// <p>本次要设置的来源集合</p><p>入参限制：SourceType = PUBLIC 时，开启/关闭公网访问；SourceType = VPC 时，通过配置 VPCWhiteList，开启/关闭 VPC 白名单</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Sources")]
         public AccessSourceSetting[] Sources{ get; set; }
+
+        /// <summary>
+        /// <p>本次要设置的来源网络集合</p><p>入参限制：SourceNetworkType = PUBLIC 时，开启/关闭公网访问；SourceNetworkType = VPC 时，通过配置 VPCWhiteList，开启/关闭 VPC 白名单</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SourceNetworks")]
+        public AccessSourceSetting[] SourceNetworks{ get; set; }
 
 
         /// <summary>
@@ -42,6 +48,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         {
             this.SetParamSimple(map, prefix + "EnvId", this.EnvId);
             this.SetParamArrayObj(map, prefix + "Sources.", this.Sources);
+            this.SetParamArrayObj(map, prefix + "SourceNetworks.", this.SourceNetworks);
         }
     }
 }

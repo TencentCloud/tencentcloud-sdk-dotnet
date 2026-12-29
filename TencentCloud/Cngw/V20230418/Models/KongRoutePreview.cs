@@ -112,7 +112,7 @@ namespace TencentCloud.Cngw.V20230418.Models
         public ulong?[] DestinationPorts{ get; set; }
 
         /// <summary>
-        /// <p>headers</p>
+        /// <p>路由匹配的 Headers 键值列表</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Headers")]
         public KVMapping[] Headers{ get; set; }
@@ -166,6 +166,19 @@ namespace TencentCloud.Cngw.V20230418.Models
         [Newtonsoft.Json.JsonProperty("TimeoutSource")]
         public string TimeoutSource{ get; set; }
 
+        /// <summary>
+        /// <p>路由各 Host 的证书状态列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("HostCerts")]
+        public HostCertStatus[] HostCerts{ get; set; }
+
+        /// <summary>
+        /// <p>熔断标识：路由 route/inherited，服务 service；空串/缺失=无标识</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("BreakerBadge")]
+        public string BreakerBadge{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -195,6 +208,8 @@ namespace TencentCloud.Cngw.V20230418.Models
             this.SetParamArrayObj(map, prefix + "Tags.", this.Tags);
             this.SetParamSimple(map, prefix + "Timeout", this.Timeout);
             this.SetParamSimple(map, prefix + "TimeoutSource", this.TimeoutSource);
+            this.SetParamArrayObj(map, prefix + "HostCerts.", this.HostCerts);
+            this.SetParamSimple(map, prefix + "BreakerBadge", this.BreakerBadge);
         }
     }
 }

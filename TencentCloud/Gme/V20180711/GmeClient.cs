@@ -25,7 +25,7 @@ namespace TencentCloud.Gme.V20180711
 
        private const string endpoint = "gme.tencentcloudapi.com";
        private const string version = "2018-07-11";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1562";
 
         /// <summary>
         /// Client constructor.
@@ -68,51 +68,6 @@ namespace TencentCloud.Gme.V20180711
         public ControlAIConversationResponse ControlAIConversationSync(ControlAIConversationRequest req)
         {
             return InternalRequestAsync<ControlAIConversationResponse>(req, "ControlAIConversation")
-                .ConfigureAwait(false).GetAwaiter().GetResult();
-        }
-
-        /// <summary>
-        /// 目前该功能底层能力已不具备，不对外提供，目前需要下线，走预下线流程。
-        /// 
-        /// 用于创建年龄语音识别任务的接口，请求频率10次/秒。该接口目前通过白名单开放试用，如有需求，请提交工单申请。
-        /// </br>
-        /// <h4><b>接口功能说明：</b></h4>
-        /// <li>支持对语音文件进行检测，判断是否为未成年人。</li>
-        /// <li>支持批量提交检测子任务。检测子任务列表最多支持100个。</li>
-        /// </br>
-        /// <h4><b>音频文件限制说明：</b></h4>
-        /// <li>音频文件大小限制：10 M</li>
-        /// <li>音频文件时长限制：3分钟</li>
-        /// <li>音频文件格式支持的类型：.wav、.m4a、.amr、.mp3、.aac、.wma、.ogg</li>
-        /// </br>
-        /// </summary>
-        /// <param name="req"><see cref="CreateAgeDetectTaskRequest"/></param>
-        /// <returns><see cref="CreateAgeDetectTaskResponse"/></returns>
-        public Task<CreateAgeDetectTaskResponse> CreateAgeDetectTask(CreateAgeDetectTaskRequest req)
-        {
-            return InternalRequestAsync<CreateAgeDetectTaskResponse>(req, "CreateAgeDetectTask");
-        }
-
-        /// <summary>
-        /// 目前该功能底层能力已不具备，不对外提供，目前需要下线，走预下线流程。
-        /// 
-        /// 用于创建年龄语音识别任务的接口，请求频率10次/秒。该接口目前通过白名单开放试用，如有需求，请提交工单申请。
-        /// </br>
-        /// <h4><b>接口功能说明：</b></h4>
-        /// <li>支持对语音文件进行检测，判断是否为未成年人。</li>
-        /// <li>支持批量提交检测子任务。检测子任务列表最多支持100个。</li>
-        /// </br>
-        /// <h4><b>音频文件限制说明：</b></h4>
-        /// <li>音频文件大小限制：10 M</li>
-        /// <li>音频文件时长限制：3分钟</li>
-        /// <li>音频文件格式支持的类型：.wav、.m4a、.amr、.mp3、.aac、.wma、.ogg</li>
-        /// </br>
-        /// </summary>
-        /// <param name="req"><see cref="CreateAgeDetectTaskRequest"/></param>
-        /// <returns><see cref="CreateAgeDetectTaskResponse"/></returns>
-        public CreateAgeDetectTaskResponse CreateAgeDetectTaskSync(CreateAgeDetectTaskRequest req)
-        {
-            return InternalRequestAsync<CreateAgeDetectTaskResponse>(req, "CreateAgeDetectTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -302,31 +257,6 @@ namespace TencentCloud.Gme.V20180711
         public DescribeAIConversationResponse DescribeAIConversationSync(DescribeAIConversationRequest req)
         {
             return InternalRequestAsync<DescribeAIConversationResponse>(req, "DescribeAIConversation")
-                .ConfigureAwait(false).GetAwaiter().GetResult();
-        }
-
-        /// <summary>
-        /// 目前该功能底层能力已不具备，不对外提供，目前需要下线，走预下线流程。
-        /// 
-        /// 查询年龄语音识别任务结果，请求频率10次/秒。该接口目前通过白名单开放试用，如有需求，请提交工单申请。
-        /// </summary>
-        /// <param name="req"><see cref="DescribeAgeDetectTaskRequest"/></param>
-        /// <returns><see cref="DescribeAgeDetectTaskResponse"/></returns>
-        public Task<DescribeAgeDetectTaskResponse> DescribeAgeDetectTask(DescribeAgeDetectTaskRequest req)
-        {
-            return InternalRequestAsync<DescribeAgeDetectTaskResponse>(req, "DescribeAgeDetectTask");
-        }
-
-        /// <summary>
-        /// 目前该功能底层能力已不具备，不对外提供，目前需要下线，走预下线流程。
-        /// 
-        /// 查询年龄语音识别任务结果，请求频率10次/秒。该接口目前通过白名单开放试用，如有需求，请提交工单申请。
-        /// </summary>
-        /// <param name="req"><see cref="DescribeAgeDetectTaskRequest"/></param>
-        /// <returns><see cref="DescribeAgeDetectTaskResponse"/></returns>
-        public DescribeAgeDetectTaskResponse DescribeAgeDetectTaskSync(DescribeAgeDetectTaskRequest req)
-        {
-            return InternalRequestAsync<DescribeAgeDetectTaskResponse>(req, "DescribeAgeDetectTask")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

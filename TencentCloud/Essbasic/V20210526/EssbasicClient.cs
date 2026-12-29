@@ -25,7 +25,7 @@ namespace TencentCloud.Essbasic.V20210526
 
        private const string endpoint = "essbasic.tencentcloudapi.com";
        private const string version = "2021-05-26";
-       private const string sdkVersion = "SDK_NET_3.0.1559";
+       private const string sdkVersion = "SDK_NET_3.0.1562";
 
         /// <summary>
         /// Client constructor.
@@ -2284,6 +2284,37 @@ namespace TencentCloud.Essbasic.V20210526
         public CreateBatchOrganizationRegistrationTasksResponse CreateBatchOrganizationRegistrationTasksSync(CreateBatchOrganizationRegistrationTasksRequest req)
         {
             return InternalRequestAsync<CreateBatchOrganizationRegistrationTasksResponse>(req, "CreateBatchOrganizationRegistrationTasks")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 通过此接口，可以创建小程序的批量设置员工授权pin码链接，企业员工可通过此链接跳转至小程序进行批量设置pin码。请确保生成链接时，该员工已经**加入**对应企业。
+        /// 
+        /// 注意事项：
+        /// - 使用此接口生成链接，需要贵企业先开通 <font color="red">企业授权签署</font>功能。您可以在 <b>【腾讯电子签网页端控制台】->【更多】->【高级签署能力】</b>中找到该功能。
+        /// - OrganizationOpenIds中的企业需要在**同一个应用**下。
+        /// - 一次最多可以对**50**个企业设置pin码。
+        /// </summary>
+        /// <param name="req"><see cref="CreateBatchSignPinsUrlRequest"/></param>
+        /// <returns><see cref="CreateBatchSignPinsUrlResponse"/></returns>
+        public Task<CreateBatchSignPinsUrlResponse> CreateBatchSignPinsUrl(CreateBatchSignPinsUrlRequest req)
+        {
+            return InternalRequestAsync<CreateBatchSignPinsUrlResponse>(req, "CreateBatchSignPinsUrl");
+        }
+
+        /// <summary>
+        /// 通过此接口，可以创建小程序的批量设置员工授权pin码链接，企业员工可通过此链接跳转至小程序进行批量设置pin码。请确保生成链接时，该员工已经**加入**对应企业。
+        /// 
+        /// 注意事项：
+        /// - 使用此接口生成链接，需要贵企业先开通 <font color="red">企业授权签署</font>功能。您可以在 <b>【腾讯电子签网页端控制台】->【更多】->【高级签署能力】</b>中找到该功能。
+        /// - OrganizationOpenIds中的企业需要在**同一个应用**下。
+        /// - 一次最多可以对**50**个企业设置pin码。
+        /// </summary>
+        /// <param name="req"><see cref="CreateBatchSignPinsUrlRequest"/></param>
+        /// <returns><see cref="CreateBatchSignPinsUrlResponse"/></returns>
+        public CreateBatchSignPinsUrlResponse CreateBatchSignPinsUrlSync(CreateBatchSignPinsUrlRequest req)
+        {
+            return InternalRequestAsync<CreateBatchSignPinsUrlResponse>(req, "CreateBatchSignPinsUrl")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

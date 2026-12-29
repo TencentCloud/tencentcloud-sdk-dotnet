@@ -23,7 +23,7 @@ namespace TencentCloud.Billing.V20180709.Models
     {
         
         /// <summary>
-        /// 分账单元唯一标识
+        /// <p>分账单元唯一标识</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TreeNodeUniqKey")]
         public string TreeNodeUniqKey{ get; set; }

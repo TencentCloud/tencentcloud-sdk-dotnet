@@ -35,7 +35,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string RegionName{ get; set; }
 
         /// <summary>
-        /// <p>折后总价</p>
+        /// <p>折后总价，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
@@ -53,31 +53,31 @@ namespace TencentCloud.Billing.V20180709.Models
         public ConsumptionBusinessSummaryDataItem[] Business{ get; set; }
 
         /// <summary>
-        /// <p>现金</p>
+        /// <p>现金，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
-        /// <p>代金券</p>
+        /// <p>代金券，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
-        /// <p>赠送金</p>
+        /// <p>赠送金，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
-        /// <p>分成金</p>
+        /// <p>分成金，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
 
         /// <summary>
-        /// <p>待分摊金额</p><p>剩余待分摊的折后总金额</p>
+        /// <p>待分摊金额，单位：元</p><p>剩余待分摊的折后总金额</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LeftRealTotalCost")]
         public string LeftRealTotalCost{ get; set; }

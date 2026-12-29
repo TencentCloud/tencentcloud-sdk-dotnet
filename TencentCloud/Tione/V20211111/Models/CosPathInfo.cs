@@ -49,6 +49,24 @@ namespace TencentCloud.Tione.V20211111.Models
         [Newtonsoft.Json.JsonProperty("MountParams")]
         public string MountParams{ get; set; }
 
+        /// <summary>
+        /// <p>COS 高性能桶（Rapid Bucket）所在可用区</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("Zone")]
+        public string Zone{ get; set; }
+
+        /// <summary>
+        /// <p>COS 高性能桶所在私有网络 ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("VpcId")]
+        public string VpcId{ get; set; }
+
+        /// <summary>
+        /// <p>COS 高性能桶所在子网 ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SubnetId")]
+        public string SubnetId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -59,6 +77,9 @@ namespace TencentCloud.Tione.V20211111.Models
             this.SetParamSimple(map, prefix + "Region", this.Region);
             this.SetParamArraySimple(map, prefix + "Paths.", this.Paths);
             this.SetParamSimple(map, prefix + "MountParams", this.MountParams);
+            this.SetParamSimple(map, prefix + "Zone", this.Zone);
+            this.SetParamSimple(map, prefix + "VpcId", this.VpcId);
+            this.SetParamSimple(map, prefix + "SubnetId", this.SubnetId);
         }
     }
 }

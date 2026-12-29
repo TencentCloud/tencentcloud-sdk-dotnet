@@ -29,6 +29,12 @@ namespace TencentCloud.Tcb.V20180608.Models
         public string SourceType{ get; set; }
 
         /// <summary>
+        /// <p>来源网络类型</p><p>枚举值：</p><ul><li>PUBLIC： 公网请求</li><li>VPC： VPC请求</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("SourceNetworkType")]
+        public string SourceNetworkType{ get; set; }
+
+        /// <summary>
         /// <p>来源请求状态</p><p>枚举值：</p><ul><li>OPEN： 放通</li><li>CLOSE： 拦截</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Action")]
@@ -59,6 +65,7 @@ namespace TencentCloud.Tcb.V20180608.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "SourceType", this.SourceType);
+            this.SetParamSimple(map, prefix + "SourceNetworkType", this.SourceNetworkType);
             this.SetParamSimple(map, prefix + "Action", this.Action);
             this.SetParamSimple(map, prefix + "WOAAuth", this.WOAAuth);
             this.SetParamSimple(map, prefix + "AuthToken", this.AuthToken);

@@ -116,7 +116,7 @@ namespace TencentCloud.Csip.V20221121.Models
         public ulong? NodeCount{ get; set; }
 
         /// <summary>
-        /// <p>离线节点总数</p>
+        /// <p>Agent状态为离线的节点总数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OfflineNodeCount")]
         public ulong? OfflineNodeCount{ get; set; }
@@ -198,6 +198,7 @@ namespace TencentCloud.Csip.V20221121.Models
         /// <p>负责人名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OwnerName")]
+        [System.Obsolete]
         public string OwnerName{ get; set; }
 
         /// <summary>

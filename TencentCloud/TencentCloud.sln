@@ -161,6 +161,8 @@ Project("{79B78607-34D6-33E9-8AF9-AEC1367DE95C}") = "TencentCloudCme", "TencentC
 EndProject
 Project("{0EBB8C1D-F7E7-3A94-A881-AD64654A07FA}") = "TencentCloudCmq", "TencentCloud\Cmq\TencentCloudCmq.csproj", "{0EBB8C1D-F7E7-3A94-A881-AD64654A07FA}"
 EndProject
+Project("{DA8D55B4-D711-3CEB-A8C0-4B727317573E}") = "TencentCloudCmr", "TencentCloud\Cmr\TencentCloudCmr.csproj", "{DA8D55B4-D711-3CEB-A8C0-4B727317573E}"
+EndProject
 Project("{C035A0D8-1DB9-39E4-8D4A-14234D5DF2D0}") = "TencentCloudCms", "TencentCloud\Cms\TencentCloudCms.csproj", "{C035A0D8-1DB9-39E4-8D4A-14234D5DF2D0}"
 EndProject
 Project("{5926007E-BC61-30BC-96D2-7B18B8113F0A}") = "TencentCloudCngw", "TencentCloud\Cngw\TencentCloudCngw.csproj", "{5926007E-BC61-30BC-96D2-7B18B8113F0A}"
@@ -861,6 +863,10 @@ Global
 		{0EBB8C1D-F7E7-3A94-A881-AD64654A07FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{0EBB8C1D-F7E7-3A94-A881-AD64654A07FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{0EBB8C1D-F7E7-3A94-A881-AD64654A07FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA8D55B4-D711-3CEB-A8C0-4B727317573E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA8D55B4-D711-3CEB-A8C0-4B727317573E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA8D55B4-D711-3CEB-A8C0-4B727317573E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA8D55B4-D711-3CEB-A8C0-4B727317573E}.Release|Any CPU.Build.0 = Release|Any CPU
 		{C035A0D8-1DB9-39E4-8D4A-14234D5DF2D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{C035A0D8-1DB9-39E4-8D4A-14234D5DF2D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C035A0D8-1DB9-39E4-8D4A-14234D5DF2D0}.Release|Any CPU.ActiveCfg = Release|Any CPU

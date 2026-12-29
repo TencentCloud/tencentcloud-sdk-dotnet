@@ -59,7 +59,7 @@ namespace TencentCloud.Svp.V20240125.Models
         public string NetSavings{ get; set; }
 
         /// <summary>
-        /// <p>使用率</p>
+        /// <p>使用率</p><p>单位：%</p><p>取值范围为[0, 100]，保留两位小数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UtilizationRate")]
         public float? UtilizationRate{ get; set; }

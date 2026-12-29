@@ -71,6 +71,12 @@ namespace TencentCloud.Emr.V20190103.Models
         public string ClientToken{ get; set; }
 
         /// <summary>
+        /// <p>访问TCLake所使用的角色</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TCLakeApplicationRole")]
+        public string TCLakeApplicationRole{ get; set; }
+
+        /// <summary>
         /// <p>私有网络相关信息配置。通过该参数可以指定私有网络的ID，子网ID等信息。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VPCSettings")]
@@ -190,6 +196,24 @@ namespace TencentCloud.Emr.V20190103.Models
         [Newtonsoft.Json.JsonProperty("SgIds")]
         public string[] SgIds{ get; set; }
 
+        /// <summary>
+        /// <p>Prometheus实例ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("PrometheusInstanceId")]
+        public string PrometheusInstanceId{ get; set; }
+
+        /// <summary>
+        /// <p>开启指标采集的服务</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("MetricsCollectionServices")]
+        public string[] MetricsCollectionServices{ get; set; }
+
+        /// <summary>
+        /// <p>开启日志采集的服务</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("LogCollectionServices")]
+        public string[] LogCollectionServices{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -204,6 +228,7 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamSimple(map, prefix + "EksClusterId", this.EksClusterId);
             this.SetParamSimple(map, prefix + "ProductId", this.ProductId);
             this.SetParamSimple(map, prefix + "ClientToken", this.ClientToken);
+            this.SetParamSimple(map, prefix + "TCLakeApplicationRole", this.TCLakeApplicationRole);
             this.SetParamObj(map, prefix + "VPCSettings.", this.VPCSettings);
             this.SetParamArrayObj(map, prefix + "CloudResources.", this.CloudResources);
             this.SetParamSimple(map, prefix + "SgId", this.SgId);
@@ -224,6 +249,9 @@ namespace TencentCloud.Emr.V20190103.Models
             this.SetParamObj(map, prefix + "AirflowDagSource.", this.AirflowDagSource);
             this.SetParamObj(map, prefix + "AirflowGitCredential.", this.AirflowGitCredential);
             this.SetParamArraySimple(map, prefix + "SgIds.", this.SgIds);
+            this.SetParamSimple(map, prefix + "PrometheusInstanceId", this.PrometheusInstanceId);
+            this.SetParamArraySimple(map, prefix + "MetricsCollectionServices.", this.MetricsCollectionServices);
+            this.SetParamArraySimple(map, prefix + "LogCollectionServices.", this.LogCollectionServices);
         }
     }
 }

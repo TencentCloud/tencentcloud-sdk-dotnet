@@ -23,34 +23,40 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
     {
         
         /// <summary>
-        /// 集群ID，例如cdwch-xxxx
+        /// <p>集群ID，例如cdwch-xxxx</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 配置文件名称
+        /// <p>配置文件名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
-        /// 每次重启的批次
+        /// <p>每次重启的批次</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BatchSize")]
         public long? BatchSize{ get; set; }
 
         /// <summary>
-        /// 重启节点
+        /// <p>重启节点</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NodeList")]
         public string[] NodeList{ get; set; }
 
         /// <summary>
-        /// false表示非滚动重启，true表示滚动重启
+        /// <p>false表示非滚动重启，true表示滚动重启</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RollingRestart")]
         public bool? RollingRestart{ get; set; }
+
+        /// <summary>
+        /// <p>滚动重启摘流等待时间，支持60、120、180秒，默认60秒</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("GracefulWaitingTime")]
+        public long? GracefulWaitingTime{ get; set; }
 
 
         /// <summary>
@@ -63,6 +69,7 @@ namespace TencentCloud.Cdwdoris.V20211228.Models
             this.SetParamSimple(map, prefix + "BatchSize", this.BatchSize);
             this.SetParamArraySimple(map, prefix + "NodeList.", this.NodeList);
             this.SetParamSimple(map, prefix + "RollingRestart", this.RollingRestart);
+            this.SetParamSimple(map, prefix + "GracefulWaitingTime", this.GracefulWaitingTime);
         }
     }
 }

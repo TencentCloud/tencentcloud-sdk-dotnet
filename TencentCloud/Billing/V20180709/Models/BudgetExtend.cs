@@ -29,7 +29,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string BudgetName{ get; set; }
 
         /// <summary>
-        /// 预算额度
+        /// <p>预算额度，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BudgetQuota")]
         public string BudgetQuota{ get; set; }
@@ -53,13 +53,13 @@ namespace TencentCloud.Billing.V20180709.Models
         public string FeeType{ get; set; }
 
         /// <summary>
-        /// 有效期起始时间 2025-01-01
+        /// <p>有效期起始时间</p><p>周期为天时格式为 2025-01-01；周期为月时格式为 2025-01</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PeriodBegin")]
         public string PeriodBegin{ get; set; }
 
         /// <summary>
-        /// 有效期结束时间  2025-12-01
+        /// <p>有效期结束时间</p><p>周期为天时格式为 2025-12-01；周期为月时格式为 2025-12</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PeriodEnd")]
         public string PeriodEnd{ get; set; }
@@ -160,7 +160,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string HasForecast{ get; set; }
 
         /// <summary>
-        /// 预测费用
+        /// <p>预测费用，单位：元</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ForecastCost")]
@@ -174,7 +174,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string ForecastProgress{ get; set; }
 
         /// <summary>
-        /// 实际费用
+        /// <p>实际费用，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealCost")]
         public string RealCost{ get; set; }

@@ -65,10 +65,16 @@ namespace TencentCloud.Trtc.V20190722.Models
         public VoiceConversationSTTConfig STTConfig{ get; set; }
 
         /// <summary>
-        /// <p>大模型配置。<strong>仅 <code>Cascade</code> 模式必填</strong>；<code>S2S</code> 模式忽略。</p>
+        /// <p>大模型配置。<strong>仅 <code>Cascade</code> 模式需要填写</strong>；<code>S2S</code> 模式忽略。<br>该参数和ADPConfig互斥，只能填写一个。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LLMConfig")]
         public VoiceConversationLLMConfig LLMConfig{ get; set; }
+
+        /// <summary>
+        /// <p>腾讯云智能体开发平台（ADP）对话端专用配置。<strong>仅 <code>Cascade</code> 模式需要填写</strong>；<code>S2S</code> 模式忽略。<br>该参数和LLMConfig互斥，只能填写一个。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ADPConfig")]
+        public VoiceConversationADPConfig ADPConfig{ get; set; }
 
         /// <summary>
         /// <p>语音合成配置。<strong>仅 <code>Cascade</code> 模式必填</strong>；<code>S2S</code> 模式忽略。</p>
@@ -102,6 +108,7 @@ namespace TencentCloud.Trtc.V20190722.Models
             this.SetParamObj(map, prefix + "S2SConfig.", this.S2SConfig);
             this.SetParamObj(map, prefix + "STTConfig.", this.STTConfig);
             this.SetParamObj(map, prefix + "LLMConfig.", this.LLMConfig);
+            this.SetParamObj(map, prefix + "ADPConfig.", this.ADPConfig);
             this.SetParamObj(map, prefix + "TTSConfig.", this.TTSConfig);
             this.SetParamObj(map, prefix + "DialogConfig.", this.DialogConfig);
             this.SetParamObj(map, prefix + "VisionConfig.", this.VisionConfig);

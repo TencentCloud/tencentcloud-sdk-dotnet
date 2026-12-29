@@ -176,6 +176,42 @@ namespace TencentCloud.Fwm.V20250611.Models
         [Newtonsoft.Json.JsonProperty("SgFreeClaimed")]
         public long? SgFreeClaimed{ get; set; }
 
+        /// <summary>
+        /// <p>waf 购买状态</p><p>枚举值：</p><ul><li>1： 已购买</li><li>0： 未购买</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WafPayStatus")]
+        public long? WafPayStatus{ get; set; }
+
+        /// <summary>
+        /// <p>waf 角色</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WafShareRole")]
+        public string WafShareRole{ get; set; }
+
+        /// <summary>
+        /// <p>共享者信息</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WafSharer")]
+        public MemberInfo WafSharer{ get; set; }
+
+        /// <summary>
+        /// <p>作为共享者时使用者列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WafSharedUsers")]
+        public MemberInfo[] WafSharedUsers{ get; set; }
+
+        /// <summary>
+        /// <p>该成员是否有进行中的 WAF 共享任务：0-无，1-有。为 1 时前端显示处理中并在变 0 后停止轮询</p><p>枚举值：</p><ul><li>0： 无</li><li>1： 有</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WafShareTaskPending")]
+        public long? WafShareTaskPending{ get; set; }
+
+        /// <summary>
+        /// <p>设置waf共享使用者中的用户列表</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("WafPendingUsers")]
+        public MemberInfo[] WafPendingUsers{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -205,6 +241,12 @@ namespace TencentCloud.Fwm.V20250611.Models
             this.SetParamSimple(map, prefix + "SgManaged", this.SgManaged);
             this.SetParamSimple(map, prefix + "IsCfwPostPay", this.IsCfwPostPay);
             this.SetParamSimple(map, prefix + "SgFreeClaimed", this.SgFreeClaimed);
+            this.SetParamSimple(map, prefix + "WafPayStatus", this.WafPayStatus);
+            this.SetParamSimple(map, prefix + "WafShareRole", this.WafShareRole);
+            this.SetParamObj(map, prefix + "WafSharer.", this.WafSharer);
+            this.SetParamArrayObj(map, prefix + "WafSharedUsers.", this.WafSharedUsers);
+            this.SetParamSimple(map, prefix + "WafShareTaskPending", this.WafShareTaskPending);
+            this.SetParamArrayObj(map, prefix + "WafPendingUsers.", this.WafPendingUsers);
         }
     }
 }

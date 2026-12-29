@@ -25,7 +25,7 @@ namespace TencentCloud.Svp.V20240125
 
        private const string endpoint = "svp.tencentcloudapi.com";
        private const string version = "2024-01-25";
-       private const string sdkVersion = "SDK_NET_3.0.1551";
+       private const string sdkVersion = "SDK_NET_3.0.1562";
 
         /// <summary>
         /// Client constructor.
@@ -114,7 +114,7 @@ namespace TencentCloud.Svp.V20240125
         }
 
         /// <summary>
-        /// 查用当前用户明细节省计划总览查询时段内的使用情况
+        /// 查询当前用户在指定时段内的节省计划总览明细数据
         /// </summary>
         /// <param name="req"><see cref="DescribeSavingPlanOverviewRequest"/></param>
         /// <returns><see cref="DescribeSavingPlanOverviewResponse"/></returns>
@@ -124,7 +124,7 @@ namespace TencentCloud.Svp.V20240125
         }
 
         /// <summary>
-        /// 查用当前用户明细节省计划总览查询时段内的使用情况
+        /// 查询当前用户在指定时段内的节省计划总览明细数据
         /// </summary>
         /// <param name="req"><see cref="DescribeSavingPlanOverviewRequest"/></param>
         /// <returns><see cref="DescribeSavingPlanOverviewResponse"/></returns>
@@ -135,7 +135,7 @@ namespace TencentCloud.Svp.V20240125
         }
 
         /// <summary>
-        /// 查用当前用户明细节省计划查询时段内的使用情况
+        /// 查询当前用户在指定时段内的节省计划使用率明细数据
         /// </summary>
         /// <param name="req"><see cref="DescribeSavingPlanUsageRequest"/></param>
         /// <returns><see cref="DescribeSavingPlanUsageResponse"/></returns>
@@ -145,7 +145,7 @@ namespace TencentCloud.Svp.V20240125
         }
 
         /// <summary>
-        /// 查用当前用户明细节省计划查询时段内的使用情况
+        /// 查询当前用户在指定时段内的节省计划使用率明细数据
         /// </summary>
         /// <param name="req"><see cref="DescribeSavingPlanUsageRequest"/></param>
         /// <returns><see cref="DescribeSavingPlanUsageResponse"/></returns>

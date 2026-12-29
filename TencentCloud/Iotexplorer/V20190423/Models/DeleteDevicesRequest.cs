@@ -23,7 +23,7 @@ namespace TencentCloud.Iotexplorer.V20190423.Models
     {
         
         /// <summary>
-        /// 多个设备标识
+        /// <p>多个设备标识</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DevicesItems")]
         public DevicesItem[] DevicesItems{ get; set; }

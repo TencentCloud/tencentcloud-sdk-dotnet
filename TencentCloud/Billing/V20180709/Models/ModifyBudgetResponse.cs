@@ -29,7 +29,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public BudgetInfoApiResponse Data{ get; set; }
 
         /// <summary>
-        /// update success
+        /// <p>更新预算结果信息提示</p><p>成功时返回 update success</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Message")]

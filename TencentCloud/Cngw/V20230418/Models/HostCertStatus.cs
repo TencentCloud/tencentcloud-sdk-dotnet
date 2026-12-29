@@ -15,36 +15,37 @@
  * under the License.
  */
 
-namespace TencentCloud.Gme.V20180711.Models
+namespace TencentCloud.Cngw.V20230418.Models
 {
     using System.Collections.Generic;
 
-    public class AgeDetectTaskResult : TencentCloud.Common.AbstractModel
+    public class HostCertStatus : TencentCloud.Common.AbstractModel
     {
         
         /// <summary>
-        /// 数据唯一ID
+        /// <p>域名</p>
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("DataId")]
-        public string DataId{ get; set; }
+        [Newtonsoft.Json.JsonProperty("Host")]
+        public string Host{ get; set; }
 
         /// <summary>
-        /// 数据文件的url
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("Url")]
-        public string Url{ get; set; }
-
-        /// <summary>
-        /// 任务状态，0: 已创建，1:运行中，2:正常结束，3:异常结束，4:运行超时
+        /// <p>证书状态</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
-        public ulong? Status{ get; set; }
+        public string Status{ get; set; }
 
         /// <summary>
-        /// 任务结果：0: 成年，1:未成年，100:未知
+        /// <p>证书 ID</p>
+        /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
-        [Newtonsoft.Json.JsonProperty("Age")]
-        public ulong? Age{ get; set; }
+        [Newtonsoft.Json.JsonProperty("CertId")]
+        public string CertId{ get; set; }
+
+        /// <summary>
+        /// <p>证书来源：ssl=可跳 / native=不可跳</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CertSource")]
+        public string CertSource{ get; set; }
 
 
         /// <summary>
@@ -52,10 +53,10 @@ namespace TencentCloud.Gme.V20180711.Models
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
-            this.SetParamSimple(map, prefix + "DataId", this.DataId);
-            this.SetParamSimple(map, prefix + "Url", this.Url);
+            this.SetParamSimple(map, prefix + "Host", this.Host);
             this.SetParamSimple(map, prefix + "Status", this.Status);
-            this.SetParamSimple(map, prefix + "Age", this.Age);
+            this.SetParamSimple(map, prefix + "CertId", this.CertId);
+            this.SetParamSimple(map, prefix + "CertSource", this.CertSource);
         }
     }
 }

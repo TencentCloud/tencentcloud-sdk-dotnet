@@ -42,10 +42,7 @@ namespace TencentCloud.Billing.V20180709.Models
         public string RuleKey{ get; set; }
 
         /// <summary>
-        /// 分账维度规则
-        /// 枚举值：
-        /// in - 是
-        /// not in - 不是
+        /// <p>操作符</p><p>分账维度规则<br>枚举值：<br>in - 是<br>not in - 不是</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Operator")]
         public string Operator{ get; set; }

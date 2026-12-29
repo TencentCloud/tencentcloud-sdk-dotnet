@@ -41,31 +41,31 @@ namespace TencentCloud.Billing.V20180709.Models
         public string RealTotalCostRatio{ get; set; }
 
         /// <summary>
-        /// 优惠后总价
+        /// <p>优惠后总价，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RealTotalCost")]
         public string RealTotalCost{ get; set; }
 
         /// <summary>
-        /// 现金账户支出：通过现金账户支付的金额
+        /// <p>现金账户支出：通过现金账户支付的金额，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CashPayAmount")]
         public string CashPayAmount{ get; set; }
 
         /// <summary>
-        /// 赠送账户支出：使用赠送金支付的金额
+        /// <p>赠送账户支出：使用赠送金支付的金额，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IncentivePayAmount")]
         public string IncentivePayAmount{ get; set; }
 
         /// <summary>
-        /// 优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额
+        /// <p>优惠券支出：使用各类优惠券（如代金券、现金券等）支付的金额，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VoucherPayAmount")]
         public string VoucherPayAmount{ get; set; }
 
         /// <summary>
-        /// 分成金账户支出：通过分成金账户支付的金额
+        /// <p>分成金账户支出：通过分成金账户支付的金额，单位：元</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TransferPayAmount")]
         public string TransferPayAmount{ get; set; }
