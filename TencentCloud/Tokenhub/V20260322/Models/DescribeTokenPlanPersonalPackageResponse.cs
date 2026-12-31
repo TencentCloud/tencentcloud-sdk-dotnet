@@ -41,19 +41,19 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string ResourceId{ get; set; }
 
         /// <summary>
-        /// <p>总额度。</p>
+        /// <p>总额度，计量单位：积分（Credits）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalCredits")]
         public string TotalCredits{ get; set; }
 
         /// <summary>
-        /// <p>已使用额度。</p>
+        /// <p>已使用额度，计量单位：积分（Credits）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TotalUsed")]
         public string TotalUsed{ get; set; }
 
         /// <summary>
-        /// <p>单周期额度。</p>
+        /// <p>单周期额度，计量单位：积分（Credits）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CycleCredits")]
         public string CycleCredits{ get; set; }
@@ -119,6 +119,18 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public long? CacheToken{ get; set; }
 
         /// <summary>
+        /// <p>写缓存（5 分钟 TTL）Token 用量</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CacheWrite5mToken")]
+        public long? CacheWrite5mToken{ get; set; }
+
+        /// <summary>
+        /// <p>写缓存（1 小时 TTL）Token 用量</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("CacheWrite1hToken")]
+        public long? CacheWrite1hToken{ get; set; }
+
+        /// <summary>
         /// 唯一请求 ID，由服务端生成，每次请求都会返回（若请求因其他原因未能抵达服务端，则该次请求不会获得 RequestId）。定位问题时需要提供该次请求的 RequestId。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RequestId")]
@@ -146,6 +158,8 @@ namespace TencentCloud.Tokenhub.V20260322.Models
             this.SetParamSimple(map, prefix + "OutputToken", this.OutputToken);
             this.SetParamSimple(map, prefix + "InputToken", this.InputToken);
             this.SetParamSimple(map, prefix + "CacheToken", this.CacheToken);
+            this.SetParamSimple(map, prefix + "CacheWrite5mToken", this.CacheWrite5mToken);
+            this.SetParamSimple(map, prefix + "CacheWrite1hToken", this.CacheWrite1hToken);
             this.SetParamSimple(map, prefix + "RequestId", this.RequestId);
         }
     }

@@ -22,12 +22,19 @@ namespace TencentCloud.Cbs.V20170312.Models
     public class DescribeDiskSecurityConfigurationsRequest : TencentCloud.Common.AbstractModel
     {
         
+        /// <summary>
+        /// <p>额外返回的配置类型列表；当前唯一合法值为 DEFAULT_ENCRYPTION。只选择额外返回的配置，不过滤两个旧列表。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConfigurationTypes")]
+        public string[] ConfigurationTypes{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
         /// </summary>
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
+            this.SetParamArraySimple(map, prefix + "ConfigurationTypes.", this.ConfigurationTypes);
         }
     }
 }

@@ -23,16 +23,22 @@ namespace TencentCloud.Cbs.V20170312.Models
     {
         
         /// <summary>
-        /// 是否删除BindAutoSnapshotPolicy项配置， 为true时，删除
+        /// <p>是否删除BindAutoSnapshotPolicy项配置， 为true时，删除</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BindAutoSnapshotPolicy")]
         public bool? BindAutoSnapshotPolicy{ get; set; }
 
         /// <summary>
-        /// 是否删除BackupDeleteDisk项配置， 为true时，删除
+        /// <p>是否删除BackupDeleteDisk项配置， 为true时，删除</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BackupDeleteDisk")]
         public bool? BackupDeleteDisk{ get; set; }
+
+        /// <summary>
+        /// <p>需要额外关闭的配置类型列表。</p><p>枚举值：</p><ul><li>DEFAULT_ENCRYPTION： 关闭当前地域的默认加密配置</li></ul><p>不传或传空数组表示不关闭默认加密。包含 DEFAULT_ENCRYPTION 时不能同时传入 BindAutoSnapshotPolicy 或 BackupDeleteDisk，否则返回 InvalidParameter。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ConfigurationTypes")]
+        public string[] ConfigurationTypes{ get; set; }
 
 
         /// <summary>
@@ -42,6 +48,7 @@ namespace TencentCloud.Cbs.V20170312.Models
         {
             this.SetParamSimple(map, prefix + "BindAutoSnapshotPolicy", this.BindAutoSnapshotPolicy);
             this.SetParamSimple(map, prefix + "BackupDeleteDisk", this.BackupDeleteDisk);
+            this.SetParamArraySimple(map, prefix + "ConfigurationTypes.", this.ConfigurationTypes);
         }
     }
 }

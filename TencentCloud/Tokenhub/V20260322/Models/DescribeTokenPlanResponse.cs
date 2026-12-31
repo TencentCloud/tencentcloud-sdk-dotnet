@@ -53,7 +53,7 @@ namespace TencentCloud.Tokenhub.V20260322.Models
         public string Status{ get; set; }
 
         /// <summary>
-        /// <p>关停原因。取值：取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
+        /// <p>关停原因。取值：NORMAL（套餐正常）、ISOLATED（隔离/欠费）、FROZEN（冻结）、EXHAUSTED（额度耗尽）、DESTROYED（已销毁）。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("StopReason")]
         public string StopReason{ get; set; }
