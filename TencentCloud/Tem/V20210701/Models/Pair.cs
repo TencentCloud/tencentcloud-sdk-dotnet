@@ -29,7 +29,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public string Key{ get; set; }
 
         /// <summary>
-        /// 值
+        /// 值。请勿在此填入真实口令、Token 等凭据明文。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Value")]
         public string Value{ get; set; }

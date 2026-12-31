@@ -59,7 +59,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         public ProxyInstanceWeight[] InstanceWeights{ get; set; }
 
         /// <summary>
-        /// <p>是否开通读写节点，yse-是，no-否</p>
+        /// <p>是否开通读写节点</p><p>枚举值：</p><ul><li>yes： 是</li><li>no： 否</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OpenRw")]
         public string OpenRw{ get; set; }

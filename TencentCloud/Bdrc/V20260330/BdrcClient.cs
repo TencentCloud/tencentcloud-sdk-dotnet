@@ -25,7 +25,7 @@ namespace TencentCloud.Bdrc.V20260330
 
        private const string endpoint = "bdrc.tencentcloudapi.com";
        private const string version = "2026-03-30";
-       private const string sdkVersion = "SDK_NET_3.0.1561";
+       private const string sdkVersion = "SDK_NET_3.0.1563";
 
         /// <summary>
         /// Client constructor.
@@ -257,6 +257,27 @@ namespace TencentCloud.Bdrc.V20260330
         public CreateFileBackupPlanResponse CreateFileBackupPlanSync(CreateFileBackupPlanRequest req)
         {
             return InternalRequestAsync<CreateFileBackupPlanResponse>(req, "CreateFileBackupPlan")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口用于创建备份数据源实例
+        /// </summary>
+        /// <param name="req"><see cref="CreateFileBackupSourceRequest"/></param>
+        /// <returns><see cref="CreateFileBackupSourceResponse"/></returns>
+        public Task<CreateFileBackupSourceResponse> CreateFileBackupSource(CreateFileBackupSourceRequest req)
+        {
+            return InternalRequestAsync<CreateFileBackupSourceResponse>(req, "CreateFileBackupSource");
+        }
+
+        /// <summary>
+        /// 本接口用于创建备份数据源实例
+        /// </summary>
+        /// <param name="req"><see cref="CreateFileBackupSourceRequest"/></param>
+        /// <returns><see cref="CreateFileBackupSourceResponse"/></returns>
+        public CreateFileBackupSourceResponse CreateFileBackupSourceSync(CreateFileBackupSourceRequest req)
+        {
+            return InternalRequestAsync<CreateFileBackupSourceResponse>(req, "CreateFileBackupSource")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -530,6 +551,27 @@ namespace TencentCloud.Bdrc.V20260330
         public DeleteFileBackupPlansResponse DeleteFileBackupPlansSync(DeleteFileBackupPlansRequest req)
         {
             return InternalRequestAsync<DeleteFileBackupPlansResponse>(req, "DeleteFileBackupPlans")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除已注册的数据源
+        /// </summary>
+        /// <param name="req"><see cref="DeleteFileBackupSourcesRequest"/></param>
+        /// <returns><see cref="DeleteFileBackupSourcesResponse"/></returns>
+        public Task<DeleteFileBackupSourcesResponse> DeleteFileBackupSources(DeleteFileBackupSourcesRequest req)
+        {
+            return InternalRequestAsync<DeleteFileBackupSourcesResponse>(req, "DeleteFileBackupSources");
+        }
+
+        /// <summary>
+        /// 删除已注册的数据源
+        /// </summary>
+        /// <param name="req"><see cref="DeleteFileBackupSourcesRequest"/></param>
+        /// <returns><see cref="DeleteFileBackupSourcesResponse"/></returns>
+        public DeleteFileBackupSourcesResponse DeleteFileBackupSourcesSync(DeleteFileBackupSourcesRequest req)
+        {
+            return InternalRequestAsync<DeleteFileBackupSourcesResponse>(req, "DeleteFileBackupSources")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -1059,6 +1101,48 @@ namespace TencentCloud.Bdrc.V20260330
         }
 
         /// <summary>
+        /// 查询数据源列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeFileBackupSourcesRequest"/></param>
+        /// <returns><see cref="DescribeFileBackupSourcesResponse"/></returns>
+        public Task<DescribeFileBackupSourcesResponse> DescribeFileBackupSources(DescribeFileBackupSourcesRequest req)
+        {
+            return InternalRequestAsync<DescribeFileBackupSourcesResponse>(req, "DescribeFileBackupSources");
+        }
+
+        /// <summary>
+        /// 查询数据源列表
+        /// </summary>
+        /// <param name="req"><see cref="DescribeFileBackupSourcesRequest"/></param>
+        /// <returns><see cref="DescribeFileBackupSourcesResponse"/></returns>
+        public DescribeFileBackupSourcesResponse DescribeFileBackupSourcesSync(DescribeFileBackupSourcesRequest req)
+        {
+            return InternalRequestAsync<DescribeFileBackupSourcesResponse>(req, "DescribeFileBackupSources")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口用来查询数据源操作掩码
+        /// </summary>
+        /// <param name="req"><see cref="DescribeFileBackupSourcesDeniedActionsRequest"/></param>
+        /// <returns><see cref="DescribeFileBackupSourcesDeniedActionsResponse"/></returns>
+        public Task<DescribeFileBackupSourcesDeniedActionsResponse> DescribeFileBackupSourcesDeniedActions(DescribeFileBackupSourcesDeniedActionsRequest req)
+        {
+            return InternalRequestAsync<DescribeFileBackupSourcesDeniedActionsResponse>(req, "DescribeFileBackupSourcesDeniedActions");
+        }
+
+        /// <summary>
+        /// 本接口用来查询数据源操作掩码
+        /// </summary>
+        /// <param name="req"><see cref="DescribeFileBackupSourcesDeniedActionsRequest"/></param>
+        /// <returns><see cref="DescribeFileBackupSourcesDeniedActionsResponse"/></returns>
+        public DescribeFileBackupSourcesDeniedActionsResponse DescribeFileBackupSourcesDeniedActionsSync(DescribeFileBackupSourcesDeniedActionsRequest req)
+        {
+            return InternalRequestAsync<DescribeFileBackupSourcesDeniedActionsResponse>(req, "DescribeFileBackupSourcesDeniedActions")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 本接口用来浏览已有备份点详情
         /// </summary>
         /// <param name="req"><see cref="DescribeFileBackupsRequest"/></param>
@@ -1433,6 +1517,27 @@ namespace TencentCloud.Bdrc.V20260330
         public ModifyFileBackupPlanResponse ModifyFileBackupPlanSync(ModifyFileBackupPlanRequest req)
         {
             return InternalRequestAsync<ModifyFileBackupPlanResponse>(req, "ModifyFileBackupPlan")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 本接口用于修改已注册的数据源配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyFileBackupSourceRequest"/></param>
+        /// <returns><see cref="ModifyFileBackupSourceResponse"/></returns>
+        public Task<ModifyFileBackupSourceResponse> ModifyFileBackupSource(ModifyFileBackupSourceRequest req)
+        {
+            return InternalRequestAsync<ModifyFileBackupSourceResponse>(req, "ModifyFileBackupSource");
+        }
+
+        /// <summary>
+        /// 本接口用于修改已注册的数据源配置
+        /// </summary>
+        /// <param name="req"><see cref="ModifyFileBackupSourceRequest"/></param>
+        /// <returns><see cref="ModifyFileBackupSourceResponse"/></returns>
+        public ModifyFileBackupSourceResponse ModifyFileBackupSourceSync(ModifyFileBackupSourceRequest req)
+        {
+            return InternalRequestAsync<ModifyFileBackupSourceResponse>(req, "ModifyFileBackupSource")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

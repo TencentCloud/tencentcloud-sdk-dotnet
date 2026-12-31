@@ -94,6 +94,24 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("IsTrialOrder")]
         public ulong? IsTrialOrder{ get; set; }
 
+        /// <summary>
+        /// <p>是否到期30天内</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsExpireWithinOneMonth")]
+        public ulong? IsExpireWithinOneMonth{ get; set; }
+
+        /// <summary>
+        /// <p>多账号场景下管理者是否购买</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ManagerHasOrder")]
+        public bool? ManagerHasOrder{ get; set; }
+
+        /// <summary>
+        /// <p>自购订单是否过期</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("IsSelfBoughtExpired")]
+        public bool? IsSelfBoughtExpired{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -112,6 +130,9 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "ShareFromAppID", this.ShareFromAppID);
             this.SetParamSimple(map, prefix + "ShareFromUser", this.ShareFromUser);
             this.SetParamSimple(map, prefix + "IsTrialOrder", this.IsTrialOrder);
+            this.SetParamSimple(map, prefix + "IsExpireWithinOneMonth", this.IsExpireWithinOneMonth);
+            this.SetParamSimple(map, prefix + "ManagerHasOrder", this.ManagerHasOrder);
+            this.SetParamSimple(map, prefix + "IsSelfBoughtExpired", this.IsSelfBoughtExpired);
         }
     }
 }

@@ -65,12 +65,6 @@ namespace TencentCloud.Live.V20180801.Models
         public string AudioTextBizType{ get; set; }
 
         /// <summary>
-        /// <p>展示模式，取值 1:延时稳态展示; 3.实时动态展示。默认1 。</p>
-        /// </summary>
-        [Newtonsoft.Json.JsonProperty("DisplayMode")]
-        public long? DisplayMode{ get; set; }
-
-        /// <summary>
         /// <p>字幕延迟展示时间,单位毫秒。默认10000。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DisplayDelayTime")]
@@ -101,7 +95,6 @@ namespace TencentCloud.Live.V20180801.Models
             this.SetParamSimple(map, prefix + "ImageBizType", this.ImageBizType);
             this.SetParamSimple(map, prefix + "AudioBizType", this.AudioBizType);
             this.SetParamSimple(map, prefix + "AudioTextBizType", this.AudioTextBizType);
-            this.SetParamSimple(map, prefix + "DisplayMode", this.DisplayMode);
             this.SetParamSimple(map, prefix + "DisplayDelayTime", this.DisplayDelayTime);
             this.SetParamSimple(map, prefix + "PrivacyProtection", this.PrivacyProtection);
             this.SetParamSimple(map, prefix + "AudioErasureMode", this.AudioErasureMode);

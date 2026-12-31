@@ -23,13 +23,13 @@ namespace TencentCloud.Cvm.V20170312.Models
     {
         
         /// <summary>
-        /// 符合条件的实例资源池列表。
+        /// <p>符合条件的实例资源池列表。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DedicatedResourcePackSet")]
         public ResourcePoolPack[] DedicatedResourcePackSet{ get; set; }
 
         /// <summary>
-        /// 下一页数据的标记，用于分页查询。值为空时表示已到最后一页。
+        /// <p>下一页数据的标记，用于分页查询。值为空时表示已到最后一页。</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NextToken")]

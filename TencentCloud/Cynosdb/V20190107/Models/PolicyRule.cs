@@ -23,49 +23,49 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// 策略，ACCEPT或者DROP
+        /// <p>策略，ACCEPT或者DROP</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Action")]
         public string Action{ get; set; }
 
         /// <summary>
-        /// 来源Ip或Ip段，例如192.168.0.0/16
+        /// <p>来源Ip或Ip段，例如192.168.0.0/16</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CidrIp")]
         public string CidrIp{ get; set; }
 
         /// <summary>
-        /// 端口
+        /// <p>端口</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PortRange")]
         public string PortRange{ get; set; }
 
         /// <summary>
-        /// 网络协议，支持udp、tcp等
+        /// <p>网络协议，支持udp、tcp等</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IpProtocol")]
         public string IpProtocol{ get; set; }
 
         /// <summary>
-        /// 协议端口ID或者协议端口组ID。
+        /// <p>协议端口ID或者协议端口组ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ServiceModule")]
         public string ServiceModule{ get; set; }
 
         /// <summary>
-        /// IP地址ID或者ID地址组ID。
+        /// <p>IP地址ID或者IP地址组ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AddressModule")]
         public string AddressModule{ get; set; }
 
         /// <summary>
-        /// id
+        /// <p>id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Id")]
         public string Id{ get; set; }
 
         /// <summary>
-        /// 描述
+        /// <p>描述</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Desc")]
         public string Desc{ get; set; }

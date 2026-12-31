@@ -23,7 +23,7 @@ namespace TencentCloud.Tem.V20210701.Models
     {
         
         /// <summary>
-        /// service name
+        /// 服务名称
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Name")]
         public string Name{ get; set; }
@@ -74,13 +74,13 @@ namespace TencentCloud.Tem.V20210701.Models
         public string Type{ get; set; }
 
         /// <summary>
-        /// 子网ID，只在类型为vpc访问时才有值
+        /// 子网 ID，只在类型为 vpc 访问时才有值，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// 负载均衡ID，只在外网访问和vpc内访问才有值，默认自动创建
+        /// 负载均衡实例 ID，只在外网访问和 vpc 内访问时才有值（默认自动创建），可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LoadBalanceId")]
         public string LoadBalanceId{ get; set; }

@@ -41,13 +41,13 @@ namespace TencentCloud.Tem.V20210701.Models
         public long? UseDefaultImageService{ get; set; }
 
         /// <summary>
-        /// 如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版
+        /// 如果是绑定仓库，绑定的仓库类型，0-个人版，1-企业版，2-公共仓库，3-CUSTOM_REGISTRY
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RepoType")]
         public long? RepoType{ get; set; }
 
         /// <summary>
-        /// 企业版镜像服务的实例id
+        /// 企业版镜像服务实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
@@ -80,6 +80,10 @@ namespace TencentCloud.Tem.V20210701.Models
         /// 编程语言 
         /// - JAVA
         /// - OTHER
+        /// - GO
+        /// - PYTHON
+        /// - NODE
+        /// - C/C++
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CodingLanguage")]
         public string CodingLanguage{ get; set; }

@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{50082A07-4E5E-30DC-A824-787273FE6B94}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1561</VersionPrefix>
+    <VersionPrefix>3.0.1563</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -65,6 +65,7 @@
     <Compile Include="V20260330\Models\BackupPlan.cs" />
     <Compile Include="V20260330\Models\BackupPolicyOverview.cs" />
     <Compile Include="V20260330\Models\BackupResourceInfo.cs" />
+    <Compile Include="V20260330\Models\BackupSourceDeniedAction.cs" />
     <Compile Include="V20260330\Models\BackupVault.cs" />
     <Compile Include="V20260330\Models\BackupVaultOverview.cs" />
     <Compile Include="V20260330\Models\BasicServicesSettings.cs" />
@@ -91,6 +92,8 @@
     <Compile Include="V20260330\Models\CreateFileBackupPlanResponse.cs" />
     <Compile Include="V20260330\Models\CreateFileBackupRequest.cs" />
     <Compile Include="V20260330\Models\CreateFileBackupResponse.cs" />
+    <Compile Include="V20260330\Models\CreateFileBackupSourceRequest.cs" />
+    <Compile Include="V20260330\Models\CreateFileBackupSourceResponse.cs" />
     <Compile Include="V20260330\Models\CreateFileRestoreTaskRequest.cs" />
     <Compile Include="V20260330\Models\CreateFileRestoreTaskResponse.cs" />
     <Compile Include="V20260330\Models\CreateInstanceCopyPairRequest.cs" />
@@ -120,6 +123,8 @@
     <Compile Include="V20260330\Models\DeleteDrillPairsResponse.cs" />
     <Compile Include="V20260330\Models\DeleteFileBackupPlansRequest.cs" />
     <Compile Include="V20260330\Models\DeleteFileBackupPlansResponse.cs" />
+    <Compile Include="V20260330\Models\DeleteFileBackupSourcesRequest.cs" />
+    <Compile Include="V20260330\Models\DeleteFileBackupSourcesResponse.cs" />
     <Compile Include="V20260330\Models\DeleteFileBackupsRequest.cs" />
     <Compile Include="V20260330\Models\DeleteFileBackupsResponse.cs" />
     <Compile Include="V20260330\Models\DeleteSecurityGroupMappingRequest.cs" />
@@ -171,6 +176,10 @@
     <Compile Include="V20260330\Models\DescribeFileBackupObjectsResponse.cs" />
     <Compile Include="V20260330\Models\DescribeFileBackupPlansRequest.cs" />
     <Compile Include="V20260330\Models\DescribeFileBackupPlansResponse.cs" />
+    <Compile Include="V20260330\Models\DescribeFileBackupSourcesDeniedActionsRequest.cs" />
+    <Compile Include="V20260330\Models\DescribeFileBackupSourcesDeniedActionsResponse.cs" />
+    <Compile Include="V20260330\Models\DescribeFileBackupSourcesRequest.cs" />
+    <Compile Include="V20260330\Models\DescribeFileBackupSourcesResponse.cs" />
     <Compile Include="V20260330\Models\DescribeFileBackupsDeniedActionsRequest.cs" />
     <Compile Include="V20260330\Models\DescribeFileBackupsDeniedActionsResponse.cs" />
     <Compile Include="V20260330\Models\DescribeFileBackupsRequest.cs" />
@@ -200,7 +209,9 @@
     <Compile Include="V20260330\Models\DrilledResourceStatus.cs" />
     <Compile Include="V20260330\Models\EnhancedService.cs" />
     <Compile Include="V20260330\Models\FileBackupOverview.cs" />
+    <Compile Include="V20260330\Models\FileBackupSource.cs" />
     <Compile Include="V20260330\Models\FileInfo.cs" />
+    <Compile Include="V20260330\Models\FileStorageConfig.cs" />
     <Compile Include="V20260330\Models\FilterModel.cs" />
     <Compile Include="V20260330\Models\FinishFailoverCopyPairsRequest.cs" />
     <Compile Include="V20260330\Models\FinishFailoverCopyPairsResponse.cs" />
@@ -209,6 +220,7 @@
     <Compile Include="V20260330\Models\InstanceChargePrepaid.cs" />
     <Compile Include="V20260330\Models\InternetAccessible.cs" />
     <Compile Include="V20260330\Models\LoginSettings.cs" />
+    <Compile Include="V20260330\Models\MediaConfig.cs" />
     <Compile Include="V20260330\Models\ModifyAutoBackupPolicyAttributeRequest.cs" />
     <Compile Include="V20260330\Models\ModifyAutoBackupPolicyAttributeResponse.cs" />
     <Compile Include="V20260330\Models\ModifyBackupAttributeRequest.cs" />
@@ -225,6 +237,8 @@
     <Compile Include="V20260330\Models\ModifyFileBackupAttributeResponse.cs" />
     <Compile Include="V20260330\Models\ModifyFileBackupPlanRequest.cs" />
     <Compile Include="V20260330\Models\ModifyFileBackupPlanResponse.cs" />
+    <Compile Include="V20260330\Models\ModifyFileBackupSourceRequest.cs" />
+    <Compile Include="V20260330\Models\ModifyFileBackupSourceResponse.cs" />
     <Compile Include="V20260330\Models\ModifyProtectGroupAttributeRequest.cs" />
     <Compile Include="V20260330\Models\ModifyProtectGroupAttributeResponse.cs" />
     <Compile Include="V20260330\Models\ModifySitePairAttributeRequest.cs" />

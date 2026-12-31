@@ -23,7 +23,7 @@ namespace TencentCloud.Clb.V20180317.Models
     {
         
         /// <summary>
-        /// 个性化配置ID，如：pz-1234abcd
+        /// <p>个性化配置ID，如：pz-1234abcd</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConfigId")]
         public string ConfigId{ get; set; }

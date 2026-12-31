@@ -41,7 +41,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public long? EsStrategy{ get; set; }
 
         /// <summary>
-        /// 弹性扩缩容条件值
+        /// 弹性扩缩容条件值，单位：%
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Threshold")]
         public ulong? Threshold{ get; set; }

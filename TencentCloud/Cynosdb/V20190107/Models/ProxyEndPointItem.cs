@@ -113,13 +113,13 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         public string OpenConnectionPool{ get; set; }
 
         /// <summary>
-        /// <p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事物级连接池</li></ul>
+        /// <p>连接池类型</p><p>枚举值：</p><ul><li>SessionConnectionPool： 会话级连接池</li><li>TransactionConnectionPool： 事务级连接池</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConnectionPoolType")]
         public string ConnectionPoolType{ get; set; }
 
         /// <summary>
-        /// <p>连接池阀值</p>
+        /// <p>连接池阈值</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConnectionPoolTimeOut")]
         public long? ConnectionPoolTimeOut{ get; set; }

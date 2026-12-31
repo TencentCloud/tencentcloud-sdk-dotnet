@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{1AEFB0D3-6703-37E6-BC4F-5313F4E8E46F}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1561</VersionPrefix>
+    <VersionPrefix>3.0.1563</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -156,6 +156,10 @@
     <Compile Include="V20261113\Models\DescribeKVNamespacesResponse.cs" />
     <Compile Include="V20261113\Models\DescribeKVRecordRequest.cs" />
     <Compile Include="V20261113\Models\DescribeKVRecordResponse.cs" />
+    <Compile Include="V20261113\Models\DescribePlatformMiddlewareEnvsRequest.cs" />
+    <Compile Include="V20261113\Models\DescribePlatformMiddlewareEnvsResponse.cs" />
+    <Compile Include="V20261113\Models\DescribePlatformMiddlewareKvBindsRequest.cs" />
+    <Compile Include="V20261113\Models\DescribePlatformMiddlewareKvBindsResponse.cs" />
     <Compile Include="V20261113\Models\DescribePlatformMiddlewareRequest.cs" />
     <Compile Include="V20261113\Models\DescribePlatformMiddlewareResponse.cs" />
     <Compile Include="V20261113\Models\DescribePlatformMiddlewareTokenRequest.cs" />
@@ -201,6 +205,10 @@
     <Compile Include="V20261113\Models\ModifyEnvironmentResponse.cs" />
     <Compile Include="V20261113\Models\ModifyEventSubscriptionsRequest.cs" />
     <Compile Include="V20261113\Models\ModifyEventSubscriptionsResponse.cs" />
+    <Compile Include="V20261113\Models\ModifyPlatformMiddlewareEnvsRequest.cs" />
+    <Compile Include="V20261113\Models\ModifyPlatformMiddlewareEnvsResponse.cs" />
+    <Compile Include="V20261113\Models\ModifyPlatformMiddlewareKvBindsRequest.cs" />
+    <Compile Include="V20261113\Models\ModifyPlatformMiddlewareKvBindsResponse.cs" />
     <Compile Include="V20261113\Models\ModifyPlatformMiddlewareRequest.cs" />
     <Compile Include="V20261113\Models\ModifyPlatformMiddlewareResponse.cs" />
     <Compile Include="V20261113\Models\ModifyProjectEnvsRequest.cs" />
@@ -211,6 +219,9 @@
     <Compile Include="V20261113\Models\ModifyZoneCustomDomainEnvResponse.cs" />
     <Compile Include="V20261113\Models\NsVerification.cs" />
     <Compile Include="V20261113\Models\OwnershipVerification.cs" />
+    <Compile Include="V20261113\Models\PlatformMiddlewareEnvItem.cs" />
+    <Compile Include="V20261113\Models\PlatformMiddlewareKvBind.cs" />
+    <Compile Include="V20261113\Models\PlatformMiddlewareKvBindItem.cs" />
     <Compile Include="V20261113\Models\Project.cs" />
     <Compile Include="V20261113\Models\ProjectDatabase.cs" />
     <Compile Include="V20261113\Models\ProjectDeployment.cs" />

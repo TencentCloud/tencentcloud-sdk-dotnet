@@ -23,139 +23,139 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// 数据库模式
+        /// <p>数据库模式</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DbMode")]
         public string DbMode{ get; set; }
 
         /// <summary>
-        /// cpu核数
+        /// <p>cpu核数</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceCpu")]
         public long? InstanceCpu{ get; set; }
 
         /// <summary>
-        /// 实例类型
+        /// <p>实例类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceDeviceType")]
         public string InstanceDeviceType{ get; set; }
 
         /// <summary>
-        /// 组id
+        /// <p>组id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceGroupId")]
         public string InstanceGroupId{ get; set; }
 
         /// <summary>
-        /// 实例id
+        /// <p>实例id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceId")]
         public string InstanceId{ get; set; }
 
         /// <summary>
-        /// 内存
+        /// <p>内存</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceMemory")]
         public long? InstanceMemory{ get; set; }
 
         /// <summary>
-        /// 实例名称
+        /// <p>实例名称</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceName")]
         public string InstanceName{ get; set; }
 
         /// <summary>
-        /// 付费模式
+        /// <p>付费模式</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstancePayMode")]
         public long? InstancePayMode{ get; set; }
 
         /// <summary>
-        /// 付费结束时间
+        /// <p>付费结束时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstancePeriodEndTime")]
         public string InstancePeriodEndTime{ get; set; }
 
         /// <summary>
-        /// 实例角色
+        /// <p>实例角色</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceRole")]
         public string InstanceRole{ get; set; }
 
         /// <summary>
-        /// 实例状态
+        /// <p>实例状态</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceStatus")]
         public string InstanceStatus{ get; set; }
 
         /// <summary>
-        /// 实例状态描述
+        /// <p>实例状态描述</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceStatusDesc")]
         public string InstanceStatusDesc{ get; set; }
 
         /// <summary>
-        /// 网络类型
+        /// <p>网络类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NetType")]
         public string NetType{ get; set; }
 
         /// <summary>
-        /// 子网id
+        /// <p>子网id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UniqSubnetId")]
         public string UniqSubnetId{ get; set; }
 
         /// <summary>
-        /// vpcid
+        /// <p>vpcid</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UniqVpcId")]
         public string UniqVpcId{ get; set; }
 
         /// <summary>
-        /// 虚拟ip
+        /// <p>虚拟ip</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Vip")]
         public string Vip{ get; set; }
 
         /// <summary>
-        /// 虚拟端口
+        /// <p>虚拟端口</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Vport")]
         public long? Vport{ get; set; }
 
         /// <summary>
-        /// 外网区域
+        /// <p>外网区域</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WanDomain")]
         public string WanDomain{ get; set; }
 
         /// <summary>
-        /// 外网ip
+        /// <p>外网ip</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WanIP")]
         public string WanIP{ get; set; }
 
         /// <summary>
-        /// 外网port
+        /// <p>外网port</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WanPort")]
         public long? WanPort{ get; set; }
 
         /// <summary>
-        /// 外网状态
+        /// <p>外网状态</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("WanStatus")]
         public string WanStatus{ get; set; }
 
         /// <summary>
-        /// 硬盘
+        /// <p>硬盘</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceStorage")]
         public long? InstanceStorage{ get; set; }
 
         /// <summary>
-        /// 硬盘类型
+        /// <p>硬盘类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceStorageType")]
         public string InstanceStorageType{ get; set; }

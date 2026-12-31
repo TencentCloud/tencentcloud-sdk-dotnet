@@ -23,39 +23,39 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// 旧主可用区
+        /// <p>旧主可用区</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OldMasterZone")]
         public string OldMasterZone{ get; set; }
 
         /// <summary>
-        /// 旧从可用区
+        /// <p>旧从可用区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OldSlaveZone")]
         public string[] OldSlaveZone{ get; set; }
 
         /// <summary>
-        /// 新主可用区
+        /// <p>新主可用区</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NewMasterZone")]
         public string NewMasterZone{ get; set; }
 
         /// <summary>
-        /// 新从可用区
+        /// <p>新从可用区</p>
         /// 注意：此字段可能返回 null，表示取不到有效值。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NewSlaveZone")]
         public string[] NewSlaveZone{ get; set; }
 
         /// <summary>
-        /// 新从可用区属性
+        /// <p>新从可用区属性</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("NewSlaveZoneAttr")]
         public SlaveZoneAttrItem[] NewSlaveZoneAttr{ get; set; }
 
         /// <summary>
-        /// 旧可用区属性
+        /// <p>旧可用区属性</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OldSlaveZoneAttr")]
         public SlaveZoneAttrItem[] OldSlaveZoneAttr{ get; set; }

@@ -29,13 +29,13 @@ namespace TencentCloud.Tem.V20210701.Models
         public string EnvironmentId{ get; set; }
 
         /// <summary>
-        /// ip version
+        /// IP 地址版本，如 IPV4、IPV6
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AddressIPVersion")]
         public string AddressIPVersion{ get; set; }
 
         /// <summary>
-        /// ingress name
+        /// Ingress 名称
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IngressName")]
         public string IngressName{ get; set; }
@@ -47,7 +47,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public IngressRule[] Rules{ get; set; }
 
         /// <summary>
-        /// clb ID
+        /// 负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClbId")]
         public string ClbId{ get; set; }

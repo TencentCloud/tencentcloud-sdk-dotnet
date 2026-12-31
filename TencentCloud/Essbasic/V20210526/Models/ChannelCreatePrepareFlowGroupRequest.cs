@@ -23,7 +23,7 @@ namespace TencentCloud.Essbasic.V20210526.Models
     {
         
         /// <summary>
-        /// <p>合同组中每个合同签署流程的信息，合同组中最少包含2个合同，不能超过50个合同。</p>
+        /// <p>合同组中每个合同签署流程的信息，合同组中最少包含2个合同，不能超过<font color="red">20</font>个合同。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BaseFlowInfos")]
         public BaseFlowInfo[] BaseFlowInfos{ get; set; }

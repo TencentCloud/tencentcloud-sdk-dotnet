@@ -25,7 +25,7 @@ namespace TencentCloud.Tione.V20211111
 
        private const string endpoint = "tione.tencentcloudapi.com";
        private const string version = "2021-11-11";
-       private const string sdkVersion = "SDK_NET_3.0.1562";
+       private const string sdkVersion = "SDK_NET_3.0.1563";
 
         /// <summary>
         /// Client constructor.
@@ -733,6 +733,27 @@ namespace TencentCloud.Tione.V20211111
         public DeleteBaselineResponse DeleteBaselineSync(DeleteBaselineRequest req)
         {
             return InternalRequestAsync<DeleteBaselineResponse>(req, "DeleteBaseline")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 删除资源组，支持场景：资源组下节点不存在部署中，运行中，释放中状态
+        /// </summary>
+        /// <param name="req"><see cref="DeleteBillingResourceGroupRequest"/></param>
+        /// <returns><see cref="DeleteBillingResourceGroupResponse"/></returns>
+        public Task<DeleteBillingResourceGroupResponse> DeleteBillingResourceGroup(DeleteBillingResourceGroupRequest req)
+        {
+            return InternalRequestAsync<DeleteBillingResourceGroupResponse>(req, "DeleteBillingResourceGroup");
+        }
+
+        /// <summary>
+        /// 删除资源组，支持场景：资源组下节点不存在部署中，运行中，释放中状态
+        /// </summary>
+        /// <param name="req"><see cref="DeleteBillingResourceGroupRequest"/></param>
+        /// <returns><see cref="DeleteBillingResourceGroupResponse"/></returns>
+        public DeleteBillingResourceGroupResponse DeleteBillingResourceGroupSync(DeleteBillingResourceGroupRequest req)
+        {
+            return InternalRequestAsync<DeleteBillingResourceGroupResponse>(req, "DeleteBillingResourceGroup")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -3969,6 +3990,27 @@ namespace TencentCloud.Tione.V20211111
         public DescribeWorkspacesResponse DescribeWorkspacesSync(DescribeWorkspacesRequest req)
         {
             return InternalRequestAsync<DescribeWorkspacesResponse>(req, "DescribeWorkspaces")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 释放资源组节点; 适用场景：运行中和异常状态的节点
+        /// </summary>
+        /// <param name="req"><see cref="DestroyBillingResourceRequest"/></param>
+        /// <returns><see cref="DestroyBillingResourceResponse"/></returns>
+        public Task<DestroyBillingResourceResponse> DestroyBillingResource(DestroyBillingResourceRequest req)
+        {
+            return InternalRequestAsync<DestroyBillingResourceResponse>(req, "DestroyBillingResource");
+        }
+
+        /// <summary>
+        /// 释放资源组节点; 适用场景：运行中和异常状态的节点
+        /// </summary>
+        /// <param name="req"><see cref="DestroyBillingResourceRequest"/></param>
+        /// <returns><see cref="DestroyBillingResourceResponse"/></returns>
+        public DestroyBillingResourceResponse DestroyBillingResourceSync(DestroyBillingResourceRequest req)
+        {
+            return InternalRequestAsync<DestroyBillingResourceResponse>(req, "DestroyBillingResource")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

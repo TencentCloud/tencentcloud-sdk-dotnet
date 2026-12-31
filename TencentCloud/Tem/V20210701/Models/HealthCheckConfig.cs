@@ -47,7 +47,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public string Exec{ get; set; }
 
         /// <summary>
-        /// 仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求路径
+        /// 仅当健康检查类型为 HttpGet\TcpSocket 时有效，表示请求端口
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Port")]
         public long? Port{ get; set; }

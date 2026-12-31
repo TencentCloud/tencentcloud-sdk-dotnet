@@ -60,7 +60,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         public ulong? ReserveDuration{ get; set; }
 
         /// <summary>
-        /// <p>跨地域备份开启<br>yes-开启<br>no-关闭</p>
+        /// <p>跨地域备份开启情况。</p><p>枚举值：</p><ul><li>ON： 开启</li><li>OFF： 关闭</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CrossRegionsEnable")]
         public string CrossRegionsEnable{ get; set; }

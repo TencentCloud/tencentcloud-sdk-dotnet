@@ -100,6 +100,12 @@ namespace TencentCloud.Tse.V20201207.Models
         [Newtonsoft.Json.JsonProperty("TagFilters")]
         public TagKVFilter[] TagFilters{ get; set; }
 
+        /// <summary>
+        /// <p>按路由名称或路由 ID 模糊查询。</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("RouteNameOrID")]
+        public string RouteNameOrID{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -119,6 +125,7 @@ namespace TencentCloud.Tse.V20201207.Models
             this.SetParamSimple(map, prefix + "OrderType", this.OrderType);
             this.SetParamArraySimple(map, prefix + "TagIds.", this.TagIds);
             this.SetParamArrayObj(map, prefix + "TagFilters.", this.TagFilters);
+            this.SetParamSimple(map, prefix + "RouteNameOrID", this.RouteNameOrID);
         }
     }
 }

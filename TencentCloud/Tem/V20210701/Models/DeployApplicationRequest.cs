@@ -137,7 +137,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public string JdkVersion{ get; set; }
 
         /// <summary>
-        /// 安全组ID s
+        /// 安全组 ID 列表，可在私有网络控制台安全组页面查看，或通过查询安全组列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SecurityGroupIds")]
         public string[] SecurityGroupIds{ get; set; }
@@ -295,7 +295,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public long? EnableMetrics{ get; set; }
 
         /// <summary>
-        /// 镜像部署时，选择的tcr实例id
+        /// 镜像部署时选择的 TCR 实例 ID，可在容器镜像服务 TCR 控制台实例列表中查看，或通过 TCR 实例列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TcrInstanceId")]
         public string TcrInstanceId{ get; set; }

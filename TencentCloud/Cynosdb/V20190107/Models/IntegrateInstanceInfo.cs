@@ -23,31 +23,31 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// 实例cpu
+        /// <p>实例cpu</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Cpu")]
         public long? Cpu{ get; set; }
 
         /// <summary>
-        /// 实例内存
+        /// <p>实例内存</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Memory")]
         public long? Memory{ get; set; }
 
         /// <summary>
-        /// 实例类型 rw/ro
+        /// <p>实例类型 rw/ro</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceType")]
         public string InstanceType{ get; set; }
 
         /// <summary>
-        /// 实例个数,范围[1,15]
+        /// <p>实例个数,范围[1,15]</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("InstanceCount")]
         public long? InstanceCount{ get; set; }
 
         /// <summary>
-        /// 实例机器类型 common-公通用型,exclusive-独享型
+        /// <p>实例机器类型。</p><p>枚举值：</p><ul><li>common： 通用型</li><li>exclusive： 独享型</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("DeviceType")]
         public string DeviceType{ get; set; }

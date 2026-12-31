@@ -34,6 +34,12 @@ namespace TencentCloud.Tdai.V20250717.Models
         [Newtonsoft.Json.JsonProperty("MimeType")]
         public string MimeType{ get; set; }
 
+        /// <summary>
+        /// <p>原始文件名</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("FileName")]
+        public string FileName{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -42,6 +48,7 @@ namespace TencentCloud.Tdai.V20250717.Models
         {
             this.SetParamSimple(map, prefix + "CosKey", this.CosKey);
             this.SetParamSimple(map, prefix + "MimeType", this.MimeType);
+            this.SetParamSimple(map, prefix + "FileName", this.FileName);
         }
     }
 }

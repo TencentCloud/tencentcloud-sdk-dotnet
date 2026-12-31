@@ -23,31 +23,31 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// 限制类型
+        /// <p>限制类型</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LimitType")]
         public string LimitType{ get; set; }
 
         /// <summary>
-        /// 该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In
+        /// <p>该参数仅支持 In， 表示 LimitVpc 指定的vpc可以下载。默认为In</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcComparisonSymbol")]
         public string VpcComparisonSymbol{ get; set; }
 
         /// <summary>
-        /// In: 指定的ip可以下载； NotIn: 指定的ip不可以下载
+        /// <p>In: 指定的ip可以下载； NotIn: 指定的ip不可以下载</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("IpComparisonSymbol")]
         public string IpComparisonSymbol{ get; set; }
 
         /// <summary>
-        /// 限制下载的vpc设置
+        /// <p>限制下载的vpc设置</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LimitVpcs")]
         public BackupLimitVpcItem[] LimitVpcs{ get; set; }
 
         /// <summary>
-        /// 限制下载的ip设置
+        /// <p>限制下载的ip设置</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LimitIps")]
         public string[] LimitIps{ get; set; }

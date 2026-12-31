@@ -119,7 +119,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public bool? EnableTswTraceService{ get; set; }
 
         /// <summary>
-        /// 环境锁，1为上锁，0则为上锁
+        /// 环境锁，1为上锁，0则为未上锁
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Locked")]
         public long? Locked{ get; set; }

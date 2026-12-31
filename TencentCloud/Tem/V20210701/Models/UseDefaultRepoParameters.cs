@@ -35,7 +35,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public long? EnterpriseInstanceChargeType{ get; set; }
 
         /// <summary>
-        /// 企业版规格：basic-基础班 ，standard-标准版，premium-高级版
+        /// 企业版规格：basic-基础版，standard-标准版，premium-高级版
         /// </summary>
         [Newtonsoft.Json.JsonProperty("EnterpriseInstanceType")]
         public string EnterpriseInstanceType{ get; set; }

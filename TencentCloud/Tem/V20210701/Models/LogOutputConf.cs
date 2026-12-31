@@ -35,13 +35,13 @@ namespace TencentCloud.Tem.V20210701.Models
         public string ClsLogsetName{ get; set; }
 
         /// <summary>
-        /// cls日志主题
+        /// 日志服务 CLS 日志主题 ID，可在 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClsLogTopicId")]
         public string ClsLogTopicId{ get; set; }
 
         /// <summary>
-        /// cls日志集id
+        /// 日志服务 CLS 日志集 ID，可在 CLS 控制台日志集页面查看，或通过查询日志集接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClsLogsetId")]
         public string ClsLogsetId{ get; set; }

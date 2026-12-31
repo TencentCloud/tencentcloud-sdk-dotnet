@@ -23,7 +23,7 @@ namespace TencentCloud.Tem.V20210701.Models
     {
         
         /// <summary>
-        /// ingress rule value
+        /// HTTP 转发规则取值配置
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Http")]
         public IngressRuleValue Http{ get; set; }

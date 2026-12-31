@@ -35,7 +35,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public string SecretName{ get; set; }
 
         /// <summary>
-        /// SSL Certificate Id
+        /// SSL 证书 ID，可在 SSL 证书控制台证书管理页面查看，或通过 SSL 证书列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CertificateId")]
         public string CertificateId{ get; set; }

@@ -35,7 +35,7 @@ namespace TencentCloud.Ess.V20201111.Models
         public string FlowGroupName{ get; set; }
 
         /// <summary>
-        /// <p>合同（流程）组的子合同信息，支持2-50个子合同</p>
+        /// <p>合同（流程）组的子合同信息，支持<font color="red">2-20</font>个子合同</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("FlowGroupInfos")]
         public FlowGroupInfo[] FlowGroupInfos{ get; set; }

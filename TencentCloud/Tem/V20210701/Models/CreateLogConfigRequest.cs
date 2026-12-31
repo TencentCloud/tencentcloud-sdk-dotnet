@@ -47,13 +47,13 @@ namespace TencentCloud.Tem.V20210701.Models
         public string ApplicationId{ get; set; }
 
         /// <summary>
-        /// 日志集 ID
+        /// 日志集 ID，可在日志服务 CLS 控制台日志集页面查看，或通过查询日志集接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LogsetId")]
         public string LogsetId{ get; set; }
 
         /// <summary>
-        /// 日志主题 ID
+        /// 日志主题 ID，可在日志服务 CLS 控制台日志主题页面查看，或通过查询日志主题接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TopicId")]
         public string TopicId{ get; set; }
@@ -83,7 +83,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public string FilePattern{ get; set; }
 
         /// <summary>
-        /// 导出规则
+        /// 日志提取规则
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExtractRule")]
         public LogConfigExtractRule ExtractRule{ get; set; }

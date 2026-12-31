@@ -23,7 +23,7 @@ namespace TencentCloud.Tse.V20201207.Models
     {
         
         /// <summary>
-        /// 无
+        /// 路由列表。
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RouteList")]
         public KongRoutePreview[] RouteList{ get; set; }

@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{6FE55EBA-5399-3AE2-A259-B16D1C7531CB}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1562</VersionPrefix>
+    <VersionPrefix>3.0.1563</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -54,6 +54,10 @@
     <Compile Include="V20250611\Models\AccountGroupQuotaDetail.cs" />
     <Compile Include="V20250611\Models\AccountProductDetailStats.cs" />
     <Compile Include="V20250611\Models\AccountStatsGroup.cs" />
+    <Compile Include="V20250611\Models\AclRuleGroupRef.cs" />
+    <Compile Include="V20250611\Models\AclRuleRef.cs" />
+    <Compile Include="V20250611\Models\AclTemplateInfo.cs" />
+    <Compile Include="V20250611\Models\AclTemplateReplica.cs" />
     <Compile Include="V20250611\Models\AddressTemplateSpecification.cs" />
     <Compile Include="V20250611\Models\AnalysisSgRuleInfoResp.cs" />
     <Compile Include="V20250611\Models\CancelIgnorePolicyRiskRequest.cs" />
@@ -61,6 +65,8 @@
     <Compile Include="V20250611\Models\CommonFilter.cs" />
     <Compile Include="V20250611\Models\CreateAccountGroupRequest.cs" />
     <Compile Include="V20250611\Models\CreateAccountGroupResponse.cs" />
+    <Compile Include="V20250611\Models\CreateAclTemplateRequest.cs" />
+    <Compile Include="V20250611\Models\CreateAclTemplateResponse.cs" />
     <Compile Include="V20250611\Models\CreateAnalyzePolicyTaskRequest.cs" />
     <Compile Include="V20250611\Models\CreateAnalyzePolicyTaskResponse.cs" />
     <Compile Include="V20250611\Models\CreateEdgeAclRuleGroupRequest.cs" />
@@ -85,6 +91,8 @@
     <Compile Include="V20250611\Models\CreateVpcAclRuleResponse.cs" />
     <Compile Include="V20250611\Models\DeleteAccountGroupRequest.cs" />
     <Compile Include="V20250611\Models\DeleteAccountGroupResponse.cs" />
+    <Compile Include="V20250611\Models\DeleteAclTemplateRequest.cs" />
+    <Compile Include="V20250611\Models\DeleteAclTemplateResponse.cs" />
     <Compile Include="V20250611\Models\DeleteEdgeAclRuleRequest.cs" />
     <Compile Include="V20250611\Models\DeleteEdgeAclRuleResponse.cs" />
     <Compile Include="V20250611\Models\DeleteNatAclRuleRequest.cs" />
@@ -99,6 +107,10 @@
     <Compile Include="V20250611\Models\DeleteVpcAclRuleResponse.cs" />
     <Compile Include="V20250611\Models\DescribeAccountGroupsRequest.cs" />
     <Compile Include="V20250611\Models\DescribeAccountGroupsResponse.cs" />
+    <Compile Include="V20250611\Models\DescribeAclPriorityConfigRequest.cs" />
+    <Compile Include="V20250611\Models\DescribeAclPriorityConfigResponse.cs" />
+    <Compile Include="V20250611\Models\DescribeAclTemplatesRequest.cs" />
+    <Compile Include="V20250611\Models\DescribeAclTemplatesResponse.cs" />
     <Compile Include="V20250611\Models\DescribeEdgeAclRulesRequest.cs" />
     <Compile Include="V20250611\Models\DescribeEdgeAclRulesResponse.cs" />
     <Compile Include="V20250611\Models\DescribeNatAclRulesRequest.cs" />
@@ -140,6 +152,10 @@
     <Compile Include="V20250611\Models\MemberInfo.cs" />
     <Compile Include="V20250611\Models\ModifyAccountGroupRequest.cs" />
     <Compile Include="V20250611\Models\ModifyAccountGroupResponse.cs" />
+    <Compile Include="V20250611\Models\ModifyAclPriorityConfigRequest.cs" />
+    <Compile Include="V20250611\Models\ModifyAclPriorityConfigResponse.cs" />
+    <Compile Include="V20250611\Models\ModifyAclTemplateRequest.cs" />
+    <Compile Include="V20250611\Models\ModifyAclTemplateResponse.cs" />
     <Compile Include="V20250611\Models\ModifyCfwManagedRequest.cs" />
     <Compile Include="V20250611\Models\ModifyCfwManagedResponse.cs" />
     <Compile Include="V20250611\Models\ModifyCfwShareRoleRequest.cs" />
@@ -158,6 +174,8 @@
     <Compile Include="V20250611\Models\ModifyRuleGroupResponse.cs" />
     <Compile Include="V20250611\Models\ModifySecurityGroupRuleRequest.cs" />
     <Compile Include="V20250611\Models\ModifySecurityGroupRuleResponse.cs" />
+    <Compile Include="V20250611\Models\ModifySecurityGroupRuleSequenceRequest.cs" />
+    <Compile Include="V20250611\Models\ModifySecurityGroupRuleSequenceResponse.cs" />
     <Compile Include="V20250611\Models\ModifyStrategyRequest.cs" />
     <Compile Include="V20250611\Models\ModifyStrategyResponse.cs" />
     <Compile Include="V20250611\Models\ModifyStrategySequenceRequest.cs" />

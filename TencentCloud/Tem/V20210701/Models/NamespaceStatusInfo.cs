@@ -35,7 +35,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public string EnvironmentName{ get; set; }
 
         /// <summary>
-        /// TCB envId | EKS clusterId
+        /// 集群 ID（TCB 环境 ID 或 EKS 集群 ID），可在容器服务控制台集群列表中查看，或通过查询集群列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ClusterId")]
         public string ClusterId{ get; set; }

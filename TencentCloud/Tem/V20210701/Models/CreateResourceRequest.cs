@@ -29,13 +29,13 @@ namespace TencentCloud.Tem.V20210701.Models
         public string EnvironmentId{ get; set; }
 
         /// <summary>
-        /// 资源类型，目前支持文件系统：CFS；注册中心：TSE_SRE
+        /// 资源类型，目前支持文件系统：CFS；注册中心：nacos
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceType")]
         public string ResourceType{ get; set; }
 
         /// <summary>
-        /// 资源 Id
+        /// 资源 ID，可通过对应云产品的资源列表接口查询，或在对应的云产品控制台查看
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ResourceId")]
         public string ResourceId{ get; set; }

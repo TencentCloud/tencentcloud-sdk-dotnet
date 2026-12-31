@@ -25,7 +25,7 @@ namespace TencentCloud.Dts.V20211206
 
        private const string endpoint = "dts.tencentcloudapi.com";
        private const string version = "2021-12-06";
-       private const string sdkVersion = "SDK_NET_3.0.1561";
+       private const string sdkVersion = "SDK_NET_3.0.1563";
 
         /// <summary>
         /// Client constructor.
@@ -1325,6 +1325,27 @@ namespace TencentCloud.Dts.V20211206
         public ModifySyncCompareTaskNameResponse ModifySyncCompareTaskNameSync(ModifySyncCompareTaskNameRequest req)
         {
             return InternalRequestAsync<ModifySyncCompareTaskNameResponse>(req, "ModifySyncCompareTaskName")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 在任务运行启动后，如果需要修改源库或者目标库的地址，可通过该接口进行修改，修改后任务会重启。
+        /// </summary>
+        /// <param name="req"><see cref="ModifySyncEndpointInfosRequest"/></param>
+        /// <returns><see cref="ModifySyncEndpointInfosResponse"/></returns>
+        public Task<ModifySyncEndpointInfosResponse> ModifySyncEndpointInfos(ModifySyncEndpointInfosRequest req)
+        {
+            return InternalRequestAsync<ModifySyncEndpointInfosResponse>(req, "ModifySyncEndpointInfos");
+        }
+
+        /// <summary>
+        /// 在任务运行启动后，如果需要修改源库或者目标库的地址，可通过该接口进行修改，修改后任务会重启。
+        /// </summary>
+        /// <param name="req"><see cref="ModifySyncEndpointInfosRequest"/></param>
+        /// <returns><see cref="ModifySyncEndpointInfosResponse"/></returns>
+        public ModifySyncEndpointInfosResponse ModifySyncEndpointInfosSync(ModifySyncEndpointInfosRequest req)
+        {
+            return InternalRequestAsync<ModifySyncEndpointInfosResponse>(req, "ModifySyncEndpointInfos")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

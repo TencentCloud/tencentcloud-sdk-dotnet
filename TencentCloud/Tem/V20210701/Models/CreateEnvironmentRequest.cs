@@ -47,7 +47,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public string[] SubnetIds{ get; set; }
 
         /// <summary>
-        /// K8s version
+        /// Kubernetes 版本号，如 1.16.9
         /// </summary>
         [Newtonsoft.Json.JsonProperty("K8sVersion")]
         public string K8sVersion{ get; set; }
@@ -95,13 +95,13 @@ namespace TencentCloud.Tem.V20210701.Models
         public bool? SetupPrometheus{ get; set; }
 
         /// <summary>
-        /// prometheus 实例 id
+        /// Prometheus 实例 ID，可在 Prometheus 控制台实例列表中查看，或通过 Prometheus 实例列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PrometheusId")]
         public string PrometheusId{ get; set; }
 
         /// <summary>
-        /// apm id
+        /// APM 实例 ID，可在 APM 控制台实例列表中查看，或通过 APM 实例列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ApmId")]
         public string ApmId{ get; set; }

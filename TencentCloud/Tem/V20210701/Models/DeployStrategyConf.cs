@@ -41,7 +41,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public long? DeployStrategyType{ get; set; }
 
         /// <summary>
-        /// 每批暂停间隔
+        /// 每批暂停间隔，单位：秒
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BatchInterval")]
         public long? BatchInterval{ get; set; }

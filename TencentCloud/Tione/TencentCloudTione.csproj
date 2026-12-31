@@ -4,7 +4,7 @@
     <TargetFrameworks>net45;netstandard2.0</TargetFrameworks>
     <ProjectGuid>{FCDD1411-50DD-3C7B-8F8A-53C30B20D920}</ProjectGuid>
     <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
-    <VersionPrefix>3.0.1562</VersionPrefix>
+    <VersionPrefix>3.0.1563</VersionPrefix>
     <Description>Tencent Cloud API 3.0 SDK for .NET</Description>
     <PackageLicenseUrl>https://github.com/TencentCloud/tencentcloud-sdk-dotnet/blob/master/LICENSE</PackageLicenseUrl>
     <Authors>Tencent Cloud API Team</Authors>
@@ -263,6 +263,8 @@
     <Compile Include="V20211111\Models\DeleteAggregatedMetricConfigResponse.cs" />
     <Compile Include="V20211111\Models\DeleteBaselineRequest.cs" />
     <Compile Include="V20211111\Models\DeleteBaselineResponse.cs" />
+    <Compile Include="V20211111\Models\DeleteBillingResourceGroupRequest.cs" />
+    <Compile Include="V20211111\Models\DeleteBillingResourceGroupResponse.cs" />
     <Compile Include="V20211111\Models\DeleteDataSourceRequest.cs" />
     <Compile Include="V20211111\Models\DeleteDataSourceResponse.cs" />
     <Compile Include="V20211111\Models\DeleteDatasetRequest.cs" />
@@ -523,6 +525,8 @@
     <Compile Include="V20211111\Models\DescribeWorkspaceResponse.cs" />
     <Compile Include="V20211111\Models\DescribeWorkspacesRequest.cs" />
     <Compile Include="V20211111\Models\DescribeWorkspacesResponse.cs" />
+    <Compile Include="V20211111\Models\DestroyBillingResourceRequest.cs" />
+    <Compile Include="V20211111\Models\DestroyBillingResourceResponse.cs" />
     <Compile Include="V20211111\Models\DetailedMetric.cs" />
     <Compile Include="V20211111\Models\DeviceImageInfo.cs" />
     <Compile Include="V20211111\Models\DeviceMaterialInfo.cs" />
@@ -564,6 +568,7 @@
     <Compile Include="V20211111\Models\ExposeNetworkConfig.cs" />
     <Compile Include="V20211111\Models\ExposePortConfig.cs" />
     <Compile Include="V20211111\Models\ExternalNode.cs" />
+    <Compile Include="V20211111\Models\FailResource.cs" />
     <Compile Include="V20211111\Models\FailedPostpaidSWInstance.cs" />
     <Compile Include="V20211111\Models\Filter.cs" />
     <Compile Include="V20211111\Models\GatewayConfig.cs" />

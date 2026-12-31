@@ -25,7 +25,7 @@ namespace TencentCloud.Fwm.V20250611
 
        private const string endpoint = "fwm.tencentcloudapi.com";
        private const string version = "2025-06-11";
-       private const string sdkVersion = "SDK_NET_3.0.1562";
+       private const string sdkVersion = "SDK_NET_3.0.1563";
 
         /// <summary>
         /// Client constructor.
@@ -89,6 +89,27 @@ namespace TencentCloud.Fwm.V20250611
         public CreateAccountGroupResponse CreateAccountGroupSync(CreateAccountGroupRequest req)
         {
             return InternalRequestAsync<CreateAccountGroupResponse>(req, "CreateAccountGroup")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 创建一条共享地址模板。集团场景下由管理员创建，成功后模板持有于 admin_appid；创建时会同步在所有已开通 CFW 能力的成员账号(CfwCapable=1)上创建 CFW 副本用于规则引用；任一成员副本创建失败将回滚整个创建流程。类型受 Scope 约束：企业安全组(Scope=2)不支持域名模板(TmplType=5)。返回新模板 ID(fwmipt-/fwmdnt-/fwmpt- 前缀)。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAclTemplateRequest"/></param>
+        /// <returns><see cref="CreateAclTemplateResponse"/></returns>
+        public Task<CreateAclTemplateResponse> CreateAclTemplate(CreateAclTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateAclTemplateResponse>(req, "CreateAclTemplate");
+        }
+
+        /// <summary>
+        /// 创建一条共享地址模板。集团场景下由管理员创建，成功后模板持有于 admin_appid；创建时会同步在所有已开通 CFW 能力的成员账号(CfwCapable=1)上创建 CFW 副本用于规则引用；任一成员副本创建失败将回滚整个创建流程。类型受 Scope 约束：企业安全组(Scope=2)不支持域名模板(TmplType=5)。返回新模板 ID(fwmipt-/fwmdnt-/fwmpt- 前缀)。
+        /// </summary>
+        /// <param name="req"><see cref="CreateAclTemplateRequest"/></param>
+        /// <returns><see cref="CreateAclTemplateResponse"/></returns>
+        public CreateAclTemplateResponse CreateAclTemplateSync(CreateAclTemplateRequest req)
+        {
+            return InternalRequestAsync<CreateAclTemplateResponse>(req, "CreateAclTemplate")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -345,6 +366,27 @@ namespace TencentCloud.Fwm.V20250611
         }
 
         /// <summary>
+        /// 删除一条共享地址模板。删除前会校验规则引用：若还有 ACL 规则或安全组规则引用该模板则拒绝删除，需先解除引用。删除成功后会同步清理所有成员账号侧的副本(边界防火墙场景直接删 CFW 副本；企业安全组场景标记关联策略 rule_status=3 待用户下发时同步)。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAclTemplateRequest"/></param>
+        /// <returns><see cref="DeleteAclTemplateResponse"/></returns>
+        public Task<DeleteAclTemplateResponse> DeleteAclTemplate(DeleteAclTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteAclTemplateResponse>(req, "DeleteAclTemplate");
+        }
+
+        /// <summary>
+        /// 删除一条共享地址模板。删除前会校验规则引用：若还有 ACL 规则或安全组规则引用该模板则拒绝删除，需先解除引用。删除成功后会同步清理所有成员账号侧的副本(边界防火墙场景直接删 CFW 副本；企业安全组场景标记关联策略 rule_status=3 待用户下发时同步)。
+        /// </summary>
+        /// <param name="req"><see cref="DeleteAclTemplateRequest"/></param>
+        /// <returns><see cref="DeleteAclTemplateResponse"/></returns>
+        public DeleteAclTemplateResponse DeleteAclTemplateSync(DeleteAclTemplateRequest req)
+        {
+            return InternalRequestAsync<DeleteAclTemplateResponse>(req, "DeleteAclTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 批量删除互联网边界ACL规则。支持一次删除多条规则。
         /// </summary>
         /// <param name="req"><see cref="DeleteEdgeAclRuleRequest"/></param>
@@ -488,6 +530,48 @@ namespace TencentCloud.Fwm.V20250611
         public DescribeAccountGroupsResponse DescribeAccountGroupsSync(DescribeAccountGroupsRequest req)
         {
             return InternalRequestAsync<DescribeAccountGroupsResponse>(req, "DescribeAccountGroups")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询当前账号的规则优先级生成方式。该配置为全账号级，同时作用于互联网边界、NAT 边界、VPC 边界与企业安全组四类规则组。从未配置过的账号返回默认值 auto，此时不落库；只有调用修改接口才会真正写入配置。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAclPriorityConfigRequest"/></param>
+        /// <returns><see cref="DescribeAclPriorityConfigResponse"/></returns>
+        public Task<DescribeAclPriorityConfigResponse> DescribeAclPriorityConfig(DescribeAclPriorityConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeAclPriorityConfigResponse>(req, "DescribeAclPriorityConfig");
+        }
+
+        /// <summary>
+        /// 查询当前账号的规则优先级生成方式。该配置为全账号级，同时作用于互联网边界、NAT 边界、VPC 边界与企业安全组四类规则组。从未配置过的账号返回默认值 auto，此时不落库；只有调用修改接口才会真正写入配置。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAclPriorityConfigRequest"/></param>
+        /// <returns><see cref="DescribeAclPriorityConfigResponse"/></returns>
+        public DescribeAclPriorityConfigResponse DescribeAclPriorityConfigSync(DescribeAclPriorityConfigRequest req)
+        {
+            return InternalRequestAsync<DescribeAclPriorityConfigResponse>(req, "DescribeAclPriorityConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 分页查询共享地址模板列表，支持按可使用范围 Scope、模板类型 TmplType、名称/ID 关键字过滤。返回列表元素包含条目数与引用统计。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAclTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeAclTemplatesResponse"/></returns>
+        public Task<DescribeAclTemplatesResponse> DescribeAclTemplates(DescribeAclTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeAclTemplatesResponse>(req, "DescribeAclTemplates");
+        }
+
+        /// <summary>
+        /// 分页查询共享地址模板列表，支持按可使用范围 Scope、模板类型 TmplType、名称/ID 关键字过滤。返回列表元素包含条目数与引用统计。
+        /// </summary>
+        /// <param name="req"><see cref="DescribeAclTemplatesRequest"/></param>
+        /// <returns><see cref="DescribeAclTemplatesResponse"/></returns>
+        public DescribeAclTemplatesResponse DescribeAclTemplatesSync(DescribeAclTemplatesRequest req)
+        {
+            return InternalRequestAsync<DescribeAclTemplatesResponse>(req, "DescribeAclTemplates")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 
@@ -891,6 +975,48 @@ namespace TencentCloud.Fwm.V20250611
         }
 
         /// <summary>
+        /// 修改当前账号的规则优先级生成方式。该配置为全账号级，同时作用于互联网边界、NAT 边界、VPC 边界与企业安全组四类规则组。切换为 auto 时，若存量序号不连续，系统会异步把全部规则组的序号重排为 1..N（顺序不变、数字改变），重排期间禁止修改规则；切换为 manual 不改写任何存量数据。仅集团管理员与委派管理员可调用。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAclPriorityConfigRequest"/></param>
+        /// <returns><see cref="ModifyAclPriorityConfigResponse"/></returns>
+        public Task<ModifyAclPriorityConfigResponse> ModifyAclPriorityConfig(ModifyAclPriorityConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyAclPriorityConfigResponse>(req, "ModifyAclPriorityConfig");
+        }
+
+        /// <summary>
+        /// 修改当前账号的规则优先级生成方式。该配置为全账号级，同时作用于互联网边界、NAT 边界、VPC 边界与企业安全组四类规则组。切换为 auto 时，若存量序号不连续，系统会异步把全部规则组的序号重排为 1..N（顺序不变、数字改变），重排期间禁止修改规则；切换为 manual 不改写任何存量数据。仅集团管理员与委派管理员可调用。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAclPriorityConfigRequest"/></param>
+        /// <returns><see cref="ModifyAclPriorityConfigResponse"/></returns>
+        public ModifyAclPriorityConfigResponse ModifyAclPriorityConfigSync(ModifyAclPriorityConfigRequest req)
+        {
+            return InternalRequestAsync<ModifyAclPriorityConfigResponse>(req, "ModifyAclPriorityConfig")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 修改一条共享地址模板的名称、描述、内容等。内容变更会同步刷新所有已下发的成员账号副本(边界防火墙场景通过 CFW 内部接口 ModifyAddressTemplate；企业安全组场景标记关联策略 rule_status=3 待用户下发时同步)。修改不允许变更 TmplType 和 Scope。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAclTemplateRequest"/></param>
+        /// <returns><see cref="ModifyAclTemplateResponse"/></returns>
+        public Task<ModifyAclTemplateResponse> ModifyAclTemplate(ModifyAclTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifyAclTemplateResponse>(req, "ModifyAclTemplate");
+        }
+
+        /// <summary>
+        /// 修改一条共享地址模板的名称、描述、内容等。内容变更会同步刷新所有已下发的成员账号副本(边界防火墙场景通过 CFW 内部接口 ModifyAddressTemplate；企业安全组场景标记关联策略 rule_status=3 待用户下发时同步)。修改不允许变更 TmplType 和 Scope。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyAclTemplateRequest"/></param>
+        /// <returns><see cref="ModifyAclTemplateResponse"/></returns>
+        public ModifyAclTemplateResponse ModifyAclTemplateSync(ModifyAclTemplateRequest req)
+        {
+            return InternalRequestAsync<ModifyAclTemplateResponse>(req, "ModifyAclTemplate")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 设置成员账号的云防火墙纳管状态
         /// </summary>
         /// <param name="req"><see cref="ModifyCfwManagedRequest"/></param>
@@ -1076,6 +1202,27 @@ namespace TencentCloud.Fwm.V20250611
         public ModifySecurityGroupRuleResponse ModifySecurityGroupRuleSync(ModifySecurityGroupRuleRequest req)
         {
             return InternalRequestAsync<ModifySecurityGroupRuleResponse>(req, "ModifySecurityGroupRule")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 快速排序修改优先级
+        /// </summary>
+        /// <param name="req"><see cref="ModifySecurityGroupRuleSequenceRequest"/></param>
+        /// <returns><see cref="ModifySecurityGroupRuleSequenceResponse"/></returns>
+        public Task<ModifySecurityGroupRuleSequenceResponse> ModifySecurityGroupRuleSequence(ModifySecurityGroupRuleSequenceRequest req)
+        {
+            return InternalRequestAsync<ModifySecurityGroupRuleSequenceResponse>(req, "ModifySecurityGroupRuleSequence");
+        }
+
+        /// <summary>
+        /// 快速排序修改优先级
+        /// </summary>
+        /// <param name="req"><see cref="ModifySecurityGroupRuleSequenceRequest"/></param>
+        /// <returns><see cref="ModifySecurityGroupRuleSequenceResponse"/></returns>
+        public ModifySecurityGroupRuleSequenceResponse ModifySecurityGroupRuleSequenceSync(ModifySecurityGroupRuleSequenceRequest req)
+        {
+            return InternalRequestAsync<ModifySecurityGroupRuleSequenceResponse>(req, "ModifySecurityGroupRuleSequence")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

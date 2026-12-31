@@ -73,7 +73,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public string DeployMode{ get; set; }
 
         /// <summary>
-        /// 建构任务ID
+        /// 构建任务ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("BuildTaskId")]
         public string BuildTaskId{ get; set; }

@@ -23,10 +23,17 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// <p>模板ID</p>
+        /// <p>模板id</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("TemplateID")]
+        [System.Obsolete]
         public string TemplateID{ get; set; }
+
+        /// <summary>
+        /// <p>模板id</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("TemplateId")]
+        public string TemplateId{ get; set; }
 
 
         /// <summary>
@@ -35,6 +42,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         public override void ToMap(Dictionary<string, string> map, string prefix)
         {
             this.SetParamSimple(map, prefix + "TemplateID", this.TemplateID);
+            this.SetParamSimple(map, prefix + "TemplateId", this.TemplateId);
         }
     }
 }

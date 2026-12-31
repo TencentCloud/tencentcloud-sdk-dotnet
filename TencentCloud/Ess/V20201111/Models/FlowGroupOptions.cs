@@ -101,7 +101,7 @@ namespace TencentCloud.Ess.V20201111.Models
         public EmbedSignComponentLimit[] SignComponentLimits{ get; set; }
 
         /// <summary>
-        /// <p>隐藏操作步骤: 具体的控件类型如下</p><ul><li>2 : 补充文件内容</li><li>4 : 发起前合同信息与设置确认</li></ul>注：仅对新版页面生效
+        /// <p>隐藏操作步骤: 具体的枚举类型如下</p><ul><li>2 : 补充文件内容</li><li>4 : 发起前合同信息与设置确认</li></ul>注：仅对新版页面生效
         /// </summary>
         [Newtonsoft.Json.JsonProperty("HideOperationSteps")]
         public ulong?[] HideOperationSteps{ get; set; }

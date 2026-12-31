@@ -25,7 +25,7 @@ namespace TencentCloud.Makers.V20261113
 
        private const string endpoint = "makers.tencentcloudapi.com";
        private const string version = "2026-11-13";
-       private const string sdkVersion = "SDK_NET_3.0.1561";
+       private const string sdkVersion = "SDK_NET_3.0.1563";
 
         /// <summary>
         /// Client constructor.
@@ -912,6 +912,48 @@ namespace TencentCloud.Makers.V20261113
         }
 
         /// <summary>
+        /// 查询指定工作空间（站点）下平台请求中间件的环境变量列表，按创建时间倒序。加密变量的 Value 固定返回空字符串；环境变量注入到 fetch(request, env, ctx) 的 env 上，最多 64 个。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareEnvsRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareEnvsResponse"/></returns>
+        public Task<DescribePlatformMiddlewareEnvsResponse> DescribePlatformMiddlewareEnvs(DescribePlatformMiddlewareEnvsRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareEnvsResponse>(req, "DescribePlatformMiddlewareEnvs");
+        }
+
+        /// <summary>
+        /// 查询指定工作空间（站点）下平台请求中间件的环境变量列表，按创建时间倒序。加密变量的 Value 固定返回空字符串；环境变量注入到 fetch(request, env, ctx) 的 env 上，最多 64 个。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareEnvsRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareEnvsResponse"/></returns>
+        public DescribePlatformMiddlewareEnvsResponse DescribePlatformMiddlewareEnvsSync(DescribePlatformMiddlewareEnvsRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareEnvsResponse>(req, "DescribePlatformMiddlewareEnvs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 查询指定工作空间（站点）下平台请求中间件的 KV 命名空间绑定列表。绑定变量名会以 js_binding 注入运行时成为全局变量，供中间件脚本调用 KV 方法；NamespaceId 即其它 KV 接口里的 OeKvNsId。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareKvBindsRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareKvBindsResponse"/></returns>
+        public Task<DescribePlatformMiddlewareKvBindsResponse> DescribePlatformMiddlewareKvBinds(DescribePlatformMiddlewareKvBindsRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareKvBindsResponse>(req, "DescribePlatformMiddlewareKvBinds");
+        }
+
+        /// <summary>
+        /// 查询指定工作空间（站点）下平台请求中间件的 KV 命名空间绑定列表。绑定变量名会以 js_binding 注入运行时成为全局变量，供中间件脚本调用 KV 方法；NamespaceId 即其它 KV 接口里的 OeKvNsId。
+        /// </summary>
+        /// <param name="req"><see cref="DescribePlatformMiddlewareKvBindsRequest"/></param>
+        /// <returns><see cref="DescribePlatformMiddlewareKvBindsResponse"/></returns>
+        public DescribePlatformMiddlewareKvBindsResponse DescribePlatformMiddlewareKvBindsSync(DescribePlatformMiddlewareKvBindsRequest req)
+        {
+            return InternalRequestAsync<DescribePlatformMiddlewareKvBindsResponse>(req, "DescribePlatformMiddlewareKvBinds")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
         /// 查询平台中间件上传Token。
         /// </summary>
         /// <param name="req"><see cref="DescribePlatformMiddlewareTokenRequest"/></param>
@@ -1237,6 +1279,48 @@ namespace TencentCloud.Makers.V20261113
         public ModifyPlatformMiddlewareResponse ModifyPlatformMiddlewareSync(ModifyPlatformMiddlewareRequest req)
         {
             return InternalRequestAsync<ModifyPlatformMiddlewareResponse>(req, "ModifyPlatformMiddleware")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 按完整目标列表全量覆盖本站点平台请求中间件的环境变量，最多 64 项；漏传的变量会被删除。保存成功后若中间件已发布，会从 COS 重读原文并重新编译下发 js_mod，不刷新泛域名。成功时返回与查询接口相同的 Envs 结构。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareEnvsRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareEnvsResponse"/></returns>
+        public Task<ModifyPlatformMiddlewareEnvsResponse> ModifyPlatformMiddlewareEnvs(ModifyPlatformMiddlewareEnvsRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareEnvsResponse>(req, "ModifyPlatformMiddlewareEnvs");
+        }
+
+        /// <summary>
+        /// 按完整目标列表全量覆盖本站点平台请求中间件的环境变量，最多 64 项；漏传的变量会被删除。保存成功后若中间件已发布，会从 COS 重读原文并重新编译下发 js_mod，不刷新泛域名。成功时返回与查询接口相同的 Envs 结构。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareEnvsRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareEnvsResponse"/></returns>
+        public ModifyPlatformMiddlewareEnvsResponse ModifyPlatformMiddlewareEnvsSync(ModifyPlatformMiddlewareEnvsRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareEnvsResponse>(req, "ModifyPlatformMiddlewareEnvs")
+                .ConfigureAwait(false).GetAwaiter().GetResult();
+        }
+
+        /// <summary>
+        /// 按完整目标列表全量覆盖本站点平台请求中间件的 KV 绑定，并刷新本站点全部平台泛域名；传空数组清空全部绑定。一个命名空间在同一站点只能绑定一次，变量名也不能重复。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareKvBindsRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareKvBindsResponse"/></returns>
+        public Task<ModifyPlatformMiddlewareKvBindsResponse> ModifyPlatformMiddlewareKvBinds(ModifyPlatformMiddlewareKvBindsRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareKvBindsResponse>(req, "ModifyPlatformMiddlewareKvBinds");
+        }
+
+        /// <summary>
+        /// 按完整目标列表全量覆盖本站点平台请求中间件的 KV 绑定，并刷新本站点全部平台泛域名；传空数组清空全部绑定。一个命名空间在同一站点只能绑定一次，变量名也不能重复。
+        /// </summary>
+        /// <param name="req"><see cref="ModifyPlatformMiddlewareKvBindsRequest"/></param>
+        /// <returns><see cref="ModifyPlatformMiddlewareKvBindsResponse"/></returns>
+        public ModifyPlatformMiddlewareKvBindsResponse ModifyPlatformMiddlewareKvBindsSync(ModifyPlatformMiddlewareKvBindsRequest req)
+        {
+            return InternalRequestAsync<ModifyPlatformMiddlewareKvBindsResponse>(req, "ModifyPlatformMiddlewareKvBinds")
                 .ConfigureAwait(false).GetAwaiter().GetResult();
         }
 

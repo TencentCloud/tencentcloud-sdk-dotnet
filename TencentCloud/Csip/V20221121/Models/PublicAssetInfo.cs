@@ -184,6 +184,12 @@ namespace TencentCloud.Csip.V20221121.Models
         [Newtonsoft.Json.JsonProperty("AssetTypeIconURL")]
         public string AssetTypeIconURL{ get; set; }
 
+        /// <summary>
+        /// <p>DNS验证状态</p><p>枚举值：</p><ul><li>0： 不适用</li><li>1： 验证成功</li><li>2： 验证失败</li></ul>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("DNSCheckStatus")]
+        public ulong? DNSCheckStatus{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -217,6 +223,7 @@ namespace TencentCloud.Csip.V20221121.Models
             this.SetParamSimple(map, prefix + "AssetRID", this.AssetRID);
             this.SetParamArrayObj(map, prefix + "CustomTags.", this.CustomTags);
             this.SetParamSimple(map, prefix + "AssetTypeIconURL", this.AssetTypeIconURL);
+            this.SetParamSimple(map, prefix + "DNSCheckStatus", this.DNSCheckStatus);
         }
     }
 }

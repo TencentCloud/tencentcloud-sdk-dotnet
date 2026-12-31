@@ -23,61 +23,61 @@ namespace TencentCloud.Cynosdb.V20190107.Models
     {
         
         /// <summary>
-        /// 规则模板ID。
+        /// <p>规则模板ID。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleTemplateId")]
         public string RuleTemplateId{ get; set; }
 
         /// <summary>
-        /// 规则模板名称。
+        /// <p>规则模板名称。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleTemplateName")]
         public string RuleTemplateName{ get; set; }
 
         /// <summary>
-        /// 规则模板的过滤条件
+        /// <p>规则模板的过滤条件</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("RuleFilters")]
         public RuleFilters[] RuleFilters{ get; set; }
 
         /// <summary>
-        /// 规则模板描述。
+        /// <p>规则模板描述。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Description")]
         public string Description{ get; set; }
 
         /// <summary>
-        /// 规则模板创建时间。
+        /// <p>规则模板创建时间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateAt")]
         public string CreateAt{ get; set; }
 
         /// <summary>
-        /// 规则模板修改时间。
+        /// <p>规则模板修改时间。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UpdateAt")]
         public string UpdateAt{ get; set; }
 
         /// <summary>
-        /// 告警等级。1-低风险，2-中风险，3-高风险。
+        /// <p>告警等级。1-低风险，2-中风险，3-高风险。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlarmLevel")]
         public ulong? AlarmLevel{ get; set; }
 
         /// <summary>
-        /// 告警策略。0-不告警，1-告警。
+        /// <p>告警策略。0-不告警，1-告警。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AlarmPolicy")]
         public ulong? AlarmPolicy{ get; set; }
 
         /// <summary>
-        /// 模板状态。0-无任务 ，1-修改中。
+        /// <p>模板状态。0-无任务 ，1-修改中。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Status")]
         public ulong? Status{ get; set; }
 
         /// <summary>
-        /// 规则模板应用在哪些在实例。
+        /// <p>规则模板应用在哪些实例。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("AffectedInstances")]
         public string[] AffectedInstances{ get; set; }

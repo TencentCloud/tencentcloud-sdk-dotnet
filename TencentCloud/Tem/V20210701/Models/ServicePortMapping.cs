@@ -41,25 +41,25 @@ namespace TencentCloud.Tem.V20210701.Models
         public string ClusterIp{ get; set; }
 
         /// <summary>
-        /// 集群外方位vip
+        /// 集群外访问vip
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ExternalIp")]
         public string ExternalIp{ get; set; }
 
         /// <summary>
-        /// 子网id
+        /// 子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }
 
         /// <summary>
-        /// vpc id
+        /// 私有网络 VPC ID，可在私有网络控制台 VPC 页面查看，或通过查询私有网络列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("VpcId")]
         public string VpcId{ get; set; }
 
         /// <summary>
-        /// LoadBalance Id
+        /// 负载均衡实例 ID，可在负载均衡 CLB 控制台实例页面查看，或通过查询负载均衡实例列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LoadBalanceId")]
         public string LoadBalanceId{ get; set; }

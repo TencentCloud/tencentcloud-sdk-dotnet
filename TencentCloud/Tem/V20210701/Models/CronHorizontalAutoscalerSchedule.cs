@@ -23,7 +23,7 @@ namespace TencentCloud.Tem.V20210701.Models
     {
         
         /// <summary>
-        /// 触发事件，小时分钟，用:分割
+        /// 触发时间，小时分钟，用:分割
         /// 例如
         /// 00:00（零点零分触发）
         /// </summary>

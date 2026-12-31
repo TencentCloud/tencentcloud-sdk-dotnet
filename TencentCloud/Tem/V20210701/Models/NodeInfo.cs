@@ -35,7 +35,7 @@ namespace TencentCloud.Tem.V20210701.Models
         public string Zone{ get; set; }
 
         /// <summary>
-        /// node子网ID
+        /// 节点子网 ID，可在私有网络控制台子网页查看，或通过查询子网列表接口获取
         /// </summary>
         [Newtonsoft.Json.JsonProperty("SubnetId")]
         public string SubnetId{ get; set; }

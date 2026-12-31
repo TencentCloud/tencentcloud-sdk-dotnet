@@ -23,44 +23,37 @@ namespace TencentCloud.Clb.V20180317.Models
     {
         
         /// <summary>
-        /// 操作类型。
-        /// - ADD：创建
-        /// - DELETE：删除
-        /// - UPDATE：修改
-        /// - BIND：绑定
-        /// - UNBIND：解绑
+        /// <p>操作类型</p><p>枚举值：</p><ul><li>ADD： 创建</li><li>DELETE： 删除</li><li>UPDATE： 修改</li><li>BIND： 绑定</li><li>UNBIND： 解绑</li><li>REPLACE： 替换</li></ul>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("OperationType")]
         public string OperationType{ get; set; }
 
         /// <summary>
-        /// 个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd
+        /// <p>个性化配置ID。除了创建个性化配置外，必传此字段，如：pz-1234abcd</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("UconfigId")]
         public string UconfigId{ get; set; }
 
         /// <summary>
-        /// 个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。
-        /// 具体限制查看 [七层个性化配置](https://cloud.tencent.com/document/product/214/15171)
+        /// <p>个性化配置内容。创建个性化配置或修改个性化配置的内容时，必传此字段。<br>具体限制查看 <a href="https://cloud.tencent.com/document/product/214/15171">七层个性化配置</a></p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConfigContent")]
         public string ConfigContent{ get; set; }
 
         /// <summary>
-        /// 个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。
+        /// <p>个性化配置名称。创建个性化配置或修改个性化配置的名字时，必传此字段。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("ConfigName")]
         public string ConfigName{ get; set; }
 
         /// <summary>
-        /// 负载均衡实例ID。绑定解绑时，必传此字段。
-        /// 可以通过 [DescribeLoadBalancers](https://cloud.tencent.com/document/product/1108/48459) 接口查询。
+        /// <p>负载均衡实例ID。绑定解绑时，必传此字段。<br>可以通过 <a href="https://cloud.tencent.com/document/product/1108/48459">DescribeLoadBalancers</a> 接口查询。</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("LoadBalancerIds")]
         public string[] LoadBalancerIds{ get; set; }
 
         /// <summary>
-        /// 标签
+        /// <p>标签</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("Tags")]
         public TagInfo[] Tags{ get; set; }

@@ -262,6 +262,12 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         [Newtonsoft.Json.JsonProperty("ServerlessQuotaInfo")]
         public InstanceServerlessQuotaInfo ServerlessQuotaInfo{ get; set; }
 
+        /// <summary>
+        /// <p>横弹组ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerlessGroupId")]
+        public string ServerlessGroupId{ get; set; }
+
 
         /// <summary>
         /// For internal usage only. DO NOT USE IT.
@@ -308,6 +314,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
             this.SetParamArraySimple(map, prefix + "SlaveZones.", this.SlaveZones);
             this.SetParamSimple(map, prefix + "StorageVersion", this.StorageVersion);
             this.SetParamObj(map, prefix + "ServerlessQuotaInfo.", this.ServerlessQuotaInfo);
+            this.SetParamSimple(map, prefix + "ServerlessGroupId", this.ServerlessGroupId);
         }
     }
 }

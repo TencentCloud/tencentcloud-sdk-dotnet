@@ -23,7 +23,7 @@ namespace TencentCloud.Tem.V20210701.Models
     {
         
         /// <summary>
-        /// pod Id
+        /// Pod ID
         /// </summary>
         [Newtonsoft.Json.JsonProperty("PodId")]
         public string PodId{ get; set; }

@@ -77,6 +77,12 @@ namespace TencentCloud.Cynosdb.V20190107.Models
         public string OpenRw{ get; set; }
 
         /// <summary>
+        /// <p>横弹组ID</p>
+        /// </summary>
+        [Newtonsoft.Json.JsonProperty("ServerlessGroupId")]
+        public string ServerlessGroupId{ get; set; }
+
+        /// <summary>
         /// <p>创建时间</p>
         /// </summary>
         [Newtonsoft.Json.JsonProperty("CreateTime")]
@@ -103,6 +109,7 @@ namespace TencentCloud.Cynosdb.V20190107.Models
             this.SetParamSimple(map, prefix + "ClusterId", this.ClusterId);
             this.SetParamSimple(map, prefix + "AppId", this.AppId);
             this.SetParamSimple(map, prefix + "OpenRw", this.OpenRw);
+            this.SetParamSimple(map, prefix + "ServerlessGroupId", this.ServerlessGroupId);
             this.SetParamSimple(map, prefix + "CreateTime", this.CreateTime);
             this.SetParamSimple(map, prefix + "UpdateTime", this.UpdateTime);
         }
